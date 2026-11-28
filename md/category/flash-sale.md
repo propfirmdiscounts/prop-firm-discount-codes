@@ -10,6 +10,8 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-27 | Atlas Funded | Atlas Funded Black Friday: 55% Off Evaluations | 55% OFF | 2026-11-28 | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |
+| 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 40% Off Futures Prime | 40% OFF | 2026-11-28 | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
+| 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% OFF | 2026-11-28 | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
 | 2026-11-27 | FundedSquad | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% OFF | 2026-11-28 | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
 | 2026-11-27 | Maven Trading | Maven Trading Black Friday: 20% Off Static 1-Step Accounts | 20% OFF | 2026-11-27 18:59 (ended) | - | https://propfirmdiscount.com/deals/maven-trading/maven-trading-black-friday-20-off-static-1-step/ |
 | 2026-11-24 | Funded Trading Plus | Funded Trading Plus Black Friday: 40% Off Instant | 40% OFF | 2026-11-25 (ended) | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-40-off-instant-funding/ |

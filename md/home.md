@@ -6,7 +6,7 @@ The top prop firm offer this month is **GOBBLE90** from Elite Trader Funding —
 
 ## Top November 2026 Discount Code
 
-As of 2026-11-27, the biggest prop firm offers this month: 90% OFF with code GOBBLE90 at Elite Trader Funding, 85% OFF with code CK85 at CK PropFirm, 81% OFF with code PFD at FundingTraders, 80% OFF with code FRIDAY26 at Alpha Funded, and 80% OFF with code BLACKFRIDAY at Top One Trader.
+As of 2026-11-28, the biggest prop firm offers this month: 90% OFF with code GOBBLE90 at Elite Trader Funding, 85% OFF with code CK85 at CK PropFirm, 81% OFF with code PFD at FundingTraders, 80% OFF with code FRIDAY26 at Alpha Funded, and 80% OFF with code BLACKFRIDAY at Top One Trader.
 
 | # | Prop firm | Event | Discount code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|---|
@@ -23,12 +23,12 @@ As of 2026-11-27, the biggest prop firm offers this month: 90% OFF with code GOB
 
 ## Best Active & Exclusive Prop Firm Discount Code
 
-As of 2026-11-27, the biggest verified prop firm discount code are 90% OFF with code PFD at Phidias Propfirm, 60% OFF with code PFD at Funded Hero, 50% OFF with code PFDC at E8 Markets, 50% OFF with code PFD1 at TX3 Funding, and 35% OFF with code PFD at AquaFunded.
+As of 2026-11-28, the biggest verified prop firm discount code are 90% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFD at Funded Hero, 50% OFF with code PFDC at E8 Markets, 50% OFF with code PFD1 at TX3 Funding, and 35% OFF with code PFD at AquaFunded.
 
 | # | Prop firm | Exclusive code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 90% | No expiry | Futures | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 2 | Funded Hero | PFD | 60% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-hero/ |
+| 2 | Funded Hero | PFD | 65% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-hero/ |
 | 3 | E8 Markets | PFDC | 50% | No expiry | Forex/CFD + Futures + Crypto | https://propfirmdiscount.com/prop-firm/e8-funding/ |
 | 4 | TX3 Funding | PFD1 | 50% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
 | 5 | AquaFunded | PFD | 35% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/aquafunded/ |
@@ -40,7 +40,7 @@ As of 2026-11-27, the biggest verified prop firm discount code are 90% OFF with 
 
 ## Top Black Friday Discount Code — November 2026
 
-As of 2026-11-27, the biggest Black Friday prop firm offers are 80% OFF at Alpha Funded (code on the deal page), 80% OFF at CK PropFirm (code on the deal page), 80% OFF at Top One Trader (code on the deal page), 75% OFF at QT Funded (code on the deal page), and 70% OFF with code PFD at Earn2Trade.
+As of 2026-11-28, the biggest Black Friday prop firm offers are 80% OFF at Alpha Funded (code on the deal page), 80% OFF at CK PropFirm (code on the deal page), 80% OFF at Top One Trader (code on the deal page), 75% OFF at QT Funded (code on the deal page), and 70% OFF with code PFD at Earn2Trade.
 
 | # | Prop firm | Discount code | Discount | Offer ends | Firm page |
 |---|---|---|---|---|---|
@@ -63,12 +63,20 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-11-28 | FunderPro | FunderPro Black Friday Deal: 40% Off Every Challenge | 40% Off | - | https://propfirmdiscount.com/deals/funderpro/funderpro-black-friday-40-off-every-challenge/ |
+| 2026-11-28 | WeMasterTrade | WeMasterTrade Black Friday: 30% Off All Accounts | 30% Off | - | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/ |
+| 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% Off | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
+| 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% Off | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
+| 2026-11-28 | Plutus Trade Base | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% Off | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
+| 2026-11-28 | BullRush Prop | BullRush Prop Black Friday: 50% Off $5K-$50K Accounts | 50% Off | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/ |
 | 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% Off | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-27 | OFP Funding | OFP Funding Black Friday: 60% Off Every Instant Account | 60% Off | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/ |
 | 2026-11-27 | WSFunded | WSFunded Black Friday: 50% Off Instant Accounts | 50% Off | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |
 | 2026-11-27 | Breakout Prop | Breakout Prop: 25% Off Everything, Fees Halved | 25% Off | - | https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/ |
 | 2026-11-27 | Atlas Funded | Atlas Funded Black Friday: 55% Off Evaluations | 55% Off | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |
 | 2026-11-27 | Goat Funded Trader | Goat Funded Trader: 45% Off All Accounts At Checkout (code CSV) | 45% Off | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-all-accounts/ |
+| 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 40% Off Futures Prime | 40% Off | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
+| 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% Off | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
 | 2026-11-27 | FundedSquad | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% Off | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
 | 2026-11-27 | Equity Edge | Equity Edge Black Friday: Flat Prices From $69 To $299 | $69-$299 | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-black-friday-flat-prices-instant-legacy/ |
 | 2026-11-27 | Sure Leverage Funding | Sure Leverage Funding Black Friday: Up to 50% Off | 50% Off | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-black-friday-up-to-50-off-everything/ |
@@ -85,11 +93,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-25 | Earn2Trade | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% Off | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |
 | 2026-11-25 | FundingPips | FundingPips Black Friday: 22% Off All Evaluations | 22% Off | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-22-off-all-evaluations/ |
 | 2026-11-25 | CK PropFirm | CK PropFirm Black Friday: 30% Off All Challenges | 30% Off | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/ |
-| 2026-11-25 | Topstep | Topstep: 25% Off All Challenges and DLL Accounts | 25% Off | - | https://propfirmdiscount.com/deals/topstep/topstep-25-off-all-challenges-dll-accounts/ |
-| 2026-11-25 | Trade The Pool | Trade The Pool: 15% Off, Applied Automatically | 15% Off | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/ |
-| 2026-11-25 | Blueberry Funded | Blueberry Funded 50% Off Instant Lite – Black Friday | 50% Off | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/ |
-| 2026-11-25 | Plutus Trade Base | Plutus Trade Base: 50% Off Every Challenge | 50% Off | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-every-challenge/ |
-| 2026-11-25 | Doji Funding | Doji Funding: Up to 60% Off Every Challenge (code PFD) | 60% Off | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/ |
-| 2026-11-25 | City Traders Imperium (CTI) | CTI Black Friday: 20% Off the 2-Step Challenge | 20% Off | - | https://propfirmdiscount.com/deals/city-traders-imperium/cti-black-friday-2-step-challenge-20-off/ |
-| 2026-11-25 | Funded Hero Futures | Funded Hero Futures: 70% Off Futures Accounts (code PFD) | 70% Off | PFD | https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/ |
-| 2026-11-24 | Blueberry Funded | Blueberry Funded 25% Off Prime + Free Reset – Black Friday | 25% Off | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-25-off-prime-free-reset-black-friday/ |

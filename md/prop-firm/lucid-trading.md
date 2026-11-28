@@ -81,5 +81,5 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-06 | Lucid Trading 35% Off All Plans – Concrete Day Sale (code PFD) | 35% Off | 2026-11-06 17:00 (ended) | Flash Sale | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/ |
 | 2026-11-03 | Lucid Trading 30% Off All LucidDaily Plans – Price Cut (code PFD) | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/ |
-| 2026-10-27 | Lucid Trading 30% Off All Accounts With DLL On (code PFD) | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-accounts-dll-on/ |
+| 2026-10-27 | Lucid Trading 30% Off All Accounts With DLL On (code PFD) | 30% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-accounts-dll-on/ |
 | 2026-10-19 | Lucid Trading 40% Off Entry Fee on Any DLL-On Account With On-Demand Payouts – Check If It Fits (code PFD) | 40% Off | 2026-10-23 (ended) | - | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-off-dll-on-demand-payouts/ |

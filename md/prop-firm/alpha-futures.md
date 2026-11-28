@@ -1,6 +1,6 @@
 # Alpha Futures Discount Code
 
-Alpha Futures currently lists 38 deals (37 with discount codes). Compare available promotions below to find the latest savings on Alpha Futures challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Alpha Futures currently lists 40 deals (39 with discount codes). Compare available promotions below to find the latest savings on Alpha Futures challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
 > At Alpha Futures, we provide traders with cutting-edge tools, top-tier funding opportunities, and unwavering support to help them thrive in the financial markets. Our mission is to empower traders of all levels by offering fair and transparent trading conditions, competitive capital allocations, and a structured path to success. We prioritize integrity, risk management, and trader development, ensuring that every trader has the resources needed to grow and succeed. With our commitment to excellence, a strong trading community, and a team of professionals ready to support you, Alpha Futures is the ultimate destination for serious traders looking to advance their skills. Join Alpha Futures today and unlock your full trading potential!
 
@@ -9,7 +9,7 @@ Alpha Futures currently lists 38 deals (37 with discount codes). Compare availab
 > Alpha Futures discount code (Tran009503) is no longer available. Please check other active offers for the latest discounts.
 
 - Prop firm: Alpha Futures
-- Deal last verified: 2026-11-22
+- Deal last verified: 2026-11-28
 - Trustpilot score: 4.3/5 (6351 reviews)
 - Official web: alpha-futures.com
 - Address: United States
@@ -17,33 +17,37 @@ Alpha Futures currently lists 38 deals (37 with discount codes). Compare availab
 - Active deal url: https://propfirmdiscount.com/go/alphafutures
 - Firm page: https://propfirmdiscount.com/prop-firm/alpha-futures/
 
-## Current deal: Alpha Futures Black Friday: BOGO + 50% Off 25K Direct
+## Current deal: Alpha Futures Black Friday: BOGO + 50% Off $25K Direct
 
-- Deal last verified: 2026-11-22
+- Deal last verified: 2026-11-28
 - Deal ends: Limited time
 - Discount: 50% Off
-- Discount code: EARLYBOGO50
-- Applied to: 25K Direct accounts
+- Discount code: BOGO50
+- Applied to: $25K Direct Plan
 - Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct/
+- Deal url: https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/
 
 ## Alpha Futures deal FAQ
 
-**What does the offer include?**
+**What does the Alpha Futures Black Friday promotion offer on the $25K Direct Plan?**
 
-Buy one 25K Direct account at Alpha Futures and get a second one free, with 50% off the paid account's price.
+It pairs Buy 1 Get 1 Free with 50% off the plan. Buying the account brings a second evaluation account of the same plan at no additional cost.
 
-**What does the pair work out to?**
+**Is there a cap on using this Alpha Futures deal code?**
 
-Derived from the stated terms: the two accounts together cost 50% of one list price, an average of 25% of list per account.
+Yes, the promotion caps use at 3 times per deal code. The cap limits how often the pricing can be claimed; it is not an expiry date.
 
-**Does the sale change account rules?**
+**Does the promotion change the Direct Plan's trading rules?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+No. Only the purchase price changes; the Direct Plan keeps its published targets, drawdown limits and account rules.
 
-**What limits apply?**
+**When does this Alpha Futures offer end?**
 
-A maximum of 3 uses per customer. No end date is stated; the offer is framed as early access.
+The Black Friday listing states no end date. Its only boundary is the limit of 3 uses on the deal code.
+
+**Who may this Alpha Futures deal suit?**
+
+It may suit a buyer already committed to the $25K Direct Plan who values a second account of the same plan in the same purchase. Half price lowers the cost of entry; it does not lower the risk either account carries.
 
 ## Deals (last 2 months, newest first)
 
@@ -51,6 +55,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
+| 2026-11-28 | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
 | 2026-11-22 | Alpha Futures Black Friday: BOGO + 50% Off 25K Direct | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct/ |
 | 2026-11-21 | Alpha Futures Black Friday: BOGO + 40% Off 25K Zero | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero/ |
 | 2026-11-03 | Alpha Futures 50% Off Standard Direct Advanced | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-50-off-standard-direct-advanced-2/ |

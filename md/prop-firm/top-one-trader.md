@@ -14,10 +14,10 @@ Top One Trader currently lists 23 deals (15 with discount codes). Compare availa
 - Active deal url: https://propfirmdiscount.com/go/toponetrader
 - Firm page: https://propfirmdiscount.com/prop-firm/top-one-trader/
 
-## Current deal: Top One Trader: Profit Target 3% + 50% Off Fee
+## Most recent deal (ended): Top One Trader: Profit Target 3% + 50% Off Fee
 
 - Deal last verified: 2026-11-23
-- Deal ends: 2026-11-27
+- Deal ends: 2026-11-27 (ended)
 - Discount: 50% Off
 - Applied to: One-step challenge
 - Event: Black Friday
@@ -55,7 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-23 | Top One Trader: Profit Target 3% + 50% Off Fee | 50% Off | 2026-11-27 | Black Friday | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-profit-target-3-percent-activation-fee/ |
+| 2026-11-23 | Top One Trader: Profit Target 3% + 50% Off Fee | 50% Off | 2026-11-27 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-profit-target-3-percent-activation-fee/ |
 | 2026-11-17 | Top One Trader Super Nova: Nova Entry for $1 | $1 Entry | 2026-11-24 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-super-nova-1-dollar-entry/ |
 | 2026-11-16 | Top One Trader Black Friday: Up to 65% Off | 65% Off | Limited time | Black Friday | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-black-friday-up-to-65-off/ |
 | 2026-11-01 | Top One Trader Black November Up to 80% Off Instant Funded | 80% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-black-november-80-off-instant-funded/ |

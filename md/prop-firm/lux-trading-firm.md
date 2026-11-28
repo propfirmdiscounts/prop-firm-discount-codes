@@ -12,10 +12,10 @@ Lux Trading Firm currently lists 5 deals (1 with discount codes). Compare availa
 - Active deal url: https://propfirmdiscount.com/go/luxtradingfirm
 - Firm page: https://propfirmdiscount.com/prop-firm/lux-trading-firm/
 
-## Current deal: Lux Trading Firm Black Friday: $1M Account for £699
+## Most recent deal (ended): Lux Trading Firm Black Friday: $1M Account for £699
 
 - Deal last verified: 2026-11-19
-- Deal ends: 2026-11-27
+- Deal ends: 2026-11-27 (ended)
 - Discount: £699
 - Applied to: $1M 1-Step Account and $400K Instant Funding
 - Event: Black Friday
@@ -49,5 +49,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-19 | Lux Trading Firm Black Friday: $1M Account for £699 | £699 | 2026-11-27 | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lux-trading-firm/lux-trading-firm-black-friday-1m-699/ |
-| 2026-10-22 | Lux Trading Firm £699 $1M Account Black Friday | 30% Off | 2026-11-27 | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lux-trading-firm/lux-trading-firm-699-1m-black-friday/ |
+| 2026-11-19 | Lux Trading Firm Black Friday: $1M Account for £699 | £699 | 2026-11-27 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lux-trading-firm/lux-trading-firm-black-friday-1m-699/ |
+| 2026-10-22 | Lux Trading Firm £699 $1M Account Black Friday | 30% Off | 2026-11-27 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lux-trading-firm/lux-trading-firm-699-1m-black-friday/ |

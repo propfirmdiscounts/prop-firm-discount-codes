@@ -56,7 +56,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-19 | Alpha Funded: 60% Off All Challenges | 60% Off | 2026-11-20 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-60-off-all-challenges-24-hours/ |
 | 2026-11-04 | Alpha Funded Free 100% Profit Split Add-On for Flex | Free Add-on | 2026-11-30 | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-free-100-profit-split-addon-flex/ |
 | 2026-11-03 | Alpha Funded 70% Off $300K+ Forex and Futures Flex | 70% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-70-off-300k-challenges/ |
-| 2026-10-27 | Alpha Funded Halloween 70% Off Instant Funding Accounts | 70% Off | Limited time | Halloween | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-halloween-70-off-instant-funding/ |
+| 2026-10-27 | Alpha Funded Halloween 70% Off Instant Funding Accounts | 70% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-halloween-70-off-instant-funding/ |
 | 2026-10-25 | Alpha Trader Firm 80% Off Jumbo Instant Funding Accounts | 80% Off | 2026-10-26 19:00 (ended) | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-trader-firm-80-off-jumbo-instant-funding/ |
 | 2026-10-14 | Alpha Trader Firm Halloween Promo: $100K for $199 to $300K for $399 | Only $199 | Ended | Halloween | No Code Required | https://propfirmdiscount.com/deals/alpha-trader/alpha-trader-halloween-challenge-199-to-399/ |
 | 2026-10-01 | Alpha Trader Firm Halloween Deal: 50% – 60% Off & Buy 3 Get 1 Free | 50% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-trader-firm-halloween-deal/ |
