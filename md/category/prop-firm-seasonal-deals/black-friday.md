@@ -1,8 +1,8 @@
 # Black Friday Prop Firm Discount Code & Deal Prop Firm Deals (2026)
 
-Black Friday prop firm deals: the deepest discounts of the trading year, 295 archived offers from 101 firms across challenges, evaluations, resets and funded-account add-ons. Newest first, so you can compare this year's promo against what each firm has run before.
+Black Friday prop firm deals: the deepest discounts of the trading year, 296 archived offers from 101 firms across challenges, evaluations, resets and funded-account add-ons. Newest first, so you can compare this year's promo against what each firm has run before.
 
-As of 2026-11-27, the biggest offers this month: 65% OFF with code SPECIAL at Finotive Futures, 60% OFF with code BLACK60 at OFP Funding, 55% OFF with code BLACKFRIDAY at Atlas Funded, 50% OFF with code BOGO50 at Alpha Futures, and 50% OFF with code BLACKRUSH50 at BullRush Prop.
+As of 2026-11-27, the biggest offers this month: 70% OFF with code PFD at Top One Futures, 65% OFF with code SPECIAL at Finotive Futures, 60% OFF with code BLACK60 at OFP Funding, 50% OFF with code BOGO50 at Alpha Futures, and 50% OFF with code BLACKRUSH50 at BullRush Prop.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
@@ -16,6 +16,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-27 | OFP Funding | OFP Funding Black Friday: 60% Off Every Instant Account | 60% OFF | 2026-11-30 17:59 | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/ |
 | 2026-11-27 | WSFunded | WSFunded Black Friday: 50% Off Instant Accounts | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |
+| 2026-11-27 | Top One Futures | Top One Futures: Up to 70% Off Ignite Bundles (code PFD) | 70% OFF | 2026-12-01 00:59 | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/ |
 | 2026-11-27 | Breakout Prop | Breakout Prop: 25% Off Everything, Fees Halved | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/ |
 | 2026-11-27 | Atlas Funded | Atlas Funded Black Friday: 55% Off Evaluations | 55% OFF | 2026-11-28 | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |
 | 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 40% Off Futures Prime | 40% OFF | 2026-11-28 | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
@@ -157,7 +158,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-11-28 | ThinkCapital | ThinkCapital Black Friday Sale: 40% OFF + Free Challenge Reward | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-black-friday-40-off-free-challenge/ |
 | 2025-11-28 | The Trading Pit | The Trading Pit Black Friday Sale: 30% OFF All Accounts | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-30-off-all-accounts/ |
 | 2025-11-28 | WSFunded | WSFunded Black Friday Flash Sale: 60% Off 5K & 10K Accounts | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-60-off-flash-sale/ |
-| 2025-11-28 | Tradeify | Tradeify Black Friday Sale: 40% OFF Lightning & Growth Accounts | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/tradeify/tradeify-black-friday-40-off-lightning-growth/ |
 
 ## About this archive
 

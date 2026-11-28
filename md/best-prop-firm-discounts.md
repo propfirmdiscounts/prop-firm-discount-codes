@@ -12,9 +12,9 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | 4 | Alpha Funded | Black Friday | - | 80% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
 | 5 | Top One Trader | Black Friday | - | 80% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/top-one-trader/ |
 | 6 | QT Funded | Black Friday | - | 75% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/qt-funded/ |
-| 7 | Earn2Trade | Black Friday | PFD | 70% | Exclusive Code | Ends Nov 29, 2026 | Futures | https://propfirmdiscount.com/prop-firm/earn2trade/ |
-| 8 | Funded Hero Futures | - | PFD | 70% | Exclusive Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
-| 9 | Top One Futures | Black Friday | PFD | 70% | Exclusive Code | Ends Nov 30, 2026 | Futures | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
+| 7 | Top One Futures | Black Friday | PFD | 70% | Exclusive Code | Ends Dec 1, 2026 | Futures | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
+| 8 | Earn2Trade | Black Friday | PFD | 70% | Exclusive Code | Ends Nov 29, 2026 | Futures | https://propfirmdiscount.com/prop-firm/earn2trade/ |
+| 9 | Funded Hero Futures | - | PFD | 70% | Exclusive Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
 | 10 | FundYourFX | Black Friday | - | 70% | Campaign Code | Ends Nov 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
 | 11 | Funded Hero | - | PFD | 65% | Exclusive Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-hero/ |
 | 12 | Finotive Futures | Black Friday | - | 65% | Campaign Code | Ends Nov 29, 2026 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |

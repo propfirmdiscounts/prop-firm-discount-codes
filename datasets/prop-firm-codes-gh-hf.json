@@ -832,21 +832,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13458,
-            "title": "Elite Access $39, Second Free",
+            "deal_id": 13519,
+            "title": "Ignite Bundles Up to 70% Off This Black Friday",
             "offer_type": "coupon",
             "discount_value": "70%",
             "scope": [
-                "Ignite, Elite Daily, Elite Access Accounts"
+                "Ignite Instant Funding (60% Off, Or 70% Off On Bundles Of 5+ Accounts), Elite Daily (55% Off) And Elite Access (Discounted Activation Fees, Copy Trading Up To 20 Accounts)"
             ],
-            "date_published": "2026-11-23",
-            "date_exp": "2026-11-30",
+            "date_published": "2026-11-27",
+            "date_exp": "2026-12-01 00:59",
             "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/"
+            "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/"
         },
         "deal_count": {
-            "total": 14,
-            "this_year": 12,
+            "total": 15,
+            "this_year": 13,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/toponefutures",
@@ -1294,21 +1294,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13456,
-            "title": "29% Off All Packages, Nov 23-25",
+            "deal_id": 13515,
+            "title": "30% Off Every Account This Black Friday",
             "offer_type": "coupon",
-            "discount_value": "29%",
+            "discount_value": "30%",
             "scope": [
-                "All Packages"
+                "All Accounts"
             ],
-            "date_published": "2026-11-23",
-            "date_exp": "2026-11-25 (ended)",
+            "date_published": "2026-11-28",
+            "date_exp": "2026-11-30",
             "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/"
+            "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/"
         },
         "deal_count": {
-            "total": 30,
-            "this_year": 30,
+            "total": 31,
+            "this_year": 31,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/wemastertrade",
