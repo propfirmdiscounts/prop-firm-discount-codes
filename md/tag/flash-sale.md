@@ -8,7 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
+| 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 (ended) | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-27 | Atlas Funded | Atlas Funded Black Friday: 55% Off Evaluations | 55% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |
 | 2026-11-27 | FundedSquad | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
 | 2026-11-27 | Maven Trading | Maven Trading Black Friday: 20% Off Static 1-Step Accounts | 20% OFF | 2026-11-27 18:59 (ended) | - | https://propfirmdiscount.com/deals/maven-trading/maven-trading-black-friday-20-off-static-1-step/ |

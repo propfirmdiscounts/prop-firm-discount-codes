@@ -2,19 +2,20 @@
 
 > Every deal from the last 2 months (since 2026-10-01), newest first, as one table with how each code redeems. Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
-Every prop firm promo code on PropFirmDiscount in one place: 3,337 listed deals covering challenges, evaluations, resets and funded-account add-ons from 122 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
+Every prop firm promo code on PropFirmDiscount in one place: 3,338 listed deals covering challenges, evaluations, resets and funded-account add-ons from 122 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Atlas Funded | Atlas Funded Black Friday: 45% Off Evaluations | 45% OFF | 2026-11-29 | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/ |
 | 2026-11-28 | FunderPro | FunderPro Black Friday Deal: 40% Off Every Challenge | 40% OFF | 2026-11-29 | - | https://propfirmdiscount.com/deals/funderpro/funderpro-black-friday-40-off-every-challenge/ |
 | 2026-11-28 | WeMasterTrade | WeMasterTrade Black Friday: 30% Off All Accounts | 30% OFF | 2026-11-30 | - | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/ |
 | 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
 | 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
 | 2026-11-28 | Plutus Trade Base | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% OFF | 2026-11-30 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
 | 2026-11-28 | BullRush Prop | BullRush Prop Black Friday: 50% Off $5K-$50K Accounts | 50% OFF | 2026-11-29 | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/ |
-| 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
+| 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 (ended) | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-27 | OFP Funding | OFP Funding Black Friday: 60% Off Every Instant Account | 60% OFF | 2026-11-30 17:59 | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/ |
 | 2026-11-27 | WSFunded | WSFunded Black Friday: 50% Off Instant Accounts | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |
 | 2026-11-27 | Top One Futures | Top One Futures: Up to 70% Off Ignite Bundles (code PFD) | 70% OFF | 2026-12-01 00:59 | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/ |

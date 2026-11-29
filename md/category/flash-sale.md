@@ -2,13 +2,14 @@
 
 Find the latest prop firm flash sales and discount codes for 2026. Explore limited-time trading discounts and exclusive offers before they expire.
 
-As of 2026-11-27, the biggest offers this month: 65% OFF with code SPECIAL at Finotive Futures, 65% OFF with code BF65 at FundedSquad, 60% OFF with code GTA6 at FundedSquad, 60% OFF with code GTA6 at Alpha Funded, and 55% OFF with code BLACKFRIDAY at Atlas Funded.
+As of 2026-11-27, the biggest offers this month: 65% OFF with code SPECIAL at Finotive Futures, 65% OFF with code BF65 at FundedSquad, 60% OFF with code GTA6 at FundedSquad, 55% OFF with code BLACKFRIDAY at Atlas Funded, and 50% OFF with code BF50 at The Trading Pit.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
+| 2026-11-29 | Atlas Funded | Atlas Funded Black Friday: 45% Off Evaluations | 45% OFF | 2026-11-29 | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/ |
+| 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 (ended) | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-27 | Atlas Funded | Atlas Funded Black Friday: 55% Off Evaluations | 55% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |
 | 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 40% Off Futures Prime | 40% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
 | 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |

@@ -39,7 +39,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | Prop firm | Code | Discount | Validity | Last deal | Event | Deals this year / total | Firm page |
 |---|---|---|---|---|---|---|---|
 | AquaFunded | PFD | 35% | standing | 2026-11-26 · [deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/) | Thanksgiving | 34 / 68 | https://propfirmdiscount.com/prop-firm/aquafunded/ |
-| Atlas Funded | PFD | 50% | standing | 2026-11-27 · [deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/) | Black Friday | 20 / 45 | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
+| Atlas Funded | PFD | 50% | standing | 2026-11-29 · [deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/) | Black Friday | 21 / 46 | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
 | Blue Guardian | PFD | 35% | standing | 2026-11-23 · [deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/) | Black Friday | 24 / 34 | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
 | Blue Guardian Futures | PFD | 35% | standing | 2026-06-22 · [deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-40-off-anniversary/) | - | 10 / 19 | https://propfirmdiscount.com/prop-firm/blue-guardian-futures/ |
 | Breakout Prop | 3GVKFT | 25% | standing | 2026-11-27 · [deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/) | - | 4 / 7 | https://propfirmdiscount.com/prop-firm/breakout-prop/ |

@@ -1,18 +1,17 @@
 # Finotive Futures: 65% Off Instant, 50% Off One Step
 
-Finotive Futures is offering 65% off.
+Finotive Futures was offering 65% off.
 
 > Finotive Futures takes 65% off every Instant account and 50% off every One Step account for Black Friday, verified on 27 Nov 2026, under one deal code.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-11-27
-- Deal ends: 2026-11-29 13:00
+- Deal ends: 2026-11-29 13:00 (ended)
 - Prop firm: Finotive Futures
 - Firm page: https://propfirmdiscount.com/prop-firm/finotive-futures/
 - Summary: Finotive Futures cuts 65% off every Instant account and 50% off every One Step account this Black Friday, verified on 27 Nov 2026; the firm's standing code PFDDEAL (25% Off) runs separately.
 - Discount: 65% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Instant accounts and One Step accounts
 - Deal url: https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/
 
