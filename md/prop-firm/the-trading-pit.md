@@ -14,12 +14,11 @@ The Trading Pit currently lists 38 deals (36 with discount codes). Compare avail
 - Active deal url: https://propfirmdiscount.com/go/thetradingpit
 - Firm page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
 
-## Current deal: The Trading Pit Black Friday: 40% Off Futures Prime
+## Most recent deal (ended): The Trading Pit Black Friday: 40% Off Futures Prime
 
 - Deal last verified: 2026-11-27
-- Deal ends: 2026-11-28
+- Deal ends: 2026-11-28 (ended)
 - Discount: 40% Off
-- Discount code: BF40
 - Applied to: Futures Prime Challenges
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/
@@ -48,8 +47,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | The Trading Pit Black Friday: 40% Off Futures Prime | 40% Off | 2026-11-28 | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
-| 2026-11-27 | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% Off | 2026-11-28 | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
+| 2026-11-27 | The Trading Pit Black Friday: 40% Off Futures Prime | 40% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
+| 2026-11-27 | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
 | 2026-11-09 | The Trading Pit Black Friday: 40% Off Prime + Instant | 40% Off | 2026-11-29 | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-prime-instant/ |
 | 2026-10-30 | The Trading Pit Halloween 50% Off Challenges Flash Sale | 50% Off | 2026-11-01 (ended) | Halloween | No Code Required | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-halloween-50-off-flash-sale/ |
 | 2026-10-16 | The Trading Pit 35% Off Selected Accounts And Free $5K Account | 35% Off | 2026-10-23 (ended) | - | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-35-off-selected-accounts-free-5k/ |

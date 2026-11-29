@@ -23,7 +23,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [Trade The Pool Stocktober Sale: 20% Off All Accounts](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/) | - | 20% Off | Limited time |
+| [Trade The Pool Stocktober Sale: 20% Off All Accounts](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/) | - | 20% Off | Ended |
 | [Trade The Pool Labor Day Offer: 15% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-labor-day-15-off-all-accounts/) | Labor Day | 15% Off | Ended |
 | [Trade The Pool: Upgraded $60K and $120K Flex Accounts](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-flex-account-upgrade/) | - | Account Upgrade | Ended |
 | [Trade The Pool 48-Hour Deal: $60K and $120K Buying Power Flex Accounts](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-48-hour-flex-account-promotion/) | - | Power Bonus | Ended |

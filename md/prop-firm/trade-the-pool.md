@@ -56,4 +56,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% Off | 2026-11-30 23:59 | Black Friday | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/ |
-| 2026-10-28 | Trade The Pool Stocktober Sale: 20% Off All Accounts | 20% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/ |
+| 2026-10-28 | Trade The Pool Stocktober Sale: 20% Off All Accounts | 20% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/ |

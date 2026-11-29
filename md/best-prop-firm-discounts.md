@@ -18,7 +18,7 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | 10 | FundYourFX | Black Friday | - | 70% | Campaign Code | Ends Nov 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
 | 11 | Funded Hero | - | PFD | 65% | Exclusive Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-hero/ |
 | 12 | Finotive Futures | Black Friday | - | 65% | Campaign Code | Ends Nov 29, 2026 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
-| 13 | FundedSquad | Black Friday | - | 65% | Campaign Code | Ends Nov 28, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
+| 13 | FundedSquad | Black Friday | - | 65% | Campaign Code | Ends Dec 3, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
 | 14 | Finotive Funding | Black Friday | - | 65% | Campaign Code | Ends Dec 4, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | 15 | Doji Funding | Black Friday | PFD | 60% | Exclusive Code | Ends Nov 29, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/doji-funding/ |
 | 16 | OFP Funding | Black Friday | - | 60% | Campaign Code | Ends Nov 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/ofp-funding/ |
