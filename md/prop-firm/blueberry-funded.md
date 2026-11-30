@@ -13,12 +13,11 @@ Blueberry Funded currently lists 63 deals with discount code. Compare available 
 - Active deal url: https://propfirmdiscount.com/go/blueberryfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/blueberry-funded/
 
-## Current deal: Blueberry Funded 50% Off Instant Lite – Black Friday
+## Most recent deal (ended): Blueberry Funded 50% Off Instant Lite – Black Friday
 
 - Deal last verified: 2026-11-25
-- Deal ends: 2026-11-29 18:59
+- Deal ends: 2026-11-29 18:59 (ended)
 - Discount: 50% Off
-- Discount code: INSTANTBF
 - Applied to: Instant Lite accounts
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/
@@ -55,9 +54,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | Blueberry Funded 50% Off Instant Lite – Black Friday | 50% Off | 2026-11-29 18:59 | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/ |
-| 2026-11-24 | Blueberry Funded 25% Off Prime + Free Reset – Black Friday | 25% Off | 2026-11-29 18:59 | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-25-off-prime-free-reset-black-friday/ |
-| 2026-11-23 | Blueberry Funded 40% Off Prime 2-Step – Black Friday | 40% Off | 2026-11-29 18:59 | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-prime-2-step-black-friday/ |
+| 2026-11-25 | Blueberry Funded 50% Off Instant Lite – Black Friday | 50% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/ |
+| 2026-11-24 | Blueberry Funded 25% Off Prime + Free Reset – Black Friday | 25% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-25-off-prime-free-reset-black-friday/ |
+| 2026-11-23 | Blueberry Funded 40% Off Prime 2-Step – Black Friday | 40% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-prime-2-step-black-friday/ |
 | 2026-11-17 | Blueberry Funded Winter Arc: 40% Off Instant Lite | 40% Off | 2026-11-18 18:59 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-winter-arc-instant-lite-40-off/ |
 | 2026-11-16 | Blueberry Funded Winter Arc: 35% Off Instant Elite | 35% Off | 2026-11-18 18:59 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-winter-arc-instant-elite-35-off/ |
 | 2026-11-08 | Blueberry Funded Diwali: 30% Off All Challenges | 30% Off | 2026-11-11 (ended) | Diwali | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-diwali-30-off-all-challenges/ |

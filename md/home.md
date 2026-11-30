@@ -92,4 +92,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-25 | CK PropFirm | CK PropFirm Black Friday: 30% Off All Challenges | 30% Off | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/ |
 | 2026-11-25 | Topstep | Topstep: 25% Off All Challenges and DLL Accounts | 25% Off | - | https://propfirmdiscount.com/deals/topstep/topstep-25-off-all-challenges-dll-accounts/ |
 | 2026-11-25 | Trade The Pool | Trade The Pool: 15% Off, Applied Automatically | 15% Off | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/ |
-| 2026-11-25 | Blueberry Funded | Blueberry Funded 50% Off Instant Lite – Black Friday | 50% Off | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/ |
+| 2026-11-25 | Plutus Trade Base | Plutus Trade Base: 50% Off Every Challenge | 50% Off | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-every-challenge/ |
