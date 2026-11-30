@@ -1,13 +1,15 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 266 listings from 71 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 268 listings from 71 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
-As of 2026-11-13, the biggest offers this month: 70% OFF at Bitfunded, 70% OFF at Top One Trader, 65% OFF at Top One Trader, 60% OFF at Plutus Trade Base, and 55% OFF at Bitfunded.
+As of 2026-11-13, the biggest offers this month: 70% OFF at Bitfunded, 65% OFF at Top One Trader, 60% OFF at Plutus Trade Base, 55% OFF at Bitfunded, and 50% OFF at Plutus Trade Base.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | FTMO | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% OFF | 2026-12-02 | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
+| 2026-11-30 | AquaFunded | AquaFunded Cyber Monday: 35% Off All Accounts | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/ |
 | 2026-11-28 | Plutus Trade Base | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% OFF | 2026-11-30 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
 | 2026-11-27 | Equity Edge | Equity Edge Black Friday: Flat Prices From $69 To $299 | $69-$299 | 2026-11-30 23:59 | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-black-friday-flat-prices-instant-legacy/ |
 | 2026-11-25 | Trade The Pool | Trade The Pool: 15% Off, Applied Automatically | 15% OFF | 2026-11-30 23:59 | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/ |
@@ -36,8 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-10-11 | PipFarm | PipFarm 100K Challenges Reduced to $99 | Only $99 | Ended | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-100k-challenge-99/ |
 | 2026-10-09 | PipFarm | PipFarm 5K Challenge $9.99 Fixed Price Evaluation Entry | Only $9.99 | Ended | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-5k-challenge-9-99/ |
 | 2026-10-01 | Top One Trader | Top One Trader 40% Off $500K-$1M Instant Funding Launch | 40% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-40-off-magnum-instant-funding/ |
-| 2026-10-01 | Apex Trader Funding | Apex Trader Funding 5-Year Anniversary: $49 50K Accounts, $199 5-Packs and 90% Off Evaluations | 90% OFF | 2026-10-05 (ended) | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-anniversary-49-50k-90-off/ |
-| 2026-09-08 | Direct Funded Trader | Direct Funded Trader: 5K Evaluation Accounts for $5 Entry Fee | Only $5 | Ended | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-5k-account-5-deal/ |
 
 ## About this archive
 

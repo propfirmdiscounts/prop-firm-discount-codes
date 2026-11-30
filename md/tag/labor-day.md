@@ -8,7 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-09-07 | QT Funded | QT Funded 55% Off Any Evaluation: Labor Day Bonus Evaluation Account | 55% OFF | Ended | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-labor-day-55-percent-discount/ |
 | 2026-09-07 | Finotive Funding | Finotive Funding Labor Day: 40% Off All Evaluation Accounts | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-labor-day-40-off/ |
-| 2026-09-07 | ThinkCapital | ThinkCapital 20% Discount on $2,500 – $50,000 Accounts | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/thinkcapital/labor-day-20-discount-2500-50000/ |
+| 2026-09-07 | ThinkCapital | ThinkCapital 20% Discount on $2,500 – $50,000 Accounts (code PFD) | 20% OFF | Ended | PFD | https://propfirmdiscount.com/deals/thinkcapital/labor-day-20-discount-2500-50000/ |
 | 2026-09-07 | FundingTraders | FundingTraders 60% Off All Account Types Labor Day Promotion (code PFD) | 60% OFF | Ended | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-60-off-labor-day/ |
 | 2026-09-07 | WSFunded | WSFunded 60% Off Evaluation Accounts For $2.5K To $25K Sizes | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-25k-sizes/ |
 | 2026-09-06 | Goat Funded Trader | Goat Funded Trader 50% Off Evaluation Accounts: Labor Day Entry Fee Reduction (code CSV) | 50% OFF | Ended | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-labor-day/ |

@@ -1,6 +1,6 @@
 # Funding Your Trades Discount Code
 
-The best current Funding Your Trades discount is 2% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Funding Your Trades currently has 44 deals (40 with discount codes).
+The best current Funding Your Trades discount is 2% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Funding Your Trades currently has 45 deals (41 with discount codes).
 
 > ⚠️ Before You Judge Us by One Platform At FYT, our mission is to help traders access funded capital through transparent evaluation and funding programs. Since launch, we’ve supported traders worldwide, processed rewards across multiple countries, and built a strong, growing community. We encourage every trader to take time to read our rules, explore our website, join our community, and ask questions before deciding. Recently, we’ve faced challenges with review moderation on certain platforms, meaning some genuine reviews may not appear right away. While we respect each platform’s policies, we believe no single source should define a company. That’s why we invite you to explore our website, social media, Discord, trader interviews, payout reports, and educational content to form your own opinion. Most importantly, if you have doubts, you can connect directly with funded FYT traders and hear their experiences firsthand.
 
@@ -8,7 +8,7 @@ The best current Funding Your Trades discount is 2% off with code PFD at checkou
 - Discount: 2% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funding Your Trades
-- Deal last verified: 2026-11-21
+- Deal last verified: 2026-11-30
 - Trustpilot score: 2.9/5 (137 reviews)
 - Official web: fundingyourtrades.com
 - Email: support@fundingyourtrades.com
@@ -18,32 +18,45 @@ The best current Funding Your Trades discount is 2% off with code PFD at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/funding-your-trades/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Most recent deal (ended): Funding Your Trades Black Friday: 50% Off, Pay 2 Get 5
+## Current deal: Funding Your Trades Cyber Monday: 55% Off Everything
 
-- Deal last verified: 2026-11-21
-- Deal ends: 2026-11-28 (ended)
-- Discount: 50% Off
-- Applied to: Funding Your Trades accounts
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/
+- Deal last verified: 2026-11-30
+- Deal ends: 2026-12-01
+- Discount: 55% Off
+- Discount code: CYBERMONDAY
+- Applied to: Everything - buy 1 get 3, 3 accounts for one price
+- Event: Cyber Monday
+- Deal url: https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/
 
 ## Funding Your Trades deal FAQ
 
-**What does the offer include?**
+**What does the Funding Your Trades Cyber Monday promotion include?**
 
-50% off at Funding Your Trades with pay for 2, get 5 accounts - 3 extra accounts with the purchase - plus 6% cashback stated as instant.
+Two separate components in one offer: 55% off everything and a buy 1 get 3 structure. One price buys 3 accounts of the chosen type, applied instantly.
 
-**What does the set work out to?**
+**How does buy 1 get 3 work at Funding Your Trades?**
 
-Derived from the stated terms: two accounts at half price total one full-price account, spread across five accounts - an average of 20% of list per account.
+One price carries 3 accounts of the chosen type in total, applied instantly. It is a purchase structure only: the accounts sit under the same firm rules as any account the firm sells.
 
-**How does the giveaway work?**
+**Which 100K options does the offer price?**
 
-Every purchase gets an entry; a $100K funded account winner is drawn every day, with winners announced on the firm's Discord.
+The offer prices the 100K tier on 2 cards: Instant Prime, with no phases to pass and One Step Prime, with one step to pass. Each stated price covers 3 accounts of that type; the full figures sit in the price table in the article.
 
-**When does the offer end?**
+**When does the Funding Your Trades Cyber Monday offer end?**
 
-The banner states 7 days only, which counts from the deal date to 28 November 2026.
+The offer runs for 24 hours only, ending 1 December 2026. No extension is stated.
+
+**Does the discount change the trading rules on an Instant Prime account?**
+
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+
+**How do I claim the Funding Your Trades Cyber Monday offer?**
+
+Choose the account type on the deal page and enter the deal code at checkout, then confirm the reduced total and the 3-account bundle before paying.
+
+**How does this compare with the firm's Black Friday offer?**
+
+Black Friday, on 21 November 2026, paired 50% off with a pay 2 get 5 structure. Cyber Monday raises the rate to 55% on everything and sets the structure at 3 accounts for one price.
 
 ## Deals (last 2 months, newest first)
 
@@ -51,6 +64,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Funding Your Trades Cyber Monday: 55% Off Everything | 55% Off | 2026-12-01 | Cyber Monday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/ |
 | 2026-11-21 | Funding Your Trades Black Friday: 50% Off, Pay 2 Get 5 | 50% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/ |
 | 2026-11-16 | Funding Your Trades Black Friday: 35% Off + BOGO | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/ |
 | 2026-11-05 | Funding Your Trades Diwali 45% Off + Buy 1 Get 3 | 45% Off | 2026-11-12 (ended) | Diwali | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-diwali-45-off-buy-1-get-3/ |

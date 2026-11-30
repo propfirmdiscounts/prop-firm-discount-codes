@@ -48,7 +48,7 @@
                 "All Challenges (1 Phase And 2 Phase Accounts)"
             ],
             "date_published": "2026-11-26",
-            "date_exp": "2026-11-29 23:59",
+            "date_exp": "2026-11-29 23:59 (ended)",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/"
         },
@@ -642,7 +642,7 @@
                 "All Challenges"
             ],
             "date_published": "2026-11-12",
-            "date_exp": "2026-11-29",
+            "date_exp": "2026-11-29 (ended)",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/"
         },
@@ -873,7 +873,7 @@
                 "Tcp And Gau Evaluations"
             ],
             "date_published": "2026-11-25",
-            "date_exp": "2026-11-29",
+            "date_exp": "2026-11-29 (ended)",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/"
         },
@@ -1071,7 +1071,7 @@
                 "$5K, $10K, $25K And $50K Accounts"
             ],
             "date_published": "2026-11-28",
-            "date_exp": "2026-11-29",
+            "date_exp": "2026-11-29 (ended)",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/"
         },
@@ -1500,7 +1500,7 @@
                 "Instant Accounts And One Step Accounts"
             ],
             "date_published": "2026-11-27",
-            "date_exp": "2026-11-29 13:00",
+            "date_exp": "2026-11-29 13:00 (ended)",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/"
         },
@@ -1525,21 +1525,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13503,
-            "title": "55% Off Evaluations In 48 Hours",
+            "deal_id": 13520,
+            "title": "45% Off Evaluation Accounts This Black Friday",
             "offer_type": "coupon",
-            "discount_value": "55%",
+            "discount_value": "45%",
             "scope": [
-                "Evaluations"
+                "Evaluations, With 2X Cashback"
             ],
-            "date_published": "2026-11-27",
-            "date_exp": "2026-11-28 (ended)",
+            "date_published": "2026-11-29",
+            "date_exp": "2026-11-29 (ended)",
             "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/"
+            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/"
         },
         "deal_count": {
-            "total": 45,
-            "this_year": 20,
+            "total": 46,
+            "this_year": 21,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
@@ -1566,7 +1566,7 @@
                 "Every Challenge"
             ],
             "date_published": "2026-11-25",
-            "date_exp": "2026-11-29 23:59",
+            "date_exp": "2026-11-29 23:59 (ended)",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/"
         },

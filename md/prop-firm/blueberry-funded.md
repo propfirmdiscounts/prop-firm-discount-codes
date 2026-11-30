@@ -1,11 +1,11 @@
 # Blueberry Funded Discount Code
 
-Blueberry Funded currently lists 63 deals with discount code. Compare available promotions below to find the latest savings on Blueberry Funded challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Blueberry Funded currently lists 64 deals with discount code. Compare available promotions below to find the latest savings on Blueberry Funded challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
 > Broker-backed proprietary trading firm. Highly rated by genuine traders on Prop Firm Match.
 
 - Prop firm: Blueberry Funded
-- Deal last verified: 2026-11-25
+- Deal last verified: 2026-11-30
 - Trustpilot score: 3.4/5 (1791 reviews)
 - Official web: blueberryfunded.com
 - Address: Australia
@@ -13,40 +13,41 @@ Blueberry Funded currently lists 63 deals with discount code. Compare available 
 - Active deal url: https://propfirmdiscount.com/go/blueberryfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/blueberry-funded/
 
-## Most recent deal (ended): Blueberry Funded 50% Off Instant Lite – Black Friday
+## Current deal: Blueberry Funded Cyber Monday: 25% Off New Challenges
 
-- Deal last verified: 2026-11-25
-- Deal ends: 2026-11-29 18:59 (ended)
-- Discount: 50% Off
-- Applied to: Instant Lite accounts
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/
+- Deal last verified: 2026-11-30
+- Deal ends: Limited time
+- Discount: 25% Off
+- Discount code: CYB25
+- Applied to: Synthetic Starter and Instant Core (new synthetic indices challenges)
+- Event: Cyber Monday
+- Deal url: https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-25-off-new-challenges/
 
 ## Blueberry Funded deal FAQ
 
-**What does this Blueberry Funded offer include?**
+**What does Blueberry Funded launch for Cyber Monday?**
 
-The offer takes 50% off Instant Lite. There is no evaluation: you start on a simulated funded account from day one, at half the price.
+Blueberry Funded launches 2 new challenges for trading synthetic indices: Synthetic Starter, built for traders just starting out with synthetic indices and Instant Core, a brand-new instant account. Cyber Monday pricing takes 25% off the purchase of either challenge.
 
-**How do I apply the 50% rate?**
+**What is Instant Core at Blueberry Funded?**
 
-Choose Instant Lite on the firm's site and enter the deal code at checkout. The 50% comes off the price before you pay.
+Instant Core is the firm's brand-new instant account, with no evaluation and trading from day one. It is an account type within this launch and the promotion covers its purchase price.
 
-**Does the discount change the Instant Lite rules?**
+**Does the 25% discount change the trading rules on either challenge?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. Instant Core's structure is an account type and the price cut does not soften any limit the firm publishes.
 
-**Does this code work on the Prime challenges?**
+**When does the Blueberry Funded Cyber Monday offer end?**
 
-No. This code covers Instant Lite. The campaign carries separate codes for its two Prime offers, each under its own terms.
+No end date is stated for this launch pricing. The firm says the launch price won't come around again soon, but it gives no closing date, so the offer carries no fixed deadline a buyer can count from.
 
-**What should I weigh before skipping the evaluation?**
+**How do I claim the 25% off at Blueberry Funded?**
 
-With no evaluation phase, the trading risk starts immediately on the account's live rules. The discount halves the entry cost; it does not reduce that risk.
+Follow the Start here link at the end of this article to the deal page for this promotion, where the launch discount code is shown. Choose Synthetic Starter or Instant Core and check that the reduced total appears before paying.
 
-**When does the offer end?**
+**Who may the launch pricing suit?**
 
-Every Black Friday code stops working on Sunday 29 November 2026 at 23:59 UK time, as stated in the announcement.
+It may suit buyers who had already decided to start with synthetic indices, whether through the entry route of Synthetic Starter or the no-evaluation route of Instant Core. Both challenges are new and carry no track record yet, so the published rules are worth reading before any purchase.
 
 ## Deals (last 2 months, newest first)
 
@@ -54,6 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Blueberry Funded Cyber Monday: 25% Off New Challenges | 25% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-25-off-new-challenges/ |
 | 2026-11-25 | Blueberry Funded 50% Off Instant Lite – Black Friday | 50% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/ |
 | 2026-11-24 | Blueberry Funded 25% Off Prime + Free Reset – Black Friday | 25% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-25-off-prime-free-reset-black-friday/ |
 | 2026-11-23 | Blueberry Funded 40% Off Prime 2-Step – Black Friday | 40% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-prime-2-step-black-friday/ |

@@ -4,6 +4,7 @@ Discover seasonal and holiday prop firm coupon codes, exclusive discounts, and s
 
 | Published | Article | Link |
 |---|---|---|
+| 2026-11-30 | Cyber Monday Prop Firm Deals 2026 Recap: 14 Offers From 30 Nov 2026 | https://propfirmdiscount.com/holiday-roundups/prop-firm-event-deals-roundup-cyber-monday-2026/ |
 | 2026-11-28 | Black Friday Prop Firm Deals 2026 Recap: 122 Offers That Ran This Season | https://propfirmdiscount.com/holiday-roundups/prop-firm-event-deals-roundup-black-friday-2026/ |
 | 2026-11-08 | Diwali 2026 Prop Firm Deal Recap: The 9 Offers That Ran This Festival | https://propfirmdiscount.com/holiday-roundups/prop-firm-event-deals-roundup-diwali-2026/ |
 | 2026-11-07 | Diwali 2026 Prop Firm Coupon Code & Discount – Deal Roundup | https://propfirmdiscount.com/holiday-roundups/diwali-2026-prop-firm-coupon-codes/ |

@@ -19,7 +19,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-04-04 | WeMasterTrade | WeMasterTrade: 30% Off All Packages Upfront Cost | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-30-off-all-packages-easter/ |
 | 2026-04-03 | Trading Funds | Trading Funds: 40% Off 1-Step, 2-Step and Instant Accounts Evaluated | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/tradingfunds/trading-funds-40-percent-easter-discount/ |
 | 2026-04-03 | Dominion Funding | Dominion Funding: 25% Off All Evaluation Accounts | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-easter/ |
-| 2026-04-03 | ThinkCapital | ThinkCapital: 25% Off 5K-25K Evaluation Accounts | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-25-off-5k-25k-easter/ |
+| 2026-04-03 | ThinkCapital | ThinkCapital: 25% Off 5K-25K Evaluation Accounts (code PFD) | 25% OFF | Ended | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-25-off-5k-25k-easter/ |
 | 2026-04-03 | Alpha Futures | Alpha Futures 25% Off All Accounts Easter Promotion | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-25-off-all-accounts-easter/ |
 | 2026-04-03 | Traders Launch | Traders Launch 25% Off Easter Challenge Pricing | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-25-percent-easter-discount/ |
 | 2026-04-03 | thePropTrade | thePropTrade – 100% Profit Split on PayFlex Accounts | Full Profit Split | Ended | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-100-profit-split-payflex-easter/ |

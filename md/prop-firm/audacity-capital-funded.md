@@ -14,12 +14,11 @@ AudaCity Capital currently lists 38 deals (33 with discount codes). Compare avai
 - Active deal url: https://propfirmdiscount.com/go/audacitycapital
 - Firm page: https://propfirmdiscount.com/prop-firm/audacity-capital-funded/
 
-## Current deal: AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP
+## Most recent deal (ended): AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP
 
 - Deal last verified: 2026-11-21
-- Deal ends: 2026-11-29
+- Deal ends: 2026-11-29 (ended)
 - Discount: 30% Off
-- Discount code: BF30
 - Applied to: Ability 1-Step & FTP Instant Funding
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-30-off-ability-1-step-ftp/
@@ -48,8 +47,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-21 | AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP | 30% Off | 2026-11-29 | Black Friday | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-30-off-ability-1-step-ftp/ |
-| 2026-11-20 | AudaCity Capital Black Friday: 50% Off Ability 2-Steps | 50% Off | 2026-11-29 | Black Friday | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-50-off-ability-2-steps/ |
+| 2026-11-21 | AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP | 30% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-30-off-ability-1-step-ftp/ |
+| 2026-11-20 | AudaCity Capital Black Friday: 50% Off Ability 2-Steps | 50% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-50-off-ability-2-steps/ |
 | 2026-11-12 | AudaCity Capital: 35% Off Ability 2-Step | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-35-off-ability-2-step-2/ |
 | 2026-11-04 | AudaCity Capital 20% Off Ability One and FTP Instant Funding | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-20-off-ability-one-ftp-instant/ |
 | 2026-11-03 | AudaCity Capital 14% Off All Programs – Entry Fees Cut | 14% Off | Limited time | - | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-14-off-all-programs/ |

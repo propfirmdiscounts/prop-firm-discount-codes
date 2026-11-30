@@ -1,11 +1,11 @@
 # FundedSquad Discount Code
 
-FundedSquad currently lists 40 deals (36 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked November 2026 by the PropFirmDiscount team.
+FundedSquad currently lists 41 deals (37 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
 > FundedSquad is a leading prop firm specializing in providing the best instant funding options in the market. With starting prices as low as $249 for a $25,000 account, traders have the unique opportunity to double their initial balance at each milestone. We also offer an exclusive 2-step program with the lowest target in the industry—just 6%. Our accounts range from $10,000 to $200,000, catering to traders at all levels. With over 4 years of experience in the prop trading industry, our team is committed to funding traders worldwide and making professional trading accessible to everyone. At FundedSquad, we’re not just a platform—we're a reliable partner helping traders build successful careers in prop trading.
 
 - Prop firm: FundedSquad
-- Deal last verified: 2026-11-27
+- Deal last verified: 2026-11-30
 - Trustpilot score: 1.9/5 (431 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
@@ -14,36 +14,37 @@ FundedSquad currently lists 40 deals (36 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/fundedsquad
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedsquad/
 
-## Most recent deal (ended): FundedSquad Black Friday: 65% Off Everything + BOGO
+## Current deal: FundedSquad Cyber Monday Offer: 60% Off Instant Models
 
-- Deal last verified: 2026-11-27
-- Deal ends: 2026-11-28 (ended)
-- Discount: 65% Off
-- Applied to: Every model, every account size - Instant, 1-Step, 2-Step
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/
+- Deal last verified: 2026-11-30
+- Deal ends: 2026-12-01 03:00
+- Discount: 60% Off
+- Discount code: CYBERMONDAY
+- Applied to: Instant models and Evaluation models
+- Event: Cyber Monday
+- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/
 
 ## FundedSquad deal FAQ
 
-**What does the FundedSquad Black Friday offer include?**
+**How much does the FundedSquad Cyber Monday deal take off?**
 
-It takes 65% off every model and every account size - Instant, 1-Step and 2-Step - with a second account free on each purchase under Buy 1 Get 1 Free.
+One deal code at checkout takes 60% Off Instant models and 65% Off Evaluation models. The rate follows the model family chosen, so Instant buyers and Evaluation buyers see different percentages under the same offer.
 
-**How do I apply the FundedSquad discount?**
+**What are the Instant account prices during this offer?**
 
-Follow the Start here link at the end of the article, select a model and account size on the FundedSquad official site, then enter the deal code at checkout. Confirm the reduced total shows before completing the purchase.
+The Instant line is priced at 60% Off for this window, with the per-size fees set out in the price table inside the article. Evaluation models carry 65% Off, with no per-account prices stated for that line.
 
-**Does the lower price change the account rules?**
+**When does the Cyber Monday window end?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+The offer is stated as 24 hours only, ending Tuesday, 1 December at 8 AM UK time. Both rates close at that point.
 
-**How long does the offer run?**
+**Does the discount change the Instant account rules?**
 
-It runs for 24 hours only, ending 28 Nov 2026. The firm states there are no extensions and no second round.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The firm's published drawdown figures still stand, with max drawdown at 6% trailing on Lite and 5% static on Flex.
 
-**What does Buy 1 Get 1 Free mean here?**
+**Is there a free account or buy one get one free element this time?**
 
-Buying one account brings a second account at no additional cost. No further terms for the second account are stated, so check the deal page for its exact form before paying.
+No. The Black Friday round on 27 Nov paired its rate with a buy one get one free structure; this Cyber Monday round states no such element, only the two model rates.
 
 ## Deals (last 2 months, newest first)
 
@@ -51,6 +52,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% Off | 2026-12-01 03:00 | Cyber Monday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
 | 2026-11-27 | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
 | 2026-11-23 | FundedSquad Up to 65% Off + BOGO – Black Friday | 65% Off | 2026-12-03 07:00 | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-up-to-65-off-bogo-black-friday/ |
 | 2026-11-20 | FundedSquad: 60% Off $5K and $10K Instant Models | 60% Off | 2026-11-22 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-60-off-5k-10k-instant-models/ |

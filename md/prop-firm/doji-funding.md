@@ -17,12 +17,11 @@ The best current Doji Funding discount is 60% off with code PFD at checkout, ver
 - Firm page: https://propfirmdiscount.com/prop-firm/doji-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Doji Funding: Up to 60% Off Every Challenge (code PFD)
+## Most recent deal (ended): Doji Funding: Up to 60% Off Every Challenge (code PFD)
 
 - Deal last verified: 2026-11-25
-- Deal ends: 2026-11-29 23:59
+- Deal ends: 2026-11-29 23:59 (ended)
 - Discount: 60% Off
-- Discount code: PFD
 - Applied to: Every challenge
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/
@@ -55,7 +54,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | Doji Funding: Up to 60% Off Every Challenge (code PFD) | 60% Off | 2026-11-29 23:59 | Black Friday | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/ |
+| 2026-11-25 | Doji Funding: Up to 60% Off Every Challenge (code PFD) | 60% Off | 2026-11-29 23:59 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/ |
 | 2026-11-19 | Doji Funding GTA VI Promo: 60% Off Challenges (code PFD) | 60% Off | 2026-11-23 (ended) | - | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-gta-vi-launch-promo-60-off/ |
 | 2026-11-02 | Doji Funding Election Day 60% Off Challenges (code PFD) | 60% Off | 2026-11-08 (ended) | - | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-election-day-60-percent-off/ |
 | 2026-10-26 | Doji Funding Halloween 60% Off Every Challenge (code PFD) | 60% Off | 2026-10-31 (ended) | Halloween | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-halloween-60-off-every-challenge/ |

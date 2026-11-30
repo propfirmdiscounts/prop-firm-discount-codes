@@ -22,12 +22,11 @@ The best current BullRush Prop discount is 5% off with code 7XTG8N at checkout, 
 - Firm page: https://propfirmdiscount.com/prop-firm/bullrush/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: BullRush Prop Black Friday: 50% Off $5K-$50K Accounts
+## Most recent deal (ended): BullRush Prop Black Friday: 50% Off $5K-$50K Accounts
 
 - Deal last verified: 2026-11-28
-- Deal ends: 2026-11-29
+- Deal ends: 2026-11-29 (ended)
 - Discount: 50% Off
-- Discount code: BLACKRUSH50
 - Applied to: $5K, $10K, $25K and $50K accounts
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/
@@ -56,4 +55,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-28 | BullRush Prop Black Friday: 50% Off $5K-$50K Accounts | 50% Off | 2026-11-29 | Black Friday | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/ |
+| 2026-11-28 | BullRush Prop Black Friday: 50% Off $5K-$50K Accounts | 50% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/ |

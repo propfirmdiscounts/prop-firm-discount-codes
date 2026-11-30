@@ -17,7 +17,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-05-23 | Sure Leverage Funding | Sure Leverage Funding: 50% Off Instant Funding Zero Account Purchase Cost | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-instant-funding-zero-memorial-day/ |
 | 2026-05-23 | Tradeify | Tradeify Memorial Day: 50% Off Evaluations & 40% Off Instant Accounts | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/tradeify/tradeify-memorial-day-50-percent-40-percent-discount/ |
 | 2026-05-23 | BluSky Trading | BluSky Trading – 33% Off All Evaluation Purchase Costs | 33% OFF | Ended | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-33-off-evaluations-memorial-day/ |
-| 2026-05-22 | ThinkCapital | ThinkCapital 15% Off Bolt Instant Funding Purchase Cost | 15% OFF | Ended | - | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-15-off-bolt-instant-funding-discount/ |
+| 2026-05-22 | ThinkCapital | ThinkCapital 15% Off Bolt Instant Funding Purchase Cost (code PFD) | 15% OFF | Ended | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-15-off-bolt-instant-funding-discount/ |
 | 2026-05-21 | AquaFunded | AquaFunded 45% Off Challenge Pricing and 150% Refund Promotion | 45% OFF | Ended | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-45-off-150-refund-promotion/ |
 | 2026-05-21 | Traders Launch | Traders Launch: 25% Off All Accounts With Entry Fees From $59.25 | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-25-off-memorial-day/ |
 

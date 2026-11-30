@@ -34,12 +34,11 @@ The pricing table covers 7 account options across the CFDs market. Prices shown 
 | The Gauntlet Mini™ | $150K | $375 | $112.5 | 70% off | PFD |
 | The Gauntlet Mini™ | $200K | $550 | $165 | 70% off | PFD |
 
-## Current deal: Earn2Trade Black Week: Up to 70% Off (code PFD)
+## Most recent deal (ended): Earn2Trade Black Week: Up to 70% Off (code PFD)
 
 - Deal last verified: 2026-11-25
-- Deal ends: 2026-11-29
+- Deal ends: 2026-11-29 (ended)
 - Discount: 70% Off
-- Discount code: PFD
 - Applied to: TCP and GAU evaluations
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/
@@ -76,6 +75,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% Off | 2026-11-29 | Black Friday | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |
+| 2026-11-25 | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% Off | 2026-11-29 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |
 | 2026-11-02 | Earn2Trade: 50% Off All Evaluations, Ladder Removed (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/ |
 | 2026-10-01 | Earn2Trade: 50% Off Evaluations and Resets Plus $165 Anniversary Bundle (code PFD) | 50% Off | 2026-10-18 (ended) | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-165-bundle/ |
