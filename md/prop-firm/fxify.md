@@ -1,6 +1,6 @@
 # FXIFY Discount Code
 
-The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, verified by the PropFirmDiscount team in November 2026. FXIFY currently has 42 deals with discount codes.
+The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, verified by the PropFirmDiscount team in December 2026. FXIFY currently has 42 deals with discount codes.
 
 - Discount code: FXIFY2WRIVW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -60,7 +60,3 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-17 | FXIFY Black Friday: 35% Off All Programs | 35% Off | 2026-12-09 23:59 | Black Friday | - | https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/ |
 | 2026-11-02 | FXIFY 25% Off Plus Two Free Add-Ons | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/ |
-| 2026-10-22 | FXIFY 35% Off All Other Programs – Halloween Deal | 35% Off | 2026-11-02 00:00 (ended) | Halloween | - | https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-other-programs-halloween/ |
-| 2026-10-22 | FXIFY 40% Off Instant Funding – Halloween Deal | 40% Off | 2026-11-02 00:00 (ended) | Halloween | - | https://propfirmdiscount.com/deals/fxify/fxify-40-off-instant-funding-halloween/ |
-| 2026-10-15 | FXIFY 40% Off Instant Funding Accounts | 40% Off | 2026-11-02 (ended) | - | - | https://propfirmdiscount.com/deals/fxify/fxify-40-off-instant-funding/ |
-| 2026-10-03 | FXIFY 25% Off Evaluation Accounts | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/fxify/fxify-25-off-evaluations/ |

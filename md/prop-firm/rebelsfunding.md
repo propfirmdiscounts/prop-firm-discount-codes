@@ -1,11 +1,11 @@
 # RebelsFunding Discount Code
 
-RebelsFunding currently lists 45 deals (42 with discount codes). Compare available promotions below to find the latest savings on RebelsFunding challenge accounts, checked November 2026 by the PropFirmDiscount team.
+RebelsFunding currently lists 46 deals (43 with discount codes). Compare available promotions below to find the latest savings on RebelsFunding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > We provide unique trading programs for Forex traders, based upon which we search for the best options to work together with. We provide you with accounts that you can use to trade and earn commission without the risk of losing your own funds! You are presented with a choice of the widest variety of training programs on the market – it is up to you to choose based on your experience and preference. Whether you are a rookie, advanced or experienced trader, we are certain that you will find the most perfectly suited program. https://www.rebelsfunding.com
 
 - Prop firm: RebelsFunding
-- Deal last verified: 2026-11-17
+- Deal last verified: 2026-12-01
 - Trustpilot score: 4.3/5 (2961 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
@@ -14,39 +14,41 @@ RebelsFunding currently lists 45 deals (42 with discount codes). Compare availab
 - Active deal url: https://propfirmdiscount.com/go/rebelsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/rebelsfunding/
 
-## Most recent deal (ended): RebelsFunding Diamond: 72% Off the $5,000 Program
+## Current deal: RebelsFunding $1,000 Program For €3 – Ends 3 Dec
 
-- Deal last verified: 2026-11-17
-- Deal ends: 2026-11-19 (ended)
-- Discount: 72% Off
-- Applied to: Diamond Program $5,000
-- Deal url: https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-diamond-72-off-5000-program/
+- Deal last verified: 2026-12-01
+- Deal ends: 2026-12-03
+- Discount: €3
+- Discount code: RFFOR3
+- Applied to: $1,000 program
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/
 
 ## RebelsFunding deal FAQ
 
-**What does the Diamond offer include?**
+**What does the RebelsFunding Christmas deal offer?**
 
-72% off the $5,000 Diamond program - u20ac49 instead of u20ac173 - until Thursday 19 November 2026 or until all 500 accounts are sold.
+The $1,000 trading account is priced at a flat u20ac3 for the next 3 days. No percentage discount is attached to this round - the u20ac3 figure is the full price for that program during the window.
 
-**How does the scaling work?**
+**How do I get the u20ac3 price?**
 
-Every time you reach your next 10% profit target, you automatically move to the next level and your account size increases instantly, with no additional challenges. The account can grow to $132,000. Your payout waits at each level while you trade on with more capital.
+Choose the $1,000 program on the RebelsFunding site, then enter the deal code at checkout so the u20ac3 total shows before you pay.
 
-**What are the drawdown rules on Diamond?**
+**When does the u20ac3 offer end?**
 
-There is no daily drawdown. The only drawdown limit is 6% overall.
+It ends on Thursday, 3 December 2026. No clock time is stated, so treat the date itself as the cutoff.
 
-**How does the 100% fee refund work?**
+**Does the deal cover other account sizes?**
 
-Once you successfully complete the initial phase, you become eligible for a full refund of your entry fee. It is a conditional term, separate from the discounted price.
+No. The u20ac3 price applies to the $1,000 program only; other sizes keep their regular pricing.
 
-**Is the u20ac49 price exactly 72% off?**
+**What is the Advent calendar in the RF-Zone?**
 
-u20ac49 is the firm's stated price. An exact 72% cut on the u20ac173 list price would be u20ac48.44, so the stated price sits just above the exact figure.
+It is a separate daily-rewards feature running beside the deal. One task each day reveals one reward - categories include free trading accounts, double and triple XP in the Achievements section plus free trading challenge resets - with each reward valid only on its reveal day.
 
-**Does the promotion change the trading rules?**
+**Does the u20ac3 code unlock Advent calendar rewards?**
 
-No. The offer reduces the entry cost of the program; it does not change trading rules or reduce trading risk.
+No. The calendar is its own feature inside the RF-Zone, separate from the u20ac3 program price. At the end of Advent, members could receive a Christmas gift whose contents have not been revealed.
 
 ## Deals (last 2 months, newest first)
 
@@ -54,10 +56,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 | Christmas | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-11-17 | RebelsFunding Diamond: 72% Off the $5,000 Program | 72% Off | 2026-11-19 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-diamond-72-off-5000-program/ |
 | 2026-11-10 | RebelsFunding: $5,000 Program for €9 – 76% Off | 76% Off | 2026-11-12 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-5000-program-9-euros-76-off/ |
 | 2026-11-03 | RebelsFunding 72% Off $5,000 1-Step Program | 72% Off | 2026-11-05 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-72-off-5000-1-step-program-19/ |
-| 2026-10-27 | RebelsFunding 70% Off $1,000 Account for €3 | 70% Off | 2026-10-29 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-70-off-1000-account-3-euros/ |
-| 2026-10-20 | RebelsFunding 70% Off $1,000 1-Step Challenge for €9 | 70% Off | 2026-10-22 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-70-off-1000-1-step-challenge-9/ |
-| 2026-10-13 | RebelsFunding 73% Off $5,000 Trading Accounts For €7 | 73% Off | 2026-10-15 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-account-7-euros/ |
-| 2026-10-06 | RebelsFunding 59% Off $20,000 Evaluation Accounts For €29 | 59% Off | 2026-10-08 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-59-percent-off-20000-account/ |

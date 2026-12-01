@@ -1,18 +1,17 @@
 # Sure Leverage Funding Cyber Monday: Up to 50% Off Accounts
 
-Sure Leverage Funding is offering 50% off.
+Sure Leverage Funding was offering 50% off.
 
 > Sure Leverage Funding takes up to 50% off every account for Cyber Monday, verified on 30 Nov 2026. Ends Tue 1 December 2026 at 1 PM EST, with no extensions.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01 13:00
+- Deal ends: 2026-12-01 13:00 (ended)
 - Prop firm: Sure Leverage Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/sure-leverage-funding/
 - Summary: Sure Leverage Funding offers up to 50% off every account for Cyber Monday, verified on 30 Nov 2026. The cut lowers purchase cost only; it ends Tue 1 December 2026 at 1 PM EST.
 - Discount: 50% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Every account
 - Deal url: https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-cyber-monday-up-to-50-off/
 

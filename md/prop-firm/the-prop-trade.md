@@ -1,6 +1,6 @@
 # thePropTrade Discount Code
 
-The best current thePropTrade discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. thePropTrade currently has 38 deals (36 with discount codes).
+The best current thePropTrade discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. thePropTrade currently has 38 deals (36 with discount codes).
 
 > thePropTrade has designed a distinctive one step and two-step assessment program to identify and empower skilled traders. After successfully passing the evaluation program,  you are offered to trade on thePropTrader Account with a simulated balance of up to 200,000 USD, with ability to scale up to $5 million. At thePropTrade, we believe in simplicity, transparency and sustainability when it comes to our products. Our trading objectives are based on sustainable risk management principles and they allow our clients to improve their skills and build healthy trading habits.
 
@@ -52,5 +52,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-20 | thePropTrade Black Friday: 30% Off Three Challenges | 30% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/ |
-| 2026-10-27 | thePropTrade Halloween 20% Off All Programmes | 20% Off | 2026-10-31 19:59 (ended) | Halloween | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-halloween-20-off-all-programmes/ |
-| 2026-10-07 | thePropTrade 22% Off All Challenges | 22% Off | 2026-10-25 (ended) | - | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-22-off-all-challenges/ |

@@ -14,12 +14,11 @@ We Get Funded currently lists 23 deals with discount code. Compare available pro
 - Active deal url: https://propfirmdiscount.com/go/wegetfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/we-get-funded/
 
-## Current deal: We Get Funded Black Friday: 4 Challenges, One Purchase
+## Most recent deal (ended): We Get Funded Black Friday: 4 Challenges, One Purchase
 
 - Deal last verified: 2026-11-14
-- Deal ends: 2026-11-30
+- Deal ends: 2026-11-30 (ended)
 - Discount: 20% Off
-- Discount code: BLACK4
 - Applied to: 1 Step Challenges (50K, 100K, 200K), 2 Steps Challenges (25K, 50K, 100K, 200K)
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-black-friday-buy-1-get-3-free/
@@ -52,7 +51,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-14 | We Get Funded Black Friday: 4 Challenges, One Purchase | 20% Off | 2026-11-30 | Black Friday | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-black-friday-buy-1-get-3-free/ |
-| 2026-10-27 | We Get Funded 65% Off First 1 Step 50K Challenge | 65% Off | 2026-10-28 18:59 (ended) | Halloween | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-65-off-first-1-step-50k-challenge/ |
-| 2026-10-20 | We Get Funded: 50K 1 Step first challenge at 48.30 € | Only €48.30 | 2026-10-21 (ended) | - | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-48-30-first-1-step-50k/ |
-| 2026-10-09 | We Get Funded: Buy 1 Get 3 Free Accounts Offer | Buy 1 Get 3 | 2026-10-09 (ended) | - | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-offer/ |
+| 2026-11-14 | We Get Funded Black Friday: 4 Challenges, One Purchase | 20% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-black-friday-buy-1-get-3-free/ |

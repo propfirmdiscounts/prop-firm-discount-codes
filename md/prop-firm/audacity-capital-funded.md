@@ -52,4 +52,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-12 | AudaCity Capital: 35% Off Ability 2-Step | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-35-off-ability-2-step-2/ |
 | 2026-11-04 | AudaCity Capital 20% Off Ability One and FTP Instant Funding | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-20-off-ability-one-ftp-instant/ |
 | 2026-11-03 | AudaCity Capital 14% Off All Programs – Entry Fees Cut | 14% Off | Limited time | - | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-14-off-all-programs/ |
-| 2026-10-16 | AudaCity Capital: 35% Off Ability 2-Step Challenge Pricing | 35% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-35-off-ability-2-step/ |

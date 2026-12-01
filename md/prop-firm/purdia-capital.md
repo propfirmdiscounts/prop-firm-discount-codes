@@ -46,8 +46,4 @@ No, the 70% discount applies exclusively to the 50K and 100K Static Instant Fund
 
 ## Deals (last 2 months, newest first)
 
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-10-12 | Purdia Capital 70% Off 50K & 100K Static Instant Funding Prices | 70% Off | 2026-10-14 (ended) | - | - | https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-static-instant-funding/ |
+- No deal published in the last 2 months. Check back soon for new promotions.

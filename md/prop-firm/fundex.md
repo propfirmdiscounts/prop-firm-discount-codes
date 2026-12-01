@@ -1,6 +1,6 @@
 # Fundex Discount Code
 
-The best current Fundex discount is 10% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Fundex currently has 4 deals with discount codes.
+The best current Fundex discount is 10% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Fundex currently has 4 deals with discount codes.
 
 - Discount code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -61,8 +61,4 @@ This is an active promotion applied at checkout to reduce the initial purchase p
 
 ## Deals (last 2 months, newest first)
 
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-10-09 | Fundex 20% Off 1-Step Evaluation Accounts | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundex/fundex-20-off-1-step-evaluation/ |
+- No deal published in the last 2 months. Check back soon for new promotions.

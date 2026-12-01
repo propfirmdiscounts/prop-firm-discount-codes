@@ -11,12 +11,11 @@ Traders Launch currently lists 20 deals with discount code. Compare available pr
 - Active deal url: https://propfirmdiscount.com/go/traderslaunch
 - Firm page: https://propfirmdiscount.com/prop-firm/traders-launch/
 
-## Current deal: Traders Launch Thanksgiving: 30% Off All Accounts
+## Most recent deal (ended): Traders Launch Thanksgiving: 30% Off All Accounts
 
 - Deal last verified: 2026-11-26
-- Deal ends: 2026-11-30 23:59
+- Deal ends: 2026-11-30 23:59 (ended)
 - Discount: 30% Off
-- Discount code: TL30
 - Applied to: All accounts
 - Event: Thanksgiving
 - Deal url: https://propfirmdiscount.com/deals/traders-launch/traders-launch-thanksgiving-30-off-all-accounts/
@@ -49,6 +48,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-26 | Traders Launch Thanksgiving: 30% Off All Accounts | 30% Off | 2026-11-30 23:59 | Thanksgiving | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-thanksgiving-30-off-all-accounts/ |
-| 2026-11-23 | Traders Launch: 30% Off All Accounts | 30% Off | 2026-11-30 23:59 | - | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-30-off-all-accounts/ |
+| 2026-11-26 | Traders Launch Thanksgiving: 30% Off All Accounts | 30% Off | 2026-11-30 23:59 (ended) | Thanksgiving | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-thanksgiving-30-off-all-accounts/ |
+| 2026-11-23 | Traders Launch: 30% Off All Accounts | 30% Off | 2026-11-30 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-30-off-all-accounts/ |
 | 2026-11-02 | Traders Launch Mystery Discount Account | Mystery discount | 2026-11-09 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-mystery-discount-chosen-account/ |

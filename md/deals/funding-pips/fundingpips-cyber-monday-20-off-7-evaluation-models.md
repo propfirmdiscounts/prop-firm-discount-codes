@@ -25,7 +25,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [FundingPips Black Friday: 22% Off All Evaluations](https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-22-off-all-evaluations/) | Black Friday | 22% Off | Limited time |
 | [FundingPips Black Friday: 20% Off All Accounts](https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-20-off-all-accounts/) | Black Friday | 20% Off | Limited time |
 | [FundingPips: Double First Reward via Likes Challenge](https://propfirmdiscount.com/deals/funding-pips/fundingpips-double-first-reward-likes/) | - | Double First Reward | 2026-11-19 15:00 (ended) |
-| [FundingPips Halloween 20% Off New, 15% Off Existing Accounts](https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-new-15-off-existing-all-accounts/) | Halloween | 15% Off | Limited time |
+| [FundingPips Halloween 20% Off New, 15% Off Existing Accounts](https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-new-15-off-existing-all-accounts/) | Halloween | 15% Off | Ended |
 | [FundingPips 20% Off ZERO Accounts (5K-200K) Upfront Entry Cost](https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-zero-accounts/) | - | 20% Off | Ended |
 
 ## Frequently Asked Questions

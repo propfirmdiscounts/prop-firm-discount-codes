@@ -53,4 +53,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-23 | OFP Funding 50% Off Every Account – Black Friday | 50% Off | 2026-11-26 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-50-off-every-account-black-friday/ |
 | 2026-11-10 | OFP Funding: 55% Off Everything + Free Account | 55% Off | 2026-11-15 (ended) | - | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-55-off-everything-free-account/ |
 | 2026-11-02 | OFP Funding 45% Off Everything Plus BOGO | 45% Off | 2026-11-08 (ended) | - | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-45-percent-off-everything-bogo/ |
-| 2026-10-16 | OFP Funding: 50% Off All Accounts & Bonus Entitlement Over $250 | 50% Off | 2026-10-31 (ended) | - | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-50-off-accounts-bonus-250/ |

@@ -1,6 +1,6 @@
 # E8 Markets Discount Code
 
-The best current E8 Markets discount is 50% off with code PFDC at checkout, verified by the PropFirmDiscount team in November 2026. E8 Markets currently has 20 deals with discount codes.
+The best current E8 Markets discount is 50% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. E8 Markets currently has 20 deals with discount codes.
 
 > E8 Markets is the training ground where serious traders sharpen their edge, prove discipline, and cash results. We run live‑fidelity market feeds across FX, Futures, and Crypto inside a pro cockpit that measures what matters—your process. When your data shows repeatable skill, you withdraw on fast rails. No noise. No drama. Just proof → payout.
 
@@ -105,6 +105,3 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-26 | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% Off | Limited time | Black Friday | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/ |
 | 2026-11-18 | E8 Markets Classic v2 Launch: 10% Off (code PFDC) | 10% Off | Limited time | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/ |
-| 2026-10-30 | E8 Markets Winter ARC: Up to 50% Off Accounts (code PFDC) | 50% Off | 2026-11-25 (ended) | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-winter-arc-promo-up-to-50-off/ |
-| 2026-10-17 | E8 Markets: 50% Off Signature Classic and Arc Accounts (code PFDC) | 50% Off | 2026-10-20 (ended) | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-50-off-signature-classic/ |
-| 2026-10-05 | E8 Markets Winter ARC Promo: Up To 50% Off Evaluation Accounts (code PFDC) | 50% Off | 2026-10-25 (ended) | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-winter-arc-promo-50-off/ |

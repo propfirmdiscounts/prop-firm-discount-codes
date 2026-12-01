@@ -50,4 +50,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-19 | Lux Trading Firm Black Friday: $1M Account for £699 | £699 | 2026-11-27 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lux-trading-firm/lux-trading-firm-black-friday-1m-699/ |
-| 2026-10-22 | Lux Trading Firm £699 $1M Account Black Friday | 30% Off | 2026-11-27 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lux-trading-firm/lux-trading-firm-699-1m-black-friday/ |

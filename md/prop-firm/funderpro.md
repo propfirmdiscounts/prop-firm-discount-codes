@@ -54,4 +54,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-28 | FunderPro Black Friday Deal: 40% Off Every Challenge | 40% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funderpro/funderpro-black-friday-40-off-every-challenge/ |
 | 2026-11-12 | FunderPro: 30% Off All Account Types, Black Friday | 30% Off | 2026-11-22 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funderpro/funderpro-30-off-all-account-types-black-friday/ |
 | 2026-11-03 | FunderPro 20% Off Classic and Instant Challenges | 20% Off | 2026-11-08 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/funderpro/funderpro-20-off-classic-instant-challenges/ |
-| 2026-10-30 | FunderPro Halloween 30% Off Classic and Instant Accounts | 30% Off | 2026-11-01 (ended) | Halloween | - | https://propfirmdiscount.com/deals/funderpro/funderpro-halloween-30-off-classic-instant-accounts/ |

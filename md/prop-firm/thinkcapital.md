@@ -1,6 +1,6 @@
 # ThinkCapital Discount Code
 
-The best current ThinkCapital discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. ThinkCapital currently has 32 deals (31 with discount codes).
+The best current ThinkCapital discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. ThinkCapital currently has 32 deals (31 with discount codes).
 
 > The only Prop Firm to build your personal account. - Trade directly from TradingView. - Trader's Gym. Free buil-in backtest tool. Trade with ThinkCapital and manage up to $1M.
 

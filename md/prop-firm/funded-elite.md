@@ -1,6 +1,6 @@
 # Funded Elite Discount Code
 
-The best current Funded Elite discount is 10% off with code AFF1864062 at checkout, verified by the PropFirmDiscount team in November 2026. Funded Elite currently has 41 deals (37 with discount codes).
+The best current Funded Elite discount is 10% off with code AFF1864062 at checkout, verified by the PropFirmDiscount team in December 2026. Funded Elite currently has 41 deals (37 with discount codes).
 
 - Discount code: AFF1864062
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -62,7 +62,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-04 | Funded Elite 20% Off Activation Fee | 20% Off | 2026-11-22 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-20-off-activation-fee-november/ |
 | 2026-11-03 | Funded Elite November 55% Off Instant Elite Accounts | 55% Off | 2026-11-22 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-november-55-percent-off-accounts/ |
 | 2026-11-02 | Funded Elite 40% Off Five Account Types | 40% Off | 2026-11-22 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-november-40-off-account-types/ |
-| 2026-10-26 | Funded Elite Halloween 40% Off Five Challenge Models | 40% Off | 2026-10-31 23:59 (ended) | Halloween | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-halloween-40-off-five-challenge-models/ |
-| 2026-10-14 | Funded Elite Promotion: Up To 47% Off Atom Evaluation Accounts | 47% Off | Ended | - | - | https://propfirmdiscount.com/deals/funded-elite/fundedelite-47-percent-off-atom-accounts/ |
-| 2026-10-09 | Funded Elite 35%-50% Off Plus Free Pack Entitlements | 50% Off | 2026-10-14 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-to-50-off-packs-launch/ |
-| 2026-10-02 | Funded Elite: 35% Off $7K–$300K Evaluation Accounts Plus Weekly Payouts | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-percent-off-weekly-payouts/ |

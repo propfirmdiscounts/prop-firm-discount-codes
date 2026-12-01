@@ -1,6 +1,6 @@
 # Dominion Funding Discount Code
 
-The best current Dominion Funding discount is 5% off with code PFD5PC at checkout, verified by the PropFirmDiscount team in November 2026. Dominion Funding currently has 23 deals (22 with discount codes).
+The best current Dominion Funding discount is 5% off with code PFD5PC at checkout, verified by the PropFirmDiscount team in December 2026. Dominion Funding currently has 23 deals (22 with discount codes).
 
 > Join our proprietary trading firm and accelerate your trading career. We offer funding, professional challenges, and growth opportunities for traders worldwide. Forex, Commodities and Metals.
 
@@ -57,5 +57,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-05 | Dominion Funding Black Friday 40% Off Every Evaluation | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/ |
-| 2026-10-16 | Dominion Funding: 20% Off All Account Models | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-20-off-all-accounts/ |
-| 2026-10-06 | Dominion Funding: 30% Off All Accounts For TradeHawk Launch | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-30-off-all-accounts-launch/ |

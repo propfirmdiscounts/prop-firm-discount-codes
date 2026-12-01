@@ -1,6 +1,6 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Instant Funding currently has 41 deals with discount codes.
+The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 41 deals with discount codes.
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
 
@@ -96,8 +96,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-04 | Instant Funding 40% Off All Lite Accounts – Diwali Offer | 40% Off | 2026-11-09 18:59 (ended) | Diwali | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-all-lite-accounts/ |
 | 2026-11-02 | Instant Funding 30% Off Everything Plus Add-Ons | 30% Off | 2026-11-03 (ended) | Halloween | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-everything-add-ons-november/ |
 | 2026-11-02 | Instant Funding 40% Off IF Pro and IF Lite | 40% Off | 2026-11-03 (ended) | Halloween | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-if-pro-lite-november/ |
-| 2026-10-26 | Instant Funding Halloween 30% Off All Accounts Deal | 30% Off | 2026-11-01 (ended) | Halloween | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-halloween-30-off-all-accounts/ |
-| 2026-10-20 | Instant Funding 40% Off Everything – Discount Code | 40% Off | 2026-10-20 (ended) | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-everything-midnight/ |
-| 2026-10-16 | Instant Funding 35% Off Evolve Evaluation Accounts | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-evolve/ |
-| 2026-10-13 | Instant Funding: 35% Off Pro and Lite Evaluation Accounts | 35% Off | 2026-10-15 (ended) | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-pro-lite/ |
-| 2026-10-02 | Instant Funding 40% Off Micro Lite Accounts Up to $25K | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-micro-lite-25k/ |

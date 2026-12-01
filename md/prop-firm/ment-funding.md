@@ -14,12 +14,11 @@ Ment Funding currently lists 31 deals with discount code. Compare available prom
 - Active deal url: https://propfirmdiscount.com/go/mentfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/ment-funding/
 
-## Current deal: Ment Funding Black Friday: 40% Off Evaluations
+## Most recent deal (ended): Ment Funding Black Friday: 40% Off Evaluations
 
 - Deal last verified: 2026-11-15
-- Deal ends: 2026-11-30
+- Deal ends: 2026-11-30 (ended)
 - Discount: 40% Off
-- Discount code: EXCITEMENT
 - Applied to: Evaluation Accounts
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/
@@ -52,9 +51,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-15 | Ment Funding Black Friday: 40% Off Evaluations | 40% Off | 2026-11-30 | Black Friday | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/ |
-| 2026-11-04 | Ment Funding 40% Off All Evaluation Accounts Until Nov 30 | 40% Off | 2026-11-30 | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-all-evaluation-accounts/ |
-| 2026-10-29 | Ment Funding 30% Off Halloween Challenge Entry Cost | 30% Off | 2026-10-31 (ended) | Halloween | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-halloween-30-off-100-spots/ |
-| 2026-10-15 | Ment Funding 50% Off PropX Accounts Up to $100K | 50% Off | 2026-10-25 (ended) | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-50-off-propx-40-off-other/ |
-| 2026-10-09 | Ment Funding 50% Off PropX and 40% Off Alternative Platforms | 50% Off | 2026-10-25 (ended) | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-50-off-propx-evaluations/ |
-| 2026-10-08 | Ment Funding 50% Off PropX and 40% Off Alternative Evaluations | 50% Off | 2026-10-25 (ended) | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-50-off-propx-and-40-off-alternatives/ |
+| 2026-11-15 | Ment Funding Black Friday: 40% Off Evaluations | 40% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/ |
+| 2026-11-04 | Ment Funding 40% Off All Evaluation Accounts Until Nov 30 | 40% Off | 2026-11-30 (ended) | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-all-evaluation-accounts/ |

@@ -1,9 +1,9 @@
 # FundYourFX Discount Code
 
-FundYourFX currently lists 56 deals (53 with discount codes). Compare available promotions below to find the latest savings on FundYourFX challenge accounts, checked November 2026 by the PropFirmDiscount team.
+FundYourFX currently lists 57 deals (54 with discount codes). Compare available promotions below to find the latest savings on FundYourFX challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 - Prop firm: FundYourFX
-- Deal last verified: 2026-11-23
+- Deal last verified: 2026-12-01
 - Trustpilot score: 3.7/5 (919 reviews)
 - Official web: fundyourfx.io
 - Email: support@fundyourfx.com
@@ -12,37 +12,36 @@ FundYourFX currently lists 56 deals (53 with discount codes). Compare available 
 - Active deal url: https://propfirmdiscount.com/go/fundyourfx
 - Firm page: https://propfirmdiscount.com/prop-firm/fundyourfx/
 
-## Current deal: FundYourFX Black Friday: 70% Off All Plans
+## Current deal: FundYourFX December Sale: 60% Off All Plans
 
-- Deal last verified: 2026-11-23
-- Deal ends: 2026-11-30
-- Discount: 70% Off
-- Discount code: BLACKFRIDAY70
-- Applied to: all plans
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-black-friday-70-off-all-plans/
+- Deal last verified: 2026-12-01
+- Deal ends: 2026-12-06
+- Discount: 60% Off
+- Discount code: DEC60
+- Applied to: All plans
+- Deal url: https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/
 
 ## FundYourFX deal FAQ
 
-**What does the FundYourFX Black Friday sale cover?**
+**What does the FundYourFX December Sale take off?**
 
-All plans. The sale code takes 70% Off any plan's price at checkout, with no size or plan restriction stated.
+The sale takes 60% off all plans. Every plan is included, so the buyer pays 40% of the regular price at checkout.
 
-**When does the sale run?**
+**Is paying 40% of the regular price an extra saving on top of the 60%?**
 
-From 23 to 30 November 2026. The code needs to be entered inside that window for the 70% Off rate to apply.
+No. The 40% figure is what remains after the same 60% discount is applied - one saving stated two ways, not two discounts combined.
 
-**How much do I actually pay?**
+**When does the FundYourFX December Sale end?**
 
-30% of the plan's listed price - the code removes the other 70% at checkout.
+The sale runs from 1 December 2026 through 6 December 2026 only. No cutoff time is stated.
 
-**Does the discount change the evaluation?**
+**Does the discount change how a FundYourFX plan trades?**
 
-No. It lowers the entry fee only; the trading task and its risk stay exactly as they are at full price.
+No. The promotion reduces the purchase price only; it does not modify trading rules, drawdown limits or risk parameters.
 
-**How does this compare with the firm's last offer?**
+**How is FundYourFX rated by reviewers?**
 
-The 17 November 2026 offer took 60% Off all plans and attached a GTA VI draw. This sale raises the rate to 70% Off on the same all-plans scope, without the draw.
+FundYourFX holds a 3.7/5 rating from 919 reviews as of November 2026, according to Trustpilot.
 
 ## Deals (last 2 months, newest first)
 
@@ -50,11 +49,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-23 | FundYourFX Black Friday: 70% Off All Plans | 70% Off | 2026-11-30 | Black Friday | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-black-friday-70-off-all-plans/ |
+| 2026-12-01 | FundYourFX December Sale: 60% Off All Plans | 60% Off | 2026-12-06 | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/ |
+| 2026-11-23 | FundYourFX Black Friday: 70% Off All Plans | 70% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-black-friday-70-off-all-plans/ |
 | 2026-11-17 | FundYourFX: 60% Off All Plans + GTA VI Draw | 60% Off | 2026-11-22 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-60-off-all-plans-gta-vi-draw/ |
 | 2026-11-10 | FundYourFX Veterans Day: 60% Off All Plans Nov 11-16 | 60% Off | 2026-11-16 (ended) | Veterans Day | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-veterans-day-60-off-all-plans/ |
 | 2026-11-01 | FundYourFX November Trading Rush 60% Off All Plans | 60% Off | 2026-11-10 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-november-trading-rush-60-off-all-plans/ |
-| 2026-10-18 | FundYourFX 65% Off All Plans: Check the Halloween Entry Fee | 65% Off | 2026-10-31 (ended) | Halloween | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-halloween-65-off-all-plans/ |
-| 2026-10-12 | FundYourFX October Sale: 55% Off Upfront Entry Fee Plus $155 Payout Bonus | 55% Off | 2026-10-17 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-october-sale-55-off-155-bonus-2/ |
-| 2026-10-11 | FundYourFX 55% Off Challenge Pricing Plus $155 Payout Bonus | 55% Off | 2026-10-17 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-october-sale-55-off-155-bonus/ |
-| 2026-10-01 | FundYourFX 60% Off Entry Cost Extension | 60% Off | 2026-10-08 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-60-off-extension/ |

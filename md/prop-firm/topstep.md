@@ -11,12 +11,11 @@ Topstep currently lists 9 deals (8 with discount codes). Compare available promo
 - Active deal url: https://propfirmdiscount.com/go/topstep
 - Firm page: https://propfirmdiscount.com/prop-firm/topstep/
 
-## Current deal: Topstep: 25% Off All Challenges and DLL Accounts
+## Most recent deal (ended): Topstep: 25% Off All Challenges and DLL Accounts
 
 - Deal last verified: 2026-11-25
-- Deal ends: 2026-12-01 00:59
+- Deal ends: 2026-12-01 00:59 (ended)
 - Discount: 25% Off
-- Discount code: 2BILLION25
 - Applied to: All Challenges, DLL accounts
 - Deal url: https://propfirmdiscount.com/deals/topstep/topstep-25-off-all-challenges-dll-accounts/
 
@@ -52,5 +51,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | Topstep: 25% Off All Challenges and DLL Accounts | 25% Off | 2026-12-01 00:59 | - | - | https://propfirmdiscount.com/deals/topstep/topstep-25-off-all-challenges-dll-accounts/ |
-| 2026-10-15 | Topstep Halloween Sale: $65 and $199 Flat-Fee $3K Challenges | Only $65 | Ended | Halloween | No Code Required | https://propfirmdiscount.com/deals/topstep/topstep-halloween-flat-fee-3k-challenges-65-199/ |
+| 2026-11-25 | Topstep: 25% Off All Challenges and DLL Accounts | 25% Off | 2026-12-01 00:59 (ended) | - | - | https://propfirmdiscount.com/deals/topstep/topstep-25-off-all-challenges-dll-accounts/ |

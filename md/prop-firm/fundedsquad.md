@@ -14,12 +14,11 @@ FundedSquad currently lists 41 deals (37 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/fundedsquad
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedsquad/
 
-## Current deal: FundedSquad Cyber Monday Offer: 60% Off Instant Models
+## Most recent deal (ended): FundedSquad Cyber Monday Offer: 60% Off Instant Models
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01 03:00
+- Deal ends: 2026-12-01 03:00 (ended)
 - Discount: 60% Off
-- Discount code: CYBERMONDAY
 - Applied to: Instant models and Evaluation models
 - Event: Cyber Monday
 - Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/
@@ -52,12 +51,10 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% Off | 2026-12-01 03:00 | Cyber Monday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
+| 2026-11-30 | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% Off | 2026-12-01 03:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
 | 2026-11-27 | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
 | 2026-11-23 | FundedSquad Up to 65% Off + BOGO – Black Friday | 65% Off | 2026-12-03 07:00 | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-up-to-65-off-bogo-black-friday/ |
 | 2026-11-20 | FundedSquad: 60% Off $5K and $10K Instant Models | 60% Off | 2026-11-22 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-60-off-5k-10k-instant-models/ |
 | 2026-11-16 | FundedSquad Black Friday: 55% Off All Models | 55% Off | 2026-11-23 07:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-55-off-all-models/ |
 | 2026-11-06 | FundedSquad Diwali 55% Off $25K and $50K Instant | 55% Off | 2026-11-10 07:00 (ended) | Diwali | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-diwali-55-off-instant-accounts/ |
 | 2026-11-02 | FundedSquad 50% Off All Models Plus BOGO | 50% Off | 2026-11-09 07:00 (ended) | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-50-off-all-models-bogo-november/ |
-| 2026-10-30 | FundedSquad 45% Off All Models Plus BOGO Anniversary | 45% Off | 2026-10-31 (ended) | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-45-off-all-models-bogo-anniversary/ |
-| 2026-10-01 | FundedSquad 40% Off All Evaluation Models | 40% Off | 2026-10-15 (ended) | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-40-off-anniversary-promo/ |

@@ -14,12 +14,11 @@ My Funded Futures currently lists 33 deals (32 with discount codes). Compare ava
 - Active deal url: https://propfirmdiscount.com/go/myfundedfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/my-funded-futures/
 
-## Current deal: My Funded Futures 50% Off Signature Plan – Cyber Monday
+## Most recent deal (ended): My Funded Futures 50% Off Signature Plan – Cyber Monday
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-11-30 23:59
+- Deal ends: 2026-11-30 23:59 (ended)
 - Discount: 50% Off
-- Discount code: CYBER
 - Applied to: Signature Plan (any size), with a Cyber Monday Pack included with the purchase
 - Event: Cyber Monday
 - Deal url: https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-plan-50-off-cyber-monday/
@@ -56,6 +55,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | My Funded Futures 50% Off Signature Plan – Cyber Monday | 50% Off | 2026-11-30 23:59 | Cyber Monday | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-plan-50-off-cyber-monday/ |
+| 2026-11-30 | My Funded Futures 50% Off Signature Plan – Cyber Monday | 50% Off | 2026-11-30 23:59 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-plan-50-off-cyber-monday/ |
 | 2026-11-23 | My Funded Futures Signature: 50% Off Today Only | 50% Off | 2026-11-23 23:59 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-50-off-today/ |
 | 2026-11-17 | My Funded Futures Flash Sale: Up to 40% Off | 40% Off | 2026-11-17 16:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-flash-sale-up-to-40-off/ |

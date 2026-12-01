@@ -10,7 +10,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-01
 - Prop firm: Goat Funded Trader
 - Firm page: https://propfirmdiscount.com/prop-firm/goat-funded-trader/
-- Summary: Goat Funded Trader cuts 50% off all accounts for Cyber Monday, verified on 30 Nov 2026, for 24 hours only; separately, the firm's standing code CSV (55% Off) runs on its own terms.
+- Summary: Goat Funded Trader cuts 50% off all accounts for Cyber Monday, verified on 30 Nov 2026, for 24 hours only; separately, the firm's standing code CSV (50% Off) runs on its own terms.
 - Discount: 50% Off
 - Discount code: CSV
 - Applied to: All accounts

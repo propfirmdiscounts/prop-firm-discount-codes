@@ -54,4 +54,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-06 | HyroTrader Hyro Instant Launch: 15% Off First 30 Purchases | 15% Off | Limited time | - | - | https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-hyro-instant-launch-15-off/ |
-| 2026-10-24 | HyroTrader Halloween 15% Off All Challenges | 15% Off | 2026-10-31 (ended) | Halloween | - | https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-halloween-15-off-all-challenges/ |

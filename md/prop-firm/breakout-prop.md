@@ -1,6 +1,6 @@
 # Breakout Prop Discount Code
 
-The best current Breakout Prop discount is 25% off with code 3GVKFT at checkout, verified by the PropFirmDiscount team in November 2026. Breakout Prop currently has 7 deals (6 with discount codes).
+The best current Breakout Prop discount is 25% off with code 3GVKFT at checkout, verified by the PropFirmDiscount team in December 2026. Breakout Prop currently has 7 deals (6 with discount codes).
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

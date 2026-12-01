@@ -14,12 +14,11 @@ Elite Trader Funding currently lists 70 deals (63 with discount codes). Compare 
 - Active deal url: https://propfirmdiscount.com/go/elitetraderfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/elite-trader-funding/
 
-## Current deal: Elite Trader Funding Thanksgiving: 90% Off Evals
+## Most recent deal (ended): Elite Trader Funding Thanksgiving: 90% Off Evals
 
 - Deal last verified: 2026-11-16
-- Deal ends: 2026-11-30 23:59
+- Deal ends: 2026-11-30 23:59 (ended)
 - Discount: 90% Off
-- Discount code: GOBBLE90
 - Applied to: Non-Fast Track Evaluations (1-Step, End-of-Day, Static, Diamond Hands)
 - Event: Thanksgiving
 - Deal url: https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-thanksgiving-90-off-evals/
@@ -56,8 +55,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-16 | Elite Trader Funding Thanksgiving: 90% Off Evals | 90% Off | 2026-11-30 23:59 | Thanksgiving | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-thanksgiving-90-off-evals/ |
+| 2026-11-16 | Elite Trader Funding Thanksgiving: 90% Off Evals | 90% Off | 2026-11-30 23:59 (ended) | Thanksgiving | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-thanksgiving-90-off-evals/ |
 | 2026-11-09 | Elite Trader Funding: 75% Off Non-Fast Track Evals | 75% Off | 2026-11-13 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-75-off-non-fast-track-evaluations/ |
-| 2026-10-20 | Elite Trader Funding: 90% Off Non-Fast Track Evals | 90% Off | 2026-10-31 (ended) | - | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-90-off-non-fast-track-evals/ |
-| 2026-10-14 | Elite Trader Funding: $27 Evaluation Resets | 42% Off | 2026-10-16 (ended) | - | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-27-eval-resets/ |
-| 2026-10-09 | Elite Trader Funding: 85% Off Non-Fast Track Evaluations & 20-Account Limit | 85% Off | 2026-10-09 (ended) | - | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-85-off-non-fast-track/ |

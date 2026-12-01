@@ -1,8 +1,8 @@
 # For Traders Discount Code
 
-The best current For Traders discount is 15% off with code VGYCKXLTY9 at checkout, verified by the PropFirmDiscount team in November 2026. For Traders currently has 59 deals (57 with discount codes).
+The best current For Traders discount is 15% off with code NR14VUWO42 at checkout, verified by the PropFirmDiscount team in December 2026. For Traders currently has 59 deals (57 with discount codes).
 
-- Discount code: VGYCKXLTY9
+- Discount code: NR14VUWO42
 - Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: For Traders
@@ -16,12 +16,11 @@ The best current For Traders discount is 15% off with code VGYCKXLTY9 at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/fortraders/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: For Traders 25% Off All Challenges – Black Friday
+## Most recent deal (ended): For Traders 25% Off All Challenges – Black Friday
 
 - Deal last verified: 2026-11-23
-- Deal ends: 2026-11-30
+- Deal ends: 2026-11-30 (ended)
 - Discount: 25% Off
-- Discount code: BLACKFRIDAY
 - Applied to: All challenges, Fast 1-Step Forex, 24/7 Trading
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/
@@ -58,13 +57,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-23 | For Traders 25% Off All Challenges – Black Friday | 25% Off | 2026-11-30 | Black Friday | - | https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/ |
+| 2026-11-23 | For Traders 25% Off All Challenges – Black Friday | 25% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/ |
 | 2026-11-20 | For Traders: 20% Off Perps for New Customers | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/ |
 | 2026-11-20 | For Traders: $6K Forex Fast Challenge for $9.99 | $9.99 | Limited time | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/ |
 | 2026-11-13 | For Traders Perps Challenges: 15% Off Every Size | 15% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-perps-challenges-15-off/ |
-| 2026-10-30 | For Traders Halloween $6K Forex Fast for $9.99 | 79.6% Off | Limited time | Halloween | - | https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-6k-forex-fast-9-99/ |
-| 2026-10-26 | For Traders Halloween 25% Off Any Challenge | 25% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-25-off-any-challenge/ |
-| 2026-10-15 | For Traders 50% Off $50K Futures Fast Pro Challenge | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-50-percent-off-50k-futures-pro/ |
-| 2026-10-15 | For Traders: 50% Off All Forex Instant Master Accounts | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-50-off-forex-instant-accounts/ |
-| 2026-10-05 | For Traders Cuts $6K Fast Crypto Challenge to $9.99 | Only $9.99 | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-9-99-6k-fast-crypto-token2049/ |
-| 2026-10-02 | For Traders: $6K Fast Evaluation Reduced to $9.99 | 79% Off | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-9-99-6k-fast-eval/ |

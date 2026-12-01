@@ -14,10 +14,10 @@ Plutus Trade Base currently lists 47 deals (44 with discount codes). Compare ava
 - Active deal url: https://propfirmdiscount.com/go/plutustradebase
 - Firm page: https://propfirmdiscount.com/prop-firm/plutus-trade-base/
 
-## Current deal: Plutus Trade Base Black Friday: 60% Off Every Challenge
+## Most recent deal (ended): Plutus Trade Base Black Friday: 60% Off Every Challenge
 
 - Deal last verified: 2026-11-28
-- Deal ends: 2026-11-30
+- Deal ends: 2026-11-30 (ended)
 - Discount: 60% Off
 - Applied to: Every plan and every account size: Lightning, Freedom, 2 Step, Adventure and Instant (per-plan rates 50%-84%)
 - Event: Black Friday
@@ -51,10 +51,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-28 | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% Off | 2026-11-30 | Black Friday | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
+| 2026-11-28 | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% Off | 2026-11-30 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
 | 2026-11-25 | Plutus Trade Base: 50% Off Every Challenge | 50% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-every-challenge/ |
 | 2026-11-18 | Plutus Trade Base: 50% Off Your First Challenge | 50% Off | 2026-11-18 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-first-challenge/ |
 | 2026-11-13 | Plutus Trade Base: 60% Off the Lightning Plan | 60% Off | Limited time | - | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-60-off-lightning-plan/ |
 | 2026-11-05 | Plutus Trade Base 50% Off the Freedom Plan Challenge | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-freedom-plan-2/ |
-| 2026-10-24 | Plutus Trade Base 66% Off Halloween Challenges | 66% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-halloween-66-off-challenges/ |
-| 2026-10-04 | Plutus Trade Base $100K Evaluation Account For €29.50 (50% Off) | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-100k-lightning-pro/ |

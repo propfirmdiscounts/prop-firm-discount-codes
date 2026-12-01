@@ -1,6 +1,6 @@
 # Forexive Discount Code
 
-The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, verified by the PropFirmDiscount team in November 2026. Forexive currently has 29 deals (26 with discount codes).
+The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, verified by the PropFirmDiscount team in December 2026. Forexive currently has 29 deals (26 with discount codes).
 
 > FOREXIVE has developed a unique one-step and two-step evaluation program to identify talented traders. These assessments can also be tailored to accommodate various trading strategies. Upon successfully completing the evaluation, you can remotely manage a FOREXIVE account with an initial balance of up to 250,000 USD once approved.
 
@@ -64,4 +64,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-24 | Forexive Black Friday: $5,000 Challenge for $29 | $29 | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/forexive/forexive-black-friday-5000-challenge-29-free-add-ons/ |
 | 2026-11-21 | Forexive New User Offer: 20% Off 1-Step & 2-Step | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/forexive/forexive-new-user-offer-20-off-1-step-2-step/ |
 | 2026-11-06 | Forexive 1-Step Access: Start Any Size for $5 | $5 | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/forexive/forexive-1-step-access-5-dollar-start/ |
-| 2026-10-14 | Forexive 30% Off All Trading Challenges | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/forexive/forexive-30-off-all-challenges-new-chapter/ |

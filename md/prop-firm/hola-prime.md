@@ -55,6 +55,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-02 | Hola Prime Black Friday 50% Off 2-Step Fly | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-percent-off-2-step-fly-challenges/ |
-| 2026-10-29 | Hola Prime 50% Off $10K-$100K 2-Step Fly Challenges | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-off-10k-100k-2-step-fly-challenges/ |
-| 2026-10-14 | Hola Prime: 20% Off Next $5K–$200K Account for Existing Users | 20% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-existing-users/ |
-| 2026-10-14 | Hola Prime: 40% Off First-Time $5K–$200K Account Purchases | 40% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-40-off-first-time-accounts/ |

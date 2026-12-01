@@ -12,12 +12,11 @@ IC Funded currently lists 6 deals with discount code. Compare available promotio
 - Active deal url: https://propfirmdiscount.com/go/icfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/ic-funded/
 
-## Current deal: IC Funded Black Friday 45% Off Every Challenge and Account
+## Most recent deal (ended): IC Funded Black Friday 45% Off Every Challenge and Account
 
 - Deal last verified: 2026-11-04
-- Deal ends: 2026-11-30
+- Deal ends: 2026-11-30 (ended)
 - Discount: 45% Off
-- Discount code: BLACKIC45
 - Applied to: All challenges, all accounts, 1-Step, 2-Step, Instant Funding, all sizes
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/ic-funded/ic-funded-black-friday-45-off-every-challenge/
@@ -54,8 +53,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-04 | IC Funded Black Friday 45% Off Every Challenge and Account | 45% Off | 2026-11-30 | Black Friday | - | https://propfirmdiscount.com/deals/ic-funded/ic-funded-black-friday-45-off-every-challenge/ |
-| 2026-10-31 | IC Funded 40% Off Every Challenge Día de Muertos | 40% Off | 2026-11-02 17:59 (ended) | Halloween | - | https://propfirmdiscount.com/deals/ic-funded/ic-funded-dia-de-muertos-40-off-challenges/ |
-| 2026-10-26 | IC Funded Halloween 40% Off All Challenges | 40% Off | 2026-10-31 (ended) | Halloween | - | https://propfirmdiscount.com/deals/ic-funded/ic-funded-halloween-40-off-all-challenges/ |
-| 2026-10-18 | IC Funded 40% Off All Challenges Plus Instant Funding – Check Entry Fee Before 18-20 October | 40% Off | 2026-10-20 (ended) | - | - | https://propfirmdiscount.com/deals/ic-funded/ic-funded-40-off-all-challenges-instant-funding/ |
-| 2026-10-06 | IC Funded 30% Off All Evaluation Accounts | 30% Off | 2026-10-25 (ended) | - | - | https://propfirmdiscount.com/deals/ic-funded/ic-funded-30-off-all-challenges/ |
+| 2026-11-04 | IC Funded Black Friday 45% Off Every Challenge and Account | 45% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ic-funded/ic-funded-black-friday-45-off-every-challenge/ |

@@ -1,6 +1,6 @@
 # Bulenox Discount Code
 
-The best current Bulenox discount is 89% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Bulenox currently has 12 deals with discount codes.
+The best current Bulenox discount is 89% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Bulenox currently has 12 deals with discount codes.
 
 > Funded Trader Testing Ecosystem. A platform for traders training. Trade Without Risk Your Own Capital
 
@@ -46,8 +46,4 @@ No, it strictly lowers the initial purchase cost. It does not reduce market risk
 
 ## Deals (last 2 months, newest first)
 
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-10-07 | Bulenox 91% Off Option 1 Qualification Accounts (25K-150K) (code PFD) | 91% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/bulenox/bulenox-91-off-option-1-qualification/ |
+- No deal published in the last 2 months. Check back soon for new promotions.

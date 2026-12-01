@@ -1,11 +1,11 @@
 # Earn2Trade Discount Code
 
-The best current Earn2Trade discount is 70% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Earn2Trade currently has 20 deals (18 with discount codes).
+The best current Earn2Trade discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Earn2Trade currently has 20 deals (18 with discount codes).
 
 > Everything you need to become a professional Futures trader. Educational plans from basic to advanced and an evaluation program for getting funded by trading firms.
 
 - Discount code: PFD
-- Discount: 70% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Earn2Trade
 - Deal last verified: 2026-11-25
@@ -20,19 +20,19 @@ The best current Earn2Trade discount is 70% off with code PFD at checkout, verif
 
 ## Earn2Trade challenge account pricing
 
-The Earn2Trade discount code PFD offers 70% off eligible accounts. Select your account type and size below to view the discounted price.
+The Earn2Trade discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 7 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Trader Career Path® | $25K | $150 | $45 | 70% off | PFD |
-| Trader Career Path® | $50K | $190 | $57 | 70% off | PFD |
-| Trader Career Path® | $100K | $350 | $105 | 70% off | PFD |
-| The Gauntlet Mini™ | $50K | $170 | $51 | 70% off | PFD |
-| The Gauntlet Mini™ | $100K | $315 | $94.5 | 70% off | PFD |
-| The Gauntlet Mini™ | $150K | $375 | $112.5 | 70% off | PFD |
-| The Gauntlet Mini™ | $200K | $550 | $165 | 70% off | PFD |
+| Trader Career Path® | $25K | $150 | $75 | 50% off | PFD |
+| Trader Career Path® | $50K | $190 | $95 | 50% off | PFD |
+| Trader Career Path® | $100K | $350 | $175 | 50% off | PFD |
+| The Gauntlet Mini™ | $50K | $170 | $85 | 50% off | PFD |
+| The Gauntlet Mini™ | $100K | $315 | $157.5 | 50% off | PFD |
+| The Gauntlet Mini™ | $150K | $375 | $187.5 | 50% off | PFD |
+| The Gauntlet Mini™ | $200K | $550 | $275 | 50% off | PFD |
 
 ## Most recent deal (ended): Earn2Trade Black Week: Up to 70% Off (code PFD)
 
@@ -77,4 +77,3 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-25 | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% Off | 2026-11-29 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |
 | 2026-11-02 | Earn2Trade: 50% Off All Evaluations, Ladder Removed (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/ |
-| 2026-10-01 | Earn2Trade: 50% Off Evaluations and Resets Plus $165 Anniversary Bundle (code PFD) | 50% Off | 2026-10-18 (ended) | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-165-bundle/ |

@@ -67,12 +67,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-06 | FTUK NFP Restart: 40% Off Your Next Instant Account | 40% Off | 2026-11-07 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-next-instant-account-nfp/ |
 | 2026-11-03 | FTUK 35% Off Instant Funding + 20% Payout Boost | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-35-off-instant-funding-payout-boost-2/ |
 | 2026-11-02 | FTUK $1 to Start Challenge, 1% Target | $1 to start | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-1-dollar-start-challenge-1-percent-target/ |
-| 2026-10-29 | FTUK Halloween 35% Off Flex Funded Activation Fee | 35% Off | 2026-10-30 19:59 (ended) | Halloween | - | https://propfirmdiscount.com/deals/ftuk/ftuk-halloween-flex-funded-activation-fee-35-off/ |
-| 2026-10-26 | FTUK 50% Off Instant Funding Accounts Halloween | 50% Off | 2026-10-30 19:59 (ended) | Halloween | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-funding-halloween/ |
-| 2026-10-22 | FTUK 30% Off Flex Challenge Activation Fee | 30% Off | 2026-10-23 19:59 (ended) | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-30-off-flex-challenge-activation-fee/ |
-| 2026-10-20 | FTUK 40% Off Instant Funding Plus 20% Payout Boost | 40% Off | 2026-10-23 (ended) | Halloween | - | https://propfirmdiscount.com/deals/ftuk/ftuk-halloween-40-off-instant-funding-payout-boost/ |
-| 2026-10-14 | FTUK 50% Off Flex Account Activation Fees | 50% Off | 2026-10-14 (ended) | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-flex-activation-fee/ |
-| 2026-10-14 | FTUK 20% Off Flex Account Activation Fees | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-20-off-flex-activation/ |
-| 2026-10-12 | FTUK 35% Off Instant Funding and 20% Payout Boost | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-35-off-instant-funding-payout-boost/ |
-| 2026-10-09 | FTUK 50% Off Futures Accounts for WealthCharts Launch | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-futures-wealthcharts-launch/ |
-| 2026-10-01 | FTUK: 35% Off Instant Funding Evaluation Price | 35% Off | 2026-10-04 (ended) | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-35-off-instant-funding/ |

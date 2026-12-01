@@ -1,12 +1,12 @@
 # FundedNext Discount Code
 
-The best current FundedNext discount is 20% off with code PFDC at checkout, verified by the PropFirmDiscount team in November 2026. FundedNext currently has 35 deals (33 with discount codes).
+The best current FundedNext discount is 20% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. FundedNext currently has 36 deals (34 with discount codes).
 
 - Discount code: PFDC
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundedNext
-- Deal last verified: 2026-11-23
+- Deal last verified: 2026-12-01
 - Trustpilot score: 4.5/5 (85245 reviews)
 - Official web: fundednext.com
 - Email: support@fundednext.com
@@ -56,37 +56,40 @@ The pricing table covers 31 account options across CFDs and Futures markets. Pri
 | Futures | Rapid Daily | $50K | $299.98 | $159.99 | - | PFDC |
 | Futures | Rapid Daily | $25K | $159.98 | $79.99 | - | PFDC |
 
-## Current deal: FundedNext Black Friday: Buy One Stellar, Get One Free
+## Current deal: FundedNext Up to 41% Off Stellar Challenge Accounts
 
-- Deal last verified: 2026-11-23
+- Deal last verified: 2026-12-01
 - Deal ends: Limited time
-- Discount: BOGO
-- Discount code: BFBOGO
-- Applied to: All Stellar Plans
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/
+- Discount: 41% Off
+- Discount code: DSTR
+- Applied to: Stellar Challenge Accounts, Stellar 2-Step 6K, Stellar 1-Step 6K, Stellar Lite 5K
+- Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/
 
 ## FundedNext deal FAQ
 
-**How does the FundedNext Black Friday offer work?**
+**What discount does FundedNext offer on Stellar challenge accounts?**
 
-Purchase any Stellar account with the deal code at checkout, then reach a FundedNext Account (Tier 2): the free account, same model plus size, is disbursed at that point.
+The December round takes up to 41% off eligible Stellar Challenge Accounts. The rate is tiered by plan: 41% off the Stellar 2-Step 6K, 31% off the Stellar 1-Step 6K and 9% off the Stellar Lite 5K.
 
-**When do I receive the free account?**
+**What are the sale prices for the named FundedNext plans?**
 
-After reaching a FundedNext Account (Tier 2) on the purchased account, per the terms. It is not disbursed at purchase.
+The firm states the prices outright: the 2-Step 6K drops from $59.99 to $34.99, the 1-Step 6K from $65.99 to $44.99 and the Lite 5K from $32.99 to $29.99. US prices may vary.
 
-**Who can use the offer?**
+**How many times can one user use this FundedNext offer?**
 
-New plus existing users, on all Stellar Plans, with unlimited code redemptions; Stellar Instant is subject to a maximum allocation. Resets plus double-up add-ons are not available under the offer.
+The offer allows a maximum of 5 redemptions per user. That cap is a usage limit, not an expiry - no end date is stated for the round.
 
-**Does the offer change the account rules?**
+**Does the discount apply to resets or the Double-Up add-on?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+No. The offer is not applicable to resets and the Double-Up add-on is disabled while both Stellar offers run.
 
-**How strong is the firm's review record?**
+**Who can take the FundedNext challenge offer?**
 
-Trustpilot shows 4.5 out of 5 from 84,644 reviews as of November 2026.
+It is available to new and existing users and to Global and USA traders. Conditions apply and the applied tier for a chosen plan shows at checkout before payment.
+
+**Does the lower price change the FundedNext challenge rules?**
+
+No. The discount reduces the purchase price only; the challenge phases, targets and drawdown limits stay exactly as FundedNext sets them.
 
 ## Deals (last 2 months, newest first)
 
@@ -94,9 +97,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | FundedNext Up to 41% Off Stellar Challenge Accounts | 41% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/ |
 | 2026-11-23 | FundedNext Black Friday: Buy One Stellar, Get One Free | BOGO | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/ |
 | 2026-11-01 | FundedNext November 30% Off All Stellar Instant Accounts | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/ |
 | 2026-11-01 | FundedNext November Up to 41% Off Stellar Challenges | 41% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-november-41-off-stellar-challenge-accounts/ |
-| 2026-10-27 | FundedNext Halloween 20% Off Stellar Accounts From $29.99 | 41% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/fundednext/fundednext-halloween-20-off-stellar-accounts-29-99/ |
-| 2026-10-12 | FundedNext October Promotion: Stellar Accounts Starting at $29.99 | 32% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-october-stellar-accounts-29-99/ |
-| 2026-10-01 | FundedNext Lowered Pricing: Stellar Accounts From $29.99 | Only $29.99 | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-october-stellar-pricing/ |

@@ -1,14 +1,14 @@
 # FundingTraders Discount Code
 
-The best current FundingTraders discount is 81% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. FundingTraders currently has 102 deals with discount codes.
+The best current FundingTraders discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. FundingTraders currently has 103 deals with discount codes.
 
 > FundingTraders is the best prop firm for serious traders that want to monetize their trading. We offer evaluation services for all types of traders. Our evaluations are designed to make you a professional trader and build a lifelong skill that you can take anywhere. Led by a veteran Wall Street Trader.
 
 - Discount code: PFD
-- Discount: 81% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundingTraders
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-01
 - Trustpilot score: 3.0/5 (3312 reviews)
 - Official web: fundingtraders.com
 - Email: help@fundingtraders.com
@@ -20,71 +20,70 @@ The best current FundingTraders discount is 81% off with code PFD at checkout, v
 
 ## FundingTraders challenge account pricing
 
-The FundingTraders discount code PFD offers 81% off eligible accounts. Select your account type and size below to view the discounted price.
+The FundingTraders discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 23 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant | $10K | $179 | $34 | 81% off | PFD |
-| Instant | $25K | $319 | $60.6 | 81% off | PFD |
-| Instant | $50K | $479 | $91 | 81% off | PFD |
-| Instant | $100K | $749 | $142.3 | 81% off | PFD |
-| Instant | $200K | $1349 | $256.3 | 81% off | PFD |
-| Instant | $400K | $2349 | $446.3 | 81% off | PFD |
-| 2-Step Pro10 | $10K | $119 | $22.6 | 81% off | PFD |
-| 2-Step Pro10 | $25K | $229 | $43.5 | 81% off | PFD |
-| 2-Step Pro10 | $50K | $339 | $64.4 | 81% off | PFD |
-| 2-Step Pro10 | $100K | $599 | $113.8 | 81% off | PFD |
-| 2-Step Pro10 | $200K | $999 | $189.8 | 81% off | PFD |
-| 2-Step Pro6 | $5K | $49 | $9.3 | 81% off | PFD |
-| 2-Step Pro6 | $10K | $79 | $15 | 81% off | PFD |
-| 2-Step Pro6 | $25K | $159 | $30.2 | 81% off | PFD |
-| 2-Step Pro6 | $50K | $259 | $49.2 | 81% off | PFD |
-| 2-Step Pro6 | $100K | $459 | $87.2 | 81% off | PFD |
-| 2-Step Pro6 | $200K | $799 | $151.8 | 81% off | PFD |
-| 1-Step | $5K | $59 | $11.2 | 81% off | PFD |
-| 1-Step | $10K | $109 | $20.7 | 81% off | PFD |
-| 1-Step | $25K | $229 | $43.5 | 81% off | PFD |
-| 1-Step | $50K | $329 | $62.5 | 81% off | PFD |
-| 1-Step | $100K | $589 | $111.9 | 81% off | PFD |
-| 1-Step | $200K | $999 | $189.8 | 81% off | PFD |
+| Instant | $10K | $179 | $89.5 | 50% off | PFD |
+| Instant | $25K | $319 | $159.5 | 50% off | PFD |
+| Instant | $50K | $479 | $239.5 | 50% off | PFD |
+| Instant | $100K | $749 | $374.5 | 50% off | PFD |
+| Instant | $200K | $1349 | $674.5 | 50% off | PFD |
+| Instant | $400K | $2349 | $1174.5 | 50% off | PFD |
+| 2-Step Pro10 | $10K | $119 | $59.5 | 50% off | PFD |
+| 2-Step Pro10 | $25K | $229 | $114.5 | 50% off | PFD |
+| 2-Step Pro10 | $50K | $339 | $169.5 | 50% off | PFD |
+| 2-Step Pro10 | $100K | $599 | $299.5 | 50% off | PFD |
+| 2-Step Pro10 | $200K | $999 | $499.5 | 50% off | PFD |
+| 2-Step Pro6 | $5K | $49 | $24.5 | 50% off | PFD |
+| 2-Step Pro6 | $10K | $79 | $39.5 | 50% off | PFD |
+| 2-Step Pro6 | $25K | $159 | $79.5 | 50% off | PFD |
+| 2-Step Pro6 | $50K | $259 | $129.5 | 50% off | PFD |
+| 2-Step Pro6 | $100K | $459 | $229.5 | 50% off | PFD |
+| 2-Step Pro6 | $200K | $799 | $399.5 | 50% off | PFD |
+| 1-Step | $5K | $59 | $29.5 | 50% off | PFD |
+| 1-Step | $10K | $109 | $54.5 | 50% off | PFD |
+| 1-Step | $25K | $229 | $114.5 | 50% off | PFD |
+| 1-Step | $50K | $329 | $164.5 | 50% off | PFD |
+| 1-Step | $100K | $589 | $294.5 | 50% off | PFD |
+| 1-Step | $200K | $999 | $499.5 | 50% off | PFD |
 
-## Current deal: FundingTraders Cyber Monday: 70% Off All Accounts (code PFD)
+## Current deal: FundingTraders Winter: 50% Off All Accounts (code PFD)
 
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-01
 - Deal ends: Limited time
-- Discount: 70% Off
+- Discount: 50% Off
 - Discount code: PFD
 - Applied to: All accounts
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/
+- Deal url: https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/
 
 ## FundingTraders deal FAQ
 
-**What does the FundingTraders Cyber Monday deal offer?**
+**What does the FundingTraders winter offer include?**
 
-70% off all accounts, with unlimited uses while the offer runs. Purchases also earn FT Points immediately, at $1 per point and up to 50% back in points.
+Three separate parts: 50% off all accounts at checkout, a free matching account added to every purchase plus FT Points earned on the purchase amount. The parts are distinct - the points are not a further price discount and the free account is not a deeper cut.
 
-**When does the Cyber Monday sale end?**
+**How much is a $5K FundingTraders account in the winter offer?**
 
-No end date is stated in the source. The offer is presented as limited time, so the window closes when the firm ends the promotion.
+The $5K 1-Step account is priced at $15 per account against a $59 list price. That per-account figure already reflects the 50% discount together with the free matching account.
 
-**Does the discount change an account's trading rules?**
+**How do FT Points work at FundingTraders?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. A cheaper purchase does not reduce the risk of trading the account.
+Points are earned immediately after a purchase at $1 = 1 FT Point, with the share set by account size - from 25% at $5K to 50% at $100K and above. They are spent on accounts through the separate FT Points Rewards Checkout.
 
-**What are FT Points?**
+**Does the winter offer change trading rules or risk?**
 
-FT Points are earned immediately after a trading account is purchased, at $1 = 1 FT Point, with up to 50% back in points. The banner example: a $300 purchase at a 50% rate earns 150 FT Points. Points are earned on a purchase; they are not a discount on the price.
+No. The offer changes the purchase price and what the purchase carries; trading rules, drawdown limits and risk parameters stay as they were.
 
-**How do I apply the discount?**
+**How long does the FundingTraders winter offer run?**
 
-Choose the account on the firm's site through the deal page, enter the deal code at checkout and confirm the reduced total before paying.
+It is presented as a limited-time offer and no end date is stated. The terms a buyer sees at checkout are the ones that govern the purchase.
 
-**Which accounts does the 70% cover?**
+**Who may the winter pricing suit?**
 
-All accounts. The banner prices a $5K 1-Step account and a $100K 1-Step account as examples; the rate itself is not limited to those two.
+It may suit a buyer who had already settled on an account and its size, since the matching account and the points both attach to a purchase the buyer was making anyway.
 
 ## Deals (last 2 months, newest first)
 
@@ -92,6 +91,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | FundingTraders Winter: 50% Off All Accounts (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/ |
 | 2026-11-30 | FundingTraders Cyber Monday: 70% Off All Accounts (code PFD) | 70% Off | Limited time | Cyber Monday | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/ |
 | 2026-11-26 | FundingTraders Thanksgiving: 70% Off Next Account (code PFD) | 70% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/ |
 | 2026-11-19 | FundingTraders: 50% Off $100K+ Accounts (code PFD) | 50% Off | 2026-11-23 09:00 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-100k-plus-accounts/ |
@@ -105,11 +105,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-03 | Funding Traders 70% Off 2-Step Swing Accounts (code PFD) | 70% Off | 2026-11-03 20:00 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-70-off-2-step-swing-accounts/ |
 | 2026-11-03 | Funding Traders 70% Off 2-Step Day Accounts (code PFD) | 70% Off | 2026-11-03 20:00 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-70-off-2-step-day-accounts/ |
 | 2026-11-02 | Funding Traders 50% Off All Accounts in November (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-50-off-all-accounts-november/ |
-| 2026-10-30 | Funding Traders Halloween 70% Off All Accounts (code PFD) | 70% Off | Limited time | Halloween | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-halloween-70-off-all-accounts/ |
-| 2026-10-19 | FundingTraders 50% Off $50K+ Accounts With Ultimate Bundle And $50K 1-Step At $82 (code PFD) | 50% Off | Ended | Halloween | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-50k-ultimate-bundle-bogo/ |
-| 2026-10-19 | FundingTraders 50% Off All Accounts Plus Free Matching Account With $5K 1-Step At $15 (code PFD) | 50% Off | Ended | Halloween | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-all-accounts-free-matching/ |
-| 2026-10-16 | FundingTraders Flash Sale: 70% Off Instant Funded & $5000 2-Step Pro For $30 (code PFD) | 70% Off | 2026-10-18 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-70-off-instant-30-2-step-pro/ |
-| 2026-10-12 | FundingTraders Buy 1 Get 3 Evaluation Bundle for Halloween (code PFD) | 90% Off | Ended | Halloween | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-buy-1-get-3-bundle-halloween/ |
-| 2026-10-12 | FundingTraders 50% Off and BOGO Entitlement for Halloween (code PFD) | 50% Off | Ended | Halloween | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-bogo-halloween/ |
-| 2026-10-07 | FundingTraders 50% Off and Free Matching Account for $100K 2-Step Pro (code PFD) | 50% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-bogo-100k/ |
-| 2026-10-05 | FundingTraders Up to 81% Off Instant Funded Accounts (code PFD) | 81% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-instant-funded-week-81-off/ |

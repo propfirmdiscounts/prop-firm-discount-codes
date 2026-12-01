@@ -1,6 +1,6 @@
 # AquaFunded Discount Code
 
-The best current AquaFunded discount is 35% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. AquaFunded currently has 70 deals (56 with discount codes).
+The best current AquaFunded discount is 35% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. AquaFunded currently has 70 deals (56 with discount codes).
 
 > At AquaFunded, we’re more than just a prop firm, we’re your partner in creating a successful trading future. Committed to transparency and steadfast support, we empower traders with funded accounts to confidently navigate the financial markets. Join a community where expertise meets opportunity, and together, let’s forge a path to lasting financial success
 
@@ -124,7 +124,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-24 | AquaFunded Mega Sale: 40% Off Every Account | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-mega-sale-40-off-every-account/ |
 | 2026-11-17 | AquaFunded Black Friday: 35% Off Every Account | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/ |
 | 2026-11-06 | AquaFunded Honor Sale: 25% Off + 150% CFD Refund | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-honor-sale-25-off/ |
-| 2026-10-25 | AquaFunded Halloween 35% Off All Accounts CFD Futures | 35% Off | Ended | Halloween | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-halloween-35-off-all-accounts-cfd-futures/ |
-| 2026-10-21 | AquaFunded 25% Off Evaluations Halloween, 200% Refund | 25% Off | 2026-11-05 (ended) | Halloween | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-halloween-25-off-200-refund/ |
-| 2026-10-14 | AquaFunded Halloween Promo: 25% Off Evaluations & 150% Refund | 25% Off | 2026-10-23 (ended) | Halloween | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-halloween-25-off-150-refund/ |
-| 2026-10-01 | AquaFunded Autumn Sale: 25% Off Evaluation Cost and 150% Refund | 25% Off | 2026-10-31 (ended) | - | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-autumn-sale-25-off-refund/ |

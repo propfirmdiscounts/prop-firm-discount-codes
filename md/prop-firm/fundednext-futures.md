@@ -1,6 +1,6 @@
 # FundedNext Futures Discount Code
 
-The best current FundedNext Futures discount is 20% off with code PFDC at checkout, verified by the PropFirmDiscount team in November 2026. FundedNext Futures currently has 16 deals (14 with discount codes).
+The best current FundedNext Futures discount is 20% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. FundedNext Futures currently has 16 deals (14 with discount codes).
 
 - Discount code: PFDC
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -92,8 +92,4 @@ No end date is given for this FundedNext Futures launch price. Buyers should che
 
 ## Deals (last 2 months, newest first)
 
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-10-22 | FundedNext Futures 50K Direct at $169.99, 40.1% Off | 40.1% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext-futures/fundednext-futures-50k-direct-169-99/ |
+- No deal published in the last 2 months. Check back soon for new promotions.

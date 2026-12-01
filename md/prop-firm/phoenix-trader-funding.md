@@ -1,6 +1,6 @@
 # Phoenix Trader Funding Discount Code
 
-The best current Phoenix Trader Funding discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Phoenix Trader Funding currently has 25 deals with discount codes.
+The best current Phoenix Trader Funding discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Trader Funding currently has 25 deals with discount codes.
 
 > We provide traders with capital under the guise of a test to demonstrate their trading skills. Our goal is to be the best prop firm worldwide, so feel free to leave a positive or negative review whether or not you're satisfied with our service
 
@@ -85,8 +85,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-25 | Phoenix Trader Funding: 40% Off Daily and Spark | 40% Off | 2026-12-12 17:59 | Black Friday | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/ |
 | 2026-11-04 | Phoenix Trader Funding 40% Off 25K Daily Starter – $119.40 | 40% Off | 2026-11-18 17:59 (ended) | - | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-25k-daily-starter/ |
 | 2026-11-04 | Phoenix Trader Funding 30% Off Classic Accounts on TFeed | 30% Off | 2026-11-18 17:59 (ended) | - | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-tfeed/ |
-| 2026-10-15 | Phoenix Trader Funding: 40% Off Daily Seed Challenges | 40% Off | 2026-10-31 (ended) | Halloween | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-seed/ |
-| 2026-10-15 | Phoenix Trader Funding: 30% Off Classic Starter Evaluations | 30% Off | 2026-10-31 (ended) | Halloween | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-starter/ |
-| 2026-10-15 | Phoenix Trader Funding $25,000 Classic Agile Evaluation For $64.80 | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenixtraderfunding-64-entry-25k-classic/ |
-| 2026-10-07 | Phoenix Trader Funding: 40% Off Daily Evaluation Accounts ($59.40 to $197.40) | 40% Off | 2026-10-12 (ended) | - | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-accounts-2/ |
-| 2026-10-01 | Phoenix Trader Funding: 30% Off Every Classic Size Evaluation | 30% Off | 2026-10-15 (ended) | - | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-sizes/ |

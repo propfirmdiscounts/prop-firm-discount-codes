@@ -52,6 +52,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-13 | Bitfunded Black Friday: Pay for 3, Get 7 Challenges | 70% Off | Limited time | Black Friday | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-black-friday-pay-3-get-7-challenges/ |
-| 2026-10-30 | Bitfunded 55% Off Halloween Drop Plus 20X Leverage | 55% Off | Limited time | Halloween | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-halloween-drop-55-off-20x-leverage/ |
-| 2026-10-30 | Bitfunded Halloween $499 Monster Bundle With Free Instant | Only $499 | Limited time | Halloween | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-halloween-monster-bundle-499-free-instant/ |
-| 2026-10-20 | Bitfunded 60% Off Any Challenge Plus Instant Account Deal | 60% Off | 2026-10-23 (ended) | - | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-60-off-any-challenge-instant-included/ |

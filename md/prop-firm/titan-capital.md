@@ -45,9 +45,4 @@ Buyers should confirm that the evaluation they select falls within the any-evalu
 
 ## Deals (last 2 months, newest first)
 
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-10-19 | Titan Capital 60% Off Evaluations Plus Free Second Account | 60% Off | 2026-10-19 (ended) | - | - | https://propfirmdiscount.com/deals/titan-capital/titan-capital-60-off-evaluations-free-second-account/ |
-| 2026-10-01 | Titan Capital 55% Off All Evaluations and Bonus Account | 55% Off | 2026-10-14 (ended) | - | - | https://propfirmdiscount.com/deals/titan-capital/titan-capital-55-off-evaluations-bonus-account/ |
+- No deal published in the last 2 months. Check back soon for new promotions.

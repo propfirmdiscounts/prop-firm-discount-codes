@@ -14,10 +14,10 @@ Lark Funding currently lists 26 deals (18 with discount codes). Compare availabl
 - Active deal url: https://propfirmdiscount.com/go/larkfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/lark-funding/
 
-## Current deal: Lark Funding Black Friday: Buy 1, Get 3
+## Most recent deal (ended): Lark Funding Black Friday: Buy 1, Get 3
 
 - Deal last verified: 2026-11-17
-- Deal ends: 2026-11-30 23:59
+- Deal ends: 2026-11-30 23:59 (ended)
 - Discount: Buy 1 Get 3
 - Applied to: $100K Evaluations (1-Step Max, 1-Step, 3-Step)
 - Event: Black Friday
@@ -55,6 +55,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-17 | Lark Funding Black Friday: Buy 1, Get 3 | Buy 1 Get 3 | 2026-11-30 23:59 | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-black-friday-buy-1-get-3/ |
+| 2026-11-17 | Lark Funding Black Friday: Buy 1, Get 3 | Buy 1 Get 3 | 2026-11-30 23:59 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-black-friday-buy-1-get-3/ |
 | 2026-11-02 | Lark Funding Double Up Free Second Account on 30-Day Pass | Free second account | 2026-11-22 (ended) | - | - | https://propfirmdiscount.com/deals/lark-funding/lark-funding-double-up-free-second-account-30-day/ |
-| 2026-10-07 | Lark Funding October Promo: 100% Fee Refund on 1-Step & 3-Step Accounts | 100% Off | 2026-10-31 (ended) | - | - | https://propfirmdiscount.com/deals/lark-funding/lark-funding-october-promo-100-refund/ |

@@ -45,8 +45,4 @@ You can access the 35% discount by applying the active promotion code at checkou
 
 ## Deals (last 2 months, newest first)
 
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-10-14 | Hantec Trader 35% Off Eligible Challenge Pricing | 35% Off | 2026-10-16 (ended) | - | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-35-off-eligible-challenges/ |
+- No deal published in the last 2 months. Check back soon for new promotions.

@@ -1,6 +1,6 @@
 # Funded Trading Plus Discount Code
 
-The best current Funded Trading Plus discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Funded Trading Plus currently has 68 deals (65 with discount codes).
+The best current Funded Trading Plus discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Funded Trading Plus currently has 68 deals (65 with discount codes).
 
 > The Most Trusted Prop Firm in the Industry Since 2021 With 60,000+ traders, $19.5M+ paid out, and traders in 180+ countries, we’re committed to supporting you at every stage. We offer industry leading prop trading education as well as simulated funding challenges. From our 1-Step Express and 2-Step Classic challenges to Instant Funding with payouts from day one. All accounts are swap-free, news trading is allowed, and designed to help you grow and succeed! Get started on your funding here: https://www.fundedtradingplus.com/ For any questions or concerns, please send us an email at Info@fundedtradingplus.com or reach our to our CEO directly at simon@fundedtradingplus.com
 
@@ -98,4 +98,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-04 | Funded Trading Plus 35% Off All Accounts Until 9 November | 35% Off | 2026-11-09 (ended) | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-all-accounts/ |
 | 2026-11-02 | Funded Trading Plus $4 Activation Account, 2% Target | Only $4 | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-4-dollar-activation-account/ |
 | 2026-11-02 | Funded Trading Plus 45% Off Instant Funding | 45% Off | 2026-11-03 (ended) | Halloween | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-45-off-instant-funding/ |
-| 2026-10-14 | Funded Trading Plus: 35% Off Upfront Entry Cost Flash Sale | 35% Off | 2026-10-16 (ended) | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-all-programs/ |

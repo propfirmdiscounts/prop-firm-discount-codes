@@ -1,6 +1,6 @@
 # PipFarm Discount Code
 
-The best current PipFarm discount is 30% off with code PFDC at checkout, verified by the PropFirmDiscount team in November 2026. PipFarm currently has 71 deals (65 with discount codes).
+The best current PipFarm discount is 30% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. PipFarm currently has 72 deals (66 with discount codes).
 
 > Power-up your trading with PipFarm. A revolutionary funded trader program that gives you lifetime powers and perks. Unlock incredible features, more funding, higher leverage and much more.
 
@@ -8,7 +8,7 @@ The best current PipFarm discount is 30% off with code PFDC at checkout, verifie
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: PipFarm
-- Deal last verified: 2026-11-20
+- Deal last verified: 2026-11-30
 - Trustpilot score: 3.5/5 (347 reviews)
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
@@ -18,37 +18,40 @@ The best current PipFarm discount is 30% off with code PFDC at checkout, verifie
 - Firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: PipFarm Black Friday: Buy One Get One Free + 25% Off
+## Current deal: PipFarm Perpetuals On Cleo: 80% Off First Challenge
 
-- Deal last verified: 2026-11-20
-- Deal ends: 2026-12-01
-- Discount: 25% Off
-- Discount code: BLACKFRIDAY
-- Applied to: Any trading account, any type and any size
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/
+- Deal last verified: 2026-11-30
+- Deal ends: Limited time
+- Discount: 80% Off
+- Discount code: CLEO
+- Applied to: First perpetual futures challenge (saving capped at $200, once per trader, limited to 300 uses)
+- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/
 
 ## PipFarm deal FAQ
 
-**What does the PipFarm Black Friday offer include?**
+**What does the PipFarm Perpetuals launch code cover?**
 
-Buy any trading account and get a second one free - same type, same size, same add-ons - plus 25% off the account you pay for. It runs until 1 December 2026.
+It takes 80% off one perpetual futures challenge - the first one a trader buys on the new Cleo platform. The saving is capped at $200 and the code can be used once per trader.
 
-**How many free accounts can one order earn?**
+**How much can I save with the launch code?**
 
-One free account per order, per the terms. The code itself can be used as many times as you like until 1 December.
+The code takes 80% off the challenge price, but the amount saved cannot exceed $200. On a larger challenge, that cap means the saving is a smaller share of the full price.
 
-**What does the 25% apply to?**
+**Is the 300-use limit an expiry date?**
 
-The base account, before add-ons, per the terms.
+No. The 300 uses are a limit on how many times the code can be used in total, not a calendar deadline. No end date is stated for the launch offer.
 
-**Can this code be combined with the firm's other code?**
+**Can the launch code be combined with another PipFarm promotion?**
 
-No. The two codes cannot be combined with each other, or with any other promotion, offer, discount, voucher or XP.
+No. The terms state the code cannot be combined with other promotions, so it applies on its own to the first Perpetuals challenge.
 
-**Is the delivery timing of the free account stated?**
+**What are PipFarm Perpetuals?**
 
-No - the announcement does not state when the free account is delivered. Check the deal page before ordering.
+PipFarm Perpetuals are perpetual futures challenges traded on Cleo, the firm's new trading platform, with 382 instruments available around the clock and Binance market data.
+
+**Does the discount change the Perpetuals challenge rules?**
+
+No. The offer changes the price of the first challenge only. The challenge rules, drawdown limits and trading risk are not modified by the discount.
 
 ## Deals (last 2 months, newest first)
 
@@ -56,9 +59,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | PipFarm Perpetuals On Cleo: 80% Off First Challenge | 80% Off | Limited time | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/ |
 | 2026-11-20 | PipFarm Black Friday: Buy One Get One Free + 25% Off | 25% Off | 2026-12-01 | Black Friday | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/ |
 | 2026-11-09 | PipFarm Classic: 40% Off Pay with Profits Challenges | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/ |
-| 2026-10-29 | PipFarm Halloween 60% Off Challenges Plus Free Power-Up | 60% Off | 2026-11-03 (ended) | Halloween | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-60-off-challenges-free-powerup/ |
-| 2026-10-22 | PipFarm 50% Off Accounts Up To 50K Plus 50% Balance | 50% Off | 2026-10-31 (ended) | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-50-off-accounts-50k-extra-balance/ |
-| 2026-10-11 | PipFarm 100K Challenges Reduced to $99 | Only $99 | Ended | - | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-100k-challenge-99/ |
-| 2026-10-09 | PipFarm 5K Challenge $9.99 Fixed Price Evaluation Entry | Only $9.99 | Ended | - | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-5k-challenge-9-99/ |
