@@ -4,7 +4,7 @@ Lux Trading Firm currently lists 5 deals (1 with discount codes). Compare availa
 
 - Prop firm: Lux Trading Firm
 - Deal last verified: 2026-11-19
-- Trustpilot score: 3.7/5 (626 reviews)
+- Trustpilot score: 3.6/5 (627 reviews)
 - Official web: luxtradingfirm.com
 - Email: info@luxtradingfirm.com
 - Address: 128 City Road,, London, EC1V 2NX, United Kingdom

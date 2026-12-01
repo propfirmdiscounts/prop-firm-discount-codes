@@ -6,7 +6,7 @@ FundingPips currently lists 27 deals (23 with discount codes). Compare available
 
 - Prop firm: FundingPips
 - Deal last verified: 2026-11-30
-- Trustpilot score: 4.5/5 (76707 reviews)
+- Trustpilot score: 4.4/5 (76960 reviews)
 - Official web: fundingpips.com
 - Email: support@fundingpips.com
 - Address: Premises NO. 19948-001, IFZA Business Park, DDP, Dubai, , U.A.E.

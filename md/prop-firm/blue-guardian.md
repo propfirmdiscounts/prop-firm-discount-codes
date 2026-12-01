@@ -9,7 +9,7 @@ The best current Blue Guardian discount is 35% off with code PFD at checkout, ve
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Blue Guardian
 - Deal last verified: 2026-11-23
-- Trustpilot score: 2.9/5 (2199 reviews)
+- Trustpilot score: 2.9/5 (2205 reviews)
 - Official web: blueguardian.com
 - Email: support@blueguardianfutures.com
 - Address: U.A.E.
@@ -73,12 +73,11 @@ The pricing table covers 46 account options across CFDs and Futures markets. Pri
 | Futures | Direct | $100K | $659 | $428.4 | 35% off | PFD |
 | Futures | Direct | $150K | $824 | $535.6 | 35% off | PFD |
 
-## Current deal: Blue Guardian Black Friday: 35% Off Everything (code PFD)
+## Most recent deal (ended): Blue Guardian Black Friday: 35% Off Everything (code PFD)
 
 - Deal last verified: 2026-11-23
-- Deal ends: 2026-11-30 18:59
+- Deal ends: 2026-11-30 18:59 (ended)
 - Discount: 35% Off
-- Discount code: PFD
 - Applied to: All Futures and CFD accounts
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/
@@ -115,7 +114,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-23 | Blue Guardian Black Friday: 35% Off Everything (code PFD) | 35% Off | 2026-11-30 18:59 | Black Friday | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/ |
+| 2026-11-23 | Blue Guardian Black Friday: 35% Off Everything (code PFD) | 35% Off | 2026-11-30 18:59 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/ |
 | 2026-11-16 | Blue Guardian: 30% Off Every Account This Week (code PFD) | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-every-account/ |
 | 2026-11-16 | Blue Guardian Futures ZERO: 30% Off Launch Sale (code PFD) | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-zero-30-off-launch/ |
 | 2026-11-04 | Blue Guardian 30% Off CFD and Futures Accounts From $54 (code PFD) | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-cfd-futures-accounts/ |

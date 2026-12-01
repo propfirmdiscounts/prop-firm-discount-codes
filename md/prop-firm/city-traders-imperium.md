@@ -6,7 +6,7 @@ City Traders Imperium (CTI) currently lists 62 deals (60 with discount codes). C
 
 - Prop firm: City Traders Imperium (CTI)
 - Deal last verified: 2026-11-26
-- Trustpilot score: 4.3/5 (1645 reviews)
+- Trustpilot score: 4.3/5 (1647 reviews)
 - Official web: citytradersimperium.com
 - Email: support@citytradersimperium.com
 - Address: Dubai Silicon Oasis, DDP, Building A1, Dubai, U.A.E.

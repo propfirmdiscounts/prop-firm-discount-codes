@@ -18,12 +18,11 @@ The best current thePropTrade discount is 20% off with code PFD at checkout, ver
 - Firm page: https://propfirmdiscount.com/prop-firm/the-prop-trade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: thePropTrade Black Friday: 30% Off Three Challenges
+## Most recent deal (ended): thePropTrade Black Friday: 30% Off Three Challenges
 
 - Deal last verified: 2026-11-20
-- Deal ends: 2026-11-30 18:59
+- Deal ends: 2026-11-30 18:59 (ended)
 - Discount: 30% Off
-- Discount code: BLACKTPT
 - Applied to: 1-Step Classic, 2-Steps Classic and Instant Zero, $5K to $100K
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/
@@ -52,6 +51,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-20 | thePropTrade Black Friday: 30% Off Three Challenges | 30% Off | 2026-11-30 18:59 | Black Friday | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/ |
+| 2026-11-20 | thePropTrade Black Friday: 30% Off Three Challenges | 30% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/ |
 | 2026-10-27 | thePropTrade Halloween 20% Off All Programmes | 20% Off | 2026-10-31 19:59 (ended) | Halloween | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-halloween-20-off-all-programmes/ |
 | 2026-10-07 | thePropTrade 22% Off All Challenges | 22% Off | 2026-10-25 (ended) | - | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-22-off-all-challenges/ |

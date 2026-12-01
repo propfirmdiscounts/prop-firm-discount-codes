@@ -9,7 +9,7 @@ The best current Bulenox discount is 89% off with code PFD at checkout, verified
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Bulenox
 - Deal last verified: 2026-10-07
-- Trustpilot score: 4.6/5 (1841 reviews)
+- Trustpilot score: 4.6/5 (1844 reviews)
 - Official web: bulenox.com
 - Email: support@bulenox.com
 - Address: 1201 N Orange St, Suite 7149, Wilmington, 19801, United States

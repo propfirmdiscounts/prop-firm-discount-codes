@@ -11,7 +11,7 @@ The best current Breakout Prop discount is 25% off with code 3GVKFT at checkout,
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Breakout Prop
 - Deal last verified: 2026-11-27
-- Trustpilot score: 4.7/5 (1334 reviews)
+- Trustpilot score: 4.7/5 (1342 reviews)
 - Official web: breakoutprop.com
 - Address: United States
 - Market type: Crypto
@@ -24,8 +24,9 @@ The best current Breakout Prop discount is 25% off with code 3GVKFT at checkout,
 - Deal last verified: 2026-11-27
 - Deal ends: Limited time
 - Discount: 25% Off
-- Discount code: BFCM25
+- Discount code: 3GVKFT
 - Applied to: Entire cart (evaluations and the optional 90/10 profit split upgrade); lower trading fees apply automatically to Turbo, Pro and Classic accounts
+- Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/
 
 ## Breakout Prop deal FAQ
@@ -56,4 +57,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | Breakout Prop: 25% Off Everything, Fees Halved | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/ |
+| 2026-11-27 | Breakout Prop: 25% Off Everything, Fees Halved | 25% Off | Limited time | Black Friday | 3GVKFT | https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/ |

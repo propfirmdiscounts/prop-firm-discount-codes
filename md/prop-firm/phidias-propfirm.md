@@ -1,12 +1,12 @@
 # Phidias Propfirm Discount Code
 
-The best current Phidias Propfirm discount is 90% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Phidias Propfirm currently has 42 deals with discount codes.
+The best current Phidias Propfirm discount is 90% off with code PFD at checkout, verified by the PropFirmDiscount team in November 2026. Phidias Propfirm currently has 43 deals with discount codes.
 
 - Discount code: PFD
 - Discount: 90% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phidias Propfirm
-- Deal last verified: 2026-11-25
+- Deal last verified: 2026-11-30
 - Trustpilot score: 3.0/5 (340 reviews)
 - Official web: phidiaspropfirm.com
 - Address: Gibraltar
@@ -37,34 +37,38 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 
 ## Most recent deal (ended): Phidias Propfirm: Up to 90% Off Every Account (code PFD)
 
-- Deal last verified: 2026-11-25
-- Deal ends: 2026-11-27 17:00 (ended)
+- Deal last verified: 2026-11-30
+- Deal ends: 2026-11-30 17:00 (ended)
 - Discount: 90% Off
-- Applied to: Every account, 25K to 150K
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/
+- Applied to: Every account (25K Express to Live, 50K Fundamental and 50K Premium priced)
+- Event: Cyber Monday
+- Deal url: https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/
 
 ## Phidias Propfirm deal FAQ
 
-**Which plans take the full 90% at Phidias Propfirm?**
+**What does the Phidias Propfirm Cyber Monday final session offer?**
 
-Fundamental and Premium take 90% off. Express to Live takes 85% off, so the up-to ceiling splits by plan.
+Up to 90% Off every account in one final session today. The email prices 3 examples directly: the 25K Express to Live at 85% Off, the 50K Fundamental at 90% Off, the 50K Premium at 90% Off.
 
-**What are the headline prices?**
+**How do I enter the free account giveaway?**
 
-The 25K Express to Live is $41.55 against a $277 list price. The 50K Fundamental is $58 against $580, plus the 50K Premium is $72.30 against $723, each exactly the stated rate off.
+Buy any account today, share the purchase on X, tag @PhidiasPropfirm. The draw holds 20 free accounts, each one an evaluation on the firm. Winners are announced on Wednesday, December 2, by email.
 
-**When does the offer close?**
+**Is a free account guaranteed with my purchase?**
 
-At the closing bell on Friday 27 November 2026 at 5 PM ET, or sooner if the 1,000 accounts at these prices sell first.
+No. The headline wording is can win: every purchase earns a chance in the draw once the share step is done. No purchase is promised a free account.
 
-**Does the offer change trading rules?**
+**When does the final session end?**
 
-No. The discount lowers entry cost only; it does not reduce trading risk or change the accounts' own terms, such as the Express payout design.
+The session ends at 5 PM ET on 30 Nov 2026. The 360 Express to Live accounts left line is an allocation count, not a second deadline.
 
-**How is the firm rated?**
+**Which platforms can I pick at checkout?**
 
-Trustpilot 3 out of 5 from 337 reviews as of November 2026, a middling score.
+The platform is picked at checkout: Tradovate (with NinjaTrader plus TradingView), Rithmic or DeepCharts. Payment is one-time, with activation included.
+
+**What does the 25K Express to Live path look like?**
+
+As the firm states it: a $1,500 target on the evaluation against a $500 static drawdown, the same target again on the cash account, then a $1,000 bonus payout of which $800 is the trader's, with Day 1 payout possible, then daily uncapped payouts.
 
 ## Deals (last 2 months, newest first)
 
@@ -72,6 +76,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Phidias Propfirm: Up to 90% Off Every Account (code PFD) | 90% Off | 2026-11-30 17:00 (ended) | Cyber Monday | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/ |
 | 2026-11-25 | Phidias Propfirm: Up to 90% Off Every Account (code PFD) | 90% Off | 2026-11-27 17:00 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/ |
 | 2026-11-11 | Phidias Propfirm: 85% Off Every 150K Account (code PFD) | 85% Off | 2026-11-24 (ended) | Veterans Day | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-85-off-150k-veterans-day/ |
 | 2026-11-02 | Phidias Propfirm Up to 80% Off Every Account (code PFD) | 80% Off | 2026-11-10 (ended) | - | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-every-account/ |

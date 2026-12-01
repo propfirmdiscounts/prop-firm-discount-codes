@@ -16,12 +16,11 @@ The best current Bullwaves Prime discount is 10% off with code PFD at checkout, 
 - Firm page: https://propfirmdiscount.com/prop-firm/bullwaves/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Bullwaves Prime Cyber Monday: 65% Off Every Challenge
+## Most recent deal (ended): Bullwaves Prime Cyber Monday: 65% Off Every Challenge
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-11-30 19:00
+- Deal ends: 2026-11-30 19:00 (ended)
 - Discount: 65% Off
-- Discount code: CYB65
 - Applied to: Every challenge (plus guaranteed entry to the PS5 + GTA VI draw with every purchase)
 - Event: Cyber Monday
 - Deal url: https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/
@@ -58,7 +57,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | Bullwaves Prime Cyber Monday: 65% Off Every Challenge | 65% Off | 2026-11-30 19:00 | Cyber Monday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/ |
+| 2026-11-30 | Bullwaves Prime Cyber Monday: 65% Off Every Challenge | 65% Off | 2026-11-30 19:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/ |
 | 2026-11-16 | Bullwaves Prime Black Friday: 60% Off Everything | 60% Off | 2026-11-30 | Black Friday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-black-friday-go-big-60-off/ |
 | 2026-11-12 | Bullwaves Prime: 65% Off Everything, Early Bird | 65% Off | 2026-11-15 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-65-off-everything-black-friday/ |
 | 2026-10-23 | Bullwaves Prime 35% Off All Prime Challenges Halloween | 35% Off | 2026-10-31 (ended) | Halloween | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-35-off-all-prime-challenges-halloween/ |

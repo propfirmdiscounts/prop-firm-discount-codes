@@ -4,7 +4,7 @@ OFP Funding currently lists 60 deals (59 with discount codes). Compare available
 
 - Prop firm: OFP Funding
 - Deal last verified: 2026-11-27
-- Trustpilot score: 2.3/5 (4450 reviews)
+- Trustpilot score: 2.3/5 (4455 reviews)
 - Official web: ofpfunding.com
 - Email: support@ofpfunding.com
 - Address: United Kingdom
@@ -12,12 +12,11 @@ OFP Funding currently lists 60 deals (59 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/ofpfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/ofp-funding/
 
-## Current deal: OFP Funding Black Friday: 60% Off Every Instant Account
+## Most recent deal (ended): OFP Funding Black Friday: 60% Off Every Instant Account
 
 - Deal last verified: 2026-11-27
-- Deal ends: 2026-11-30 17:59
+- Deal ends: 2026-11-30 17:59 (ended)
 - Discount: 60% Off
-- Discount code: BLACK60
 - Applied to: Instant accounts only, every size
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/
@@ -50,7 +49,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | OFP Funding Black Friday: 60% Off Every Instant Account | 60% Off | 2026-11-30 17:59 | Black Friday | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/ |
+| 2026-11-27 | OFP Funding Black Friday: 60% Off Every Instant Account | 60% Off | 2026-11-30 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/ |
 | 2026-11-23 | OFP Funding 50% Off Every Account – Black Friday | 50% Off | 2026-11-26 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-50-off-every-account-black-friday/ |
 | 2026-11-10 | OFP Funding: 55% Off Everything + Free Account | 55% Off | 2026-11-15 (ended) | - | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-55-off-everything-free-account/ |
 | 2026-11-02 | OFP Funding 45% Off Everything Plus BOGO | 45% Off | 2026-11-08 (ended) | - | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-45-percent-off-everything-bogo/ |

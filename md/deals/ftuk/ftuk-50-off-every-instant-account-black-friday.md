@@ -22,11 +22,11 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
+| [FTUK 50% Off All Instant Plans – Cyber Monday](https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-all-instant-plans-cyber-monday/) | Flash Sale | 50% Off | 2026-11-30 18:59 (ended) |
 | [FTUK Black Friday: 50% Off All Instant Plans + BOGO](https://propfirmdiscount.com/deals/ftuk/ftuk-black-friday-50-off-all-instant-plans-bogo/) | Black Friday | 50% Off | 2026-11-26 19:00 (ended) |
 | [FTUK Instant PRO Launch: 50% Off All Sizes](https://propfirmdiscount.com/deals/ftuk/ftuk-instant-pro-launch-50-off/) | - | 50% Off | Limited time |
 | [FTUK: 35% Off Flex Activation](https://propfirmdiscount.com/deals/ftuk/ftuk-flex-activation-35-off-black-friday/) | Black Friday | 35% Off | Limited time |
 | [FTUK Black Friday: 40% Off Instant + Free Retake](https://propfirmdiscount.com/deals/ftuk/ftuk-early-black-friday-40-off-instant-retake/) | Black Friday | 40% Off | Limited time |
-| [FTUK: 50% Off Every Instant Funding Size](https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-every-instant-funding-size/) | - | 50% Off | Limited time |
 
 ## Frequently Asked Questions
 

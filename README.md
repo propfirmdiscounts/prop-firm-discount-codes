@@ -8,7 +8,7 @@
 ## Top Prop Firm Discount Codes by Discount
 
 <!-- pfd-top-code (auto-updated each sync) -->
-As of 2026-11, the biggest verified prop firm discount codes are 90% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFD at Funded Hero, 50% OFF with code PFDC at E8 Markets, 50% OFF with code PFD1 at TX3 Funding, and 35% OFF with code PFD at AquaFunded.
+As of 2026-12, the biggest verified prop firm discount codes are 90% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFD at Funded Hero, 50% OFF with code PFDC at E8 Markets, 50% OFF with code PFD1 at TX3 Funding, and 35% OFF with code PFD at AquaFunded.
 
 Explore the highest recorded discount rates across tracked proprietary trading firms. Compare verified discount codes, their associated discounts, and links to each firm's dedicated data page. Discount information is maintained separately from individual campaign offers, which may have different terms and expiration dates.
 

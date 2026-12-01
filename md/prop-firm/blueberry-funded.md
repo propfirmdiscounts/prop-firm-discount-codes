@@ -6,7 +6,7 @@ Blueberry Funded currently lists 64 deals with discount code. Compare available 
 
 - Prop firm: Blueberry Funded
 - Deal last verified: 2026-11-30
-- Trustpilot score: 3.4/5 (1791 reviews)
+- Trustpilot score: 3.4/5 (1793 reviews)
 - Official web: blueberryfunded.com
 - Address: Australia
 - Market type: Forex/CFD

@@ -1,6 +1,6 @@
 # CK PropFirm Discount Code
 
-CK PropFirm currently lists 55 deals (54 with discount codes). Compare available promotions below to find the latest savings on CK PropFirm challenge accounts, checked November 2026 by the PropFirmDiscount team.
+CK PropFirm currently lists 56 deals (55 with discount codes). Compare available promotions below to find the latest savings on CK PropFirm challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
 > CK Capital is a premium proprietary trading evaluation firm dedicated to discovering, developing, and scaling trading talent through a structured and transparent two-step evaluation process. This includes the CK Capital Challenge followed by a Verification stage, designed to assess consistency, discipline, and professional risk management. We offer traders access to capital allocation of up to $1.2 million, empowering them to grow responsibly while trading under clearly defined rules. Our evaluation model is built to support sustainable performance rather than short-term speculation. Traders can operate on industry-standard platforms such as MT5 and TradeLocker, with access to multiple markets including Forex, Crypto, and Commodities. We provide a competitive payout model with profit splits of up to 100%, rewarding traders fairly for their performance. At CK Capital, integrity, transparency, and trader success are at the core of everything we do. With 24/7 support, clear guidelines, and a professional trading environment, we are committed to helping both experienced traders and emerging talent refine their strategies and reach their full potential.
 
@@ -9,8 +9,8 @@ CK PropFirm currently lists 55 deals (54 with discount codes). Compare available
 > CK PropFirm is the new brand name of CK Capital following its rebrand.
 
 - Prop firm: CK PropFirm
-- Deal last verified: 2026-11-25
-- Trustpilot score: 2.8/5 (437 reviews)
+- Deal last verified: 2026-11-30
+- Trustpilot score: 2.8/5 (436 reviews)
 - Official web: ckpropfirm.com
 - Email: service@ckcapital.co.uk
 - Address: 1 Allied Business Centre, Harpenden, AL5 4UT, United Kingdom
@@ -18,39 +18,41 @@ CK PropFirm currently lists 55 deals (54 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/ckcapital
 - Firm page: https://propfirmdiscount.com/prop-firm/ckcapital/
 
-## Most recent deal (ended): CK PropFirm Black Friday: 30% Off All Challenges
+## Current deal: CK PropFirm Cyber Monday: 70% Off + Free Reset
 
-- Deal last verified: 2026-11-25
-- Deal ends: 2026-11-29 23:59 (ended)
-- Discount: 30% Off
-- Applied to: All challenges
-- Deal url: https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/
+- Deal last verified: 2026-11-30
+- Deal ends: 2026-12-02
+- Discount: 70% Off
+- Discount code: CYBER
+- Applied to: Any account size and challenge type, excluding Instant (free reset included)
+- Event: Cyber Monday
+- Deal url: https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/
 
 ## CK PropFirm deal FAQ
 
-**What does the CK PropFirm Black Friday deal take off?**
+**What does the CK PropFirm Cyber Monday deal include?**
 
-The deal takes 30% off all challenges. On the stated rate, you pay 70% of the list price at checkout.
+It includes 70% Off any account size and challenge type, excluding Instant accounts, plus a free reset tied to using the deal code at checkout.
 
-**Which challenges does the deal cover?**
+**How does the free reset work?**
 
-Every challenge in the range carries the same 30% rate. The choice stays about account size and rules rather than about which line is discounted.
+If you fail Phase 2 of the evaluation, the reset lets you go back and retry Phase 1 without paying for a new attempt. It does not waive either stage and terms and conditions apply.
 
-**How do I apply the discount code?**
+**Are Instant accounts part of the offer?**
 
-Enter the deal code at checkout to apply the cut. Check that the discounted total shows before you pay.
+No. Instant accounts are excluded; the discount and the reset apply to the firm's evaluation challenges.
 
-**When does the offer end?**
+**How long does the offer run?**
 
-2 end dates are printed: the offer is described as live until 30 November 2026, with validity also stated to 29 November 2026 at 23:59. Plan around the earlier date and buy by 29 November 2026 at 23:59.
+The window is 48 hours only, closing 2 Dec 2026.
 
-**Does the deal change the evaluation rules or lower the risk?**
+**How do I apply the discount?**
 
-No. The promotion only reduces entry cost and does not reduce trading risk. The evaluation rules, the drawdown limits and the market risk on each challenge stay exactly as they are.
+Pick your account size and challenge type on the CK PropFirm site, then enter the deal code at checkout and check the reduced total before paying.
 
-**What does Trustpilot show for CK PropFirm?**
+**Does the discount change the evaluation rules?**
 
-Trustpilot shows 2.8/5 from 435 reviews as of November 2026. That is a low score, so read the reviews beside the discount before you buy.
+No. The offer changes the price and adds a reset; the Challenge and Verification stages still have to be passed under the firm's rules.
 
 ## Deals (last 2 months, newest first)
 
@@ -58,6 +60,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | CK PropFirm Cyber Monday: 70% Off + Free Reset | 70% Off | 2026-12-02 | Cyber Monday | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/ |
 | 2026-11-25 | CK PropFirm Black Friday: 30% Off All Challenges | 30% Off | 2026-11-29 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/ |
 | 2026-11-16 | CK PropFirm Flash Sale: 85% Off All Evaluations | 85% Off | Limited time | Flash Sale | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-flash-85-off-evaluations/ |
 | 2026-11-11 | CK PropFirm Black Friday: 80% Off All Challenges | 80% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-80-off-all-challenges/ |

@@ -14,12 +14,11 @@ Tradexprop currently lists 21 deals (20 with discount codes). Compare available 
 - Active deal url: https://propfirmdiscount.com/go/tradexprop
 - Firm page: https://propfirmdiscount.com/prop-firm/tradexprop/
 
-## Current deal: Tradexprop Black Friday: 25% Off Instant Funding
+## Most recent deal (ended): Tradexprop Black Friday: 25% Off Instant Funding
 
 - Deal last verified: 2026-11-17
-- Deal ends: 2026-11-30 18:59
+- Deal ends: 2026-11-30 18:59 (ended)
 - Discount: 25% Off
-- Discount code: BF25
 - Applied to: Instant Funding Plans
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/tradexprop/tradexprop-black-friday-25-off-instant-funding/
@@ -52,7 +51,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-17 | Tradexprop Black Friday: 25% Off Instant Funding | 25% Off | 2026-11-30 18:59 | Black Friday | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-black-friday-25-off-instant-funding/ |
-| 2026-11-16 | Tradexprop Black Friday: 40% Off Evaluations | 40% Off | 2026-11-30 18:59 | Black Friday | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-black-friday-40-off-evaluations/ |
+| 2026-11-17 | Tradexprop Black Friday: 25% Off Instant Funding | 25% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-black-friday-25-off-instant-funding/ |
+| 2026-11-16 | Tradexprop Black Friday: 40% Off Evaluations | 40% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-black-friday-40-off-evaluations/ |
 | 2026-10-09 | Tradexprop Halloween Promo: 20% Off Instant Funding | 20% Off | 2026-10-25 (ended) | Halloween | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-halloween-promo-20-off-instant-funding/ |
 | 2026-10-09 | Tradexprop Halloween Sale: 40% Off Evaluation Accounts | 40% Off | 2026-10-25 (ended) | Halloween | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-halloween-sale-40-off-evaluation/ |

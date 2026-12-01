@@ -1,6 +1,6 @@
 # All Prop Firm Codes - directory of every firm with a live code
 
-48 prop firms have a verified standing discount code right now; the biggest are Phidias Propfirm code **PFD** — 90% off, Bulenox code **PFD** — 89% off, FundingTraders code **PFD** — 81% off, Earn2Trade code **PFD** — 70% off, and Funded Hero Futures code **PFD** — 70% off. Every code is listed below, alphabetical by firm.
+48 prop firms have a verified standing discount code right now; the biggest are Phidias Propfirm code **PFD** — 90% off, Bulenox code **PFD** — 89% off, FundingTraders code **PFD** — 81% off, Doji Funding code **PFD** — 70% off, and Earn2Trade code **PFD** — 70% off. Every code is listed below, alphabetical by firm.
 
 > Alphabetical directory of every firm with a verified standing exclusive code. Source: https://propfirmdiscount.com/api/prop-firm-codes/
 
@@ -14,23 +14,23 @@ The complete PropFirmDiscount directory: 247 prop firm brands, 100 of them carry
 
 ### Featured Prop Firms
 
-- [E8 Markets](https://propfirmdiscount.com/prop-firm/e8-funding/) — 4 (Based on 3,310 reviews)
-- [Finotive Funding](https://propfirmdiscount.com/prop-firm/finotive-funding/) — 3.5 (Based on 1,083 reviews)
-- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 58,083 reviews)
-- [FundedNext](https://propfirmdiscount.com/prop-firm/fundednext/) — 4.5 (Based on 84,950 reviews)
+- [E8 Markets](https://propfirmdiscount.com/prop-firm/e8-funding/) — 4 (Based on 3,311 reviews)
+- [Finotive Funding](https://propfirmdiscount.com/prop-firm/finotive-funding/) — 3.4 (Based on 1,089 reviews)
+- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 58,484 reviews)
+- [FundedNext](https://propfirmdiscount.com/prop-firm/fundednext/) — 4.5 (Based on 85,245 reviews)
 
 ### Highest Trustpilot Scores
 
-- [My Funded Futures](https://propfirmdiscount.com/prop-firm/my-funded-futures/) — 4.9 (Based on 23,207 reviews)
-- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 58,083 reviews)
-- [Top One Futures](https://propfirmdiscount.com/prop-firm/top-one-futures/) — 4.8 (Based on 5,579 reviews)
-- [Klein Funding](https://propfirmdiscount.com/prop-firm/klein-funding/) — 4.8 (Based on 484 reviews)
-- [The5ers](https://propfirmdiscount.com/prop-firm/the5ers/) — 4.7 (Based on 44,901 reviews)
-- [OneUp Trader](https://propfirmdiscount.com/prop-firm/oneup-trader/) — 4.7 (Based on 2,835 reviews)
-- [Breakout Prop](https://propfirmdiscount.com/prop-firm/breakout-prop/) — 4.7 (Based on 1,334 reviews)
-- [Tradeify](https://propfirmdiscount.com/prop-firm/tradeify/) — 4.6 (Based on 7,818 reviews)
-- [Hola Prime](https://propfirmdiscount.com/prop-firm/hola-prime/) — 4.6 (Based on 4,428 reviews)
-- [Bulenox](https://propfirmdiscount.com/prop-firm/bulenox/) — 4.6 (Based on 1,841 reviews)
+- [My Funded Futures](https://propfirmdiscount.com/prop-firm/my-funded-futures/) — 4.9 (Based on 23,287 reviews)
+- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 58,484 reviews)
+- [Top One Futures](https://propfirmdiscount.com/prop-firm/top-one-futures/) — 4.8 (Based on 5,618 reviews)
+- [Klein Funding](https://propfirmdiscount.com/prop-firm/klein-funding/) — 4.8 (Based on 485 reviews)
+- [The5ers](https://propfirmdiscount.com/prop-firm/the5ers/) — 4.7 (Based on 45,677 reviews)
+- [OneUp Trader](https://propfirmdiscount.com/prop-firm/oneup-trader/) — 4.7 (Based on 2,841 reviews)
+- [Breakout Prop](https://propfirmdiscount.com/prop-firm/breakout-prop/) — 4.7 (Based on 1,342 reviews)
+- [Tradeify](https://propfirmdiscount.com/prop-firm/tradeify/) — 4.6 (Based on 7,872 reviews)
+- [Hola Prime](https://propfirmdiscount.com/prop-firm/hola-prime/) — 4.6 (Based on 4,462 reviews)
+- [Bulenox](https://propfirmdiscount.com/prop-firm/bulenox/) — 4.6 (Based on 1,844 reviews)
 
 ### [Check All Prop Firm Reviews](/prop-firm-reviews/)
 
@@ -38,17 +38,17 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 
 | Prop firm | Code | Discount | Validity | Last deal | Event | Deals this year / total | Firm page |
 |---|---|---|---|---|---|---|---|
-| AquaFunded | PFD | 35% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/) | Cyber Monday | 35 / 69 | https://propfirmdiscount.com/prop-firm/aquafunded/ |
+| AquaFunded | PFD | 35% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/) | Cyber Monday | 36 / 70 | https://propfirmdiscount.com/prop-firm/aquafunded/ |
 | Atlas Funded | PFD | 50% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/) | Cyber Monday | 22 / 47 | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
 | Blue Guardian | PFD | 35% | standing | 2026-11-23 · [deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/) | Black Friday | 24 / 34 | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
 | Blue Guardian Futures | PFD | 35% | standing | 2026-06-22 · [deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-40-off-anniversary/) | - | 10 / 19 | https://propfirmdiscount.com/prop-firm/blue-guardian-futures/ |
-| Breakout Prop | 3GVKFT | 25% | standing | 2026-11-27 · [deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/) | - | 4 / 7 | https://propfirmdiscount.com/prop-firm/breakout-prop/ |
+| Breakout Prop | 3GVKFT | 25% | standing | 2026-11-27 · [deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/) | Black Friday | 4 / 7 | https://propfirmdiscount.com/prop-firm/breakout-prop/ |
 | Bulenox | PFD | 89% | standing | 2026-10-07 · [deal](https://propfirmdiscount.com/deals/bulenox/bulenox-91-off-option-1-qualification/) | - | 11 / 12 | https://propfirmdiscount.com/prop-firm/bulenox/ |
 | BullRush Prop | 7XTG8N | 5% | standing | 2026-11-28 · [deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/) | Black Friday | 3 / 9 | https://propfirmdiscount.com/prop-firm/bullrush/ |
 | Bullwaves Prime | PFD | 10% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/) | Cyber Monday | 16 / 25 | https://propfirmdiscount.com/prop-firm/bullwaves/ |
 | Crypto Fund Trader | platinum5 | 5% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/) | Cyber Monday | 7 / 9 | https://propfirmdiscount.com/prop-firm/crypto-fund-trader/ |
 | Direct Funded Trader | PFD | 50% | standing | 2026-11-24 · [deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/) | - | 7 / 12 | https://propfirmdiscount.com/prop-firm/direct-funded-trader/ |
-| Doji Funding | PFD | 60% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/) | Black Friday | 5 / 5 | https://propfirmdiscount.com/prop-firm/doji-funding/ |
+| Doji Funding | PFD | 70% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/) | Cyber Monday | 6 / 6 | https://propfirmdiscount.com/prop-firm/doji-funding/ |
 | Dominion Funding | PFD5PC | 5% | standing | 2026-11-05 · [deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/) | Black Friday | 15 / 23 | https://propfirmdiscount.com/prop-firm/dominion-funding/ |
 | E8 Markets | PFDC | 50% | standing | 2026-11-26 · [deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/) | Black Friday | 16 / 20 | https://propfirmdiscount.com/prop-firm/e8-funding/ |
 | Earn2Trade | PFD | 70% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) | Black Friday | 13 / 20 | https://propfirmdiscount.com/prop-firm/earn2trade/ |
@@ -62,7 +62,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | Funded Elite | AFF1864062 | 10% | standing | 2026-11-23 · [deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-black-friday-up-to-60-off/) | Black Friday | 32 / 41 | https://propfirmdiscount.com/prop-firm/funded-elite/ |
 | Funded Hero | PFD | 65% | standing | 2026-11-04 · [deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/) | - | 44 / 47 | https://propfirmdiscount.com/prop-firm/funded-hero/ |
 | Funded Hero Futures | PFD | 70% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/) | - | 11 / 13 | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
-| Funded Trading Plus | PFD | 20% | standing | 2026-11-24 · [deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-40-off-instant-funding/) | Black Friday | 48 / 67 | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
+| Funded Trading Plus | PFD | 20% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/) | Cyber Monday | 49 / 68 | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
 | FundedNext | PFDC | 20% | standing | 2026-11-23 · [deal](https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/) | Black Friday | 23 / 35 | https://propfirmdiscount.com/prop-firm/fundednext/ |
 | FundedNext Futures | PFDC | 20% | standing | 2026-10-22 · [deal](https://propfirmdiscount.com/deals/fundednext-futures/fundednext-futures-50k-direct-169-99/) | - | 5 / 16 | https://propfirmdiscount.com/prop-firm/fundednext-futures/ |
 | Fundex | PFD | 10% | standing | 2026-10-09 · [deal](https://propfirmdiscount.com/deals/fundex/fundex-20-off-1-step-evaluation/) | - | 4 / 4 | https://propfirmdiscount.com/prop-firm/fundex/ |
@@ -72,7 +72,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | Instant Funding | PFD | 20% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/) | Cyber Monday | 35 / 41 | https://propfirmdiscount.com/prop-firm/instant-funding/ |
 | Klein Funding | PFD | 30% | standing | 2026-11-16 · [deal](https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/) | Black Friday | 2 / 8 | https://propfirmdiscount.com/prop-firm/klein-funding/ |
 | Lucid Trading | PFD | 35% | standing | 2026-11-06 · [deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/) | Flash Sale | 12 / 25 | https://propfirmdiscount.com/prop-firm/lucid-trading/ |
-| Phidias Propfirm | PFD | 90% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/) | Black Friday | 36 / 42 | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
+| Phidias Propfirm | PFD | 90% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/) | Cyber Monday | 37 / 43 | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
 | Phoenix Trader Funding | PFD | 30% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/) | Black Friday | 24 / 25 | https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/ |
 | PipFarm | PFDC | 30% | standing | 2026-11-20 · [deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/) | Black Friday | 48 / 71 | https://propfirmdiscount.com/prop-firm/pipfarm/ |
 | QT Funded | PFDDEAL | 50% | standing | 2026-11-16 · [deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) | Black Friday | 43 / 66 | https://propfirmdiscount.com/prop-firm/qt-funded/ |
