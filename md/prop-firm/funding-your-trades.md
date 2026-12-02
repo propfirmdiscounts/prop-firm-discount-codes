@@ -18,12 +18,11 @@ The best current Funding Your Trades discount is 2% off with code PFD at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/funding-your-trades/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Funding Your Trades Cyber Monday: 55% Off Everything
+## Most recent deal (ended): Funding Your Trades Cyber Monday: 55% Off Everything
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01
+- Deal ends: 2026-12-01 (ended)
 - Discount: 55% Off
-- Discount code: CYBERMONDAY
 - Applied to: Everything - buy 1 get 3, 3 accounts for one price
 - Event: Cyber Monday
 - Deal url: https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/
@@ -64,7 +63,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | Funding Your Trades Cyber Monday: 55% Off Everything | 55% Off | 2026-12-01 | Cyber Monday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/ |
+| 2026-11-30 | Funding Your Trades Cyber Monday: 55% Off Everything | 55% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/ |
 | 2026-11-21 | Funding Your Trades Black Friday: 50% Off, Pay 2 Get 5 | 50% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/ |
 | 2026-11-16 | Funding Your Trades Black Friday: 35% Off + BOGO | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/ |
 | 2026-11-05 | Funding Your Trades Diwali 45% Off + Buy 1 Get 3 | 45% Off | 2026-11-12 (ended) | Diwali | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-diwali-45-off-buy-1-get-3/ |

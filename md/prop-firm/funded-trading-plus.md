@@ -45,12 +45,11 @@ The pricing table covers 14 account options across the CFDs market. Prices shown
 | 2-Step Classic | $50K | $319 | $255.2 | 20% off | PFD |
 | 2-Step Classic | $100K | $549 | $439.2 | 20% off | PFD |
 
-## Current deal: Funded Trading Plus: 40% Off Instant Funding, Cyber Monday
+## Most recent deal (ended): Funded Trading Plus: 40% Off Instant Funding, Cyber Monday
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01
+- Deal ends: 2026-12-01 (ended)
 - Discount: 40% Off
-- Discount code: INSTANT40
 - Applied to: Instant Funding accounts, every account size
 - Event: Cyber Monday
 - Deal url: https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/
@@ -87,7 +86,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% Off | 2026-12-01 | Cyber Monday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
+| 2026-11-30 | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
 | 2026-11-24 | Funded Trading Plus Black Friday: 40% Off Instant | 40% Off | 2026-11-25 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-40-off-instant-funding/ |
 | 2026-11-22 | Funded Trading Plus Black Friday: 35% Off $25K-$50K | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k-2/ |
 | 2026-11-21 | Funded Trading Plus Black Friday: 35% Off $25K-$50K | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k/ |

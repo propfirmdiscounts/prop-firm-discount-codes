@@ -9,7 +9,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
 | 2026-12-01 | Bullwaves Prime | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
-| 2026-12-01 | City Traders Imperium (CTI) | City Traders Imperium (CTI) Christmas: 15% Off 1-Step $5K | 15% OFF | 2026-12-02 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-1-step-5k-christmas-day-1/ |
+| 2026-12-01 | City Traders Imperium (CTI) | City Traders Imperium (CTI) Christmas: 15% Off 1-Step $5K | 15% OFF | 2026-12-02 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-1-step-5k-christmas-day-1/ |
 | 2026-12-01 | RebelsFunding | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-01-05 | Upcomers | Upcomers Christmas Sale: 85% OFF Entry Fee + BOGO Account | 85% OFF | Ended | - | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-sale-85-off-bogo-2/ |
 | 2025-12-30 | Equity Edge | Equity Edge Holiday Promotion: $100K Instant Funded Account for $64 | Only $64 | Ended | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-holiday-promotion-100k-instant-funded/ |

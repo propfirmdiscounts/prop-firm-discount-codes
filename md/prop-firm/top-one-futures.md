@@ -1,9 +1,9 @@
 # Top One Futures Discount Code
 
-The best current Top One Futures discount is 65% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Top One Futures currently has 16 deals (13 with discount codes).
+The best current Top One Futures discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Top One Futures currently has 16 deals (13 with discount codes).
 
 - Discount code: PFD
-- Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Top One Futures
 - Deal last verified: 2026-12-01
@@ -17,28 +17,28 @@ The best current Top One Futures discount is 65% off with code PFD at checkout, 
 
 ## Top One Futures challenge account pricing
 
-The Top One Futures discount code PFD offers 65% off eligible accounts. Select your account type and size below to view the discounted price.
+The Top One Futures discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 16 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Elite Daily | $25K | $178 | $62.3 | 65% off | PFD |
-| Elite Daily | $50K | $218 | $76.3 | 65% off | PFD |
-| Elite Daily | $100K | $398 | $139.3 | 65% off | PFD |
-| Elite Daily | $150K | $549 | $192.2 | 65% off | PFD |
-| Elite Access | $25K | $139 | $48.7 | 65% off | PFD |
-| Elite Access | $50K | $218 | $76.3 | 65% off | PFD |
-| Elite Access | $100K | $259 | $90.7 | 65% off | PFD |
-| Elite Access | $150K | $359 | $125.7 | 65% off | PFD |
-| INSTANT Sim Funded | $25K | $419 | $146.7 | 65% off | PFD |
-| INSTANT Sim Funded | $50K | $679 | $237.7 | 65% off | PFD |
-| INSTANT Sim Funded | $100K | $821 | $287.4 | 65% off | PFD |
-| INSTANT Sim Funded | $150K | $939 | $328.7 | 65% off | PFD |
-| IGNITE Instant Funding | $25K | $218 | $76.3 | 65% off | PFD |
-| IGNITE Instant Funding | $50K | $398 | $139.3 | 65% off | PFD |
-| IGNITE Instant Funding | $100K | $563 | $197.1 | 65% off | PFD |
-| IGNITE Instant Funding | $150K | $799 | $279.7 | 65% off | PFD |
+| Elite Daily | $25K | $178 | $89 | 50% off | PFD |
+| Elite Daily | $50K | $218 | $109 | 50% off | PFD |
+| Elite Daily | $100K | $398 | $199 | 50% off | PFD |
+| Elite Daily | $150K | $549 | $274.5 | 50% off | PFD |
+| Elite Access | $25K | $139 | $69.5 | 50% off | PFD |
+| Elite Access | $50K | $218 | $109 | 50% off | PFD |
+| Elite Access | $100K | $259 | $129.5 | 50% off | PFD |
+| Elite Access | $150K | $359 | $179.5 | 50% off | PFD |
+| INSTANT Sim Funded | $25K | $419 | $209.5 | 50% off | PFD |
+| INSTANT Sim Funded | $50K | $679 | $339.5 | 50% off | PFD |
+| INSTANT Sim Funded | $100K | $821 | $410.5 | 50% off | PFD |
+| INSTANT Sim Funded | $150K | $939 | $469.5 | 50% off | PFD |
+| IGNITE Instant Funding | $25K | $218 | $109 | 50% off | PFD |
+| IGNITE Instant Funding | $50K | $398 | $199 | 50% off | PFD |
+| IGNITE Instant Funding | $100K | $563 | $281.5 | 50% off | PFD |
+| IGNITE Instant Funding | $150K | $799 | $399.5 | 50% off | PFD |
 
 ## Current deal: Top One Futures December Deals: 50% Off Ignite (code PFD)
 

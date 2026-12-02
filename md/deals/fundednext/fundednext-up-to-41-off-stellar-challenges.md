@@ -25,8 +25,8 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | Title | Event | Discount | Expires |
 |---|---|---|---|
 | [FundedNext Black Friday: Buy One Stellar, Get One Free](https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/) | Black Friday | BOGO | Limited time |
-| [FundedNext November 30% Off All Stellar Instant Accounts](https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/) | - | 30% Off | Limited time |
-| [FundedNext November Up to 41% Off Stellar Challenges](https://propfirmdiscount.com/deals/fundednext/fundednext-november-41-off-stellar-challenge-accounts/) | - | 41% Off | Limited time |
+| [FundedNext November 30% Off All Stellar Instant Accounts](https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/) | - | 30% Off | Ended |
+| [FundedNext November Up to 41% Off Stellar Challenges](https://propfirmdiscount.com/deals/fundednext/fundednext-november-41-off-stellar-challenge-accounts/) | - | 41% Off | Ended |
 | [FundedNext Halloween 20% Off Stellar Accounts From $29.99](https://propfirmdiscount.com/deals/fundednext/fundednext-halloween-20-off-stellar-accounts-29-99/) | Halloween | 41% Off | Ended |
 | [FundedNext October Promotion: Stellar Accounts Starting at $29.99](https://propfirmdiscount.com/deals/fundednext/fundednext-october-stellar-accounts-29-99/) | - | 32% Off | Ended |
 

@@ -1,6 +1,6 @@
 # Halloween Prop Firm Discount & 48–72h Flash Codes Prop Firm Deals (2026)
 
-Halloween prop firm deals: October spooky-sale coupons on challenge fees, resets and add-ons — 170 archived offers from 70 firms, dated and verified, so an expiring promo is obvious rather than guessed.
+Halloween prop firm deals: October spooky-sale coupons on challenge fees, resets and add-ons — 171 archived offers from 71 firms, dated and verified, so an expiring promo is obvious rather than guessed.
 
 As of 2026-10-31, the biggest offers: 65% OFF with code UNMATCH at Finotive Funding, 60% OFF with code HALLOWEEN60 at WSFunded, 55% OFF at Bitfunded, 50% OFF at The Trading Pit, and 45% OFF with code INSTANT45 at Funded Trading Plus.
 
@@ -30,6 +30,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-10-28 | Top One Trader | Top One Trader Halloween Up to 70% Off Sitewide | 70% OFF | 2026-10-31 (ended) | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-halloween-70-off-sitewide-mystery-reward/ |
 | 2026-10-28 | Finotive Futures | Finotive Futures Halloween Up to 50% Off Instant Accounts | 50% OFF | 2026-10-31 (ended) | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-halloween-50-off-instant-40-off-one-step/ |
 | 2026-10-28 | Finotive Funding | Finotive Funding Halloween 50% Off All Challenges | 50% OFF | 2026-11-01 00:00 (ended) | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-halloween-50-off-all-challenges/ |
+| 2026-10-28 | IQ Capital | IQ Capital: Buy 3 Get 1 Free This Halloween (code PFD1) | 3+1 | 2026-10-31 18:59 (ended) | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-halloween-buy-3-get-1-free/ |
 | 2026-10-27 | Funded Hero | Funded Hero 70% Off $100K 3-Step Villain Halloween (code PFD) | 70% OFF | 2026-10-31 (ended) | PFD | https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/ |
 | 2026-10-27 | FundedNext | FundedNext Halloween 20% Off Stellar Accounts From $29.99 | 41% OFF | Ended | - | https://propfirmdiscount.com/deals/fundednext/fundednext-halloween-20-off-stellar-accounts-29-99/ |
 | 2026-10-27 | Alpha Funded | Alpha Funded Halloween 70% Off Instant Funding Accounts | 70% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-halloween-70-off-instant-funding/ |
@@ -157,7 +158,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-10-23 | Hola Prime | Hola Prime 35% Off $5K Forex and $25K Future Accounts | 35% OFF | Ended | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-35-off-5k-forex-25k-future/ |
 | 2025-10-23 | Hola Prime | Hola Prime 40% Off $10K to $25K Forex and $50K to $100K Future Accounts | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-40-off-10k-25k-forex-50k-100k-future/ |
 | 2025-10-23 | Hola Prime | Hola Prime 45% Off $50K Forex Evaluation Account | 45% OFF | Ended | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-45-off-50k-forex-account/ |
-| 2025-10-23 | Hola Prime | Hola Prime 50% Off $100K Forex and $150K to $200K Future Accounts | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-off-100k-forex-150k-200k-future/ |
 
 ## About this archive
 

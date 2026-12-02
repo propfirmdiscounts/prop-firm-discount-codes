@@ -1,12 +1,9 @@
 # PipFarm Discount Code
 
-The best current PipFarm discount is 30% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. PipFarm currently has 72 deals (66 with discount codes).
+PipFarm currently lists 72 deals (66 with discount codes). Compare available promotions below to find the latest savings on PipFarm challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
 > Power-up your trading with PipFarm. A revolutionary funded trader program that gives you lifetime powers and perks. Unlock incredible features, more funding, higher leverage and much more.
 
-- Discount code: PFDC
-- Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: PipFarm
 - Deal last verified: 2026-11-30
 - Trustpilot score: 3.5/5 (347 reviews)
@@ -16,7 +13,6 @@ The best current PipFarm discount is 30% off with code PFDC at checkout, verifie
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/pipfarm
 - Firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
-- JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Current deal: PipFarm Perpetuals On Cleo: 80% Off First Challenge
 
@@ -60,5 +56,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-30 | PipFarm Perpetuals On Cleo: 80% Off First Challenge | 80% Off | Limited time | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/ |
-| 2026-11-20 | PipFarm Black Friday: Buy One Get One Free + 25% Off | 25% Off | 2026-12-01 | Black Friday | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/ |
+| 2026-11-20 | PipFarm Black Friday: Buy One Get One Free + 25% Off | 25% Off | 2026-12-01 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/ |
 | 2026-11-09 | PipFarm Classic: 40% Off Pay with Profits Challenges | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/ |

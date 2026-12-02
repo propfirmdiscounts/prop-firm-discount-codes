@@ -14,12 +14,11 @@ BluSky Trading currently lists 47 deals (45 with discount codes). Compare availa
 - Active deal url: https://propfirmdiscount.com/go/bluskypro
 - Firm page: https://propfirmdiscount.com/prop-firm/blusky-trading/
 
-## Current deal: BluSky Trading Black Friday: Propel for $100
+## Most recent deal (ended): BluSky Trading Black Friday: Propel for $100
 
 - Deal last verified: 2026-11-22
-- Deal ends: 2026-12-01 23:59
+- Deal ends: 2026-12-01 23:59 (ended)
 - Discount: Propel for $100
-- Discount code: BF26
 - Applied to: Propel 25K-300K Static, Launch 50K-200K Static, Instant Sim Funded 50K
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-black-friday-propel-100/
@@ -52,5 +51,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-22 | BluSky Trading Black Friday: Propel for $100 | Propel for $100 | 2026-12-01 23:59 | Black Friday | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-black-friday-propel-100/ |
+| 2026-11-22 | BluSky Trading Black Friday: Propel for $100 | Propel for $100 | 2026-12-01 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-black-friday-propel-100/ |
 | 2026-11-11 | BluSky Trading: $120 Off 100K Propel – $100 Total | $120 Off | 2026-11-11 23:59 (ended) | Veterans Day | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-120-off-100k-propel-veterans-day/ |

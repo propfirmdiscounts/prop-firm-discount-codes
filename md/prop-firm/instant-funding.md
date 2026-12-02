@@ -1,6 +1,6 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 41 deals with discount codes.
+The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 42 deals with discount codes.
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
 
@@ -8,7 +8,7 @@ The best current Instant Funding discount is 20% off with code PFD at checkout, 
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Instant Funding
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-02
 - Trustpilot score: 2.8/5 (4394 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
@@ -46,41 +46,40 @@ The pricing table covers 19 account options across the CFDs market. Prices shown
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
 
-## Current deal: Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60%
+## Current deal: Instant Funding: 30% Off Accounts, Free 90% Split Add-On
 
-- Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01
-- Discount: 45% Off
-- Discount code: IFBF3
-- Applied to: Instant Funding Pro accounts (single accounts via the code; bundles of 5 same-size accounts)
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/
+- Deal last verified: 2026-12-02
+- Deal ends: Limited time
+- Discount: 30% Off
+- Discount code: IF90PS
+- Applied to: All Instant Funding programs, excluding Pass Now, Pay Later
+- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/
 
 ## Instant Funding deal FAQ
 
-**What are the 2 ways to save in the Instant Funding Cyber Monday special?**
+**What discount does Instant Funding offer in this promotion?**
 
-A single Instant Funding Pro account takes 45% Off through the extended Black Friday code at checkout. The second route bundles 5 same-size Pro accounts together, saving up to 60% on the bundle total with no code involved.
+Instant Funding takes 30% off the account price across all of its programs, with Pass Now, Pay Later excluded. A 90% profit split add-on is also included free with the account.
 
-**Can the single-account code be combined with a bundle?**
+**Is the 90% profit split part of the 30% discount?**
 
-No. The stated terms give the code to single-account purchases only and say it cannot be combined with bundle discounts. Each route is priced on its own.
+No. The two components stay separate: the 30% comes off the purchase price, while the 90% profit split add-on is a profit split term included at no extra cost. It is not a further discount on the price.
 
-**Does this promotion change the rules on a Pro account?**
+**How do I make sure the add-on is included?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. Each account's own rules and risk limits apply, inside a bundle as much as on a single purchase.
+Choose the account size and make sure the 90% profit split add-on is selected before applying the code at checkout. The add-on is part of the offer only when that selection step is completed first.
 
-**When does the Cyber Monday code expire?**
+**Which Instant Funding programs does this offer exclude?**
 
-The email states the code expires tomorrow at midnight, which counts to 1 December 2026 from the deal date. The special is a Cyber Monday window, so both routes should be treated as closing with it.
+Pass Now, Pay Later is the one exclusion. The offer is available across all other Instant Funding programs.
 
-**How much does a bundle of 5 Pro accounts cost?**
+**Does this Instant Funding promotion change any trading rules?**
 
-The email prices 2 examples: 5 u00d7 $625 Pro accounts at a $128 bundle total against a $220 full price and 5 u00d7 $120,000 Pro accounts at $15,947 against $27,495. Both work out near 42% off; the up to 60% figure is the stated ceiling across sizes. Shown figures are rounded to the nearest dollar, with exact amounts at checkout.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**What should copy traders check before buying a bundle?**
+**When does the Instant Funding offer end?**
 
-The firm states that a copy-trading setup has to follow its copy-trading rules and respect each account's individual risk limits. A bundle holds 5 separate accounts, so those limits apply account by account.
+No closing date is stated for this offer. Terms apply and payouts remain subject to program rules and requirements.
 
 ## Deals (last 2 months, newest first)
 
@@ -88,7 +87,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60% | 45% Off | 2026-12-01 | Cyber Monday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/ |
+| 2026-12-02 | Instant Funding: 30% Off Accounts, Free 90% Split Add-On | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/ |
+| 2026-11-30 | Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60% | 45% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/ |
 | 2026-11-23 | Instant Funding Black Friday: 35% Off Three Programs | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/ |
 | 2026-11-23 | Instant Funding 45% Off Pro and Lite This Black Friday | 45% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-and-lite/ |
 | 2026-11-21 | Instant Funding Black Friday: 40% Off Pro and Lite | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-40-off-pro-lite/ |

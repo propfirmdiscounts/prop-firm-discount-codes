@@ -10,13 +10,11 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: PipFarm
 - Firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
-- Summary: PipFarm Perpetuals launch on Cleo with 80% off a first perpetual futures challenge, verified on 30 Nov 2026; the saving is capped at $200 and the firm's standing code PFDC (30% Off) runs separately.
+- Summary: PipFarm Perpetuals launch on Cleo with 80% off a first perpetual futures challenge, verified on 30 Nov 2026; the saving is capped at $200 and the firm's standing code CLEO (80% Off) runs separately.
 - Discount: 80% Off
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: First perpetual futures challenge (saving capped at $200, once per trader, limited to 300 uses)
 - Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/
-
-Apply code PFDC at checkout for 30% off any PipFarm challenge account — verified to work any time with no expiration date.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
@@ -24,7 +22,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [PipFarm Black Friday: Buy One Get One Free + 25% Off](https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/) | Black Friday | 25% Off | 2026-12-01 |
+| [PipFarm Black Friday: Buy One Get One Free + 25% Off](https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/) | Black Friday | 25% Off | 2026-12-01 (ended) |
 | [PipFarm Classic: 40% Off Pay with Profits Challenges](https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/) | - | 40% Off | Limited time |
 | [PipFarm Halloween 60% Off Challenges Plus Free Power-Up](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-60-off-challenges-free-powerup/) | Halloween | 60% Off | 2026-11-03 (ended) |
 | [PipFarm 50% Off Accounts Up To 50K Plus 50% Balance](https://propfirmdiscount.com/deals/pipfarm/pipfarm-50-off-accounts-50k-extra-balance/) | - | 50% Off | 2026-10-31 (ended) |

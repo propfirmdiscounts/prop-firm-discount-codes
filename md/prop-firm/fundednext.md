@@ -99,5 +99,5 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-12-01 | FundedNext Up to 41% Off Stellar Challenge Accounts | 41% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/ |
 | 2026-11-23 | FundedNext Black Friday: Buy One Stellar, Get One Free | BOGO | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/ |
-| 2026-11-01 | FundedNext November 30% Off All Stellar Instant Accounts | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/ |
-| 2026-11-01 | FundedNext November Up to 41% Off Stellar Challenges | 41% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-november-41-off-stellar-challenge-accounts/ |
+| 2026-11-01 | FundedNext November 30% Off All Stellar Instant Accounts | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/ |
+| 2026-11-01 | FundedNext November Up to 41% Off Stellar Challenges | 41% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-november-41-off-stellar-challenge-accounts/ |

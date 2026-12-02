@@ -1,11 +1,11 @@
 # FundedSquad Discount Code
 
-FundedSquad currently lists 41 deals (37 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked November 2026 by the PropFirmDiscount team.
+FundedSquad currently lists 42 deals (38 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > FundedSquad is a leading prop firm specializing in providing the best instant funding options in the market. With starting prices as low as $249 for a $25,000 account, traders have the unique opportunity to double their initial balance at each milestone. We also offer an exclusive 2-step program with the lowest target in the industry—just 6%. Our accounts range from $10,000 to $200,000, catering to traders at all levels. With over 4 years of experience in the prop trading industry, our team is committed to funding traders worldwide and making professional trading accessible to everyone. At FundedSquad, we’re not just a platform—we're a reliable partner helping traders build successful careers in prop trading.
 
 - Prop firm: FundedSquad
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-01
 - Trustpilot score: 1.8/5 (435 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
@@ -14,36 +14,40 @@ FundedSquad currently lists 41 deals (37 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/fundedsquad
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedsquad/
 
-## Most recent deal (ended): FundedSquad Cyber Monday Offer: 60% Off Instant Models
+## Current deal: FundedSquad Perps Launch: 25% Off All Perps Models
 
-- Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01 03:00 (ended)
-- Discount: 60% Off
-- Applied to: Instant models and Evaluation models
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/
+- Deal last verified: 2026-12-01
+- Deal ends: Limited time
+- Discount: 25% Off
+- Discount code: LAUNCH
+- Applied to: Perps models, 1-Step evaluations, Sprint, Core
+- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/
 
 ## FundedSquad deal FAQ
 
-**How much does the FundedSquad Cyber Monday deal take off?**
+**What does the FundedSquad Perps launch offer include?**
 
-One deal code at checkout takes 60% Off Instant models and 65% Off Evaluation models. The rate follows the model family chosen, so Instant buyers and Evaluation buyers see different percentages under the same offer.
+The launch offer takes 25% off all Perps models. FundedSquad Perps is now live, with 100+ pairs trading 24/7 across crypto, forex, stocks, commodities and indices on Hyperliquid.
 
-**What are the Instant account prices during this offer?**
+**How do I get the 25% launch price?**
 
-The Instant line is priced at 60% Off for this window, with the per-size fees set out in the price table inside the article. Evaluation models carry 65% Off, with no per-account prices stated for that line.
+Choose a Perps model, proceed to checkout and enter the deal code, then confirm the reduced total before paying. The Sprint and Core accounts are priced at their launch prices once the 25% is applied.
 
-**When does the Cyber Monday window end?**
+**What is the difference between the Sprint and Core Perps models?**
 
-The offer is stated as 24 hours only, ending Tuesday, 1 December at 8 AM UK time. Both rates close at that point.
+Both FundedSquad Perps models are 1-Step evaluations with a 3% daily drawdown, a 9% evaluation target and an 80% reward split. They differ on static max drawdown: 3% on Sprint and 5% on Core.
 
-**Does the discount change the Instant account rules?**
+**How much do the $25K Perps accounts cost during the launch?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The firm's published drawdown figures still stand, with max drawdown at 6% trailing on Lite and 5% static on Flex.
+At the $25K size, the Sprint account costs $104.25 against a regular price of $139 and the Core account costs $171.75 against a regular price of $229. Those figures already include the 25% launch discount.
 
-**Is there a free account or buy one get one free element this time?**
+**Does the discount change the Perps evaluation rules?**
 
-No. The Black Friday round on 27 Nov paired its rate with a buy one get one free structure; this Cyber Monday round states no such element, only the two model rates.
+No. The launch offer reduces the purchase price of the Perps evaluations only; drawdown limits, the evaluation target and the reward split stay as stated for each model and a lower entry price does not reduce trading risk.
+
+**When does the FundedSquad Perps launch offer end?**
+
+No end date is stated for the launch offer. The 25% rate applies to all Perps models as part of the Perps launch.
 
 ## Deals (last 2 months, newest first)
 
@@ -51,6 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | FundedSquad Perps Launch: 25% Off All Perps Models | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |
 | 2026-11-30 | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% Off | 2026-12-01 03:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
 | 2026-11-27 | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
 | 2026-11-23 | FundedSquad Up to 65% Off + BOGO – Black Friday | 65% Off | 2026-12-03 07:00 | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-up-to-65-off-bogo-black-friday/ |

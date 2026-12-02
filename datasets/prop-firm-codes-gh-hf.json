@@ -147,7 +147,7 @@
                 "Instant Funding Accounts, Every Account Size"
             ],
             "date_published": "2026-11-30",
-            "date_exp": "2026-12-01",
+            "date_exp": "2026-12-01 (ended)",
             "event": "Cyber Monday",
             "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/"
         },
@@ -279,7 +279,7 @@
                 "Instant Funding Pro Accounts (Single Accounts Via The Code; Bundles Of 5 Same-Size Accounts)"
             ],
             "date_published": "2026-11-30",
-            "date_exp": "2026-12-01",
+            "date_exp": "2026-12-01 (ended)",
             "event": "Cyber Monday",
             "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/"
         },
@@ -333,7 +333,7 @@
         "prop_firm": "Goat Funded Trader",
         "slug": "goat-funded-trader",
         "code": "CSV",
-        "discount": "50%",
+        "discount": "35%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
@@ -345,7 +345,7 @@
                 "All Accounts"
             ],
             "date_published": "2026-11-30",
-            "date_exp": "2026-12-01",
+            "date_exp": "2026-12-01 (ended)",
             "event": "Cyber Monday",
             "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/"
         },
@@ -403,21 +403,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13460,
-            "title": "Buy One Stellar, Get One Free",
+            "deal_id": 13559,
+            "title": "Up to 41% Off Stellar Challenge Accounts",
             "offer_type": "coupon",
-            "discount_value": "BOGO",
+            "discount_value": "41%",
             "scope": [
-                "All Stellar Plans"
+                "Stellar Challenge Accounts, Stellar 2-Step 6K, Stellar 1-Step 6K, Stellar Lite 5K"
             ],
-            "date_published": "2026-11-23",
+            "date_published": "2026-12-01",
             "date_exp": "Limited time",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/"
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/"
         },
         "deal_count": {
-            "total": 35,
-            "this_year": 23,
+            "total": 36,
+            "this_year": 24,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundednext",
@@ -502,21 +502,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13531,
-            "title": "65% Off Every Challenge Plus PS5 Draw Entry",
+            "deal_id": 13564,
+            "title": "30% Off All Accounts in the Christmas Sale",
             "offer_type": "coupon",
-            "discount_value": "65%",
+            "discount_value": "30%",
             "scope": [
-                "Every Challenge (Plus Guaranteed Entry To The Ps5 + Gta Vi Draw With Every Purchase)"
+                "All Accounts"
             ],
-            "date_published": "2026-11-30",
-            "date_exp": "2026-11-30 19:00 (ended)",
-            "event": "Cyber Monday",
-            "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/"
+            "date_published": "2026-12-01",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/"
         },
         "deal_count": {
-            "total": 25,
-            "this_year": 16,
+            "total": 26,
+            "this_year": 17,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/bullwaves",
@@ -774,7 +774,7 @@
                 "Everything - Buy 1 Get 3, 3 Accounts For One Price"
             ],
             "date_published": "2026-11-30",
-            "date_exp": "2026-12-01",
+            "date_exp": "2026-12-01 (ended)",
             "event": "Cyber Monday",
             "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/"
         },
@@ -795,25 +795,25 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "35%",
+        "discount": "25%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13455,
-            "title": "35% Off Everything This Black Friday",
+            "deal_id": 13560,
+            "title": "25% Off All Accounts - Futures and CFDs",
             "offer_type": "coupon",
-            "discount_value": "35%",
+            "discount_value": "25%",
             "scope": [
-                "All Futures And Cfd Accounts"
+                "All Accounts - Futures (From $49) And Cfds (From $20, With A 200% Refund On Cfd Accounts)"
             ],
-            "date_published": "2026-11-23",
-            "date_exp": "2026-11-30 18:59 (ended)",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/"
+            "date_published": "2026-12-01",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/"
         },
         "deal_count": {
-            "total": 34,
-            "this_year": 24,
+            "total": 35,
+            "this_year": 25,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/blueguardian",
@@ -832,21 +832,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13519,
-            "title": "Ignite Bundles Up to 70% Off This Black Friday",
+            "deal_id": 13561,
+            "title": "December Deals: 50% Off Ignite Accounts",
             "offer_type": "coupon",
-            "discount_value": "70%",
+            "discount_value": "50%",
             "scope": [
-                "Ignite Instant Funding (60% Off, Or 70% Off On Bundles Of 5+ Accounts), Elite Daily (55% Off) And Elite Access (Discounted Activation Fees, Copy Trading Up To 20 Accounts)"
+                "Ignite Accounts, Elite Daily, Instant Sim Funding, Elite Access"
             ],
-            "date_published": "2026-11-27",
-            "date_exp": "2026-12-01 00:59 (ended)",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/"
+            "date_published": "2026-12-01",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/"
         },
         "deal_count": {
-            "total": 15,
-            "this_year": 13,
+            "total": 16,
+            "this_year": 14,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/toponefutures",
@@ -1360,21 +1360,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13543,
-            "title": "Up to 90% Off Every Account Today",
+            "deal_id": 13558,
+            "title": "Up to 80% Off One-Time Payment Accounts",
             "offer_type": "coupon",
-            "discount_value": "90%",
+            "discount_value": "80%",
             "scope": [
-                "Every Account (25K Express To Live, 50K Fundamental And 50K Premium Priced)"
+                "One-Time Payment Accounts, Fundamental & Premium Evaluations, Express To Live Evaluations"
             ],
-            "date_published": "2026-11-30",
-            "date_exp": "2026-11-30 17:00 (ended)",
-            "event": "Cyber Monday",
-            "post_url": "https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/"
+            "date_published": "2026-12-01",
+            "date_exp": "2026-12-10 17:00",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/"
         },
         "deal_count": {
-            "total": 43,
-            "this_year": 37,
+            "total": 44,
+            "this_year": 38,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/phidiaspropfirm",
@@ -1582,5 +1582,38 @@
         "trustpilot_url": "https://www.trustpilot.com/review/dojifunding.com",
         "description": "Doji Funding is a proprietary trading firm (prop firm) for forex, indices, metals, energies, stocks and crypto traders. Traders pass a paid evaluation challenge on a simulated account, then trade a funded account and keep a share of the profits they generate, up to 90%.\nWhat makes Doji Funding different is that every challenge is configurable (500,000+ possible configurations). You choose your account size (from $5,000 to $200,000), profit target, daily loss and maximum drawdown limits, loss calculation type, profit split, minimum trading days and payout frequency: Daily, Weekly or Bi-Weekly. Prices adjust to your choices, so you only pay for the rules you want. There is no time limit on the challenge and no cap on the profits you can earn.\nWe keep trading rules clear and flexible. News trading and Expert Advisors are allowed, no stop-loss is required, and weekend and overnight holding is available as an option. Evaluation and funded accounts are simulated on real market data, and payouts are paid in real money.\nPayouts are traceable and processed through trusted payment providers, with a reference number for every payout. Traders also earn Doji Coins on every lot traded, which can be redeemed for challenge discounts and profit split upgrades. Selected top performers may be invited to our Live Programme, which uses real capital.\nDoji Funding is a trading name of Volatys Dynamics Ltd, incorporated in Gibraltar.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/10/doji_funding_2.jpg"
+    },
+    {
+        "prop_firm": "IQ Capital",
+        "slug": "iq-capital",
+        "code": "PFD1",
+        "discount": "80%",
+        "is_global": 1,
+        "validity": "standing",
+        "last_deal": {
+            "deal_id": 13569,
+            "title": "80% Off Everything Plus Door 1 Refund",
+            "offer_type": "coupon",
+            "discount_value": "80%",
+            "scope": [
+                "Everything (Discount); All Challenges Including Flex, All Instant Funding Accounts (Door 1 Refund And Giveaway)"
+            ],
+            "date_published": "2026-12-01",
+            "date_exp": "2026-12-02 17:59",
+            "event": "Flash Sale",
+            "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/"
+        },
+        "deal_count": {
+            "total": 4,
+            "this_year": 4,
+            "year": 2026
+        },
+        "activation_link": "https://propfirmdiscount.com/go/iq-capital",
+        "archive_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
+        "trustpilot_score": 4.7,
+        "trustpilot_reviews": 706,
+        "trustpilot_url": "https://www.trustpilot.com/review/iqcapital.io",
+        "description": "IQ Capital was built by traders, for traders. Our mission is simple: give skilled traders fair access to real capital \u2014 without hidden rules, moving targets, or gimmicks. We believe trading should be an opportunity, not a trap.\nEntry starts at $9. Prove your edge in a single-phase Challenge, or skip it entirely with Instant Funding. Either way you end up trading our capital \u2014 funded accounts up to $200,000, and up to $2,000,000 across a maximum of 10 accounts.\n90% of every dollar you make is yours. From the first dollar. No threshold, no tiers, no split that quietly changes later.\nAt the heart of everything we do is one principle: we trade fair, and we expect fairness in return. One clear profit target (8% on crypto and CFDs, 6% on futures), end-of-day drawdown, no consistency rule during the evaluation, no minimum trading days. And a single mistake won't end your run: our Soft Breach system closes the position, not your account \u2014 two soft breaches before a hard breach. While other firms profit from your resets, we count payouts.\nPayouts have no minimum, are guaranteed within 48 hours and average 3 hours \u2014 in crypto or by bank transfer. Because profit only matters when it hits your wallet.\nTop performers go further. The top 5% of funded traders are invited into IQ Elite: real institutional capital on live markets, allocations of $500,000+, institutional-grade access \u2014 a genuine career path inside one firm, not a marketing tier.\nBut IQ Capital is more than a funding provider. We're a network of serious traders who challenge each other, share insights, and grow together. Crypto, CFDs and futures under one roof, on the platforms you already use. We bring the capital, you bring the talent.\nToday more than 20,000 traders across 52 countries trade with us, over $3,500,000 has been paid out, and we're backed by $10M+ in institutional capital from Phemex \u2014 as the first prop trading firm with T\u00dcV-certified expertise.\nWhether you're just getting started or already trading at a high level, IQ Capital gives you a fair, transparent, and scalable path to trade at your full potential.",
+        "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/11/IQ-Capital-prop-firm-logo-1.jpg"
     }
 ]
