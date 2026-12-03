@@ -1,18 +1,18 @@
 # E8 Markets Discount Code
 
-The best current E8 Markets discount is 50% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. E8 Markets currently has 20 deals with discount codes.
+The best current E8 Markets discount is 53% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. E8 Markets currently has 21 deals with discount codes.
 
 > E8 Markets is the training ground where serious traders sharpen their edge, prove discipline, and cash results. We run live‑fidelity market feeds across FX, Futures, and Crypto inside a pro cockpit that measures what matters—your process. When your data shows repeatable skill, you withdraw on fast rails. No noise. No drama. Just proof → payout.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
-> E8 Markets discount code has changed from CHUN to PFDC. Use PFDC at checkout to get 50% OFF in 2026.
+> E8 Markets discount code has changed from CHUN to PFDC. Use PFDC at checkout to get 53% OFF in 2026.
 
 - Discount code: PFDC
-- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 53% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: E8 Markets
-- Deal last verified: 2026-11-26
+- Deal last verified: 2026-12-03
 - Trustpilot score: 4.0/5 (3311 reviews)
 - Official web: e8markets.com
 - Email: support@E8markets.com
@@ -24,7 +24,7 @@ The best current E8 Markets discount is 50% off with code PFDC at checkout, veri
 
 ## E8 Markets challenge account pricing
 
-The E8 Markets discount code PFDC offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
+The E8 Markets discount code PFDC offers 53% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 30 account options across CFDs, Perpetual Futures and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
@@ -61,41 +61,40 @@ The pricing table covers 30 account options across CFDs, Perpetual Futures and F
 | Futures | E8 Zero Starter | $100K | $278 | $180.7 | 35% off | PFDC |
 | Futures | E8 Zero Starter | $200K | $558 | $362.7 | 35% off | PFDC |
 
-## Current deal: E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC)
+## Current deal: E8 Markets Black Friday Sale Extended: 53% Off (code PFDC)
 
-- Deal last verified: 2026-11-26
-- Deal ends: Limited time
-- Discount: 50% Off
+- Deal last verified: 2026-12-03
+- Deal ends: 2026-12-10
+- Discount: 53% Off
 - Discount code: PFDC
-- Applied to: Classic Markets, CFD, Forex, Perpetual Futures, Futures, E8 One, E8 Pro, E8 Classic, E8 Zero, E8 Signature
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/
+- Applied to: E8 Challenges, E8 Classic, Evaluation Accounts
+- Deal url: https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/
 
 ## E8 Markets deal FAQ
 
-**What discount does E8 Markets offer in this Black Friday promotion?**
+**What discount does E8 Markets offer in this extended sale?**
 
-The rates are split by account line. E8 One and E8 Pro are 50% off on Perpetual Futures and 30% off on Classic Markets, E8 Zero is 35% off and E8 Signature is 25% off on Futures, while E8 Classic is 10% off with an extra 1% max drawdown.
+E8 Markets states its lowest prices ever on E8 Challenges, with the Black Friday sale pricing held open for another week. The announcement gives no percentage or price list, so the checkout total is the figure to check for the account picked.
 
-**Which E8 Markets accounts get 50% off?**
+**When does the E8 Markets extension end?**
 
-The 50% rate applies to E8 One and E8 Pro accounts on the Perpetual Futures line. The same two models are 30% off on Classic Markets, the CFD and Forex line.
+The extended sale runs until 10 December 2026. No later deadline or further extension is stated in the announcement.
 
-**What is the extra 1% max drawdown on E8 Classic?**
+**What changed on E8 Classic in this promotion?**
 
-Buy any E8 Classic account with a discount code during the Black Friday promotion and 1% is added to the account's max drawdown limit. That gives the account more room to trade before the limit is reached.
+E8 Classic now carries a 5% maximum drawdown instead of 4%. The limit stays static, with no trailing and no moving and the extra room stays for the lifetime of the account.
 
-**How do I apply the E8 Markets Black Friday discount?**
+**How is the sale pricing applied at checkout?**
 
-Follow the Start here link at the end of the article to the official site, pick the account line and model you want, then enter the deal code at checkout. The Black Friday rate for that line applies to the price shown before you pay.
+The pricing is already live at checkout and applies automatically. If the reduced total has not appeared, the deal code can be entered at checkout to apply it.
 
-**Does this E8 Markets promotion state an end date?**
+**Does the lower price change how an E8 account trades?**
 
-The offer is presented as a Black Friday promotion and gives no end date. Readers who want a specific line at these rates should check the deal page for the terms attached to the offer.
+No. The promotion reduces the purchase price of the Challenges in scope only; it does not reduce trading risk and the accounts' trading rules stay as they were.
 
-**Who might this E8 Markets sale suit?**
+**Are E8 Challenges traded in a live market?**
 
-It may suit traders who have already decided on an E8 Markets line and want a lower entry price on it. The discount lowers the cost of the account only; the trading risk inside the account is unchanged.
+E8 Challenges run in a simulated environment. The firm notes that hypothetical performance does not represent actual trading and that incentives are discretionary and contingent on its acceptance.
 
 ## Deals (last 2 months, newest first)
 
@@ -103,5 +102,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-26 | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% Off | Limited time | Black Friday | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/ |
+| 2026-12-03 | E8 Markets Black Friday Sale Extended: 53% Off (code PFDC) | 53% Off | 2026-12-10 | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/ |
+| 2026-11-26 | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% Off | 2026-12-02 (ended) | Black Friday | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/ |
 | 2026-11-18 | E8 Markets Classic v2 Launch: 10% Off (code PFDC) | 10% Off | Limited time | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/ |

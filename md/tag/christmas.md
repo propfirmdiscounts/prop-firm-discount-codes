@@ -2,12 +2,19 @@
 
 Celebrate Christmas with exclusive prop firm discounts, reduced evaluation fees, and limited-time trading deals. Discover special holiday offers from top firms and maximize your savings this festive season.
 
-As of 2026-01-05, the biggest offers: 85% OFF with code BOGO85 at Upcomers, 75% OFF at City Traders Imperium (CTI), 50% OFF with code XMAS at Atlas Funded, 50% OFF with code EOY5050 at QT Funded, and 40% OFF with code FIN40XMAS at Finotive Funding.
+As of 2026-01-05, the biggest offers: 85% OFF with code BOGO85 at Upcomers, 60% OFF with code XMAS at Alpha Funded, 40% OFF with code FORTY at Tradeify, 36% OFF with code 300K at Tradeify, and 30% OFF with code DEC30 at The Concept Trading.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% OFF | 2026-12-04 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |
+| 2026-12-03 | Tradeify | Tradeify Day 3: 40% Off Any Account This Christmas | 40% OFF | 2026-12-04 08:00 | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |
+| 2026-12-03 |  | Christmas 2026 Prop Firm Coupon Codes & Discounts – Deals Roundup |  | Limited time | No Code Required | https://propfirmdiscount.com/holiday-roundups/christmas-2026-prop-firm-coupon-codes/ |
+| 2026-12-03 | The Concept Trading | The Concept Trading: 30% Off Eligible Programs, Christmas | 30% OFF | 2026-12-10 08:59 | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-30-off-eligible-programs-christmas/ |
+| 2026-12-03 | Tradeify | Tradeify: 36% Off the $300K Account This Christmas | 36% OFF | 2026-12-03 03:00 (ended) | - | https://propfirmdiscount.com/deals/tradeify/tradeify-36-off-christmas-day-2-flash-sale/ |
+| 2026-12-03 | Alpha Funded | Alpha Funded Christmas Sale: 60% Off All Challenges | 60% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-sale-60-off-challenges/ |
+| 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off 2-Step $50K and $100K | 20% OFF | 2026-12-04 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-2-step-50k-100k-christmas/ |
 | 2026-12-01 | Bullwaves Prime | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
 | 2026-12-01 | City Traders Imperium (CTI) | City Traders Imperium (CTI) Christmas: 15% Off 1-Step $5K | 15% OFF | 2026-12-02 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-1-step-5k-christmas-day-1/ |
 | 2026-12-01 | RebelsFunding | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
@@ -31,10 +38,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-12-25 | Funding Your Trades | Funding Your Trades Christmas Offer: 45% OFF + Buy 1 Get 3 Accounts | 45% OFF | Ended | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-buy-1-get-3/ |
 | 2025-12-25 | Goat Funded Trader | Goat Funded Trader Christmas Offer: 50% OFF Sitewide Entry Fees (code CSV) | 50% OFF | Ended | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-promotion/ |
 | 2025-12-24 | FX2 Funding | FX2 Funding Christmas Offer: 30% OFF All Models + $10 Extra on Gooey Pro | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/fx2-funding/fx2-funding-christmas-offer-30-off/ |
-| 2025-12-24 | PipFarm | PipFarm Christmas Flash Deal: 60% OFF Challenge Pricing + Free Power-Up | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-flash-deal-60-off/ |
-| 2025-12-24 | WSFunded | WSFunded Christmas Offer: 60% OFF 5K and 10K Accounts | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-60-off-5k-10k/ |
-| 2025-12-24 | CK PropFirm | CK Capital Christmas Offer: 70% OFF Evaluations + Account Giveaway | 70% OFF | Ended | - | https://propfirmdiscount.com/deals/ckcapital/ck-capital-christmas-offer-70-off/ |
-| 2025-12-24 | OFP Funding | OFP Funding Christmas Offer: 55% OFF All Account Models | 55% OFF | Ended | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-christmas-offer/ |
-| 2025-12-24 | Trading Funds | Trading Funds Christmas Offer: 40% OFF Standard Accounts + Payout Boost | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/tradingfunds/trading-funds-christmas-promo/ |
-| 2025-12-23 | Elite Trader Funding | Elite Trader Funding Christmas Offer: 50% OFF All Add-ons | 50% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-christmas-add-on-sale/ |
-| 2025-12-23 | WSFunded | WSFunded Christmas Sale: 50% OFF Challenge Pricing + Giveaway | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-sale-50-off/ |

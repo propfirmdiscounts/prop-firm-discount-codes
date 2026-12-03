@@ -9,14 +9,14 @@ How to read the code column: a code value is the firm's discount code and works 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
 | 2026-11-30 | AquaFunded | AquaFunded 35% Off CFD Accounts This Week | 35% OFF | Limited time | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/ |
-| 2026-11-30 | CK PropFirm | CK PropFirm Cyber Monday: 70% Off + Free Reset | 70% OFF | 2026-12-02 | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/ |
+| 2026-11-30 | CK PropFirm | CK PropFirm Cyber Monday: 70% Off + Free Reset | 70% OFF | 2026-12-02 (ended) | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/ |
 | 2026-11-30 | My Funded Futures | My Funded Futures 50% Off Signature Plan – Cyber Monday | 50% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-plan-50-off-cyber-monday/ |
 | 2026-11-30 | WSFunded | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-30 | FTUK | FTUK 50% Off All Instant Plans – Cyber Monday | 50% OFF | 2026-11-30 18:59 (ended) | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-all-instant-plans-cyber-monday/ |
 | 2026-11-30 | Phidias Propfirm | Phidias Propfirm: Up to 90% Off Every Account (code PFD) | 90% OFF | 2026-11-30 17:00 (ended) | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/ |
 | 2026-11-30 | Doji Funding | Doji Funding: Up to 70% Off 1-Step Challenges (code PFD) | 70% OFF | 2026-11-30 23:59 (ended) | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/ |
 | 2026-11-30 | Funded Trading Plus | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
-| 2026-11-30 | FTMO | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% OFF | 2026-12-02 | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
+| 2026-11-30 | FTMO | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% OFF | 2026-12-02 (ended) | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
 | 2026-11-30 | Atlas Funded | Atlas Funded Cyber Week: 45% Off Evaluations | 45% OFF | 2026-12-04 | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/ |
 | 2026-11-30 | Goat Funded Trader | Goat Funded Trader Cyber Monday: 50% Off All Accounts (code CSV) | 50% OFF | 2026-12-01 (ended) | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/ |
 | 2026-11-30 | Instant Funding | Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60% | 45% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/ |

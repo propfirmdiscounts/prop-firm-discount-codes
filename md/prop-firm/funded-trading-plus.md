@@ -95,5 +95,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-18 | Funded Trading Plus Flash Sale: 32.5% Off | 32.5% Off | Limited time | Flash Sale | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-flash-sale-32-5-off/ |
 | 2026-11-13 | Funded Trading Plus: 25% Off Plus Free Add-On | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-25-off-free-profit-split-addon/ |
 | 2026-11-04 | Funded Trading Plus 35% Off All Accounts Until 9 November | 35% Off | 2026-11-09 (ended) | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-all-accounts/ |
-| 2026-11-02 | Funded Trading Plus $4 Activation Account, 2% Target | Only $4 | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-4-dollar-activation-account/ |
+| 2026-11-02 | Funded Trading Plus $4 Activation Account, 2% Target | Only $4 | Ended | - | No Code Required | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-4-dollar-activation-account/ |
 | 2026-11-02 | Funded Trading Plus 45% Off Instant Funding | 45% Off | 2026-11-03 (ended) | Halloween | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-45-off-instant-funding/ |

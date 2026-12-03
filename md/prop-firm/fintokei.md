@@ -53,4 +53,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-12 | Fintokei Black Friday XP Boost: 20% Off + 100 XP | 20% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/fintokei/fintokei-black-friday-xp-boost-20-off-100-xp/ |
-| 2026-11-02 | Fintokei Black Friday Deal: 20% Off Every Challenge | 20% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/fintokei/fintokei-20-off-every-challenge-november/ |
+| 2026-11-02 | Fintokei Black Friday Deal: 20% Off Every Challenge | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/fintokei/fintokei-20-off-every-challenge-november/ |

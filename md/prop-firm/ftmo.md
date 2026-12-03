@@ -14,10 +14,10 @@ FTMO currently lists 7 deals. These are direct discounts — no code needed; the
 - Active deal url: https://propfirmdiscount.com/go/ftmo
 - Firm page: https://propfirmdiscount.com/prop-firm/ftmo/
 
-## Current deal: FTMO Cyber Monday: Up to 30% Off Challenges and Instant
+## Most recent deal (ended): FTMO Cyber Monday: Up to 30% Off Challenges and Instant
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-12-02
+- Deal ends: 2026-12-02 (ended)
 - Discount: 30% Off
 - Applied to: FTMO Challenges with Standard account type, $10K to $200K (1-Step and Instant models priced in the tables)
 - Event: Cyber Monday
@@ -59,5 +59,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% Off | 2026-12-02 | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
+| 2026-11-30 | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% Off | 2026-12-02 (ended) | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
 | 2026-11-23 | FTMO Black Friday: Up to 30% Off Challenges | 30% Off | Limited time | Black Friday | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-black-friday-up-to-30-off-challenges/ |

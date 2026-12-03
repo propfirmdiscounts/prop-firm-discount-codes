@@ -1,9 +1,9 @@
 # Hola Prime Discount Code
 
-Hola Prime currently lists 81 deals (76 with discount codes). Compare available promotions below to find the latest savings on Hola Prime challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Hola Prime currently lists 82 deals (76 with discount codes). Compare available promotions below to find the latest savings on Hola Prime challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 - Prop firm: Hola Prime
-- Deal last verified: 2026-11-02
+- Deal last verified: 2026-12-03
 - Trustpilot score: 4.6/5 (4462 reviews)
 - Official web: holaprime.com
 - Email: contactus@holaprime.com
@@ -12,41 +12,39 @@ Hola Prime currently lists 81 deals (76 with discount codes). Compare available 
 - Active deal url: https://propfirmdiscount.com/go/holaprime
 - Firm page: https://propfirmdiscount.com/prop-firm/hola-prime/
 
-## Current deal: Hola Prime Black Friday 50% Off 2-Step Fly
+## Current deal: Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex
 
-- Deal last verified: 2026-11-02
+- Deal last verified: 2026-12-03
 - Deal ends: Limited time
-- Discount: 50% Off
-- Discount code: BLACK50
-- Applied to: $10K to $100K 2-Step Fly challenges
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-percent-off-2-step-fly-challenges/
+- Discount: 20% Off
+- Applied to: Direct Forex, 1-Step Prime, 2-Step Prime Forex, 2-Step Lite, Direct Fly, 1-Step Fly, 2-Step Fly, Forex accounts $2K-$100K, Fly accounts $10K-$100K
+- Deal url: https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/
 
 ## Hola Prime deal FAQ
 
-**What does Hola Prime offer on 2-Step Fly challenges?**
+**What discount does Hola Prime offer in this promotion?**
 
-It cuts a flat 50% off $10K to $100K 2-Step Fly challenges in the Black Friday sale. The cut lowers the entry cost.
+Hola Prime takes 10% off Direct Forex and 1-Step Prime accounts and 20% off 2-Step Prime Forex, 2-Step Lite and the Fly lines. The rate depends on the account line chosen, so the grid in the article is the place to check the exact figure for a given line.
 
-**When does this Hola Prime offer end?**
+**Which Hola Prime accounts does the deal cover?**
 
-No end date is stated for this offer. The offer terms give no deadline for the Black Friday cut.
+The deal covers the Forex lines on accounts from $2K to $100K - Direct Forex, 1-Step Prime, 2-Step Prime Forex and 2-Step Lite - plus the Fly lines on accounts from $10K to $100K: Direct Fly, 1-Step Fly and 2-Step Fly.
 
-**What are the named prices with this Hola Prime offer?**
+**How do I apply the Hola Prime discount?**
 
-$10K is $89 to $45, $25K is $199 to $100, $50K is $349 to $175 and $100K is $599 to $299. Savings are $44, $99, $174 and $300 in the same order.
+Choose the account line first, then enter the code for that line at checkout. Each line carries its own code and the codes are listed in the grid inside the article next to the rate and size range they belong to.
 
-**What rules apply once Sim Funded with this Hola Prime offer?**
+**Does the promotion change the trading rules on a Hola Prime Direct account?**
 
-A buyer faces zero rules in the Sim Funded stage, with no restrictions in that stage and anytime reward requests. Accounts are demo accounts with fictitious funds for simulated trading purposes only.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. A Direct Forex or Direct Fly account trades under the same rules at the reduced price as it does at the standard price.
 
-**What stays the same with this Hola Prime offer?**
+**When does the Hola Prime deal end?**
 
-The challenge picked stays the same, with the benefit as price, not a different challenge.
+No end date is stated for this promotion. The offer announces its rates and the account lines they cover and it names no closing date or deadline.
 
-**How do I get the Hola Prime discount code for this offer?**
+**Is the 20% rate available on every Hola Prime account?**
 
-Follow the Start here link at the end of this article to reach the deal page for the full offer details.
+No. The 20% rate applies to the 2-Step Prime Forex, 2-Step Lite and Fly lines, while Direct Forex and 1-Step Prime accounts carry 10% off. Checking the line before checkout is what confirms the rate a purchase will receive.
 
 ## Deals (last 2 months, newest first)
 
@@ -54,4 +52,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-02 | Hola Prime Black Friday 50% Off 2-Step Fly | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-percent-off-2-step-fly-challenges/ |
+| 2026-12-03 | Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex | 20% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/ |
+| 2026-11-02 | Hola Prime Black Friday 50% Off 2-Step Fly | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-percent-off-2-step-fly-challenges/ |

@@ -1,11 +1,11 @@
 # WSFunded Discount Code
 
-WSFunded currently lists 67 deals with discount code. Compare available promotions below to find the latest savings on WSFunded challenge accounts, checked November 2026 by the PropFirmDiscount team.
+WSFunded currently lists 68 deals with discount code. Compare available promotions below to find the latest savings on WSFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Wall Street Funded offers the most modern and up-to-date platforms in the market for Forex. We have 3 evaluation account models: Rapid (1 phase), Classic (2 phases), and Ultra (2 phases). Our rules are transparent and real. You can increase up to a 90% Profit Split and scale your account up to $2,000,000, providing great opportunities in the forex markets. One of the advantages of Wall Street Funded is payouts every 10 days, allowing you to withdraw up to 3 times a month. We process payments quickly. HERE YOU HAVE YOUR TRUSTED PROP FIRM.l
 
 - Prop firm: WSFunded
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-03
 - Trustpilot score: 4.3/5 (5260 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
@@ -14,41 +14,37 @@ WSFunded currently lists 67 deals with discount code. Compare available promotio
 - Active deal url: https://propfirmdiscount.com/go/wsfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/wsfunded/
 
-## Current deal: WSFunded 55% Off All Challenges – Cyber Week Pack
+## Current deal: WSFunded: 60% Off All Instant Accounts, Today Only
 
-- Deal last verified: 2026-11-30
-- Deal ends: Limited time
-- Discount: 55% Off
-- Discount code: CYBERPACK
-- Applied to: All Challenges and account sizes (90/10 profit split and 150% refund in the pack)
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/
+- Deal last verified: 2026-12-03
+- Deal ends: 2026-12-03
+- Discount: 60% Off
+- Discount code: INSTANT60
+- Applied to: Instant accounts
+- Event: Flash Sale
+- Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/
 
 ## WSFunded deal FAQ
 
-**What does the WSFunded Cyber Week pack include?**
+**What discount does WSFunded offer in this promotion?**
 
-The pack carries 55% off every challenge and every account size at WSFunded. It also includes a 90/10 profit split and a 150% refund as separate components of the same offer.
+WSFunded takes 60% off all Instant accounts in this one-day promotion. The rate covers every Instant account regardless of account size.
 
-**Is the 150% refund at WSFunded a discount?**
+**How many times can the WSFunded deal code be used today?**
 
-No. The refund is a refund mechanic attached to the pack, not a price cut and it never takes a further percentage off the challenge fee. The announcement states no trigger for it, so the deal page's terms govern how it applies.
+The code can be used as many times as you like within the day. No per-user cap on uses is stated for the 3 December 2026 window.
 
-**What does the 90/10 profit split in the pack mean?**
+**Who is this WSFunded offer presented to?**
 
-It is a profit-split term: profits on a funded account are divided 90/10 under the pack. A split term divides earnings after funding; it does not reduce the challenge price, which is what the 55% covers.
+The firm's email presents the access as limited to 500 selected traders out of its more than 100,000 traders. That is the email's own framing of the offer; the priced terms are the 60% rate, the all-sizes Instant scope and the single day.
 
-**Which WSFunded challenges does the 55% cover?**
+**Does this WSFunded promotion change any trading rules?**
 
-The offer is stated to cover all challenges and account sizes. WSFunded runs 3 evaluation models - Rapid over 1 phase, Classic over 2 phases and Ultra over 2 phases - and no model or size is excluded in the announcement.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**When does the WSFunded Cyber Week pack end?**
+**How do I get the 60% at WSFunded?**
 
-No end date is stated. The announcement frames the pack as the opening offer of Cyber Week and gives no closing date, so there is no published deadline for it.
-
-**Does the pack change the WSFunded challenge rules?**
-
-No. The pack reduces the challenge fee and adds its split and refund terms; the evaluation rules, profit targets and drawdown limits of each model stay exactly as published.
+The discount is applied with the deal code at checkout and the code itself is shown on the deal page. Follow the Start here link at the end of the article to reach it.
 
 ## Deals (last 2 months, newest first)
 
@@ -56,6 +52,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | WSFunded: 60% Off All Instant Accounts, Today Only | 60% Off | 2026-12-03 | Flash Sale | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
 | 2026-11-30 | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-27 | WSFunded Black Friday: 50% Off Instant Accounts | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |
 | 2026-11-24 | WSFunded Black Friday: 25% Off Instant, Second Free | 25% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-25-off-instant-second-free/ |

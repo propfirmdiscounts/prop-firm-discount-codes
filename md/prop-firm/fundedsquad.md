@@ -1,11 +1,11 @@
 # FundedSquad Discount Code
 
-FundedSquad currently lists 42 deals (38 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked December 2026 by the PropFirmDiscount team.
+FundedSquad currently lists 43 deals (39 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > FundedSquad is a leading prop firm specializing in providing the best instant funding options in the market. With starting prices as low as $249 for a $25,000 account, traders have the unique opportunity to double their initial balance at each milestone. We also offer an exclusive 2-step program with the lowest target in the industry—just 6%. Our accounts range from $10,000 to $200,000, catering to traders at all levels. With over 4 years of experience in the prop trading industry, our team is committed to funding traders worldwide and making professional trading accessible to everyone. At FundedSquad, we’re not just a platform—we're a reliable partner helping traders build successful careers in prop trading.
 
 - Prop firm: FundedSquad
-- Deal last verified: 2026-12-01
+- Deal last verified: 2026-12-03
 - Trustpilot score: 1.8/5 (435 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
@@ -14,40 +14,40 @@ FundedSquad currently lists 42 deals (38 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/fundedsquad
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedsquad/
 
-## Current deal: FundedSquad Perps Launch: 25% Off All Perps Models
+## Current deal: FundedSquad Winter Offer: 50% Off All CFD Models
 
-- Deal last verified: 2026-12-01
-- Deal ends: Limited time
-- Discount: 25% Off
-- Discount code: LAUNCH
-- Applied to: Perps models, 1-Step evaluations, Sprint, Core
-- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/
+- Deal last verified: 2026-12-03
+- Deal ends: 2026-12-11 07:00
+- Discount: 50% Off
+- Discount code: WINTER
+- Applied to: All CFD models, Instant, 1 Step, 2 Step
+- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-50-off-all-cfd-models/
 
 ## FundedSquad deal FAQ
 
-**What does the FundedSquad Perps launch offer include?**
+**What does the FundedSquad winter offer include?**
 
-The launch offer takes 25% off all Perps models. FundedSquad Perps is now live, with 100+ pairs trading 24/7 across crypto, forex, stocks, commodities and indices on Hyperliquid.
+The winter offer takes 50% off all CFD models at FundedSquad - Instant, 1 Step and 2 Step. It ends on 11 December 2026 at noon UK time and that closing time covers every model in the scope.
 
-**How do I get the 25% launch price?**
+**Which models does the 50% cover?**
 
-Choose a Perps model, proceed to checkout and enter the deal code, then confirm the reduced total before paying. The Sprint and Core accounts are priced at their launch prices once the 25% is applied.
+The 50% covers the 3 CFD routes named in the offer: Instant, which carries no evaluation phase, 1 Step, which carries one evaluation phase and 2 Step, which carries two. The rate is the same on each route.
 
-**What is the difference between the Sprint and Core Perps models?**
+**How do I apply the FundedSquad discount code?**
 
-Both FundedSquad Perps models are 1-Step evaluations with a 3% daily drawdown, a 9% evaluation target and an 80% reward split. They differ on static max drawdown: 3% on Sprint and 5% on Core.
+The offer's discount code is shown on the deal page. Enter it at checkout and check that the reduced total shows for the model selected before paying.
 
-**How much do the $25K Perps accounts cost during the launch?**
+**When does the FundedSquad winter offer end?**
 
-At the $25K size, the Sprint account costs $104.25 against a regular price of $139 and the Core account costs $171.75 against a regular price of $229. Those figures already include the 25% launch discount.
+The offer ends on 11 December 2026 at noon UK time. No separate end date is stated for any model or account size inside the offer.
 
-**Does the discount change the Perps evaluation rules?**
+**Does the offer change the rules on the Instant model?**
 
-No. The launch offer reduces the purchase price of the Perps evaluations only; drawdown limits, the evaluation target and the reward split stay as stated for each model and a lower entry price does not reduce trading risk.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The 50% changes what an Instant account costs, not how it is traded.
 
-**When does the FundedSquad Perps launch offer end?**
+**How does the winter rate compare with recent FundedSquad offers?**
 
-No end date is stated for the launch offer. The 25% rate applies to all Perps models as part of the Perps launch.
+The firm's Cyber Monday offer took 60% off Instant models and 65% off evaluation models and Black Friday reached 65%. The winter 50% is shallower and its distinguishing feature is one rate across all 3 CFD routes; the 25% Perps launch on 1 December covered a different product family.
 
 ## Deals (last 2 months, newest first)
 
@@ -55,10 +55,11 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | FundedSquad Winter Offer: 50% Off All CFD Models | 50% Off | 2026-12-11 07:00 | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-50-off-all-cfd-models/ |
 | 2026-12-01 | FundedSquad Perps Launch: 25% Off All Perps Models | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |
 | 2026-11-30 | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% Off | 2026-12-01 03:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
 | 2026-11-27 | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
-| 2026-11-23 | FundedSquad Up to 65% Off + BOGO – Black Friday | 65% Off | 2026-12-03 07:00 | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-up-to-65-off-bogo-black-friday/ |
+| 2026-11-23 | FundedSquad Up to 65% Off + BOGO – Black Friday | 65% Off | 2026-12-03 07:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-up-to-65-off-bogo-black-friday/ |
 | 2026-11-20 | FundedSquad: 60% Off $5K and $10K Instant Models | 60% Off | 2026-11-22 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-60-off-5k-10k-instant-models/ |
 | 2026-11-16 | FundedSquad Black Friday: 55% Off All Models | 55% Off | 2026-11-23 07:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-55-off-all-models/ |
 | 2026-11-06 | FundedSquad Diwali 55% Off $25K and $50K Instant | 55% Off | 2026-11-10 07:00 (ended) | Diwali | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-diwali-55-off-instant-accounts/ |

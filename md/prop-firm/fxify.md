@@ -59,4 +59,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-17 | FXIFY Black Friday: 35% Off All Programs | 35% Off | 2026-12-09 23:59 | Black Friday | - | https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/ |
-| 2026-11-02 | FXIFY 25% Off Plus Two Free Add-Ons | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/ |
+| 2026-11-02 | FXIFY 25% Off Plus Two Free Add-Ons | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/ |

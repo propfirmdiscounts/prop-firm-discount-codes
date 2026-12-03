@@ -76,4 +76,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-25 | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% Off | 2026-11-29 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |
-| 2026-11-02 | Earn2Trade: 50% Off All Evaluations, Ladder Removed (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/ |
+| 2026-11-02 | Earn2Trade: 50% Off All Evaluations, Ladder Removed (code PFD) | 50% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/ |

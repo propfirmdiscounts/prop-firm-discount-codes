@@ -25,7 +25,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [Goat Funded Trader Cyber Monday: 50% Off All Accounts](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/) | Flash Sale | 50% Off | 2026-12-01 (ended) |
 | [Goat Funded Trader Black Friday: 55% Off](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/) | Black Friday | 55% Off | 2026-11-29 (ended) |
 | [Goat Funded Trader Black Friday: 50% Off](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-early-black-friday-50-off/) | Black Friday | 50% Off | 2026-11-23 (ended) |
-| [Goat Funded Trader 40% Off Plus Buy One Get One Free](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-40-off-buy-one-get-one-free/) | - | 40% Off | Limited time |
+| [Goat Funded Trader 40% Off Plus Buy One Get One Free](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-40-off-buy-one-get-one-free/) | - | 40% Off | Ended |
 | [Goat Funded Trader 8% Off Prediction Market Evaluations](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-prediction-markets-8-off-launch/) | - | 8% Off | Ended |
 
 ## Frequently Asked Questions

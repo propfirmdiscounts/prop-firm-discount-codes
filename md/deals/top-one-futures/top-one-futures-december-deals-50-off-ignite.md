@@ -24,7 +24,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 |---|---|---|---|
 | [Top One Futures: Up to 70% Off Ignite Bundles](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/) | Black Friday | 70% Off | 2026-12-01 00:59 (ended) |
 | [Top One Futures Final Week: Elite Access $39](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/) | Black Friday | 70% Off | 2026-11-30 (ended) |
-| [Top One Futures Black November Up to 65% Off](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-65-percent-off/) | Black Friday | 65% Off | Limited time |
+| [Top One Futures Black November Up to 65% Off](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-65-percent-off/) | Black Friday | 65% Off | Ended |
 | [Top One Futures X-Daily Spark: Start for $39](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-x-daily-spark-start-39/) | - | Only $39 | Ended |
 | [Top One Futures: 60% Off Elite Daily & Instant Funding](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-60-off-elite-instant-funding/) | - | 60% Off | Ended |
 

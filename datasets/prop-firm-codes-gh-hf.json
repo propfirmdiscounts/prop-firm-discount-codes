@@ -73,21 +73,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13482,
-            "title": "Black Friday Sale: 50% Off Perpetual Futures",
+            "deal_id": 13596,
+            "title": "Up to 50% Off in the Black Friday Sale",
             "offer_type": "coupon",
             "discount_value": "50%",
             "scope": [
-                "Classic Markets, Cfd, Forex, Perpetual Futures, Futures, E8 One, E8 Pro, E8 Classic, E8 Zero, E8 Signature"
+                "E8 Challenges, E8 Classic, Evaluation Accounts"
             ],
-            "date_published": "2026-11-26",
-            "date_exp": "Limited time",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/"
+            "date_published": "2026-12-03",
+            "date_exp": "2026-12-10",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/"
         },
         "deal_count": {
-            "total": 20,
-            "this_year": 16,
+            "total": 21,
+            "this_year": 17,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/e8funding",
@@ -172,21 +172,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13556,
-            "title": "75% Off Every Account, Two-Step Priced",
+            "deal_id": 13592,
+            "title": "50% Off Evaluations, Second Account Free",
             "offer_type": "coupon",
-            "discount_value": "75%",
+            "discount_value": "50%",
             "scope": [
-                "All Accounts"
+                "Evaluation Accounts, 1-Step Evaluations, 2-Step Evaluations, 3-Step Evaluations"
             ],
-            "date_published": "2026-12-01",
+            "date_published": "2026-12-03",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/"
+            "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/"
         },
         "deal_count": {
-            "total": 67,
-            "this_year": 44,
+            "total": 68,
+            "this_year": 45,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/qtfunded",
@@ -205,21 +205,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13553,
-            "title": "200K Instant Funded Account Priced At $199",
-            "offer_type": "coupon",
-            "discount_value": "$199",
+            "deal_id": 13573,
+            "title": "Instant Accounts From $40, Plans at 50% Off",
+            "offer_type": "deal",
+            "discount_value": "50%",
             "scope": [
-                "200K Instant Funded Account"
+                "Instant Accounts, All Plans Excluding Flagship"
             ],
-            "date_published": "2026-12-01",
+            "date_published": "2026-12-02",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/"
+            "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/"
         },
         "deal_count": {
-            "total": 44,
-            "this_year": 15,
+            "total": 45,
+            "this_year": 16,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/equityedge",
@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13533,
-            "title": "45% Off Pro Singles, Bundles Save Up to 60%",
+            "deal_id": 13571,
+            "title": "30% Off Accounts With Free 90% Split Add-On",
             "offer_type": "coupon",
-            "discount_value": "45%",
+            "discount_value": "30%",
             "scope": [
-                "Instant Funding Pro Accounts (Single Accounts Via The Code; Bundles Of 5 Same-Size Accounts)"
+                "All Instant Funding Programs, Excluding Pass Now, Pay Later"
             ],
-            "date_published": "2026-11-30",
-            "date_exp": "2026-12-01 (ended)",
-            "event": "Cyber Monday",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/"
+            "date_published": "2026-12-02",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/"
         },
         "deal_count": {
-            "total": 41,
-            "this_year": 35,
+            "total": 42,
+            "this_year": 36,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -300,25 +300,25 @@
         "prop_firm": "TX3 Funding",
         "slug": "tx3-funding",
         "code": "PFD1",
-        "discount": "50%",
+        "discount": "25%",
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13491,
-            "title": "35% Off Flex and Pro Challenges This Black Friday",
+            "deal_id": 13580,
+            "title": "Winter Sale Takes 25% Off Every Account",
             "offer_type": "coupon",
-            "discount_value": "35%",
+            "discount_value": "25%",
             "scope": [
-                "Flex & Pro Challenges"
+                "Instant, Instant Pro, 1 Phase, Flex, Pro, Every Size"
             ],
-            "date_published": "2026-11-26",
-            "date_exp": "2026-11-30 23:59 (ended)",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/"
+            "date_published": "2026-12-03",
+            "date_exp": "2026-12-12 23:59",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/"
         },
         "deal_count": {
-            "total": 66,
-            "this_year": 49,
+            "total": 67,
+            "this_year": 50,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/tx3funding",
@@ -526,39 +526,6 @@
         "trustpilot_url": "https://www.trustpilot.com/review/bullwaves.com",
         "description": "",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/Bullwaves-Prime-Logo.jpg"
-    },
-    {
-        "prop_firm": "PipFarm",
-        "slug": "pipfarm",
-        "code": "PFDC",
-        "discount": "30%",
-        "is_global": 0,
-        "validity": "standing",
-        "last_deal": {
-            "deal_id": 13550,
-            "title": "80% Off A First Perpetuals Challenge On Cleo",
-            "offer_type": "coupon",
-            "discount_value": "80%",
-            "scope": [
-                "First Perpetual Futures Challenge (Saving Capped At $200, Once Per Trader, Limited To 300 Uses)"
-            ],
-            "date_published": "2026-11-30",
-            "date_exp": "Limited time",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/"
-        },
-        "deal_count": {
-            "total": 72,
-            "this_year": 49,
-            "year": 2026
-        },
-        "activation_link": "https://propfirmdiscount.com/go/pipfarm",
-        "archive_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-        "trustpilot_score": 3.5,
-        "trustpilot_reviews": 347,
-        "trustpilot_url": "https://www.trustpilot.com/review/pipfarm.com",
-        "description": "Power-up your trading with PipFarm. A revolutionary funded trader program that gives you lifetime powers and perks. Unlock incredible features, more funding, higher leverage and much more.",
-        "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/PipFarm-logo.jpg"
     },
     {
         "prop_firm": "Super Funded",
@@ -795,25 +762,25 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "25%",
+        "discount": "30%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13560,
-            "title": "25% Off All Accounts - Futures and CFDs",
+            "deal_id": 13591,
+            "title": "30% Off All Accounts This December",
             "offer_type": "coupon",
-            "discount_value": "25%",
+            "discount_value": "30%",
             "scope": [
-                "All Accounts - Futures (From $49) And Cfds (From $20, With A 200% Refund On Cfd Accounts)"
+                "All Accounts, Futures, Cfds"
             ],
-            "date_published": "2026-12-01",
+            "date_published": "2026-12-03",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/"
+            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-all-accounts-december/"
         },
         "deal_count": {
-            "total": 35,
-            "this_year": 25,
+            "total": 36,
+            "this_year": 26,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/blueguardian",
@@ -828,7 +795,7 @@
         "prop_firm": "Top One Futures",
         "slug": "top-one-futures",
         "code": "PFD",
-        "discount": "65%",
+        "discount": "50%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
@@ -1026,7 +993,7 @@
         "prop_firm": "Klein Funding",
         "slug": "klein-funding",
         "code": "PFD",
-        "discount": "30%",
+        "discount": "15%",
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
@@ -1599,7 +1566,7 @@
                 "Everything (Discount); All Challenges Including Flex, All Instant Funding Accounts (Door 1 Refund And Giveaway)"
             ],
             "date_published": "2026-12-01",
-            "date_exp": "2026-12-02 17:59",
+            "date_exp": "2026-12-02 17:59 (ended)",
             "event": "Flash Sale",
             "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/"
         },

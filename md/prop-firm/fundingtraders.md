@@ -104,4 +104,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-03 | Funding Traders 50% Off Instant Funded and Pro Accounts (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-50-off-instant-funded-pro/ |
 | 2026-11-03 | Funding Traders 70% Off 2-Step Swing Accounts (code PFD) | 70% Off | 2026-11-03 20:00 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-70-off-2-step-swing-accounts/ |
 | 2026-11-03 | Funding Traders 70% Off 2-Step Day Accounts (code PFD) | 70% Off | 2026-11-03 20:00 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-70-off-2-step-day-accounts/ |
-| 2026-11-02 | Funding Traders 50% Off All Accounts in November (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-50-off-all-accounts-november/ |
+| 2026-11-02 | Funding Traders 50% Off All Accounts in November (code PFD) | 50% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-50-off-all-accounts-november/ |
