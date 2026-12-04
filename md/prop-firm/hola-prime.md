@@ -4,7 +4,7 @@ Hola Prime currently lists 82 deals (76 with discount codes). Compare available 
 
 - Prop firm: Hola Prime
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.6/5 (4462 reviews)
+- Trustpilot score: 4.6/5 (4500 reviews)
 - Official web: holaprime.com
 - Email: contactus@holaprime.com
 - Address: L1, Shaw House, 201 Wan Po Road, Tseung Kwan O, Hong Kong

@@ -9,7 +9,7 @@ The best current Lucid Trading discount is 30% off with code PFD at checkout, ve
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Lucid Trading
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.5/5 (8982 reviews)
+- Trustpilot score: 4.5/5 (9239 reviews)
 - Official web: lucidtrading.com
 - Address: United States
 - Market type: Futures
@@ -80,4 +80,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-06 | Lucid Trading 35% Off All Plans – Concrete Day Sale (code PFD) | 35% Off | 2026-11-06 17:00 (ended) | Flash Sale | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/ |
-| 2026-11-03 | Lucid Trading 30% Off All LucidDaily Plans – Price Cut (code PFD) | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/ |
+| 2026-11-03 | Lucid Trading 30% Off All LucidDaily Plans – Price Cut (code PFD) | 30% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/ |

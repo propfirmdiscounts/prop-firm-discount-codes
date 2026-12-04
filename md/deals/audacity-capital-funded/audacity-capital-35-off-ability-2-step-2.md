@@ -25,7 +25,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP](https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-30-off-ability-1-step-ftp/) | Black Friday | 30% Off | 2026-11-29 (ended) |
 | [AudaCity Capital Black Friday: 50% Off Ability 2-Steps](https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-50-off-ability-2-steps/) | Black Friday | 50% Off | 2026-11-29 (ended) |
 | [AudaCity Capital 20% Off Ability One and FTP Instant Funding](https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-20-off-ability-one-ftp-instant/) | - | 20% Off | Limited time |
-| [AudaCity Capital 14% Off All Programs – Entry Fees Cut](https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-14-off-all-programs/) | - | 14% Off | Limited time |
+| [AudaCity Capital 14% Off All Programs – Entry Fees Cut](https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-14-off-all-programs/) | - | 14% Off | Ended |
 | [AudaCity Capital: 35% Off Ability 2-Step Challenge Pricing](https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-35-off-ability-2-step/) | Halloween | 35% Off | Ended |
 
 ## Frequently Asked Questions

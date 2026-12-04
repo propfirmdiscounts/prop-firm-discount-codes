@@ -6,7 +6,7 @@ Tradeify currently lists 22 deals (20 with discount codes). Compare available pr
 
 - Prop firm: Tradeify
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.6/5 (7872 reviews)
+- Trustpilot score: 4.6/5 (8018 reviews)
 - Official web: tradeify.co
 - Email: hey@tradeify.co
 - Address: United States

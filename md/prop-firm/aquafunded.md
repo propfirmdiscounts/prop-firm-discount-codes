@@ -9,7 +9,7 @@ The best current AquaFunded discount is 35% off with code PFD at checkout, verif
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: AquaFunded
 - Deal last verified: 2026-11-30
-- Trustpilot score: 1.9/5 (1226 reviews)
+- Trustpilot score: 1.9/5 (1235 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
 - Address: Dubai silicon Oasis, DDP, Building A2, Dubai , Dubai , U.A.E.

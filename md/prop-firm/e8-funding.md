@@ -13,7 +13,7 @@ The best current E8 Markets discount is 53% off with code PFDC at checkout, veri
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: E8 Markets
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.0/5 (3311 reviews)
+- Trustpilot score: 4.0/5 (3312 reviews)
 - Official web: e8markets.com
 - Email: support@E8markets.com
 - Address: 4101 McEwen rd, Suite 205, Dallas, 75244, United States

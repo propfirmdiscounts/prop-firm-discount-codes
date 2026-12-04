@@ -4,7 +4,7 @@ Traders Launch currently lists 20 deals with discount code. Compare available pr
 
 - Prop firm: Traders Launch
 - Deal last verified: 2026-11-26
-- Trustpilot score: 4.4/5 (82 reviews)
+- Trustpilot score: 4.4/5 (83 reviews)
 - Official web: traderslaunch.com
 - Address: United States
 - Market type: Futures + Crypto

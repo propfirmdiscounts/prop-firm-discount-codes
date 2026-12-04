@@ -9,7 +9,7 @@ The best current FundingTraders discount is 50% off with code PFD at checkout, v
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundingTraders
 - Deal last verified: 2026-12-01
-- Trustpilot score: 3.0/5 (3312 reviews)
+- Trustpilot score: 3.0/5 (3316 reviews)
 - Official web: fundingtraders.com
 - Email: help@fundingtraders.com
 - Address: Dubai, U.A.E.
@@ -101,7 +101,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-16 | FundingTraders Flash Sale: Up to 81% Off Instant (code PFD) | 81% Off | Limited time | Flash Sale | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-instant-flash-sale-up-to-81-off/ |
 | 2026-11-12 | FundingTraders: Up to 81% Off Instant Funded (code PFD) | 81% Off | Limited time | Flash Sale | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-up-to-81-off-instant-funded/ |
 | 2026-11-07 | FundingTraders Diwali Special: 70% Off 1-Step Accounts (code PFD) | 70% Off | Limited time | Diwali | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-diwali-70-off-1-step/ |
-| 2026-11-03 | Funding Traders 50% Off Instant Funded and Pro Accounts (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-50-off-instant-funded-pro/ |
+| 2026-11-03 | Funding Traders 50% Off Instant Funded and Pro Accounts (code PFD) | 50% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-50-off-instant-funded-pro/ |
 | 2026-11-03 | Funding Traders 70% Off 2-Step Swing Accounts (code PFD) | 70% Off | 2026-11-03 20:00 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-70-off-2-step-swing-accounts/ |
 | 2026-11-03 | Funding Traders 70% Off 2-Step Day Accounts (code PFD) | 70% Off | 2026-11-03 20:00 (ended) | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-70-off-2-step-day-accounts/ |
 | 2026-11-02 | Funding Traders 50% Off All Accounts in November (code PFD) | 50% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-50-off-all-accounts-november/ |

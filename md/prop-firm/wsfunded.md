@@ -6,7 +6,7 @@ WSFunded currently lists 68 deals with discount code. Compare available promotio
 
 - Prop firm: WSFunded
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.3/5 (5260 reviews)
+- Trustpilot score: 4.2/5 (5282 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
 - Address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates, Dubai, AD500, U.A.E.
@@ -14,12 +14,11 @@ WSFunded currently lists 68 deals with discount code. Compare available promotio
 - Active deal url: https://propfirmdiscount.com/go/wsfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/wsfunded/
 
-## Current deal: WSFunded: 60% Off All Instant Accounts, Today Only
+## Most recent deal (ended): WSFunded: 60% Off All Instant Accounts, Today Only
 
 - Deal last verified: 2026-12-03
-- Deal ends: 2026-12-03
+- Deal ends: 2026-12-03 (ended)
 - Discount: 60% Off
-- Discount code: INSTANT60
 - Applied to: Instant accounts
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/
@@ -52,7 +51,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | WSFunded: 60% Off All Instant Accounts, Today Only | 60% Off | 2026-12-03 | Flash Sale | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
+| 2026-12-03 | WSFunded: 60% Off All Instant Accounts, Today Only | 60% Off | 2026-12-03 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
 | 2026-11-30 | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-27 | WSFunded Black Friday: 50% Off Instant Accounts | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |
 | 2026-11-24 | WSFunded Black Friday: 25% Off Instant, Second Free | 25% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-25-off-instant-second-free/ |

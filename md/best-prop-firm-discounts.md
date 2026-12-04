@@ -11,12 +11,12 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | 3 | Funded Trader Markets | - | - | 75% | Campaign Code | Ends Dec 15, 2026 | Forex/CFD + Crypto | https://propfirmdiscount.com/prop-firm/funded-trader-markets/ |
 | 4 | Top One Trader | - | - | 70% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/top-one-trader/ |
 | 5 | Alpha Funded | Christmas | - | 60% | Campaign Code | Ends Dec 31, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
-| 6 | WSFunded | Flash Sale | - | 60% | Campaign Code | Ends Dec 3, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/wsfunded/ |
-| 7 | FundYourFX | - | - | 60% | Campaign Code | Ends Dec 6, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
+| 6 | FundYourFX | - | - | 60% | Campaign Code | Ends Dec 6, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
+| 7 | E8 Markets | - | PFDC | 53% | Exclusive Code | Ends Dec 10, 2026 | Forex/CFD + Futures + Crypto | https://propfirmdiscount.com/prop-firm/e8-funding/ |
 | 8 | Top One Futures | - | PFD | 50% | Exclusive Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
 | 9 | FundingTraders | - | PFD | 50% | Exclusive Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
-| 10 | FundedSquad | - | - | 50% | Campaign Code | Ends Dec 11, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
-| 11 | FTUK | - | - | 50% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/ftuk/ |
+| 10 | FTUK | Flash Sale | - | 50% | Campaign Code | Ends Dec 4, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/ftuk/ |
+| 11 | FundedSquad | - | - | 50% | Campaign Code | Ends Dec 11, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
 | 12 | FundedNext | - | - | 41% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundednext/ |
 | 13 | Tradeify | Christmas | - | 40% | Campaign Code | Ends Dec 4, 2026 | Futures | https://propfirmdiscount.com/prop-firm/tradeify/ |
 | 14 | Alpha Futures | - | - | 40% | Campaign Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/alpha-futures/ |

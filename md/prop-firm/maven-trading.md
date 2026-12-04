@@ -6,7 +6,7 @@ Maven Trading currently lists 6 deals with discount code. Compare available prom
 
 - Prop firm: Maven Trading
 - Deal last verified: 2026-11-27
-- Trustpilot score: 3.7/5 (5245 reviews)
+- Trustpilot score: 3.7/5 (5249 reviews)
 - Official web: maventrading.com
 - Email: support@maventrading.com
 - Address: St. Lucia

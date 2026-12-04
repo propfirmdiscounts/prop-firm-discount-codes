@@ -1,22 +1,23 @@
 # Flash Sale - Prop Firm Discount Code & Deals 2026
 
-Browse active prop firm flash sale deals and discount codes for 2026. Discover short-term trading discounts and special promotions before they expire.
+Explore **prop firm flash sale deals** from leading proprietary trading firms. This collection features limited-time discounts, special promotions, and exclusive offers across Forex, Futures, and Instant Funding programs. Browse current and past flash sales to discover promotional opportunities and see which firms have offered the biggest discounts.
 
-As of 2026-12-01, the biggest offers this month: 80% OFF with code PFD1 at IQ Capital, 70% OFF with code CYBER at CK PropFirm, 60% OFF with code INSTANT60 at WSFunded, 50% OFF with code BTC50 at FTUK, and 40% OFF with code FORTY at Tradeify.
+As of 2026-12-01, the biggest offers this month: 80% OFF with code PFD1 at IQ Capital, 60% OFF with code INSTANT60 at WSFunded, 50% OFF with code BTC50 at FTUK, 40% OFF with code FORTY at Tradeify, and 36% OFF with code 300K at Tradeify.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | My Funded Futures | My Funded Futures: 15% Off Every Direct Account | 15% OFF | 2026-12-03 17:00 | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-15-off-direct-accounts-flash-sale/ |
+| 2026-12-04 | Blueberry Funded | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% OFF | 2026-12-06 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |
+| 2026-12-03 | My Funded Futures | My Funded Futures: 15% Off Every Direct Account | 15% OFF | 2026-12-03 17:00 (ended) | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-15-off-direct-accounts-flash-sale/ |
 | 2026-12-03 | FTUK | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% OFF | 2026-12-04 | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |
 | 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% OFF | 2026-12-04 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |
 | 2026-12-03 | Tradeify | Tradeify Day 3: 40% Off Any Account This Christmas | 40% OFF | 2026-12-04 08:00 | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |
 | 2026-12-03 | Tradeify | Tradeify: 36% Off the $300K Account This Christmas | 36% OFF | 2026-12-03 03:00 (ended) | - | https://propfirmdiscount.com/deals/tradeify/tradeify-36-off-christmas-day-2-flash-sale/ |
 | 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off 2-Step $50K and $100K | 20% OFF | 2026-12-04 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-2-step-50k-100k-christmas/ |
-| 2026-12-03 | WSFunded | WSFunded: 60% Off All Instant Accounts, Today Only | 60% OFF | 2026-12-03 | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
+| 2026-12-03 | WSFunded | WSFunded: 60% Off All Instant Accounts, Today Only | 60% OFF | 2026-12-03 (ended) | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
 | 2026-12-01 | City Traders Imperium (CTI) | City Traders Imperium (CTI) Christmas: 15% Off 1-Step $5K | 15% OFF | 2026-12-02 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-1-step-5k-christmas-day-1/ |
-| 2026-12-01 | RebelsFunding | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
+| 2026-12-01 | RebelsFunding | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 (ended) | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-12-01 | IQ Capital | IQ Capital: 80% Off Everything in December (code PFD1) | 80% OFF | 2026-12-02 17:59 (ended) | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/ |
 | 2026-11-30 | CK PropFirm | CK PropFirm Cyber Monday: 70% Off + Free Reset | 70% OFF | 2026-12-02 (ended) | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/ |
 | 2026-11-30 | My Funded Futures | My Funded Futures 50% Off Signature Plan – Cyber Monday | 50% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-plan-50-off-cyber-monday/ |
@@ -37,4 +38,30 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-27 | Atlas Funded | Atlas Funded Black Friday: 55% Off Evaluations | 55% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |
 | 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 40% Off Futures Prime | 40% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
 | 2026-11-27 | The Trading Pit | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
-| 2026-11-27 | FundedSquad | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% OFF | 2026-11-28 (ended) | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
+
+## About this archive
+
+### Prop Firm Flash Sale Deals and Promotions
+
+Flash sales are short-term promotional campaigns offered by proprietary trading firms, often featuring larger discounts or additional benefits than their regular promotions. These offers may apply to selected evaluation challenges, Instant Funding accounts, or specific trading programs.
+
+This collection brings together prop firm deals tagged as Flash Sale, making it easier to explore promotional campaigns from different firms in one place. You can find seasonal sales, holiday promotions, one-day discounts, and other limited-time offers.
+
+### Types of Prop Firm Flash Sales
+
+Flash sale promotions can vary depending on the firm and campaign. Common offers include:
+
+- **Limited-Time Discounts:** Temporary price reductions on selected trading challenges and funded accounts.
+
+- **One-Day Flash Sales:** Short promotional campaigns that are available for 24 hours or less.
+
+- **Seasonal Promotions:** Special discounts associated with Black Friday, Cyber Monday, Christmas, and other seasonal events.
+
+- **Exclusive Offers:** Additional account benefits, special pricing, or promotional packages offered during specific campaigns.
+
+### Find More Prop Firm Discount Codes and Deals
+
+Flash sales are only one type of promotion available in the proprietary trading industry. If you are looking for more ways to save on trading challenges, explore our latest [prop firm discount codes](https://propfirmdiscount.com/prop-firm-discount-code/) and [prop firm deals](https://propfirmdiscount.com/prop-firm-deal/).
+
+Promotional terms and availability vary by firm. Always check the individual deal details and the firm's official terms before purchasing.
+

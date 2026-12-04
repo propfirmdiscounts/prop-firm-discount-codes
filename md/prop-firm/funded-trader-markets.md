@@ -6,7 +6,7 @@ Funded Trader Markets currently lists 9 deals (7 with discount codes). Compare a
 
 - Prop firm: Funded Trader Markets
 - Deal last verified: 2026-12-01
-- Trustpilot score: 2.7/5 (484 reviews)
+- Trustpilot score: 2.6/5 (492 reviews)
 - Official web: fundedtradermarkets.com
 - Email: support@fundedtradermarkets.com
 - Address: Dubai, U.A.E.

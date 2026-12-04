@@ -6,14 +6,14 @@ The best current QT Funded discount is 50% off with code PFDDEAL at checkout, ve
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
-> QT Funded discount code has changed from PFD to PFDDEAL. Please use the updated code at checkout.
+> QT Funded discount code has changed from PFD to PFDDEAL. Use PFDDEAL at checkout to get 50% OFF in 2026.
 
 - Discount code: PFDDEAL
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: QT Funded
 - Deal last verified: 2026-12-03
-- Trustpilot score: 3.4/5 (13419 reviews)
+- Trustpilot score: 3.4/5 (13445 reviews)
 - Official web: qtfunded.com
 - Email: support@qtfunded.com
 - Address: London, United Kingdom

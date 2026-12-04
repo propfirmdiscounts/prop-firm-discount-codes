@@ -6,14 +6,14 @@ The best current Finotive Funding discount is 25% off with code PFDC at checkout
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
-> Finotive Funding discount code has changed from JACKICHUN to PFDC. Please use the updated code at checkout.
+> Finotive Funding discount code has changed from JACKICHUN to PFDC. Use PFDC at checkout to get 25% OFF in 2026.
 
 - Discount code: PFDC
 - Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Finotive Funding
 - Deal last verified: 2026-11-23
-- Trustpilot score: 3.4/5 (1089 reviews)
+- Trustpilot score: 3.4/5 (1096 reviews)
 - Official web: finotivefunding.com
 - Email: support@finotivefunding.com
 - Address: Innovation One Building, Level 2, DIFC, Dubai, UAE, Dubai, U.A.E.

@@ -6,7 +6,7 @@ Top One Trader currently lists 24 deals (16 with discount codes). Compare availa
 
 - Prop firm: Top One Trader
 - Deal last verified: 2026-12-01
-- Trustpilot score: 4.4/5 (3509 reviews)
+- Trustpilot score: 4.4/5 (3513 reviews)
 - Official web: toponetrader.com
 - Email: Admin@toponetrader.com
 - Address: 30 North Gould Street Ste R, Sheridan, 82801, United States

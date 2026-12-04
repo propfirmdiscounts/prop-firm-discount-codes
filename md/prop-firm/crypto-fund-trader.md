@@ -7,7 +7,7 @@ The best current Crypto Fund Trader discount is 5% off with code platinum5 at ch
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Crypto Fund Trader
 - Deal last verified: 2026-11-30
-- Trustpilot score: 4.1/5 (1118 reviews)
+- Trustpilot score: 4.1/5 (1126 reviews)
 - Official web: cryptofundtrader.com
 - Email: support@cryptofundtrader.com
 - Address: Bahnhofstrasse 21, Zug, 6300, Switzerland

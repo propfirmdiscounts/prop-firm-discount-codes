@@ -4,6 +4,7 @@ Explore our monthly prop firm coupon code roundups featuring the latest discount
 
 | Published | Article | Link |
 |---|---|---|
+| 2026-12-04 | December 2026 Prop Firm Discount Codes & Deals Roundup | https://propfirmdiscount.com/monthly-roundups/december-2026-prop-firm-discount-codes/ |
 | 2026-11-04 | November 2026 Prop Firm Coupon Code & Discount – Monthly Roundup | https://propfirmdiscount.com/monthly-roundups/november-2026-prop-firm-coupon-codes/ |
 | 2026-10-01 | October 2026 Prop Firm Coupon Code & Discount – Monthly Roundup | https://propfirmdiscount.com/monthly-roundups/october-2026-prop-firm-coupon-codes/ |
 | 2026-09-01 | September 2026 Prop Firm Deal, Discount Code & Coupons – Updated Roundup | https://propfirmdiscount.com/monthly-roundups/september-2026-prop-firm-deals/ |

@@ -6,7 +6,7 @@ Alpha Funded currently lists 66 deals (57 with discount codes). Compare availabl
 
 - Prop firm: Alpha Funded
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.6/5 (1275 reviews)
+- Trustpilot score: 4.6/5 (1274 reviews)
 - Official web: alphafunded.com
 - Email: Support@alphafunded.com
 - Address: United States
@@ -60,4 +60,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-23 | Alpha Funded Black Friday: Up to 80% Off Challenges | 80% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-black-friday-up-to-80-off/ |
 | 2026-11-19 | Alpha Funded: 60% Off All Challenges | 60% Off | 2026-11-20 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-60-off-all-challenges-24-hours/ |
 | 2026-11-04 | Alpha Funded Free 100% Profit Split Add-On for Flex | Free Add-on | 2026-11-30 (ended) | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-free-100-profit-split-addon-flex/ |
-| 2026-11-03 | Alpha Funded 70% Off $300K+ Forex and Futures Flex | 70% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-70-off-300k-challenges/ |
+| 2026-11-03 | Alpha Funded 70% Off $300K+ Forex and Futures Flex | 70% Off | Ended | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-70-off-300k-challenges/ |

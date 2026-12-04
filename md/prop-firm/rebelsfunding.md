@@ -6,7 +6,7 @@ RebelsFunding currently lists 46 deals (43 with discount codes). Compare availab
 
 - Prop firm: RebelsFunding
 - Deal last verified: 2026-12-01
-- Trustpilot score: 4.3/5 (2961 reviews)
+- Trustpilot score: 4.2/5 (2969 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
 - Address: Landererova 8, Bratislava, 811 09, Slovakia
@@ -14,12 +14,11 @@ RebelsFunding currently lists 46 deals (43 with discount codes). Compare availab
 - Active deal url: https://propfirmdiscount.com/go/rebelsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/rebelsfunding/
 
-## Current deal: RebelsFunding $1,000 Program For €3 – Ends 3 Dec
+## Most recent deal (ended): RebelsFunding $1,000 Program For €3 – Ends 3 Dec
 
 - Deal last verified: 2026-12-01
-- Deal ends: 2026-12-03
+- Deal ends: 2026-12-03 (ended)
 - Discount: €3
-- Discount code: RFFOR3
 - Applied to: $1,000 program
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/
@@ -56,7 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 | Christmas | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
+| 2026-12-01 | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 (ended) | Christmas | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-11-17 | RebelsFunding Diamond: 72% Off the $5,000 Program | 72% Off | 2026-11-19 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-diamond-72-off-5000-program/ |
 | 2026-11-10 | RebelsFunding: $5,000 Program for €9 – 76% Off | 76% Off | 2026-11-12 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-5000-program-9-euros-76-off/ |
 | 2026-11-03 | RebelsFunding 72% Off $5,000 1-Step Program | 72% Off | 2026-11-05 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-72-off-5000-1-step-program-19/ |
