@@ -14,12 +14,11 @@ City Traders Imperium (CTI) currently lists 65 deals (63 with discount codes). C
 - Active deal url: https://propfirmdiscount.com/go/citytradersimperium
 - Firm page: https://propfirmdiscount.com/prop-firm/city-traders-imperium/
 
-## Current deal: City Traders Imperium (CTI): 25% Off Instant Funding $5K
+## Most recent deal (ended): City Traders Imperium (CTI): 25% Off Instant Funding $5K
 
 - Deal last verified: 2026-12-03
-- Deal ends: 2026-12-04 09:00
+- Deal ends: 2026-12-04 09:00 (ended)
 - Discount: 25% Off
-- Discount code: XMAS3
 - Applied to: Instant Funding, $5K account
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/
@@ -56,8 +55,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% Off | 2026-12-04 09:00 | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |
-| 2026-12-03 | City Traders Imperium (CTI): 20% Off 2-Step $50K and $100K | 20% Off | 2026-12-04 09:00 | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-2-step-50k-100k-christmas/ |
+| 2026-12-03 | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% Off | 2026-12-04 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |
+| 2026-12-03 | City Traders Imperium (CTI): 20% Off 2-Step $50K and $100K | 20% Off | 2026-12-04 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-2-step-50k-100k-christmas/ |
 | 2026-12-01 | City Traders Imperium (CTI) Christmas: 15% Off 1-Step $5K | 15% Off | 2026-12-02 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-1-step-5k-christmas-day-1/ |
 | 2026-11-26 | City Traders Imperium (CTI) 25% Off Instant Funding | 25% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-black-friday/ |
 | 2026-11-25 | CTI Black Friday: 20% Off the 2-Step Challenge | 20% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/city-traders-imperium/cti-black-friday-2-step-challenge-20-off/ |

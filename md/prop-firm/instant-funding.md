@@ -1,6 +1,6 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 42 deals with discount codes.
+The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 43 deals (42 with discount codes).
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
 
@@ -8,7 +8,7 @@ The best current Instant Funding discount is 20% off with code PFD at checkout, 
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Instant Funding
-- Deal last verified: 2026-12-02
+- Deal last verified: 2026-12-04
 - Trustpilot score: 2.8/5 (4396 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
@@ -46,40 +46,40 @@ The pricing table covers 19 account options across the CFDs market. Prices shown
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
 
-## Current deal: Instant Funding: 30% Off Accounts, Free 90% Split Add-On
+## Current deal: Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free
 
-- Deal last verified: 2026-12-02
-- Deal ends: Limited time
-- Discount: 30% Off
-- Discount code: IF90PS
-- Applied to: All Instant Funding programs, excluding Pass Now, Pay Later
-- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/
+- Deal last verified: 2026-12-04
+- Deal ends: 2026-12-05 04:00
+- Discount: 3+1
+- Applied to: IF Pro account bundles of three
+- Event: Flash Sale
+- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/
 
 ## Instant Funding deal FAQ
 
-**What discount does Instant Funding offer in this promotion?**
+**What does the Instant Funding festive day 2 deal include?**
 
-Instant Funding takes 30% off the account price across all of its programs, with Pass Now, Pay Later excluded. A 90% profit split add-on is also included free with the account.
+Buy a bundle of 3 IF Pro accounts and Instant Funding adds a 4th IF Pro account of the same size free. It is the second of the firm's daily Festive Offers tickets, dated 4 December 2026.
 
-**Is the 90% profit split part of the 30% discount?**
+**Does the free 4th account have to match the bundle size?**
 
-No. The two components stay separate: the 30% comes off the purchase price, while the 90% profit split add-on is a profit split term included at no extra cost. It is not a further discount on the price.
+Yes. The free account is always the same size as the 3 bought: choose $10K accounts and the free account is $10K too and choose $100K and the 4th is also $100K.
 
-**How do I make sure the add-on is included?**
+**When must the bundle be bought?**
 
-Choose the account size and make sure the 90% profit split add-on is selected before applying the code at checkout. The add-on is part of the offer only when that selection step is completed first.
+The purchase must be completed before 9am UK time on Saturday 5 December 2026, when the day 2 ticket closes.
 
-**Which Instant Funding programs does this offer exclude?**
+**Is there a discount code to enter for this deal?**
 
-Pass Now, Pay Later is the one exclusion. The offer is available across all other Instant Funding programs.
+No. This deal has no code: buy the bundle of 3 IF Pro accounts before the deadline and the 4th account is added free.
 
-**Does this Instant Funding promotion change any trading rules?**
+**Does this promotion change the trading rules on IF Pro accounts?**
 
 No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**When does the Instant Funding offer end?**
+**Who may the bundle suit?**
 
-No closing date is stated for this offer. Terms apply and payouts remain subject to program rules and requirements.
+It may suit a buyer who was already planning to purchase 3 IF Pro accounts of one size, since that purchase now returns 4 accounts. A buyer after a single account sees no price change from this offer.
 
 ## Deals (last 2 months, newest first)
 
@@ -87,6 +87,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | 3+1 | 2026-12-05 04:00 | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
 | 2026-12-02 | Instant Funding: 30% Off Accounts, Free 90% Split Add-On | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/ |
 | 2026-11-30 | Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60% | 45% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/ |
 | 2026-11-23 | Instant Funding Black Friday: 35% Off Three Programs | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/ |

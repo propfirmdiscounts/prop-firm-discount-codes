@@ -1,6 +1,6 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 270 listings from 71 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 271 listings from 72 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
 As of 2026-11-16, the biggest offers: 65% OFF at Top One Trader, 60% OFF at Plutus Trade Base, 50% OFF at Equity Edge, 50% OFF at Plutus Trade Base, and 50% OFF at Top One Trader.
 
@@ -8,6 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | 3+1 | 2026-12-05 04:00 | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
 | 2026-12-03 | Hola Prime | Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex | 20% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/ |
 | 2026-12-02 | Equity Edge | Equity Edge: 50% Off All Plans, Instant From $40 | 50% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/ |
 | 2026-11-30 | FTMO | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% OFF | 2026-12-02 (ended) | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-10-15 | Topstep | Topstep Halloween Sale: $65 and $199 Flat-Fee $3K Challenges | Only $65 | Ended | No Code Required | https://propfirmdiscount.com/deals/topstep/topstep-halloween-flat-fee-3k-challenges-65-199/ |
 | 2026-10-14 | CK PropFirm | CK Capital 75% Off All Challenge Accounts and 10% Off Resets | 75% OFF | 2026-10-21 (ended) | No Code Required | https://propfirmdiscount.com/deals/ckcapital/ck-capital-75-off-launch-promotion/ |
 | 2026-10-14 | Alpha Funded | Alpha Trader Firm Halloween Promo: $100K for $199 to $300K for $399 | Only $199 | Ended | No Code Required | https://propfirmdiscount.com/deals/alpha-trader/alpha-trader-halloween-challenge-199-to-399/ |
-| 2026-10-11 | PipFarm | PipFarm 100K Challenges Reduced to $99 | Only $99 | Ended | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-100k-challenge-99/ |
 
 ## About this archive
 

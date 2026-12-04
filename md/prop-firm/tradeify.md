@@ -14,12 +14,11 @@ Tradeify currently lists 22 deals (20 with discount codes). Compare available pr
 - Active deal url: https://propfirmdiscount.com/go/tradeify
 - Firm page: https://propfirmdiscount.com/prop-firm/tradeify/
 
-## Current deal: Tradeify Day 3: 40% Off Any Account This Christmas
+## Most recent deal (ended): Tradeify Day 3: 40% Off Any Account This Christmas
 
 - Deal last verified: 2026-12-03
-- Deal ends: 2026-12-04 08:00
+- Deal ends: 2026-12-04 08:00 (ended)
 - Discount: 40% Off
-- Discount code: FORTY
 - Applied to: Any Tradeify account (Futures accounts)
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/
@@ -52,5 +51,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | Tradeify Day 3: 40% Off Any Account This Christmas | 40% Off | 2026-12-04 08:00 | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |
+| 2026-12-03 | Tradeify Day 3: 40% Off Any Account This Christmas | 40% Off | 2026-12-04 08:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |
 | 2026-12-03 | Tradeify: 36% Off the $300K Account This Christmas | 36% Off | 2026-12-03 03:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-36-off-christmas-day-2-flash-sale/ |

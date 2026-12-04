@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13571,
-            "title": "30% Off Accounts With Free 90% Split Add-On",
-            "offer_type": "coupon",
-            "discount_value": "30%",
+            "deal_id": 13602,
+            "title": "Buy 3 IF Pro Accounts, Get A Fourth Free",
+            "offer_type": "deal",
+            "discount_value": "3+1",
             "scope": [
-                "All Instant Funding Programs, Excluding Pass Now, Pay Later"
+                "If Pro Account Bundles Of Three"
             ],
-            "date_published": "2026-12-02",
-            "date_exp": "Limited time",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/"
+            "date_published": "2026-12-04",
+            "date_exp": "2026-12-05 04:00",
+            "event": "Flash Sale",
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/"
         },
         "deal_count": {
-            "total": 42,
-            "this_year": 36,
+            "total": 43,
+            "this_year": 37,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
