@@ -1,12 +1,12 @@
 # Crypto Fund Trader Discount Code
 
-The best current Crypto Fund Trader discount is 5% off with code platinum5 at checkout, verified by the PropFirmDiscount team in December 2026. Crypto Fund Trader currently has 9 deals with discount codes.
+The best current Crypto Fund Trader discount is 5% off with code platinum5 at checkout, verified by the PropFirmDiscount team in December 2026. Crypto Fund Trader currently has 10 deals with discount codes.
 
 - Discount code: platinum5
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Crypto Fund Trader
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-05
 - Trustpilot score: 4.1/5 (1126 reviews)
 - Official web: cryptofundtrader.com
 - Email: support@cryptofundtrader.com
@@ -16,36 +16,40 @@ The best current Crypto Fund Trader discount is 5% off with code platinum5 at ch
 - Firm page: https://propfirmdiscount.com/prop-firm/crypto-fund-trader/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Most recent deal (ended): Crypto Fund Trader Cyber Monday: Up to 40% Off Accounts
+## Current deal: Crypto Fund Trader: 10% Off CFT Challenges, 4 Years
 
-- Deal last verified: 2026-11-30
-- Deal ends: 2026-11-30 18:59 (ended)
-- Discount: 40% Off
-- Applied to: 5K to 200K accounts, tiered by account size
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/
+- Deal last verified: 2026-12-05
+- Deal ends: Limited time
+- Discount: 10% Off
+- Discount code: 4YEARS
+- Applied to: All CFT challenges
+- Deal url: https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/
 
 ## Crypto Fund Trader deal FAQ
 
-**How much does the Crypto Fund Trader Cyber Monday deal take off?**
+**What does the Crypto Fund Trader anniversary offer include?**
 
-The rate depends on account size. Accounts from 5K to 25K get 40% Off, while accounts from 50K to 200K get 25% Off, both under the same campaign code at checkout.
+The offer takes 10% off all CFT challenges with the deal code at checkout. It also adds a free challenge when the trader reaches payout.
 
-**When does the Crypto Fund Trader Cyber Monday offer end?**
+**Why is Crypto Fund Trader running this celebration?**
 
-The offer is today only. It ends tonight, 30 November 2026, at 23:59 UTC and both size tiers close at the same time.
+The firm is marking 4 years since it says it pioneered crypto prop trading. The anniversary day is 6 December 2026 and the celebration starts early.
 
-**Does the discount change the challenge rules at Crypto Fund Trader?**
+**Is the free challenge a second discount?**
 
-No. The promotion reduces the purchase price of the account only; the evaluation rules, targets and risk parameters of the 1-Phase and 2-Phase challenges stay as the firm sets them.
+No. The free challenge is an entitlement that arrives at the payout milestone. It carries no percentage and is not added on top of the 10%.
 
-**How do I claim the Cyber Monday rate?**
+**How is the 10% applied?**
 
-Follow the Start here link at the end of this article to the deal page, choose the account size and apply the deal code at checkout. The tier matching that size is the rate that lands on the total.
+Choose a CFT challenge, enter the deal code at checkout and check the reduced total before paying. The free challenge follows later, once payout is reached.
 
-**Which account sizes does this promotion cover?**
+**Does the offer state an end date?**
 
-The promotion covers accounts from 5K to 200K. The smaller band, 5K to 25K, carries 40% Off and the larger band, 50K to 200K, carries 25% Off.
+No end date is stated for the celebration. The terms shown at checkout govern the purchase.
+
+**Does the discount change how a Crypto Fund Trader challenge works?**
+
+No. The discount lowers the entry price only. The challenge rules stay the same and the trading risk is unchanged.
 
 ## Deals (last 2 months, newest first)
 
@@ -53,6 +57,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Crypto Fund Trader: 10% Off CFT Challenges, 4 Years | 10% Off | Limited time | - | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/ |
 | 2026-11-30 | Crypto Fund Trader Cyber Monday: Up to 40% Off Accounts | 40% Off | 2026-11-30 18:59 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/ |
 | 2026-11-26 | Crypto Fund Trader Black Friday: 30% Off All Challenges | 30% Off | 2026-11-29 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/ |
 | 2026-11-14 | Crypto Fund Trader: 25% Off New 1-Phase Challenge | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-25-off-new-1-phase-challenge/ |

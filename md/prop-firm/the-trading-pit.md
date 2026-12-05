@@ -1,11 +1,11 @@
 # The Trading Pit Discount Code
 
-The Trading Pit currently lists 38 deals (36 with discount codes). Compare available promotions below to find the latest savings on The Trading Pit challenge accounts, checked November 2026 by the PropFirmDiscount team.
+The Trading Pit currently lists 39 deals (37 with discount codes). Compare available promotions below to find the latest savings on The Trading Pit challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Welcome to The Trading Pit, a prop trading firm where your trading skills meet unparalleled opportunities. We offer a unique challenge-based evaluation process in a simulated trading environment, allowing you to demonstrate your trading expertise. Successfully passing our challenge unlocks access to trade with substantial simulated capital, scaling up to hundreds of thousands of dollars of trading capital. Learn, be part of a great community and trade confidently futures or CFDs/ Forex. Join us to turn your trading potential into real profit. Founded in February 2022, The Trading Pit (TTP) is an award-winning prop trading firm headquartered in Liechtenstein. With a global presence, the firm boasts an operational office in Cyprus and a representative office in Spain.
 
 - Prop firm: The Trading Pit
-- Deal last verified: 2026-11-27
+- Deal last verified: 2026-12-05
 - Trustpilot score: 3.6/5 (1097 reviews)
 - Official web: thetradingpit.com
 - Email: support@thetradingpit.com
@@ -14,32 +14,40 @@ The Trading Pit currently lists 38 deals (36 with discount codes). Compare avail
 - Active deal url: https://propfirmdiscount.com/go/thetradingpit
 - Firm page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
 
-## Most recent deal (ended): The Trading Pit Black Friday: 40% Off Futures Prime
+## Current deal: The Trading Pit: Up to 35% Off Instant Accounts
 
-- Deal last verified: 2026-11-27
-- Deal ends: 2026-11-28 (ended)
-- Discount: 40% Off
-- Applied to: Futures Prime Challenges
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/
+- Deal last verified: 2026-12-05
+- Deal ends: 2026-12-18
+- Discount: 35% Off
+- Discount code: HOLIDAYS
+- Applied to: Instant Accounts, Stocks Challenges, Swing, Intraday and Futures Prime Challenges
+- Deal url: https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/
 
 ## The Trading Pit deal FAQ
 
-**What does the Black Friday flash sale take off at The Trading Pit?**
+**What discount does The Trading Pit offer in the Holidays promotion?**
 
-It takes 40% Off Futures Prime Challenges.
+Up to 35% off with the deal code at checkout. Instant Accounts and Stocks Challenges carry 35% off, while Swing, Intraday and Futures Prime Challenges carry 15% off.
 
-**How long does the flash sale run?**
+**Does the offer include anything besides the discount?**
 
-The sale runs for 24 hours only and ends on 28 Nov 2026.
+Yes. A free $5K Instant Account follows the buyer's first reward and buying 3 or more accounts using the deal code earns a giveaway entry. The offer names no giveaway prize.
 
-**Does the rate cover other challenge types?**
+**When does The Trading Pit Holidays offer end?**
 
-No. This rate covers Futures Prime Challenges only.
+The window runs from 4 December 2026 to 18 December 2026. The tiers and the extra components apply to purchases inside that window.
 
-**How do I get the 40% Off rate?**
+**Is the free $5K Instant Account a second discount?**
 
-Follow the Start here link at the end of this article to reach the deal page, where the full details are listed.
+No. It is an entitlement tied to reaching a first reward, not a percentage and it is not added on top of the 35% or 15% tiers.
+
+**Does the discount change how a Trading Pit account works?**
+
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+
+**Which accounts carry the deeper tier at The Trading Pit?**
+
+Instant Accounts and Stocks Challenges carry 35% off. Swing, Intraday and Futures Prime Challenges carry the shallower 15% tier, because the discount varies by product.
 
 ## Deals (last 2 months, newest first)
 
@@ -47,6 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | The Trading Pit: Up to 35% Off Instant Accounts | 35% Off | 2026-12-18 | - | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
 | 2026-11-27 | The Trading Pit Black Friday: 40% Off Futures Prime | 40% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
 | 2026-11-27 | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
 | 2026-11-09 | The Trading Pit Black Friday: 40% Off Prime + Instant | 40% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-prime-instant/ |

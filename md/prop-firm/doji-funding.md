@@ -1,11 +1,11 @@
 # Doji Funding Discount Code
 
-The best current Doji Funding discount is 40% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Doji Funding currently has 6 deals with discount codes.
+The best current Doji Funding discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Doji Funding currently has 6 deals with discount codes.
 
 > Doji Funding is a proprietary trading firm (prop firm) for forex, indices, metals, energies, stocks and crypto traders. Traders pass a paid evaluation challenge on a simulated account, then trade a funded account and keep a share of the profits they generate, up to 90%. What makes Doji Funding different is that every challenge is configurable (500,000+ possible configurations). You choose your account size (from $5,000 to $200,000), profit target, daily loss and maximum drawdown limits, loss calculation type, profit split, minimum trading days and payout frequency: Daily, Weekly or Bi-Weekly. Prices adjust to your choices, so you only pay for the rules you want. There is no time limit on the challenge and no cap on the profits you can earn. We keep trading rules clear and flexible. News trading and Expert Advisors are allowed, no stop-loss is required, and weekend and overnight holding is available as an option. Evaluation and funded accounts are simulated on real market data, and payouts are paid in real money. Payouts are traceable and processed through trusted payment providers, with a reference number for every payout. Traders also earn Doji Coins on every lot traded, which can be redeemed for challenge discounts and profit split upgrades. Selected top performers may be invited to our Live Programme, which uses real capital. Doji Funding is a trading name of Volatys Dynamics Ltd, incorporated in Gibraltar.
 
 - Discount code: PFD
-- Discount: 40% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Doji Funding
 - Deal last verified: 2026-11-30

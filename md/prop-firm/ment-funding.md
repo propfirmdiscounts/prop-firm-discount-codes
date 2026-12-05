@@ -1,11 +1,11 @@
 # Ment Funding Discount Code
 
-Ment Funding currently lists 31 deals with discount code. Compare available promotions below to find the latest savings on Ment Funding challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Ment Funding currently lists 33 deals with discount code. Compare available promotions below to find the latest savings on Ment Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Serious Funding for Serious Traders. Best 1-step model in the entire industry. Looking for high end traders that understand risk management. Get funded in 1-step as a good trader.
 
 - Prop firm: Ment Funding
-- Deal last verified: 2026-11-15
+- Deal last verified: 2026-12-04
 - Trustpilot score: 4.6/5 (239 reviews)
 - Official web: mentfunding.com
 - Email: mentfunding@propaccount.com
@@ -14,36 +14,41 @@ Ment Funding currently lists 31 deals with discount code. Compare available prom
 - Active deal url: https://propfirmdiscount.com/go/mentfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/ment-funding/
 
-## Most recent deal (ended): Ment Funding Black Friday: 40% Off Evaluations
+## Current deal: Ment Funding Black Friday Extended: 40% Off to 13 Dec
 
-- Deal last verified: 2026-11-15
-- Deal ends: 2026-11-30 (ended)
+- Deal last verified: 2026-12-04
+- Deal ends: 2026-12-13
 - Discount: 40% Off
-- Applied to: Evaluation Accounts
+- Discount code: EXCITEMENT
+- Applied to: Evaluation accounts and add-ons
 - Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/
+- Deal url: https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/
 
 ## Ment Funding deal FAQ
 
-**How much does the Ment Funding Black Friday offer take off?**
+**What does the Ment Funding Black Friday extension include?**
 
-It takes 40% off the firm's evaluation accounts. All add-ons are also included free under the offer.
+The extension keeps the Black Friday round running until 13 December 2026, with 40% off evaluation accounts and every add-on free with the code.
 
-**When does the offer end?**
+**Why did the offer not end on 30 November?**
 
-The stated end date is 30 November 2026.
+The firm says the response to the Black Friday round was too big to switch it off, so it kept the offer running and extended it to 13 December 2026.
 
-**What does all add-ons free mean here?**
+**How do I use the discount?**
 
-Every add-on is included at no extra cost with an evaluation bought under this offer, instead of adding to the checkout total.
+Choose an evaluation account, enter the deal code at checkout and check the discounted total before paying.
 
-**What are the daily payouts mentioned in the offer?**
+**Are the free add-ons a second discount?**
 
-Daily payouts are listed as part of the accounts. A payout schedule is an account term; it does not guarantee that a trader will earn a payout.
+No. Every add-on comes free with the code during the extension, which is an inclusion rather than a further percentage off. The discount itself stays at 40%.
 
-**Does the discount change the evaluation rules?**
+**When does the extension end?**
 
-No. The offer reduces the entry price only. The 1-step evaluation keeps its own rules. The risk of trading is unchanged.
+The extension runs until 13 December 2026.
+
+**Does the discount change how the evaluation works?**
+
+No. The discount lowers the purchase price only. The evaluation's rules stay the same. The risk of taking it is unchanged.
 
 ## Deals (last 2 months, newest first)
 
@@ -51,5 +56,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% Off | 2026-12-13 | Black Friday | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
+| 2026-12-04 | Ment Funding 4-Year Deal: 10% Off CFT Challenges | 10% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-10-off-cft-challenges/ |
 | 2026-11-15 | Ment Funding Black Friday: 40% Off Evaluations | 40% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/ |
 | 2026-11-04 | Ment Funding 40% Off All Evaluation Accounts Until Nov 30 | 40% Off | 2026-11-30 (ended) | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-all-evaluation-accounts/ |

@@ -14,12 +14,11 @@ FTUK currently lists 84 deals (80 with discount codes). Compare available promot
 - Active deal url: https://propfirmdiscount.com/go/ftuk
 - Firm page: https://propfirmdiscount.com/prop-firm/ftuk/
 
-## Current deal: FTUK 50% Off Instant Accounts – 24 Hours Only
+## Most recent deal (ended): FTUK 50% Off Instant Accounts – 24 Hours Only
 
 - Deal last verified: 2026-12-03
-- Deal ends: 2026-12-04
+- Deal ends: 2026-12-04 (ended)
 - Discount: 50% Off
-- Discount code: BTC50
 - Applied to: All Instant and Instant PRO accounts
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/
@@ -56,7 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% Off | 2026-12-04 | Flash Sale | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |
+| 2026-12-03 | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% Off | 2026-12-04 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |
 | 2026-12-03 | FTUK Winter Offer: 40% Off All Instant Accounts | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-winter-offer-40-off-all-instant-accounts/ |
 | 2026-12-01 | FTUK 50% Off Instant Funding Accounts $5K to $200K | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-funding-accounts/ |
 | 2026-11-30 | FTUK 50% Off All Instant Plans – Cyber Monday | 50% Off | 2026-11-30 18:59 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-all-instant-plans-cyber-monday/ |

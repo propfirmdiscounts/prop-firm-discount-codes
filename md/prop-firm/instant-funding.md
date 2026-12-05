@@ -46,10 +46,10 @@ The pricing table covers 19 account options across the CFDs market. Prices shown
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
 
-## Current deal: Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free
+## Most recent deal (ended): Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free
 
 - Deal last verified: 2026-12-04
-- Deal ends: 2026-12-05 04:00
+- Deal ends: 2026-12-05 04:00 (ended)
 - Discount: Buy 3 Get 1
 - Applied to: IF Pro account bundles of three
 - Event: Flash Sale
@@ -87,7 +87,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
+| 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
 | 2026-12-02 | Instant Funding: 30% Off Accounts, Free 90% Split Add-On | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/ |
 | 2026-11-30 | Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60% | 45% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/ |
 | 2026-11-23 | Instant Funding Black Friday: 35% Off Three Programs | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/ |
