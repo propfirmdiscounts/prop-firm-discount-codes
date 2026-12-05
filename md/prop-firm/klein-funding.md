@@ -18,12 +18,11 @@ The best current Klein Funding discount is 15% off with code PFD at checkout, ve
 - Firm page: https://propfirmdiscount.com/prop-firm/klein-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Klein Funding Black Friday: Free Half-Size Challenge
+## Most recent deal (ended): Klein Funding Black Friday: Free Half-Size Challenge
 
 - Deal last verified: 2026-11-16
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: Free Half-Size
-- Discount code: HALF50
 - Applied to: All Evaluations
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/
@@ -56,4 +55,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-16 | Klein Funding Black Friday: Free Half-Size Challenge | Free Half-Size | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/ |
+| 2026-11-16 | Klein Funding Black Friday: Free Half-Size Challenge | Free Half-Size | Ended | Black Friday | - | https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/ |

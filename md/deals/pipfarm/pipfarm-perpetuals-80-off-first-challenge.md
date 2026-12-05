@@ -23,7 +23,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | Title | Event | Discount | Expires |
 |---|---|---|---|
 | [PipFarm Black Friday: Buy One Get One Free + 25% Off](https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/) | Black Friday | 25% Off | 2026-12-01 (ended) |
-| [PipFarm Classic: 40% Off Pay with Profits Challenges](https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/) | - | 40% Off | Limited time |
+| [PipFarm Classic: 40% Off Pay with Profits Challenges](https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/) | - | 40% Off | Ended |
 | [PipFarm Halloween 60% Off Challenges Plus Free Power-Up](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-60-off-challenges-free-powerup/) | Halloween | 60% Off | 2026-11-03 (ended) |
 | [PipFarm 50% Off Accounts Up To 50K Plus 50% Balance](https://propfirmdiscount.com/deals/pipfarm/pipfarm-50-off-accounts-50k-extra-balance/) | - | 50% Off | 2026-10-31 (ended) |
 | [PipFarm 100K Challenges Reduced to $99](https://propfirmdiscount.com/deals/pipfarm/pipfarm-100k-challenge-99/) | - | Only $99 | Ended |

@@ -1,6 +1,6 @@
 # Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free
 
-Instant Funding is offering 3+1.
+Instant Funding is offering Buy 3 Get 1.
 
 > Buy 3 IF Pro accounts at Instant Funding and a 4th of the same size is free, verified on 4 Dec 2026. Buy the bundle before 9am UK time on 5 December 2026.
 
@@ -11,7 +11,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Prop firm: Instant Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/instant-funding/
 - Summary: Instant Funding adds a free same-size 4th IF Pro account to bundles of 3, checked 4 Dec 2026 - buy before 9am UK time on 5 December 2026; its exclusive code PFD (20% Off) runs separately.
-- Discount: 3+1
+- Discount: Buy 3 Get 1
 - Applied to: IF Pro account bundles of three
 - Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/
 

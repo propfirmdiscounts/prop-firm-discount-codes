@@ -57,7 +57,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
 | 2026-12-04 | Funded Trading Plus | Funded Trading Plus: 35% Off FT+ Programmes | 35% Off | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/ |
-| 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | 3+1 | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
+| 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
 | 2026-12-04 | Blueberry Funded | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% Off | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |
 | 2026-12-03 | FundingPips | FundingPips 20% Off All Accounts – Early Christmas | 20% Off | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-all-accounts-christmas/ |
 | 2026-12-03 | E8 Markets | E8 Markets Black Friday Sale Extended: 53% Off (code PFDC) | 53% Off | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/ |

@@ -78,4 +78,4 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-27 | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% Off | 2026-11-29 13:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-23 | Finotive Futures Black Friday: 60% Off Instant Accounts | 60% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/ |
-| 2026-11-12 | Finotive Futures: 60% Off Instant for New Traders | 60% Off | Limited time | - | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-new-traders/ |
+| 2026-11-12 | Finotive Futures: 60% Off Instant for New Traders | 60% Off | Ended | - | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-new-traders/ |

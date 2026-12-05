@@ -14,12 +14,11 @@ TradeDay currently lists 6 deals (5 with discount codes). Compare available prom
 - Active deal url: https://propfirmdiscount.com/go/tradeday
 - Firm page: https://propfirmdiscount.com/prop-firm/tradeday/
 
-## Current deal: TradeDay: 60% Off Every Account, No Subscription
+## Most recent deal (ended): TradeDay: 60% Off Every Account, No Subscription
 
 - Deal last verified: 2026-11-12
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 60% Off
-- Discount code: SALE60
 - Applied to: All Accounts
 - Deal url: https://propfirmdiscount.com/deals/tradeday/tradeday-60-off-every-account-no-subscription/
 
@@ -55,4 +54,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-12 | TradeDay: 60% Off Every Account, No Subscription | 60% Off | Limited time | - | - | https://propfirmdiscount.com/deals/tradeday/tradeday-60-off-every-account-no-subscription/ |
+| 2026-11-12 | TradeDay: 60% Off Every Account, No Subscription | 60% Off | Ended | - | - | https://propfirmdiscount.com/deals/tradeday/tradeday-60-off-every-account-no-subscription/ |

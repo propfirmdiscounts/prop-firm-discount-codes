@@ -63,12 +63,11 @@ The pricing table covers 32 account options across the Funding market. Prices sh
 | Finotive Pro - One stages | $100K | $914 | $685.5 | 25% off | PFDC |
 | Finotive Pro - One stages | $200K | $1799 | $1349.3 | 25% off | PFDC |
 
-## Current deal: Finotive Funding 65% Off Every Account – Black Friday
+## Most recent deal (ended): Finotive Funding 65% Off Every Account – Black Friday
 
 - Deal last verified: 2026-11-23
-- Deal ends: 2026-12-04 17:59
+- Deal ends: 2026-12-04 17:59 (ended)
 - Discount: 65% Off
-- Discount code: BF65
 - Applied to: Challenge accounts, Instant Funding accounts, Pro accounts
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/
@@ -105,6 +104,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-23 | Finotive Funding 65% Off Every Account – Black Friday | 65% Off | 2026-12-04 17:59 | Black Friday | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/ |
+| 2026-11-23 | Finotive Funding 65% Off Every Account – Black Friday | 65% Off | 2026-12-04 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/ |
 | 2026-11-17 | Finotive Funding Launch Week: Win a PS5 With GTA VI | Prize Draw | 2026-11-23 13:00 (ended) | - | No Code Required | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-launch-week-ps5-gta-vi-draw/ |
 | 2026-11-06 | Finotive Funding Back to Roots Sale: 50% Off Everything | 50% Off | 2026-11-10 17:59 (ended) | - | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-back-to-roots-sale-50-off/ |

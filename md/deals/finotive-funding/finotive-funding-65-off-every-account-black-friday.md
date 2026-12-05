@@ -1,18 +1,17 @@
 # Finotive Funding 65% Off Every Account – Black Friday
 
-Finotive Funding is offering 65% off.
+Finotive Funding was offering 65% off.
 
 > Finotive Funding takes 65% off every Challenge, Instant Funding and Pro account for Black Friday, verified on 23 Nov 2026. Sizes and terms inside.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-11-23
-- Deal ends: 2026-12-04 17:59
+- Deal ends: 2026-12-04 17:59 (ended)
 - Prop firm: Finotive Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/finotive-funding/
 - Summary: Finotive Funding takes 65% off every Challenge, Instant Funding and Pro account for Black Friday, as checked on 23 November 2026, with sizes up to $200K.
 - Discount: 65% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Challenge accounts, Instant Funding accounts, Pro accounts
 - Deal url: https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/
 

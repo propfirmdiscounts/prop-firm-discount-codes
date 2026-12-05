@@ -8,7 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | 3+1 | 2026-12-05 04:00 | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
+| 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
 | 2026-12-04 | Blueberry Funded | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% OFF | 2026-12-06 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |
 | 2026-12-03 | My Funded Futures | My Funded Futures: 15% Off Every Direct Account | 15% OFF | 2026-12-03 17:00 (ended) | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-15-off-direct-accounts-flash-sale/ |
 | 2026-12-03 | FTUK | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% OFF | 2026-12-04 | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |

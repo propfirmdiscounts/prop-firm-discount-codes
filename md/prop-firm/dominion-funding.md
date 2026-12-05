@@ -18,12 +18,11 @@ The best current Dominion Funding discount is 5% off with code PFD5PC at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/dominion-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Dominion Funding Black Friday 40% Off Every Evaluation
+## Most recent deal (ended): Dominion Funding Black Friday 40% Off Every Evaluation
 
 - Deal last verified: 2026-11-05
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 40% Off
-- Discount code: BF2026
 - Applied to: All evaluations, every program, every platform
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/
@@ -56,4 +55,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-05 | Dominion Funding Black Friday 40% Off Every Evaluation | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/ |
+| 2026-11-05 | Dominion Funding Black Friday 40% Off Every Evaluation | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/ |

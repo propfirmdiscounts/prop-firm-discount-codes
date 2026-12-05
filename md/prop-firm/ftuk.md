@@ -63,11 +63,11 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-26 | FTUK Black Friday: 50% Off All Instant Plans + BOGO | 50% Off | 2026-11-26 19:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-black-friday-50-off-all-instant-plans-bogo/ |
 | 2026-11-23 | FTUK 50% Off Every Instant Account – Black Friday | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-every-instant-account-black-friday/ |
 | 2026-11-20 | FTUK Instant PRO Launch: 50% Off All Sizes | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-pro-launch-50-off/ |
-| 2026-11-17 | FTUK: 35% Off Flex Activation | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-flex-activation-35-off-black-friday/ |
-| 2026-11-16 | FTUK Black Friday: 40% Off Instant + Free Retake | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-early-black-friday-40-off-instant-retake/ |
-| 2026-11-10 | FTUK: 50% Off Every Instant Funding Size | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-every-instant-funding-size/ |
-| 2026-11-09 | FTUK Instant Funding: 35% Off Every Account | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-funding-35-off-every-account/ |
-| 2026-11-07 | FTUK: 35% Off Instant Funding Plus 20% Profit Boost | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-35-off-instant-funding-profit-boost/ |
+| 2026-11-17 | FTUK: 35% Off Flex Activation | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-flex-activation-35-off-black-friday/ |
+| 2026-11-16 | FTUK Black Friday: 40% Off Instant + Free Retake | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-early-black-friday-40-off-instant-retake/ |
+| 2026-11-10 | FTUK: 50% Off Every Instant Funding Size | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-every-instant-funding-size/ |
+| 2026-11-09 | FTUK Instant Funding: 35% Off Every Account | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-funding-35-off-every-account/ |
+| 2026-11-07 | FTUK: 35% Off Instant Funding Plus 20% Profit Boost | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-35-off-instant-funding-profit-boost/ |
 | 2026-11-06 | FTUK NFP Restart: 40% Off Your Next Instant Account | 40% Off | 2026-11-07 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-next-instant-account-nfp/ |
 | 2026-11-03 | FTUK 35% Off Instant Funding + 20% Payout Boost | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-35-off-instant-funding-payout-boost-2/ |
 | 2026-11-02 | FTUK $1 to Start Challenge, 1% Target | $1 to start | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-1-dollar-start-challenge-1-percent-target/ |

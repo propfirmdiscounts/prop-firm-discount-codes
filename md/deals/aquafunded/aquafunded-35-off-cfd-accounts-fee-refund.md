@@ -27,8 +27,8 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [AquaFunded Cyber Monday: 35% Off All Accounts](https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/) | Cyber Monday | 35% Off | Limited time |
 | [AquaFunded Thanksgiving: 40% Off Every Account](https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/) | Thanksgiving | 40% Off | Limited time |
 | [AquaFunded Mega Sale: 40% Off Every Account](https://propfirmdiscount.com/deals/aquafunded/aquafunded-mega-sale-40-off-every-account/) | Black Friday | 40% Off | Limited time |
-| [AquaFunded Black Friday: 35% Off Every Account](https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/) | Black Friday | 35% Off | Limited time |
-| [AquaFunded Honor Sale: 25% Off + 150% CFD Refund](https://propfirmdiscount.com/deals/aquafunded/aquafunded-honor-sale-25-off/) | - | 25% Off | Limited time |
+| [AquaFunded Black Friday: 35% Off Every Account](https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/) | Black Friday | 35% Off | Ended |
+| [AquaFunded Honor Sale: 25% Off + 150% CFD Refund](https://propfirmdiscount.com/deals/aquafunded/aquafunded-honor-sale-25-off/) | - | 25% Off | Ended |
 
 ## Frequently Asked Questions
 

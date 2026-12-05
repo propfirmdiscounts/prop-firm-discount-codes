@@ -26,7 +26,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 |---|---|---|---|
 | [Forexive Black Friday: $5,000 Challenge for $29](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-5000-challenge-29-free-add-ons/) | Black Friday | $29 | Limited time |
 | [Forexive New User Offer: 20% Off 1-Step & 2-Step](https://propfirmdiscount.com/deals/forexive/forexive-new-user-offer-20-off-1-step-2-step/) | - | 20% Off | Limited time |
-| [Forexive 1-Step Access: Start Any Size for $5](https://propfirmdiscount.com/deals/forexive/forexive-1-step-access-5-dollar-start/) | - | $5 | Limited time |
+| [Forexive 1-Step Access: Start Any Size for $5](https://propfirmdiscount.com/deals/forexive/forexive-1-step-access-5-dollar-start/) | - | $5 | Ended |
 | [Forexive 30% Off All Trading Challenges](https://propfirmdiscount.com/deals/forexive/forexive-30-off-all-challenges-new-chapter/) | - | 30% Off | Ended |
 | [Forexive 30% Off All Challenge Accounts](https://propfirmdiscount.com/deals/forexive/forexive-30-off-all-challenges/) | - | 30% Off | Ended |
 

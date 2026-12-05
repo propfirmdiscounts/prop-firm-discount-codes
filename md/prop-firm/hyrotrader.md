@@ -16,12 +16,11 @@ HyroTrader currently lists 8 deals with discount code. Compare available promoti
 - Active deal url: https://propfirmdiscount.com/go/hyrotrader
 - Firm page: https://propfirmdiscount.com/prop-firm/hyrotrader/
 
-## Current deal: HyroTrader Hyro Instant Launch: 15% Off First 30 Purchases
+## Most recent deal (ended): HyroTrader Hyro Instant Launch: 15% Off First 30 Purchases
 
 - Deal last verified: 2026-11-06
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 15% Off
-- Discount code: INSTANT
 - Applied to: Hyro Instant accounts (first 30 purchases)
 - Deal url: https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-hyro-instant-launch-15-off/
 
@@ -53,4 +52,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-06 | HyroTrader Hyro Instant Launch: 15% Off First 30 Purchases | 15% Off | Limited time | - | - | https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-hyro-instant-launch-15-off/ |
+| 2026-11-06 | HyroTrader Hyro Instant Launch: 15% Off First 30 Purchases | 15% Off | Ended | - | - | https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-hyro-instant-launch-15-off/ |

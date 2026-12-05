@@ -104,4 +104,4 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-12-03 | E8 Markets Black Friday Sale Extended: 53% Off (code PFDC) | 53% Off | 2026-12-10 | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/ |
 | 2026-11-26 | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% Off | 2026-12-02 (ended) | Black Friday | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/ |
-| 2026-11-18 | E8 Markets Classic v2 Launch: 10% Off (code PFDC) | 10% Off | Limited time | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/ |
+| 2026-11-18 | E8 Markets Classic v2 Launch: 10% Off (code PFDC) | 10% Off | Ended | - | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/ |

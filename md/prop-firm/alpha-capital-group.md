@@ -49,7 +49,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-19 | Alpha Capital Group: 40% Off All Evaluations | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-evaluations-40-off-black-friday/ |
-| 2026-11-18 | Alpha Capital Group: Direct BOGO Plus 20% Off | 20% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-direct-bogo-black-friday/ |
+| 2026-11-18 | Alpha Capital Group: Direct BOGO Plus 20% Off | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-direct-bogo-black-friday/ |
 | 2026-11-06 | Alpha Capital Group Diwali: 40% Off All Plans | 40% Off | 2026-11-08 23:59 (ended) | Diwali | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-diwali-40-off-all-plans/ |
 | 2026-11-02 | Alpha Capital Group $10K Evaluation for $40 in November | $40 | Ended | - | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-10k-evaluation-for-40-november/ |
 | 2026-11-02 | Alpha Capital Group 20% Off All Plans in November | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-20-off-all-plans-november/ |

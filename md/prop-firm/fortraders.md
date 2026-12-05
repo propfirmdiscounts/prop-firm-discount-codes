@@ -60,4 +60,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-23 | For Traders 25% Off All Challenges – Black Friday | 25% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/ |
 | 2026-11-20 | For Traders: 20% Off Perps for New Customers | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/ |
 | 2026-11-20 | For Traders: $6K Forex Fast Challenge for $9.99 | $9.99 | Limited time | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/ |
-| 2026-11-13 | For Traders Perps Challenges: 15% Off Every Size | 15% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-perps-challenges-15-off/ |
+| 2026-11-13 | For Traders Perps Challenges: 15% Off Every Size | 15% Off | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-perps-challenges-15-off/ |

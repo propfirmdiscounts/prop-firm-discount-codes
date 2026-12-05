@@ -62,5 +62,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-25 | CTI Black Friday: 20% Off the 2-Step Challenge | 20% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/city-traders-imperium/cti-black-friday-2-step-challenge-20-off/ |
 | 2026-11-23 | CTI 15% Off Direct Funding – Black Friday | 15% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/city-traders-imperium/cti-15-off-direct-funding-black-friday/ |
 | 2026-11-12 | CTI: 15% Off 1-Step, 2-Step and Instant Funding | 15% Off | 2026-11-19 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-until-19-november/ |
-| 2026-11-10 | CTI: 15% Off 1-Step, 2-Step and Instant Funding | 15% Off | Limited time | - | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-news-trading/ |
+| 2026-11-10 | CTI: 15% Off 1-Step, 2-Step and Instant Funding | 15% Off | Ended | - | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-news-trading/ |
 | 2026-11-06 | City Traders Imperium 20% Off Until NFP Drops | 20% Off | 2026-11-06 (ended) | - | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-until-nfp/ |

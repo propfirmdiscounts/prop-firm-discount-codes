@@ -122,5 +122,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | AquaFunded Cyber Monday: 35% Off All Accounts | 35% Off | Limited time | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/ |
 | 2026-11-26 | AquaFunded Thanksgiving: 40% Off Every Account | 40% Off | Limited time | Thanksgiving | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/ |
 | 2026-11-24 | AquaFunded Mega Sale: 40% Off Every Account | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-mega-sale-40-off-every-account/ |
-| 2026-11-17 | AquaFunded Black Friday: 35% Off Every Account | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/ |
-| 2026-11-06 | AquaFunded Honor Sale: 25% Off + 150% CFD Refund | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-honor-sale-25-off/ |
+| 2026-11-17 | AquaFunded Black Friday: 35% Off Every Account | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/ |
+| 2026-11-06 | AquaFunded Honor Sale: 25% Off + 150% CFD Refund | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-honor-sale-25-off/ |

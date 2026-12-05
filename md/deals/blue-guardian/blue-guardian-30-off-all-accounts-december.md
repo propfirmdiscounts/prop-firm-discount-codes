@@ -24,9 +24,9 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 |---|---|---|---|
 | [Blue Guardian: 25% Off All Accounts](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/) | - | 25% Off | Limited time |
 | [Blue Guardian Black Friday: 35% Off Everything](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/) | Black Friday | 35% Off | 2026-11-30 18:59 (ended) |
-| [Blue Guardian: 30% Off Every Account This Week](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-every-account/) | - | 30% Off | Limited time |
-| [Blue Guardian Futures ZERO: 30% Off Launch Sale](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-zero-30-off-launch/) | - | 30% Off | Limited time |
-| [Blue Guardian 30% Off CFD and Futures Accounts From $54](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-cfd-futures-accounts/) | - | 30% Off | Limited time |
+| [Blue Guardian: 30% Off Every Account This Week](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-every-account/) | - | 30% Off | Ended |
+| [Blue Guardian Futures ZERO: 30% Off Launch Sale](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-zero-30-off-launch/) | - | 30% Off | Ended |
+| [Blue Guardian 30% Off CFD and Futures Accounts From $54](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-cfd-futures-accounts/) | - | 30% Off | Ended |
 
 ## Frequently Asked Questions
 

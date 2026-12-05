@@ -17,12 +17,11 @@ The best current Funded Hero discount is 65% off with code PFD at checkout, veri
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-hero/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Funded Hero 60% Off $100K Instant Elite – Now $799.60 (code PFD)
+## Most recent deal (ended): Funded Hero 60% Off $100K Instant Elite – Now $799.60 (code PFD)
 
 - Deal last verified: 2026-11-04
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 60% Off
-- Discount code: PFD
 - Applied to: Instant Elite, $100K account, all challenges, instant accounts
 - Deal url: https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/
 
@@ -58,4 +57,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-04 | Funded Hero 60% Off $100K Instant Elite – Now $799.60 (code PFD) | 60% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/ |
+| 2026-11-04 | Funded Hero 60% Off $100K Instant Elite – Now $799.60 (code PFD) | 60% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/ |

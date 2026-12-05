@@ -14,10 +14,10 @@ Bitfunded currently lists 11 deals. These are direct discounts — no code neede
 - Active deal url: https://propfirmdiscount.com/go/bitfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/bitfunded/
 
-## Current deal: Bitfunded Black Friday: Pay for 3, Get 7 Challenges
+## Most recent deal (ended): Bitfunded Black Friday: Pay for 3, Get 7 Challenges
 
 - Deal last verified: 2026-11-13
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 70% Off
 - Applied to: Challenges
 - Event: Black Friday
@@ -51,4 +51,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-13 | Bitfunded Black Friday: Pay for 3, Get 7 Challenges | 70% Off | Limited time | Black Friday | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-black-friday-pay-3-get-7-challenges/ |
+| 2026-11-13 | Bitfunded Black Friday: Pay for 3, Get 7 Challenges | 70% Off | Ended | Black Friday | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-black-friday-pay-3-get-7-challenges/ |

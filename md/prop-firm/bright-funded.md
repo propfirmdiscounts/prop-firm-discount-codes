@@ -54,6 +54,6 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-23 | BrightFunded Futures: 50% Off BrightPlus, BrightCore | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-futures-black-friday-50-off/ |
 | 2026-11-23 | BrightFunded Black Friday: 35% Off CFD Challenges | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-black-friday-35-off-cfd-challenges/ |
-| 2026-11-16 | BrightFunded Futures Black Friday: 45% Off | 45% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-futures-black-friday-45-off/ |
+| 2026-11-16 | BrightFunded Futures Black Friday: 45% Off | 45% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-futures-black-friday-45-off/ |
 | 2026-11-09 | BrightFunded Friday 13th: 30% Off CFD Challenges | 30% Off | 2026-11-14 03:00 (ended) | - | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-friday-13th-30-off-cfd-challenges/ |
 | 2026-11-02 | BrightFunded 50% Off BrightPlus BrightCore | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-50-percent-off-futures-challenges/ |

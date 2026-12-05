@@ -14,12 +14,11 @@ Fintokei currently lists 31 deals (29 with discount codes). Compare available pr
 - Active deal url: https://propfirmdiscount.com/go/fintokei
 - Firm page: https://propfirmdiscount.com/prop-firm/fintokei/
 
-## Current deal: Fintokei Black Friday XP Boost: 20% Off + 100 XP
+## Most recent deal (ended): Fintokei Black Friday XP Boost: 20% Off + 100 XP
 
 - Deal last verified: 2026-11-12
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 20% Off
-- Discount code: BLACKFRIDAY100XP
 - Applied to: Challenges
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/fintokei/fintokei-black-friday-xp-boost-20-off-100-xp/
@@ -52,5 +51,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-12 | Fintokei Black Friday XP Boost: 20% Off + 100 XP | 20% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/fintokei/fintokei-black-friday-xp-boost-20-off-100-xp/ |
+| 2026-11-12 | Fintokei Black Friday XP Boost: 20% Off + 100 XP | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/fintokei/fintokei-black-friday-xp-boost-20-off-100-xp/ |
 | 2026-11-02 | Fintokei Black Friday Deal: 20% Off Every Challenge | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/fintokei/fintokei-20-off-every-challenge-november/ |

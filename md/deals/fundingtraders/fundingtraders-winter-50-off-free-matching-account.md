@@ -25,8 +25,8 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [FundingTraders Cyber Monday: 70% Off All Accounts](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/) | Cyber Monday | 70% Off | Limited time |
 | [FundingTraders Thanksgiving: 70% Off Next Account](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/) | - | 70% Off | Limited time |
 | [FundingTraders: 50% Off $100K+ Accounts](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-100k-plus-accounts/) | - | 50% Off | 2026-11-23 09:00 (ended) |
-| [FundingTraders: $500 Off $100K Instant Funded](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-500-off-100k-instant-funded/) | - | $500 Off | Limited time |
-| [FundingTraders Black Friday: Up to 70% Off](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-black-friday-up-to-70-off/) | Black Friday | 70% Off | Limited time |
+| [FundingTraders: $500 Off $100K Instant Funded](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-500-off-100k-instant-funded/) | - | $500 Off | Ended |
+| [FundingTraders Black Friday: Up to 70% Off](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-black-friday-up-to-70-off/) | Black Friday | 70% Off | Ended |
 
 ## Frequently Asked Questions
 

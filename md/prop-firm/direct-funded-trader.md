@@ -86,4 +86,4 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-11-24 | Direct Funded Trader Turbo Challenge: Free Entry | $0 Entry | Limited time | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/ |
 | 2026-11-19 | Direct Funded Trader: 50% Off All Accounts | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-all-accounts-november/ |
-| 2026-11-05 | Direct Funded Trader 100K 2-Step Evaluation for $99 | $99 | Limited time | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-100k-2-step-evaluation-99/ |
+| 2026-11-05 | Direct Funded Trader 100K 2-Step Evaluation for $99 | $99 | Ended | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-100k-2-step-evaluation-99/ |

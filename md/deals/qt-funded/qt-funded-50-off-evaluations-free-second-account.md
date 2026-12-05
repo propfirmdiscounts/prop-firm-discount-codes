@@ -25,10 +25,10 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | Title | Event | Discount | Expires |
 |---|---|---|---|
 | [QT Funded: 75% Off All Accounts](https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/) | - | 75% Off | Limited time |
-| [QT Funded Black Friday: 60% Off, Free Account](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) | Black Friday | 60% Off | Limited time |
-| [QT Funded Black Friday: 75% Off All Plans](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-75-off-all-plans/) | Black Friday | 75% Off | Limited time |
-| [QT Funded: 55% Off All Challenges + Free Account](https://propfirmdiscount.com/deals/qt-funded/qt-funded-55-off-all-challenges-free-account/) | - | 55% Off | Limited time |
-| [QT Funded: 60% Off Any Account + Free Same-Size Account](https://propfirmdiscount.com/deals/qt-funded/qt-funded-60-off-free-same-size-account/) | - | 60% Off | Limited time |
+| [QT Funded Black Friday: 60% Off, Free Account](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) | Black Friday | 60% Off | Ended |
+| [QT Funded Black Friday: 75% Off All Plans](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-75-off-all-plans/) | Black Friday | 75% Off | Ended |
+| [QT Funded: 55% Off All Challenges + Free Account](https://propfirmdiscount.com/deals/qt-funded/qt-funded-55-off-all-challenges-free-account/) | - | 55% Off | Ended |
+| [QT Funded: 60% Off Any Account + Free Same-Size Account](https://propfirmdiscount.com/deals/qt-funded/qt-funded-60-off-free-same-size-account/) | - | 60% Off | Ended |
 
 ## Frequently Asked Questions
 

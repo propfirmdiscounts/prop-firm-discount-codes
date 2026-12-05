@@ -66,5 +66,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-24 | Atlas Funded Black Friday Week: 45% Off, 125% Back | 45% Off | 2026-11-26 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-week-45-off-evaluations/ |
 | 2026-11-22 | Atlas Funded Black Week: 40% Off Challenges | 40% Off | 2026-11-23 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-week-40-off-challenges/ |
 | 2026-11-20 | Atlas Funded Black Friday: 45% Off Evaluations + 125% Back | 45% Off | 2026-11-23 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations-fee-back/ |
-| 2026-11-10 | Atlas Funded: 40% Off Evaluations From $25.80 | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-november-promo-40-off-evaluations/ |
+| 2026-11-10 | Atlas Funded: 40% Off Evaluations From $25.80 | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-november-promo-40-off-evaluations/ |
 | 2026-11-02 | Atlas Funded 40% Off Futures Evaluations | 40% Off | 2026-11-09 (ended) | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-futures-evaluations-november/ |
