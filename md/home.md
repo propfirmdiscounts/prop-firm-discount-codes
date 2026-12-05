@@ -56,6 +56,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-05 | FundedNext | FundedNext Stellar Instant Plans: Flat 40% Off | 40% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/ |
+| 2026-12-05 | FundedNext | FundedNext Stellar Challenge: Up to 41% Off Accounts | 41% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/ |
+| 2026-12-05 | Instant Funding | Instant Funding: 45% Off Instant Funding Pro Today | 45% Off | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-05 | The Trading Pit | The Trading Pit: Up to 35% Off Instant Accounts | 35% Off | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
 | 2026-12-05 | Funded Elite | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% Off | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |
 | 2026-12-05 | Crypto Fund Trader | Crypto Fund Trader: 10% Off CFT Challenges, 4 Years | 10% Off | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/ |
@@ -83,6 +86,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-01 | Blue Guardian | Blue Guardian: 25% Off All Accounts (code PFD) | 25% Off | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/ |
 | 2026-12-01 | FundedNext | FundedNext Up to 41% Off Stellar Challenge Accounts | 41% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/ |
 | 2026-12-01 | Phidias Propfirm | Phidias Propfirm Up to 80% Off One-Time Payment (code PFD) | 80% Off | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/ |
-| 2026-12-01 | QT Funded | QT Funded: 75% Off All Accounts | 75% Off | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/ |
-| 2026-12-01 | FundingTraders | FundingTraders Winter: 50% Off All Accounts (code PFD) | 50% Off | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/ |
-| 2026-12-01 | FundYourFX | FundYourFX December Sale: 60% Off All Plans | 60% Off | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/ |

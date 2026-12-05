@@ -1,13 +1,16 @@
 # Prop Firm Coupons & Promo Code Prop Firm Deals (2026)
 
-Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,137 offers from 119 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
+Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,140 offers from 119 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
 
-As of 2026-12-03, the biggest offers this month: 53% OFF with code PFDC at E8 Markets, 50% OFF with code BTC50 at FTUK, 40% OFF with code EXCITEMENT at Ment Funding, 35% OFF with code HOLIDAYS at The Trading Pit, and 35% OFF with code FTP35 at Funded Trading Plus.
+As of 2026-12-05, the biggest offers this month: 45% OFF with code JOY1 at Instant Funding, 41% OFF with code DSTR at FundedNext, 40% OFF with code DINS at FundedNext, 40% OFF with code EXCITEMENT at Ment Funding, and 35% OFF with code HOLIDAYS at The Trading Pit.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | FundedNext | FundedNext Stellar Instant Plans: Flat 40% Off | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/ |
+| 2026-12-05 | FundedNext | FundedNext Stellar Challenge: Up to 41% Off Accounts | 41% OFF | Limited time | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/ |
+| 2026-12-05 | Instant Funding | Instant Funding: 45% Off Instant Funding Pro Today | 45% OFF | 2026-12-06 04:00 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-05 | The Trading Pit | The Trading Pit: Up to 35% Off Instant Accounts | 35% OFF | 2026-12-18 | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
 | 2026-12-05 | Crypto Fund Trader | Crypto Fund Trader: 10% Off CFT Challenges, 4 Years | 10% OFF | Limited time | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/ |
 | 2026-12-04 | Ment Funding | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
@@ -35,9 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-01 | FundedSquad | FundedSquad Perps Launch: 25% Off All Perps Models | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |
 | 2026-12-01 | Bullwaves Prime | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
 | 2026-12-01 | Top One Trader | Top One Trader December Deals: Up to 70% Off Sitewide | 70% OFF | Limited time | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-december-deals-up-to-70-off/ |
-| 2026-12-01 | City Traders Imperium (CTI) | City Traders Imperium (CTI) Christmas: 15% Off 1-Step $5K | 15% OFF | 2026-12-02 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-1-step-5k-christmas-day-1/ |
-| 2026-12-01 | Top One Futures | Top One Futures December Deals: 50% Off Ignite (code PFD) | 50% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/ |
-| 2026-12-01 | Blue Guardian | Blue Guardian: 25% Off All Accounts (code PFD) | 25% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/ |
 
 ## About this archive
 

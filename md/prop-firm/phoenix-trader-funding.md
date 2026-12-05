@@ -1,11 +1,11 @@
 # Phoenix Trader Funding Discount Code
 
-The best current Phoenix Trader Funding discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Trader Funding currently has 25 deals with discount codes.
+The best current Phoenix Trader Funding discount is 40% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Trader Funding currently has 25 deals with discount codes.
 
 > We provide traders with capital under the guise of a test to demonstrate their trading skills. Our goal is to be the best prop firm worldwide, so feel free to leave a positive or negative review whether or not you're satisfied with our service
 
 - Discount code: PFD
-- Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 40% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Trader Funding
 - Deal last verified: 2026-11-25
@@ -20,7 +20,7 @@ The best current Phoenix Trader Funding discount is 30% off with code PFD at che
 
 ## Phoenix Trader Funding challenge account pricing
 
-The Phoenix Trader Funding discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
+The Phoenix Trader Funding discount code PFD offers 40% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 9 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
@@ -36,12 +36,12 @@ The pricing table covers 9 account options across the CFDs market. Prices shown 
 | Spark | $25K | $74 | $59.2 | 20% off | PFD |
 | Merit | $2K | $69 | $65.6 | 5% off | PFD |
 
-## Current deal: Phoenix Trader Funding: 40% Off Daily and Spark
+## Current deal: Phoenix Trader Funding: 40% Off Daily and Spark (code PFD)
 
 - Deal last verified: 2026-11-25
 - Deal ends: 2026-12-12 17:59
 - Discount: 40% Off
-- Discount code: BLACKFRIDAY40
+- Discount code: PFD
 - Applied to: Daily challenges, Spark challenges
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/
@@ -82,6 +82,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | Phoenix Trader Funding: 40% Off Daily and Spark | 40% Off | 2026-12-12 17:59 | Black Friday | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/ |
-| 2026-11-04 | Phoenix Trader Funding 40% Off 25K Daily Starter – $119.40 | 40% Off | 2026-11-18 17:59 (ended) | - | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-25k-daily-starter/ |
-| 2026-11-04 | Phoenix Trader Funding 30% Off Classic Accounts on TFeed | 30% Off | 2026-11-18 17:59 (ended) | - | - | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-tfeed/ |
+| 2026-11-25 | Phoenix Trader Funding: 40% Off Daily and Spark (code PFD) | 40% Off | 2026-12-12 17:59 | Black Friday | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/ |
+| 2026-11-04 | Phoenix Trader Funding 40% Off 25K Daily Starter – $119.40 (code PFD) | 40% Off | 2026-11-18 17:59 (ended) | - | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-25k-daily-starter/ |
+| 2026-11-04 | Phoenix Trader Funding 30% Off Classic Accounts on TFeed (code PFD) | 30% Off | 2026-11-18 17:59 (ended) | - | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-tfeed/ |

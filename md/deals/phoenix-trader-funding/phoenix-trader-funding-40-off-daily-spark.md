@@ -1,6 +1,6 @@
-# Phoenix Trader Funding: 40% Off Daily and Spark
+# Phoenix Trader Funding: 40% Off Daily and Spark (code PFD)
 
-Phoenix Trader Funding is offering 40% off.
+Phoenix Trader Funding is offering 40% off — discount code **PFD**.
 
 > Phoenix Trader Funding takes 40% off every Daily and Spark challenge for Black Friday, verified on 25 Nov 2026. The code ends 12 December 2026.
 
@@ -12,11 +12,9 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/
 - Summary: Phoenix Trader Funding takes 40% off every Daily and Spark challenge for Black Friday, verified on 25 Nov 2026. Daily prices are all in; Spark adds a $29 activation fee.
 - Discount: 40% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
+- Discount code: PFD
 - Applied to: Daily challenges, Spark challenges
 - Deal url: https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/
-
-Apply code PFD at checkout for 30% off any Phoenix Trader Funding challenge account — verified to work any time with no expiration date.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

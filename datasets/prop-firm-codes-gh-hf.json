@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13602,
-            "title": "Buy 3 IF Pro Accounts, Get A Fourth Free",
-            "offer_type": "deal",
-            "discount_value": "Buy 3 Get 1",
+            "deal_id": 13609,
+            "title": "45% Off Pro Accounts In The Daily Festive Ticket",
+            "offer_type": "coupon",
+            "discount_value": "45%",
             "scope": [
-                "If Pro Account Bundles Of Three"
+                "Instant Funding Pro"
             ],
-            "date_published": "2026-12-04",
-            "date_exp": "2026-12-05 04:00 (ended)",
+            "date_published": "2026-12-05",
+            "date_exp": "2026-12-06 04:00",
             "event": "Flash Sale",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/"
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/"
         },
         "deal_count": {
-            "total": 43,
-            "this_year": 37,
+            "total": 44,
+            "this_year": 38,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -403,21 +403,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13559,
-            "title": "Up to 41% Off Stellar Challenge Accounts",
+            "deal_id": 13611,
+            "title": "Stellar Instant Plans at a Flat 40% Off",
             "offer_type": "coupon",
-            "discount_value": "41%",
+            "discount_value": "40%",
             "scope": [
-                "Stellar Challenge Accounts, Stellar 2-Step 6K, Stellar 1-Step 6K, Stellar Lite 5K"
+                "Stellar Instant Plans (2K, 5K, 10K And 20K)"
             ],
-            "date_published": "2026-12-01",
+            "date_published": "2026-12-05",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/"
+            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/"
         },
         "deal_count": {
-            "total": 36,
-            "this_year": 24,
+            "total": 38,
+            "this_year": 26,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundednext",
