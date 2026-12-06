@@ -26,7 +26,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [WSFunded Black Friday: 50% Off Instant Accounts](https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/) | Black Friday | 50% Off | Limited time |
 | [WSFunded Black Friday: 25% Off Instant, Second Free](https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-25-off-instant-second-free/) | Black Friday | 25% Off | Limited time |
 | [WSFunded Black Friday: 50% Off + Free Reset](https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-free-reset/) | Black Friday | 50% Off | Limited time |
-| [WSFunded Black Friday: 55% Off + 90/10 Split + 150% Refund](https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-55-off-split-refund-pack/) | Black Friday | 55% Off | Limited time |
+| [WSFunded Black Friday: 55% Off + 90/10 Split + 150% Refund](https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-55-off-split-refund-pack/) | Black Friday | 55% Off | Ended |
 
 ## Frequently Asked Questions
 

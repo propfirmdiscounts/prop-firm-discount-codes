@@ -23,7 +23,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | Title | Event | Discount | Expires |
 |---|---|---|---|
 | [Sure Leverage Funding Cyber Monday: Up to 50% Off Accounts](https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-cyber-monday-up-to-50-off/) | Flash Sale | 50% Off | 2026-12-01 13:00 (ended) |
-| [Sure Leverage Funding Black Friday: Up to 50% Off Sitewide](https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-black-friday-up-to-50-off-sitewide/) | Black Friday | 50% Off | Limited time |
+| [Sure Leverage Funding Black Friday: Up to 50% Off Sitewide](https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-black-friday-up-to-50-off-sitewide/) | Black Friday | 50% Off | Ended |
 | [Sure Leverage Funding: 35% Off November Offer](https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-35-off-november-offer/) | - | 35% Off | Ended |
 | [Sure Leverage Funding Diwali: 50% Off Accounts to $50K](https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-diwali-50-off-accounts-50k/) | Diwali | 50% Off | Ended |
 | [Sure Leverage Funding Flash Sale: 40% Off Your Next Account](https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-flash-sale-40-off/) | Flash Sale | 40% Off | 2026-11-08 (ended) |

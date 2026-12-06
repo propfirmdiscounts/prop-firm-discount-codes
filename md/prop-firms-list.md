@@ -86,7 +86,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | Top One Futures | PFD | 50% | standing | 2026-12-01 · [deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/) | - | 14 / 16 | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
 | Trade The Pool | WWS4GW | 10% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/) | Black Friday | 8 / 10 | https://propfirmdiscount.com/prop-firm/trade-the-pool/ |
 | WeMasterTrade | PFD | 30% | standing | 2026-11-28 · [deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/) | Black Friday | 31 / 31 | https://propfirmdiscount.com/prop-firm/wemastertrade/ |
-| thePropTrade | PFD | 20% | standing | 2026-11-20 · [deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/) | Black Friday | 30 / 38 | https://propfirmdiscount.com/prop-firm/the-prop-trade/ |
+| thePropTrade | PFD | 20% | standing | 2026-12-05 · [deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/) | - | 31 / 39 | https://propfirmdiscount.com/prop-firm/the-prop-trade/ |
 
 
 ### How PropFirmDiscount Tracks These Firms

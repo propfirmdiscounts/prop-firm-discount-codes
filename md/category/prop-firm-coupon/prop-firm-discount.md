@@ -1,6 +1,6 @@
 # Prop Firm Coupons & Promo Code Prop Firm Deals (2026)
 
-Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,141 offers from 120 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
+Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,142 offers from 120 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
 
 As of 2026-12-05, the biggest offers this month: 45% OFF with code JOY1 at Instant Funding, 41% OFF with code DSTR at FundedNext, 40% OFF with code DINS at FundedNext, 40% OFF with code EXCITEMENT at Ment Funding, and 35% OFF with code HOLIDAYS at The Trading Pit.
 
@@ -8,10 +8,11 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | thePropTrade | thePropTrade December Special: 20% Off Next Purchase | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/ |
 | 2026-12-05 | Phoenix Perpetuals | Phoenix Perpetuals: 30% Off Every Challenge | 30% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/ |
 | 2026-12-05 | FundedNext | FundedNext Stellar Instant Plans: Flat 40% Off | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/ |
 | 2026-12-05 | FundedNext | FundedNext Stellar Challenge: Up to 41% Off Accounts | 41% OFF | Limited time | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/ |
-| 2026-12-05 | Instant Funding | Instant Funding: 45% Off Instant Funding Pro Today | 45% OFF | 2026-12-06 04:00 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
+| 2026-12-05 | Instant Funding | Instant Funding: 45% Off Instant Funding Pro Today | 45% OFF | 2026-12-06 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-05 | The Trading Pit | The Trading Pit: Up to 35% Off Instant Accounts | 35% OFF | 2026-12-18 | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
 | 2026-12-05 | Crypto Fund Trader | Crypto Fund Trader: 10% Off CFT Challenges, 4 Years | 10% OFF | Limited time | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/ |
 | 2026-12-04 | Ment Funding | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-02 | Alpha Futures | Alpha Futures: 40% Off All Account Plans in December | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/ |
 | 2026-12-02 | Instant Funding | Instant Funding: 30% Off Accounts, Free 90% Split Add-On | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/ |
 | 2026-12-01 | FundedSquad | FundedSquad Perps Launch: 25% Off All Perps Models | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |
-| 2026-12-01 | Bullwaves Prime | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
 
 ## About this archive
 
