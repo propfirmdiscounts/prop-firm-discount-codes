@@ -1,12 +1,12 @@
 # Funded Elite Discount Code
 
-The best current Funded Elite discount is 10% off with code AFF1864062 at checkout, verified by the PropFirmDiscount team in December 2026. Funded Elite currently has 42 deals (37 with discount codes).
+The best current Funded Elite discount is 10% off with code AFF1864062 at checkout, verified by the PropFirmDiscount team in December 2026. Funded Elite currently has 43 deals (38 with discount codes).
 
 - Discount code: AFF1864062
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Elite
-- Deal last verified: 2026-12-05
+- Deal last verified: 2026-12-06
 - Trustpilot score: 4.1/5 (759 reviews)
 - Official web: fundedelite.com
 - Email: support@fundedelite.com
@@ -16,43 +16,36 @@ The best current Funded Elite discount is 10% off with code AFF1864062 at checko
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-elite/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Funded Elite: 60% Off The Rebuilt Instant Challenge
+## Current deal: Funded Elite 35% Off All Accounts – Red News Deal
 
-- Deal last verified: 2026-12-05
-- Deal ends: Limited time
-- Discount: 60% Off
-- Applied to: The new Instant challenge (15K, 25K, 50K and 100K)
-- Deal url: https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/
+- Deal last verified: 2026-12-06
+- Deal ends: 2026-12-11
+- Discount: 35% Off
+- Discount code: DEC35
+- Applied to: All accounts, excluding Flash and Atom
+- Deal url: https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/
 
 ## Funded Elite deal FAQ
 
-**What has changed in Funded Elite's Instant challenge?**
+**What does the Funded Elite Red News offer include?**
 
-The challenge has been rebuilt from the ground up. The rebuilt version is funded from day one, carries no consistency rule, lets the buyer choose the daily loss setup at checkout and presents its rules in plain words through a brand-new checkout.
+The offer takes 35% off all accounts and adds a free Market Maker Pack to every purchase. The pack is an inclusion that comes with the purchase, separate from the discount itself.
 
-**How much does the rebuilt Instant cost now?**
+**Which accounts are excluded from the 35%?**
 
-Every size is 60% off its previous price, with the range running from $99 for the 15K to $499 for the 100K. The reduced figures are the live prices at checkout.
+Flash and Atom accounts are excluded. Every other account the firm sells sits inside the offer's scope.
 
-**Do I need a code to get the 60% off at Funded Elite?**
+**When does the offer run?**
 
-No. The reduced prices are simply the prices shown at the new checkout, so there is no code to enter and no extra step to activate the saving.
+The offer runs from 7 December 2026 to 11 December 2026, a five-day window.
 
-**What does the removal of the consistency rule mean?**
+**How is the discount applied?**
 
-The rebuilt Instant has no consistency rule, so there are no caps on a trader's best days. That is a product term of the rebuilt challenge, separate from the price cut.
+The deal code is shown on the deal page. Follow the Start here link at the end of the article to reach the deal page, then enter the deal code at checkout so the reduction shows before payment.
 
-**Can I choose whether my account has a daily loss limit?**
+**What do the price notes and the free retry term mean?**
 
-Yes. At checkout the buyer picks daily loss or no daily loss, whichever setup fits their style. The choice is made at purchase, inside the new checkout.
-
-**Does the discount change the risk of a Funded Elite account?**
-
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
-
-**Is there an end date for the reduced Instant prices?**
-
-No end date is stated. The offer is presented as live now and the prices shown at checkout govern a purchase.
+The prices the offer references are for standard configurations. Customisation may affect the final price. A free retry applies subject to the account rules.
 
 ## Deals (last 2 months, newest first)
 
@@ -60,6 +53,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Funded Elite 35% Off All Accounts – Red News Deal | 35% Off | 2026-12-11 | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/ |
 | 2026-12-05 | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |
 | 2026-11-23 | Funded Elite Black Friday: Up to 60% Off + $1 Flash | 60% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-black-friday-up-to-60-off/ |
 | 2026-11-05 | Funded Elite 30% Off Atom Accounts | 30% Off | 2026-11-22 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-30-off-atom-accounts-november/ |

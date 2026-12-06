@@ -8,7 +8,7 @@
 ## Top Prop Firm Discount Codes by Discount
 
 <!-- pfd-top-code (auto-updated each sync) -->
-As of 2026-12, the biggest verified prop firm discount codes are 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFD at Funded Hero, 53% OFF with code PFDC at E8 Markets, 35% OFF with code PFD at AquaFunded, and 30% OFF with code PFD at SabioTrade.
+As of 2026-12, the biggest verified prop firm discount codes are 80% OFF with code PFD at Phidias Propfirm, 53% OFF with code PFDC at E8 Markets, 50% OFF with code PFD at Atlas Funded, 50% OFF with code PFDDEAL at QT Funded, and 35% OFF with code PFD at AquaFunded.
 
 Explore the highest recorded discount rates across tracked proprietary trading firms. Compare verified discount codes, their associated discounts, and links to each firm's dedicated data page. Discount information is maintained separately from individual campaign offers, which may have different terms and expiration dates.
 
@@ -19,10 +19,10 @@ Explore the highest recorded discount rates across tracked proprietary trading f
 | # | Prop firm | Exclusive code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 80% | No expiry | Futures | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 2 | Funded Hero | PFD | 65% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-hero/ |
-| 3 | E8 Markets | PFDC | 53% | No expiry | Forex/CFD + Futures + Crypto | https://propfirmdiscount.com/prop-firm/e8-funding/ |
-| 4 | AquaFunded | PFD | 35% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/aquafunded/ |
-| 5 | SabioTrade | PFD | 30% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/sabiotrade/ |
+| 2 | E8 Markets | PFDC | 53% | No expiry | Forex/CFD + Futures + Crypto | https://propfirmdiscount.com/prop-firm/e8-funding/ |
+| 3 | Atlas Funded | PFD | 50% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
+| 4 | QT Funded | PFDDEAL | 50% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/qt-funded/ |
+| 5 | AquaFunded | PFD | 35% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/aquafunded/ |
 | 6 | Finotive Funding | PFDC | 25% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | 7 | TX3 Funding | PFD1 | 25% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |

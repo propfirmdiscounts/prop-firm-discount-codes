@@ -23,15 +23,15 @@ As of 2026-12-06, the biggest prop firm offers this month: 80% OFF with code PFD
 
 ## Best Active & Exclusive Prop Firm Discount Code
 
-As of 2026-12-06, the biggest verified prop firm discount code are 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFD at Funded Hero, 53% OFF with code PFDC at E8 Markets, 35% OFF with code PFD at AquaFunded, and 30% OFF with code PFD at SabioTrade.
+As of 2026-12-06, the biggest verified prop firm discount code are 80% OFF with code PFD at Phidias Propfirm, 53% OFF with code PFDC at E8 Markets, 50% OFF with code PFD at Atlas Funded, 50% OFF with code PFDDEAL at QT Funded, and 35% OFF with code PFD at AquaFunded.
 
 | # | Prop firm | Exclusive code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 80% | No expiry | Futures | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 2 | Funded Hero | PFD | 65% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-hero/ |
-| 3 | E8 Markets | PFDC | 53% | No expiry | Forex/CFD + Futures + Crypto | https://propfirmdiscount.com/prop-firm/e8-funding/ |
-| 4 | AquaFunded | PFD | 35% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/aquafunded/ |
-| 5 | SabioTrade | PFD | 30% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/sabiotrade/ |
+| 2 | E8 Markets | PFDC | 53% | No expiry | Forex/CFD + Futures + Crypto | https://propfirmdiscount.com/prop-firm/e8-funding/ |
+| 3 | Atlas Funded | PFD | 50% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
+| 4 | QT Funded | PFDDEAL | 50% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/qt-funded/ |
+| 5 | AquaFunded | PFD | 35% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/aquafunded/ |
 | 6 | Finotive Funding | PFDC | 25% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | 7 | TX3 Funding | PFD1 | 25% | No expiry | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
@@ -56,6 +56,10 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-06 | Funded Elite | Funded Elite 35% Off All Accounts – Red News Deal | 35% Off | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/ |
+| 2026-12-06 | Instant Funding | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% Off | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
+| 2026-12-06 | FXIFY | FXIFY: 35% Off All Programs, One Step Static Included | 35% Off | - | https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/ |
+| 2026-12-06 | Atlas Funded | Atlas Funded Deal: 40% Off Evaluations in December | 40% Off | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/ |
 | 2026-12-05 | thePropTrade | thePropTrade December Special: 20% Off Next Purchase | 20% Off | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/ |
 | 2026-12-05 | Phoenix Perpetuals | Phoenix Perpetuals: 30% Off Every Challenge | 30% Off | PFD | https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/ |
 | 2026-12-05 | FundedNext | FundedNext Stellar Instant Plans: Flat 40% Off | 40% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/ |
@@ -82,7 +86,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-02 | Instant Funding | Instant Funding: 30% Off Accounts, Free 90% Split Add-On | 30% Off | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/ |
 | 2026-12-01 | FundedSquad | FundedSquad Perps Launch: 25% Off All Perps Models | 25% Off | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |
 | 2026-12-01 | Bullwaves Prime | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% Off | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
-| 2026-12-01 | Top One Trader | Top One Trader December Deals: Up to 70% Off Sitewide | 70% Off | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-december-deals-up-to-70-off/ |
-| 2026-12-01 | Top One Futures | Top One Futures December Deals: 50% Off Ignite (code PFD) | 50% Off | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/ |
-| 2026-12-01 | Blue Guardian | Blue Guardian: 25% Off All Accounts (code PFD) | 25% Off | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/ |
-| 2026-12-01 | FundedNext | FundedNext Up to 41% Off Stellar Challenge Accounts | 41% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/ |

@@ -4,7 +4,7 @@ Stay updated with our weekly prop firm coupon codes, exclusive discounts, and la
 
 | Published | Article | Link |
 |---|---|---|
-| 2026-12-06 | Weekend Cyber Monday Prop Firm Deals Recap: 30 Nov – 6 Dec 2026 – When Monday Set The Week’s Pace | https://propfirmdiscount.com/weekly-roundups/prop-firm-weekly-deals-recap-2026-w49/ |
+| 2026-12-06 | Weekend Cyber Monday Prop Firm Deals Recap: 30 Nov – 6 Dec 2026 – 73 Deals, Rates To 90% Off | https://propfirmdiscount.com/weekly-roundups/prop-firm-weekly-deals-recap-2026-w49/ |
 | 2026-11-29 | Weekend Black Friday Prop Firm Deals Recap: 23-29 Nov 2026 – 76 Deals, Rates To 90% Off | https://propfirmdiscount.com/weekly-roundups/prop-firm-weekly-deals-recap-2026-w48/ |
 | 2026-11-21 | Weekend Black Friday Prop Firm Deal Recap: 16-22 Nov 2026 – BOGOs, Instant Launches and a 90% Off Ceiling | https://propfirmdiscount.com/weekly-roundups/prop-firm-weekly-deals-recap-2026-w47/ |
 | 2026-11-15 | Prop Firm Weekly Deal Roundup: 9-15 Nov 2026 – Black Friday Takes the Board | https://propfirmdiscount.com/weekly-roundups/prop-firm-weekly-deals-roundup-2026-w46/ |

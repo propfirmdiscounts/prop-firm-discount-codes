@@ -1,12 +1,12 @@
 # FXIFY Discount Code
 
-The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, verified by the PropFirmDiscount team in December 2026. FXIFY currently has 42 deals with discount codes.
+The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, verified by the PropFirmDiscount team in December 2026. FXIFY currently has 43 deals with discount codes.
 
 - Discount code: FXIFY2WRIVW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FXIFY
-- Deal last verified: 2026-11-17
+- Deal last verified: 2026-12-06
 - Trustpilot score: 4.3/5 (6789 reviews)
 - Official web: fxify.com
 - Email: team@fxify.com
@@ -16,41 +16,36 @@ The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, ve
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: FXIFY Black Friday: 35% Off All Programs
+## Current deal: FXIFY: 35% Off All Programs, One Step Static Included
 
-- Deal last verified: 2026-11-17
-- Deal ends: 2026-12-09 23:59
+- Deal last verified: 2026-12-06
+- Deal ends: 2026-12-09
 - Discount: 35% Off
 - Discount code: BLACK35
-- Applied to: All Programs (excl. Instant Funding Lite)
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/
+- Applied to: All programs, One Step Static
+- Deal url: https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/
 
 ## FXIFY deal FAQ
 
-**What does the Black Friday offer include?**
+**What discount does FXIFY offer in this promotion?**
 
-35% off all programs until 9 December 2026 at midnight EST, including a Black Friday exclusive One Step Static account available only during the sale.
+FXIFY is offering 35% off all programs in its December deal. The discount is claimed by entering the deal code at checkout and the same rate reaches every program in the range.
 
-**What is the One Step Static?**
+**Which FXIFY programs does the 35% cover?**
 
-A sale-only account with a static drawdown, a pass in 3 days and up to $100,000 in trading capital. It is available only during the Black Friday sale.
+The offer covers all programs, with One Step Static named expressly among them. No program line is stated as excluded from the reduction.
 
-**What are the starting prices under the offer?**
+**When does the FXIFY December deal end?**
 
-Instant Funding from $44.85; 1-Phase and 2-Phase from $38.35; 3-Phase from $25.35; Crypto Instant Funding from $81.25; Crypto 1 Step from $38.35. Each is exactly 35% off its listed starting price.
+The deal code runs until 9 December 2026. Purchases of a program need to fall inside that window for the 35% reduction to apply.
 
-**Is anything excluded?**
+**How is the discount applied at FXIFY?**
 
-Yes. The offer does not apply to Instant Funding Lite.
+The buyer enters the deal code at checkout and the 35% comes off the program price at that point. The code itself is shown on the deal page for this promotion.
 
-**When does the sale end?**
+**Does the discount change the program rules at FXIFY?**
 
-On 9 December 2026 at midnight EST.
-
-**Does the promotion change the trading rules?**
-
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+No. The promotion lowers the purchase price of a program only; the rules, targets and account terms stay as published and a cheaper entry does not lower the risk of trading.
 
 ## Deals (last 2 months, newest first)
 
@@ -58,5 +53,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | FXIFY: 35% Off All Programs, One Step Static Included | 35% Off | 2026-12-09 | - | - | https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/ |
 | 2026-11-17 | FXIFY Black Friday: 35% Off All Programs | 35% Off | 2026-12-09 23:59 | Black Friday | - | https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/ |
 | 2026-11-02 | FXIFY 25% Off Plus Two Free Add-Ons | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/ |
