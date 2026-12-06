@@ -8,7 +8,7 @@ Prop Trading Firms List – All Proprietary Trading Brands
 
 ### Prop Firms Directory – Deals & Promotions Tracked
 
-The complete PropFirmDiscount directory: 248 prop firm brands, 101 of them carrying live deals right now - coupon codes and promotions on challenges, evaluations, resets and funded-account add-ons. Each brand page collects that firm's current offers, every code checked at checkout before listing, alongside its Trustpilot rating and review history.
+The complete PropFirmDiscount directory: 248 prop firm brands, 102 of them carrying live deals right now - coupon codes and promotions on challenges, evaluations, resets and funded-account add-ons. Each brand page collects that firm's current offers, every code checked at checkout before listing, alongside its Trustpilot rating and review history.
 
 [For Prop Firm Owners](#owner)
 
@@ -74,7 +74,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | Klein Funding | PFD | 15% | standing | 2026-11-16 · [deal](https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/) | Black Friday | 2 / 8 | https://propfirmdiscount.com/prop-firm/klein-funding/ |
 | Lucid Trading | PFD | 30% | standing | 2026-11-06 · [deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/) | Flash Sale | 12 / 25 | https://propfirmdiscount.com/prop-firm/lucid-trading/ |
 | Phidias Propfirm | PFD | 80% | standing | 2026-12-01 · [deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/) | - | 38 / 44 | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| Phoenix Perpetuals | PFD | 30% | standing | - | - | 0 / 0 | https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/ |
+| Phoenix Perpetuals | PFD | 30% | standing | 2026-12-05 · [deal](https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/) | - | 2 / 2 | https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/ |
 | Phoenix Trader Funding | PFD | 40% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/) | Black Friday | 24 / 25 | https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/ |
 | QT Funded | PFDDEAL | 50% | standing | 2026-12-03 · [deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/) | - | 45 / 68 | https://propfirmdiscount.com/prop-firm/qt-funded/ |
 | QT Futures | PFDDEAL | 50% | standing | 2026-01-19 · [deal](https://propfirmdiscount.com/deals/qt-futures/qt-futures-30-off-evaluations-activation/) | - | 1 / 3 | https://propfirmdiscount.com/prop-firm/qt-futures/ |
@@ -91,7 +91,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 
 ### How PropFirmDiscount Tracks These Firms
 
-Three separate signals appear on a brand page, and they come from different places. **Deals and codes** (101 brands have one live now) are added and re-checked by our editors against each firm's checkout. **Ratings and review counts** (230 brands are linked to Trustpilot) are pulled from the Trustpilot API twice a week - never typed in by hand - and shown with the date they were last confirmed. **The partner badge** (15 brands) reflects a direct relationship with PropFirmDiscount and is disclosed wherever it appears.
+Three separate signals appear on a brand page, and they come from different places. **Deals and codes** (102 brands have one live now) are added and re-checked by our editors against each firm's checkout. **Ratings and review counts** (230 brands are linked to Trustpilot) are pulled from the Trustpilot API twice a week - never typed in by hand - and shown with the date they were last confirmed. **The partner badge** (15 brands) reflects a direct relationship with PropFirmDiscount and is disclosed wherever it appears.
 
 A firm missing from the tracked list is not excluded for any quality reason - we simply have no verified deal from it today. Spot something out of date on a firm's page? Corrections are welcome through the contact details on that page.
 

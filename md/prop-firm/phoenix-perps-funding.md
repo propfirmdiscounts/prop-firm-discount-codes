@@ -1,18 +1,58 @@
 # Phoenix Perpetuals Discount Code
 
-The best current Phoenix Perpetuals discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Perpetuals currently has no active deal listed right now.
+The best current Phoenix Perpetuals discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Perpetuals currently has 2 deals (1 with discount codes).
 
 - Discount code: PFD
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Perpetuals
-- Deal last verified: none yet
+- Deal last verified: 2026-12-05
 - Official web: phoenixperpsfunding.com
 - Market type: Forex/CFD + Futures + Crypto
 - Active deal url: https://propfirmdiscount.com/go/phoenixperpsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Current deal: Phoenix Perpetuals: 30% Off Every Challenge
+
+- Deal last verified: 2026-12-05
+- Deal ends: Limited time
+- Discount: 30% Off
+- Discount code: PFD
+- Applied to: Every challenge (Sharp, Steady and Forge)
+- Deal url: https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/
+
+## Phoenix Perpetuals deal FAQ
+
+**What discount does Phoenix Perpetuals offer in this launch offer?**
+
+The launch offer takes 30% off every challenge - Sharp, Steady and Forge - with the code entered at checkout. Every size from 5K to 200K is covered on all three lines.
+
+**How do the three Phoenix Perpetuals challenge lines differ?**
+
+Sharp runs a 9% profit target with a 3% static drawdown, while Steady runs a 10% target with a wider 6% static drawdown. Forge lets the trader set the limits and the goal; its listed configuration runs a 12% target with an 8% end-of-day trailing drawdown.
+
+**Is the Phoenix Perpetuals challenge fee a subscription?**
+
+No. Each challenge is paid once as a one-time fee, with no subscription, no activation fee and no reset fees - a reset means buying the same account again at full price.
+
+**What profit split and payouts does Phoenix Perpetuals apply?**
+
+The profit split is 90% on all three lines. Payouts run on demand once a trader is eligible, with a $50 minimum payout.
+
+**What is the Phoenix Perpetuals Funding Guarantee?**
+
+It is a standing firm promise, separate from the discount: fail 6 Sharp or Steady challenges in a row and the next account opens funded, for free, at the account size of the smallest counted challenge. Challenges that fail on the same day count once and a pass starts the count again.
+
+**Does the Phoenix Perpetuals launch offer have an end date?**
+
+No end date is stated for the launch offer. The discount changes the one-time purchase price only and the terms shown at checkout govern a purchase.
+
 ## Deals (last 2 months, newest first)
 
-- No deals published for Phoenix Perpetuals yet. New promotions appear here first — check back soon.
+How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
+
+| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Phoenix Perpetuals: 30% Off Every Challenge | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/ |
+| 2026-11-26 | Phoenix Perpetuals: 40% Off Every Challenge at Launch | 40% Off | 2026-12-01 00:00 (ended) | - | No Code Required | https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-40-off-every-challenge-launch/ |
