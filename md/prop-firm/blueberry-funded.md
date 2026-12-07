@@ -13,12 +13,11 @@ Blueberry Funded currently lists 65 deals with discount code. Compare available 
 - Active deal url: https://propfirmdiscount.com/go/blueberryfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/blueberry-funded/
 
-## Current deal: Blueberry Funded 20% Off Synthetic Indices Challenges
+## Most recent deal (ended): Blueberry Funded 20% Off Synthetic Indices Challenges
 
 - Deal last verified: 2026-12-04
-- Deal ends: 2026-12-06
+- Deal ends: 2026-12-06 (ended)
 - Discount: 20% Off
-- Discount code: NEW20
 - Applied to: Synthetic Starter, Instant Core - Synthetic Indices
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/
@@ -55,7 +54,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% Off | 2026-12-06 | Flash Sale | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |
+| 2026-12-04 | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% Off | 2026-12-06 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |
 | 2026-11-30 | Blueberry Funded Cyber Monday: 25% Off New Challenges | 25% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-25-off-new-challenges/ |
 | 2026-11-25 | Blueberry Funded 50% Off Instant Lite – Black Friday | 50% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/ |
 | 2026-11-24 | Blueberry Funded 25% Off Prime + Free Reset – Black Friday | 25% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-25-off-prime-free-reset-black-friday/ |

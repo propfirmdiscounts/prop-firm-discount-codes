@@ -37,7 +37,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | FundedSquad | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% OFF | 2026-12-01 03:00 (ended) | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
 | 2026-11-30 | Blueberry Funded | Blueberry Funded Cyber Monday: 25% Off New Challenges | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-25-off-new-challenges/ |
 | 2026-11-30 | Funding Your Trades | Funding Your Trades Cyber Monday: 55% Off Everything | 55% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/ |
-| 2026-11-30 | ThinkCapital | ThinkCapital Cyber Monday: 50% Off Every Account (code PFD) | 50% OFF | 2026-12-06 | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/ |
+| 2026-11-30 | ThinkCapital | ThinkCapital Cyber Monday: 50% Off Every Account (code PFD) | 50% OFF | 2026-12-06 (ended) | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/ |
 
 ## About this archive
 

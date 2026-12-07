@@ -1,9 +1,9 @@
 # FundYourFX Discount Code
 
-FundYourFX currently lists 57 deals (54 with discount codes). Compare available promotions below to find the latest savings on FundYourFX challenge accounts, checked December 2026 by the PropFirmDiscount team.
+FundYourFX currently lists 58 deals (55 with discount codes). Compare available promotions below to find the latest savings on FundYourFX challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 - Prop firm: FundYourFX
-- Deal last verified: 2026-12-01
+- Deal last verified: 2026-12-07
 - Trustpilot score: 3.7/5 (919 reviews)
 - Official web: fundyourfx.io
 - Email: support@fundyourfx.com
@@ -12,36 +12,40 @@ FundYourFX currently lists 57 deals (54 with discount codes). Compare available 
 - Active deal url: https://propfirmdiscount.com/go/fundyourfx
 - Firm page: https://propfirmdiscount.com/prop-firm/fundyourfx/
 
-## Current deal: FundYourFX December Sale: 60% Off All Plans
+## Current deal: FundYourFX 65% Off All Plans – December Deal
 
-- Deal last verified: 2026-12-01
-- Deal ends: 2026-12-06
-- Discount: 60% Off
-- Discount code: DEC60
+- Deal last verified: 2026-12-07
+- Deal ends: 2026-12-21
+- Discount: 65% Off
+- Discount code: GRAB65
 - Applied to: All plans
-- Deal url: https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/
+- Deal url: https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-65-off-all-plans-december/
 
 ## FundYourFX deal FAQ
 
-**What does the FundYourFX December Sale take off?**
+**What discount does FundYourFX offer in this promotion?**
 
-The sale takes 60% off all plans. Every plan is included, so the buyer pays 40% of the regular price at checkout.
+FundYourFX takes 65% off all plans in this promotion. The window runs from 7 to 21 December 2026 and the reduction is applied by entering the deal code at checkout.
 
-**Is paying 40% of the regular price an extra saving on top of the 60%?**
+**Which plans does the 65% cover?**
 
-No. The 40% figure is what remains after the same 60% discount is applied - one saving stated two ways, not two discounts combined.
+The discount covers all plans the firm sells. No plan line is carved out of the scope, so the same 65% applies whichever plan a buyer chooses.
 
-**When does the FundYourFX December Sale end?**
+**How do I apply the FundYourFX discount?**
 
-The sale runs from 1 December 2026 through 6 December 2026 only. No cutoff time is stated.
+Follow the Start here link at the end of the article to reach the deal page, where the deal code is shown. Enter that code at checkout and the reduced price shows before payment.
 
-**Does the discount change how a FundYourFX plan trades?**
+**When does the FundYourFX window close?**
 
-No. The promotion reduces the purchase price only; it does not modify trading rules, drawdown limits or risk parameters.
+The window closes on 21 December 2026. A purchase needs to fall between 7 and 21 December 2026 for the 65% to apply.
 
-**How is FundYourFX rated by reviewers?**
+**Does the discount change how a plan trades?**
 
-FundYourFX holds a 3.7/5 rating from 919 reviews as of November 2026, according to Trustpilot.
+No. The 65% lowers the purchase price only. Plan rules, trading conditions and the risk carried by a plan are unchanged by the promotion.
+
+**Who is this FundYourFX window best suited to?**
+
+It suits a trader who was already planning to buy a plan in December and can decide inside the window. Anyone still unsure about the plan itself should weigh that first, since the cut reduces cost rather than risk.
 
 ## Deals (last 2 months, newest first)
 
@@ -49,7 +53,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | FundYourFX December Sale: 60% Off All Plans | 60% Off | 2026-12-06 | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/ |
+| 2026-12-07 | FundYourFX 65% Off All Plans – December Deal | 65% Off | 2026-12-21 | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-65-off-all-plans-december/ |
+| 2026-12-01 | FundYourFX December Sale: 60% Off All Plans | 60% Off | 2026-12-06 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/ |
 | 2026-11-23 | FundYourFX Black Friday: 70% Off All Plans | 70% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-black-friday-70-off-all-plans/ |
 | 2026-11-17 | FundYourFX: 60% Off All Plans + GTA VI Draw | 60% Off | 2026-11-22 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-60-off-all-plans-gta-vi-draw/ |
 | 2026-11-10 | FundYourFX Veterans Day: 60% Off All Plans Nov 11-16 | 60% Off | 2026-11-16 (ended) | Veterans Day | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-veterans-day-60-off-all-plans/ |

@@ -47,12 +47,11 @@ The pricing table covers 20 account options across the CFDs market. Prices shown
 | BOLT | $25K | $349 | $174.5 | 50% off | PFD |
 | BOLT | $50K | $599 | $299.5 | 50% off | PFD |
 
-## Current deal: ThinkCapital Cyber Monday: 50% Off Every Account (code PFD)
+## Most recent deal (ended): ThinkCapital Cyber Monday: 50% Off Every Account (code PFD)
 
 - Deal last verified: 2026-11-30
-- Deal ends: 2026-12-06
+- Deal ends: 2026-12-06 (ended)
 - Discount: 50% Off
-- Discount code: PFD
 - Applied to: All challenges and instant accounts
 - Event: Cyber Monday
 - Deal url: https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/
@@ -89,5 +88,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | ThinkCapital Cyber Monday: 50% Off Every Account (code PFD) | 50% Off | 2026-12-06 | Cyber Monday | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/ |
+| 2026-11-30 | ThinkCapital Cyber Monday: 50% Off Every Account (code PFD) | 50% Off | 2026-12-06 (ended) | Cyber Monday | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/ |
 | 2026-11-12 | ThinkCapital: 40% Off Everything for Black Friday (code PFD) | 40% Off | 2026-11-29 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/ |

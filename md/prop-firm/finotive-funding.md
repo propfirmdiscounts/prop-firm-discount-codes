@@ -4,10 +4,6 @@ The best current Finotive Funding discount is 25% off with code PFDC at checkout
 
 > Finotive Funding is a next-generation proprietary trading firm built for serious traders who want real opportunity. We provide funded trading accounts where traders can prove their skills, access real capital, and keep up to 100% of their profits. Our mission is simple — to build the fairest, most transparent, and most flexible funding model in the industry. With static drawdown, on-demand payouts, no hidden rules, and weekly withdrawals, we’ve redefined what traders can expect from a prop firm. Since 2021, Finotive Funding has paid out millions of dollars to traders worldwide and continues to lead the way in technology, transparency, and trader support. Every account is supported by our in-house dashboard, advanced risk tools, and a dedicated global team that genuinely cares about trader success. Trade fairly. Trade freely. Trade Finotive.
 
-> **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
->
-> Finotive Funding discount code has changed from JACKICHUN to PFDC. Use PFDC at checkout to get 25% OFF in 2026.
-
 - Discount code: PFDC
 - Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.

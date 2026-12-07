@@ -27,7 +27,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [Funded Trading Plus: 40% Off Instant Funding, Cyber Monday](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/) | Flash Sale | 40% Off | 2026-12-01 (ended) |
 | [Funded Trading Plus Black Friday: 40% Off Instant](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-40-off-instant-funding/) | Flash Sale | 40% Off | 2026-11-25 (ended) |
 | [Funded Trading Plus Black Friday: 35% Off $25K-$50K](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k-2/) | Black Friday | 35% Off | Limited time |
-| [Funded Trading Plus Black Friday: 35% Off $25K-$50K](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k/) | Black Friday | 35% Off | Limited time |
+| [Funded Trading Plus Black Friday: 35% Off $25K-$50K](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k/) | Black Friday | 35% Off | Ended |
 | [Funded Trading Plus Black Friday: 37.5% Off $5K-$10K](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-37-5-off-5k-10k/) | Black Friday | 37.5% Off | Ended |
 
 ## Frequently Asked Questions
