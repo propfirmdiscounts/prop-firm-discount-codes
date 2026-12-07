@@ -9,7 +9,7 @@ The best current Lucid Trading discount is 30% off with code PFD at checkout, ve
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Lucid Trading
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.5/5 (9239 reviews)
+- Trustpilot score: 4.5/5 (9254 reviews)
 - Official web: lucidtrading.com
 - Address: United States
 - Market type: Futures

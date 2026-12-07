@@ -1,6 +1,6 @@
 # Funded Trading Plus Discount Code
 
-The best current Funded Trading Plus discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Funded Trading Plus currently has 69 deals (66 with discount codes).
+The best current Funded Trading Plus discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Funded Trading Plus currently has 70 deals (67 with discount codes).
 
 > The Most Trusted Prop Firm in the Industry Since 2021 With 60,000+ traders, $19.5M+ paid out, and traders in 180+ countries, we’re committed to supporting you at every stage. We offer industry leading prop trading education as well as simulated funding challenges. From our 1-Step Express and 2-Step Classic challenges to Instant Funding with payouts from day one. All accounts are swap-free, news trading is allowed, and designed to help you grow and succeed! Get started on your funding here: https://www.fundedtradingplus.com/ For any questions or concerns, please send us an email at Info@fundedtradingplus.com or reach our to our CEO directly at simon@fundedtradingplus.com
 
@@ -12,8 +12,8 @@ The best current Funded Trading Plus discount is 20% off with code PFD at checko
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Trading Plus
-- Deal last verified: 2026-12-04
-- Trustpilot score: 3.9/5 (2674 reviews)
+- Deal last verified: 2026-12-07
+- Trustpilot score: 3.9/5 (2676 reviews)
 - Official web: fundedtradingplus.com
 - Email: info@fundedtradingplus.com
 - Address: FTP London, 7 Bell Yard, London, WC2A 2JR, United Kingdom
@@ -45,36 +45,36 @@ The pricing table covers 14 account options across the CFDs market. Prices shown
 | 2-Step Classic | $50K | $319 | $255.2 | 20% off | PFD |
 | 2-Step Classic | $100K | $549 | $439.2 | 20% off | PFD |
 
-## Current deal: Funded Trading Plus: 35% Off FT+ Programmes
+## Current deal: Funded Trading Plus: 37.5% Off Instant Funding
 
-- Deal last verified: 2026-12-04
+- Deal last verified: 2026-12-07
 - Deal ends: Limited time
-- Discount: 35% Off
-- Discount code: FTP35
-- Applied to: FT+ programmes - excludes Pass Now, Pay Later
-- Deal url: https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/
+- Discount: 37.5% Off
+- Discount code: INSTANT375
+- Applied to: Instant Funding accounts
+- Deal url: https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/
 
 ## Funded Trading Plus deal FAQ
 
-**How much does the Funded Trading Plus code save?**
+**What discount does Funded Trading Plus offer on Instant Funding?**
 
-The code takes 35% off FT+ programmes at checkout. Choose the programme and account size first, then enter the deal code at checkout.
+The offer takes 37.5% off the account fee on Instant Funding accounts. The route starts directly with a simulated funded account, so there is no evaluation stage to complete first.
 
-**What is excluded from the offer?**
+**Does the promotion change the Instant Funding account rules?**
 
-Pass Now, Pay Later is excluded. The 35% is framed across the firm's programmes with that single exclusion.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. An account bought at the lower fee carries the same terms as one bought at full price.
 
-**Which programmes allow weekend holding?**
+**How do I claim the 37.5% Instant Funding discount?**
 
-The FT+ 1-Step Express and 2-Step Classic both permit weekend holding and accounts on the two programmes are swap-free. Weekend gaps can still affect the account and all drawdown limits and programme rules continue to apply.
+Choose the Instant Funding account size and enter the deal code at checkout, then confirm the reduced fee shows before paying. The 37.5% reduction applies to the account fee.
 
-**When does the offer end?**
+**Does this offer also cover the FT+ challenge programmes?**
 
-No end date is stated. Programme rules apply and terms apply.
+No. This offer covers Instant Funding accounts only. A separate offer from Funded Trading Plus takes 35% off other eligible FT+ programmes, for buyers who prefer the challenge route.
 
-**Is the trading real-money trading?**
+**How long does the Instant Funding offer run?**
 
-No. All trading at Funded Trading Plus takes place in a simulated environment, under the firm's programme rules.
+Funded Trading Plus presents it as today's offer, dated 7 December 2026. No end date is stated, so no closing date can be recorded from the published information.
 
 ## Deals (last 2 months, newest first)
 
@@ -82,6 +82,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Funded Trading Plus: 37.5% Off Instant Funding | 37.5% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/ |
 | 2026-12-04 | Funded Trading Plus: 35% Off FT+ Programmes | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/ |
 | 2026-11-30 | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
 | 2026-11-24 | Funded Trading Plus Black Friday: 40% Off Instant | 40% Off | 2026-11-25 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-40-off-instant-funding/ |

@@ -8,7 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-06 | Instant Funding | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% OFF | 2026-12-07 04:00 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
+| 2026-12-06 | Instant Funding | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% OFF | 2026-12-07 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
 | 2026-12-05 | Instant Funding | Instant Funding: 45% Off Instant Funding Pro Today | 45% OFF | 2026-12-06 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
 | 2026-12-04 | Blueberry Funded | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% OFF | 2026-12-06 (ended) | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |

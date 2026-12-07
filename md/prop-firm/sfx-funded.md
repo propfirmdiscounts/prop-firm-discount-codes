@@ -1,11 +1,11 @@
 # SFX Funded Discount Code
 
-SFX Funded currently lists 31 deals (20 with discount codes). Compare available promotions below to find the latest savings on SFX Funded challenge accounts, checked November 2026 by the PropFirmDiscount team.
+SFX Funded currently lists 32 deals (21 with discount codes). Compare available promotions below to find the latest savings on SFX Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Funding Traders Globally. Access the market via our 2 Phase Evaluation or get funded without evaluation through our Instant Funding. Manage up to $3.2MIL USD and receive up to 100% of profits generated. Your Talent, Our Capital, Your Profits.
 
 - Prop firm: SFX Funded
-- Deal last verified: 2026-11-23
+- Deal last verified: 2026-12-07
 - Trustpilot score: 2.3/5 (131 reviews)
 - Official web: sfxfunded.com
 - Email: support@sfxfunded.com
@@ -14,41 +14,37 @@ SFX Funded currently lists 31 deals (20 with discount codes). Compare available 
 - Active deal url: https://propfirmdiscount.com/go/sfxfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/sfx-funded/
 
-## Current deal: SFX Funded 60% Off All Accounts – Black Friday
+## Current deal: SFX Funded Christmas: 50% Off All Accounts + BOGO
 
-- Deal last verified: 2026-11-23
+- Deal last verified: 2026-12-07
 - Deal ends: Limited time
-- Discount: 60% Off
-- Discount code: BF60
-- Applied to: Instant accounts, 1-Step Pro accounts, 2-Step accounts
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-60-off-all-accounts-black-friday/
+- Discount: 50% Off
+- Discount code: XMAS
+- Applied to: All accounts
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/
 
 ## SFX Funded deal FAQ
 
-**What does the SFX Funded Black Friday offer include?**
+**What does the SFX Funded Christmas offer include?**
 
-The offer takes 60% off all accounts across the Instant, 1-Step Pro and 2-Step lines. One purchase can then unlock 2 free accounts plus 200% of your fee back, once you reach your first reward.
+Two separate parts: 50% off all accounts, plus buy one account and get a second account free. The free account is a purchase entitlement, not a further percentage discount.
 
-**When do the free accounts and the refund arrive?**
+**Does the free account deepen the 50% discount?**
 
-They unlock at the first reward, not at purchase. The stated order is: buy your account at 60% off, reach your first reward, unlock the 2 free accounts and receive 200% of your fee back.
+No. The 50% applies to the account you buy and the free second account comes on top as its own part of the offer. The source does not state the size or type of the free account.
 
-**How do I apply the 60% rate?**
+**How do I claim the offer?**
 
-Choose your account on the firm's site and enter the deal code at checkout. The 60% comes off the list price before you pay.
+Choose your account, go to checkout, enter the deal code at checkout and confirm the reduced total before paying. Check that the free second account is reflected in the same purchase.
 
-**What are the sale prices?**
+**When does the offer run?**
 
-Instant is $127 for $50K and $239 for $100K. 1-Step Pro is $151 for $50K and $279 for $100K. 2-Step is $111 for $50K and $199 for $100K.
+Early access opened on 7 December 2026 for the first readers and the offer opens to everyone from 8 December 2026. No end date has been stated.
 
-**Does the discount change the account rules?**
+**Which accounts does the discount cover?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
-
-**When does the offer end?**
-
-The announcement states no end date. It is framed as a Black Friday offer, so check the deal page for the current status before relying on the rate.
+All accounts. The 50% is a sitewide rate with no account line excluded in the offer as shared.
 
 ## Deals (last 2 months, newest first)
 
@@ -56,5 +52,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
 | 2026-11-23 | SFX Funded 60% Off All Accounts – Black Friday | 60% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-60-off-all-accounts-black-friday/ |
 | 2026-11-02 | SFX Funded 55% Off All Accounts Black Friday | 55% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-55-off-all-accounts-black-friday/ |

@@ -6,7 +6,7 @@ The Trading Pit currently lists 39 deals (37 with discount codes). Compare avail
 
 - Prop firm: The Trading Pit
 - Deal last verified: 2026-12-05
-- Trustpilot score: 3.6/5 (1097 reviews)
+- Trustpilot score: 3.6/5 (1099 reviews)
 - Official web: thetradingpit.com
 - Email: support@thetradingpit.com
 - Address: Heiligkreuz 6, Vaduz, 9490 , Liechtenstein

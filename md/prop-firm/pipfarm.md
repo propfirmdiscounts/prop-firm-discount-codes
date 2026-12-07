@@ -6,7 +6,7 @@ PipFarm currently lists 72 deals (66 with discount codes). Compare available pro
 
 - Prop firm: PipFarm
 - Deal last verified: 2026-11-30
-- Trustpilot score: 3.6/5 (347 reviews)
+- Trustpilot score: 3.5/5 (347 reviews)
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
 - Address: 68 Circular Road #02-01, Singapore, 049422, Singapore

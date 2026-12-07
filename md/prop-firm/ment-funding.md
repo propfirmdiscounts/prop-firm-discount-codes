@@ -6,7 +6,7 @@ Ment Funding currently lists 33 deals with discount code. Compare available prom
 
 - Prop firm: Ment Funding
 - Deal last verified: 2026-12-04
-- Trustpilot score: 4.6/5 (239 reviews)
+- Trustpilot score: 4.6/5 (240 reviews)
 - Official web: mentfunding.com
 - Email: mentfunding@propaccount.com
 - Address: 5900 Balcones Drive Suite, Austin, 78731, United States

@@ -1,12 +1,12 @@
 # Upcomers Discount Code
 
-Upcomers currently lists 18 deals (17 with discount codes). Compare available promotions below to find the latest savings on Upcomers challenge accounts, checked September 2026 by the PropFirmDiscount team.
+Upcomers currently lists 17 deals (16 with discount codes). Compare available promotions below to find the latest savings on Upcomers challenge accounts, checked September 2026 by the PropFirmDiscount team.
 
 > Welcome to Upcomers, where your journey to prop trading success begins. We offer a wide range of products, from 1-Phase to 2-Phase challenges, as well as instant funding options. With top-notch UI/UX and cutting-edge in-house technology, we provide exceptional market conditions across various assets. We’re here to support and empower traders at every level. Unlock funding up to $2,000,000, scalable to $4 million, including loss coverage, and start achieving your trading goals today with Upcomers!"
 
 - Prop firm: Upcomers
 - Deal last verified: 2026-09-15
-- Trustpilot score: 2.7/5 (602 reviews)
+- Trustpilot score: 2.7/5 (601 reviews)
 - Official web: upcomers.com
 - Email: support@upcomers.com
 - Address: U.A.E.

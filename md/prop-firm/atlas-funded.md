@@ -9,7 +9,7 @@ The best current Atlas Funded discount is 50% off with code PFD at checkout, ver
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Atlas Funded
 - Deal last verified: 2026-12-06
-- Trustpilot score: 3.8/5 (2407 reviews)
+- Trustpilot score: 3.9/5 (2443 reviews)
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
 - Address: Building A1, Dubai Business Park, Dubai, United Arab Emirates, U.A.E.

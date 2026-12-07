@@ -6,7 +6,7 @@ RebelsFunding currently lists 46 deals (43 with discount codes). Compare availab
 
 - Prop firm: RebelsFunding
 - Deal last verified: 2026-12-01
-- Trustpilot score: 4.2/5 (2969 reviews)
+- Trustpilot score: 4.2/5 (2991 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
 - Address: Landererova 8, Bratislava, 811 09, Slovakia

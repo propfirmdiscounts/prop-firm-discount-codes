@@ -1,12 +1,12 @@
 # Goat Funded Trader Discount Code
 
-The best current Goat Funded Trader discount is 35% off with code CSV at checkout, verified by the PropFirmDiscount team in December 2026. Goat Funded Trader currently has 55 deals (52 with discount codes).
+The best current Goat Funded Trader discount is 50% off with code CSV at checkout, verified by the PropFirmDiscount team in December 2026. Goat Funded Trader currently has 57 deals (54 with discount codes).
 
 - Discount code: CSV
-- Discount: 35% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Goat Funded Trader
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-07
 - Trustpilot score: 2.0/5 (4413 reviews)
 - Official web: goatfundedtrader.com
 - Email: support@goatfundedtrader.com
@@ -16,36 +16,36 @@ The best current Goat Funded Trader discount is 35% off with code CSV at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/goat-funded-trader/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Most recent deal (ended): Goat Funded Trader Cyber Monday: 50% Off All Accounts (code CSV)
+## Current deal: Goat Funded Trader: 50% Off Every Instant Account (code CSV)
 
-- Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01 (ended)
+- Deal last verified: 2026-12-07
+- Deal ends: Limited time
 - Discount: 50% Off
-- Applied to: All accounts
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/
+- Discount code: CSV
+- Applied to: All Instant accounts
+- Deal url: https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/
 
 ## Goat Funded Trader deal FAQ
 
-**What does Goat Funded Trader offer for Cyber Monday?**
+**What discount does Goat Funded Trader offer on Instant accounts?**
 
-Goat Funded Trader takes 50% off all accounts for Cyber Monday. The announcement gives the offer 24 hours only, with no narrower scope stated.
+The new code takes 50% off every Instant account. The whole Instant range is covered at one flat rate.
 
-**How long does the Goat Funded Trader Cyber Monday offer run?**
+**Does the promotion change the Instant account rules?**
 
-The window is 24 hours only, counted from the deal date to 1 December 2026. No clock time is stated for the close.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**How is the 50% discount applied at Goat Funded Trader?**
+**Does this offer cover evaluation accounts too?**
 
-The discount runs through the deal code at checkout, reached via the deal page linked from this article. Check that the total reflects the 50% reduction before paying.
+No. Evaluations sit outside this offer and carry their own new code at 45% off, released alongside the Instant code.
 
-**Does the discount change the trading rules on a Goat Funded Trader account?**
+**How do I claim the 50% Instant discount?**
 
-No. The offer reduces the purchase price of the account only; the trading rules and risk parameters behind each account stay as the firm sets them.
+Choose the Instant account, proceed to checkout and enter the deal code at checkout. Confirm the halved total before paying.
 
-**How does this rate compare with the firm's Black Friday pricing?**
+**How long does the Instant offer run?**
 
-Black Friday peaked at 55% off on 23 November, with a 45% round following on 27 November. This Cyber Monday rate of 50% off all accounts sits between the 2, inside a shorter 24-hour window.
+The codes were released on 7 December 2026 and are described as limited time only. No end date is stated.
 
 ## Deals (last 2 months, newest first)
 
@@ -53,6 +53,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Goat Funded Trader: 50% Off Every Instant Account (code CSV) | 50% Off | Limited time | - | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/ |
+| 2026-12-07 | Goat Funded Trader: 45% Off Every Evaluation Account (code CSV) | 45% Off | Limited time | - | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-evaluations/ |
 | 2026-11-30 | Goat Funded Trader Cyber Monday: 50% Off All Accounts (code CSV) | 50% Off | 2026-12-01 (ended) | Cyber Monday | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/ |
 | 2026-11-27 | Goat Funded Trader: 45% Off All Accounts At Checkout (code CSV) | 45% Off | Limited time | - | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-all-accounts/ |
 | 2026-11-23 | Goat Funded Trader Black Friday: 55% Off (code CSV) | 55% Off | 2026-11-29 (ended) | Black Friday | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/ |

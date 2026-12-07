@@ -4,7 +4,7 @@ OFP Funding currently lists 60 deals (59 with discount codes). Compare available
 
 - Prop firm: OFP Funding
 - Deal last verified: 2026-11-27
-- Trustpilot score: 2.2/5 (4465 reviews)
+- Trustpilot score: 2.2/5 (4468 reviews)
 - Official web: ofpfunding.com
 - Email: support@ofpfunding.com
 - Address: United Kingdom

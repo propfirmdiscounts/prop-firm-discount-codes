@@ -6,7 +6,7 @@ FTUK currently lists 84 deals (80 with discount codes). Compare available promot
 
 - Prop firm: FTUK
 - Deal last verified: 2026-12-03
-- Trustpilot score: 3.9/5 (810 reviews)
+- Trustpilot score: 3.9/5 (812 reviews)
 - Official web: ftuk.com
 - Email: support@ftuk.com
 - Address: Casper, United States
