@@ -1,13 +1,14 @@
 # Christmas Prop Firm Deal & Holiday Promo Code Prop Firm Deals (2026)
 
-Christmas and end-of-year prop firm sales: 151 coupon codes on challenges, evaluations and resets from 65 firms, including the January-push promos firms launch to catch traders starting the new year.
+Christmas and end-of-year prop firm sales: 152 coupon codes on challenges, evaluations and resets from 65 firms, including the January-push promos firms launch to catch traders starting the new year.
 
-As of 2026-12-07, the biggest offers this month: 65% OFF with code PFDC at Finotive Funding, 60% OFF with code XMAS at Alpha Funded, 50% OFF with code XMAS at SFX Funded, 40% OFF with code FORTY at Tradeify, and 36% OFF with code 300K at Tradeify.
+As of 2026-12-07, the biggest offers this month: 65% OFF with code PFDC at Finotive Funding, 60% OFF with code XMAS at Alpha Funded, 50% OFF with code XMAS at SFX Funded, 40% OFF with code XMAS at Tradexprop, and 40% OFF with code FORTY at Tradeify.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Tradexprop | Tradexprop Christmas Sale: 40% Off Evaluation Plans | 40% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-holiday-sale-40-off-evaluation-plans/ |
 | 2026-12-07 | SFX Funded | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
 | 2026-12-07 | Finotive Funding | Finotive Funding 65% Off Every Account Christmas | 65% OFF | 2026-12-23 17:59 | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/ |
 | 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% OFF | 2026-12-04 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |
@@ -157,7 +158,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2024-12-25 | Atlas Funded | Atlas Funded: 60% Off Evaluations – Christmas Deal | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-60-off-evaluations-christmas/ |
 | 2024-12-24 | Alpha Capital Group | Alpha Capital Group Christmas Flash Sale: 40% OFF All Evaluations | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-christmas-40-off-flash-sale/ |
 | 2023-12-21 | AquaFunded | AquaFunded Christmas Sale: 20% OFF + 125% Refund Deal | 20% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-sale-20-off-refund/ |
-| 2023-12-21 | Alpha Capital Group | Alpha Capital Group Christmas Offer: 40% Off All Accounts | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-christmas-40-off/ |
 
 ## About this archive
 

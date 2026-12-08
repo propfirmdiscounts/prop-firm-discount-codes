@@ -2,12 +2,13 @@
 
 Holiday and seasonal prop firm discounts (Black Friday, Christmas, New Year, Halloween…). Verified codes and short-window offers, updated in real time.
 
-As of 2026-12-07, the biggest offers this month: 65% OFF with code PFDC at Finotive Funding, 60% OFF with code XMAS at Alpha Funded, 50% OFF with code XMAS at SFX Funded, 40% OFF with code CYBER at BrightFunded, and 40% OFF with code EXCITEMENT at Ment Funding.
+As of 2026-12-07, the biggest offers this month: 65% OFF with code PFDC at Finotive Funding, 60% OFF with code XMAS at Alpha Funded, 50% OFF with code XMAS at SFX Funded, 40% OFF with code XMAS at Tradexprop, and 40% OFF with code CYBER at BrightFunded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Tradexprop | Tradexprop Christmas Sale: 40% Off Evaluation Plans | 40% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-holiday-sale-40-off-evaluation-plans/ |
 | 2026-12-07 | BrightFunded | BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD | 40% OFF | 2026-12-07 (ended) | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/ |
 | 2026-12-07 | SFX Funded | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
 | 2026-12-07 | Finotive Funding | Finotive Funding 65% Off Every Account Christmas | 65% OFF | 2026-12-23 17:59 | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | Bullwaves Prime | Bullwaves Prime Cyber Monday: 65% Off Every Challenge | 65% OFF | 2026-11-30 19:00 (ended) | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/ |
 | 2026-11-30 | FundingPips | FundingPips Cyber Monday: 20% Off 7 Evaluation Models | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-cyber-monday-20-off-7-evaluation-models/ |
 | 2026-11-30 | Crypto Fund Trader | Crypto Fund Trader Cyber Monday: Up to 40% Off Accounts | 40% OFF | 2026-11-30 18:59 (ended) | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/ |
-| 2026-11-30 | FundedSquad | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% OFF | 2026-12-01 03:00 (ended) | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
 
 ## About this archive
 

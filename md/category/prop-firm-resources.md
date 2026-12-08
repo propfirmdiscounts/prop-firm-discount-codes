@@ -4,6 +4,7 @@ Curated prop firm hub: rule updates, platform changes, tutorials, strategy tips,
 
 | Published | Article | Link |
 |---|---|---|
+| 2026-12-08 | Quick  Discount Code Wallet App: Free Mobile PWA & Telegram Mini App for Prop Firm Codes | https://propfirmdiscount.com/prop-firm-resources/prop-firm-quick-code-wallet-guide/ |
 | 2026-01-08 | Red Flags of a Scam Prop Firm 2026: Warning Guide | https://propfirmdiscount.com/prop-firm-resources/red-flags-of-a-scam-prop-firm-2026-warning-guide/ |
 | 2026-01-07 | Are You a Victim of a Prop Firm Scam? Reporting Guide 2026 | https://propfirmdiscount.com/prop-firm-resources/are-you-a-victim-of-prop-firm-scam-reporting-guide/ |
 | 2026-01-06 | How to Expose a Scam Prop Firm 2026: Step-by-Step Guide | https://propfirmdiscount.com/prop-firm-resources/how-to-expose-scam-prop-firm-step-by-step/ |
@@ -33,7 +34,6 @@ Curated prop firm hub: rule updates, platform changes, tutorials, strategy tips,
 | 2025-10-24 | Instant Funding vs Challenge Models: Best Discount for 2026 | https://propfirmdiscount.com/prop-firm-resources/instant-funding-prop-firm-challenges/ |
 | 2025-10-18 | Futures vs Forex Prop Firm Deal: Which Offers Better Value? | https://propfirmdiscount.com/prop-firm-resources/futures-forex-prop-firm-deals/ |
 | 2025-10-11 | How to Avoid Prop Firm Scams in 2026: Protect Your Fee | https://propfirmdiscount.com/prop-firm-resources/prop-firm-scam-guide-2026/ |
-| 2025-10-05 | Best Prop Firm Discount 2026: Verified Coupons & Promos | https://propfirmdiscount.com/prop-firm-resources/best-prop-firm-discount/ |
 ## About this archive
 
 The practical use of a guide is a cheaper entry, so each of these topics has a matching offer archive: [discount codes](/category/prop-firm-coupon/prop-firm-discount/) for evaluation fees, [deals and bundles](/category/prop-firm-coupon/prop-firm-deal/) for multi-account setups, and [Monthly Coupon Code Roundups](/category/monthly-prop-firm-coupon-codes-roundups/) for a current sweep across firms. Firm-by-firm ratings are in the [reviews directory](/prop-firm-reviews/).

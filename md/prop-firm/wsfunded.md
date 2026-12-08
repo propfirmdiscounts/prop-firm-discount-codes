@@ -1,11 +1,11 @@
 # WSFunded Discount Code
 
-WSFunded currently lists 68 deals with discount code. Compare available promotions below to find the latest savings on WSFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+WSFunded currently lists 69 deals with discount code. Compare available promotions below to find the latest savings on WSFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Wall Street Funded offers the most modern and up-to-date platforms in the market for Forex. We have 3 evaluation account models: Rapid (1 phase), Classic (2 phases), and Ultra (2 phases). Our rules are transparent and real. You can increase up to a 90% Profit Split and scale your account up to $2,000,000, providing great opportunities in the forex markets. One of the advantages of Wall Street Funded is payouts every 10 days, allowing you to withdraw up to 3 times a month. We process payments quickly. HERE YOU HAVE YOUR TRUSTED PROP FIRM.l
 
 - Prop firm: WSFunded
-- Deal last verified: 2026-12-03
+- Deal last verified: 2026-12-08
 - Trustpilot score: 4.3/5 (5296 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
@@ -14,36 +14,40 @@ WSFunded currently lists 68 deals with discount code. Compare available promotio
 - Active deal url: https://propfirmdiscount.com/go/wsfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/wsfunded/
 
-## Most recent deal (ended): WSFunded: 60% Off All Instant Accounts, Today Only
+## Current deal: WSFunded Winter: FLASH Challenge 55% Off at $44.55
 
-- Deal last verified: 2026-12-03
-- Deal ends: 2026-12-03 (ended)
-- Discount: 60% Off
-- Applied to: Instant accounts
-- Event: Flash Sale
-- Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/
+- Deal last verified: 2026-12-08
+- Deal ends: Limited time
+- Discount: 55% Off
+- Discount code: WINTER55
+- Applied to: FLASH Challenge, Forex, evaluation account
+- Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/
 
 ## WSFunded deal FAQ
 
 **What discount does WSFunded offer in this promotion?**
 
-WSFunded takes 60% off all Instant accounts in this one-day promotion. The rate covers every Instant account regardless of account size.
+WSFunded takes 55% off the FLASH Challenge, bringing its stated price from $99 down to $44.55 - a saving of $54.45. The same offer adds another identical account free after the first payout.
 
-**How many times can the WSFunded deal code be used today?**
+**What is the 2% profit target on the WSFunded FLASH Challenge?**
 
-The code can be used as many times as you like within the day. No per-user cap on uses is stated for the 3 December 2026 window.
+The FLASH Challenge asks traders to reach a 2% profit target to get funded. The target is a product term of the challenge; the discount changes the purchase price only and does not lower the target.
 
-**Who is this WSFunded offer presented to?**
+**How does the free second account work at WSFunded?**
 
-The firm's email presents the access as limited to 500 selected traders out of its more than 100,000 traders. That is the email's own framing of the offer; the priced terms are the 60% rate, the all-sizes Instant scope and the single day.
+After receiving your first payout, you receive another identical account free. The free account is gated to that first payout, so it follows the payout rather than arriving at purchase.
 
-**Does this WSFunded promotion change any trading rules?**
+**When can the first payout be requested on the FLASH Challenge?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+The first payout can be requested as soon as the withdrawal requirements are met, without waiting for the next payout cycle. WSFunded's standard schedule runs payouts every 10 days, allowing up to 3 withdrawals a month.
 
-**How do I get the 60% at WSFunded?**
+**Does the 55% discount change the FLASH Challenge rules?**
 
-The discount is applied with the deal code at checkout and the code itself is shown on the deal page. Follow the Start here link at the end of the article to reach it.
+No. The promotion reduces the entry price from $99 to $44.55; the 2% profit target, the trading rules and the risk parameters stay as WSFunded sets them. A lower price is a cost reduction, not a risk reduction.
+
+**How do traders claim the WSFunded winter drop?**
+
+Traders follow the Start here link at the end of this article to the deal page, where the promotion code is shown for checkout. The discounted $44.55 price applies to the FLASH Challenge through that code.
 
 ## Deals (last 2 months, newest first)
 
@@ -51,6 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | WSFunded Winter: FLASH Challenge 55% Off at $44.55 | 55% Off | Limited time | - | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/ |
 | 2026-12-03 | WSFunded: 60% Off All Instant Accounts, Today Only | 60% Off | 2026-12-03 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
 | 2026-11-30 | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-27 | WSFunded Black Friday: 50% Off Instant Accounts | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |

@@ -1,11 +1,11 @@
 # BrightFunded Discount Code
 
-BrightFunded currently lists 35 deals (34 with discount codes). Compare available promotions below to find the latest savings on BrightFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+BrightFunded currently lists 36 deals (35 with discount codes). Compare available promotions below to find the latest savings on BrightFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > BrightFunded is a prop firm that offers trading evaluations on simulated accounts. Founded in 2023 and based in Dubai, we give traders a clear way to show their skill. Traders pay a one-time fee for a challenge and trade a simulated account under clear risk rules. Traders who pass receive a simulated BrightFunded account and earn performance rewards. Traders can choose between forex, indices, commodities and crypto, with crypto open 7 days a week. Rewards start at 80% and scale up to 100%, and traders already earn a 15% reward on the profits they make during the evaluation. With unlimited scaling, account sizes can keep growing with consistent performance. Platforms include MetaTrader 5, cTrader and DXtrade. BrightFunded Futures offers two one-step evaluations, BrightPlus and BrightCore, with account sizes from $25K to $150K. Traders pay a one-time fee with no subscription and no activation fee, and there is no daily loss limit and no time limit to pass. Futures traders can request daily payouts and trade on NinjaTrader, Tradovate or TradingView. What sets BrightFunded apart is speed: payouts are instant, so traders never have to wait for their rewards. With Trade2Earn, traders also collect BrightFunded Tokens through their trading activity and redeem them for perks. BrightFunded is a digital service, not a broker or investment firm. We do not take deposits or hold client funds.
 
 - Prop firm: BrightFunded
-- Deal last verified: 2026-12-07
+- Deal last verified: 2026-12-08
 - Trustpilot score: 3.1/5 (585 reviews)
 - Official web: brightfunded.com
 - Email: support@brightfunded.com
@@ -14,40 +14,40 @@ BrightFunded currently lists 35 deals (34 with discount codes). Compare availabl
 - Active deal url: https://propfirmdiscount.com/go/brightfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/bright-funded/
 
-## Most recent deal (ended): BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD
+## Current deal: BrightFunded: 30% Off All Challenges + Free Account
 
-- Deal last verified: 2026-12-07
-- Deal ends: 2026-12-07 (ended)
-- Discount: 40% Off
-- Applied to: BrightPlus Futures Challenge, BrightCore Futures Challenge, CFD Challenges
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/
+- Deal last verified: 2026-12-08
+- Deal ends: Limited time
+- Discount: 30% Off
+- Discount code: 10KPAID
+- Applied to: All Challenges, Free account on payout
+- Deal url: https://propfirmdiscount.com/deals/bright-funded/brightfunded-30-off-all-challenges-free-account/
 
 ## BrightFunded deal FAQ
 
-**What does the BrightFunded Cyber Week deal include?**
+**What discount does BrightFunded offer in this promotion?**
 
-The deal takes 40% Off BrightPlus and BrightCore Futures Challenges and 25% Off all CFD Challenges under one deal code. A separate vending machine spin offers one free spin per email for a chance to win bigger discounts, a free Challenge or merch.
+BrightFunded offers 30% off all Challenges in this promotion. The single flat rate applies across the whole Challenge catalogue rather than at separate rates per line.
 
-**When does the BrightFunded Cyber Week countdown end?**
+**What is the free account in the BrightFunded offer?**
 
-The countdown shows 6 hours left and the offer ends 7 December 2026. No later closing date is stated for this promotion.
+It is a separate part of the promotion: a trader who reaches a payout receives a free account on top of the purchased Challenge. It is not a further discount and the promotion states no size for it.
 
-**Can a spin code be combined with the Cyber Week deal code?**
+**Does the BrightFunded promotion have an end date?**
 
-No. Spin codes cannot be combined with any other promo code or offer, so a prize from the vending machine spin stands apart from the percentage discounts in this deal.
+No end date is stated for this promotion. It is issued as a celebration of the firm's payout milestone, with no closing date given in the offer itself.
 
-**Which account sizes do the BrightFunded Futures evaluations cover?**
+**What do the BrightFunded payout figures refer to?**
 
-BrightPlus and BrightCore are one-step evaluations with account sizes from $25K to $150K, a one-time fee, no daily loss limit and no time limit to pass. Futures traders can request daily payouts.
+They are the firm's own reported tally: 10,382 payouts and $18.1M paid in total, with an average payout of $1,748. BrightFunded publishes them as the milestone behind this celebration offer.
 
-**Does the discount change the BrightFunded evaluation rules?**
+**Does the discount change BrightFunded's evaluation rules?**
 
-No. The deal lowers the one-time challenge fee only, while the risk rules, reward structure and evaluation terms stay as BrightFunded sets them. Rewards start at 80% and scale up to 100%.
+No. The 30% reduction lowers the Challenge fee only. The evaluation rules, profit targets and risk parameters stay exactly as the firm sets them and a lower fee does not reduce trading risk.
 
-**How do traders apply the BrightFunded deal?**
+**How do I claim the BrightFunded offer?**
 
-Traders follow the Start here link to the deal page, where the promotion code is shown for checkout. The same code covers both the Futures rate and the CFD rate in this offer.
+Follow the Start here link at the end of this article to reach the deal page, where the promotion's code and full terms are shown. The 30% applies to all Challenges and the free account follows on reaching a payout.
 
 ## Deals (last 2 months, newest first)
 
@@ -55,6 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | BrightFunded: 30% Off All Challenges + Free Account | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-30-off-all-challenges-free-account/ |
 | 2026-12-07 | BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD | 40% Off | 2026-12-07 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/ |
 | 2026-11-23 | BrightFunded Futures: 50% Off BrightPlus, BrightCore | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-futures-black-friday-50-off/ |
 | 2026-11-23 | BrightFunded Black Friday: 35% Off CFD Challenges | 35% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-black-friday-35-off-cfd-challenges/ |
