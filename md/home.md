@@ -6,7 +6,7 @@ The top prop firm offer this month is **PFD** from Phidias Propfirm — 80% off 
 
 ## Top December 2026 Discount Code
 
-As of 2026-12-07, the biggest prop firm offers this month: 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code DEC75 at QT Funded, 75% OFF with code DEC at Funded Trader Markets, 70% OFF with code XMAS at Top One Trader, and 65% OFF with code PFDC at Finotive Funding.
+As of 2026-12-08, the biggest prop firm offers this month: 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code DEC75 at QT Funded, 75% OFF with code DEC at Funded Trader Markets, 70% OFF with code XMAS at Top One Trader, and 65% OFF with code PFDC at Finotive Funding.
 
 | # | Prop firm | Event | Discount code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ As of 2026-12-07, the biggest prop firm offers this month: 80% OFF with code PFD
 
 ## Best Active & Exclusive Prop Firm Discount Code
 
-As of 2026-12-07, the biggest verified prop firm discount code are 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFDC at Finotive Funding, 53% OFF with code PFDC at E8 Markets, 50% OFF with code PFD at Atlas Funded, and 50% OFF with code PFDDEAL at QT Funded.
+As of 2026-12-08, the biggest verified prop firm discount code are 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFDC at Finotive Funding, 53% OFF with code PFDC at E8 Markets, 50% OFF with code PFD at Atlas Funded, and 50% OFF with code PFDDEAL at QT Funded.
 
 | # | Prop firm | Exclusive code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ As of 2026-12-07, the biggest verified prop firm discount code are 80% OFF with 
 
 ## Top Christmas Discount Code — December 2026
 
-As of 2026-12-07, the biggest Christmas prop firm offers are 65% OFF with code PFDC at Finotive Funding, 60% OFF at Alpha Funded (code on the deal page), 50% OFF at SFX Funded (code on the deal page), 30% OFF at The Concept Trading (code on the deal page), and 30% OFF at Bullwaves Prime (code on the deal page).
+As of 2026-12-08, the biggest Christmas prop firm offers are 65% OFF with code PFDC at Finotive Funding, 60% OFF at Alpha Funded (code on the deal page), 50% OFF at SFX Funded (code on the deal page), 30% OFF at The Concept Trading (code on the deal page), and 30% OFF at Bullwaves Prime (code on the deal page).
 
 | # | Prop firm | Discount code | Discount | Offer ends | Firm page |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-08 | FTUK | FTUK New Week Offer: 40% Off All Instant Plans | 40% Off | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
 | 2026-12-07 | Funded Trading Plus | Funded Trading Plus: 37.5% Off Instant Funding | 37.5% Off | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/ |
 | 2026-12-07 | Finotive Futures | Finotive Futures: 60% Off Instant, 45% Off One Step | 60% Off | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/ |
 | 2026-12-07 | Goat Funded Trader | Goat Funded Trader: 50% Off Every Instant Account (code CSV) | 50% Off | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/ |
@@ -87,4 +88,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-03 | FundedSquad | FundedSquad Winter Offer: 50% Off All CFD Models | 50% Off | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-50-off-all-cfd-models/ |
 | 2026-12-03 | TX3 Funding | TX3 Funding Winter Sale: 25% Off Every Account | 25% Off | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/ |
 | 2026-12-03 | The Concept Trading | The Concept Trading: 30% Off Eligible Programs, Christmas | 30% Off | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-30-off-eligible-programs-christmas/ |
-| 2026-12-03 | Alpha Funded | Alpha Funded Christmas Sale: 60% Off All Challenges | 60% Off | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-sale-60-off-challenges/ |

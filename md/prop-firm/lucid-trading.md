@@ -1,12 +1,9 @@
 # Lucid Trading Discount Code
 
-The best current Lucid Trading discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Lucid Trading currently has 25 deals (24 with discount codes).
+Lucid Trading currently lists 25 deals (24 with discount codes). Compare available promotions below to find the latest savings on Lucid Trading challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
 > Lucid Trading is a funded firm that helps futures traders practice their strategies, improve risk management, and build capital as they prepare to trade in live markets. The team at Lucid Trading feels that there is an opportunity to merge elements from the new funded firms and old-school proprietary trading desks. Funded firms are an excellent starting point for aspiring traders. However, once they have proven they are ready for live markets, they need to be supported more in the way a traditional prop desk. Lucid Trading’s goal is to provide a clear path forward through all these phases.
 
-- Discount code: PFD
-- Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Lucid Trading
 - Deal last verified: 2026-11-06
 - Trustpilot score: 4.5/5 (9254 reviews)
@@ -15,34 +12,33 @@ The best current Lucid Trading discount is 30% off with code PFD at checkout, ve
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/lucidtrading
 - Firm page: https://propfirmdiscount.com/prop-firm/lucid-trading/
-- JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Lucid Trading challenge account pricing
 
-The Lucid Trading discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
+Compare every Lucid Trading challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 16 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 16 account options across the CFDs market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| LucidPro | $25K | $123 | $86.1 | 30% off | PFD |
-| LucidPro | $50K | $192 | $134.4 | 30% off | PFD |
-| LucidPro | $100K | $307 | $214.9 | 30% off | PFD |
-| LucidPro | $150K | $410 | $287 | 30% off | PFD |
-| LucidFlex | $25K | $89 | $62.3 | 30% off | PFD |
-| LucidFlex | $50K | $146 | $102.2 | 30% off | PFD |
-| LucidFlex | $100K | $293 | $205.1 | 30% off | PFD |
-| LucidFlex | $150K | $407 | $284.9 | 30% off | PFD |
-| LucidDaily | $25K | $137 | $95.9 | 30% off | PFD |
-| LucidDaily | $50K | $185 | $129.5 | 30% off | PFD |
-| LucidDaily | $100K | $314 | $219.8 | 30% off | PFD |
-| LucidDaily | $150K | $436 | $305.2 | 30% off | PFD |
-| LucidDirect | $25K | $137 | $95.9 | 30% off | PFD |
-| LucidDirect | $50K | $515 | $360.5 | 30% off | PFD |
-| LucidDirect | $100K | $700 | $490 | 30% off | PFD |
-| LucidDirect | $150K | $836 | $585.2 | 30% off | PFD |
+| LucidPro | $25K | $123 | $86.1 | 30% off | No code required — discount via link |
+| LucidPro | $50K | $192 | $134.4 | 30% off | No code required — discount via link |
+| LucidPro | $100K | $307 | $214.9 | 30% off | No code required — discount via link |
+| LucidPro | $150K | $410 | $287 | 30% off | No code required — discount via link |
+| LucidFlex | $25K | $89 | $62.3 | 30% off | No code required — discount via link |
+| LucidFlex | $50K | $146 | $102.2 | 30% off | No code required — discount via link |
+| LucidFlex | $100K | $293 | $205.1 | 30% off | No code required — discount via link |
+| LucidFlex | $150K | $407 | $284.9 | 30% off | No code required — discount via link |
+| LucidDaily | $25K | $137 | $95.9 | 30% off | No code required — discount via link |
+| LucidDaily | $50K | $185 | $129.5 | 30% off | No code required — discount via link |
+| LucidDaily | $100K | $314 | $219.8 | 30% off | No code required — discount via link |
+| LucidDaily | $150K | $436 | $305.2 | 30% off | No code required — discount via link |
+| LucidDirect | $25K | $137 | $95.9 | 30% off | No code required — discount via link |
+| LucidDirect | $50K | $515 | $360.5 | 30% off | No code required — discount via link |
+| LucidDirect | $100K | $700 | $490 | 30% off | No code required — discount via link |
+| LucidDirect | $150K | $836 | $585.2 | 30% off | No code required — discount via link |
 
-## Most recent deal (ended): Lucid Trading 35% Off All Plans – Concrete Day Sale (code PFD)
+## Most recent deal (ended): Lucid Trading 35% Off All Plans – Concrete Day Sale
 
 - Deal last verified: 2026-11-06
 - Deal ends: 2026-11-06 17:00 (ended)
@@ -79,5 +75,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-06 | Lucid Trading 35% Off All Plans – Concrete Day Sale (code PFD) | 35% Off | 2026-11-06 17:00 (ended) | Flash Sale | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/ |
-| 2026-11-03 | Lucid Trading 30% Off All LucidDaily Plans – Price Cut (code PFD) | 30% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/ |
+| 2026-11-06 | Lucid Trading 35% Off All Plans – Concrete Day Sale | 35% Off | 2026-11-06 17:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/ |
+| 2026-11-03 | Lucid Trading 30% Off All LucidDaily Plans – Price Cut | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/ |

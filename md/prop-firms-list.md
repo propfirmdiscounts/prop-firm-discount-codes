@@ -1,6 +1,6 @@
 # All Prop Firm Codes - directory of every firm with a live code
 
-49 prop firms have a verified standing discount code right now; the biggest are Bulenox code **PFD** — 89% off, IQ Capital code **PFD1** — 80% off, Phidias Propfirm code **PFD** — 80% off, Finotive Funding code **PFDC** — 65% off, and Funded Hero code **PFD** — 65% off. Every code is listed below, alphabetical by firm.
+48 prop firms have a verified standing discount code right now; the biggest are Bulenox code **PFD** — 89% off, IQ Capital code **PFD1** — 80% off, Phidias Propfirm code **PFD** — 80% off, Finotive Funding code **PFDC** — 65% off, and Funded Hero code **PFD** — 65% off. Every code is listed below, alphabetical by firm.
 
 > Alphabetical directory of every firm with a verified standing exclusive code. Source: https://propfirmdiscount.com/api/prop-firm-codes/
 
@@ -72,7 +72,6 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | IQ Capital | PFD1 | 80% | standing | 2026-12-01 · [deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/) | Flash Sale | 4 / 4 | https://propfirmdiscount.com/prop-firm/iq-capital/ |
 | Instant Funding | PFD | 20% | standing | 2026-12-06 · [deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/) | Flash Sale | 39 / 45 | https://propfirmdiscount.com/prop-firm/instant-funding/ |
 | Klein Funding | PFD | 15% | standing | 2026-11-16 · [deal](https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/) | Black Friday | 2 / 8 | https://propfirmdiscount.com/prop-firm/klein-funding/ |
-| Lucid Trading | PFD | 30% | standing | 2026-11-06 · [deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/) | Flash Sale | 12 / 25 | https://propfirmdiscount.com/prop-firm/lucid-trading/ |
 | Phidias Propfirm | PFD | 80% | standing | 2026-12-01 · [deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/) | - | 38 / 44 | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
 | Phoenix Perpetuals | PFD | 30% | standing | 2026-12-05 · [deal](https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/) | - | 2 / 2 | https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/ |
 | Phoenix Trader Funding | PFD | 40% | standing | 2026-11-25 · [deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/) | Black Friday | 24 / 25 | https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/ |

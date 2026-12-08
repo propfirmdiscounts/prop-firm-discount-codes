@@ -22,11 +22,11 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
+| [BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD](https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/) | Flash Sale | 40% Off | 2026-12-07 (ended) |
 | [BrightFunded Black Friday: 35% Off CFD Challenges](https://propfirmdiscount.com/deals/bright-funded/brightfunded-black-friday-35-off-cfd-challenges/) | Black Friday | 35% Off | Limited time |
 | [BrightFunded Futures Black Friday: 45% Off](https://propfirmdiscount.com/deals/bright-funded/brightfunded-futures-black-friday-45-off/) | Black Friday | 45% Off | Ended |
 | [BrightFunded Friday 13th: 30% Off CFD Challenges](https://propfirmdiscount.com/deals/bright-funded/brightfunded-friday-13th-30-off-cfd-challenges/) | - | 30% Off | 2026-11-14 03:00 (ended) |
 | [BrightFunded 50% Off BrightPlus BrightCore](https://propfirmdiscount.com/deals/bright-funded/brightfunded-50-percent-off-futures-challenges/) | - | 50% Off | Ended |
-| [BrightFunded 30% Off All Challenges – Halloween Deal](https://propfirmdiscount.com/deals/bright-funded/brightfunded-halloween-30-off-all-challenges/) | Halloween | 30% Off | Ended |
 
 ## Frequently Asked Questions
 

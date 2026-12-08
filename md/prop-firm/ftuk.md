@@ -1,11 +1,11 @@
 # FTUK Discount Code
 
-FTUK currently lists 84 deals (80 with discount codes). Compare available promotions below to find the latest savings on FTUK challenge accounts, checked December 2026 by the PropFirmDiscount team.
+FTUK currently lists 85 deals (81 with discount codes). Compare available promotions below to find the latest savings on FTUK challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > FTUK has been funding traders worldwide since 2021, offering Forex & Futures prop trading programs built for traders. Our Buy After You Pass program lets you prove your trading skills first and only pay once you've passed. With just a 4% profit target, no time limit and straightforward trading rules, it's a simple way to earn your funded account. FTUK also offers Instant Funding, 1-Step and 2-Step programs, giving traders the freedom to choose the path that suits their trading style. Funding traders worldwide since 2021.
 
 - Prop firm: FTUK
-- Deal last verified: 2026-12-03
+- Deal last verified: 2026-12-08
 - Trustpilot score: 3.9/5 (812 reviews)
 - Official web: ftuk.com
 - Email: support@ftuk.com
@@ -14,40 +14,40 @@ FTUK currently lists 84 deals (80 with discount codes). Compare available promot
 - Active deal url: https://propfirmdiscount.com/go/ftuk
 - Firm page: https://propfirmdiscount.com/prop-firm/ftuk/
 
-## Most recent deal (ended): FTUK 50% Off Instant Accounts – 24 Hours Only
+## Current deal: FTUK New Week Offer: 40% Off All Instant Plans
 
-- Deal last verified: 2026-12-03
-- Deal ends: 2026-12-04 (ended)
-- Discount: 50% Off
-- Applied to: All Instant and Instant PRO accounts
-- Event: Flash Sale
-- Deal url: https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/
+- Deal last verified: 2026-12-08
+- Deal ends: Limited time
+- Discount: 40% Off
+- Discount code: FROST40
+- Applied to: Forex Instant Funding, Forex Instant PRO, Futures Instant Sim, Instant Funding, free add-ons
+- Deal url: https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/
 
 ## FTUK deal FAQ
 
-**What does the FTUK offer include?**
+**What does the FTUK new week offer include?**
 
-50% off every Instant and Instant PRO account for 24 hours, applied automatically at checkout. Breach Protection is included as a separate term on top of the discount.
+The offer takes 40% Off all Instant plans - Forex Instant Funding, Forex Instant PRO and Futures Instant Sim - and adds 2 free add-ons to every plan. Breach Protection is included on all 3 plans.
 
-**Do I need to enter a code at checkout?**
+**Which add-ons come with each FTUK Instant plan?**
 
-No manual entry step is required. The discount code is applied automatically at checkout for this offer, so the reduced total should already show before payment.
+Forex Instant Funding pairs Breach Protection with No Daily Drawdown, Forex Instant PRO pairs Breach Protection with Increased Drawdown 2% and Futures Instant Sim pairs Breach Protection with No Daily Drawdown. Each plan carries exactly 2 free add-ons.
 
-**What is FTUK's Breach Protection?**
+**Does the FTUK promotion change trading rules or drawdown limits?**
 
-If you breach in the first 7 days, you receive a new account of the same size. It is a replacement term covering the opening week, not an extra discount.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The 2 free add-ons on each plan are part of the offer's stated inclusions at purchase.
 
-**When does the FTUK offer end?**
+**How long does the FTUK new week offer run?**
 
-The 24-hour window closes on 4 December 2026. No closing clock is stated, so the date is the deadline to plan around.
+The offer is framed as a new week offer, this week only. No closing date or cutoff time is stated for it.
 
-**Does the discount change the trading rules on the account?**
+**How do traders claim the FTUK new week offer?**
 
-The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+Traders follow the Start here link at the end of this article to reach the deal page, where the offer is presented in full for each Instant plan. The discounted price and the plan's add-on pairing are shown there before purchase.
 
-**Which platforms do the accounts trade on?**
+**What is FTUK's Buy After You Pass program?**
 
-The firm presents the accounts as trading BTC, ETH and the news on MetaTrader 5, TradeLocker and MatchTrader, with news trading allowed.
+Buy After You Pass lets traders prove their skills first and pay only once they have passed, with a 4% profit target, no time limit and straightforward trading rules. FTUK also offers Instant Funding, 1-Step and 2-Step programs for traders who prefer a different route.
 
 ## Deals (last 2 months, newest first)
 
@@ -55,6 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | FTUK New Week Offer: 40% Off All Instant Plans | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
 | 2026-12-03 | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% Off | 2026-12-04 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |
 | 2026-12-03 | FTUK Winter Offer: 40% Off All Instant Accounts | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-winter-offer-40-off-all-instant-accounts/ |
 | 2026-12-01 | FTUK 50% Off Instant Funding Accounts $5K to $200K | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-funding-accounts/ |
