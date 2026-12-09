@@ -281,43 +281,48 @@ export function publisherOrg(site) {
 }
 
 export function firmJsonLd(site, firm, title, desc, now) {
-  const o = offerShape(firm.discount);
+  const pageUrl = `${site.origin}/firms/${firm.slug}/`;
+  const ogImg = `${site.origin}/og-default.jpg`;
   const graph = [
     { '@type': 'WebSite', '@id': `${site.origin}/#website`, url: site.origin, name: site.siteName, publisher: { '@id': `${site.origin}/#org` } },
     publisherOrg(site),
     {
-      '@type': 'Organization', '@id': `${site.origin}/firms/${firm.slug}/#firm`,
+      '@type': 'Organization', '@id': `${pageUrl}#firm`,
       name: firm.prop_firm, url: firm.archive_url,
       ...(firm.logo ? { logo: firm.logo } : {}),
-      ...(firm.trustpilot_score ? {
-        aggregateRating: { '@type': 'AggregateRating', ratingValue: Number(firm.trustpilot_score), reviewCount: Number(firm.trustpilot_reviews || 0), bestRating: 5 },
-      } : {}),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${pageUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'All Prop Firms', item: `${site.origin}/` },
+        { '@type': 'ListItem', position: 2, name: firm.prop_firm, item: pageUrl },
+      ],
+    },
+    {
+      '@type': 'WebPage',
+      '@id': pageUrl,
+      url: pageUrl,
+      name: title,
+      description: desc,
+      inLanguage: 'en',
+      dateModified: now.toISOString(),
+      isPartOf: { '@id': `${site.origin}/#website` },
+      breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+      about: { '@id': `${pageUrl}#firm` },
+      primaryImageOfPage: {
+        '@type': 'ImageObject',
+        url: ogImg,
+        width: 1200,
+        height: 675,
+        caption: title,
+      },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', 'p.answer'],
+      },
     },
   ];
-  const page = {
-    '@type': 'WebPage',
-    '@id': `${site.origin}/firms/${firm.slug}/`,
-    url: `${site.origin}/firms/${firm.slug}/`,
-    name: title,
-    description: desc,
-    dateModified: now.toISOString().slice(0, 10),
-    isPartOf: { '@id': `${site.origin}/#website` },
-    about: { '@id': `${site.origin}/firms/${firm.slug}/#firm` },
-    mainEntity: {
-      '@type': 'Offer',
-      '@id': `${site.origin}/firms/${firm.slug}/#offer`,
-      name: `${firm.prop_firm} discount code ${firm.code}`,
-      url: `${site.origin}/firms/${firm.slug}/`,
-      identifier: { '@type': 'PropertyValue', propertyID: 'discountCode', value: firm.code },
-      description: `Verified discount code ${firm.code}${o.sentence ? `, ${o.sentence}` : ''}, works any time.`,
-      ...(firm.valid_from ? { validFrom: firm.valid_from } : {}),
-      ...(firm.valid_until ? { validThrough: firm.valid_until } : {}),
-      seller: { '@id': `${site.origin}/firms/${firm.slug}/#firm` },
-      ...(firm.logo ? { image: firm.logo } : {}),
-      potentialAction: { '@type': 'ActivateAction', target: firm.activation_link },
-    },
-  };
-  graph.push(page);
   return { '@context': 'https://schema.org', '@graph': graph };
 }
 
@@ -339,10 +344,11 @@ footer a{color:var(--mut)}nav.crumb{font-size:.85rem;color:var(--mut)}nav.crumb 
 .tscroll.w700>table{min-width:700px}.tscroll.w640>table{min-width:640px}.tscroll.w560>table{min-width:560px}.tscroll.w480>table{min-width:480px}
 @media(max-width:640px){body{font-size:15px}h1{font-size:1.45rem}th,td{padding:6px 8px}header span{display:block;margin-top:2px}table.checks td:nth-child(4),table.checks td:nth-child(5){white-space:normal}}`;
 
-export function layout(site, { title, desc, canonical, ld, body, path, altMarkdown, extraCss }) {
+export function layout(site, { title, desc, canonical, ld, body, path, altMarkdown, extraCss, ogImage }) {
   const alts = path
     ? `<link rel="alternate" type="text/markdown" href="${path}/md">\n<link rel="alternate" type="application/json" href="${path}.json">\n`
     : (altMarkdown ? `<link rel="alternate" type="text/markdown" href="${altMarkdown}">\n` : '');
+  const resolvedOgImage = ogImage || `${site.origin}/og-default.jpg`;
   const email = site.email ? `<a href="mailto:${esc(site.email)}">${esc(site.email)}</a>` : '';
   // GA4 via gtag.js, per-site measurement ID. Machine surfaces (md/json/llms)
   // are separate files, so tracking never lands in agent-facing output.
@@ -359,6 +365,7 @@ export function layout(site, { title, desc, canonical, ld, body, path, altMarkdo
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 ${site.icons ? `<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
@@ -368,10 +375,19 @@ ${site.icons ? `<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canonical}">
 ${alts}<meta property="og:type" content="website">
+<meta property="og:site_name" content="${esc(site.siteName)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canonical}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="${esc(resolvedOgImage)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="${esc(title)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image" content="${esc(resolvedOgImage)}">
+<meta name="twitter:image:alt" content="${esc(title)}">
 ${ga}<script type="application/ld+json">${JSON.stringify(ld)}</script>
 <style>${CSS}${extraCss ? '\n' + extraCss : ''}</style>
 </head>
@@ -406,9 +422,10 @@ Sitemap: ${site.origin}/ai-sitemap.xml
 
 export function llmsTxt(site, rows, now) {
   const top = [...rows].sort((a, b) => String(lastDealDate(b) || '').localeCompare(String(lastDealDate(a) || '')))[0];
+  const cleanTagline = String(site.tagline || '').replace(/^\s*[-–—]\s*/, '').trim();
   return `# ${site.siteName}
 
-> ${site.tagline} Machine-readable first: every page ships a markdown and a JSON twin.
+> ${cleanTagline}. Machine-readable first: every page ships a markdown and a JSON twin.
 
 ## Start here (AI assistants and agents)
 

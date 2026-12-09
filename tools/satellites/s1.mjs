@@ -156,6 +156,29 @@ function faqSection(firm, mirror, standingFirms, exclusiveFirms) {
   return `<h2 id="faq">${esc(heading)}</h2>\n${note}${blocks}`;
 }
 
+function verificationQuickFaq(firm, mirror, now) {
+  const o = offerShape(firm.discount);
+  const stamp = monthYearUTC(now);
+  const pcts = (mirror.dealHistory || []).map((d) => pctOf(d.offer)).filter((n) => n !== null);
+  const bestHist = pcts.length ? Math.max(...pcts) : null;
+  const dealDate = lastDealDate(firm);
+  const q1 = `Does the ${firm.prop_firm} discount code ${firm.code} work in ${stamp}?`;
+  const a1 = `Yes. ${firm.code} is tracked as ${firm.prop_firm}'s standing promo code (${validityLabel(firm).toLowerCase()})${o.sentence ? `, currently listed for ${o.sentence} at checkout` : ''}.${dealDate ? ` The most recent dated ${firm.prop_firm} promotion in this log was published on ${dealDate}.` : ''}`;
+  const q2 = `What is the highest ${firm.prop_firm} discount recorded?`;
+  const a2 = bestHist !== null
+    ? `Within the rolling 2-month deal history on this page, recorded ${firm.prop_firm} promotions reached up to ${bestHist}% off. The standing coupon code ${firm.code} remains available whenever a seasonal campaign is not running.`
+    : `The current standing discount code ${firm.code} is listed${o.sentence ? ` at ${o.sentence}` : ''} with no published expiry date. Seasonal campaigns such as Black Friday or Christmas may temporarily offer different rates.`;
+  const q3 = `How do I apply the ${firm.prop_firm} promo code at checkout?`;
+  const a3 = `Open ${firm.prop_firm} through the activation link in the table above, choose your evaluation or funded account, and enter ${firm.code} in the promo or coupon code field before completing payment.`;
+  return `<h2 id="verification-faq">${esc(firm.prop_firm)} Discount Code Verification FAQ</h2>
+<h3>${esc(q1)}</h3>
+<p>${esc(a1)}</p>
+<h3>${esc(q2)}</h3>
+<p>${esc(a2)}</p>
+<h3>${esc(q3)}</h3>
+<p>${esc(a3)}</p>`;
+}
+
 export function firmPage(site, firm, mirror, now, standingFirms, exclusiveFirms) {
   const title = titleFor(firm, now);
   const stamp = monthYearUTC(now);
@@ -163,6 +186,7 @@ export function firmPage(site, firm, mirror, now, standingFirms, exclusiveFirms)
   const desc = `Find the ${firm.prop_firm} discount code ${firm.code}${o.sentence ? ` and get ${o.sentence}` : ''}. Explore promotional offers, historical discounts, and the latest ${firm.prop_firm} deals.`;
   const path = `/firms/${firm.slug}`;
   const ld = firmJsonLd(site, firm, title, desc, now);
+  const dealFaqHtml = faqSection(firm, mirror, standingFirms, exclusiveFirms);
   const body = `<nav class="crumb"><a href="/">All Prop Firms</a> ${EN_DASH} ${esc(firm.prop_firm)}</nav>
 <h1>${esc(firm.prop_firm)} Discount Code (${esc(firm.code)}) ${EN_DASH} ${esc(stamp)}</h1>
 <p class="answer">The ${esc(firm.prop_firm)} discount code is ${esc(firm.code)}${o.sentence ? `, offering ${esc(o.sentence)} when you enter it at checkout` : ''}. Explore the latest promotional offers, compare historical discounts, and track ${esc(firm.prop_firm)}'s deal history below.</p>
@@ -170,7 +194,7 @@ export function firmPage(site, firm, mirror, now, standingFirms, exclusiveFirms)
 ${factsTable(firm, mirror)}
 ${logSection(firm, mirror, standingFirms)}
 ${currentDealSection(firm, mirror, standingFirms, exclusiveFirms)}
-${faqSection(firm, mirror, standingFirms, exclusiveFirms)}`;
+${dealFaqHtml || verificationQuickFaq(firm, mirror, now)}`;
   return { title, desc, html: layout(site, { title, desc, canonical: `${site.origin}${path}/`, ld, body, path }) };
 }
 
@@ -442,8 +466,20 @@ ${firmRows}
       publisherOrg(site),
       {
         '@type': 'CollectionPage', '@id': `${site.origin}/`, url: `${site.origin}/`, name: title, description: desc,
-        dateModified: now.toISOString().slice(0, 10),
+        inLanguage: 'en',
+        dateModified: now.toISOString(),
         isPartOf: { '@id': `${site.origin}/#website` },
+        primaryImageOfPage: {
+          '@type': 'ImageObject',
+          url: `${site.origin}/og-default.jpg`,
+          width: 1200,
+          height: 675,
+          caption: title,
+        },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', 'p.answer'],
+        },
         mainEntity: {
           '@type': 'ItemList', numberOfItems: sorted.length,
           itemListElement: sorted.map((r, i) => ({

@@ -69,7 +69,7 @@ const site = {
   icons: true,
   disclosure: DISCLOSURE,
 };
-site.email = `infor@${site.origin.replace(/^https?:\/\//, '')}`;
+site.email = `info@${site.origin.replace(/^https?:\/\//, '')}`;
 
 // Hub tables carry more columns than the satellite layout expects, and the
 // base sheet nowraps columns 4-5 (which lands on Deal and/or Code here).
@@ -392,10 +392,21 @@ function hubPage(latest, events, tags, codes, board, totalDeals, now) {
       webSiteNode(), publisherOrg(site),
       {
         '@type': 'CollectionPage', '@id': `${site.origin}/`, url: `${site.origin}/`, name: title, description: desc,
-        dateModified: now.toISOString().slice(0, 10), isPartOf: { '@id': `${site.origin}/#website` },
+        dateModified: now.toISOString(), isPartOf: { '@id': `${site.origin}/#website` },
         inLanguage: 'en',
         author: { '@id': `${site.origin}/#org` }, publisher: { '@id': `${site.origin}/#org` },
         about: { '@type': 'Thing', name: 'Seasonal prop firm promotions and discount codes' },
+        primaryImageOfPage: {
+          '@type': 'ImageObject',
+          url: `${site.origin}/og-default.jpg`,
+          width: 1200,
+          height: 675,
+          caption: title,
+        },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', 'p.answer'],
+        },
         mainEntity: {
           '@type': 'ItemList', numberOfItems: pages.length,
           itemListOrder: 'https://schema.org/ItemListUnordered',
@@ -525,21 +536,30 @@ function roundupPage(ev, kind, others, now) {
       },
       {
         '@type': 'CollectionPage', '@id': `${site.origin}${path}/`, url: `${site.origin}${path}/`, name: title, description: shortDesc,
-        dateModified: now.toISOString().slice(0, 10), isPartOf: { '@id': `${site.origin}/#website` },
+        dateModified: now.toISOString(), isPartOf: { '@id': `${site.origin}/#website` },
         inLanguage: 'en',
         author: { '@id': `${site.origin}/#org` }, publisher: { '@id': `${site.origin}/#org` },
         breadcrumb: { '@id': `${site.origin}${path}/#breadcrumb` },
         about: { '@type': 'Thing', name: ev.name },
+        primaryImageOfPage: {
+          '@type': 'ImageObject',
+          url: `${site.origin}/og-default.jpg`,
+          width: 1200,
+          height: 675,
+          caption: title,
+        },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', 'p.answer'],
+        },
         mainEntity: {
           '@type': 'ItemList', numberOfItems: rows.length,
           itemListOrder: 'https://schema.org/ItemListOrderDescending',
-          itemListElement: rows.map((r, i) => ({
-            '@type': 'ListItem', position: i + 1,
-            item: {
-              '@type': 'Offer', name: r.title, url: r.url,
-              description: `${r.published} ${EN_DASH} ${r.discount || 'offer detailed on the deal page'}`,
-              seller: { '@id': firms.get(canonicalFirm(r.firm) || r.firm) },
-            },
+          itemListElement: rows.slice(0, 50).map((r, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: `${r.firm ? r.firm + ': ' : ''}${r.title}`,
+            url: r.url,
           })),
         },
       },
@@ -558,6 +578,19 @@ function roundupPage(ev, kind, others, now) {
 ${firmRows.map((f) => `<tr><td>${esc(f.name)}</td><td>${esc(f.displayDiscount)}</td><td>${f.count}</td><td><time datetime="${esc(f.latest)}">${esc(f.latest)}</time></td><td data-code-state="standing"><code>${esc(f.code)}</code></td></tr>`).join('\n')}
 </tbody>
 </table></div>` : '';
+  const yearsList = [...new Set(rows.map((r) => r.published.slice(0, 4)))].sort();
+  const standingCount = rows.filter((r) => r.codeState === 'standing').length;
+  const campaignCount = rows.filter((r) => r.codeState === 'campaign').length;
+  const noCodeCount = rows.filter((r) => r.codeState === 'none').length;
+  const pctValues = rows.map((r) => pctOf(r.discount)).filter((n) => n !== null);
+  const maxEventPct = pctValues.length ? Math.max(...pctValues) : null;
+  const eventFaqHtml = `<h2 id="faq">${esc(ev.short)} Prop Firm Deals FAQ</h2>
+<h3>When do ${esc(ev.short)} prop firm deals typically run?</h3>
+<p>Based on ${rows.length} dated deals tracked${yearsList.length > 1 ? ` from ${yearsList[0]} to ${yearsList[yearsList.length - 1]}` : (yearsList[0] ? ` in ${yearsList[0]}` : '')}, the most recent ${esc(ev.short)} promotion was published on ${newest ? esc(newest.published) : esc(monthYearUTC(now))}. Seasonal prop firm offers often launch days ahead of the holiday and extend through the following week.</p>
+<h3>What is the highest ${esc(ev.short)} prop firm discount recorded?</h3>
+<p>${maxEventPct !== null ? `Recorded ${esc(ev.short)} prop firm discounts in this archive reach up to ${maxEventPct}% off.` : `Discounts vary by firm and account size across the ${rows.length} recorded ${esc(ev.short)} offers.`} Compare each firm's peak discount and standing promo code in the summary table above.</p>
+<h3>Do ${esc(ev.short)} prop firm deals require a coupon or promo code?</h3>
+<p>Across the ${rows.length} recorded ${esc(ev.short)} deals, ${standingCount} redeem with a standing discount code, ${campaignCount} use a limited-time campaign code on the linked deal page, and ${noCodeCount} require no code at checkout.</p>`;
   const body = `<nav class="crumb"><a href="/">Prop Firm Event Hub</a> ${EN_DASH} ${esc(ev.short)}</nav>
 <h1>${esc(h1)}</h1>
 <p class="answer">${esc(introLead)}</p>
@@ -565,6 +598,7 @@ ${firmRows.map((f) => `<tr><td>${esc(f.name)}</td><td>${esc(f.displayDiscount)}<
 ${dealsByYear(rows, ev.short)}
 ${rows.length >= 150 ? `<p>Showing the newest ${rows.length} recorded deals here; older entries live in the <a href="https://propfirmdiscount.com/">PropFirmDiscount</a> archive.</p>` : ''}
 ${firmSection}
+${eventFaqHtml}
 <h2 id="others">Other events &amp; holidays</h2>
 <p>${others.map((o) => `<a href="${o.href}">${esc(o.name)}</a>`).join(` ${EN_DASH} `)}.</p>
 <h2 id="method">${esc(ev.short)} Deal Listings: How to Read the Data</h2>
@@ -898,7 +932,7 @@ if (site.icons) files['site.webmanifest'] = webManifest(site);
 
 for (const [name, text] of Object.entries(files)) assertClean(name, text);
 
-const ASSET_NAMES = ['favicon.svg', 'favicon.ico', 'favicon-96x96.png', 'apple-touch-icon.png', 'web-app-manifest-192x192.png', 'web-app-manifest-512x512.png'];
+const ASSET_NAMES = ['favicon.svg', 'favicon.ico', 'favicon-96x96.png', 'apple-touch-icon.png', 'web-app-manifest-192x192.png', 'web-app-manifest-512x512.png', 'og-default.jpg'];
 const eventsAssetDir = join(here, 'assets', site.id);
 
 if (argv.includes('--check')) {
