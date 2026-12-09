@@ -3,7 +3,7 @@
         "prop_firm": "Blue Guardian Futures",
         "slug": "blue-guardian-futures",
         "code": "PFD",
-        "discount": "35%",
+        "discount": "40%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13627,
-            "title": "45% Off Lite Accounts in the Festive Ticket",
+            "deal_id": 13755,
+            "title": "Instant Funding 35% Off Micro Pro",
             "offer_type": "coupon",
-            "discount_value": "45%",
+            "discount_value": "35%",
             "scope": [
-                "Instant Funding Lite"
+                "If Micro Pro, Instant Account, No Evaluation"
             ],
-            "date_published": "2026-12-06",
-            "date_exp": "2026-12-07 04:00 (ended)",
+            "date_published": "2026-12-09",
+            "date_exp": "2026-12-10 04:00",
             "event": "Flash Sale",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/"
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/"
         },
         "deal_count": {
-            "total": 45,
-            "this_year": 39,
+            "total": 46,
+            "this_year": 40,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -766,21 +766,19 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13672,
-            "title": "40% Off Every Futures Account, All Plans",
+            "deal_id": 13772,
+            "title": "Blue Guardian 40% Off All Accounts",
             "offer_type": "coupon",
             "discount_value": "40%",
-            "scope": [
-                "Futures Accounts, Elite, Reserve, Zero, Direct, Labs 001, 25K, 50K, 100K, 150K"
-            ],
-            "date_published": "2026-12-08",
+            "scope": null,
+            "date_published": "2026-12-09",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/"
+            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/"
         },
         "deal_count": {
-            "total": 37,
-            "this_year": 27,
+            "total": 38,
+            "this_year": 28,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/blueguardian",

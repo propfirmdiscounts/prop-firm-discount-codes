@@ -1,12 +1,12 @@
 # Top One Futures Discount Code
 
-The best current Top One Futures discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Top One Futures currently has 16 deals (13 with discount codes).
+The best current Top One Futures discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Top One Futures currently has 17 deals (14 with discount codes).
 
 - Discount code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Top One Futures
-- Deal last verified: 2026-12-01
+- Deal last verified: 2026-12-09
 - Trustpilot score: 4.8/5 (5712 reviews)
 - Official web: toponefutures.com
 - Address: United States
@@ -40,40 +40,41 @@ The pricing table covers 16 account options across the Futures market. Prices sh
 | IGNITE Instant Funding | $100K | $563 | $281.5 | 50% off | PFD |
 | IGNITE Instant Funding | $150K | $799 | $399.5 | 50% off | PFD |
 
-## Current deal: Top One Futures December Deals: 50% Off Ignite (code PFD)
+## Current deal: Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD)
 
-- Deal last verified: 2026-12-01
-- Deal ends: Limited time
+- Deal last verified: 2026-12-09
+- Deal ends: 2026-12-11
 - Discount: 50% Off
 - Discount code: PFD
-- Applied to: Ignite accounts, Elite Daily, Instant Sim Funding, Elite Access
-- Deal url: https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/
+- Applied to: Ignite, Elite Daily, Elite Access, Instant Funding - 12 Days of Christmas Promo 2 and the December promo
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/
 
 ## Top One Futures deal FAQ
 
-**What does the Top One Futures December promotion include?**
+**What does Top One Futures Promo 2 include?**
 
-Four components: 50% off Ignite accounts, 45% off Elite Daily, up to 40% off Instant Sim Funding and buy one get one free on Elite Access, which gives you 2 Elite Access accounts for the price of 1.
+Promo 2 is today's drop in the 12 Days of Christmas. Buy 5 Ignite accounts and a sixth is free, so 6 funded accounts run for the price of 5, with a 100% profit split on every Ignite account. Underneath the drop, the December promo stays live: 50% off Ignite, 45% off Elite Daily, up to 40% off Instant Funding, with Buy 1, Get 1 Free on Elite Access.
 
-**How do I apply the December discount code?**
+**How long does the Promo 2 drop run?**
 
-Enter the code for this promotion in the code field at checkout and confirm the discounted total before paying. Check that the rate shown matches the account family in your cart, or that the second Elite Access account shows as free.
+The drop is live for 48 hours only, from 9 December 2026, closing on 11 December 2026. The December promo underneath it has no stated end date.
 
-**Does the promotion change any trading rules?**
+**What does the December promo underneath cover?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+It carries 50% off Ignite, 45% off Elite Daily and up to 40% off Instant Funding, plus Buy 1, Get 1 Free on Elite Access. Each component keeps its own terms, separate from the 48-hour drop.
 
-**Is there an end date for the December deals?**
+**Does an Ignite account require an evaluation?**
 
-No end date is stated. The firm frames the round as its December deals for the holiday month, with no closing date or clock given.
+No. The firm frames Ignite as a funded route with no eval and no waiting, which is why Promo 2 is presented as Bye Bye Eval Day.
 
-**What does up to 40% off Instant Sim Funding mean?**
+**Does the promotion change the trading rules on the accounts?**
 
-The saving on Instant Sim Funding varies by account and reaches a ceiling of 40% off. It is not a flat 40% on every account, so the checkout total shows the exact rate applied to the account you pick.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The free sixth account trades under the same rules as the five paid accounts.
 
-**Is the Elite Access offer a percentage discount?**
+**How does Promo 2 compare with the firm's recent offers?**
 
-No. Elite Access runs as buy one get one free: you pay for 1 account and receive a second one free. It is a free-account structure, not a percentage off the price.
+The December promo's 50% off Ignite has been running since 1 December. Black Friday, on 27 November, reached up to 70% off Ignite bundles. Promo 2 layers a structure - a free sixth Ignite account and a 100% profit split - on top of the December rates instead of raising the percentage.
 
 ## Deals (last 2 months, newest first)
 
@@ -81,6 +82,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% Off | 2026-12-11 | Christmas | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
 | 2026-12-01 | Top One Futures December Deals: 50% Off Ignite (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/ |
 | 2026-11-27 | Top One Futures: Up to 70% Off Ignite Bundles (code PFD) | 70% Off | 2026-12-01 00:59 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/ |
 | 2026-11-23 | Top One Futures Final Week: Elite Access $39 (code PFD) | 70% Off | 2026-11-30 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/ |

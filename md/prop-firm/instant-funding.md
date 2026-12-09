@@ -1,6 +1,6 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 45 deals (44 with discount codes).
+The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 46 deals (45 with discount codes).
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
 
@@ -8,7 +8,7 @@ The best current Instant Funding discount is 20% off with code PFD at checkout, 
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Instant Funding
-- Deal last verified: 2026-12-06
+- Deal last verified: 2026-12-09
 - Trustpilot score: 2.8/5 (4397 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
@@ -46,36 +46,15 @@ The pricing table covers 19 account options across the CFDs market. Prices shown
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
 
-## Most recent deal (ended): Instant Funding: 45% Off Lite Accounts in Festive Ticket
+## Current deal: Instant Funding: 35% Off IF Micro Pro Festive Ticket
 
-- Deal last verified: 2026-12-06
-- Deal ends: 2026-12-07 04:00 (ended)
-- Discount: 45% Off
-- Applied to: Instant Funding Lite
+- Deal last verified: 2026-12-09
+- Deal ends: 2026-12-10 04:00
+- Discount: 35% Off
+- Discount code: JOY3
+- Applied to: IF Micro Pro, Instant Account, No Evaluation
 - Event: Flash Sale
-- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/
-
-## Instant Funding deal FAQ
-
-**What discount does Instant Funding offer in this festive ticket?**
-
-Instant Funding is offering 45% off Instant Funding Lite accounts in this page of its Festive Offers series. The cut applies to any account size in the Lite line when the purchase is completed inside the ticket window.
-
-**Which accounts does the 45% cover?**
-
-The ticket covers Instant Funding Lite accounts only, at any account size within that line. Other Instant Funding lines are not part of this page of the series.
-
-**When does this Instant Funding ticket end?**
-
-The ticket runs until 9am UK time on 7 December 2026. A Lite account purchase needs to fall before that point for the 45% reduction to apply.
-
-**Does the promotion change the trading rules on a Lite account?**
-
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The lower price changes the entry cost of the account, not how the account trades.
-
-**Who may this Instant Funding ticket suit?**
-
-It may suit a trader who had already planned to buy a Lite account and can complete the purchase before the ticket closes. Anyone not ready to start the account should be cautious about letting the short window rush the decision.
+- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/
 
 ## Deals (last 2 months, newest first)
 
@@ -83,6 +62,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% Off | 2026-12-10 04:00 | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
 | 2026-12-06 | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% Off | 2026-12-07 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
 | 2026-12-05 | Instant Funding: 45% Off Instant Funding Pro Today | 45% Off | 2026-12-06 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |

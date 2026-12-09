@@ -18,8 +18,8 @@ As of 2026-12-09, the biggest prop firm offers this month: 85% OFF with code CK8
 | 6 | Top One Trader | - | - | 70% | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/top-one-trader/ |
 | 7 | Finotive Funding | Christmas | PFDC | 65% | Ends Dec 23, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | 8 | FundYourFX | - | - | 65% | Ends Dec 21, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
-| 9 | Finotive Futures | - | - | 60% | Ends Dec 15, 2026 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
-| 10 | Alpha Funded | Christmas | - | 60% | Ends Dec 31, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
+| 9 | PipFarm | Christmas | - | 63% | Ends Dec 11, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/pipfarm/ |
+| 10 | Finotive Futures | - | - | 60% | Ends Dec 15, 2026 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
 
 ## Best Active & Exclusive Prop Firm Discount Code
 
@@ -40,16 +40,19 @@ As of 2026-12-09, the biggest verified prop firm discount code are 80% OFF with 
 
 ## Top Christmas Discount Code — December 2026
 
-As of 2026-12-09, the biggest Christmas prop firm offers are 65% OFF with code PFDC at Finotive Funding, 60% OFF at Alpha Funded (code on the deal page), 50% OFF at SFX Funded (code on the deal page), 40% OFF at Tradexprop (code on the deal page), and 30% OFF at The Concept Trading (code on the deal page).
+As of 2026-12-09, the biggest Christmas prop firm offers are 65% OFF with code PFDC at Finotive Funding, 63% OFF at PipFarm (code on the deal page), 60% OFF at Alpha Funded (code on the deal page), 50% OFF with code PFD at Top One Futures, and 50% OFF at SFX Funded (code on the deal page).
 
 | # | Prop firm | Discount code | Discount | Offer ends | Firm page |
 |---|---|---|---|---|---|
 | 1 | Finotive Funding | PFDC | 65% | Ends Dec 23, 2026 | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
-| 2 | Alpha Funded | - | 60% | Ends Dec 31, 2026 | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
-| 3 | SFX Funded | - | 50% | Limited time | https://propfirmdiscount.com/prop-firm/sfx-funded/ |
-| 4 | Tradexprop | - | 40% | Ends Dec 31, 2026 | https://propfirmdiscount.com/prop-firm/tradexprop/ |
-| 5 | The Concept Trading | - | 30% | Ends Dec 10, 2026 | https://propfirmdiscount.com/prop-firm/the-concept-trading/ |
-| 6 | Bullwaves Prime | - | 30% | Limited time | https://propfirmdiscount.com/prop-firm/bullwaves/ |
+| 2 | PipFarm | - | 63% | Ends Dec 11, 2026 | https://propfirmdiscount.com/prop-firm/pipfarm/ |
+| 3 | Alpha Funded | - | 60% | Ends Dec 31, 2026 | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
+| 4 | Top One Futures | PFD | 50% | Ends Dec 11, 2026 | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
+| 5 | SFX Funded | - | 50% | Limited time | https://propfirmdiscount.com/prop-firm/sfx-funded/ |
+| 6 | Tradexprop | - | 40% | Ends Dec 31, 2026 | https://propfirmdiscount.com/prop-firm/tradexprop/ |
+| 7 | The Concept Trading | - | 30% | Ends Dec 10, 2026 | https://propfirmdiscount.com/prop-firm/the-concept-trading/ |
+| 8 | Bullwaves Prime | - | 30% | Limited time | https://propfirmdiscount.com/prop-firm/bullwaves/ |
+| 9 | City Traders Imperium (CTI) | - | 20% | Ends Dec 10, 2026 | https://propfirmdiscount.com/prop-firm/city-traders-imperium/ |
 
 One row per firm: the firm's best-percentage deal filed under Christmas in December 2026, highest first. Only live deals are listed; ended promotions are left out. Every Christmas deal: https://propfirmdiscount.com/tag/christmas/
 
@@ -59,6 +62,12 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% Off | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
+| 2026-12-09 | Hola Prime | Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct | 20% Off | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct-forex/ |
+| 2026-12-09 | PipFarm | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% Off | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
+| 2026-12-09 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% Off | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
+| 2026-12-09 | Blue Guardian | Blue Guardian 40% Off All Accounts December (code PFD) | 40% Off | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/ |
+| 2026-12-09 | Instant Funding | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% Off | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
 | 2026-12-08 | Blue Guardian | Blue Guardian Futures: 40% Off Every Account (code PFD) | 40% Off | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/ |
 | 2026-12-08 | BrightFunded | BrightFunded: 30% Off All Challenges + Free Account | 30% Off | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-30-off-all-challenges-free-account/ |
 | 2026-12-08 | CK PropFirm | CK PropFirm 85% Off Challenges – Offer Kept Live | 85% Off | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/ |
@@ -83,9 +92,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-05 | FundedNext | FundedNext Stellar Instant Plans: Flat 40% Off | 40% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/ |
 | 2026-12-05 | FundedNext | FundedNext Stellar Challenge: Up to 41% Off Accounts | 41% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/ |
 | 2026-12-05 | The Trading Pit | The Trading Pit: Up to 35% Off Instant Accounts | 35% Off | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
-| 2026-12-05 | Funded Elite | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% Off | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |
-| 2026-12-05 | Crypto Fund Trader | Crypto Fund Trader: 10% Off CFT Challenges, 4 Years | 10% Off | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/ |
-| 2026-12-04 | Ment Funding | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% Off | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
-| 2026-12-04 | Funded Trading Plus | Funded Trading Plus: 35% Off FT+ Programmes | 35% Off | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/ |
-| 2026-12-04 | Ment Funding | Ment Funding 4-Year Deal: 10% Off CFT Challenges | 10% Off | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-10-off-cft-challenges/ |
-| 2026-12-03 | FundingPips | FundingPips 20% Off All Accounts – Early Christmas | 20% Off | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-all-accounts-christmas/ |
