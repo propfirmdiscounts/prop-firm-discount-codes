@@ -6,7 +6,7 @@ The top prop firm offer this month is **CK85** from CK PropFirm — 85% off (cam
 
 ## Top December 2026 Discount Code
 
-As of 2026-12-08, the biggest prop firm offers this month: 85% OFF with code CK85 at CK PropFirm, 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code DEC75 at QT Funded, 75% OFF with code DEC at Funded Trader Markets, and 73% OFF with code RFFOR7 at RebelsFunding.
+As of 2026-12-09, the biggest prop firm offers this month: 85% OFF with code CK85 at CK PropFirm, 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code DEC75 at QT Funded, 75% OFF with code DEC at Funded Trader Markets, and 73% OFF with code RFFOR7 at RebelsFunding.
 
 | # | Prop firm | Event | Discount code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ As of 2026-12-08, the biggest prop firm offers this month: 85% OFF with code CK8
 
 ## Best Active & Exclusive Prop Firm Discount Code
 
-As of 2026-12-08, the biggest verified prop firm discount code are 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFDC at Finotive Funding, 53% OFF with code PFDC at E8 Markets, 50% OFF with code PFD at Atlas Funded, and 50% OFF with code PFDDEAL at QT Funded.
+As of 2026-12-09, the biggest verified prop firm discount code are 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFDC at Finotive Funding, 53% OFF with code PFDC at E8 Markets, 50% OFF with code PFD at Atlas Funded, and 50% OFF with code PFDDEAL at QT Funded.
 
 | # | Prop firm | Exclusive code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ As of 2026-12-08, the biggest verified prop firm discount code are 80% OFF with 
 
 ## Top Christmas Discount Code — December 2026
 
-As of 2026-12-08, the biggest Christmas prop firm offers are 65% OFF with code PFDC at Finotive Funding, 60% OFF at Alpha Funded (code on the deal page), 50% OFF at SFX Funded (code on the deal page), 40% OFF at Tradexprop (code on the deal page), and 30% OFF at The Concept Trading (code on the deal page).
+As of 2026-12-09, the biggest Christmas prop firm offers are 65% OFF with code PFDC at Finotive Funding, 60% OFF at Alpha Funded (code on the deal page), 50% OFF at SFX Funded (code on the deal page), 40% OFF at Tradexprop (code on the deal page), and 30% OFF at The Concept Trading (code on the deal page).
 
 | # | Prop firm | Discount code | Discount | Offer ends | Firm page |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-08 | BrightFunded | BrightFunded: 30% Off All Challenges + Free Account | 30% Off | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-30-off-all-challenges-free-account/ |
 | 2026-12-08 | CK PropFirm | CK PropFirm 85% Off Challenges – Offer Kept Live | 85% Off | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/ |
 | 2026-12-08 | RebelsFunding | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% Off | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
-| 2026-12-08 | We Get Funded | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 Free | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
+| 2026-12-08 | We Get Funded | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
 | 2026-12-08 | WSFunded | WSFunded Winter: FLASH Challenge 55% Off at $44.55 | 55% Off | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/ |
 | 2026-12-08 | Tradexprop | Tradexprop Christmas Sale: 40% Off Evaluation Plans | 40% Off | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-holiday-sale-40-off-evaluation-plans/ |
 | 2026-12-08 | FTUK | FTUK New Week Offer: 40% Off All Instant Plans | 40% Off | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |

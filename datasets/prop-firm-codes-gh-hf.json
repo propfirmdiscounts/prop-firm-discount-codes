@@ -762,25 +762,25 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "30%",
+        "discount": "40%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13591,
-            "title": "30% Off All Accounts This December",
+            "deal_id": 13672,
+            "title": "40% Off Every Futures Account, All Plans",
             "offer_type": "coupon",
-            "discount_value": "30%",
+            "discount_value": "40%",
             "scope": [
-                "All Accounts, Futures, Cfds"
+                "Futures Accounts, Elite, Reserve, Zero, Direct, Labs 001, 25K, 50K, 100K, 150K"
             ],
-            "date_published": "2026-12-03",
+            "date_published": "2026-12-08",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-all-accounts-december/"
+            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/"
         },
         "deal_count": {
-            "total": 36,
-            "this_year": 26,
+            "total": 37,
+            "this_year": 27,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/blueguardian",
@@ -1421,7 +1421,7 @@
     {
         "prop_firm": "Finotive Futures",
         "slug": "finotive-futures",
-        "code": "PFDDEAL",
+        "code": "PFDC1",
         "discount": "25%",
         "is_global": 0,
         "validity": "standing",

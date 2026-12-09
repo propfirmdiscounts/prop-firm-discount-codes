@@ -60,4 +60,4 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-11-30 | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% Off | 2026-12-02 (ended) | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
-| 2026-11-23 | FTMO Black Friday: Up to 30% Off Challenges | 30% Off | Limited time | Black Friday | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-black-friday-up-to-30-off-challenges/ |
+| 2026-11-23 | FTMO Black Friday: Up to 30% Off Challenges | 30% Off | Ended | Black Friday | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-black-friday-up-to-30-off-challenges/ |

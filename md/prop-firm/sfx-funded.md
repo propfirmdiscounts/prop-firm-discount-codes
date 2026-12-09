@@ -53,5 +53,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-07 | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
-| 2026-11-23 | SFX Funded 60% Off All Accounts – Black Friday | 60% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-60-off-all-accounts-black-friday/ |
+| 2026-11-23 | SFX Funded 60% Off All Accounts – Black Friday | 60% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-60-off-all-accounts-black-friday/ |
 | 2026-11-02 | SFX Funded 55% Off All Accounts Black Friday | 55% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-55-off-all-accounts-black-friday/ |

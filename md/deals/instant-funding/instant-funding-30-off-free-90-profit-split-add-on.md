@@ -28,7 +28,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | [Instant Funding: 45% Off Instant Funding Pro Today](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/) | Flash Sale | 45% Off | 2026-12-06 04:00 (ended) |
 | [Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free](https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/) | Flash Sale | Buy 3 Get 1 | 2026-12-05 04:00 (ended) |
 | [Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60%](https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/) | Flash Sale | 45% Off | 2026-12-01 (ended) |
-| [Instant Funding Black Friday: 35% Off Three Programs](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/) | Black Friday | 35% Off | Limited time |
+| [Instant Funding Black Friday: 35% Off Three Programs](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/) | Black Friday | 35% Off | Ended |
 
 ## Frequently Asked Questions
 

@@ -60,7 +60,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-27 | WSFunded Black Friday: 50% Off Instant Accounts | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |
 | 2026-11-24 | WSFunded Black Friday: 25% Off Instant, Second Free | 25% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-25-off-instant-second-free/ |
-| 2026-11-23 | WSFunded Black Friday: 50% Off + Free Reset | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-free-reset/ |
+| 2026-11-23 | WSFunded Black Friday: 50% Off + Free Reset | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-free-reset/ |
 | 2026-11-20 | WSFunded Black Friday: 55% Off + 90/10 Split + 150% Refund | 55% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-55-off-split-refund-pack/ |
 | 2026-11-20 | WSFunded: 60% Off Challenges From 2.5K to 25K | 60% Off | Ended | - | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-challenges-2-5k-to-25k/ |
 | 2026-11-18 | WSFunded Flash Challenge: 50% Off, 24 Hours | 50% Off | 2026-11-19 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-50-off-24-hours/ |

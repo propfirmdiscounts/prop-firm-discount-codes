@@ -61,7 +61,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-01 | FTUK 50% Off Instant Funding Accounts $5K to $200K | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-funding-accounts/ |
 | 2026-11-30 | FTUK 50% Off All Instant Plans – Cyber Monday | 50% Off | 2026-11-30 18:59 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-all-instant-plans-cyber-monday/ |
 | 2026-11-26 | FTUK Black Friday: 50% Off All Instant Plans + BOGO | 50% Off | 2026-11-26 19:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-black-friday-50-off-all-instant-plans-bogo/ |
-| 2026-11-23 | FTUK 50% Off Every Instant Account – Black Friday | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-every-instant-account-black-friday/ |
+| 2026-11-23 | FTUK 50% Off Every Instant Account – Black Friday | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-every-instant-account-black-friday/ |
 | 2026-11-20 | FTUK Instant PRO Launch: 50% Off All Sizes | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-pro-launch-50-off/ |
 | 2026-11-17 | FTUK: 35% Off Flex Activation | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-flex-activation-35-off-black-friday/ |
 | 2026-11-16 | FTUK Black Friday: 40% Off Instant + Free Retake | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/ftuk/ftuk-early-black-friday-40-off-instant-retake/ |

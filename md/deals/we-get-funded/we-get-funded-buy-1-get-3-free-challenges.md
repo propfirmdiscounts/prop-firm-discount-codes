@@ -1,6 +1,6 @@
 # We Get Funded: 4 Challenges for the Price of 1
 
-We Get Funded is offering Buy 1 Get 3 Free.
+We Get Funded is offering Buy 1 Get 3.
 
 > We Get Funded marks the Fed meeting with 4 challenges for the price of 1, verified on 8 Dec 2026 and valid until 9 December 2026, 11:59 pm Paris time.
 
@@ -11,7 +11,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Prop firm: We Get Funded
 - Firm page: https://propfirmdiscount.com/prop-firm/we-get-funded/
 - Summary: We Get Funded, verified on 8 Dec 2026: buy 1 challenge at list price, get 3 identical challenges free on 1 Step and 2 Steps sizes, valid until 9 December 2026; each challenge is passed.
-- Discount: Buy 1 Get 3 Free
+- Discount: Buy 1 Get 3
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: 1 Step Challenge 50K, 1 Step Challenge 100K, 1 Step Challenge 200K, 2 Steps Challenge 25K, 2 Steps Challenge 50K, 2 Steps Challenge 100K, 2 Steps Challenge 200K
 - Deal url: https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/

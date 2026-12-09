@@ -18,7 +18,7 @@ We Get Funded currently lists 24 deals with discount code. Compare available pro
 
 - Deal last verified: 2026-12-08
 - Deal ends: 2026-12-09 17:59
-- Discount: Buy 1 Get 3 Free
+- Discount: Buy 1 Get 3
 - Discount code: FED4
 - Applied to: 1 Step Challenge 50K, 1 Step Challenge 100K, 1 Step Challenge 200K, 2 Steps Challenge 25K, 2 Steps Challenge 50K, 2 Steps Challenge 100K, 2 Steps Challenge 200K
 - Event: Flash Sale
@@ -56,5 +56,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-08 | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 Free | 2026-12-09 17:59 | Flash Sale | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
+| 2026-12-08 | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 | 2026-12-09 17:59 | Flash Sale | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
 | 2026-11-14 | We Get Funded Black Friday: 4 Challenges, One Purchase | 20% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-black-friday-buy-1-get-3-free/ |
