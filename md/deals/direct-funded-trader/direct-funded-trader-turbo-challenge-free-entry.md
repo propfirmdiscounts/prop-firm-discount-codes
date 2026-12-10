@@ -1,18 +1,17 @@
 # Direct Funded Trader Turbo Challenge: Free Entry
 
-Direct Funded Trader is offering $0 Entry.
+Direct Funded Trader was offering $0 Entry.
 
 > Direct Funded Trader's Turbo Challenge offer, verified on 24 Nov 2026: entry free with the deal code on every size, pay only after you pass the challenge.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-11-24
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: Direct Funded Trader
 - Firm page: https://propfirmdiscount.com/prop-firm/direct-funded-trader/
 - Summary: Direct Funded Trader makes Turbo Challenge entry free with the deal code, as checked on 24 November 2026, with payment due only after passing the challenge.
 - Discount: $0 Entry
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Turbo Challenge, all sizes
 - Deal url: https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/
 

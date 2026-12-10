@@ -20,8 +20,8 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | 12 | WSFunded | - | - | 55% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/wsfunded/ |
 | 13 | FundedSquad | - | - | 55% | Campaign Code | Ends Dec 11, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
 | 14 | E8 Markets | - | PFDC | 53% | Exclusive Code | Ends Dec 10, 2026 | Forex/CFD + Futures + Crypto | https://propfirmdiscount.com/prop-firm/e8-funding/ |
-| 15 | Goat Funded Trader | - | CSV | 50% | Exclusive Code | Limited time | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
-| 16 | Top One Futures | - | PFD | 50% | Exclusive Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
+| 15 | Top One Futures | Christmas | PFD | 50% | Exclusive Code | Ends Dec 11, 2026 | Futures | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
+| 16 | Goat Funded Trader | - | CSV | 50% | Exclusive Code | Limited time | Forex/CFD + Futures | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
 | 17 | FundingTraders | - | PFD | 50% | Exclusive Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
 | 18 | SFX Funded | Christmas | - | 50% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/sfx-funded/ |
 | 19 | FTUK | - | - | 50% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/ftuk/ |

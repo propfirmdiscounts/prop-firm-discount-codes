@@ -47,12 +47,11 @@ The pricing table covers 20 account options across the CFDs market. Prices shown
 | Instant Funding | $50K | $450 | $225 | 50% off | PFD |
 | Instant Funding | $100K | $50 | $25 | 50% off | PFD |
 
-## Current deal: Direct Funded Trader Turbo Challenge: Free Entry
+## Most recent deal (ended): Direct Funded Trader Turbo Challenge: Free Entry
 
 - Deal last verified: 2026-11-24
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: $0 Entry
-- Discount code: FREE
 - Applied to: Turbo Challenge, all sizes
 - Deal url: https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/
 
@@ -84,6 +83,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-24 | Direct Funded Trader Turbo Challenge: Free Entry | $0 Entry | Limited time | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/ |
+| 2026-11-24 | Direct Funded Trader Turbo Challenge: Free Entry | $0 Entry | Ended | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/ |
 | 2026-11-19 | Direct Funded Trader: 50% Off All Accounts | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-all-accounts-november/ |
 | 2026-11-05 | Direct Funded Trader 100K 2-Step Evaluation for $99 | $99 | Ended | - | - | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-100k-2-step-evaluation-99/ |

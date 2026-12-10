@@ -1,18 +1,17 @@
 # WSFunded Black Friday: 25% Off Instant, Second Free
 
-WSFunded is offering 25% off.
+WSFunded was offering 25% off.
 
 > WSFunded's Black Friday booster, verified on 24 Nov 2026: 25% off Instant accounts plus a second account free, the code valid on every Challenge.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-11-24
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: WSFunded
 - Firm page: https://propfirmdiscount.com/prop-firm/wsfunded/
 - Summary: WSFunded pairs 25% off Instant accounts with a free identical second account, as checked on 24 November 2026, with the same code valid on Challenges.
 - Discount: 25% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Instant accounts, Challenges
 - Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-25-off-instant-second-free/
 

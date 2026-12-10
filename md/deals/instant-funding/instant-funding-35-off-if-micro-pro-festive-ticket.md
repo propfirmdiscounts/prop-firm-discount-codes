@@ -1,18 +1,17 @@
 # Instant Funding: 35% Off IF Micro Pro Festive Ticket
 
-Instant Funding is offering 35% off.
+Instant Funding was offering 35% off.
 
 > Instant Funding's Festive Offer No. 07 takes 35% off IF Micro Pro plans with no evaluation stage. Valid until 9am UK time on 10 December 2026.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-09
-- Deal ends: 2026-12-10 04:00
+- Deal ends: 2026-12-10 04:00 (ended)
 - Prop firm: Instant Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/instant-funding/
 - Summary: Festive Offer No. 07 cuts 35% off Instant Funding IF Micro Pro plans for purchases until 9am UK time on 10 December 2026. The firm's exclusive code PFD (20% Off) runs separately, on its own terms.
 - Discount: 35% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: IF Micro Pro, Instant Account, No Evaluation
 - Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/
 

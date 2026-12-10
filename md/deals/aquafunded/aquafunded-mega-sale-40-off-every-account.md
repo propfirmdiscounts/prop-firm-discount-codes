@@ -1,18 +1,17 @@
 # AquaFunded Mega Sale: 40% Off Every Account
 
-AquaFunded is offering 40% off.
+AquaFunded was offering 40% off.
 
 > AquaFunded's Mega Sale offer, verified on 24 Nov 2026: 40% off every account plus a 200% evaluation fee refund with your 4th reward on CFD accounts.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-11-24
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: AquaFunded
 - Firm page: https://propfirmdiscount.com/prop-firm/aquafunded/
 - Summary: AquaFunded takes 40% off every account in its Mega Sale, as checked on 24 November 2026, with a 200% fee refund tied to the fourth CFD reward.
 - Discount: 40% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Every account; refund on CFD accounts
 - Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-mega-sale-40-off-every-account/
 

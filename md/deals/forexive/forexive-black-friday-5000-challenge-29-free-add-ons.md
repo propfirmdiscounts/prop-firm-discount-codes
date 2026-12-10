@@ -1,18 +1,17 @@
 # Forexive Black Friday: $5,000 Challenge for $29
 
-Forexive is offering $29.
+Forexive was offering $29.
 
 > Forexive's Black Friday offer, verified on 24 Nov 2026: the $5,000 Challenge for $29 with all four add-ons free, including the lifetime 100% reward.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-11-24
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: Forexive
 - Firm page: https://propfirmdiscount.com/prop-firm/forexive/
 - Summary: Forexive prices its $5,000 Challenge at $29 for Black Friday, as checked on 24 November 2026, with all four add-ons included free in the bundle.
 - Discount: $29
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: $5,000 Challenge
 - Deal url: https://propfirmdiscount.com/deals/forexive/forexive-black-friday-5000-challenge-29-free-add-ons/
 

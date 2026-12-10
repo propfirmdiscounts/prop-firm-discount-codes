@@ -16,12 +16,11 @@ The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, ve
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: FXIFY: 35% Off All Programs, One Step Static Included
+## Most recent deal (ended): FXIFY: 35% Off All Programs, One Step Static Included
 
 - Deal last verified: 2026-12-06
-- Deal ends: 2026-12-09
+- Deal ends: 2026-12-09 (ended)
 - Discount: 35% Off
-- Discount code: BLACK35
 - Applied to: All programs, One Step Static
 - Deal url: https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/
 
@@ -53,6 +52,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-06 | FXIFY: 35% Off All Programs, One Step Static Included | 35% Off | 2026-12-09 | - | - | https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/ |
-| 2026-11-17 | FXIFY Black Friday: 35% Off All Programs | 35% Off | 2026-12-09 23:59 | Black Friday | - | https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/ |
+| 2026-12-06 | FXIFY: 35% Off All Programs, One Step Static Included | 35% Off | 2026-12-09 (ended) | - | - | https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/ |
+| 2026-11-17 | FXIFY Black Friday: 35% Off All Programs | 35% Off | 2026-12-09 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/ |
 | 2026-11-02 | FXIFY 25% Off Plus Two Free Add-Ons | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/ |

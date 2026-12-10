@@ -46,12 +46,11 @@ The pricing table covers 19 account options across the CFDs market. Prices shown
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
 
-## Current deal: Instant Funding: 35% Off IF Micro Pro Festive Ticket
+## Most recent deal (ended): Instant Funding: 35% Off IF Micro Pro Festive Ticket
 
 - Deal last verified: 2026-12-09
-- Deal ends: 2026-12-10 04:00
+- Deal ends: 2026-12-10 04:00 (ended)
 - Discount: 35% Off
-- Discount code: JOY3
 - Applied to: IF Micro Pro, Instant Account, No Evaluation
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/
@@ -62,7 +61,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-09 | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% Off | 2026-12-10 04:00 | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
+| 2026-12-09 | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% Off | 2026-12-10 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
 | 2026-12-06 | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% Off | 2026-12-07 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
 | 2026-12-05 | Instant Funding: 45% Off Instant Funding Pro Today | 45% Off | 2026-12-06 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
