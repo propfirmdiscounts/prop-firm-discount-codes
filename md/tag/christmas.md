@@ -8,16 +8,17 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | FXIFY | FXIFY Christmas: 30% Off All Programs | 30% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/ |
 | 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% OFF | 2026-12-11 | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
 | 2026-12-09 | PipFarm | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% OFF | 2026-12-11 07:00 | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
-| 2026-12-09 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% OFF | 2026-12-10 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
+| 2026-12-09 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% OFF | 2026-12-10 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
 | 2026-12-08 | Tradexprop | Tradexprop Christmas Sale: 40% Off Evaluation Plans | 40% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-holiday-sale-40-off-evaluation-plans/ |
 | 2026-12-07 | SFX Funded | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
 | 2026-12-07 | Finotive Funding | Finotive Funding 65% Off Every Account Christmas | 65% OFF | 2026-12-23 17:59 | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/ |
 | 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% OFF | 2026-12-04 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |
 | 2026-12-03 | Tradeify | Tradeify Day 3: 40% Off Any Account This Christmas | 40% OFF | 2026-12-04 08:00 (ended) | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |
 | 2026-12-03 |  | Christmas 2026 Prop Firm Coupon Codes & Discounts – Deals Roundup |  | Limited time | No Code Required | https://propfirmdiscount.com/holiday-roundups/christmas-2026-prop-firm-coupon-codes/ |
-| 2026-12-03 | The Concept Trading | The Concept Trading: 30% Off Eligible Programs, Christmas | 30% OFF | 2026-12-10 08:59 | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-30-off-eligible-programs-christmas/ |
+| 2026-12-03 | The Concept Trading | The Concept Trading: 30% Off Eligible Programs, Christmas | 30% OFF | 2026-12-10 08:59 (ended) | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-30-off-eligible-programs-christmas/ |
 | 2026-12-03 | Tradeify | Tradeify: 36% Off the $300K Account This Christmas | 36% OFF | 2026-12-03 03:00 (ended) | - | https://propfirmdiscount.com/deals/tradeify/tradeify-36-off-christmas-day-2-flash-sale/ |
 | 2026-12-03 | Alpha Funded | Alpha Funded Christmas Sale: 60% Off All Challenges | 60% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-sale-60-off-challenges/ |
 | 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off 2-Step $50K and $100K | 20% OFF | 2026-12-04 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-2-step-50k-100k-christmas/ |
@@ -37,4 +38,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-12-25 | Hantec Trader | Hantec Trader Christmas Deal: 50% OFF All Challenges | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-christmas-50-off/ |
 | 2025-12-25 | Sure Leverage Funding | Sure Leverage Funding Christmas Offer: Free Reset for 24 Hours | Free Reset | Ended | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-free-reset/ |
 | 2025-12-25 | Sure Leverage Funding | Sure Leverage Funding Christmas Sale: 50% Off 50K and Less, 35% Off 50K and Above + BOGO | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-bogo-tiered-discount/ |
-| 2025-12-25 | QT Funded | QT Funded Christmas Offer: 50% OFF All Evaluations + BOGO | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-christmas-50-off-bogo/ |

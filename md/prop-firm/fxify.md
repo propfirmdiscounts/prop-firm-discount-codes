@@ -1,13 +1,13 @@
 # FXIFY Discount Code
 
-The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, verified by the PropFirmDiscount team in December 2026. FXIFY currently has 43 deals with discount codes.
+The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, verified by the PropFirmDiscount team in December 2026. FXIFY currently has 44 deals with discount codes.
 
 - Discount code: FXIFY2WRIVW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FXIFY
-- Deal last verified: 2026-12-06
-- Trustpilot score: 4.3/5 (6811 reviews)
+- Deal last verified: 2026-12-10
+- Trustpilot score: 4.3/5 (6834 reviews)
 - Official web: fxify.com
 - Email: team@fxify.com
 - Address: 142 Central Street, Clerkenwell, London, EC1V 8AR, United Kingdom
@@ -16,35 +16,41 @@ The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, ve
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Most recent deal (ended): FXIFY: 35% Off All Programs, One Step Static Included
+## Current deal: FXIFY Christmas: 30% Off All Programs
 
-- Deal last verified: 2026-12-06
-- Deal ends: 2026-12-09 (ended)
-- Discount: 35% Off
-- Applied to: All programs, One Step Static
-- Deal url: https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/
+- Deal last verified: 2026-12-10
+- Deal ends: 2026-12-27
+- Discount: 30% Off
+- Discount code: MERRY30
+- Applied to: All programs - Instant Funding Lite excluded
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/
 
 ## FXIFY deal FAQ
 
-**What discount does FXIFY offer in this promotion?**
+**What does the FXIFY Christmas offer include?**
 
-FXIFY is offering 35% off all programs in its December deal. The discount is claimed by entering the deal code at checkout and the same rate reaches every program in the range.
+The offer takes 30% off all programs and includes one free add-on: the 90% Profit Split add-on. The add-on is an inclusion that sets the profit split term; it is separate from the 30% price cut. Add-ons vary by program.
 
-**Which FXIFY programs does the 35% cover?**
+**Which programs does the 30% discount cover?**
 
-The offer covers all programs, with One Step Static named expressly among them. No program line is stated as excluded from the reduction.
+It covers all programs in the firm's range. One line is excluded: the offer does not apply to Instant Funding Lite.
 
-**When does the FXIFY December deal end?**
+**How long is the Christmas offer valid?**
 
-The deal code runs until 9 December 2026. Purchases of a program need to fall inside that window for the 35% reduction to apply.
+The offer is valid till 27 December 2026, at midnight EST. The terms recorded here are the ones published with the offer.
 
-**How is the discount applied at FXIFY?**
+**Does the 30% discount change how a program trades?**
 
-The buyer enters the deal code at checkout and the 35% comes off the program price at that point. The code itself is shown on the deal page for this promotion.
+No. The discount reduces the purchase price of the program only. The evaluation structure, targets and rules of the program a trader buys stay as they are at full price.
 
-**Does the discount change the program rules at FXIFY?**
+**How does this offer compare with FXIFY's recent deals?**
 
-No. The promotion lowers the purchase price of a program only; the rules, targets and account terms stay as published and a cheaper entry does not lower the risk of trading.
+The firm's 6 December offer took 35% off all programs, a deeper rate than this Christmas 30%. This offer instead adds the free 90% Profit Split add-on on top of the cut. In November the firm paired 25% off with two free add-ons.
+
+**What size accounts does FXIFY offer?**
+
+FXIFY is a broker-backed prop firm where traders can trade up to $400K. Program choice and account size are selected at purchase, with prices adjusting to the selection.
 
 ## Deals (last 2 months, newest first)
 
@@ -52,6 +58,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | FXIFY Christmas: 30% Off All Programs | 30% Off | 2026-12-27 | Christmas | - | https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/ |
 | 2026-12-06 | FXIFY: 35% Off All Programs, One Step Static Included | 35% Off | 2026-12-09 (ended) | - | - | https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/ |
 | 2026-11-17 | FXIFY Black Friday: 35% Off All Programs | 35% Off | 2026-12-09 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/ |
 | 2026-11-02 | FXIFY 25% Off Plus Two Free Add-Ons | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/ |

@@ -8,9 +8,10 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Instant Funding | Instant Funding: 40% Off One-Phase Lite Today | 40% OFF | 2026-12-11 04:00 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/ |
 | 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% OFF | 2026-12-11 | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
 | 2026-12-09 | PipFarm | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% OFF | 2026-12-11 07:00 | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
-| 2026-12-09 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% OFF | 2026-12-10 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
+| 2026-12-09 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% OFF | 2026-12-10 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
 | 2026-12-09 | Instant Funding | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% OFF | 2026-12-10 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
 | 2026-12-08 | RebelsFunding | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% OFF | 2026-12-10 | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
 | 2026-12-08 | We Get Funded | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 | 2026-12-09 17:59 (ended) | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | Funded Trading Plus | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
 | 2026-11-30 | FTMO | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% OFF | 2026-12-02 (ended) | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
 | 2026-11-30 | Goat Funded Trader | Goat Funded Trader Cyber Monday: 50% Off All Accounts (code CSV) | 50% OFF | 2026-12-01 (ended) | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-cyber-monday-50-off-all-accounts/ |
-| 2026-11-30 | Instant Funding | Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60% | 45% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/ |
 
 ## About this archive
 

@@ -6,7 +6,7 @@ FundedSquad currently lists 44 deals (40 with discount codes). Compare available
 
 - Prop firm: FundedSquad
 - Deal last verified: 2026-12-07
-- Trustpilot score: 1.8/5 (450 reviews)
+- Trustpilot score: 1.8/5 (456 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
 - Address: DDO IFZA Business Park-Dubai Silicon Oasis, Dubai , PO BOX- 342001, U.A.E.

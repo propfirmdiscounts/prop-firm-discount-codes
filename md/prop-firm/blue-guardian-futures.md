@@ -9,7 +9,7 @@ The best current Blue Guardian Futures discount is 40% off with code PFD at chec
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Blue Guardian Futures
 - Deal last verified: 2026-06-22
-- Trustpilot score: 3.7/5 (1549 reviews)
+- Trustpilot score: 3.6/5 (1544 reviews)
 - Official web: blueguardianfutures.com
 - Email: support@blueguardianfutures.com
 - Address: Dubai, U.A.E.

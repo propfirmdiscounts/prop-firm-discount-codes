@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13755,
-            "title": "Instant Funding 35% Off Micro Pro",
+            "deal_id": 13784,
+            "title": "One-Phase Lite At 40% Off",
             "offer_type": "coupon",
-            "discount_value": "35%",
+            "discount_value": "40%",
             "scope": [
-                "If Micro Pro, Instant Account, No Evaluation"
+                "One-Phase Lite Single-Phase Challenge Accounts"
             ],
-            "date_published": "2026-12-09",
-            "date_exp": "2026-12-10 04:00",
+            "date_published": "2026-12-10",
+            "date_exp": "2026-12-11 04:00",
             "event": "Flash Sale",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/"
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/"
         },
         "deal_count": {
-            "total": 46,
-            "this_year": 40,
+            "total": 47,
+            "this_year": 41,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -370,21 +370,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13625,
-            "title": "All Programs at 35% Off, Static Included",
+            "deal_id": 13782,
+            "title": "FXIFY: 30% Off Programs This Christmas",
             "offer_type": "coupon",
-            "discount_value": "35%",
+            "discount_value": "30%",
             "scope": [
-                "All Programs, One Step Static"
+                "All Programs - Instant Funding Lite Excluded"
             ],
-            "date_published": "2026-12-06",
-            "date_exp": "2026-12-09",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/"
+            "date_published": "2026-12-10",
+            "date_exp": "2026-12-27",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/"
         },
         "deal_count": {
-            "total": 43,
-            "this_year": 27,
+            "total": 44,
+            "this_year": 28,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fxify",
@@ -797,21 +797,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13561,
-            "title": "December Deals: 50% Off Ignite Accounts",
+            "deal_id": 13780,
+            "title": "Buy 5 Ignite Accounts, Get 1 Free",
             "offer_type": "coupon",
             "discount_value": "50%",
             "scope": [
-                "Ignite Accounts, Elite Daily, Instant Sim Funding, Elite Access"
+                "Ignite, Elite Daily, Elite Access, Instant Funding - 12 Days Of Christmas Promo 2 And The December Promo"
             ],
-            "date_published": "2026-12-01",
-            "date_exp": "Limited time",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/"
+            "date_published": "2026-12-09",
+            "date_exp": "2026-12-11",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/"
         },
         "deal_count": {
-            "total": 16,
-            "this_year": 14,
+            "total": 17,
+            "this_year": 15,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/toponefutures",
@@ -1267,7 +1267,7 @@
                 "Turbo Challenge, All Sizes"
             ],
             "date_published": "2026-11-24",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/"
         },

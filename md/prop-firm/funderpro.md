@@ -6,7 +6,7 @@ FunderPro currently lists 20 deals (19 with discount codes). Compare available p
 
 - Prop firm: FunderPro
 - Deal last verified: 2026-11-28
-- Trustpilot score: 2.7/5 (1583 reviews)
+- Trustpilot score: 2.7/5 (1588 reviews)
 - Official web: funderpro.com
 - Email: info@funderpro.com
 - Address: 30/1, Kenilworth Court, Sir Augustus Bartolo Street, Ta’Xbiex , Malta., Ta’Xbiex, XBX1093, Malta

@@ -9,7 +9,7 @@ The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, 
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Forexive
 - Deal last verified: 2026-11-26
-- Trustpilot score: 3.9/5 (122 reviews)
+- Trustpilot score: 3.8/5 (122 reviews)
 - Official web: forexive.com
 - Email: support@forexive.com
 - Address: 86-90 Paul Street, London, EC2A 4NE, United Kingdom

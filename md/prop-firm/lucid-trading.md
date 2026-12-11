@@ -6,7 +6,7 @@ Lucid Trading currently lists 25 deals (24 with discount codes). Compare availab
 
 - Prop firm: Lucid Trading
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.5/5 (9254 reviews)
+- Trustpilot score: 4.5/5 (9359 reviews)
 - Official web: lucidtrading.com
 - Address: United States
 - Market type: Futures

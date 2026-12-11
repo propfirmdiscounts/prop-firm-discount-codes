@@ -9,7 +9,7 @@ The best current ThinkCapital discount is 50% off with code PFD at checkout, ver
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: ThinkCapital
 - Deal last verified: 2026-11-30
-- Trustpilot score: 4.0/5 (603 reviews)
+- Trustpilot score: 4.0/5 (604 reviews)
 - Official web: thinkcapital.com
 - Email: support@thinkcapital.com
 - Address: United Kingdom

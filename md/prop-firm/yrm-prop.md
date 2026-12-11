@@ -6,7 +6,7 @@ YRM Prop currently lists 2 deals with discount code. Compare available promotion
 
 - Prop firm: YRM Prop
 - Deal last verified: 2026-08-14
-- Trustpilot score: 3.3/5 (256 reviews)
+- Trustpilot score: 3.3/5 (255 reviews)
 - Official web: yrmprop.com
 - Email: support@yrmprop.com
 - Address: 85 Broad Street, 17th Floor, New York, 10004, United States

@@ -10,7 +10,7 @@ CK PropFirm currently lists 57 deals (56 with discount codes). Compare available
 
 - Prop firm: CK PropFirm
 - Deal last verified: 2026-12-08
-- Trustpilot score: 2.9/5 (438 reviews)
+- Trustpilot score: 2.8/5 (441 reviews)
 - Official web: ckpropfirm.com
 - Email: service@ckcapital.co.uk
 - Address: 1 Allied Business Centre, Harpenden, AL5 4UT, United Kingdom

@@ -9,7 +9,7 @@ The best current Blue Guardian discount is 40% off with code PFD at checkout, ve
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Blue Guardian
 - Deal last verified: 2026-12-09
-- Trustpilot score: 2.9/5 (2231 reviews)
+- Trustpilot score: 2.8/5 (2247 reviews)
 - Official web: blueguardian.com
 - Email: support@blueguardianfutures.com
 - Address: U.A.E.

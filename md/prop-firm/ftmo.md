@@ -6,7 +6,7 @@ FTMO currently lists 7 deals. These are direct discounts — no code needed; the
 
 - Prop firm: FTMO
 - Deal last verified: 2026-11-30
-- Trustpilot score: 4.8/5 (59297 reviews)
+- Trustpilot score: 4.8/5 (59478 reviews)
 - Official web: ftmo.com
 - Email: support@ftmo.com
 - Address: Purkynova 2121/3, Prague, 11000, Czech Republic

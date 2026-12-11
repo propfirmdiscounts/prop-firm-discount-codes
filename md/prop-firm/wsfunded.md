@@ -6,7 +6,7 @@ WSFunded currently lists 69 deals with discount code. Compare available promotio
 
 - Prop firm: WSFunded
 - Deal last verified: 2026-12-08
-- Trustpilot score: 4.3/5 (5296 reviews)
+- Trustpilot score: 4.3/5 (5341 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
 - Address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates, Dubai, AD500, U.A.E.

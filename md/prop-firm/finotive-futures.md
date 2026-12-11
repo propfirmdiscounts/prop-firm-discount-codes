@@ -9,7 +9,7 @@ The best current Finotive Futures discount is 25% off with code PFDC1 at checkou
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Finotive Futures
 - Deal last verified: 2026-12-07
-- Trustpilot score: 3.9/5 (16 reviews)
+- Trustpilot score: 4.0/5 (17 reviews)
 - Official web: finotivefutures.com
 - Email: support@finotivefutures.com
 - Address: Innovation One Building, Level 2, DIFC, Dubai, U.A.E.

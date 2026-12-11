@@ -6,7 +6,7 @@ My Funded Futures currently lists 34 deals (33 with discount codes). Compare ava
 
 - Prop firm: My Funded Futures
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.9/5 (23427 reviews)
+- Trustpilot score: 4.9/5 (23567 reviews)
 - Official web: myfundedfutures.com
 - Email: support@myfundedfutures.com
 - Address: United States

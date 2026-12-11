@@ -9,7 +9,7 @@ The best current Direct Funded Trader discount is 50% off with code PFD at check
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Direct Funded Trader
 - Deal last verified: 2026-11-24
-- Trustpilot score: 2.6/5 (232 reviews)
+- Trustpilot score: 2.6/5 (233 reviews)
 - Official web: directfundedtrader.com
 - Email: support@directfundedtrader.com
 - Address: Dubai , Dubai, 000, U.A.E.
