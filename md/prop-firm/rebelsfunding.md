@@ -14,12 +14,11 @@ RebelsFunding currently lists 47 deals (44 with discount codes). Compare availab
 - Active deal url: https://propfirmdiscount.com/go/rebelsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/rebelsfunding/
 
-## Current deal: RebelsFunding: 73% Off the $5,000 Program, €7 Entry
+## Most recent deal (ended): RebelsFunding: 73% Off the $5,000 Program, €7 Entry
 
 - Deal last verified: 2026-12-08
-- Deal ends: 2026-12-10
+- Deal ends: 2026-12-10 (ended)
 - Discount: 73% Off
-- Discount code: RFFOR7
 - Applied to: $5,000 program, Forex trading program
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/
@@ -56,7 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-08 | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% Off | 2026-12-10 | Flash Sale | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
+| 2026-12-08 | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% Off | 2026-12-10 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
 | 2026-12-01 | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 (ended) | Christmas | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-11-17 | RebelsFunding Diamond: 72% Off the $5,000 Program | 72% Off | 2026-11-19 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-diamond-72-off-5000-program/ |
 | 2026-11-10 | RebelsFunding: $5,000 Program for €9 – 76% Off | 76% Off | 2026-11-12 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-5000-program-9-euros-76-off/ |

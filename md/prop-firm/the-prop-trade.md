@@ -1,6 +1,6 @@
 # thePropTrade Discount Code
 
-The best current thePropTrade discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. thePropTrade currently has 39 deals (37 with discount codes).
+The best current thePropTrade discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. thePropTrade currently has 40 deals (38 with discount codes).
 
 > thePropTrade has designed a distinctive one step and two-step assessment program to identify and empower skilled traders. After successfully passing the evaluation program,  you are offered to trade on thePropTrader Account with a simulated balance of up to 200,000 USD, with ability to scale up to $5 million. At thePropTrade, we believe in simplicity, transparency and sustainability when it comes to our products. Our trading objectives are based on sustainable risk management principles and they allow our clients to improve their skills and build healthy trading habits.
 
@@ -8,7 +8,7 @@ The best current thePropTrade discount is 20% off with code PFD at checkout, ver
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: thePropTrade
-- Deal last verified: 2026-12-05
+- Deal last verified: 2026-12-11
 - Trustpilot score: 3.5/5 (100 reviews)
 - Official web: theproptrade.com
 - Email: support@theproptrade.com
@@ -18,36 +18,40 @@ The best current thePropTrade discount is 20% off with code PFD at checkout, ver
 - Firm page: https://propfirmdiscount.com/prop-firm/the-prop-trade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: thePropTrade December Special: 20% Off Next Purchase
+## Current deal: thePropTrade: 25% Off Instant Zero, 1-Step Classic
 
-- Deal last verified: 2026-12-05
-- Deal ends: Limited time
-- Discount: 20% Off
-- Discount code: DEC20
-- Applied to: Your next purchase
-- Deal url: https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/
+- Deal last verified: 2026-12-11
+- Deal ends: 2027-01-06
+- Discount: 25% Off
+- Discount code: SOON2027
+- Applied to: Instant Zero, 1-Step Classic - starting balances $5,000 to $100,000
+- Deal url: https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-25-off-instant-zero-1-step-classic/
 
 ## thePropTrade deal FAQ
 
-**What does the thePropTrade December Special offer?**
+**What does the thePropTrade offer include?**
 
-It takes 20% off your next purchase at thePropTrade. The reduction applies to the purchase price at checkout, while the firm's assessment objectives and trading rules stay unchanged.
+It takes 25% off Instant Zero and 1-Step Classic challenges, applied to all challenge fees on those programmes. Enter the deal code at checkout. Starting balances run from $5,000 to $100,000 on either programme.
 
-**How do I take the thePropTrade December Special?**
+**How long does the offer run?**
 
-Choose your next purchase and enter the deal code at checkout, then check the reduced total before paying. The full terms of the offer sit on the deal page.
+It is valid until 6 January 2027.
 
-**Does the December Special change thePropTrade's trading rules?**
+**How do the two programmes differ?**
 
-No. The offer changes only the price of the purchase; the assessment objectives, drawdown limits and risk parameters behind the firm's programmes are untouched.
+Instant Zero trades a simulated funded account from day one, with no evaluation or profit target. 1-Step Classic targets 12% in one phase, with at least three days of 0.5% profit or more each.
 
-**When does the thePropTrade December Special end?**
+**Does the discount change the programme rules?**
 
-No end date is stated for the December Special. The terms shown at checkout at the time of purchase are the ones that govern.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**What does thePropTrade offer traders who pass its assessment?**
+**What balances can a trader choose?**
 
-After passing its one-step or two-step assessment, traders are offered the thePropTrader Account with a simulated balance of up to $200,000 and the ability to scale up to $5 million, according to the firm's published information.
+Starting balances run from $5,000 to $100,000 on either programme.
+
+**How does this compare with recent thePropTrade offers?**
+
+The December Special on 5 December took 20% off the next purchase, while Black Friday reached 30% off three challenges. Today's 25% sits between, on two programmes.
 
 ## Deals (last 2 months, newest first)
 
@@ -55,5 +59,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | thePropTrade: 25% Off Instant Zero, 1-Step Classic | 25% Off | 2027-01-06 | - | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-25-off-instant-zero-1-step-classic/ |
 | 2026-12-05 | thePropTrade December Special: 20% Off Next Purchase | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/ |
 | 2026-11-20 | thePropTrade Black Friday: 30% Off Three Challenges | 30% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/ |

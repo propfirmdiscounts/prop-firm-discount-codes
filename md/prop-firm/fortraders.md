@@ -1,12 +1,12 @@
 # For Traders Discount Code
 
-The best current For Traders discount is 15% off with code NR14VUWO42 at checkout, verified by the PropFirmDiscount team in December 2026. For Traders currently has 59 deals (57 with discount codes).
+The best current For Traders discount is 15% off with code NR14VUWO42 at checkout, verified by the PropFirmDiscount team in December 2026. For Traders currently has 60 deals (58 with discount codes).
 
 - Discount code: NR14VUWO42
 - Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: For Traders
-- Deal last verified: 2026-11-23
+- Deal last verified: 2026-12-11
 - Trustpilot score: 4.2/5 (1929 reviews)
 - Official web: fortraders.com
 - Email: support@fortraders.com
@@ -16,40 +16,41 @@ The best current For Traders discount is 15% off with code NR14VUWO42 at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/fortraders/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Most recent deal (ended): For Traders 25% Off All Challenges – Black Friday
+## Current deal: For Traders: 30% Off Classic 2-Step This Weekend
 
-- Deal last verified: 2026-11-23
-- Deal ends: 2026-11-30 (ended)
-- Discount: 25% Off
-- Applied to: All challenges, Fast 1-Step Forex, 24/7 Trading
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/
+- Deal last verified: 2026-12-11
+- Deal ends: 2026-12-13
+- Discount: 30% Off
+- Discount code: RETRO30
+- Applied to: Classic 2-Step challenges, $6K-$100K
+- Event: Flash Sale
+- Deal url: https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/
 
 ## For Traders deal FAQ
 
-**What does the For Traders Black Friday offer include?**
+**What does the For Traders weekend offer include?**
 
-The offer takes 25% off all challenges. On Fast 1-Step Forex and 24/7 Trading challenges you also get one free reset if you breach in the challenge phase.
+It takes 30% off Classic 2-Step challenges at every size, $6K to $100K, from Friday to Sunday, 11u201313 December 2026. A $6K account starts from $46.90 under the weekend pricing.
 
-**How does the free reset work?**
+**How is the weekend rate applied at checkout?**
 
-Pick a Fast 1-Step Forex or 24/7 Trading challenge. If you breach it in the challenge phase by hitting the limit, the firm gives you one free reset, so you get 2 attempts for the one purchase.
+Swap the pre-filled code for the deal code at checkout, so the 30% weekend rate is the one applied to the challenge fee.
 
-**Does every challenge include the free reset?**
+**What are the Classic 2-Step terms?**
 
-No. The free reset is included with Fast 1-Step Forex and 24/7 Trading challenges. The deal code itself works on every challenge the firm offers.
+Phase 1 carries an 8% profit target, Phase 2 a 5% target. The daily loss limit is 4%, with an 8% max loss that is static, set from the starting balance. There is no time limit, with no minimum days.
 
-**How do I apply the 25% rate?**
+**What sits at the finish line?**
 
-Choose your challenge on the firm's site and enter the deal code at checkout. The 25% comes off the price before you pay.
+The same finish line as every other route at the firm: up to 90% profit split, with a 48-hour payout guarantee.
 
-**What are the sale prices on the featured lines?**
+**Does the discount change the challenge rules?**
 
-Fast 1-Step Forex runs from $36 for $6K to $351 for $100K. 24/7 Trading runs from $34 for $5K to $369 for $50K. Prices include the 25% off with the code applied.
+No. The 30% reduces the challenge fee for the weekend. The targets, loss limits, split terms stay as they are at full price.
 
-**When does the offer end?**
+**How does this compare with recent For Traders offers?**
 
-Black Friday ends on Monday 30 November 2026, as stated in the announcement.
+Black Friday on 23 November took 25% off all challenges. This weekend offer is deeper at 30%, but narrower, on the Classic 2-Step only.
 
 ## Deals (last 2 months, newest first)
 
@@ -57,6 +58,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | For Traders: 30% Off Classic 2-Step This Weekend | 30% Off | 2026-12-13 | Flash Sale | - | https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/ |
 | 2026-11-23 | For Traders 25% Off All Challenges – Black Friday | 25% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/ |
 | 2026-11-20 | For Traders: 20% Off Perps for New Customers | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/ |
 | 2026-11-20 | For Traders: $6K Forex Fast Challenge for $9.99 | $9.99 | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/ |

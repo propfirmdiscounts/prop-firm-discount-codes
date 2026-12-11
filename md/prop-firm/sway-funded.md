@@ -1,0 +1,14 @@
+# Sway Funded Discount Code
+
+Sway Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+
+- Prop firm: Sway Funded
+- Deal last verified: none yet
+- Official web: swayfunded.com
+- Market type: Forex/CFD
+- Active deal url: https://propfirmdiscount.com/go/swayfunded
+- Firm page: https://propfirmdiscount.com/prop-firm/sway-funded/
+
+## Deals (last 2 months, newest first)
+
+- No deals published for Sway Funded yet. New promotions appear here first — check back soon.

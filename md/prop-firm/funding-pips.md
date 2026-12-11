@@ -57,6 +57,6 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-12-03 | FundingPips 20% Off All Accounts – Early Christmas | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-all-accounts-christmas/ |
 | 2026-11-30 | FundingPips Cyber Monday: 20% Off 7 Evaluation Models | 20% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-cyber-monday-20-off-7-evaluation-models/ |
-| 2026-11-25 | FundingPips Black Friday: 22% Off All Evaluations | 22% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-22-off-all-evaluations/ |
+| 2026-11-25 | FundingPips Black Friday: 22% Off All Evaluations | 22% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-22-off-all-evaluations/ |
 | 2026-11-22 | FundingPips Black Friday: 20% Off All Accounts | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-20-off-all-accounts/ |
 | 2026-11-18 | FundingPips: Double First Reward via Likes Challenge | Double First Reward | 2026-11-19 15:00 (ended) | - | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-double-first-reward-likes/ |

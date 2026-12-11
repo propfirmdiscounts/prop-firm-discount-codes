@@ -1,11 +1,11 @@
 # Alpha Funded Discount Code
 
-Alpha Funded currently lists 66 deals (57 with discount codes). Compare available promotions below to find the latest savings on Alpha Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Alpha Funded currently lists 68 deals (59 with discount codes). Compare available promotions below to find the latest savings on Alpha Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > About Alpha Funded Built for Traders. Designed for More. Alpha Funded is a proprietary trading evaluation firm built for traders looking for flexible rules, competitive account structures, and a clear path toward earning performance-based payouts in a simulated trading environment. With programs for both CFD traders, Alpha allows traders to choose the model that best fits their strategy — from One-Step and Two-Step evaluations to Instant Funding and premium PRO programs. Why traders choose Alpha Funded: • $105M+ in approved payouts • 150K+ traders worldwide • Up to 100% profit split • Up to $4M in copy trading capacity • Fast payout options • No time limits on select programs • No funded-stage consistency requirements on select programs • News trading options • Flexible payout cycles • Multiple program structures for different trading styles Alpha Funded CFDs One-Step Flex A one-phase evaluation with flexible conditions and a straightforward path toward a funded-stage account. 2-Step Challenge A traditional two-phase evaluation designed for traders who prefer a structured path to the funded stage, with competitive trading conditions and no consistency requirement on select plans. Instant Funding PRO Skip the traditional evaluation process and access a simulated funded-stage account immediately. Pay Later A flexible evaluation structure designed to give eligible traders another way to access Alpha. Why Traders Choose Alpha Alpha was built around giving traders more choice. Traders can select from multiple evaluation models, payout structures, account sizes, and premium add-ons depending on the program they choose. Eligible traders may have access to features including On-Demand Payouts, Weekly Payouts, 14-Day Payouts, enhanced profit splits, increased drawdown options, news trading, and other program upgrades. Whether you are a new evaluation trader or an experienced CFD trader managing multiple strategies, Alpha provides multiple paths designed to fit different trading styles. Trade. Perform. Get Paid. Go Alpha. Start here: alphafunded.com/checkout Alpha Funded provides simulated trading evaluation services. Accounts operate in a simulated environment. Program rules, features, eligibility requirements, and payout conditions vary by product.
 
 - Prop firm: Alpha Funded
-- Deal last verified: 2026-12-03
+- Deal last verified: 2026-12-11
 - Trustpilot score: 4.5/5 (1281 reviews)
 - Official web: alphafunded.com
 - Email: Support@alphafunded.com
@@ -14,41 +14,36 @@ Alpha Funded currently lists 66 deals (57 with discount codes). Compare availabl
 - Active deal url: https://propfirmdiscount.com/go/alphatrader
 - Firm page: https://propfirmdiscount.com/prop-firm/alpha-trader/
 
-## Current deal: Alpha Funded Christmas Sale: 60% Off All Challenges
+## Current deal: Alpha Funded Jumbo Special: 70% Off $300K+ Sizes
 
-- Deal last verified: 2026-12-03
-- Deal ends: 2026-12-31
-- Discount: 60% Off
-- Discount code: XMAS
-- Applied to: Any challenge, Forex, Futures, Futures Instant Flex
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-sale-60-off-challenges/
+- Deal last verified: 2026-12-11
+- Deal ends: Limited time
+- Discount: 70% Off
+- Discount code: BIG70
+- Applied to: Eligible $300K+ account sizes, Forex and Futures
+- Deal url: https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-jumbo-special-70-off-300k-sizes/
 
 ## Alpha Funded deal FAQ
 
-**What does the Alpha Funded Christmas sale include?**
+**What does the Alpha Funded jumbo special cover?**
 
-The sale takes 60% off the base price of any Forex and Futures challenge, adds 2 new Futures Instant Flex sizes at $300,000 and $450,000 and includes a buy 4, get the 5th free structure. The sale ends on 31 December 2026.
+Eligible account sizes of $300,000 and above take 70% off, across Forex and Futures, applied to the account base fee.
 
-**What are the new Alpha Funded Instant Flex sizes?**
+**Does the offer apply below $300K?**
 
-Futures Instant Flex now includes a $300,000 size and a $450,000 size, both with no evaluation required. Account sizes are simulated and the sizes are chosen by selecting Instant Flex and the size on the Futures page.
+No. It applies to eligible $300K+ account sizes only, with program terms applying.
 
-**How do I apply the Alpha Funded discount code?**
+**When does the offer end?**
 
-Choose the challenge and the account size, then enter the discount code at checkout and check that the reduced total shows before paying. Final prices and eligible configurations are shown at checkout.
+No fixed end date is stated, so check the deal page for the current status before paying.
 
-**How does the buy 4, get the 5th free structure work?**
+**How is the saving applied?**
 
-Buy 4 accounts at the 60% off base price and a 5th account of the same size is free. The free account is a purchase structure, not a further discount and final prices and eligible configurations are shown at checkout.
+Select an eligible jumbo size, enter the deal code at checkout, then confirm the discount shows in the total before paying.
 
-**Does the promotion change the rules on Instant Flex accounts?**
+**How does it compare with recent offers?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The 60% changes the price paid for the account, not how the account is traded.
-
-**When does the Alpha Funded Christmas sale end?**
-
-The Christmas sale ends on 31 December 2026. That is the stated end date for the whole offer, including the new Instant Flex sizes and the free 5th account structure.
+The Christmas sale took 60% off all challenges and Black Friday reached up to 80% off challenges. This offer takes 70% off $300K+ sizes only.
 
 ## Deals (last 2 months, newest first)
 
@@ -56,6 +51,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | Alpha Funded Jumbo Special: 70% Off $300K+ Sizes | 70% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-jumbo-special-70-off-300k-sizes/ |
+| 2026-12-11 | Alpha Funded: Buy 4 Accounts, Get the 5th Free | Buy 4 Get 1 Free | 2026-12-11 12:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-buy-4-get-5th-free-copy-trading-combo/ |
 | 2026-12-03 | Alpha Funded Christmas Sale: 60% Off All Challenges | 60% Off | 2026-12-31 | Christmas | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-sale-60-off-challenges/ |
 | 2026-11-23 | Alpha Funded Black Friday: Up to 80% Off Challenges | 80% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-black-friday-up-to-80-off/ |
 | 2026-11-19 | Alpha Funded: 60% Off All Challenges | 60% Off | 2026-11-20 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-60-off-all-challenges-24-hours/ |

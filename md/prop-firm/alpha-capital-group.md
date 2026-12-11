@@ -1,11 +1,11 @@
 # Alpha Capital Group Discount Code
 
-Alpha Capital Group currently lists 52 deals (50 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Alpha Capital Group currently lists 53 deals (51 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Alpha Capital Group is a proprietary trading company set up for traders, by traders! We are looking for profitable traders who can demonstrate an ability to react to the markets, manage risk and be consistent with their trading strategy.
 
 - Prop firm: Alpha Capital Group
-- Deal last verified: 2026-11-19
+- Deal last verified: 2026-12-11
 - Trustpilot score: 4.4/5 (22471 reviews)
 - Official web: alphacapitalgroup.uk
 - Email: support@alphacapitalgroup.uk
@@ -14,32 +14,40 @@ Alpha Capital Group currently lists 52 deals (50 with discount codes). Compare a
 - Active deal url: https://propfirmdiscount.com/go/alphacapitalgroup
 - Firm page: https://propfirmdiscount.com/prop-firm/alpha-capital-group/
 
-## Most recent deal (ended): Alpha Capital Group: 40% Off All Evaluations
+## Current deal: Alpha Capital Group: 35% Off Alpha Pro Plans
 
-- Deal last verified: 2026-11-19
-- Deal ends: Ended
-- Discount: 40% Off
-- Applied to: All Evaluations (excludes Direct)
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-evaluations-40-off-black-friday/
+- Deal last verified: 2026-12-11
+- Deal ends: Limited time
+- Discount: 35% Off
+- Discount code: DAY10
+- Applied to: All Alpha Pro Plans
+- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-35-off-alpha-pro-plans-final-call/
 
 ## Alpha Capital Group deal FAQ
 
-**What does the 40% cover?**
+**What does the Alpha Capital Group final call include?**
 
-All Alpha Capital Group evaluations. Direct accounts are excluded from this rate.
+It takes 35% off all Alpha Pro Plans. The firm frames the offer as a final last call in a seasonal window, with the saving applied through the deal code at checkout.
 
-**Is the rate the same as the firm's Diwali offer?**
+**Which plans does the 35% discount cover?**
 
-The headline rate matches: 40% off. The scope differs - Diwali covered all plans; this offer covers evaluations only.
+It covers all Alpha Pro Plans. The offer does not extend the cut beyond that line.
 
-**Does the discount change the evaluation's risk?**
+**When does the offer end?**
 
-No. The discount lowers the entry cost only; it does not change the evaluation's targets, drawdown limits or trading risk.
+The firm says the offer expires soon. No closing date or closing time is stated, so the final-call wording is the only timing signal attached to the deal.
 
-**How is the firm rated?**
+**Does the discount change how a plan trades?**
 
-Alpha Capital Group holds a 4.5/5 rating from 22,239 reviews as of November 2026, according to Trustpilot.
+No. The discount reduces the entry cost only. The trading task inside the account stays as it is at full price.
+
+**How does this offer compare with November pricing?**
+
+November ran deeper: 40% off all evaluations for Black Friday on 19 November, plus 40% off all plans at Diwali earlier that month. This final call sits at 35%, scoped to Alpha Pro Plans.
+
+**What kind of firm is Alpha Capital Group?**
+
+It is a proprietary trading company set up for traders, by traders, looking for profitable traders who can react to the markets, manage risk and stay consistent. It holds a 4.4/5 rating from 22,471 reviews as of December 2026, according to Trustpilot.
 
 ## Deals (last 2 months, newest first)
 
@@ -47,6 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | Alpha Capital Group: 35% Off Alpha Pro Plans | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-35-off-alpha-pro-plans-final-call/ |
 | 2026-11-19 | Alpha Capital Group: 40% Off All Evaluations | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-evaluations-40-off-black-friday/ |
 | 2026-11-18 | Alpha Capital Group: Direct BOGO Plus 20% Off | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-direct-bogo-black-friday/ |
 | 2026-11-06 | Alpha Capital Group Diwali: 40% Off All Plans | 40% Off | 2026-11-08 23:59 (ended) | Diwali | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-diwali-40-off-all-plans/ |

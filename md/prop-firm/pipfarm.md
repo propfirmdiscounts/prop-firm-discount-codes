@@ -14,12 +14,11 @@ PipFarm currently lists 73 deals (67 with discount codes). Compare available pro
 - Active deal url: https://propfirmdiscount.com/go/pipfarm
 - Firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
 
-## Current deal: PipFarm Secret Santa: 63% Off 100K Pay With Profits
+## Most recent deal (ended): PipFarm Secret Santa: 63% Off 100K Pay With Profits
 
 - Deal last verified: 2026-12-09
-- Deal ends: 2026-12-11 07:00
+- Deal ends: 2026-12-11 07:00 (ended)
 - Discount: 63% Off
-- Discount code: STOCKING
 - Applied to: 100K Pay With Profits, 2-stage Consistency challenge
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/
@@ -56,7 +55,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-09 | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% Off | 2026-12-11 07:00 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
+| 2026-12-09 | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% Off | 2026-12-11 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
 | 2026-11-30 | PipFarm Perpetuals On Cleo: 80% Off First Challenge | 80% Off | Limited time | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/ |
 | 2026-11-20 | PipFarm Black Friday: Buy One Get One Free + 25% Off | 25% Off | 2026-12-01 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/ |
 | 2026-11-09 | PipFarm Classic: 40% Off Pay with Profits Challenges | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/ |

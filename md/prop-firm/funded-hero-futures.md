@@ -18,12 +18,11 @@ The best current Funded Hero Futures discount is 65% off with code PFD at checko
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-hero-futures/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Funded Hero Futures: 70% Off Futures Accounts (code PFD)
+## Most recent deal (ended): Funded Hero Futures: 70% Off Futures Accounts (code PFD)
 
 - Deal last verified: 2026-11-25
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 70% Off
-- Discount code: PFD
 - Applied to: Futures accounts
 - Deal url: https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/
 
@@ -55,4 +54,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-25 | Funded Hero Futures: 70% Off Futures Accounts (code PFD) | 70% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/ |
+| 2026-11-25 | Funded Hero Futures: 70% Off Futures Accounts (code PFD) | 70% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/ |
