@@ -46,12 +46,11 @@ The pricing table covers 19 account options across the CFDs market. Prices shown
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
 
-## Current deal: Instant Funding: 30% Off Plus Free 90% Split Add-On
+## Most recent deal (ended): Instant Funding: 30% Off Plus Free 90% Split Add-On
 
 - Deal last verified: 2026-12-11
-- Deal ends: 2026-12-12 04:00
+- Deal ends: 2026-12-12 04:00 (ended)
 - Discount: 30% Off
-- Discount code: JOY5
 - Applied to: Eligible accounts - Pass Now, Pay Later excluded
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/
@@ -88,7 +87,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% Off | 2026-12-12 04:00 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
+| 2026-12-11 | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% Off | 2026-12-12 04:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
 | 2026-12-10 | Instant Funding: 40% Off One-Phase Lite Today | 40% Off | 2026-12-11 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/ |
 | 2026-12-09 | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% Off | 2026-12-10 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
 | 2026-12-06 | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% Off | 2026-12-07 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |

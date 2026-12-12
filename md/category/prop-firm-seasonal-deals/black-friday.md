@@ -1,6 +1,6 @@
 # Black Friday Prop Firm Discount Code & Deal Prop Firm Deals (2026)
 
-Black Friday prop firm deals: the deepest discounts of the trading year, 300 archived offers from 102 firms across challenges, evaluations, resets and funded-account add-ons. Newest first, so you can compare this year's promo against what each firm has run before.
+Black Friday prop firm deals: the deepest discounts of the trading year, 301 archived offers from 103 firms across challenges, evaluations, resets and funded-account add-ons. Newest first, so you can compare this year's promo against what each firm has run before.
 
 As of 2026-11-27, the biggest offers: 65% OFF with code SPECIAL at Finotive Futures, 60% OFF with code BLACK60 at OFP Funding, 50% OFF with code BOGO50 at Alpha Futures, 50% OFF with code BLACKRUSH50 at BullRush Prop, and 50% OFF with code INSTANTPAYOUT at WSFunded.
 
@@ -32,7 +32,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-26 | TX3 Funding | TX3 Funding Black Friday: 35% Off Flex & Pro Challenges | 35% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/ |
 | 2026-11-26 | TX3 Funding | TX3 Funding Black Friday: 50% Off Instant & 1 Phase | 50% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-instant-1-phase/ |
 | 2026-11-26 | FTUK | FTUK Black Friday: 50% Off All Instant Plans + BOGO | 50% OFF | 2026-11-26 19:00 (ended) | - | https://propfirmdiscount.com/deals/ftuk/ftuk-black-friday-50-off-all-instant-plans-bogo/ |
-| 2026-11-26 | Forexive | Forexive Black Friday: 25% Off 1-Step & 2-Step Challenges | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/ |
+| 2026-11-26 | Forexive | Forexive Black Friday: 25% Off 1-Step & 2-Step Challenges | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/ |
 | 2026-11-26 | E8 Markets | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% OFF | 2026-12-02 (ended) | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/ |
 | 2026-11-25 | Phoenix Trader Funding | Phoenix Trader Funding: 40% Off Daily and Spark (code PFD) | 40% OFF | 2026-12-12 17:59 | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/ |
 | 2026-11-25 | Earn2Trade | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% OFF | 2026-11-29 (ended) | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |
@@ -116,6 +116,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-16 | IQ Capital | IQ Capital: 85% Off Flex in Black Week (code PFD1) | 85% OFF | 2026-11-20 17:59 (ended) | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-black-week-extended/ |
 | 2026-11-15 | Ment Funding | Ment Funding Black Friday: 40% Off Evaluations | 40% OFF | 2026-11-30 (ended) | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/ |
 | 2026-11-14 | We Get Funded | We Get Funded Black Friday: 4 Challenges, One Purchase | 20% OFF | 2026-11-30 (ended) | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-black-friday-buy-1-get-3-free/ |
+| 2026-11-13 | NYS Markets | NYS Markets Black Friday: 70% Off (code PFD) | 70% OFF | Ended | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/ |
 | 2026-11-13 | Bitfunded | Bitfunded Black Friday: Pay for 3, Get 7 Challenges | 70% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-black-friday-pay-3-get-7-challenges/ |
 | 2026-11-12 | Bullwaves Prime | Bullwaves Prime: 65% Off Everything, Early Bird | 65% OFF | 2026-11-15 18:59 (ended) | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-65-off-everything-black-friday/ |
 | 2026-11-12 | FunderPro | FunderPro: 30% Off All Account Types, Black Friday | 30% OFF | 2026-11-22 (ended) | - | https://propfirmdiscount.com/deals/funderpro/funderpro-30-off-all-account-types-black-friday/ |
@@ -157,7 +158,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-11-28 | BluSky Trading | BluSky Trading Black Friday Flash Sale: 150K Static Plan for $100 | Only $100 | Ended | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-black-friday-150k-static-plan-100/ |
 | 2025-11-28 | FundYourFX | FundYourFX Black Friday Flash Sale: 40% OFF 100K Accounts + Bonuses | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-black-friday-40-off-100k-flash-sale/ |
 | 2025-11-28 | Blueberry Futures | Blueberry Futures Black Friday Deal: 60% OFF Ascent Challenges | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/blueberry-futures/blueberry-futures-black-friday-60-off-ascent/ |
-| 2025-11-28 | Hantec Trader | Hantec Trader Black Friday & Cyber Monday: 15% Off + Weekly Payouts | 15% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-black-friday-cyber-monday-15-off-weekly-payouts/ |
 
 ## About this archive
 

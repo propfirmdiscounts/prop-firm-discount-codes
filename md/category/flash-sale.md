@@ -11,16 +11,17 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-11 | AquaFunded | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% OFF | 2026-12-14 | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
 | 2026-12-11 | For Traders | For Traders: 30% Off Classic 2-Step This Weekend | 30% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/ |
 | 2026-12-11 | Blueberry Funded | Blueberry Funded: 35% Off Prime 2-Step Flash Sale | 35% OFF | 2026-12-13 18:59 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-35-off-prime-2-step-flash-sale/ |
-| 2026-12-11 | Instant Funding | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% OFF | 2026-12-12 04:00 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
+| 2026-12-11 | Instant Funding | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% OFF | 2026-12-12 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
 | 2026-12-11 | Alpha Funded | Alpha Funded: Buy 4 Accounts, Get the 5th Free | Buy 4 Get 1 Free | 2026-12-11 12:00 (ended) | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-buy-4-get-5th-free-copy-trading-combo/ |
 | 2026-12-10 | Instant Funding | Instant Funding: 40% Off One-Phase Lite Today | 40% OFF | 2026-12-11 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/ |
-| 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% OFF | 2026-12-11 | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
+| 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% OFF | 2026-12-11 (ended) | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
 | 2026-12-09 | PipFarm | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% OFF | 2026-12-11 07:00 (ended) | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
 | 2026-12-09 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% OFF | 2026-12-10 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
 | 2026-12-09 | Instant Funding | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% OFF | 2026-12-10 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
 | 2026-12-08 | RebelsFunding | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% OFF | 2026-12-10 (ended) | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
 | 2026-12-08 | We Get Funded | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 | 2026-12-09 17:59 (ended) | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
 | 2026-12-07 | BrightFunded | BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD | 40% OFF | 2026-12-07 (ended) | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/ |
+| 2026-12-07 | NYS Markets | NYS Markets Final 24 Hours: 70% Off (code PFD) | 70% OFF | 2026-12-08 (ended) | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-final-24-hours-70-off-accounts/ |
 | 2026-12-06 | Instant Funding | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% OFF | 2026-12-07 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
 | 2026-12-05 | Instant Funding | Instant Funding: 45% Off Instant Funding Pro Today | 45% OFF | 2026-12-06 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-01 | IQ Capital | IQ Capital: 80% Off Everything in December (code PFD1) | 80% OFF | 2026-12-02 17:59 (ended) | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/ |
 | 2026-11-30 | CK PropFirm | CK PropFirm Cyber Monday: 70% Off + Free Reset | 70% OFF | 2026-12-02 (ended) | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/ |
 | 2026-11-30 | My Funded Futures | My Funded Futures 50% Off Signature Plan – Cyber Monday | 50% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-plan-50-off-cyber-monday/ |
-| 2026-11-30 | FTUK | FTUK 50% Off All Instant Plans – Cyber Monday | 50% OFF | 2026-11-30 18:59 (ended) | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-all-instant-plans-cyber-monday/ |
 
 ## About this archive
 

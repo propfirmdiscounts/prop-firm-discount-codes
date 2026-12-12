@@ -9,9 +9,9 @@ How to read the code column: a code value is the firm's discount code and works 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
 | 2026-11-27 |  | Thanksgiving Prop Firm Deals & Discount Codes 2026 |  | Limited time | No Code Required | https://propfirmdiscount.com/thanksgiving-prop-firm-deals/ |
-| 2026-11-26 | FundingTraders | FundingTraders Thanksgiving: 70% Off Next Account (code PFD) | 70% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/ |
+| 2026-11-26 | FundingTraders | FundingTraders Thanksgiving: 70% Off Next Account (code PFD) | 70% OFF | Ended | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/ |
 | 2026-11-26 | Traders Launch | Traders Launch Thanksgiving: 30% Off All Accounts | 30% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-thanksgiving-30-off-all-accounts/ |
-| 2026-11-26 | AquaFunded | AquaFunded Thanksgiving: 40% Off Every Account | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/ |
+| 2026-11-26 | AquaFunded | AquaFunded Thanksgiving: 40% Off Every Account | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/ |
 | 2026-11-16 | Elite Trader Funding | Elite Trader Funding Thanksgiving: 90% Off Evals | 90% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-thanksgiving-90-off-evals/ |
 | 2025-11-28 | Tradeify | Tradeify Thanksgiving & Black Friday Sale: 40% OFF Accounts | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/tradeify/tradeify-thanksgiving-black-friday-40-off/ |
 | 2025-11-27 | Alpha Futures | Alpha Futures Thanksgiving Offer: 25% OFF All Challenges | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-thanksgiving-25-off/ |

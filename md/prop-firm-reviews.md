@@ -71,63 +71,64 @@
 | 65 | Forexive | 3.8 | 122 | https://propfirmdiscount.com/prop-firm/forexive/ |
 | 66 | QT Futures | 3.7 | 13197 | https://propfirmdiscount.com/prop-firm/qt-futures/ |
 | 67 | Maven Trading | 3.7 | 5255 | https://propfirmdiscount.com/prop-firm/maven-trading/ |
-| 68 | Elite Trader Funding | 3.7 | 1190 | https://propfirmdiscount.com/prop-firm/elite-trader-funding/ |
-| 69 | Titan Capital | 3.7 | 1055 | https://propfirmdiscount.com/prop-firm/titan-capital/ |
-| 70 | FundYourFX | 3.7 | 919 | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
-| 71 | Lux Trading Firm | 3.7 | 629 | https://propfirmdiscount.com/prop-firm/lux-trading-firm/ |
-| 72 | Alpha Trader Futures | 3.7 | 8 | https://propfirmdiscount.com/prop-firm/alpha-trader-futures/ |
-| 73 | Doji Funding | 3.7 | 1 | https://propfirmdiscount.com/prop-firm/doji-funding/ |
-| 74 | Blue Guardian Futures | 3.6 | 1544 | https://propfirmdiscount.com/prop-firm/blue-guardian-futures/ |
-| 75 | The Trading Pit | 3.6 | 1100 | https://propfirmdiscount.com/prop-firm/the-trading-pit/ |
-| 76 | SabioTrade | 3.6 | 698 | https://propfirmdiscount.com/prop-firm/sabiotrade/ |
-| 77 | PropShopTrader | 3.6 | 546 | https://propfirmdiscount.com/prop-firm/propshoptrader/ |
-| 78 | PipFarm | 3.6 | 346 | https://propfirmdiscount.com/prop-firm/pipfarm/ |
-| 79 | Topstep | 3.5 | 15482 | https://propfirmdiscount.com/prop-firm/topstep/ |
-| 80 | Sure Leverage Funding | 3.5 | 1365 | https://propfirmdiscount.com/prop-firm/sure-leverage-funding/ |
-| 81 | Bullwaves Prime | 3.5 | 653 | https://propfirmdiscount.com/prop-firm/bullwaves/ |
-| 82 | OANDA Prop Trader | 3.5 | 481 | https://propfirmdiscount.com/prop-firm/oanda-prop-trader/ |
-| 83 | Forex Funds Flow | 3.5 | 259 | https://propfirmdiscount.com/prop-firm/forex-funds-flow/ |
-| 84 | thePropTrade | 3.5 | 100 | https://propfirmdiscount.com/prop-firm/the-prop-trade/ |
-| 85 | QT Funded | 3.4 | 13451 | https://propfirmdiscount.com/prop-firm/qt-funded/ |
-| 86 | Blueberry Funded | 3.4 | 1804 | https://propfirmdiscount.com/prop-firm/blueberry-funded/ |
-| 87 | Plutus Trade Base | 3.4 | 1195 | https://propfirmdiscount.com/prop-firm/plutus-trade-base/ |
-| 88 | Finotive Funding | 3.4 | 1111 | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
-| 89 | YRM Prop | 3.3 | 255 | https://propfirmdiscount.com/prop-firm/yrm-prop/ |
-| 90 | IC Funded | 3.3 | 217 | https://propfirmdiscount.com/prop-firm/ic-funded/ |
-| 91 | FundedProFX | 3.3 | 112 | https://propfirmdiscount.com/prop-firm/fundedprofx/ |
-| 92 | FundedTop | 3.2 | 109 | https://propfirmdiscount.com/prop-firm/fundedtop/ |
-| 93 | AudaCity Capital | 3.1 | 306 | https://propfirmdiscount.com/prop-firm/audacity-capital-funded/ |
-| 94 | Funding Your Trades | 3.1 | 143 | https://propfirmdiscount.com/prop-firm/funding-your-trades/ |
-| 95 | Fundex | 3.1 | 42 | https://propfirmdiscount.com/prop-firm/fundex/ |
-| 96 | TX3 Funding | 3 | 4317 | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
-| 97 | FundingTraders | 3 | 3326 | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
-| 98 | BrightFunded | 3 | 592 | https://propfirmdiscount.com/prop-firm/bright-funded/ |
-| 99 | Purdia Capital | 3 | 102 | https://propfirmdiscount.com/prop-firm/purdia-capital/ |
-| 100 | MyFxCapital | 3 | 55 | https://propfirmdiscount.com/prop-firm/myfxcapital/ |
-| 101 | The Funded Trader Program (TFT) | 2.9 | 21909 | https://propfirmdiscount.com/prop-firm/the-funded-trader/ |
-| 102 | Prop Number One | 2.9 | 920 | https://propfirmdiscount.com/prop-firm/prop-number-one/ |
-| 103 | Atmos Funded | 2.9 | 368 | https://propfirmdiscount.com/prop-firm/atmos-funded/ |
-| 104 | Phidias Propfirm | 2.9 | 346 | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 105 | Instant Funding | 2.8 | 4397 | https://propfirmdiscount.com/prop-firm/instant-funding/ |
-| 106 | Blue Guardian | 2.8 | 2247 | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
-| 107 | CK PropFirm | 2.8 | 441 | https://propfirmdiscount.com/prop-firm/ckcapital/ |
-| 108 | Dominion Funding | 2.8 | 295 | https://propfirmdiscount.com/prop-firm/dominion-funding/ |
-| 109 | FunderPro | 2.7 | 1588 | https://propfirmdiscount.com/prop-firm/funderpro/ |
-| 110 | Upcomers | 2.7 | 592 | https://propfirmdiscount.com/prop-firm/upcomers/ |
-| 111 | Funded Trader Markets | 2.6 | 494 | https://propfirmdiscount.com/prop-firm/funded-trader-markets/ |
-| 112 | Direct Funded Trader | 2.6 | 233 | https://propfirmdiscount.com/prop-firm/direct-funded-trader/ |
-| 113 | MyFundedFX | 2.5 | 6 | https://propfirmdiscount.com/prop-firm/myfundedfx/ |
-| 114 | Prop Nimbus | 2.4 | 190 | https://propfirmdiscount.com/prop-firm/prop-nimbus/ |
-| 115 | SFX Funded | 2.3 | 130 | https://propfirmdiscount.com/prop-firm/sfx-funded/ |
-| 116 | OFP Funding | 2.2 | 4471 | https://propfirmdiscount.com/prop-firm/ofp-funding/ |
-| 117 | Goat Funded Trader | 2 | 4420 | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
-| 118 | AquaFunded | 1.9 | 1240 | https://propfirmdiscount.com/prop-firm/aquafunded/ |
-| 119 | FundedSquad | 1.8 | 456 | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
+| 68 | NYS Markets | 3.7 | 3491 | https://propfirmdiscount.com/prop-firm/nys-markets/ |
+| 69 | Elite Trader Funding | 3.7 | 1190 | https://propfirmdiscount.com/prop-firm/elite-trader-funding/ |
+| 70 | Titan Capital | 3.7 | 1055 | https://propfirmdiscount.com/prop-firm/titan-capital/ |
+| 71 | FundYourFX | 3.7 | 919 | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
+| 72 | Lux Trading Firm | 3.7 | 629 | https://propfirmdiscount.com/prop-firm/lux-trading-firm/ |
+| 73 | Alpha Trader Futures | 3.7 | 8 | https://propfirmdiscount.com/prop-firm/alpha-trader-futures/ |
+| 74 | Doji Funding | 3.7 | 1 | https://propfirmdiscount.com/prop-firm/doji-funding/ |
+| 75 | Blue Guardian Futures | 3.6 | 1544 | https://propfirmdiscount.com/prop-firm/blue-guardian-futures/ |
+| 76 | The Trading Pit | 3.6 | 1100 | https://propfirmdiscount.com/prop-firm/the-trading-pit/ |
+| 77 | SabioTrade | 3.6 | 698 | https://propfirmdiscount.com/prop-firm/sabiotrade/ |
+| 78 | PropShopTrader | 3.6 | 546 | https://propfirmdiscount.com/prop-firm/propshoptrader/ |
+| 79 | PipFarm | 3.6 | 346 | https://propfirmdiscount.com/prop-firm/pipfarm/ |
+| 80 | Topstep | 3.5 | 15482 | https://propfirmdiscount.com/prop-firm/topstep/ |
+| 81 | Sure Leverage Funding | 3.5 | 1365 | https://propfirmdiscount.com/prop-firm/sure-leverage-funding/ |
+| 82 | Bullwaves Prime | 3.5 | 653 | https://propfirmdiscount.com/prop-firm/bullwaves/ |
+| 83 | OANDA Prop Trader | 3.5 | 481 | https://propfirmdiscount.com/prop-firm/oanda-prop-trader/ |
+| 84 | Forex Funds Flow | 3.5 | 259 | https://propfirmdiscount.com/prop-firm/forex-funds-flow/ |
+| 85 | thePropTrade | 3.5 | 100 | https://propfirmdiscount.com/prop-firm/the-prop-trade/ |
+| 86 | QT Funded | 3.4 | 13451 | https://propfirmdiscount.com/prop-firm/qt-funded/ |
+| 87 | Blueberry Funded | 3.4 | 1804 | https://propfirmdiscount.com/prop-firm/blueberry-funded/ |
+| 88 | Plutus Trade Base | 3.4 | 1195 | https://propfirmdiscount.com/prop-firm/plutus-trade-base/ |
+| 89 | Finotive Funding | 3.4 | 1111 | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
+| 90 | YRM Prop | 3.3 | 255 | https://propfirmdiscount.com/prop-firm/yrm-prop/ |
+| 91 | IC Funded | 3.3 | 217 | https://propfirmdiscount.com/prop-firm/ic-funded/ |
+| 92 | FundedProFX | 3.3 | 112 | https://propfirmdiscount.com/prop-firm/fundedprofx/ |
+| 93 | FundedTop | 3.2 | 109 | https://propfirmdiscount.com/prop-firm/fundedtop/ |
+| 94 | AudaCity Capital | 3.1 | 306 | https://propfirmdiscount.com/prop-firm/audacity-capital-funded/ |
+| 95 | Funding Your Trades | 3.1 | 143 | https://propfirmdiscount.com/prop-firm/funding-your-trades/ |
+| 96 | Fundex | 3.1 | 42 | https://propfirmdiscount.com/prop-firm/fundex/ |
+| 97 | TX3 Funding | 3 | 4317 | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
+| 98 | FundingTraders | 3 | 3326 | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
+| 99 | BrightFunded | 3 | 592 | https://propfirmdiscount.com/prop-firm/bright-funded/ |
+| 100 | Purdia Capital | 3 | 102 | https://propfirmdiscount.com/prop-firm/purdia-capital/ |
+| 101 | MyFxCapital | 3 | 55 | https://propfirmdiscount.com/prop-firm/myfxcapital/ |
+| 102 | The Funded Trader Program (TFT) | 2.9 | 21909 | https://propfirmdiscount.com/prop-firm/the-funded-trader/ |
+| 103 | Prop Number One | 2.9 | 920 | https://propfirmdiscount.com/prop-firm/prop-number-one/ |
+| 104 | Atmos Funded | 2.9 | 368 | https://propfirmdiscount.com/prop-firm/atmos-funded/ |
+| 105 | Phidias Propfirm | 2.9 | 346 | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
+| 106 | Instant Funding | 2.8 | 4397 | https://propfirmdiscount.com/prop-firm/instant-funding/ |
+| 107 | Blue Guardian | 2.8 | 2247 | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
+| 108 | CK PropFirm | 2.8 | 441 | https://propfirmdiscount.com/prop-firm/ckcapital/ |
+| 109 | Dominion Funding | 2.8 | 295 | https://propfirmdiscount.com/prop-firm/dominion-funding/ |
+| 110 | FunderPro | 2.7 | 1588 | https://propfirmdiscount.com/prop-firm/funderpro/ |
+| 111 | Upcomers | 2.7 | 592 | https://propfirmdiscount.com/prop-firm/upcomers/ |
+| 112 | Funded Trader Markets | 2.6 | 494 | https://propfirmdiscount.com/prop-firm/funded-trader-markets/ |
+| 113 | Direct Funded Trader | 2.6 | 233 | https://propfirmdiscount.com/prop-firm/direct-funded-trader/ |
+| 114 | MyFundedFX | 2.5 | 6 | https://propfirmdiscount.com/prop-firm/myfundedfx/ |
+| 115 | Prop Nimbus | 2.4 | 190 | https://propfirmdiscount.com/prop-firm/prop-nimbus/ |
+| 116 | SFX Funded | 2.3 | 130 | https://propfirmdiscount.com/prop-firm/sfx-funded/ |
+| 117 | OFP Funding | 2.2 | 4471 | https://propfirmdiscount.com/prop-firm/ofp-funding/ |
+| 118 | Goat Funded Trader | 2 | 4420 | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
+| 119 | AquaFunded | 1.9 | 1240 | https://propfirmdiscount.com/prop-firm/aquafunded/ |
+| 120 | FundedSquad | 1.8 | 456 | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
 
 ## How to read this directory
 
-Of the 119 firms scored, 57 sit at 4.0 stars or above - 25 at 4.5 and up, 32 between 4.0 and 4.4. The rest is where the reading matters: 43 land in the 3.0s and 19 below 3.0, with a median of 3.9.
+Of the 120 firms scored, 57 sit at 4.0 stars or above - 25 at 4.5 and up, 32 between 4.0 and 4.4. The rest is where the reading matters: 44 land in the 3.0s and 19 below 3.0, with a median of 3.9.
 
-These firms carry 659,269 Trustpilot reviews between them, and 107 of the 119 hold 100 or more - at that size a star average is stable and comparable across brands. Below it, read the score as a direction rather than a measurement.
+These firms carry 662,760 Trustpilot reviews between them, and 108 of the 120 hold 100 or more - at that size a star average is stable and comparable across brands. Below it, read the score as a direction rather than a measurement.
 
-Ratings last synced December 10, 2026.
+Ratings last synced December 12, 2026.

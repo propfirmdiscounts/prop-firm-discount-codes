@@ -40,12 +40,11 @@ The pricing table covers 16 account options across the Futures market. Prices sh
 | IGNITE Instant Funding | $100K | $563 | $281.5 | 50% off | PFD |
 | IGNITE Instant Funding | $150K | $799 | $399.5 | 50% off | PFD |
 
-## Current deal: Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD)
+## Most recent deal (ended): Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD)
 
 - Deal last verified: 2026-12-09
-- Deal ends: 2026-12-11
+- Deal ends: 2026-12-11 (ended)
 - Discount: 50% Off
-- Discount code: PFD
 - Applied to: Ignite, Elite Daily, Elite Access, Instant Funding - 12 Days of Christmas Promo 2 and the December promo
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/
@@ -82,7 +81,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-09 | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% Off | 2026-12-11 | Christmas | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
+| 2026-12-09 | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% Off | 2026-12-11 (ended) | Christmas | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
 | 2026-12-01 | Top One Futures December Deals: 50% Off Ignite (code PFD) | 50% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/ |
 | 2026-11-27 | Top One Futures: Up to 70% Off Ignite Bundles (code PFD) | 70% Off | 2026-12-01 00:59 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/ |
 | 2026-11-23 | Top One Futures Final Week: Elite Access $39 (code PFD) | 70% Off | 2026-11-30 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/ |

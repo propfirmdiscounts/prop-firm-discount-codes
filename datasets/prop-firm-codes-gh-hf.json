@@ -279,7 +279,7 @@
                 "Eligible Accounts - Pass Now, Pay Later Excluded"
             ],
             "date_published": "2026-12-11",
-            "date_exp": "2026-12-12 04:00",
+            "date_exp": "2026-12-12 04:00 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/"
         },
@@ -805,7 +805,7 @@
                 "Ignite, Elite Daily, Elite Access, Instant Funding - 12 Days Of Christmas Promo 2 And The December Promo"
             ],
             "date_published": "2026-12-09",
-            "date_exp": "2026-12-11",
+            "date_exp": "2026-12-11 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/"
         },
@@ -1168,7 +1168,7 @@
                 "1-Step Challenges, 2-Step Challenges, Evaluations"
             ],
             "date_published": "2026-11-26",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/"
         },
@@ -1549,6 +1549,39 @@
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/11/IQ-Capital-prop-firm-logo-1.jpg"
     },
     {
+        "prop_firm": "NYS Markets",
+        "slug": "nys-markets",
+        "code": "PFD",
+        "discount": "65%",
+        "is_global": 1,
+        "validity": "standing",
+        "last_deal": {
+            "deal_id": 13815,
+            "title": "Standing Saving Open",
+            "offer_type": "coupon",
+            "discount_value": "65%",
+            "scope": [
+                "All Accounts"
+            ],
+            "date_published": "2026-12-12",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/"
+        },
+        "deal_count": {
+            "total": 4,
+            "this_year": 4,
+            "year": 2026
+        },
+        "activation_link": "https://propfirmdiscount.com/go/nys-markets",
+        "archive_url": "https://propfirmdiscount.com/prop-firm/nys-markets/",
+        "trustpilot_score": 3.7,
+        "trustpilot_reviews": 3491,
+        "trustpilot_url": "https://www.trustpilot.com/review/nysmarkets.com",
+        "description": "",
+        "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/11/NYS-Markets-prop-firm-logo-2.jpg"
+    },
+    {
         "prop_firm": "Phoenix Perpetuals",
         "slug": "phoenix-perps-funding",
         "code": "PFD",
@@ -1577,5 +1610,23 @@
         "archive_url": "https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/",
         "description": "",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/12/phoenix-perps-funding-logo-2.jpg"
+    },
+    {
+        "prop_firm": "TradoVault",
+        "slug": "tradovault",
+        "code": "PFD",
+        "discount": "40%",
+        "is_global": 0,
+        "validity": "standing",
+        "last_deal": null,
+        "deal_count": {
+            "total": 0,
+            "this_year": 0,
+            "year": 2026
+        },
+        "activation_link": "https://propfirmdiscount.com/go/tradovault",
+        "archive_url": "https://propfirmdiscount.com/prop-firm/tradovault/",
+        "description": "",
+        "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/12/tradovault-logo.jpg"
     }
 ]

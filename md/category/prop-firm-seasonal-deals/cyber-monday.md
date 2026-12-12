@@ -1,6 +1,6 @@
 # Cyber Monday Prop Firm Promo Code & Flash Sales Prop Firm Deals (2026)
 
-Cyber Monday prop firm codes: the online-only half of the holiday weekend, when firms extend or replace their Black Friday promo with a shorter flash offer. 81 deals from 52 firms, each listed with the exact terms the code applies to.
+Cyber Monday prop firm codes: the online-only half of the holiday weekend, when firms extend or replace their Black Friday promo with a shorter flash offer. 82 deals from 53 firms, each listed with the exact terms the code applies to.
 
 As of 2026-11-30, the biggest offers: 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code CYBER at CK PropFirm, 70% OFF with code PFD at Doji Funding, 55% OFF with code CYBERPACK at WSFunded, and 50% OFF with code CYBER at My Funded Futures.
 
@@ -29,6 +29,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | Blueberry Funded | Blueberry Funded Cyber Monday: 25% Off New Challenges | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-25-off-new-challenges/ |
 | 2026-11-30 | Funding Your Trades | Funding Your Trades Cyber Monday: 55% Off Everything | 55% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/ |
 | 2026-11-30 | ThinkCapital | ThinkCapital Cyber Monday: 50% Off Every Account (code PFD) | 50% OFF | 2026-12-07 (ended) | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/ |
+| 2026-11-30 | NYS Markets | NYS Markets Cyber Monday: 75% Off (code PFD) | 75% OFF | 2026-12-10 (ended) | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-cyber-monday-75-off-all-accounts/ |
 | 2026-11-30 | FundingTraders | FundingTraders Cyber Monday: 70% Off All Accounts (code PFD) | 70% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/ |
 | 2026-11-30 | Sure Leverage Funding | Sure Leverage Funding Cyber Monday: Up to 50% Off Accounts | 50% OFF | 2026-12-01 13:00 (ended) | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-cyber-monday-up-to-50-off/ |
 | 2025-12-16 | Earn2Trade | Earn2Trade Cyber Monday Sale: 60% OFF Entry Cost + $0 Activation Fee (code PFD) | 60% OFF | Ended | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-cyber-monday-promotion/ |
