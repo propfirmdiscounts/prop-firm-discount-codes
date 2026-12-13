@@ -2,12 +2,14 @@
 
 Holiday and seasonal prop firm discounts (Black Friday, Christmas, New Year, Halloween…). Verified codes and short-window offers, updated in real time.
 
-As of 2026-12-11, the biggest offers this month: 80% OFF with code PFD at Phidias Propfirm, 63% OFF with code STOCKING at PipFarm, 60% OFF with code FEST at FundedSquad, 50% OFF with code PFD at Top One Futures, and 40% OFF with code XMAS at Tradexprop.
+As of 2026-12-11, the biggest offers this month: 80% OFF with code PFD at Phidias Propfirm, 63% OFF with code STOCKING at PipFarm, 60% OFF with code FEST at FundedSquad, 50% OFF with code PFD at Top One Futures, and 35% OFF with code JOY6 at Instant Funding.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Forexive | Forexive Christmas: 20% Off All Challenges | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/ |
+| 2026-12-12 | Instant Funding | Instant Funding Festive: 35% Off One-Phase Pro | 35% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-11 | Phidias Propfirm | Phidias Propfirm Snowball: Up to 80% Off (code PFD) | 80% OFF | 2026-12-23 17:00 | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/ |
 | 2026-12-11 | AquaFunded | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% OFF | 2026-12-14 | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
 | 2026-12-11 | FundedSquad | FundedSquad: 60% Off Evaluation, 55% Off Instant | 60% OFF | 2026-12-21 | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/ |
@@ -36,8 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | WSFunded | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-30 | FTUK | FTUK 50% Off All Instant Plans – Cyber Monday | 50% OFF | 2026-11-30 18:59 (ended) | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-all-instant-plans-cyber-monday/ |
 | 2026-11-30 | Phidias Propfirm | Phidias Propfirm: Up to 90% Off Every Account (code PFD) | 90% OFF | 2026-11-30 17:00 (ended) | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/ |
-| 2026-11-30 | Doji Funding | Doji Funding: Up to 70% Off 1-Step Challenges (code PFD) | 70% OFF | 2026-11-30 23:59 (ended) | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/ |
-| 2026-11-30 | Funded Trading Plus | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
 
 ## About this archive
 

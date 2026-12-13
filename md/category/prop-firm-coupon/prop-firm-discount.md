@@ -1,6 +1,6 @@
 # Prop Firm Coupons & Promo Code Prop Firm Deals (2026)
 
-Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,184 offers from 121 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
+Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,186 offers from 121 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
 
 As of 2026-12-11, the biggest offers this month: 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code BIG70 at Alpha Funded, 65% OFF with code PFD at NYS Markets, 60% OFF with code INSTANT60 at Funded Elite, and 60% OFF with code FEST at FundedSquad.
 
@@ -8,6 +8,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Forexive | Forexive Christmas: 20% Off All Challenges | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/ |
+| 2026-12-12 | Instant Funding | Instant Funding Festive: 35% Off One-Phase Pro | 35% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-12 | NYS Markets | NYS Markets: 65% Off All Accounts (code PFD) | 65% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/ |
 | 2026-12-11 | Alpha Funded | Alpha Funded Jumbo Special: 70% Off $300K+ Sizes | 70% OFF | Limited time | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-jumbo-special-70-off-300k-sizes/ |
 | 2026-12-11 | Phidias Propfirm | Phidias Propfirm Snowball: Up to 80% Off (code PFD) | 80% OFF | 2026-12-23 17:00 | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/ |
@@ -36,8 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-08 | Tradexprop | Tradexprop Christmas Sale: 40% Off Evaluation Plans | 40% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-holiday-sale-40-off-evaluation-plans/ |
 | 2026-12-08 | FTUK | FTUK New Week Offer: 40% Off All Instant Plans | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
 | 2026-12-07 | BrightFunded | BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD | 40% OFF | 2026-12-07 (ended) | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/ |
-| 2026-12-07 | Funded Trading Plus | Funded Trading Plus: 37.5% Off Instant Funding | 37.5% OFF | Limited time | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/ |
-| 2026-12-07 | Finotive Futures | Finotive Futures: 60% Off Instant, 45% Off One Step | 60% OFF | 2026-12-15 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/ |
 
 ## About this archive
 

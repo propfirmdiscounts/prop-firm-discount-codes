@@ -2,12 +2,13 @@
 
 Find the latest **prop firm flash sales and active limited-time deals** in one place. Browse exclusive discounts on Forex, Futures, and Instant Funding challenges from leading proprietary trading firms. Discover special promotions, short-term price cuts, and time-sensitive offers before they expire. Check the latest deals below and find an offer that matches your trading needs.
 
-As of 2026-12-08, the biggest offers this month: 73% OFF with code RFFOR7 at RebelsFunding, 63% OFF with code STOCKING at PipFarm, 50% OFF with code PFD at Top One Futures, 40% OFF with code JOY4 at Instant Funding, and 35% OFF with code NOA35 at Blueberry Funded.
+As of 2026-12-09, the biggest offers this month: 63% OFF with code STOCKING at PipFarm, 50% OFF with code PFD at Top One Futures, 40% OFF with code JOY4 at Instant Funding, 35% OFF with code JOY6 at Instant Funding, and 35% OFF with code NOA35 at Blueberry Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Instant Funding | Instant Funding Festive: 35% Off One-Phase Pro | 35% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-11 | AquaFunded | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% OFF | 2026-12-14 | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
 | 2026-12-11 | For Traders | For Traders: 30% Off Classic 2-Step This Weekend | 30% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/ |
 | 2026-12-11 | Blueberry Funded | Blueberry Funded: 35% Off Prime 2-Step Flash Sale | 35% OFF | 2026-12-13 18:59 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-35-off-prime-2-step-flash-sale/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-01 | RebelsFunding | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 (ended) | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-12-01 | IQ Capital | IQ Capital: 80% Off Everything in December (code PFD1) | 80% OFF | 2026-12-02 17:59 (ended) | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/ |
 | 2026-11-30 | CK PropFirm | CK PropFirm Cyber Monday: 70% Off + Free Reset | 70% OFF | 2026-12-02 (ended) | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/ |
-| 2026-11-30 | My Funded Futures | My Funded Futures 50% Off Signature Plan – Cyber Monday | 50% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-signature-plan-50-off-cyber-monday/ |
 
 ## About this archive
 

@@ -2,12 +2,14 @@
 
 Celebrate Christmas with exclusive prop firm discounts, reduced evaluation fees, and limited-time trading deals. Discover special holiday offers from top firms and maximize your savings this festive season.
 
-As of 2026-12-11, the biggest offers this month: 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFDC at Finotive Funding, 63% OFF with code STOCKING at PipFarm, 60% OFF with code FEST at FundedSquad, and 50% OFF with code PFD at Top One Futures.
+As of 2026-12-11, the biggest offers this month: 80% OFF with code PFD at Phidias Propfirm, 63% OFF with code STOCKING at PipFarm, 60% OFF with code FEST at FundedSquad, 50% OFF with code PFD at Top One Futures, and 40% OFF with code XMAS at Tradexprop.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Forexive | Forexive Christmas: 20% Off All Challenges | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/ |
+| 2026-12-12 | Instant Funding | Instant Funding Festive: 35% Off One-Phase Pro | 35% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-11 | Phidias Propfirm | Phidias Propfirm Snowball: Up to 80% Off (code PFD) | 80% OFF | 2026-12-23 17:00 | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/ |
 | 2026-12-11 | FundedSquad | FundedSquad: 60% Off Evaluation, 55% Off Instant | 60% OFF | 2026-12-21 | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/ |
 | 2026-12-11 | Instant Funding | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% OFF | 2026-12-12 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
@@ -36,5 +38,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-12-27 | Dominion Funding | Dominion Funding Christmas Offer: 30% OFF All Accounts & Temporary Sizes | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-offer-30-off/ |
 | 2025-12-26 | Atmos Funded | Atmos Funded Christmas Sale: 35% Off 1-Step & Plus, 20% Off Standard & Instant | 35% OFF | Ended | - | https://propfirmdiscount.com/deals/atmos-funded/atmos-funded-christmas-sale-35-percent-off/ |
 | 2025-12-26 | Finotive Funding | Finotive Funding Christmas Offer: 40% OFF All Accounts | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-promotion-40-off/ |
-| 2025-12-26 | City Traders Imperium (CTI) | City Traders Imperium Christmas Offer: Up to 75% Off + $7 Entry Fee | 75% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-christmas-75-off-7-dollar-account/ |
-| 2025-12-26 | WSFunded | WSFunded Christmas Offer: 40% OFF + Free Account on Withdrawal | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-offer-40-percent-off/ |

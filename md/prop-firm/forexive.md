@@ -1,6 +1,6 @@
 # Forexive Discount Code
 
-The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, verified by the PropFirmDiscount team in December 2026. Forexive currently has 29 deals (26 with discount codes).
+The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, verified by the PropFirmDiscount team in December 2026. Forexive currently has 30 deals (27 with discount codes).
 
 > FOREXIVE has developed a unique one-step and two-step evaluation program to identify talented traders. These assessments can also be tailored to accommodate various trading strategies. Upon successfully completing the evaluation, you can remotely manage a FOREXIVE account with an initial balance of up to 250,000 USD once approved.
 
@@ -8,7 +8,7 @@ The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, 
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Forexive
-- Deal last verified: 2026-11-26
+- Deal last verified: 2026-12-12
 - Trustpilot score: 3.8/5 (122 reviews)
 - Official web: forexive.com
 - Email: support@forexive.com
@@ -18,40 +18,37 @@ The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, 
 - Firm page: https://propfirmdiscount.com/prop-firm/forexive/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Most recent deal (ended): Forexive Black Friday: 25% Off 1-Step & 2-Step Challenges
+## Current deal: Forexive Christmas: 20% Off All Challenges
 
-- Deal last verified: 2026-11-26
-- Deal ends: Ended
-- Discount: 25% Off
-- Applied to: 1-Step Challenges, 2-Step Challenges, Evaluations
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/
+- Deal last verified: 2026-12-12
+- Deal ends: Limited time
+- Discount: 20% Off
+- Discount code: XMAS20
+- Applied to: Standard Challenges, Instant Funding and Access Program
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/
 
 ## Forexive deal FAQ
 
-**What does this Forexive Black Friday promotion include?**
+**What does the Forexive Christmas offer cover?**
 
-It takes 25% off the challenge price when purchasing any eligible Forexive 1-Step or 2-Step evaluation.
+It covers 20% off all challenges, including Standard Challenges, Instant Funding and the Access Program.
 
-**Can this discount be combined with the free add-ons offer?**
+**When does the offer end?**
 
-No. The two Black Friday promotions are separate. Only one promotional code can be used per order, so the offers cannot be combined or stacked.
+No fixed end date is stated for the limited-time Christmas window, so check the current status before planning a purchase.
 
-**How do I apply the discount?**
+**Does the discount change account rules?**
 
-Follow the Start here link at the end of the article, select a 1-Step or 2-Step challenge, choose your account size, then enter the deal code at checkout. Confirm the selected offer shows in the total before completing the purchase.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**Which challenges are eligible?**
+**What programs does Forexive run?**
 
-Eligible 1-Step and 2-Step challenges. Both promotions apply exclusively to those evaluation types.
+One-step and two-step evaluation programs, with approved traders able to manage an account of up to $250,000.
 
-**Does this promotion state an end date?**
+**How does it compare with recent offers?**
 
-The offer is presented as a Black Friday promotion and gives no end date. Readers should check the deal page for the terms attached to the offer.
-
-**Who might this offer suit?**
-
-It may suit traders who want a lower entry price on a 1-Step or 2-Step challenge and do not need optional add-ons. The discount lowers the cost of the challenge only; the trading risk inside the evaluation is unchanged.
+Black Friday reached 25% off and October reached 30% off. This Christmas offer is 20% off across the stated scope.
 
 ## Deals (last 2 months, newest first)
 
@@ -59,6 +56,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Forexive Christmas: 20% Off All Challenges | 20% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/ |
 | 2026-11-26 | Forexive Black Friday: 25% Off 1-Step & 2-Step Challenges | 25% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/ |
 | 2026-11-24 | Forexive Black Friday: $5,000 Challenge for $29 | $29 | Ended | Black Friday | - | https://propfirmdiscount.com/deals/forexive/forexive-black-friday-5000-challenge-29-free-add-ons/ |
 | 2026-11-21 | Forexive New User Offer: 20% Off 1-Step & 2-Step | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/forexive/forexive-new-user-offer-20-off-1-step-2-step/ |

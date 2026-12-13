@@ -1,6 +1,6 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 48 deals (47 with discount codes).
+The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 49 deals (48 with discount codes).
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
 
@@ -8,7 +8,7 @@ The best current Instant Funding discount is 20% off with code PFD at checkout, 
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Instant Funding
-- Deal last verified: 2026-12-11
+- Deal last verified: 2026-12-12
 - Trustpilot score: 2.8/5 (4397 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
@@ -46,40 +46,37 @@ The pricing table covers 19 account options across the CFDs market. Prices shown
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
 
-## Most recent deal (ended): Instant Funding: 30% Off Plus Free 90% Split Add-On
+## Current deal: Instant Funding Festive: 35% Off One-Phase Pro
 
-- Deal last verified: 2026-12-11
-- Deal ends: 2026-12-12 04:00 (ended)
-- Discount: 30% Off
-- Applied to: Eligible accounts - Pass Now, Pay Later excluded
+- Deal last verified: 2026-12-12
+- Deal ends: 2026-12-13
+- Discount: 35% Off
+- Discount code: JOY6
+- Applied to: One-Phase Pro accounts
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/
+- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/
 
 ## Instant Funding deal FAQ
 
-**What does Instant Funding Festive Offer No. 09 include?**
+**What does Festive Offer No. 10 cover?**
 
-It takes 30% off an eligible account, with the 90% profit split add-on included free. The add-on is applied automatically when the festive code is entered at checkout, with nothing extra to select.
+It covers 35% off One-Phase Pro during the stated one-day window.
 
-**How long does this festive ticket run?**
+**When does the ticket end?**
 
-It is available from 9am UK time on Friday 11 December 2026 until 9am UK time on Saturday 12 December 2026. It is a 24-hour ticket in the firm's daily festive series.
+It runs until 9am UK time on Sunday 13 December 2026.
 
-**Which accounts are excluded?**
+**What are the One-Phase Pro terms?**
 
-Pass Now, Pay Later is excluded from the offer. Eligible accounts outside that route take the 30% cut with the add-on included.
+A 10% simulated profit target, minimum 3 trading days, 3% daily drawdown, 8% max drawdown and an 80% standard profit split.
 
-**What does a 90% profit split mean in practice?**
+**How are payouts handled?**
 
-The firm's illustration: on $1,000 of eligible simulated profit, a 90% split means $900 for the trader, compared with $800 at an 80% split. Payout requirements and account rules still apply, with all trading in a simulated environment.
+At the simulated funded stage, payouts are on demand when the programme's payout requirements are met.
 
-**Does the discount change the account rules?**
+**How does it compare with recent tickets?**
 
-No. The 30% reduces the account fee, while the add-on sets the profit split term. The rules of the account a trader buys stay as they are at full price.
-
-**How does this ticket compare with the recent festive offers?**
-
-Yesterday's ticket took 40% off One-Phase Lite, while earlier tickets reached 45% off Lite and 45% off Instant Funding Pro. Today's 30% is shallower, with the free 90% profit split add-on bundled instead.
+Recent tickets included 30% off with a free split add-on and 40% off One-Phase Lite. This ticket is 35% off One-Phase Pro.
 
 ## Deals (last 2 months, newest first)
 
@@ -87,6 +84,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Instant Funding Festive: 35% Off One-Phase Pro | 35% Off | 2026-12-13 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-11 | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% Off | 2026-12-12 04:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
 | 2026-12-10 | Instant Funding: 40% Off One-Phase Lite Today | 40% Off | 2026-12-11 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/ |
 | 2026-12-09 | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% Off | 2026-12-10 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
