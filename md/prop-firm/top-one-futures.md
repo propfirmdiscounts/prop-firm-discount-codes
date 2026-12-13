@@ -28,7 +28,7 @@ The pricing table covers 16 account options across the Futures market. Prices sh
 | Elite Daily | $100K | $398 | $199 | 50% off | PFD |
 | Elite Daily | $150K | $549 | $274.5 | 50% off | PFD |
 | Elite Access | $25K | $139 | $69.5 | 50% off | PFD |
-| Elite Access | $50K | $218 | $109 | 50% off | PFD |
+| Elite Access | $50K | $189 | $94.5 | 50% off | PFD |
 | Elite Access | $100K | $259 | $129.5 | 50% off | PFD |
 | Elite Access | $150K | $359 | $179.5 | 50% off | PFD |
 | INSTANT Sim Funded | $25K | $419 | $209.5 | 50% off | PFD |

@@ -8,7 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
-| 2026-11-27 |  | Thanksgiving Prop Firm Deals & Discount Codes 2026 |  | Limited time | No Code Required | https://propfirmdiscount.com/thanksgiving-prop-firm-deals/ |
+| 2026-11-27 |  | Thanksgiving Prop Firm Deals & Discount Codes 2026 |  | Ended | No Code Required | https://propfirmdiscount.com/thanksgiving-prop-firm-deals/ |
 | 2026-11-26 | FundingTraders | FundingTraders Thanksgiving: 70% Off Next Account (code PFD) | 70% OFF | Ended | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/ |
 | 2026-11-26 | Traders Launch | Traders Launch Thanksgiving: 30% Off All Accounts | 30% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-thanksgiving-30-off-all-accounts/ |
 | 2026-11-26 | AquaFunded | AquaFunded Thanksgiving: 40% Off Every Account | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/ |

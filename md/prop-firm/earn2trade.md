@@ -22,7 +22,7 @@ The best current Earn2Trade discount is 50% off with code PFD at checkout, verif
 
 The Earn2Trade discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 7 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 7 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|

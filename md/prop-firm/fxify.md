@@ -16,6 +16,59 @@ The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, ve
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## FXIFY challenge account pricing
+
+The FXIFY discount code FXIFY2WRIVW offers 10% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 44 account options across Forex/CFD and Crypto markets. Prices shown include the discount applied using code FXIFY2WRIVW. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | One Phase | $5K | $59 | $53.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | One Phase | $10K | $89 | $80.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | One Phase | $15K | $119 | $107.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | One Phase | $25K | $199 | $179.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | One Phase | $50K | $379 | $341.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | One Phase | $100K | $549 | $494.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | One Phase | $200K | $1049 | $944.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | One Phase | $400K | $2950 | $2655 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Two Phase | $5K | $59 | $53.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Two Phase | $10K | $89 | $80.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Two Phase | $15K | $119 | $107.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Two Phase | $25K | $199 | $179.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Two Phase | $50K | $379 | $341.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Two Phase | $100K | $549 | $494.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $5K | $39 | $35.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $10K | $59 | $53.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $15K | $79 | $71.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $25K | $149 | $134.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $50K | $249 | $224.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $100K | $399 | $359.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $200K | $799 | $719.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Three Phase | $400K | $1599 | $1439.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $1K | $69 | $62.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $2.5K | $119 | $107.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $5K | $229 | $206.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $10K | $449 | $404.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $25K | $899 | $809.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $50K | $1749 | $1574.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $75K | $2499 | $2249.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Instant Funding | $100K | $4249 | $3824.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Lightning Challenge | $10K | $59 | $53.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Lightning Challenge | $25K | $149 | $134.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Lightning Challenge | $50K | $249 | $224.1 | 10% off | FXIFY2WRIVW |
+| Forex/CFD | Lightning Challenge | $100K | $399 | $359.1 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Instant Funding | $5K | $125 | $112.5 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Instant Funding | $10K | $250 | $225 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Instant Funding | $25K | $525 | $472.5 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Instant Funding | $50K | $999 | $899.1 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Instant Funding | $100K | $1999 | $1799.1 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Standard (1 Step) | $5K | $59 | $53.1 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Standard (1 Step) | $10K | $99 | $89.1 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Standard (1 Step) | $25K | $249 | $224.1 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Standard (1 Step) | $50K | $499 | $449.1 | 10% off | FXIFY2WRIVW |
+| Crypto | Crypto Standard (1 Step) | $100K | $999 | $899.1 | 10% off | FXIFY2WRIVW |
+
 ## Current deal: FXIFY Christmas: 30% Off All Programs
 
 - Deal last verified: 2026-12-10

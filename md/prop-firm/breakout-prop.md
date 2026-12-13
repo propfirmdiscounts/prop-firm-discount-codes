@@ -19,12 +19,11 @@ The best current Breakout Prop discount is 5% off with code 3GVKFT at checkout, 
 - Firm page: https://propfirmdiscount.com/prop-firm/breakout-prop/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Breakout Prop: 25% Off Everything, Fees Halved
+## Most recent deal (ended): Breakout Prop: 25% Off Everything, Fees Halved
 
 - Deal last verified: 2026-11-27
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 25% Off
-- Discount code: 3GVKFT
 - Applied to: Entire cart (evaluations and the optional 90/10 profit split upgrade); lower trading fees apply automatically to Turbo, Pro and Classic accounts
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/
@@ -57,4 +56,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | Breakout Prop: 25% Off Everything, Fees Halved | 25% Off | Limited time | Black Friday | 3GVKFT | https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/ |
+| 2026-11-27 | Breakout Prop: 25% Off Everything, Fees Halved | 25% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/ |

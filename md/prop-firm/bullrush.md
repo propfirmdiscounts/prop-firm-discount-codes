@@ -22,6 +22,62 @@ The best current BullRush Prop discount is 5% off with code 7XTG8N at checkout, 
 - Firm page: https://propfirmdiscount.com/prop-firm/bullrush/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## BullRush Prop challenge account pricing
+
+The BullRush Prop discount code 7XTG8N offers 5% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 47 account options across Forex/CFD, Crypto, Stocks and Futures markets. Prices shown include the discount applied using code 7XTG8N. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | 2-Step Assessment | $5K | $26 | $24.7 | 5% off | 7XTG8N |
+| Forex/CFD | 2-Step Assessment | $10K | $50 | $47.5 | 5% off | 7XTG8N |
+| Forex/CFD | 2-Step Assessment | $25K | $98 | $93.1 | 5% off | 7XTG8N |
+| Forex/CFD | 2-Step Assessment | $50K | $197 | $187.2 | 5% off | 7XTG8N |
+| Forex/CFD | 2-Step Assessment | $100K | $359 | $341.1 | 5% off | 7XTG8N |
+| Forex/CFD | 2-Step Assessment | $200K | $718 | $682.1 | 5% off | 7XTG8N |
+| Forex/CFD | Three Step Assessment | $5K | $45 | $42.8 | 5% off | 7XTG8N |
+| Forex/CFD | Three Step Assessment | $10K | $90 | $85.5 | 5% off | 7XTG8N |
+| Forex/CFD | Three Step Assessment | $25K | $180 | $171 | 5% off | 7XTG8N |
+| Forex/CFD | Three Step Assessment | $50K | $350 | $332.5 | 5% off | 7XTG8N |
+| Forex/CFD | Three Step Assessment | $100K | $700 | $665 | 5% off | 7XTG8N |
+| Forex/CFD | Three Step Assessment | $200K | $1400 | $1330 | 5% off | 7XTG8N |
+| Crypto | 1-Step Classic | $5K | $45 | $42.8 | 5% off | 7XTG8N |
+| Crypto | 1-Step Classic | $10K | $85 | $80.8 | 5% off | 7XTG8N |
+| Crypto | 1-Step Classic | $25K | $215 | $204.3 | 5% off | 7XTG8N |
+| Crypto | 1-Step Classic | $50K | $400 | $380 | 5% off | 7XTG8N |
+| Crypto | 1-Step Classic | $100K | $800 | $760 | 5% off | 7XTG8N |
+| Crypto | 1-Step Pro | $5K | $33 | $31.4 | 5% off | 7XTG8N |
+| Crypto | 1-Step Pro | $10K | $65 | $61.8 | 5% off | 7XTG8N |
+| Crypto | 1-Step Pro | $25K | $150 | $142.5 | 5% off | 7XTG8N |
+| Crypto | 1-Step Pro | $50K | $280 | $266 | 5% off | 7XTG8N |
+| Crypto | 1-Step Pro | $100K | $545 | $517.8 | 5% off | 7XTG8N |
+| Crypto | 1-Step Pro | $200K | $1090 | $1035.5 | 5% off | 7XTG8N |
+| Crypto | 1-Step Turbo | $5K | $20 | $19 | 5% off | 7XTG8N |
+| Crypto | 1-Step Turbo | $10K | $40 | $38 | 5% off | 7XTG8N |
+| Crypto | 1-Step Turbo | $25K | $95 | $90.3 | 5% off | 7XTG8N |
+| Crypto | 1-Step Turbo | $50K | $180 | $171 | 5% off | 7XTG8N |
+| Crypto | 1-Step Turbo | $100K | $330 | $313.5 | 5% off | 7XTG8N |
+| Crypto | 1-Step Turbo | $200K | $660 | $627 | 5% off | 7XTG8N |
+| Stocks | Equities S&P 100 One-Step | $5K | $45 | $42.8 | 5% off | 7XTG8N |
+| Stocks | Equities S&P 100 One-Step | $10K | $65 | $61.8 | 5% off | 7XTG8N |
+| Stocks | Equities S&P 100 One-Step | $25K | $150 | $142.5 | 5% off | 7XTG8N |
+| Stocks | Equities S&P 100 One-Step | $50K | $300 | $285 | 5% off | 7XTG8N |
+| Stocks | Equities S&P 100 One-Step | $100K | $600 | $570 | 5% off | 7XTG8N |
+| Stocks | Equities S&P 100 One-Step | $200K | $1400 | $1330 | 5% off | 7XTG8N |
+| Futures | One-Step | $25K | $135 | $128.3 | 5% off | 7XTG8N |
+| Futures | One-Step | $50K | $185 | $175.8 | 5% off | 7XTG8N |
+| Futures | One-Step | $100K | $285 | $270.8 | 5% off | 7XTG8N |
+| Futures | One-Step | $150K | $370 | $351.5 | 5% off | 7XTG8N |
+| Futures | One-Step Lite | $25K | $100 | $95 | 5% off | 7XTG8N |
+| Futures | One-Step Lite | $50K | $140 | $133 | 5% off | 7XTG8N |
+| Futures | One-Step Lite | $100K | $225 | $213.8 | 5% off | 7XTG8N |
+| Futures | One-Step Lite | $150K | $420 | $399 | 5% off | 7XTG8N |
+| Futures | Instant | $25K | $340 | $323 | 5% off | 7XTG8N |
+| Futures | Instant | $50K | $520 | $494 | 5% off | 7XTG8N |
+| Futures | Instant | $100K | $700 | $665 | 5% off | 7XTG8N |
+| Futures | Instant | $150K | $840 | $798 | 5% off | 7XTG8N |
+
 ## Most recent deal (ended): BullRush Prop Black Friday: 50% Off $5K-$50K Accounts
 
 - Deal last verified: 2026-11-28

@@ -17,6 +17,53 @@ The best current Doji Funding discount is 50% off with code PFD at checkout, ver
 - Firm page: https://propfirmdiscount.com/prop-firm/doji-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Doji Funding challenge account pricing
+
+The Doji Funding discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 38 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Step Fast Track | $5K | $37 | $18.5 | 50% off | PFD |
+| 1-Step Fast Track | $10K | $57 | $28.5 | 50% off | PFD |
+| 1-Step Fast Track | $15K | $76 | $38 | 50% off | PFD |
+| 1-Step Fast Track | $20K | $95 | $47.5 | 50% off | PFD |
+| 1-Step Fast Track | $25K | $114 | $57 | 50% off | PFD |
+| 1-Step Fast Track | $30K | $134 | $67 | 50% off | PFD |
+| 1-Step Fast Track | $35K | $153 | $76.5 | 50% off | PFD |
+| 1-Step Fast Track | $40K | $172 | $86 | 50% off | PFD |
+| 1-Step Fast Track | $45K | $191 | $95.5 | 50% off | PFD |
+| 1-Step Fast Track | $50K | $239 | $119.5 | 50% off | PFD |
+| 1-Step Fast Track | $60K | $297 | $148.5 | 50% off | PFD |
+| 1-Step Fast Track | $70K | $354 | $177 | 50% off | PFD |
+| 1-Step Fast Track | $80K | $412 | $206 | 50% off | PFD |
+| 1-Step Fast Track | $90K | $460 | $230 | 50% off | PFD |
+| 1-Step Fast Track | $100K | $451 | $225.5 | 50% off | PFD |
+| 1-Step Fast Track | $125K | $547 | $273.5 | 50% off | PFD |
+| 1-Step Fast Track | $150K | $643 | $321.5 | 50% off | PFD |
+| 1-Step Fast Track | $175K | $729 | $364.5 | 50% off | PFD |
+| 1-Step Fast Track | $200K | $806 | $403 | 50% off | PFD |
+| 2-Step Classic | $5K | $43 | $21.5 | 50% off | PFD |
+| 2-Step Classic | $10K | $56 | $28 | 50% off | PFD |
+| 2-Step Classic | $15K | $68 | $34 | 50% off | PFD |
+| 2-Step Classic | $20K | $81 | $40.5 | 50% off | PFD |
+| 2-Step Classic | $25K | $93 | $46.5 | 50% off | PFD |
+| 2-Step Classic | $30K | $106 | $53 | 50% off | PFD |
+| 2-Step Classic | $35K | $119 | $59.5 | 50% off | PFD |
+| 2-Step Classic | $40K | $131 | $65.5 | 50% off | PFD |
+| 2-Step Classic | $45K | $144 | $72 | 50% off | PFD |
+| 2-Step Classic | $50K | $156 | $78 | 50% off | PFD |
+| 2-Step Classic | $60K | $194 | $97 | 50% off | PFD |
+| 2-Step Classic | $70K | $219 | $109.5 | 50% off | PFD |
+| 2-Step Classic | $80K | $238 | $119 | 50% off | PFD |
+| 2-Step Classic | $90K | $247 | $123.5 | 50% off | PFD |
+| 2-Step Classic | $100K | $250 | $125 | 50% off | PFD |
+| 2-Step Classic | $125K | $300 | $150 | 50% off | PFD |
+| 2-Step Classic | $150K | $351 | $175.5 | 50% off | PFD |
+| 2-Step Classic | $175K | $395 | $197.5 | 50% off | PFD |
+| 2-Step Classic | $200K | $432 | $216 | 50% off | PFD |
+
 ## Most recent deal (ended): Doji Funding: Up to 70% Off 1-Step Challenges (code PFD)
 
 - Deal last verified: 2026-11-30

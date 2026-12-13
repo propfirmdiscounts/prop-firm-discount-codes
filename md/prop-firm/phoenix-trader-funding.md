@@ -22,7 +22,7 @@ The best current Phoenix Trader Funding discount is 30% off with code PFD at che
 
 The Phoenix Trader Funding discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 9 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 9 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ The pricing table covers 9 account options across the CFDs market. Prices shown 
 | Classic | $50K | $128 | $121.6 | 5% off | PFD |
 | Classic | $100K | $269 | $255.6 | 5% off | PFD |
 | Daily | $10K | $99 | $94.1 | 5% off | PFD |
-| Daily | $25K | $199 | $189 | 5% off | PFD |
+| Daily | $25K | $169 | $189 | 5% off | PFD |
 | Daily | $50K | $329 | $312.6 | 5% off | PFD |
 | Spark | $10K | $44 | $35.2 | 20% off | PFD |
 | Spark | $25K | $74 | $59.2 | 20% off | PFD |

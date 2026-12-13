@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13791,
-            "title": "Festive Offer 09: Split Add-On Free",
+            "deal_id": 13819,
+            "title": "Festive Offer No. 10",
             "offer_type": "coupon",
-            "discount_value": "30%",
+            "discount_value": "35%",
             "scope": [
-                "Eligible Accounts - Pass Now, Pay Later Excluded"
+                "One-Phase Pro Accounts"
             ],
-            "date_published": "2026-12-11",
-            "date_exp": "2026-12-12 04:00 (ended)",
+            "date_published": "2026-12-12",
+            "date_exp": "2026-12-13",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/"
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/"
         },
         "deal_count": {
-            "total": 48,
-            "this_year": 42,
+            "total": 49,
+            "this_year": 43,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -312,7 +312,7 @@
                 "Instant, Instant Pro, 1 Phase, Flex, Pro, Every Size"
             ],
             "date_published": "2026-12-03",
-            "date_exp": "2026-12-12 23:59",
+            "date_exp": "2026-12-12 23:59 (ended)",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/"
         },
@@ -708,7 +708,7 @@
                 "Entire Cart (Evaluations And The Optional 90/10 Profit Split Upgrade); Lower Trading Fees Apply Automatically To Turbo, Pro And Classic Accounts"
             ],
             "date_published": "2026-11-27",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/"
         },
@@ -1160,21 +1160,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13484,
-            "title": "Black Friday: 25% Off 1-Step & 2-Step",
+            "deal_id": 13821,
+            "title": "Christmas Offer Open",
             "offer_type": "coupon",
-            "discount_value": "25%",
+            "discount_value": "20%",
             "scope": [
-                "1-Step Challenges, 2-Step Challenges, Evaluations"
+                "Standard Challenges, Instant Funding And Access Program"
             ],
-            "date_published": "2026-11-26",
-            "date_exp": "Ended",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/"
+            "date_published": "2026-12-12",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/"
         },
         "deal_count": {
-            "total": 29,
-            "this_year": 12,
+            "total": 30,
+            "this_year": 13,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/forexive",
@@ -1354,7 +1354,7 @@
         "prop_firm": "Phoenix Trader Funding",
         "slug": "phoenix-trader-funding",
         "code": "PFD",
-        "discount": "40%",
+        "discount": "30%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
@@ -1366,7 +1366,7 @@
                 "Daily Challenges, Spark Challenges"
             ],
             "date_published": "2026-11-25",
-            "date_exp": "2026-12-12 17:59",
+            "date_exp": "2026-12-12 17:59 (ended)",
             "event": "Black Friday",
             "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/"
         },
@@ -1465,7 +1465,7 @@
                 "Evaluations"
             ],
             "date_published": "2026-12-06",
-            "date_exp": "2026-12-12",
+            "date_exp": "2026-12-12 (ended)",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/"
         },
@@ -1552,25 +1552,25 @@
         "prop_firm": "NYS Markets",
         "slug": "nys-markets",
         "code": "PFD",
-        "discount": "65%",
+        "discount": "75%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13815,
-            "title": "Standing Saving Open",
+            "deal_id": 13823,
+            "title": "Discount Increased",
             "offer_type": "coupon",
-            "discount_value": "65%",
+            "discount_value": "75%",
             "scope": [
                 "All Accounts"
             ],
             "date_published": "2026-12-12",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/"
+            "post_url": "https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/"
         },
         "deal_count": {
-            "total": 4,
-            "this_year": 4,
+            "total": 5,
+            "this_year": 5,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/nys-markets",

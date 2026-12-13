@@ -18,6 +18,26 @@ The best current Trade The Pool discount is 10% off with code WWS4GW at checkout
 - Firm page: https://propfirmdiscount.com/prop-firm/trade-the-pool/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Trade The Pool challenge account pricing
+
+The Trade The Pool discount code WWS4GW offers 10% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 11 account options across the Stocks market. Prices shown include the discount applied using code WWS4GW. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Day Trade - Beginner (FLEX) | $5K | $59 | $53.1 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $25K | $120 | $108 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $50K | $285 | $256.5 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $100K | $545 | $490.5 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $200K | $1475 | $1327.5 | 10% off | WWS4GW |
+| Day Trade - Advanced (Edge) | $50K | $156 | $140.4 | 10% off | WWS4GW |
+| Day Trade - Advanced (Edge) | $100K | $266 | $239.4 | 10% off | WWS4GW |
+| Swing (FLEX) | $2K | $87 | $78.3 | 10% off | WWS4GW |
+| Swing (FLEX) | $10K | $420 | $378 | 10% off | WWS4GW |
+| Swing (FLEX) | $20K | $670 | $603 | 10% off | WWS4GW |
+| Swing (FLEX) | $40K | $1240 | $1116 | 10% off | WWS4GW |
+
 ## Most recent deal (ended): Trade The Pool: 15% Off, Applied Automatically
 
 - Deal last verified: 2026-11-25

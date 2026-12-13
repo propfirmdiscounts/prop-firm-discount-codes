@@ -18,6 +18,32 @@ The best current Funding Your Trades discount is 2% off with code PFD at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/funding-your-trades/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Funding Your Trades challenge account pricing
+
+The Funding Your Trades discount code PFD offers 2% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Step Prime | $5K | $64 | $62.7 | 2% off | PFD |
+| 1-Step Prime | $10K | $123 | $120.5 | 2% off | PFD |
+| 1-Step Prime | $25K | $229 | $224.4 | 2% off | PFD |
+| 1-Step Prime | $50K | $314 | $307.7 | 2% off | PFD |
+| 1-Step Prime | $100K | $472.5 | $463.1 | 2% off | PFD |
+| 1-Step Prime | $200K | $892 | $874.2 | 2% off | PFD |
+| 2-Step Prime | $5K | $44.1 | $43.2 | 2% off | PFD |
+| 2-Step Prime | $10K | $104 | $101.9 | 2% off | PFD |
+| 2-Step Prime | $25K | $209 | $204.8 | 2% off | PFD |
+| 2-Step Prime | $50K | $284 | $278.3 | 2% off | PFD |
+| 2-Step Prime | $100K | $449 | $440 | 2% off | PFD |
+| 2-Step Prime | $200K | $792 | $776.2 | 2% off | PFD |
+| Instant Prime | $5K | $138 | $135.2 | 2% off | PFD |
+| Instant Prime | $10K | $248 | $243 | 2% off | PFD |
+| Instant Prime | $25K | $319 | $312.6 | 2% off | PFD |
+| Instant Prime | $50K | $604 | $591.9 | 2% off | PFD |
+| Instant Prime | $100K | $977.5 | $958 | 2% off | PFD |
+
 ## Most recent deal (ended): Funding Your Trades Cyber Monday: 55% Off Everything
 
 - Deal last verified: 2026-11-30

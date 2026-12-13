@@ -18,12 +18,68 @@ The best current Atlas Funded discount is 50% off with code PFD at checkout, ver
 - Firm page: https://propfirmdiscount.com/prop-firm/atlas-funded/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: Atlas Funded Deal: 40% Off Evaluations in December
+## Atlas Funded challenge account pricing
+
+The Atlas Funded discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 48 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Instant | $5K | $61 | $30.5 | 50% off | PFD |
+| Forex/CFD | Instant | $10K | $97 | $48.5 | 50% off | PFD |
+| Forex/CFD | Instant | $25K | $186 | $93 | 50% off | PFD |
+| Forex/CFD | Instant | $50K | $381 | $190.5 | 50% off | PFD |
+| Forex/CFD | Instant | $100K | $635 | $317.5 | 50% off | PFD |
+| Forex/CFD | Instant | $200K | $969 | $484.5 | 50% off | PFD |
+| Forex/CFD | Instant | $300K | $1379 | $689.5 | 50% off | PFD |
+| Forex/CFD | Instant | $400K | $1826 | $913 | 50% off | PFD |
+| Forex/CFD | Access | $5K | $57 | $28.5 | 50% off | PFD |
+| Forex/CFD | Access | $10K | $93 | $46.5 | 50% off | PFD |
+| Forex/CFD | Access | $25K | $181 | $90.5 | 50% off | PFD |
+| Forex/CFD | Access | $50K | $268 | $134 | 50% off | PFD |
+| Forex/CFD | Access | $100K | $497 | $248.5 | 50% off | PFD |
+| Forex/CFD | Access | $200K | $950 | $475 | 50% off | PFD |
+| Forex/CFD | Access | $300K | $1452 | $726 | 50% off | PFD |
+| Forex/CFD | Access | $400K | $1744 | $872 | 50% off | PFD |
+| Forex/CFD | 1-Step | $5K | $61 | $30.5 | 50% off | PFD |
+| Forex/CFD | 1-Step | $10K | $97 | $48.5 | 50% off | PFD |
+| Forex/CFD | 1-Step | $25K | $186 | $93 | 50% off | PFD |
+| Forex/CFD | 1-Step | $50K | $284 | $142 | 50% off | PFD |
+| Forex/CFD | 1-Step | $100K | $478 | $239 | 50% off | PFD |
+| Forex/CFD | 1-Step | $200K | $867 | $433.5 | 50% off | PFD |
+| Forex/CFD | 2-Step | $5K | $43 | $21.5 | 50% off | PFD |
+| Forex/CFD | 2-Step | $10K | $79 | $39.5 | 50% off | PFD |
+| Forex/CFD | 2-Step | $25K | $160 | $80 | 50% off | PFD |
+| Forex/CFD | 2-Step | $50K | $240 | $120 | 50% off | PFD |
+| Forex/CFD | 2-Step | $100K | $443 | $221.5 | 50% off | PFD |
+| Forex/CFD | 2-Step | $200K | $816 | $408 | 50% off | PFD |
+| Futures | Atlas Standard | $25K | $105 | $52.5 | 50% off | PFD |
+| Futures | Atlas Standard | $50K | $169 | $84.5 | 50% off | PFD |
+| Futures | Atlas Standard | $100K | $269 | $134.5 | 50% off | PFD |
+| Futures | Atlas Standard | $150K | $359 | $179.5 | 50% off | PFD |
+| Futures | Atlas Apex | $25K | $89 | $44.5 | 50% off | PFD |
+| Futures | Atlas Apex | $50K | $155 | $77.5 | 50% off | PFD |
+| Futures | Atlas Apex | $100K | $239 | $119.5 | 50% off | PFD |
+| Futures | Atlas Apex | $150K | $339 | $169.5 | 50% off | PFD |
+| Futures | Atlas Daily | $25K | $85 | $42.5 | 50% off | PFD |
+| Futures | Atlas Daily | $50K | $129 | $64.5 | 50% off | PFD |
+| Futures | Atlas Daily | $100K | $199 | $99.5 | 50% off | PFD |
+| Futures | Atlas Daily | $150K | $279 | $139.5 | 50% off | PFD |
+| Futures | Atlas Direct | $25K | $349 | $174.5 | 50% off | PFD |
+| Futures | Atlas Direct | $50K | $499 | $249.5 | 50% off | PFD |
+| Futures | Atlas Direct | $100K | $649 | $324.5 | 50% off | PFD |
+| Futures | Atlas Direct | $150K | $799 | $399.5 | 50% off | PFD |
+| Futures | Atlas Access Futures | $25K | $174 | $87 | 50% off | PFD |
+| Futures | Atlas Access Futures | $50K | $254 | $127 | 50% off | PFD |
+| Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD |
+| Futures | Atlas Access Futures | $150K | $484 | $242 | 50% off | PFD |
+
+## Most recent deal (ended): Atlas Funded Deal: 40% Off Evaluations in December
 
 - Deal last verified: 2026-12-06
-- Deal ends: 2026-12-12
+- Deal ends: 2026-12-12 (ended)
 - Discount: 40% Off
-- Discount code: DEC
 - Applied to: Evaluations
 - Deal url: https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/
 
@@ -55,7 +111,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-06 | Atlas Funded Deal: 40% Off Evaluations in December | 40% Off | 2026-12-12 | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/ |
+| 2026-12-06 | Atlas Funded Deal: 40% Off Evaluations in December | 40% Off | 2026-12-12 (ended) | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/ |
 | 2026-11-30 | Atlas Funded Cyber Week: 45% Off Evaluations | 45% Off | 2026-12-04 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/ |
 | 2026-11-29 | Atlas Funded Black Friday: 45% Off Evaluations | 45% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/ |
 | 2026-11-27 | Atlas Funded Black Friday: 55% Off Evaluations | 55% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |

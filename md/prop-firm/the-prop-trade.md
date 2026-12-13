@@ -18,6 +18,35 @@ The best current thePropTrade discount is 20% off with code PFD at checkout, ver
 - Firm page: https://propfirmdiscount.com/prop-firm/the-prop-trade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## thePropTrade challenge account pricing
+
+The thePropTrade discount code PFD offers 20% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Instant Zero | $5K | $79 | $63.2 | 20% off | PFD |
+| Instant Zero | $10K | $119 | $95.2 | 20% off | PFD |
+| Instant Zero | $25K | $209 | $167.2 | 20% off | PFD |
+| Instant Zero | $50K | $349 | $279.2 | 20% off | PFD |
+| Instant Zero | $100K | $649 | $519.2 | 20% off | PFD |
+| 1-Step Classic | $5K | $59 | $47.2 | 20% off | PFD |
+| 1-Step Classic | $10K | $99 | $79.2 | 20% off | PFD |
+| 1-Step Classic | $25K | $199 | $159.2 | 20% off | PFD |
+| 1-Step Classic | $50K | $319 | $255.2 | 20% off | PFD |
+| 1-Step Classic | $100K | $599 | $479.2 | 20% off | PFD |
+| 2-Steps Classic | $5K | $55 | $44 | 20% off | PFD |
+| 2-Steps Classic | $10K | $79 | $63.2 | 20% off | PFD |
+| 2-Steps Classic | $25K | $159 | $127.2 | 20% off | PFD |
+| 2-Steps Classic | $50K | $289 | $231.2 | 20% off | PFD |
+| 2-Steps Classic | $100K | $529 | $423.2 | 20% off | PFD |
+| PayFlex Edge | $5K | $38.99 | $31.2 | 20% off | PFD |
+| PayFlex Edge | $10K | $65.99 | $52.8 | 20% off | PFD |
+| PayFlex Edge | $25K | $158.99 | $127.2 | 20% off | PFD |
+| PayFlex Edge | $50K | $278.99 | $223.2 | 20% off | PFD |
+| PayFlex Edge | $100K | $428.99 | $343.2 | 20% off | PFD |
+
 ## Current deal: thePropTrade: 25% Off Instant Zero, 1-Step Classic
 
 - Deal last verified: 2026-12-11

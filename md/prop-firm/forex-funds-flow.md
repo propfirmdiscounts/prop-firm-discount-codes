@@ -18,6 +18,35 @@ The best current Forex Funds Flow discount is 10% off with code PFD at checkout,
 - Firm page: https://propfirmdiscount.com/prop-firm/forex-funds-flow/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Forex Funds Flow challenge account pricing
+
+The Forex Funds Flow discount code PFD offers 10% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Instant Boost | $2.5K | $49 | $44.1 | 10% off | PFD |
+| Instant Boost | $5K | $99 | $89.1 | 10% off | PFD |
+| Instant Boost | $10K | $199 | $179.1 | 10% off | PFD |
+| Instant Boost | $25K | $499 | $449.1 | 10% off | PFD |
+| Instant Boost | $50K | $999 | $899.1 | 10% off | PFD |
+| Instant Static | $5K | $179 | $161.1 | 10% off | PFD |
+| Instant Static | $10K | $379 | $341.1 | 10% off | PFD |
+| Instant Static | $25K | $1099 | $989.1 | 10% off | PFD |
+| Instant Static | $50K | $2399 | $2159.1 | 10% off | PFD |
+| Instant Static | $100K | $4799 | $4319.1 | 10% off | PFD |
+| 1 Step Challenge | $5K | $59 | $53.1 | 10% off | PFD |
+| 1 Step Challenge | $10K | $99 | $89.1 | 10% off | PFD |
+| 1 Step Challenge | $25K | $189 | $170.1 | 10% off | PFD |
+| 1 Step Challenge | $50K | $319 | $287.1 | 10% off | PFD |
+| 1 Step Challenge | $100K | $529 | $476.1 | 10% off | PFD |
+| 2 Step Challenge | $5K | $49 | $44.1 | 10% off | PFD |
+| 2 Step Challenge | $10K | $89 | $80.1 | 10% off | PFD |
+| 2 Step Challenge | $25K | $159 | $143.1 | 10% off | PFD |
+| 2 Step Challenge | $50K | $289 | $260.1 | 10% off | PFD |
+| 2 Step Challenge | $100K | $499 | $449.1 | 10% off | PFD |
+
 ## Most recent deal (ended): Forex Funds Flow: 15% Off All Programs
 
 - Deal last verified: 2026-06-12

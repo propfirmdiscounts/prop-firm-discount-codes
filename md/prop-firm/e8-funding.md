@@ -22,22 +22,22 @@ The best current E8 Markets discount is 50% off with code PFDC at checkout, veri
 
 The E8 Markets discount code PFDC offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 30 account options across CFDs, Perpetual Futures and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
+The pricing table covers 30 account options across Forex/CFD, Perpetual Futures and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| CFDs | E8 One | $100K | $488 | $439.2 | 10% off | PFDC |
-| CFDs | E8 One | $200K | $798 | $718.2 | 10% off | PFDC |
-| CFDs | E8 One | $400K | $1598 | $1438.2 | 10% off | PFDC |
-| CFDs | E8 One | $500K | $1998 | $1798.2 | 10% off | PFDC |
-| CFDs | E8 Pro | $100K | $468 | $421.2 | 10% off | PFDC |
-| CFDs | E8 Pro | $200K | $949 | $854.1 | 10% off | PFDC |
-| CFDs | E8 Pro | $400K | $1999 | $1799.1 | 10% off | PFDC |
-| CFDs | E8 Pro | $500K | $2469 | $2222.1 | 10% off | PFDC |
-| CFDs | E8 Signature | $25K | $110 | $99 | 10% off | PFDC |
-| CFDs | E8 Signature | $50K | $150 | $135 | 10% off | PFDC |
-| CFDs | E8 Signature | $100K | $260 | $234 | 10% off | PFDC |
-| CFDs | E8 Signature | $150K | $390 | $351 | 10% off | PFDC |
+| Forex/CFD | E8 One | $100K | $488 | $439.2 | 10% off | PFDC |
+| Forex/CFD | E8 One | $200K | $798 | $718.2 | 10% off | PFDC |
+| Forex/CFD | E8 One | $400K | $1598 | $1438.2 | 10% off | PFDC |
+| Forex/CFD | E8 One | $500K | $1998 | $1798.2 | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $100K | $468 | $421.2 | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $200K | $949 | $854.1 | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $400K | $1999 | $1799.1 | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $500K | $2469 | $2222.1 | 10% off | PFDC |
+| Forex/CFD | E8 Signature | $25K | $110 | $99 | 10% off | PFDC |
+| Forex/CFD | E8 Signature | $50K | $150 | $135 | 10% off | PFDC |
+| Forex/CFD | E8 Signature | $100K | $260 | $234 | 10% off | PFDC |
+| Forex/CFD | E8 Signature | $150K | $390 | $351 | 10% off | PFDC |
 | Perpetual Futures | E8 One | $100K | $488 | $244 | 50% off | PFDC |
 | Perpetual Futures | E8 One | $200K | $798 | $399 | 50% off | PFDC |
 | Perpetual Futures | E8 One | $400K | $1598 | $799 | 50% off | PFDC |
@@ -46,15 +46,15 @@ The pricing table covers 30 account options across CFDs, Perpetual Futures and F
 | Perpetual Futures | E8 Pro | $200K | $949 | $474.5 | 50% off | PFDC |
 | Perpetual Futures | E8 Pro | $400K | $1999 | $999.5 | 50% off | PFDC |
 | Perpetual Futures | E8 Pro | $500K | $2469 | $1234.5 | 50% off | PFDC |
-| Futures | E8 Signature | $25K | $110 | $88 | 20% off | PFDC |
-| Futures | E8 Signature | $50K | $150 | $120 | 20% off | PFDC |
-| Futures | E8 Signature | $100K | $260 | $208 | 20% off | PFDC |
-| Futures | E8 Signature | $150K | $390 | $312 | 20% off | PFDC |
+| Futures | E8 Signature | $25K | $120 | $88 | 20% off | PFDC |
+| Futures | E8 Signature | $50K | $170 | $120 | 20% off | PFDC |
+| Futures | E8 Signature | $100K | $280 | $208 | 20% off | PFDC |
+| Futures | E8 Signature | $150K | $450 | $312 | 20% off | PFDC |
 | Futures | E8 Zero MAX | $50K | $328 | $213.2 | 35% off | PFDC |
 | Futures | E8 Zero MAX | $100K | $588 | $382.2 | 35% off | PFDC |
 | Futures | E8 Zero MAX | $200K | $1088 | $707.2 | 35% off | PFDC |
-| Futures | E8 Zero Starter | $50K | $178 | $115.7 | 35% off | PFDC |
-| Futures | E8 Zero Starter | $100K | $278 | $180.7 | 35% off | PFDC |
+| Futures | E8 Zero Starter | $50K | $218 | $115.7 | 35% off | PFDC |
+| Futures | E8 Zero Starter | $100K | $338 | $180.7 | 35% off | PFDC |
 | Futures | E8 Zero Starter | $200K | $558 | $362.7 | 35% off | PFDC |
 
 ## Most recent deal (ended): E8 Markets Black Friday Sale Extended: 53% Off (code PFDC)

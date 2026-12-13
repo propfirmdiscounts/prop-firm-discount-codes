@@ -1,8 +1,8 @@
-# NYS Markets: 65% Off All Accounts (code PFD)
+# NYS Markets Discount Increased: 75% Off Accounts (code PFD)
 
-NYS Markets is offering 65% off — discount code **PFD**.
+NYS Markets is offering 75% off — discount code **PFD**.
 
-> NYS Markets verified 12 Dec 2026: 65% off all accounts with code PFD, an open standing window below recent seasonal peaks across the range.
+> NYS Markets verified 13 Dec 2026: discount increased from 65% to 75% off all accounts with code PFD, the best standing rate to date.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
@@ -10,11 +10,11 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: NYS Markets
 - Firm page: https://propfirmdiscount.com/prop-firm/nys-markets/
-- Summary: Verified 12 Dec 2026, NYS Markets offers 65% off all accounts using code PFD, with no fixed end date stated for the window.
-- Discount: 65% Off
+- Summary: Verified 13 Dec 2026, NYS Markets increased its discount to 75% off all accounts using code PFD, up from the recent 65% standing rate.
+- Discount: 75% Off
 - Discount code: PFD
 - Applied to: All accounts
-- Deal url: https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/
+- Deal url: https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
@@ -22,17 +22,18 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
+| [NYS Markets: 65% Off All Accounts](https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/) | - | 65% Off | 2026-12-12 (ended) |
 | [NYS Markets Final 24 Hours: 70% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-final-24-hours-70-off-accounts/) | Flash Sale | 70% Off | 2026-12-08 (ended) |
 | [NYS Markets Cyber Monday: 75% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-cyber-monday-75-off-all-accounts/) | Cyber Monday | 75% Off | 2026-12-10 (ended) |
 | [NYS Markets Black Friday: 70% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/) | Black Friday | 70% Off | Ended |
 
 ## Frequently Asked Questions
 
-**What does the NYS Markets offer cover?**
+**What changed in the NYS Markets discount?**
 
-It covers 65% off all accounts, with one rate across the stated range.
+The standing discount increased from 65% off to 75% off all accounts, verified on 13 December 2026.
 
-**When does the window end?**
+**When does the new rate end?**
 
 No fixed end date is stated, so check the current status before planning a purchase around the rate.
 
@@ -42,7 +43,7 @@ Choose the account, enter the code in the code field at checkout, then confirm t
 
 **How does it compare with recent offers?**
 
-Recent seasonal peaks reached 70% off and 75% off. This 65% rate sits below them, with an open window instead of a dated deadline.
+Recent pricing sat at 65% off standing and 70% off pre-launch. Cyber Monday also reached 75% off with a free account, so this is the joint-highest headline rate and the best standing rate to date.
 
 **What is the firm's Trustpilot rating?**
 

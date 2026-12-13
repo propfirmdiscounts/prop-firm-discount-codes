@@ -18,12 +18,11 @@ CK PropFirm currently lists 57 deals (56 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/ckcapital
 - Firm page: https://propfirmdiscount.com/prop-firm/ckcapital/
 
-## Current deal: CK PropFirm 85% Off Challenges – Offer Kept Live
+## Most recent deal (ended): CK PropFirm 85% Off Challenges – Offer Kept Live
 
 - Deal last verified: 2026-12-08
-- Deal ends: Limited time
+- Deal ends: 2026-12-12 (ended)
 - Discount: 85% Off
-- Discount code: CK85
 - Applied to: Challenges, Evaluations
 - Deal url: https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/
 
@@ -59,7 +58,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-08 | CK PropFirm 85% Off Challenges – Offer Kept Live | 85% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/ |
+| 2026-12-08 | CK PropFirm 85% Off Challenges – Offer Kept Live | 85% Off | 2026-12-12 (ended) | - | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/ |
 | 2026-11-30 | CK PropFirm Cyber Monday: 70% Off + Free Reset | 70% Off | 2026-12-02 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/ |
 | 2026-11-25 | CK PropFirm Black Friday: 30% Off All Challenges | 30% Off | 2026-11-29 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/ |
 | 2026-11-16 | CK PropFirm Flash Sale: 85% Off All Evaluations | 85% Off | Ended | Flash Sale | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-flash-85-off-evaluations/ |

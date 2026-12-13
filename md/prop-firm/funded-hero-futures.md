@@ -18,6 +18,45 @@ The best current Funded Hero Futures discount is 65% off with code PFD at checko
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-hero-futures/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Funded Hero Futures challenge account pricing
+
+The Funded Hero Futures discount code PFD offers 65% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 30 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Hero ZERO 1 Step | $25K | $209 | $73.2 | 65% off | PFD |
+| Hero ZERO 1 Step | $50K | $314 | $109.9 | 65% off | PFD |
+| Hero ZERO 1 Step | $75K | $398 | $139.3 | 65% off | PFD |
+| Hero ZERO 1 Step | $100K | $524 | $183.4 | 65% off | PFD |
+| Hero ZERO 1 Step | $150K | $681 | $238.4 | 65% off | PFD |
+| Hero ZERO 2 Step | $50K | $198 | $69.3 | 65% off | PFD |
+| Hero ZERO 2 Step | $75K | $230 | $80.5 | 65% off | PFD |
+| Hero ZERO 2 Step | $100K | $282 | $98.7 | 65% off | PFD |
+| Hero ZERO 2 Step | $150K | $387 | $135.5 | 65% off | PFD |
+| Hero ZERO 2 Step | $200K | $450 | $157.5 | 65% off | PFD |
+| Hero ONE 1 Step | $25K | $93 | $32.6 | 65% off | PFD |
+| Hero ONE 1 Step | $50K | $146 | $51.1 | 65% off | PFD |
+| Hero ONE 1 Step | $75K | $261 | $91.4 | 65% off | PFD |
+| Hero ONE 1 Step | $100K | $314 | $109.9 | 65% off | PFD |
+| Hero ONE 1 Step | $150K | $450 | $157.5 | 65% off | PFD |
+| Hero ONE 2 Step | $50K | $93 | $32.6 | 65% off | PFD |
+| Hero ONE 2 Step | $75K | $135 | $47.3 | 65% off | PFD |
+| Hero ONE 2 Step | $100K | $177 | $62 | 65% off | PFD |
+| Hero ONE 2 Step | $150K | $282 | $98.7 | 65% off | PFD |
+| Hero ONE 2 Step | $200K | $345 | $120.8 | 65% off | PFD |
+| Hero Live | $10K | $368 | $128.8 | 65% off | PFD |
+| Hero Live | $25K | $630 | $220.5 | 65% off | PFD |
+| Hero Live | $50K | $891 | $311.9 | 65% off | PFD |
+| Hero Live | $75K | $1048 | $366.8 | 65% off | PFD |
+| Hero Live | $100K | $1365 | $477.8 | 65% off | PFD |
+| Hero Live | $150K | $1679 | $587.7 | 65% off | PFD |
+| Hero X | $25K | $221 | $77.4 | 65% off | PFD |
+| Hero X | $50K | $388 | $135.8 | 65% off | PFD |
+| Hero X | $100K | $743 | $260.1 | 65% off | PFD |
+| Hero X | $150K | $1110 | $388.5 | 65% off | PFD |
+
 ## Most recent deal (ended): Funded Hero Futures: 70% Off Futures Accounts (code PFD)
 
 - Deal last verified: 2026-11-25

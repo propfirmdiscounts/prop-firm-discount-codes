@@ -20,12 +20,57 @@ The best current TX3 Funding discount is 25% off with code PFD1 at checkout, ver
 - Firm page: https://propfirmdiscount.com/prop-firm/tx3-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: TX3 Funding Winter Sale: 25% Off Every Account
+## TX3 Funding challenge account pricing
+
+The TX3 Funding discount code PFD1 offers 25% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 37 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFD1. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Instant Standard | $7.5K | $65 | $48.8 | 25% off | PFD1 |
+| Forex/CFD | Instant Standard | $10K | $95 | $71.3 | 25% off | PFD1 |
+| Forex/CFD | Instant Standard | $25K | $190 | $142.5 | 25% off | PFD1 |
+| Forex/CFD | Instant Standard | $50K | $285 | $213.8 | 25% off | PFD1 |
+| Forex/CFD | Instant Standard | $100K | $475 | $356.3 | 25% off | PFD1 |
+| Forex/CFD | Instant Pro | $100K | $250 | $187.5 | 25% off | PFD1 |
+| Forex/CFD | Instant Pro | $10K | $50 | $37.5 | 25% off | PFD1 |
+| Forex/CFD | Instant Pro | $25K | $100 | $75 | 25% off | PFD1 |
+| Forex/CFD | Instant Pro | $50K | $150 | $112.5 | 25% off | PFD1 |
+| Forex/CFD | 1 Phase | $100K | $479 | $359.3 | 25% off | PFD1 |
+| Forex/CFD | 1 Phase | $5K | $49 | $36.8 | 25% off | PFD1 |
+| Forex/CFD | 1 Phase | $10K | $99 | $74.3 | 25% off | PFD1 |
+| Forex/CFD | 1 Phase | $25K | $189 | $141.8 | 25% off | PFD1 |
+| Forex/CFD | 1 Phase | $50K | $289 | $216.8 | 25% off | PFD1 |
+| Forex/CFD | 1 Phase | $200K | $949 | $711.8 | 25% off | PFD1 |
+| Forex/CFD | 1 Phase | $7.5K | $59 | $44.3 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Flex | $100K | $349 | $261.8 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Flex | $10K | $59 | $44.3 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Flex | $25K | $149 | $111.8 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Flex | $50K | $199 | $149.3 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Pro | $100K | $549 | $411.8 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Pro | $5K | $50 | $37.5 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Pro | $10K | $129 | $96.8 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Pro | $25K | $229 | $171.8 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Pro | $50K | $335 | $251.3 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Pro | $200K | $1099 | $824.3 | 25% off | PFD1 |
+| Forex/CFD | 2 Phase Pro | $7.5K | $65 | $48.8 | 25% off | PFD1 |
+| Futures | Instant | $100K | $998 | $748.5 | 25% off | PFD1 |
+| Futures | Instant | $25K | $532 | $399 | 25% off | PFD1 |
+| Futures | Instant | $50K | $765 | $573.8 | 25% off | PFD1 |
+| Futures | Instant | $150K | $1232 | $924 | 25% off | PFD1 |
+| Futures | Core | $100K | $354 | $265.5 | 25% off | PFD1 |
+| Futures | Core | $50K | $214 | $160.5 | 25% off | PFD1 |
+| Futures | Core | $150K | $514 | $385.5 | 25% off | PFD1 |
+| Futures | Prestige | $100K | $434 | $325.5 | 25% off | PFD1 |
+| Futures | Prestige | $50K | $254 | $190.5 | 25% off | PFD1 |
+| Futures | Prestige | $150K | $594 | $445.5 | 25% off | PFD1 |
+
+## Most recent deal (ended): TX3 Funding Winter Sale: 25% Off Every Account
 
 - Deal last verified: 2026-12-03
-- Deal ends: 2026-12-12 23:59
+- Deal ends: 2026-12-12 23:59 (ended)
 - Discount: 25% Off
-- Discount code: WINTER25
 - Applied to: Instant, Instant Pro, 1 Phase, Flex, Pro, every size
 - Deal url: https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/
 
@@ -65,7 +110,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | TX3 Funding Winter Sale: 25% Off Every Account | 25% Off | 2026-12-12 23:59 | - | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/ |
+| 2026-12-03 | TX3 Funding Winter Sale: 25% Off Every Account | 25% Off | 2026-12-12 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/ |
 | 2026-11-26 | TX3 Funding Black Friday: 35% Off Flex & Pro Challenges | 35% Off | 2026-11-30 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/ |
 | 2026-11-26 | TX3 Funding Black Friday: 50% Off Instant & 1 Phase | 50% Off | 2026-11-30 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-instant-1-phase/ |
 | 2026-11-19 | TX3 Funding Black Friday: 50% Off All Accounts | 50% Off | 2026-11-26 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-all-accounts/ |

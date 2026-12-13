@@ -18,6 +18,37 @@ The best current Forexive discount is 30% off with code WHCTXQHRIG at checkout, 
 - Firm page: https://propfirmdiscount.com/prop-firm/forexive/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Forexive challenge account pricing
+
+The Forexive discount code WHCTXQHRIG offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 22 account options across the Forex/CFD market. Prices shown include the discount applied using code WHCTXQHRIG. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Access 1-Step | $5K | $94 | $65.8 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $10K | $154 | $107.8 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $25K | $284 | $198.8 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $50K | $404 | $282.8 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $100K | $704 | $492.8 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $200K | $1204 | $842.8 | 30% off | WHCTXQHRIG |
+| 1-Step | $5K | $39 | $27.3 | 30% off | WHCTXQHRIG |
+| 1-Step | $10K | $59 | $41.3 | 30% off | WHCTXQHRIG |
+| 1-Step | $25K | $109 | $76.3 | 30% off | WHCTXQHRIG |
+| 1-Step | $50K | $209 | $146.3 | 30% off | WHCTXQHRIG |
+| 1-Step | $100K | $319 | $223.3 | 30% off | WHCTXQHRIG |
+| 1-Step | $200K | $599 | $419.3 | 30% off | WHCTXQHRIG |
+| 2-Step | $5K | $29 | $20.3 | 30% off | WHCTXQHRIG |
+| 2-Step | $10K | $49 | $34.3 | 30% off | WHCTXQHRIG |
+| 2-Step | $25K | $99 | $69.3 | 30% off | WHCTXQHRIG |
+| 2-Step | $50K | $189 | $132.3 | 30% off | WHCTXQHRIG |
+| 2-Step | $100K | $299 | $209.3 | 30% off | WHCTXQHRIG |
+| 2-Step | $200K | $549 | $384.3 | 30% off | WHCTXQHRIG |
+| Instant | $1K | $15 | $10.5 | 30% off | WHCTXQHRIG |
+| Instant | $2.5K | $29 | $20.3 | 30% off | WHCTXQHRIG |
+| Instant | $5K | $55 | $38.5 | 30% off | WHCTXQHRIG |
+| Instant | $10K | $79 | $55.3 | 30% off | WHCTXQHRIG |
+
 ## Current deal: Forexive Christmas: 20% Off All Challenges
 
 - Deal last verified: 2026-12-12

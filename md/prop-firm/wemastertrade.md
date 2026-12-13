@@ -18,6 +18,24 @@ The best current WeMasterTrade discount is 30% off with code PFD at checkout, ve
 - Firm page: https://propfirmdiscount.com/prop-firm/wemastertrade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## WeMasterTrade challenge account pricing
+
+The WeMasterTrade discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 9 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Phase Challenge | $10K | $45 | $31.5 | 30% off | PFD |
+| 1-Phase Challenge | $25K | $115 | $80.5 | 30% off | PFD |
+| 1-Phase Challenge | $50K | $225 | $157.5 | 30% off | PFD |
+| Instant Funding (No Challenge) - 51010 | $5K | $55 | $38.5 | 30% off | PFD |
+| Instant Funding (No Challenge) - 51010 | $10K | $95 | $66.5 | 30% off | PFD |
+| Instant Funding (No Challenge) - 51010 | $25K | $245 | $171.5 | 30% off | PFD |
+| Instant Funding (No Challenge) - 51010 | $50K | $425 | $297.5 | 30% off | PFD |
+| Instant Funding (No Challenge) - 51010 | $100K | $820 | $574 | 30% off | PFD |
+| Instant Funding (No Challenge) - 51010 | $200K | $1580 | $1106 | 30% off | PFD |
+
 ## Most recent deal (ended): WeMasterTrade Black Friday: 30% Off All Accounts
 
 - Deal last verified: 2026-11-28

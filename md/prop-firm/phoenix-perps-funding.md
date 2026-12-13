@@ -14,6 +14,30 @@ The best current Phoenix Perpetuals discount is 30% off with code PFD at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Phoenix Perpetuals challenge account pricing
+
+The Phoenix Perpetuals discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 15 account options across the Perps market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Sharp | $5K | $21 | $14.7 | 30% off | PFD |
+| Sharp | $10K | $41 | $28.7 | 30% off | PFD |
+| Sharp | $25K | $107 | $74.9 | 30% off | PFD |
+| Sharp | $50K | $213 | $149.1 | 30% off | PFD |
+| Sharp | $100K | $427 | $298.9 | 30% off | PFD |
+| Steady | $5K | $47 | $32.9 | 30% off | PFD |
+| Steady | $10K | $93 | $65.1 | 30% off | PFD |
+| Steady | $25K | $236 | $165.2 | 30% off | PFD |
+| Steady | $50K | $470 | $329 | 30% off | PFD |
+| Steady | $100K | $927 | $648.9 | 30% off | PFD |
+| Forge | $5K | $69 | $48.3 | 30% off | PFD |
+| Forge | $10K | $137 | $95.9 | 30% off | PFD |
+| Forge | $25K | $343 | $240.1 | 30% off | PFD |
+| Forge | $50K | $686 | $480.2 | 30% off | PFD |
+| Forge | $100K | $1371 | $959.7 | 30% off | PFD |
+
 ## Current deal: Phoenix Perpetuals: 30% Off Every Challenge
 
 - Deal last verified: 2026-12-05

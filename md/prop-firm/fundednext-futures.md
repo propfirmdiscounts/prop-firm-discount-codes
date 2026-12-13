@@ -46,15 +46,15 @@ The pricing table covers 31 account options across CFDs and Futures markets. Pri
 | CFDs | Stellar Instant | $5K | $149.99 | $120 | 20% off | PFDC |
 | CFDs | Stellar Instant | $10K | $299.99 | $240 | 20% off | PFDC |
 | CFDs | Stellar Instant | $20K | $599.99 | $480 | 20% off | PFDC |
-| Futures | Flex | $150K | $490.99 | $259.99 | - | PFDC |
-| Futures | Flex | $100K | $273.99 | $145.13 | - | PFDC |
-| Futures | Flex | $50K | $141.99 | $74.99 | - | PFDC |
-| Futures | Rapid Pro | $100K | $499.98 | $279.99 | - | PFDC |
-| Futures | Rapid Pro | $50K | $299.98 | $159.99 | - | PFDC |
-| Futures | Rapid Pro | $25K | $159.98 | $79.99 | - | PFDC |
-| Futures | Rapid Daily | $100K | $499.98 | $279.99 | - | PFDC |
-| Futures | Rapid Daily | $50K | $299.98 | $159.99 | - | PFDC |
-| Futures | Rapid Daily | $25K | $159.98 | $79.99 | - | PFDC |
+| Futures | Flex | $150K | $490.99 | $259.99 | 20% off | PFDC |
+| Futures | Flex | $100K | $273.99 | $145.13 | 20% off | PFDC |
+| Futures | Flex | $50K | $141.99 | $74.99 | 20% off | PFDC |
+| Futures | Rapid Pro | $100K | $499.98 | $279.99 | 20% off | PFDC |
+| Futures | Rapid Pro | $50K | $299.98 | $159.99 | 20% off | PFDC |
+| Futures | Rapid Pro | $25K | $159.98 | $79.99 | 20% off | PFDC |
+| Futures | Rapid Daily | $100K | $499.98 | $279.99 | 20% off | PFDC |
+| Futures | Rapid Daily | $50K | $299.98 | $159.99 | 20% off | PFDC |
+| Futures | Rapid Daily | $25K | $159.98 | $79.99 | 20% off | PFDC |
 
 ## Most recent deal (ended): FundedNext Futures 50K Direct at $169.99, 40.1% Off
 

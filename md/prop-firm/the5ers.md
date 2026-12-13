@@ -16,6 +16,39 @@ The best current The5ers discount is 5% off with code NKY03MTJGM at checkout, ve
 - Firm page: https://propfirmdiscount.com/prop-firm/the5ers/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## The5ers challenge account pricing
+
+The The5ers discount code NKY03MTJGM offers 5% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 24 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code NKY03MTJGM. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | 1 Step Growth | $5K | $52 | $49.4 | 5% off | NKY03MTJGM |
+| Forex/CFD | 1 Step Growth | $10K | $98 | $93.1 | 5% off | NKY03MTJGM |
+| Forex/CFD | 1 Step Growth | $20K | $189 | $179.6 | 5% off | NKY03MTJGM |
+| Forex/CFD | 1 Step Growth | $50K | $329 | $312.6 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $2.5K | $19 | $18.1 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $5K | $35 | $33.3 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $10K | $69 | $65.6 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $25K | $176 | $167.2 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $50K | $249 | $236.6 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $100K | $405 | $384.8 | 5% off | NKY03MTJGM |
+| Forex/CFD | 3 Step Bootcamp | $20K | $72 | $68.4 | 5% off | NKY03MTJGM |
+| Forex/CFD | 3 Step Bootcamp | $100K | $300 | $285 | 5% off | NKY03MTJGM |
+| Forex/CFD | 3 Step Bootcamp | $250K | $575 | $546.3 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 1 Step | $50K | $179 | $170.1 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 1 Step | $100K | $249 | $236.6 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 2 Steps | $50K | $99 | $94.1 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 2 Steps | $100K | $149 | $141.6 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 2 Steps | $200K | $299 | $284.1 | 5% off | NKY03MTJGM |
+| Futures | Futures Daytrade | $25K | $57 | $54.2 | 5% off | NKY03MTJGM |
+| Futures | Futures Daytrade | $50K | $97 | $92.2 | 5% off | NKY03MTJGM |
+| Futures | Futures Swing | $25K | $67 | $63.7 | 5% off | NKY03MTJGM |
+| Futures | Futures Swing | $50K | $117 | $111.2 | 5% off | NKY03MTJGM |
+| Futures | Summer Plan Futures | $25K | $653 | $620.4 | 5% off | NKY03MTJGM |
+| Futures | Summer Plan Futures | $50K | $94 | $89.3 | 5% off | NKY03MTJGM |
+
 ## Most recent deal (ended): The5ers New Year Offer: $2.5K High Stakes Account for $12
 
 - Deal last verified: 2025-12-22

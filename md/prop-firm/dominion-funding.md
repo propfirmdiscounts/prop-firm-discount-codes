@@ -18,6 +18,45 @@ The best current Dominion Funding discount is 5% off with code PFD5PC at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/dominion-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Dominion Funding challenge account pricing
+
+The Dominion Funding discount code PFD5PC offers 5% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 30 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD5PC. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Step Lite | $7.5K | $79 | $75.1 | 5% off | PFD5PC |
+| 1-Step Lite | $12.5K | $129 | $122.6 | 5% off | PFD5PC |
+| 1-Step Lite | $25K | $249 | $236.6 | 5% off | PFD5PC |
+| 1-Step Lite | $50K | $369 | $350.6 | 5% off | PFD5PC |
+| 1-Step Lite | $100K | $549 | $521.6 | 5% off | PFD5PC |
+| 1-Step Standard | $7.5K | $75 | $71.3 | 5% off | PFD5PC |
+| 1-Step Standard | $12.5K | $129 | $122.6 | 5% off | PFD5PC |
+| 1-Step Standard | $25K | $210 | $199.5 | 5% off | PFD5PC |
+| 1-Step Standard | $50K | $325 | $308.8 | 5% off | PFD5PC |
+| 1-Step Standard | $100K | $565 | $536.8 | 5% off | PFD5PC |
+| 1-Step Swing | $7.5K | $75 | $71.3 | 5% off | PFD5PC |
+| 1-Step Swing | $12.5K | $125 | $118.8 | 5% off | PFD5PC |
+| 1-Step Swing | $25K | $210 | $199.5 | 5% off | PFD5PC |
+| 1-Step Swing | $50K | $325 | $308.8 | 5% off | PFD5PC |
+| 1-Step Swing | $100K | $565 | $536.8 | 5% off | PFD5PC |
+| 2-Step Standard | $7.5K | $69 | $65.6 | 5% off | PFD5PC |
+| 2-Step Standard | $12.5K | $109 | $103.6 | 5% off | PFD5PC |
+| 2-Step Standard | $25K | $189 | $179.6 | 5% off | PFD5PC |
+| 2-Step Standard | $50K | $295 | $280.3 | 5% off | PFD5PC |
+| 2-Step Standard | $100K | $559 | $531.1 | 5% off | PFD5PC |
+| 2-Step Swing | $7.5K | $69 | $65.6 | 5% off | PFD5PC |
+| 2-Step Swing | $12.5K | $109 | $103.6 | 5% off | PFD5PC |
+| 2-Step Swing | $25K | $189 | $179.6 | 5% off | PFD5PC |
+| 2-Step Swing | $50K | $295 | $280.3 | 5% off | PFD5PC |
+| 2-Step Swing | $100K | $599 | $569.1 | 5% off | PFD5PC |
+| Instant | $7.5K | $145 | $137.8 | 5% off | PFD5PC |
+| Instant | $12.5K | $269 | $255.6 | 5% off | PFD5PC |
+| Instant | $25K | $398 | $378.1 | 5% off | PFD5PC |
+| Instant | $50K | $699 | $664.1 | 5% off | PFD5PC |
+| Instant | $100K | $997 | $947.2 | 5% off | PFD5PC |
+
 ## Most recent deal (ended): Dominion Funding Black Friday 40% Off Every Evaluation
 
 - Deal last verified: 2026-11-05

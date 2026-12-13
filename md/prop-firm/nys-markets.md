@@ -1,9 +1,9 @@
 # NYS Markets Discount Code
 
-The best current NYS Markets discount is 65% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. NYS Markets currently has 4 deals with discount codes.
+The best current NYS Markets discount is 75% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. NYS Markets currently has 5 deals with discount codes.
 
 - Discount code: PFD
-- Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 75% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: NYS Markets
 - Deal last verified: 2026-12-12
@@ -16,22 +16,112 @@ The best current NYS Markets discount is 65% off with code PFD at checkout, veri
 - Firm page: https://propfirmdiscount.com/prop-firm/nys-markets/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Current deal: NYS Markets: 65% Off All Accounts (code PFD)
+## NYS Markets challenge account pricing
+
+The NYS Markets discount code PFD offers 75% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 81 account options across Forex/CFD, Futures, Perps and Stocks markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | One Rule Instant | $2K | $36 | $9 | 75% off | PFD |
+| Forex/CFD | One Rule Instant | $5K | $90 | $22.5 | 75% off | PFD |
+| Forex/CFD | One Rule Instant | $10K | $180 | $45 | 75% off | PFD |
+| Forex/CFD | One Rule Instant | $25K | $450 | $112.5 | 75% off | PFD |
+| Forex/CFD | One Rule Instant | $50K | $900 | $225 | 75% off | PFD |
+| Forex/CFD | One Rule 1-Step | $5K | $158 | $39.5 | 75% off | PFD |
+| Forex/CFD | One Rule 1-Step | $10K | $318 | $79.5 | 75% off | PFD |
+| Forex/CFD | One Rule 1-Step | $25K | $758 | $189.5 | 75% off | PFD |
+| Forex/CFD | One Rule 1-Step | $50K | $1498 | $374.5 | 75% off | PFD |
+| Forex/CFD | 2 Step | $5K | $33 | $8.3 | 75% off | PFD |
+| Forex/CFD | 2 Step | $10K | $63 | $15.8 | 75% off | PFD |
+| Forex/CFD | 2 Step | $25K | $155 | $38.8 | 75% off | PFD |
+| Forex/CFD | 2 Step | $50K | $263 | $65.8 | 75% off | PFD |
+| Forex/CFD | 2 Step | $100K | $488 | $122 | 75% off | PFD |
+| Forex/CFD | Turbo | $5K | $40 | $10 | 75% off | PFD |
+| Forex/CFD | Turbo | $10K | $78 | $19.5 | 75% off | PFD |
+| Forex/CFD | Turbo | $25K | $188 | $47 | 75% off | PFD |
+| Forex/CFD | Turbo | $50K | $323 | $80.8 | 75% off | PFD |
+| Forex/CFD | Turbo | $100K | $588 | $147 | 75% off | PFD |
+| Forex/CFD | Instant | $5K | $80 | $20 | 75% off | PFD |
+| Forex/CFD | Instant | $10K | $133 | $33.3 | 75% off | PFD |
+| Forex/CFD | Instant | $25K | $268 | $67 | 75% off | PFD |
+| Forex/CFD | Instant | $50K | $538 | $134.5 | 75% off | PFD |
+| Forex/CFD | Instant | $100K | $1048 | $262 | 75% off | PFD |
+| Forex/CFD | Instant Daily | $1K | $45 | $11.3 | 75% off | PFD |
+| Forex/CFD | Instant Daily | $2.5K | $95 | $23.8 | 75% off | PFD |
+| Forex/CFD | Instant Daily | $5K | $195 | $48.8 | 75% off | PFD |
+| Forex/CFD | Instant Daily | $10K | $370 | $92.5 | 75% off | PFD |
+| Forex/CFD | Instant Daily | $15K | $495 | $123.8 | 75% off | PFD |
+| Forex/CFD | Instant Daily | $20K | $745 | $186.3 | 75% off | PFD |
+| Futures | One Rule Instant | $5K | $90 | $22.5 | 75% off | PFD |
+| Futures | One Rule Instant | $10K | $180 | $45 | 75% off | PFD |
+| Futures | One Rule Instant | $25K | $450 | $112.5 | 75% off | PFD |
+| Futures | One Rule Instant | $50K | $900 | $225 | 75% off | PFD |
+| Futures | One Rule 1-Step | $5K | $158 | $39.5 | 75% off | PFD |
+| Futures | One Rule 1-Step | $10K | $318 | $79.5 | 75% off | PFD |
+| Futures | One Rule 1-Step | $25K | $758 | $189.5 | 75% off | PFD |
+| Futures | One Rule 1-Step | $50K | $1498 | $374.5 | 75% off | PFD |
+| Futures | Flex | $10K | $90 | $22.5 | 75% off | PFD |
+| Futures | Flex | $25K | $135 | $33.8 | 75% off | PFD |
+| Futures | Flex | $50K | $213 | $53.3 | 75% off | PFD |
+| Futures | Flex | $100K | $338 | $84.5 | 75% off | PFD |
+| Futures | Turbo | $10K | $105 | $26.3 | 75% off | PFD |
+| Futures | Turbo | $25K | $135 | $33.8 | 75% off | PFD |
+| Futures | Turbo | $50K | $188 | $47 | 75% off | PFD |
+| Futures | Turbo | $100K | $268 | $67 | 75% off | PFD |
+| Futures | Instant Daily | $2.5K | $130 | $32.5 | 75% off | PFD |
+| Futures | Instant Daily | $5K | $238 | $59.5 | 75% off | PFD |
+| Futures | Instant Daily | $10K | $445 | $111.3 | 75% off | PFD |
+| Futures | Instant Daily | $15K | $645 | $161.3 | 75% off | PFD |
+| Futures | Instant Daily | $20K | $920 | $230 | 75% off | PFD |
+| Perps | One Rule Instant | $1K | $20 | $5 | 75% off | PFD |
+| Perps | One Rule Instant | $5K | $90 | $22.5 | 75% off | PFD |
+| Perps | One Rule Instant | $10K | $180 | $45 | 75% off | PFD |
+| Perps | One Rule Instant | $25K | $450 | $112.5 | 75% off | PFD |
+| Perps | One Rule Instant | $50K | $900 | $225 | 75% off | PFD |
+| Perps | 1 Step | $2.5K | $110 | $27.5 | 75% off | PFD |
+| Perps | 1 Step | $5K | $188 | $47 | 75% off | PFD |
+| Perps | 1 Step | $10K | $360 | $90 | 75% off | PFD |
+| Perps | 1 Step | $25K | $848 | $212 | 75% off | PFD |
+| Perps | 1 Step | $50K | $1698 | $424.5 | 75% off | PFD |
+| Perps | 2 Step | $2.5K | $88 | $22 | 75% off | PFD |
+| Perps | 2 Step | $5K | $148 | $37 | 75% off | PFD |
+| Perps | 2 Step | $10K | $295 | $73.8 | 75% off | PFD |
+| Perps | 2 Step | $25K | $720 | $180 | 75% off | PFD |
+| Perps | 2 Step | $50K | $1398 | $349.5 | 75% off | PFD |
+| Perps | Instant Daily | $1K | $58 | $14.5 | 75% off | PFD |
+| Perps | Instant Daily | $2.5K | $120 | $30 | 75% off | PFD |
+| Perps | Instant Daily | $5K | $245 | $61.3 | 75% off | PFD |
+| Perps | Instant Daily | $10K | $463 | $115.8 | 75% off | PFD |
+| Perps | Instant Daily | $15K | $620 | $155 | 75% off | PFD |
+| Perps | Instant Daily | $20K | $933 | $233.3 | 75% off | PFD |
+| Stocks | The Bee | $10K | $439 | $109.8 | 75% off | PFD |
+| Stocks | The Bee | $25K | $599 | $149.8 | 75% off | PFD |
+| Stocks | The Bee | $50K | $939 | $234.8 | 75% off | PFD |
+| Stocks | The Bee | $100K | $1619 | $404.8 | 75% off | PFD |
+| Stocks | Thunder | $10K | $99 | $24.8 | 75% off | PFD |
+| Stocks | Thunder | $25K | $219 | $54.8 | 75% off | PFD |
+| Stocks | Thunder | $50K | $399 | $99.8 | 75% off | PFD |
+| Stocks | Thunder | $100K | $779 | $194.8 | 75% off | PFD |
+| Stocks | Thunder | $150K | $1059 | $264.8 | 75% off | PFD |
+
+## Current deal: NYS Markets Discount Increased: 75% Off Accounts (code PFD)
 
 - Deal last verified: 2026-12-12
 - Deal ends: Limited time
-- Discount: 65% Off
+- Discount: 75% Off
 - Discount code: PFD
 - Applied to: All accounts
-- Deal url: https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/
+- Deal url: https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/
 
 ## NYS Markets deal FAQ
 
-**What does the NYS Markets offer cover?**
+**What changed in the NYS Markets discount?**
 
-It covers 65% off all accounts, with one rate across the stated range.
+The standing discount increased from 65% off to 75% off all accounts, verified on 13 December 2026.
 
-**When does the window end?**
+**When does the new rate end?**
 
 No fixed end date is stated, so check the current status before planning a purchase around the rate.
 
@@ -41,7 +131,7 @@ Choose the account, enter the code in the code field at checkout, then confirm t
 
 **How does it compare with recent offers?**
 
-Recent seasonal peaks reached 70% off and 75% off. This 65% rate sits below them, with an open window instead of a dated deadline.
+Recent pricing sat at 65% off standing and 70% off pre-launch. Cyber Monday also reached 75% off with a free account, so this is the joint-highest headline rate and the best standing rate to date.
 
 **What is the firm's Trustpilot rating?**
 
@@ -53,7 +143,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-12 | NYS Markets: 65% Off All Accounts (code PFD) | 65% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/ |
+| 2026-12-12 | NYS Markets Discount Increased: 75% Off Accounts (code PFD) | 75% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/ |
+| 2026-12-12 | NYS Markets: 65% Off All Accounts (code PFD) | 65% Off | 2026-12-12 (ended) | - | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/ |
 | 2026-12-07 | NYS Markets Final 24 Hours: 70% Off (code PFD) | 70% Off | 2026-12-08 (ended) | Flash Sale | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-final-24-hours-70-off-accounts/ |
 | 2026-11-30 | NYS Markets Cyber Monday: 75% Off (code PFD) | 75% Off | 2026-12-10 (ended) | Cyber Monday | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-cyber-monday-75-off-all-accounts/ |
 | 2026-11-13 | NYS Markets Black Friday: 70% Off (code PFD) | 70% Off | Ended | Black Friday | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/ |

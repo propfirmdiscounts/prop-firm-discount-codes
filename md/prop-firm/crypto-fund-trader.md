@@ -16,6 +16,27 @@ The best current Crypto Fund Trader discount is 5% off with code platinum5 at ch
 - Firm page: https://propfirmdiscount.com/prop-firm/crypto-fund-trader/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Crypto Fund Trader challenge account pricing
+
+The Crypto Fund Trader discount code platinum5 offers 5% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 12 account options across the Crypto market. Prices shown include the discount applied using code platinum5. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1 Phase | $5K | $39 | $37.1 | 5% off | platinum5 |
+| 1 Phase | $10K | $79 | $75.1 | 5% off | platinum5 |
+| 1 Phase | $25K | $179 | $170.1 | 5% off | platinum5 |
+| 1 Phase | $50K | $349 | $331.6 | 5% off | platinum5 |
+| 1 Phase | $100K | $689 | $654.6 | 5% off | platinum5 |
+| 1 Phase | $200K | $1299 | $1234.1 | 5% off | platinum5 |
+| 2 Phases | $5K | $58 | $55.1 | 5% off | platinum5 |
+| 2 Phases | $10K | $110 | $104.5 | 5% off | platinum5 |
+| 2 Phases | $25K | $240 | $228 | 5% off | platinum5 |
+| 2 Phases | $50K | $389 | $369.6 | 5% off | platinum5 |
+| 2 Phases | $100K | $660 | $627 | 5% off | platinum5 |
+| 2 Phases | $200K | $1250 | $1187.5 | 5% off | platinum5 |
+
 ## Current deal: Crypto Fund Trader: 10% Off CFT Challenges, 4 Years
 
 - Deal last verified: 2026-12-05

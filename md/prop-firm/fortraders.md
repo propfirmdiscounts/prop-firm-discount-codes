@@ -16,6 +16,46 @@ The best current For Traders discount is 15% off with code NR14VUWO42 at checkou
 - Firm page: https://propfirmdiscount.com/prop-firm/fortraders/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## For Traders challenge account pricing
+
+The For Traders discount code NR14VUWO42 offers 15% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 31 account options across Forex/CFD and Perps markets. Prices shown include the discount applied using code NR14VUWO42. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Pay After Pass | $25K | $29 | $24.7 | 15% off | NR14VUWO42 |
+| Forex/CFD | Pay After Pass | $50K | $39 | $33.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Pay After Pass | $100K | $49 | $41.7 | 15% off | NR14VUWO42 |
+| Forex/CFD | Pay After Pass | $200K | $69 | $58.7 | 15% off | NR14VUWO42 |
+| Forex/CFD | Fast | $6K | $49 | $41.7 | 15% off | NR14VUWO42 |
+| Forex/CFD | Fast | $15K | $99 | $84.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Fast | $25K | $179 | $152.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Fast | $50K | $249 | $211.7 | 15% off | NR14VUWO42 |
+| Forex/CFD | Fast | $100K | $469 | $398.7 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant | $6K | $138 | $117.3 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant | $15K | $218 | $185.3 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant | $25K | $338 | $287.3 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant | $50K | $558 | $474.3 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant | $100K | $878 | $746.3 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant Pro | $3K | $109 | $92.7 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant Pro | $6K | $219 | $186.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant Pro | $15K | $439 | $373.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Instant Pro | $25K | $839 | $713.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Classic | $6K | $67 | $57 | 15% off | NR14VUWO42 |
+| Forex/CFD | Classic | $15K | $117 | $99.5 | 15% off | NR14VUWO42 |
+| Forex/CFD | Classic | $25K | $219 | $186.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Classic | $50K | $359 | $305.2 | 15% off | NR14VUWO42 |
+| Forex/CFD | Classic | $100K | $599 | $509.2 | 15% off | NR14VUWO42 |
+| Perps | Pay After Pass | $25K | $29 | $24.7 | 15% off | NR14VUWO42 |
+| Perps | Pay After Pass | $50K | $39 | $33.2 | 15% off | NR14VUWO42 |
+| Perps | Pay After Pass | $100K | $49 | $41.7 | 15% off | NR14VUWO42 |
+| Perps | Pay After Pass | $200K | $69 | $58.7 | 15% off | NR14VUWO42 |
+| Perps | Fast | $5K | $46 | $39.1 | 15% off | NR14VUWO42 |
+| Perps | Fast | $10K | $93 | $79.1 | 15% off | NR14VUWO42 |
+| Perps | Fast | $25K | $235 | $199.8 | 15% off | NR14VUWO42 |
+| Perps | Fast | $50K | $493 | $419.1 | 15% off | NR14VUWO42 |
+
 ## Current deal: For Traders: 30% Off Classic 2-Step This Weekend
 
 - Deal last verified: 2026-12-11

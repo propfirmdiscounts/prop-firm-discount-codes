@@ -22,7 +22,7 @@ The best current ThinkCapital discount is 50% off with code PFD at checkout, ver
 
 The ThinkCapital discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 20 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -41,11 +41,11 @@ The pricing table covers 20 account options across the CFDs market. Prices shown
 | NEXUS | $25K | $139 | $69.5 | 50% off | PFD |
 | NEXUS | $50K | $199 | $99.5 | 50% off | PFD |
 | NEXUS | $100K | $349 | $174.5 | 50% off | PFD |
-| BOLT | $2.5K | $49 | $24.5 | 50% off | PFD |
-| BOLT | $5K | $89 | $44.5 | 50% off | PFD |
-| BOLT | $10K | $159 | $79.5 | 50% off | PFD |
-| BOLT | $25K | $349 | $174.5 | 50% off | PFD |
-| BOLT | $50K | $599 | $299.5 | 50% off | PFD |
+| BOLT | $2.5K | $39 | $19.5 | 50% off | PFD |
+| BOLT | $5K | $71 | $35.5 | 50% off | PFD |
+| BOLT | $10K | $127 | $63.5 | 50% off | PFD |
+| BOLT | $25K | $279 | $139.5 | 50% off | PFD |
+| BOLT | $50K | $479 | $239.5 | 50% off | PFD |
 
 ## Most recent deal (ended): ThinkCapital Cyber Monday: 50% Off Every Account (code PFD)
 

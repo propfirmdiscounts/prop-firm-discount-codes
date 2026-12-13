@@ -22,7 +22,7 @@ The best current FundingTraders discount is 50% off with code PFD at checkout, v
 
 The FundingTraders discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 23 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 23 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -32,11 +32,11 @@ The pricing table covers 23 account options across the CFDs market. Prices shown
 | Instant | $100K | $749 | $374.5 | 50% off | PFD |
 | Instant | $200K | $1349 | $674.5 | 50% off | PFD |
 | Instant | $400K | $2349 | $1174.5 | 50% off | PFD |
-| 2-Step Pro10 | $10K | $119 | $59.5 | 50% off | PFD |
-| 2-Step Pro10 | $25K | $229 | $114.5 | 50% off | PFD |
-| 2-Step Pro10 | $50K | $339 | $169.5 | 50% off | PFD |
-| 2-Step Pro10 | $100K | $599 | $299.5 | 50% off | PFD |
-| 2-Step Pro10 | $200K | $999 | $499.5 | 50% off | PFD |
+| 2-Step Pro10 | $10K | $150 | $75 | 50% off | PFD |
+| 2-Step Pro10 | $25K | $290 | $145 | 50% off | PFD |
+| 2-Step Pro10 | $50K | $430 | $215 | 50% off | PFD |
+| 2-Step Pro10 | $100K | $750 | $375 | 50% off | PFD |
+| 2-Step Pro10 | $200K | $1250 | $625 | 50% off | PFD |
 | 2-Step Pro6 | $5K | $49 | $24.5 | 50% off | PFD |
 | 2-Step Pro6 | $10K | $79 | $39.5 | 50% off | PFD |
 | 2-Step Pro6 | $25K | $159 | $79.5 | 50% off | PFD |

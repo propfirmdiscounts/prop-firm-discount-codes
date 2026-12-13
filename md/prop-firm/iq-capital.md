@@ -17,6 +17,39 @@ The best current IQ Capital discount is 80% off with code PFD1 at checkout, veri
 - Firm page: https://propfirmdiscount.com/prop-firm/iq-capital/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## IQ Capital challenge account pricing
+
+The IQ Capital discount code PFD1 offers 80% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 24 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the discount applied using code PFD1. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Core | $50K | $195 | $39 | 80% off | PFD1 |
+| Forex/CFD | Core | $100K | $499 | $99.8 | 80% off | PFD1 |
+| Forex/CFD | Core | $200K | $999 | $199.8 | 80% off | PFD1 |
+| Forex/CFD | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
+| Forex/CFD | Rapid | $100K | $1125 | $225 | 80% off | PFD1 |
+| Forex/CFD | Instant Funding | $50K | $1745 | $349 | 80% off | PFD1 |
+| Forex/CFD | Instant Funding | $100K | $3495 | $699 | 80% off | PFD1 |
+| Futures | Core | $50K | $675 | $135 | 80% off | PFD1 |
+| Futures | Core | $100K | $1125 | $225 | 80% off | PFD1 |
+| Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 |
+| Futures | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
+| Futures | Rapid | $100K | $1125 | $225 | 80% off | PFD1 |
+| Futures | Flex | $25K | $475 | $95 | 80% off | PFD1 |
+| Futures | Flex | $50K | $695 | $139 | 80% off | PFD1 |
+| Futures | Flex | $100K | $1125 | $225 | 80% off | PFD1 |
+| Futures | Instant Funding | $50K | $1745 | $349 | 80% off | PFD1 |
+| Futures | Instant Funding | $100K | $3495 | $699 | 80% off | PFD1 |
+| Crypto | Core | $50K | $195 | $39 | 80% off | PFD1 |
+| Crypto | Core | $100K | $499 | $99.8 | 80% off | PFD1 |
+| Crypto | Core | $200K | $999 | $199.8 | 80% off | PFD1 |
+| Crypto | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
+| Crypto | Rapid | $100K | $1125 | $225 | 80% off | PFD1 |
+| Crypto | Instant Funding | $50K | $1745 | $349 | 80% off | PFD1 |
+| Crypto | Instant Funding | $100K | $3495 | $699 | 80% off | PFD1 |
+
 ## Most recent deal (ended): IQ Capital: 80% Off Everything in December (code PFD1)
 
 - Deal last verified: 2026-12-01
