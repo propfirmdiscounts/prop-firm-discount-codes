@@ -10,9 +10,56 @@ Funded Trader Markets currently lists 9 deals (7 with discount codes). Compare a
 - Official web: fundedtradermarkets.com
 - Email: support@fundedtradermarkets.com
 - Address: Dubai, U.A.E.
-- Market type: Forex/CFD + Crypto
+- Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/fundedtradermarkets
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-trader-markets/
+
+## Funded Trader Markets challenge account pricing
+
+Compare every Funded Trader Markets challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 38 account options across Forex/CFD and Perps markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | 1-Step Nitro | $5K | $80 | $20 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Nitro | $10K | $116 | $29 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Nitro | $25K | $236 | $59 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Nitro | $50K | $480 | $120 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Nitro | $100K | $622 | $155.5 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Nitro | $200K | $1096 | $274 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Nitro | $300K | $1622 | $405.5 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Infinity | $5K | $19 | $4.8 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Infinity | $10K | $29 | $7.3 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Infinity | $20K | $59 | $14.8 | 75% off | No code required — discount via link |
+| Forex/CFD | 1-Step Infinity | $40K | $119 | $29.8 | 75% off | No code required — discount via link |
+| Forex/CFD | 2-Step Plus | $5K | $100 | $25 | 75% off | No code required — discount via link |
+| Forex/CFD | 2-Step Plus | $10K | $152 | $38 | 75% off | No code required — discount via link |
+| Forex/CFD | 2-Step Plus | $25K | $392 | $98 | 75% off | No code required — discount via link |
+| Forex/CFD | 2-Step Plus | $50K | $784 | $196 | 75% off | No code required — discount via link |
+| Forex/CFD | 2-Step Plus | $100K | $998 | $249.5 | 75% off | No code required — discount via link |
+| Forex/CFD | 2-Step Plus | $200K | $1998 | $499.5 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Standard | $5K | $52 | $13 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Standard | $10K | $70 | $17.5 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Standard | $25K | $176 | $44 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Standard | $50K | $360 | $90 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Standard | $100K | $723 | $180.8 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $5K | $43 | $10.8 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $10K | $60 | $15 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $25K | $143 | $35.8 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $50K | $300 | $75 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $100K | $600 | $150 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Plus | $5K | $62 | $15.5 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Plus | $10K | $98 | $24.5 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Plus | $25K | $228 | $57 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Plus | $50K | $456 | $114 | 75% off | No code required — discount via link |
+| Forex/CFD | Instant Plus | $100K | $884 | $221 | 75% off | No code required — discount via link |
+| Perps | One-Step Infinity Plus | $5K | $78 | $19.5 | 75% off | No code required — discount via link |
+| Perps | One-Step Infinity Plus | $10K | $158 | $39.5 | 75% off | No code required — discount via link |
+| Perps | One-Step Infinity Plus | $20K | $298 | $74.5 | 75% off | No code required — discount via link |
+| Perps | One-Step Infinity | $5K | $68 | $17 | 75% off | No code required — discount via link |
+| Perps | One-Step Infinity | $10K | $138 | $34.5 | 75% off | No code required — discount via link |
+| Perps | One-Step Infinity | $20K | $258 | $64.5 | 75% off | No code required — discount via link |
 
 ## Current deal: Funded Trader Markets: Up To 75% Off 1-Step & 2-Step
 

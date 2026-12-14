@@ -14,6 +14,30 @@ AudaCity Capital currently lists 38 deals (33 with discount codes). Compare avai
 - Active deal url: https://propfirmdiscount.com/go/audacitycapital
 - Firm page: https://propfirmdiscount.com/prop-firm/audacity-capital-funded/
 
+## AudaCity Capital challenge account pricing
+
+Compare every AudaCity Capital challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 15 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Ability Challenge (2 steps) | $5K | $49 | $34.3 | 30% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $10K | $79 | $55.3 | 30% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $25K | $195 | $136.5 | 30% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $50K | $329 | $230.3 | 30% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $100K | $549 | $384.3 | 30% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $200K | $1049 | $734.3 | 30% off | No code required — discount via link |
+| Ability One (1 step) | $5K | $69 | $48.3 | 30% off | No code required — discount via link |
+| Ability One (1 step) | $10K | $99 | $69.3 | 30% off | No code required — discount via link |
+| Ability One (1 step) | $25K | $249 | $174.3 | 30% off | No code required — discount via link |
+| Ability One (1 step) | $50K | $399 | $279.3 | 30% off | No code required — discount via link |
+| Ability One (1 step) | $100K | $699 | $489.3 | 30% off | No code required — discount via link |
+| FTP (Instant Funding) | $5K | $119 | $83.3 | 30% off | No code required — discount via link |
+| FTP (Instant Funding) | $10K | $279 | $195.3 | 30% off | No code required — discount via link |
+| FTP (Instant Funding) | $25K | $449 | $314.3 | 30% off | No code required — discount via link |
+| FTP (Instant Funding) | $50K | $1299 | $909.3 | 30% off | No code required — discount via link |
+
 ## Most recent deal (ended): AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP
 
 - Deal last verified: 2026-11-21

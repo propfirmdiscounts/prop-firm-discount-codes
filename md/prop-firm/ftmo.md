@@ -10,9 +10,39 @@ FTMO currently lists 7 deals. These are direct discounts — no code needed; the
 - Official web: ftmo.com
 - Email: support@ftmo.com
 - Address: Purkynova 2121/3, Prague, 11000, Czech Republic
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/ftmo
 - Firm page: https://propfirmdiscount.com/prop-firm/ftmo/
+
+## FTMO challenge account pricing
+
+Compare every FTMO challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 21 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | 2-Step Challenge | $10K | $89 | $62.3 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Challenge | $25K | $250 | $175 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Challenge | $50K | $345 | $241.5 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Challenge | $100K | $540 | $378 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Challenge | $200K | $1080 | $756 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Challenge | $10K | $79 | $55.3 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Challenge | $25K | $199 | $139.3 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Challenge | $50K | $319 | $223.3 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Challenge | $100K | $499 | $349.3 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Challenge | $200K | $999 | $699.3 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant Account | $5K | $169 | $118.3 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant Account | $10K | $339 | $237.3 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant Account | $25K | $749 | $524.3 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant Account | $50K | $1499 | $1049.3 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant Account | $100K | $2999 | $2099.3 | 30% off | No code required — discount via link |
+| Futures | Growth | $50K | $119 | $83.3 | 30% off | No code required — discount via link |
+| Futures | Growth | $100K | $169 | $118.3 | 30% off | No code required — discount via link |
+| Futures | Growth | $150K | $229 | $160.3 | 30% off | No code required — discount via link |
+| Futures | Pro | $50K | $139 | $97.3 | 30% off | No code required — discount via link |
+| Futures | Pro | $100K | $199 | $139.3 | 30% off | No code required — discount via link |
+| Futures | Pro | $150K | $269 | $188.3 | 30% off | No code required — discount via link |
 
 ## Most recent deal (ended): FTMO Cyber Monday: Up to 30% Off Challenges and Instant
 

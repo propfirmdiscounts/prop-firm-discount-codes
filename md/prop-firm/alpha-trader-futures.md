@@ -10,7 +10,6 @@ Alpha Trader Futures currently lists 10 deals with discount code. Compare availa
 - Official web: alphatraderfutures.com
 - Email: Review@atffuture.com
 - Address: United States
-- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/alphatraderfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/alpha-trader-futures/
 

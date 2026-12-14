@@ -12,6 +12,24 @@ Lux Trading Firm currently lists 5 deals (1 with discount codes). Compare availa
 - Active deal url: https://propfirmdiscount.com/go/luxtradingfirm
 - Firm page: https://propfirmdiscount.com/prop-firm/lux-trading-firm/
 
+## Lux Trading Firm challenge account pricing
+
+Compare every Lux Trading Firm challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 9 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Instant Funding | $100K | $299 | $209.3 | 30% off | No code required — discount via link |
+| Instant Funding | $400K | $699 | $489.3 | 30% off | No code required — discount via link |
+| Classic 1-Step | $100K | $199 | $139.3 | 30% off | No code required — discount via link |
+| Classic 1-Step | $400K | $449 | $314.3 | 30% off | No code required — discount via link |
+| Classic 1-Step | $1M | $999 | $699.3 | 30% off | No code required — discount via link |
+| Prediction Markets | $5K | $45 | $31.5 | 30% off | No code required — discount via link |
+| Prediction Markets | $10K | $85 | $59.5 | 30% off | No code required — discount via link |
+| Prediction Markets | $20K | $170 | $119 | 30% off | No code required — discount via link |
+| Prediction Markets | $50K | $350 | $245 | 30% off | No code required — discount via link |
+
 ## Most recent deal (ended): Lux Trading Firm Black Friday: $1M Account for £699
 
 - Deal last verified: 2026-11-19

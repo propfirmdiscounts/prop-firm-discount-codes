@@ -10,7 +10,6 @@ TradeDay currently lists 6 deals (5 with discount codes). Compare available prom
 - Official web: tradeday.com
 - Email: support@tradeday.com
 - Address: 412 S.Wells,, Chicago, 60607, United States
-- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/tradeday
 - Firm page: https://propfirmdiscount.com/prop-firm/tradeday/
 

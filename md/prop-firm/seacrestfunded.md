@@ -9,7 +9,6 @@ Seacrest Funded currently lists 2 deals with discount code. Compare available pr
 - Prop firm: Seacrest Funded
 - Deal last verified: 2025-10-05
 - Official web: seacrestmarkets.io
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/seacrestfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/seacrestfunded/
 

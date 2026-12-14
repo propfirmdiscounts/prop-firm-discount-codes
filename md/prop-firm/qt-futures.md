@@ -17,7 +17,6 @@ The best current QT Futures discount is 50% off with code PFDDEAL at checkout, v
 - Official web: qtfutures.quanttekel.com
 - Email: support@qtfunded.com
 - Address: London, United Kingdom
-- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/qtfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/qt-futures/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

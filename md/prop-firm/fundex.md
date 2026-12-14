@@ -10,7 +10,7 @@ The best current Fundex discount is 10% off with code PFD at checkout, verified 
 - Trustpilot score: 3.1/5 (42 reviews)
 - Official web: fundex.gg
 - Address: United States
-- Market type: Forex/CFD + Crypto
+- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundex
 - Firm page: https://propfirmdiscount.com/prop-firm/fundex/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
@@ -19,7 +19,7 @@ The best current Fundex discount is 10% off with code PFD at checkout, verified 
 
 The Fundex discount code PFD offers 10% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 5 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 5 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|

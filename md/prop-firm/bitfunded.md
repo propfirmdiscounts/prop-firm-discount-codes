@@ -14,6 +14,45 @@ Bitfunded currently lists 11 deals. These are direct discounts — no code neede
 - Active deal url: https://propfirmdiscount.com/go/bitfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/bitfunded/
 
+## Bitfunded challenge account pricing
+
+Compare every Bitfunded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 30 account options across the Crypto market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 2 Steps | $5K | $79 | $23.7 | 70% off | No code required — discount via link |
+| 2 Steps | $10K | $99 | $29.7 | 70% off | No code required — discount via link |
+| 2 Steps | $15K | $149 | $44.7 | 70% off | No code required — discount via link |
+| 2 Steps | $25K | $249 | $74.7 | 70% off | No code required — discount via link |
+| 2 Steps | $50K | $399 | $119.7 | 70% off | No code required — discount via link |
+| 2 Steps | $100K | $799 | $239.7 | 70% off | No code required — discount via link |
+| 1 Step | $5K | $99 | $29.7 | 70% off | No code required — discount via link |
+| 1 Step | $10K | $149 | $44.7 | 70% off | No code required — discount via link |
+| 1 Step | $15K | $199 | $59.7 | 70% off | No code required — discount via link |
+| 1 Step | $25K | $299 | $89.7 | 70% off | No code required — discount via link |
+| 1 Step | $50K | $499 | $149.7 | 70% off | No code required — discount via link |
+| 1 Step | $100K | $999 | $299.7 | 70% off | No code required — discount via link |
+| 1 Step | $150K | $1399 | $419.7 | 70% off | No code required — discount via link |
+| Flex | $5K | $59 | $17.7 | 70% off | No code required — discount via link |
+| Flex | $10K | $69 | $20.7 | 70% off | No code required — discount via link |
+| Flex | $15K | $109 | $32.7 | 70% off | No code required — discount via link |
+| Flex | $25K | $179 | $53.7 | 70% off | No code required — discount via link |
+| Flex | $50K | $299 | $89.7 | 70% off | No code required — discount via link |
+| Flex | $100K | $599 | $179.7 | 70% off | No code required — discount via link |
+| Flex | $150K | $849 | $254.7 | 70% off | No code required — discount via link |
+| Express | $5K | $39 | $11.7 | 70% off | No code required — discount via link |
+| Express | $10K | $49 | $14.7 | 70% off | No code required — discount via link |
+| Express | $15K | $74 | $22.2 | 70% off | No code required — discount via link |
+| Express | $25K | $124 | $37.2 | 70% off | No code required — discount via link |
+| Express | $50K | $249 | $74.7 | 70% off | No code required — discount via link |
+| Express | $100K | $499 | $149.7 | 70% off | No code required — discount via link |
+| Express | $150K | $649 | $194.7 | 70% off | No code required — discount via link |
+| Instant | $2.5K | $129 | $38.7 | 70% off | No code required — discount via link |
+| Instant | $5K | $249 | $74.7 | 70% off | No code required — discount via link |
+| Instant | $10K | $449 | $134.7 | 70% off | No code required — discount via link |
+
 ## Most recent deal (ended): Bitfunded Black Friday: Pay for 3, Get 7 Challenges
 
 - Deal last verified: 2026-11-13

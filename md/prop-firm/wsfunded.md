@@ -10,7 +10,6 @@ WSFunded currently lists 69 deals with discount code. Compare available promotio
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
 - Address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates, Dubai, AD500, U.A.E.
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/wsfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/wsfunded/
 

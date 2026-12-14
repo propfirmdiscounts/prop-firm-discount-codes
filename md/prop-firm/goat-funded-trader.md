@@ -11,7 +11,7 @@ The best current Goat Funded Trader discount is 50% off with code CSV at checkou
 - Official web: goatfundedtrader.com
 - Email: support@goatfundedtrader.com
 - Address: Hong Kong
-- Market type: Forex/CFD + Futures
+- Market type: Forex/CFD, Futures, Perps
 - Active deal url: https://propfirmdiscount.com/go/goatfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/goat-funded-trader/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

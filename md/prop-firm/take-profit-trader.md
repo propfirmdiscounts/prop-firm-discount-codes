@@ -14,6 +14,24 @@ Take Profit Trader currently lists 4 deals with discount code. Compare available
 - Active deal url: https://propfirmdiscount.com/go/takeprofittrader
 - Firm page: https://propfirmdiscount.com/prop-firm/take-profit-trader/
 
+## Take Profit Trader challenge account pricing
+
+Compare every Take Profit Trader challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 9 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Intraday | $25K | $240 | $120 | 50% off | No code required — discount via link |
+| Intraday | $50K | $280 | $140 | 50% off | No code required — discount via link |
+| Intraday | $150K | $490 | $245 | 50% off | No code required — discount via link |
+| Classic | $25K | $280 | $140 | 50% off | No code required — discount via link |
+| Classic | $50K | $300 | $150 | 50% off | No code required — discount via link |
+| Classic | $150K | $595 | $297.5 | 50% off | No code required — discount via link |
+| EOD | $25K | $290 | $145 | 50% off | No code required — discount via link |
+| EOD | $50K | $339 | $169.5 | 50% off | No code required — discount via link |
+| EOD | $150K | $629 | $314.5 | 50% off | No code required — discount via link |
+
 ## Most recent deal (ended): Take Profit Trader Black Friday 50% Off Test Accounts
 
 - Deal last verified: 2026-11-03

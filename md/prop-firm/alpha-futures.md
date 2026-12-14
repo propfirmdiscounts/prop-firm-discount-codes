@@ -17,6 +17,29 @@ Alpha Futures currently lists 41 deals (40 with discount codes). Compare availab
 - Active deal url: https://propfirmdiscount.com/go/alphafutures
 - Firm page: https://propfirmdiscount.com/prop-firm/alpha-futures/
 
+## Alpha Futures challenge account pricing
+
+Compare every Alpha Futures challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 14 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Zero | $25K | $89 | $53.4 | 40% off | No code required — discount via link |
+| Zero | $50K | $169 | $101.4 | 40% off | No code required — discount via link |
+| Zero | $100K | $279 | $167.4 | 40% off | No code required — discount via link |
+| Standard | $50K | $129 | $77.4 | 40% off | No code required — discount via link |
+| Standard | $100K | $239 | $143.4 | 40% off | No code required — discount via link |
+| Standard | $150K | $349 | $209.4 | 40% off | No code required — discount via link |
+| Advanced | $50K | $209 | $125.4 | 40% off | No code required — discount via link |
+| Advanced | $100K | $349 | $209.4 | 40% off | No code required — discount via link |
+| Advanced | $150K | $489 | $293.4 | 40% off | No code required — discount via link |
+| Direct | $25K | $349 | $209.4 | 40% off | No code required — discount via link |
+| Direct | $50K | $519 | $311.4 | 40% off | No code required — discount via link |
+| Direct | $100K | $689 | $413.4 | 40% off | No code required — discount via link |
+| Direct | $150K | $859 | $515.4 | 40% off | No code required — discount via link |
+| Alpha Daily | $50K | $329 | $197.4 | 40% off | No code required — discount via link |
+
 ## Current deal: Alpha Futures: 40% Off All Account Plans in December
 
 - Deal last verified: 2026-12-02
@@ -55,8 +78,8 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-02 | Alpha Futures: 40% Off All Account Plans in December | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/ |
-| 2026-11-28 | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
-| 2026-11-28 | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% Off | Limited time | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
+| 2026-11-28 | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
+| 2026-11-28 | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
 | 2026-11-22 | Alpha Futures Black Friday: BOGO + 50% Off 25K Direct | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct/ |
 | 2026-11-21 | Alpha Futures Black Friday: BOGO + 40% Off 25K Zero | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero/ |
 | 2026-11-03 | Alpha Futures 50% Off Standard Direct Advanced | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-50-off-standard-direct-advanced-2/ |

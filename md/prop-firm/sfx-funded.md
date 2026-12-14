@@ -14,6 +14,34 @@ SFX Funded currently lists 32 deals (21 with discount codes). Compare available 
 - Active deal url: https://propfirmdiscount.com/go/sfxfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/sfx-funded/
 
+## SFX Funded challenge account pricing
+
+Compare every SFX Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 19 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 2-Step Challenge | $5K | $39 | $19.5 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $10K | $89 | $44.5 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $25K | $149 | $74.5 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $50K | $279 | $139.5 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $100K | $499 | $249.5 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $200K | $999 | $499.5 | 50% off | No code required — discount via link |
+| 1-Step Pro | $10K | $119 | $59.5 | 50% off | No code required — discount via link |
+| 1-Step Pro | $25K | $249 | $124.5 | 50% off | No code required — discount via link |
+| 1-Step Pro | $50K | $379 | $189.5 | 50% off | No code required — discount via link |
+| 1-Step Pro | $100K | $699 | $349.5 | 50% off | No code required — discount via link |
+| 1-Step Pro | $200K | $1299 | $649.5 | 50% off | No code required — discount via link |
+| Instant | $5K | $59 | $29.5 | 50% off | No code required — discount via link |
+| Instant | $10K | $89 | $44.5 | 50% off | No code required — discount via link |
+| Instant | $25K | $199 | $99.5 | 50% off | No code required — discount via link |
+| Instant | $50K | $319 | $159.5 | 50% off | No code required — discount via link |
+| Instant | $100K | $599 | $299.5 | 50% off | No code required — discount via link |
+| Instant | $200K | $1099 | $549.5 | 50% off | No code required — discount via link |
+| Instant | $300K | $1599 | $799.5 | 50% off | No code required — discount via link |
+| Instant | $400K | $1999 | $999.5 | 50% off | No code required — discount via link |
+
 ## Current deal: SFX Funded Christmas: 50% Off All Accounts + BOGO
 
 - Deal last verified: 2026-12-07

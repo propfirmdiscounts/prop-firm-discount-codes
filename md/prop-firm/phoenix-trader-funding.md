@@ -13,7 +13,7 @@ The best current Phoenix Trader Funding discount is 30% off with code PFD at che
 - Official web: phoenixtraderfunding.com
 - Email: contact@phoenixtraderfunding.com
 - Address: 60 Rue François 1er, Paris, 75008, France
-- Market type: Futures
+- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/phoenixtraderfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

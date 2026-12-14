@@ -13,6 +13,20 @@ Prop Nimbus currently lists 24 deals with discount code. Compare available promo
 - Active deal url: https://propfirmdiscount.com/go/propnimbus
 - Firm page: https://propfirmdiscount.com/prop-firm/prop-nimbus/
 
+## Prop Nimbus challenge account pricing
+
+Compare every Prop Nimbus challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 5 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Two Phase Challenge | $5K | $50 | $10 | 80% off | No code required — discount via link |
+| Two Phase Challenge | $10K | $69 | $13.8 | 80% off | No code required — discount via link |
+| Two Phase Challenge | $25K | $148 | $29.6 | 80% off | No code required — discount via link |
+| Two Phase Challenge | $50K | $230 | $46 | 80% off | No code required — discount via link |
+| Two Phase Challenge | $100K | $397 | $79.4 | 80% off | No code required — discount via link |
+
 ## Most recent deal (ended): Prop Nimbus — 80% OFF 2-Step Challenges + No Max Drawdown (Crypto Exclusive)
 
 - Deal last verified: 2025-11-14

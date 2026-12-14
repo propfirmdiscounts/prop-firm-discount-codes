@@ -12,7 +12,7 @@ The best current IQ Capital discount is 80% off with code PFD1 at checkout, veri
 - Trustpilot score: 4.7/5 (739 reviews)
 - Official web: iqcapital.io
 - Address: U.A.E.
-- Market type: Forex/CFD + Futures + Crypto
+- Market type: Forex/CFD, Futures, Crypto
 - Active deal url: https://propfirmdiscount.com/go/iq-capital
 - Firm page: https://propfirmdiscount.com/prop-firm/iq-capital/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

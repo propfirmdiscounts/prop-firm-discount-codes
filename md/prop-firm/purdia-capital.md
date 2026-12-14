@@ -14,6 +14,23 @@ Purdia Capital currently lists 6 deals with discount code. Compare available pro
 - Active deal url: https://propfirmdiscount.com/go/purdia
 - Firm page: https://propfirmdiscount.com/prop-firm/purdia-capital/
 
+## Purdia Capital challenge account pricing
+
+Compare every Purdia Capital challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 8 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Instant Funded | $25K | $349 | $104.7 | 70% off | No code required — discount via link |
+| Instant Funded | $50K | $549 | $164.7 | 70% off | No code required — discount via link |
+| Pioneer (Instant Funding Pilot) | $100K | $849 | $254.7 | 70% off | No code required — discount via link |
+| Static Instant Funded | $100K | $1499 | $449.7 | 70% off | No code required — discount via link |
+| Static Instant Funded | $150K | $2299 | $689.7 | 70% off | No code required — discount via link |
+| Pro Evaluation | $100K | $329 | $98.7 | 70% off | No code required — discount via link |
+| EOD Evaluation | $50K | $309 | $92.7 | 70% off | No code required — discount via link |
+| EOD Evaluation | $100K | $429 | $128.7 | 70% off | No code required — discount via link |
+
 ## Most recent deal (ended): Purdia Capital 70% Off 50K & 100K Static Instant Funding Prices
 
 - Deal last verified: 2026-10-12

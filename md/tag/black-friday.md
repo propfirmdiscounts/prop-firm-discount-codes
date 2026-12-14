@@ -8,13 +8,13 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Ment Funding | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% OFF | 2026-12-13 | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
+| 2026-12-04 | Ment Funding | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% OFF | 2026-12-13 (ended) | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
 | 2026-11-29 | Atlas Funded | Atlas Funded Black Friday: 45% Off Evaluations | 45% OFF | 2026-11-29 (ended) | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/ |
 | 2026-11-28 | FunderPro | FunderPro Black Friday Deal: 40% Off Every Challenge | 40% OFF | 2026-11-29 (ended) | - | https://propfirmdiscount.com/deals/funderpro/funderpro-black-friday-40-off-every-challenge/ |
 | 2026-11-28 | WeMasterTrade | WeMasterTrade Black Friday: 30% Off All Accounts | 30% OFF | 2026-11-30 (ended) | - | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/ |
-| 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
-| 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
-| 2026-11-28 |  | Black Friday Prop Firm Deals 2026 Recap: 122 Offers That Ran This Season |  | Limited time | No Code Required | https://propfirmdiscount.com/holiday-roundups/prop-firm-event-deals-roundup-black-friday-2026/ |
+| 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
+| 2026-11-28 | Alpha Futures | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
+| 2026-11-28 |  | Black Friday Prop Firm Deals 2026 Recap: 122 Offers That Ran This Season |  | Ended | No Code Required | https://propfirmdiscount.com/holiday-roundups/prop-firm-event-deals-roundup-black-friday-2026/ |
 | 2026-11-28 | Plutus Trade Base | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% OFF | 2026-11-30 (ended) | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
 | 2026-11-28 | BullRush Prop | BullRush Prop Black Friday: 50% Off $5K-$50K Accounts | 50% OFF | 2026-11-29 (ended) | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/ |
 | 2026-11-27 | Finotive Futures | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% OFF | 2026-11-29 13:00 (ended) | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |

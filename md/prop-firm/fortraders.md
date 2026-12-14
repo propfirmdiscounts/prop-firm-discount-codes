@@ -11,7 +11,7 @@ The best current For Traders discount is 15% off with code NR14VUWO42 at checkou
 - Official web: fortraders.com
 - Email: support@fortraders.com
 - Address: Goldcrest Executive Building, Dubai, 000, U.A.E.
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/fortraders
 - Firm page: https://propfirmdiscount.com/prop-firm/fortraders/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
@@ -56,12 +56,11 @@ The pricing table covers 31 account options across Forex/CFD and Perps markets. 
 | Perps | Fast | $25K | $235 | $199.8 | 15% off | NR14VUWO42 |
 | Perps | Fast | $50K | $493 | $419.1 | 15% off | NR14VUWO42 |
 
-## Current deal: For Traders: 30% Off Classic 2-Step This Weekend
+## Most recent deal (ended): For Traders: 30% Off Classic 2-Step This Weekend
 
 - Deal last verified: 2026-12-11
-- Deal ends: 2026-12-13
+- Deal ends: 2026-12-13 (ended)
 - Discount: 30% Off
-- Discount code: RETRO30
 - Applied to: Classic 2-Step challenges, $6K-$100K
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/
@@ -98,7 +97,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | For Traders: 30% Off Classic 2-Step This Weekend | 30% Off | 2026-12-13 | Flash Sale | - | https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/ |
+| 2026-12-11 | For Traders: 30% Off Classic 2-Step This Weekend | 30% Off | 2026-12-13 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/ |
 | 2026-11-23 | For Traders 25% Off All Challenges – Black Friday | 25% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/ |
 | 2026-11-20 | For Traders: 20% Off Perps for New Customers | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/ |
 | 2026-11-20 | For Traders: $6K Forex Fast Challenge for $9.99 | $9.99 | Ended | - | - | https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/ |

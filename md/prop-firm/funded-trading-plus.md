@@ -26,7 +26,7 @@ The best current Funded Trading Plus discount is 20% off with code PFD at checko
 
 The Funded Trading Plus discount code PFD offers 20% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 14 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 14 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -40,10 +40,10 @@ The pricing table covers 14 account options across the CFDs market. Prices shown
 | 1-Step Express | $50K | $349 | $279.2 | 20% off | PFD |
 | 1-Step Express | $100K | $549 | $439.2 | 20% off | PFD |
 | 1-Step Express | $200K | $999 | $799.2 | 20% off | PFD |
-| 2-Step Classic | $10K | $89 | $71.2 | 20% off | PFD |
-| 2-Step Classic | $25K | $169 | $135.2 | 20% off | PFD |
-| 2-Step Classic | $50K | $319 | $255.2 | 20% off | PFD |
-| 2-Step Classic | $100K | $549 | $439.2 | 20% off | PFD |
+| 2-Step Classic | $10K | $99 | $79.2 | 20% off | PFD |
+| 2-Step Classic | $25K | $219 | $175.2 | 20% off | PFD |
+| 2-Step Classic | $50K | $399 | $319.2 | 20% off | PFD |
+| 2-Step Classic | $100K | $649 | $519.2 | 20% off | PFD |
 
 ## Current deal: Funded Trading Plus: 37.5% Off Instant Funding
 

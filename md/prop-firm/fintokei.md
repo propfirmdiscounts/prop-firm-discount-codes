@@ -14,6 +14,42 @@ Fintokei currently lists 31 deals (29 with discount codes). Compare available pr
 - Active deal url: https://propfirmdiscount.com/go/fintokei
 - Firm page: https://propfirmdiscount.com/prop-firm/fintokei/
 
+## Fintokei challenge account pricing
+
+Compare every Fintokei challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 27 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| StartTrader | $5K | $34 | $27.2 | 20% off | No code required — discount via link |
+| SwiftTrader | $5K | $44 | $35.2 | 20% off | No code required — discount via link |
+| SwiftTrader | $10K | $89 | $71.2 | 20% off | No code required — discount via link |
+| SwiftTrader | $20K | $144 | $115.2 | 20% off | No code required — discount via link |
+| SwiftTrader | $50K | $299 | $239.2 | 20% off | No code required — discount via link |
+| SwiftTrader | $100K | $499 | $399.2 | 20% off | No code required — discount via link |
+| SwiftTrader | $200K | $1099 | $879.2 | 20% off | No code required — discount via link |
+| ProTrader | $5K | $49 | $39.2 | 20% off | No code required — discount via link |
+| ProTrader | $10K | $99 | $79.2 | 20% off | No code required — discount via link |
+| ProTrader | $20K | $159 | $127.2 | 20% off | No code required — discount via link |
+| ProTrader | $50K | $329 | $263.2 | 20% off | No code required — discount via link |
+| ProTrader | $100K | $549 | $439.2 | 20% off | No code required — discount via link |
+| ProTrader | $200K | $1249 | $999.2 | 20% off | No code required — discount via link |
+| ProTrader | $400K | $2599 | $2079.2 | 20% off | No code required — discount via link |
+| ProTrader Swing | $5K | $69 | $55.2 | 20% off | No code required — discount via link |
+| ProTrader Swing | $10K | $119 | $95.2 | 20% off | No code required — discount via link |
+| ProTrader Swing | $20K | $199 | $159.2 | 20% off | No code required — discount via link |
+| ProTrader Swing | $50K | $419 | $335.2 | 20% off | No code required — discount via link |
+| ProTrader Swing | $100K | $679 | $543.2 | 20% off | No code required — discount via link |
+| ProTrader Swing | $200K | $1499 | $1199.2 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $5K | $69 | $55.2 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $10K | $119 | $95.2 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $20K | $199 | $159.2 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $50K | $419 | $335.2 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $100K | $679 | $543.2 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $200K | $1499 | $1199.2 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $400K | $3099 | $2479.2 | 20% off | No code required — discount via link |
+
 ## Most recent deal (ended): Fintokei Black Friday XP Boost: 20% Off + 100 XP
 
 - Deal last verified: 2026-11-12

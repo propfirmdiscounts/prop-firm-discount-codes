@@ -13,7 +13,7 @@ The best current Blue Guardian Futures discount is 40% off with code PFD at chec
 - Official web: blueguardianfutures.com
 - Email: support@blueguardianfutures.com
 - Address: Dubai, U.A.E.
-- Market type: Futures
+- Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/blueguardianfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/blue-guardian-futures/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

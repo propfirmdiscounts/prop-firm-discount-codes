@@ -12,6 +12,35 @@ FundYourFX currently lists 58 deals (55 with discount codes). Compare available 
 - Active deal url: https://propfirmdiscount.com/go/fundyourfx
 - Firm page: https://propfirmdiscount.com/prop-firm/fundyourfx/
 
+## FundYourFX challenge account pricing
+
+Compare every FundYourFX challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Instant Funding Classic | $5K | $99 | $34.7 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $10K | $179 | $62.7 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $25K | $329 | $115.2 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $50K | $829 | $290.2 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $100K | $1599 | $559.7 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $200K | $2499 | $874.7 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $400K | $4869 | $1704.2 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $800K | $9388 | $3285.8 | 65% off | No code required — discount via link |
+| 1-Step Classic | $5K | $41 | $14.4 | 65% off | No code required — discount via link |
+| 1-Step Classic | $10K | $70 | $24.5 | 65% off | No code required — discount via link |
+| 1-Step Classic | $25K | $156 | $54.6 | 65% off | No code required — discount via link |
+| 1-Step Classic | $50K | $284 | $99.4 | 65% off | No code required — discount via link |
+| 1-Step Classic | $100K | $470 | $164.5 | 65% off | No code required — discount via link |
+| 1-Step Classic | $200K | $856 | $299.6 | 65% off | No code required — discount via link |
+| 2-Step Classic | $5K | $45 | $15.8 | 65% off | No code required — discount via link |
+| 2-Step Classic | $10K | $75 | $26.3 | 65% off | No code required — discount via link |
+| 2-Step Classic | $25K | $165 | $57.8 | 65% off | No code required — discount via link |
+| 2-Step Classic | $50K | $295 | $103.3 | 65% off | No code required — discount via link |
+| 2-Step Classic | $100K | $570 | $199.5 | 65% off | No code required — discount via link |
+| 2-Step Classic | $200K | $1099 | $384.7 | 65% off | No code required — discount via link |
+
 ## Current deal: FundYourFX 65% Off All Plans – December Deal
 
 - Deal last verified: 2026-12-07

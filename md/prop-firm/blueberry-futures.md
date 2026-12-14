@@ -12,6 +12,23 @@ Blueberry Futures currently lists 6 deals with discount code. Compare available 
 - Active deal url: https://propfirmdiscount.com/go/blueberryfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/blueberry-futures/
 
+## Blueberry Futures challenge account pricing
+
+Compare every Blueberry Futures challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 8 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Ascent | $25K | $139 | $55.6 | 60% off | No code required — discount via link |
+| Ascent | $50K | $245 | $98 | 60% off | No code required — discount via link |
+| Ascent | $100K | $368 | $147.2 | 60% off | No code required — discount via link |
+| Ascent | $150K | $607 | $242.8 | 60% off | No code required — discount via link |
+| Accelerated | $25K | $110.4 | $44.2 | 60% off | No code required — discount via link |
+| Accelerated | $50K | $184 | $73.6 | 60% off | No code required — discount via link |
+| Accelerated | $100K | $276 | $110.4 | 60% off | No code required — discount via link |
+| Accelerated | $150K | $454 | $181.6 | 60% off | No code required — discount via link |
+
 ## Most recent deal (ended): Blueberry Futures 60% Off BOGO Discount on Ascent Challenges
 
 - Deal last verified: 2026-04-27

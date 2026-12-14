@@ -14,6 +14,25 @@ OneUp Trader currently lists 1 deal. These are direct discounts — no code need
 - Active deal url: https://propfirmdiscount.com/go/oneuptrader
 - Firm page: https://propfirmdiscount.com/prop-firm/oneup-trader/
 
+## OneUp Trader challenge account pricing
+
+Compare every OneUp Trader challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 10 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Evaluation | $25K | $130 | $52 | 60% off | No code required — discount via link |
+| Evaluation | $50K | $150 | $60 | 60% off | No code required — discount via link |
+| Evaluation | $100K | $300 | $120 | 60% off | No code required — discount via link |
+| Evaluation | $150K | $350 | $140 | 60% off | No code required — discount via link |
+| Evaluation | $250K | $650 | $260 | 60% off | No code required — discount via link |
+| Pro Evaluation | $25K | $200 | $80 | 60% off | No code required — discount via link |
+| Pro Evaluation | $50K | $230 | $92 | 60% off | No code required — discount via link |
+| Pro Evaluation | $100K | $450 | $180 | 60% off | No code required — discount via link |
+| Pro Evaluation | $150K | $530 | $212 | 60% off | No code required — discount via link |
+| Pro Evaluation | $250K | $980 | $392 | 60% off | No code required — discount via link |
+
 ## Most recent deal (ended): OneUp Trader Black Friday Sale: 60% OFF $100K Eval + No Activation Fee
 
 - Deal last verified: 2025-11-28

@@ -10,7 +10,6 @@ Trading Funds currently lists 22 deals (21 with discount codes). Compare availab
 - Official web: tradingfunds.com
 - Email: support@tradingfunds.com
 - Address: Emirates Financial Towers, Office 28 DIFC, Dubai, 00000, U.A.E.
-- Market type: Forex/CFD + Futures
 - Active deal url: https://propfirmdiscount.com/go/tradingfunds
 - Firm page: https://propfirmdiscount.com/prop-firm/tradingfunds/
 

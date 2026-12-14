@@ -12,7 +12,6 @@ OANDA Prop Trader currently lists 2 deals with discount code. Compare available 
 - Official web: oanda.com
 - Email: support-proptrader@oanda.com
 - Address: 171 Old Bakery Street, Valletta, VLT 1455 , Malta
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/oanda
 - Firm page: https://propfirmdiscount.com/prop-firm/oanda-prop-trader/
 

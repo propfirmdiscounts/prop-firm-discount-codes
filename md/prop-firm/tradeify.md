@@ -10,7 +10,6 @@ Tradeify currently lists 22 deals (20 with discount codes). Compare available pr
 - Official web: tradeify.co
 - Email: hey@tradeify.co
 - Address: United States
-- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/tradeify
 - Firm page: https://propfirmdiscount.com/prop-firm/tradeify/
 

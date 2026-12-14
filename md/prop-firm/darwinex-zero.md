@@ -10,9 +10,21 @@ Darwinex Zero currently lists 4 deals with discount code. Compare available prom
 - Official web: darwinexzero.com
 - Email: info@darwinexzero.com
 - Address: 24 Fitzroy Square, London, W1T 6EP, United Kingdom
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Futures, Crypto
 - Active deal url: https://propfirmdiscount.com/go/darwinexzero
 - Firm page: https://propfirmdiscount.com/prop-firm/darwinex-zero/
+
+## Darwinex Zero challenge account pricing
+
+Compare every Darwinex Zero challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 3 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link |
+| Futures | Standard Membership | Virtual Account | $56 | $44.8 | 20% off | No code required — discount via link |
+| Crypto | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): Darwinex Zero Black Friday Deal: 20% Off 1 & 3-Year Plans
 

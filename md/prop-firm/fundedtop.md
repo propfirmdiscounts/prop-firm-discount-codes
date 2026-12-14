@@ -10,7 +10,6 @@ FundedTop currently lists 1 deal with a discount code. Compare available promoti
 - Official web: fundedtop.com
 - Email: support@fundedtop.com
 - Address: 20 Wenlock Road,, London, N1 7GU, United Kingdom
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundedtop
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedtop/
 

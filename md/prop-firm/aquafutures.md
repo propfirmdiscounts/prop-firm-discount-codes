@@ -18,6 +18,31 @@ AquaFutures currently lists 15 deals (13 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/aquafutures
 - Firm page: https://propfirmdiscount.com/prop-firm/aquafutures/
 
+## AquaFutures challenge account pricing
+
+Compare every AquaFutures challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 16 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Flex | $25K | $85 | $34 | 60% off | No code required — discount via link |
+| Flex | $50K | $127 | $50.8 | 60% off | No code required — discount via link |
+| Flex | $100K | $215 | $86 | 60% off | No code required — discount via link |
+| Flex | $150K | $327 | $130.8 | 60% off | No code required — discount via link |
+| Instant | $25K | $284 | $113.6 | 60% off | No code required — discount via link |
+| Instant | $50K | $455 | $182 | 60% off | No code required — discount via link |
+| Instant | $100K | $712 | $284.8 | 60% off | No code required — discount via link |
+| Instant | $150K | $1041 | $416.4 | 60% off | No code required — discount via link |
+| Bolt | $25K | $98 | $39.2 | 60% off | No code required — discount via link |
+| Bolt | $50K | $155 | $62 | 60% off | No code required — discount via link |
+| Bolt | $100K | $270 | $108 | 60% off | No code required — discount via link |
+| Bolt | $150K | $384 | $153.6 | 60% off | No code required — discount via link |
+| Daily | $25K | $88 | $35.2 | 60% off | No code required — discount via link |
+| Daily | $50K | $124 | $49.6 | 60% off | No code required — discount via link |
+| Daily | $100K | $202 | $80.8 | 60% off | No code required — discount via link |
+| Daily | $150K | $288 | $115.2 | 60% off | No code required — discount via link |
+
 ## Most recent deal (ended): AquaFutures 60% Off All Evaluation Accounts
 
 - Deal last verified: 2026-06-06

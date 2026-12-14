@@ -13,7 +13,7 @@ The best current Trade The Pool discount is 10% off with code WWS4GW at checkout
 - Official web: tradethepool.com
 - Email: help@tradethepool.com
 - Address: Ha'tidhar 2, Raanana, 456100, Israel
-- Market type: Cổ phiếu (Stocks)
+- Market type: Stocks
 - Active deal url: https://propfirmdiscount.com/go/tradethepool
 - Firm page: https://propfirmdiscount.com/prop-firm/trade-the-pool/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

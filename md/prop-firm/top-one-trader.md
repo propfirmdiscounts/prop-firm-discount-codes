@@ -14,6 +14,53 @@ Top One Trader currently lists 24 deals (16 with discount codes). Compare availa
 - Active deal url: https://propfirmdiscount.com/go/toponetrader
 - Firm page: https://propfirmdiscount.com/prop-firm/top-one-trader/
 
+## Top One Trader challenge account pricing
+
+Compare every Top One Trader challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 38 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Step FLASH | $5K | $64 | $19.2 | 70% off | No code required — discount via link |
+| 1-Step FLASH | $10K | $107 | $32.1 | 70% off | No code required — discount via link |
+| 1-Step FLASH | $25K | $215 | $64.5 | 70% off | No code required — discount via link |
+| 1-Step FLASH | $50K | $286 | $85.8 | 70% off | No code required — discount via link |
+| 1-Step FLASH | $100K | $575 | $172.5 | 70% off | No code required — discount via link |
+| 1-Step FLASH | $200K | $1079 | $323.7 | 70% off | No code required — discount via link |
+| 2-Step PRO | $5K | $69 | $20.7 | 70% off | No code required — discount via link |
+| 2-Step PRO | $10K | $162 | $48.6 | 70% off | No code required — discount via link |
+| 2-Step PRO | $25K | $209 | $62.7 | 70% off | No code required — discount via link |
+| 2-Step PRO | $50K | $435 | $130.5 | 70% off | No code required — discount via link |
+| 2-Step PRO | $100K | $541 | $162.3 | 70% off | No code required — discount via link |
+| 2-Step PRO | $150K | $863 | $258.9 | 70% off | No code required — discount via link |
+| 2-Step PRO | $300K | $1398 | $419.4 | 70% off | No code required — discount via link |
+| Instant Prime | $5K | $94 | $28.2 | 70% off | No code required — discount via link |
+| Instant Prime | $10K | $223 | $66.9 | 70% off | No code required — discount via link |
+| Instant Prime | $25K | $296 | $88.8 | 70% off | No code required — discount via link |
+| Instant Prime | $50K | $410 | $123 | 70% off | No code required — discount via link |
+| Instant Prime | $100K | $798 | $239.4 | 70% off | No code required — discount via link |
+| Instant Prime | $200K | $1776 | $532.8 | 70% off | No code required — discount via link |
+| Instant Funding | $5K | $135 | $40.5 | 70% off | No code required — discount via link |
+| Instant Funding | $10K | $226 | $67.8 | 70% off | No code required — discount via link |
+| Instant Funding | $25K | $423 | $126.9 | 70% off | No code required — discount via link |
+| Instant Funding | $50K | $586 | $175.8 | 70% off | No code required — discount via link |
+| Instant Funding | $100K | $1142 | $342.6 | 70% off | No code required — discount via link |
+| Instant Funding | $200K | $2537 | $761.1 | 70% off | No code required — discount via link |
+| Magnum Account | $500K | $3495 | $1048.5 | 70% off | No code required — discount via link |
+| Nova Challenge | $5K | $60 | $18 | 70% off | No code required — discount via link |
+| Nova Challenge | $10K | $100 | $30 | 70% off | No code required — discount via link |
+| Nova Challenge | $25K | $166 | $49.8 | 70% off | No code required — discount via link |
+| Nova Challenge | $50K | $276 | $82.8 | 70% off | No code required — discount via link |
+| Nova Challenge | $100K | $551 | $165.3 | 70% off | No code required — discount via link |
+| Nova Challenge | $200K | $881 | $264.3 | 70% off | No code required — discount via link |
+| Nova Challenge | $300K | $1248 | $374.4 | 70% off | No code required — discount via link |
+| X-DAILY | $5K | $65 | $19.5 | 70% off | No code required — discount via link |
+| X-DAILY | $10K | $109 | $32.7 | 70% off | No code required — discount via link |
+| X-DAILY | $25K | $219 | $65.7 | 70% off | No code required — discount via link |
+| X-DAILY | $50K | $299 | $89.7 | 70% off | No code required — discount via link |
+| X-DAILY | $100K | $599 | $179.7 | 70% off | No code required — discount via link |
+
 ## Current deal: Top One Trader December Deals: Up to 70% Off Sitewide
 
 - Deal last verified: 2026-12-01

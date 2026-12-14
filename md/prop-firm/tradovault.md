@@ -8,7 +8,7 @@ The best current TradoVault discount is 40% off with code PFD at checkout, verif
 - Prop firm: TradoVault
 - Deal last verified: none yet
 - Official web: tradovault.com
-- Market type: Forex/CFD + Futures + Crypto
+- Market type: Perps, Futures
 - Active deal url: https://propfirmdiscount.com/go/tradovault
 - Firm page: https://propfirmdiscount.com/prop-firm/tradovault/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

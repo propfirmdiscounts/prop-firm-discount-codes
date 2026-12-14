@@ -14,6 +14,38 @@ City Traders Imperium (CTI) currently lists 66 deals (64 with discount codes). C
 - Active deal url: https://propfirmdiscount.com/go/citytradersimperium
 - Firm page: https://propfirmdiscount.com/prop-firm/city-traders-imperium/
 
+## City Traders Imperium (CTI) challenge account pricing
+
+Compare every City Traders Imperium (CTI) challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 23 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Step Challenge | $2.5K | $29 | $23.2 | 20% off | No code required — discount via link |
+| 1-Step Challenge | $5K | $49 | $39.2 | 20% off | No code required — discount via link |
+| 1-Step Challenge | $10K | $79 | $63.2 | 20% off | No code required — discount via link |
+| 1-Step Challenge | $25K | $159 | $127.2 | 20% off | No code required — discount via link |
+| 1-Step Challenge | $50K | $299 | $239.2 | 20% off | No code required — discount via link |
+| 1-Step Challenge | $100K | $449 | $359.2 | 20% off | No code required — discount via link |
+| 2-Step Challenge | $2.5K | $39 | $31.2 | 20% off | No code required — discount via link |
+| 2-Step Challenge | $5K | $59 | $47.2 | 20% off | No code required — discount via link |
+| 2-Step Challenge | $10K | $99 | $79.2 | 20% off | No code required — discount via link |
+| 2-Step Challenge | $25K | $199 | $159.2 | 20% off | No code required — discount via link |
+| 2-Step Challenge | $50K | $329 | $263.2 | 20% off | No code required — discount via link |
+| 2-Step Challenge | $100K | $549 | $439.2 | 20% off | No code required — discount via link |
+| Instant Funding | $2.5K | $79 | $63.2 | 20% off | No code required — discount via link |
+| Instant Funding | $5K | $139 | $111.2 | 20% off | No code required — discount via link |
+| Instant Funding | $10K | $259 | $207.2 | 20% off | No code required — discount via link |
+| Instant Funding | $20K | $449 | $359.2 | 20% off | No code required — discount via link |
+| Instant Funding | $40K | $849 | $679.2 | 20% off | No code required — discount via link |
+| Instant Funding | $80K | $1599 | $1279.2 | 20% off | No code required — discount via link |
+| Direct Funding | $5K | $229 | $183.2 | 20% off | No code required — discount via link |
+| Direct Funding | $10K | $399 | $319.2 | 20% off | No code required — discount via link |
+| Direct Funding | $20K | $999 | $799.2 | 20% off | No code required — discount via link |
+| Direct Funding | $40K | $1999 | $1599.2 | 20% off | No code required — discount via link |
+| Direct Funding | $80K | $3999 | $3199.2 | 20% off | No code required — discount via link |
+
 ## Most recent deal (ended): City Traders Imperium (CTI): 20% Off Instant Funding $10K
 
 - Deal last verified: 2026-12-09

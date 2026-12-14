@@ -14,7 +14,7 @@ FundedSeat currently lists 14 deals with discount code. Compare available promot
 - Official web: fundedseat.com
 - Email: support@fundedseat.com
 - Address: Sheridan, United States
-- Market type: Futures
+- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundedseat
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedseat/
 
@@ -22,7 +22,7 @@ FundedSeat currently lists 14 deals with discount code. Compare available promot
 
 Compare every FundedSeat challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 17 account options across the CFDs market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -41,8 +41,8 @@ The pricing table covers 17 account options across the CFDs market. Prices shown
 | Instant Funding - Direct | $50K | $600 | $300 | 50% off | No code required — discount via link |
 | Instant Funding - Direct | $100K | $900 | $450 | 50% off | No code required — discount via link |
 | Instant Funding - Bolt | $25K | $400 | $200 | 50% off | No code required — discount via link |
-| Instant Funding - Bolt | $50K | $600 | $300 | 50% off | No code required — discount via link |
-| Instant Funding - Bolt | $100K | $900 | $450 | 50% off | No code required — discount via link |
+| Instant Funding - Bolt | $50K | $660 | $300 | 50% off | No code required — discount via link |
+| Instant Funding - Bolt | $100K | $800 | $450 | 50% off | No code required — discount via link |
 
 ## Most recent deal (ended): FundedSeat 50% Off First 4 Evaluation Accounts
 

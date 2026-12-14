@@ -10,7 +10,6 @@ Prop Number One currently lists 11 deals with discount code. Compare available p
 - Official web: propnumberone.com
 - Email: support@propnumebrone.com
 - Address: Building A1, Dubai Digital Park, Dubai, 00000, U.A.E.
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/propnumberone
 - Firm page: https://propfirmdiscount.com/prop-firm/prop-number-one/
 

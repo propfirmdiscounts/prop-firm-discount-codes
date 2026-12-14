@@ -13,7 +13,7 @@ The best current Earn2Trade discount is 50% off with code PFD at checkout, verif
 - Official web: earn2trade.com
 - Email: support@earn2trade.com
 - Address: North Gould Street 30, Sheridan, 82801, United States
-- Market type: Futures
+- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/earn2trade
 - Firm page: https://propfirmdiscount.com/prop-firm/earn2trade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

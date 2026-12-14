@@ -10,7 +10,6 @@ MyFxCapital currently lists 3 deals with discount code. Compare available promot
 - Official web: myfxcapital.com
 - Email: support@myfxcapital.com
 - Address: Las Vegas, United States
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/myfxcapital
 - Firm page: https://propfirmdiscount.com/prop-firm/myfxcapital/
 

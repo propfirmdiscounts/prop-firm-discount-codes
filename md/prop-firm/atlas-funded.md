@@ -13,7 +13,7 @@ The best current Atlas Funded discount is 50% off with code PFD at checkout, ver
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
 - Address: Building A1, Dubai Business Park, Dubai, United Arab Emirates, U.A.E.
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/atlasfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/atlas-funded/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

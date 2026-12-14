@@ -11,7 +11,6 @@ MyFundedFX currently lists 3 deals with discount code. Compare available promoti
 - Trustpilot score: 2.5/5 (6 reviews)
 - Official web: myfundedfx.com
 - Address: United States
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/myfundedfx
 - Firm page: https://propfirmdiscount.com/prop-firm/myfundedfx/
 

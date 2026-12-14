@@ -10,7 +10,6 @@ ATFunded currently lists 26 deals with discount code. Compare available promotio
 - Official web: atfunded.com
 - Email: support@atfunded.com
 - Address: St. Vincent & Grenadines
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/atfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/atfunded/
 

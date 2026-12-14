@@ -22,36 +22,36 @@ The best current Finotive Funding discount is 65% off with code PFDC at checkout
 
 The Finotive Funding discount code PFDC offers 65% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 32 account options across the Funding market. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
+The pricing table covers 32 account options across the Forex/CFD market. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Challenge - Two stages | $2,5K | $25 | $8.8 | 65% off | PFDC |
-| Challenge - Two stages | $5K | $45 | $15.8 | 65% off | PFDC |
-| Challenge - Two stages | $10K | $80 | $28 | 65% off | PFDC |
-| Challenge - Two stages | $25K | $205 | $71.8 | 65% off | PFDC |
-| Challenge - Two stages | $50K | $400 | $140 | 65% off | PFDC |
-| Challenge - Two stages | $100K | $555 | $194.3 | 65% off | PFDC |
-| Challenge - Two stages | $200K | $895 | $313.3 | 65% off | PFDC |
-| Challenge - One stages | $2,5K | $35 | $12.3 | 65% off | PFDC |
-| Challenge - One stages | $5K | $50 | $17.5 | 65% off | PFDC |
-| Challenge - One stages | $10K | $80 | $28 | 65% off | PFDC |
-| Challenge - One stages | $25K | $200 | $70 | 65% off | PFDC |
-| Challenge - One stages | $50K | $355 | $124.3 | 65% off | PFDC |
-| Challenge - One stages | $100K | $580 | $203 | 65% off | PFDC |
+| Challenge - Two stages | $5K | $55 | $19.3 | 65% off | PFDC |
+| Challenge - Two stages | $10K | $100 | $35 | 65% off | PFDC |
+| Challenge - Two stages | $2,5K | $30 | $10.5 | 65% off | PFDC |
+| Challenge - Two stages | $25K | $225 | $78.8 | 65% off | PFDC |
+| Challenge - Two stages | $50K | $440 | $154 | 65% off | PFDC |
+| Challenge - Two stages | $100K | $595 | $208.3 | 65% off | PFDC |
+| Challenge - Two stages | $200K | $995 | $348.3 | 65% off | PFDC |
+| Challenge - One stages | $5K | $70 | $24.5 | 65% off | PFDC |
+| Challenge - One stages | $10K | $110 | $38.5 | 65% off | PFDC |
+| Challenge - One stages | $2,5K | $40 | $14 | 65% off | PFDC |
+| Challenge - One stages | $25K | $250 | $87.5 | 65% off | PFDC |
+| Challenge - One stages | $50K | $450 | $157.5 | 65% off | PFDC |
+| Challenge - One stages | $100K | $650 | $227.5 | 65% off | PFDC |
 | Challenge - One stages | $200K | $1160 | $406 | 65% off | PFDC |
-| Instant Funding - Standard | $2,5K | $105 | $36.8 | 65% off | PFDC |
-| Instant Funding - Standard | $5K | $205 | $71.8 | 65% off | PFDC |
-| Instant Funding - Standard | $10K | $399 | $139.7 | 65% off | PFDC |
-| Instant Funding - Standard | $25K | $949 | $332.2 | 65% off | PFDC |
-| Instant Funding - Standard | $50K | $1399 | $489.7 | 65% off | PFDC |
-| Instant Funding - Standard | $100K | $2699 | $944.7 | 65% off | PFDC |
-| Instant Funding - Lite | $2,5K | $55 | $19.3 | 65% off | PFDC |
-| Instant Funding - Lite | $5K | $95 | $33.3 | 65% off | PFDC |
-| Instant Funding - Lite | $10K | $189 | $66.2 | 65% off | PFDC |
-| Instant Funding - Lite | $25K | $449 | $157.2 | 65% off | PFDC |
-| Instant Funding - Lite | $50K | $699 | $244.7 | 65% off | PFDC |
-| Instant Funding - Lite | $100K | $1199 | $419.7 | 65% off | PFDC |
+| Instant Funding - Standard | $5K | $275 | $96.3 | 65% off | PFDC |
+| Instant Funding - Standard | $10K | $500 | $175 | 65% off | PFDC |
+| Instant Funding - Standard | $2,5K | $150 | $52.5 | 65% off | PFDC |
+| Instant Funding - Standard | $25K | $1100 | $385 | 65% off | PFDC |
+| Instant Funding - Standard | $50K | $1900 | $665 | 65% off | PFDC |
+| Instant Funding - Standard | $100K | $3275 | $1146.3 | 65% off | PFDC |
+| Instant Funding - Lite | $5K | $139 | $48.7 | 65% off | PFDC |
+| Instant Funding - Lite | $10K | $250 | $87.5 | 65% off | PFDC |
+| Instant Funding - Lite | $2,5K | $75 | $26.3 | 65% off | PFDC |
+| Instant Funding - Lite | $25K | $550 | $192.5 | 65% off | PFDC |
+| Instant Funding - Lite | $50K | $950 | $332.5 | 65% off | PFDC |
+| Instant Funding - Lite | $100K | $1639 | $573.7 | 65% off | PFDC |
 | Finotive Pro - Two stages | $50K | $469 | $164.2 | 65% off | PFDC |
 | Finotive Pro - Two stages | $100K | $744 | $260.4 | 65% off | PFDC |
 | Finotive Pro - Two stages | $200K | $1484 | $519.4 | 65% off | PFDC |

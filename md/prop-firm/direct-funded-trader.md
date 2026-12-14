@@ -22,7 +22,7 @@ The best current Direct Funded Trader discount is 50% off with code PFD at check
 
 The Direct Funded Trader discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 20 account options across the CFDs market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -33,11 +33,11 @@ The pricing table covers 20 account options across the CFDs market. Prices shown
 | Evaluation | $50K | $299 | $149.5 | 50% off | PFD |
 | Evaluation | $100K | $479 | $239.5 | 50% off | PFD |
 | Evaluation | $200K | $979 | $489.5 | 50% off | PFD |
-| Turbo | $15K | $9.99 | $5 | 50% off | PFD |
-| Turbo | $25K | $9.99 | $5 | 50% off | PFD |
-| Turbo | $50K | $9.99 | $5 | 50% off | PFD |
-| Turbo | $100K | $9.99 | $5 | 50% off | PFD |
-| Turbo | $200K | $9.99 | $5 | 50% off | PFD |
+| Turbo | $15K | $80 | $40 | 50% off | PFD |
+| Turbo | $25K | $159.20 | $79.6 | 50% off | PFD |
+| Turbo | $50K | $239.20 | $119.6 | 50% off | PFD |
+| Turbo | $100K | $383.20 | $191.6 | 50% off | PFD |
+| Turbo | $200K | $783.20 | $391.6 | 50% off | PFD |
 | Fast Funding Standard | $15K | $150 | $75 | 50% off | PFD |
 | Fast Funding Standard | $25K | $280 | $140 | 50% off | PFD |
 | Fast Funding Standard | $50K | $350 | $175 | 50% off | PFD |

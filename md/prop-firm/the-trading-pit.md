@@ -10,9 +10,36 @@ The Trading Pit currently lists 39 deals (37 with discount codes). Compare avail
 - Official web: thetradingpit.com
 - Email: support@thetradingpit.com
 - Address: Heiligkreuz 6, Vaduz, 9490 , Liechtenstein
-- Market type: Forex/CFD + Futures
+- Market type: Forex/CFD, Futures, Stocks
 - Active deal url: https://propfirmdiscount.com/go/thetradingpit
 - Firm page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
+
+## The Trading Pit challenge account pricing
+
+Compare every The Trading Pit challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 18 account options across Forex/CFD, Futures and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Prime | $5K | $32 | $20.8 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $10K | $75 | $48.8 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $25K | $189 | $122.9 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $50K | $303 | $197 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $100K | $474 | $308.1 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $200K | $949 | $616.9 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $112 | $72.8 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $224 | $145.6 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $20K | $440 | $286 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $800 | $520 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $1440 | $936 | 35% off | No code required — discount via link |
+| Futures | Prime | $50K | $99 | $64.4 | 35% off | No code required — discount via link |
+| Futures | Prime | $100K | $189 | $122.9 | 35% off | No code required — discount via link |
+| Futures | Prime | $150K | $289 | $187.9 | 35% off | No code required — discount via link |
+| Futures | Instant | $50K | $499 | $324.4 | 35% off | No code required — discount via link |
+| Futures | Instant | $100K | $699 | $454.4 | 35% off | No code required — discount via link |
+| Stocks | Stock Challenge | $25K | $95 | $61.8 | 35% off | No code required — discount via link |
+| Stocks | Stock Challenge | $50K | $225 | $146.3 | 35% off | No code required — discount via link |
 
 ## Current deal: The Trading Pit: Up to 35% Off Instant Accounts
 

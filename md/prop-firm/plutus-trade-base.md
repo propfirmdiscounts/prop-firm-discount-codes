@@ -10,9 +10,39 @@ Plutus Trade Base currently lists 47 deals (44 with discount codes). Compare ava
 - Official web: plutustradebase.com
 - Email: support@plutustradebase.com
 - Address: Cyprus
-- Market type: Forex/CFD + Crypto
+- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/plutustradebase
 - Firm page: https://propfirmdiscount.com/prop-firm/plutus-trade-base/
+
+## Plutus Trade Base challenge account pricing
+
+Compare every Plutus Trade Base challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 21 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1 Step Freedom | $10K | $98 | $39.2 | 60% off | No code required — discount via link |
+| 1 Step Freedom | $20K | $198 | $79.2 | 60% off | No code required — discount via link |
+| 1 Step Freedom | $50K | $398 | $159.2 | 60% off | No code required — discount via link |
+| 1 Step Freedom | $100K | $598 | $239.2 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $20K | $157 | $62.8 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $50K | $207 | $82.8 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $100K | $247 | $98.8 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $200K | $397 | $158.8 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $500K | $647 | $258.8 | 60% off | No code required — discount via link |
+| Adventure | $500K | $199 | $79.6 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $5K | $98 | $39.2 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $10K | $238 | $95.2 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $20K | $400 | $160 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $50K | $749 | $299.6 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $100K | $749 | $299.6 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $200K | $1202 | $480.8 | 60% off | No code required — discount via link |
+| Instant | $5K | $328 | $131.2 | 60% off | No code required — discount via link |
+| Instant | $20K | $1198 | $479.2 | 60% off | No code required — discount via link |
+| Instant | $50K | $1650 | $660 | 60% off | No code required — discount via link |
+| Instant | $100K | $628 | $251.2 | 60% off | No code required — discount via link |
+| Instant | $200K | $1650 | $660 | 60% off | No code required — discount via link |
 
 ## Most recent deal (ended): Plutus Trade Base Black Friday: 60% Off Every Challenge
 

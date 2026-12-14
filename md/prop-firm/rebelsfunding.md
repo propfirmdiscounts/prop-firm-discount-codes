@@ -14,6 +14,34 @@ RebelsFunding currently lists 47 deals (44 with discount codes). Compare availab
 - Active deal url: https://propfirmdiscount.com/go/rebelsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/rebelsfunding/
 
+## RebelsFunding challenge account pricing
+
+Compare every RebelsFunding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 19 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Copper (4-phase) | $40K | $135 | $36.5 | 73% off | No code required — discount via link |
+| Copper (4-phase) | $80K | $259 | $69.9 | 73% off | No code required — discount via link |
+| Copper (4-phase) | $160K | $516 | $139.3 | 73% off | No code required — discount via link |
+| Copper (4-phase) | $320K | $989 | $267 | 73% off | No code required — discount via link |
+| Bronze (3-phase) | $20K | $109 | $29.4 | 73% off | No code required — discount via link |
+| Bronze (3-phase) | $40K | $192 | $51.8 | 73% off | No code required — discount via link |
+| Bronze (3-phase) | $80K | $373 | $100.7 | 73% off | No code required — discount via link |
+| Bronze (3-phase) | $160K | $714 | $192.8 | 73% off | No code required — discount via link |
+| Silver (2-phase) | $10K | $80 | $21.6 | 73% off | No code required — discount via link |
+| Silver (2-phase) | $20K | $142 | $38.3 | 73% off | No code required — discount via link |
+| Silver (2-phase) | $40K | $252 | $68 | 73% off | No code required — discount via link |
+| Silver (2-phase) | $80K | $459 | $123.9 | 73% off | No code required — discount via link |
+| Gold (1-phase) | $10K | $114 | $30.8 | 73% off | No code required — discount via link |
+| Gold (1-phase) | $20K | $184 | $49.7 | 73% off | No code required — discount via link |
+| Gold (1-phase) | $40K | $319 | $86.1 | 73% off | No code required — discount via link |
+| Gold (1-phase) | $80K | $609 | $164.4 | 73% off | No code required — discount via link |
+| Diamond (Semi-instant) | $5K | $192 | $51.8 | 73% off | No code required — discount via link |
+| Diamond (Semi-instant) | $10K | $360 | $97.2 | 73% off | No code required — discount via link |
+| Diamond (Semi-instant) | $20K | $690 | $186.3 | 73% off | No code required — discount via link |
+
 ## Most recent deal (ended): RebelsFunding: 73% Off the $5,000 Program, €7 Entry
 
 - Deal last verified: 2026-12-08

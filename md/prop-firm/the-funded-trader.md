@@ -12,7 +12,6 @@ The Funded Trader Program (TFT) currently lists 1 deal with a discount code. Com
 - Official web: thefundedtraderprogram.com
 - Email: support@thefundedtraderprogram.com
 - Address: United States
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/thefundedtraderprogram
 - Firm page: https://propfirmdiscount.com/prop-firm/the-funded-trader/
 

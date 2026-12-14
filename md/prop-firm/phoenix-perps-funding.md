@@ -9,7 +9,7 @@ The best current Phoenix Perpetuals discount is 30% off with code PFD at checkou
 - Deal last verified: 2026-12-05
 - Official web: phoenixperpsfunding.com
 - Address: United States
-- Market type: Forex/CFD + Futures + Crypto
+- Market type: Perps
 - Active deal url: https://propfirmdiscount.com/go/phoenixperpsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

@@ -22,7 +22,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [Ment Funding Black Friday Extended: 40% Off to 13 Dec](https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/) | Black Friday | 40% Off | 2026-12-13 |
+| [Ment Funding Black Friday Extended: 40% Off to 13 Dec](https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/) | Black Friday | 40% Off | 2026-12-13 (ended) |
 | [Ment Funding Black Friday: 40% Off Evaluations](https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/) | Black Friday | 40% Off | 2026-11-30 (ended) |
 | [Ment Funding 40% Off All Evaluation Accounts Until Nov 30](https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-all-evaluation-accounts/) | - | 40% Off | 2026-11-30 (ended) |
 | [Ment Funding 30% Off Halloween Challenge Entry Cost](https://propfirmdiscount.com/deals/ment-funding/ment-funding-halloween-30-off-100-spots/) | Halloween | 30% Off | 2026-10-31 (ended) |

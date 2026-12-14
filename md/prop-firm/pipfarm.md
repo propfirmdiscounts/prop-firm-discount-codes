@@ -10,7 +10,6 @@ PipFarm currently lists 73 deals (67 with discount codes). Compare available pro
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
 - Address: 68 Circular Road #02-01, Singapore, 049422, Singapore
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/pipfarm
 - Firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
 

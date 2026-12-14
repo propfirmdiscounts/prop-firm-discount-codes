@@ -13,7 +13,7 @@ The best current Blue Guardian discount is 40% off with code PFD at checkout, ve
 - Official web: blueguardian.com
 - Email: support@blueguardianfutures.com
 - Address: U.A.E.
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/blueguardian
 - Firm page: https://propfirmdiscount.com/prop-firm/blue-guardian/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

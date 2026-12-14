@@ -11,7 +11,7 @@ The best current The5ers discount is 5% off with code NKY03MTJGM at checkout, ve
 - Official web: the5ers.com
 - Email: help@the5ers.com
 - Address: Hatidhar 2, Raanana, Israel
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/the5ers
 - Firm page: https://propfirmdiscount.com/prop-firm/the5ers/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

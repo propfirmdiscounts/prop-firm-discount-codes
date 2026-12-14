@@ -10,7 +10,7 @@ Upcomers currently lists 17 deals (16 with discount codes). Compare available pr
 - Official web: upcomers.com
 - Email: support@upcomers.com
 - Address: U.A.E.
-- Market type: Forex/CFD + Futures + Crypto
+- Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/upcomers
 - Firm page: https://propfirmdiscount.com/prop-firm/upcomers/
 

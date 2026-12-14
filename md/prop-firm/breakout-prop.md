@@ -14,7 +14,6 @@ The best current Breakout Prop discount is 5% off with code 3GVKFT at checkout, 
 - Trustpilot score: 4.6/5 (1399 reviews)
 - Official web: breakoutprop.com
 - Address: United States
-- Market type: Crypto
 - Active deal url: https://propfirmdiscount.com/go/breakoutprop
 - Firm page: https://propfirmdiscount.com/prop-firm/breakout-prop/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

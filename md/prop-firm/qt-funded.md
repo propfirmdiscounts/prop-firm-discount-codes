@@ -26,26 +26,26 @@ The best current QT Funded discount is 50% off with code PFDDEAL at checkout, ve
 
 The QT Funded discount code PFDDEAL offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 16 account options across the CFDs market. Prices shown include the discount applied using code PFDDEAL. Discounts may vary by account type and size.
+The pricing table covers 16 account options across the Forex/CFD market. Prices shown include the discount applied using code PFDDEAL. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| QT ONE | $5K | $110 | $55 | 50% off | PFDDEAL |
-| QT ONE | $10K | $190 | $95 | 50% off | PFDDEAL |
-| QT ONE | $25K | $350 | $175 | 50% off | PFDDEAL |
-| QT ONE | $50K | $625 | $312.5 | 50% off | PFDDEAL |
-| QT ONE | $100K | $1000 | $500 | 50% off | PFDDEAL |
-| QT TWO | $5K | $42.5 | $21.3 | 50% off | PFDDEAL |
-| QT TWO | $10K | $70 | $35 | 50% off | PFDDEAL |
-| QT TWO | $25K | $140 | $70 | 50% off | PFDDEAL |
-| QT TWO | $50K | $275 | $137.5 | 50% off | PFDDEAL |
-| QT TWO | $100K | $550 | $275 | 50% off | PFDDEAL |
-| QT TWO | $200K | $1000 | $500 | 50% off | PFDDEAL |
-| QT INSTANT | $5K | $75 | $37.5 | 50% off | PFDDEAL |
-| QT INSTANT | $10K | $125 | $62.5 | 50% off | PFDDEAL |
-| QT INSTANT | $25K | $230 | $115 | 50% off | PFDDEAL |
-| QT INSTANT | $50K | $375 | $187.5 | 50% off | PFDDEAL |
-| QT INSTANT | $100K | $750 | $375 | 50% off | PFDDEAL |
+| QT ONE | $5K | $140 | $70 | 50% off | PFDDEAL |
+| QT ONE | $10K | $225 | $112.5 | 50% off | PFDDEAL |
+| QT ONE | $25K | $400 | $200 | 50% off | PFDDEAL |
+| QT ONE | $50K | $750 | $375 | 50% off | PFDDEAL |
+| QT ONE | $100K | $1200 | $600 | 50% off | PFDDEAL |
+| QT TWO | $5K | $65 | $32.5 | 50% off | PFDDEAL |
+| QT TWO | $10K | $85 | $42.5 | 50% off | PFDDEAL |
+| QT TWO | $25K | $170 | $85 | 50% off | PFDDEAL |
+| QT TWO | $50K | $325 | $162.5 | 50% off | PFDDEAL |
+| QT TWO | $100K | $675 | $337.5 | 50% off | PFDDEAL |
+| QT TWO | $200K | $1200 | $600 | 50% off | PFDDEAL |
+| QT INSTANT | $5K | $85 | $42.5 | 50% off | PFDDEAL |
+| QT INSTANT | $10K | $150 | $75 | 50% off | PFDDEAL |
+| QT INSTANT | $25K | $275 | $137.5 | 50% off | PFDDEAL |
+| QT INSTANT | $50K | $450 | $225 | 50% off | PFDDEAL |
+| QT INSTANT | $100K | $850 | $425 | 50% off | PFDDEAL |
 
 ## Current deal: QT Funded: 50% Off Evaluations Plus a Free Second Account
 

@@ -10,7 +10,6 @@ Sure Leverage Funding currently lists 52 deals (40 with discount codes). Compare
 - Official web: sureleveragefunding.com
 - Email: support@sureleveragefunding.com
 - Address: Al Shohada Road 10055, Al Hamra Industrial Zone-FZ, Ras Al Khaimah, 10055, U.A.E.
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/sureleverage
 - Firm page: https://propfirmdiscount.com/prop-firm/sure-leverage-funding/
 

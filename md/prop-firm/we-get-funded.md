@@ -10,7 +10,6 @@ We Get Funded currently lists 24 deals with discount code. Compare available pro
 - Official web: wegetfunded.com
 - Email: support@wegetfunded.com
 - Address: IFZA Business Park, DDP - 24522, Dubai, 0000, U.A.E.
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/wegetfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/we-get-funded/
 

@@ -14,6 +14,30 @@ BluSky Trading currently lists 47 deals (45 with discount codes). Compare availa
 - Active deal url: https://propfirmdiscount.com/go/bluskypro
 - Firm page: https://propfirmdiscount.com/prop-firm/blusky-trading/
 
+## BluSky Trading challenge account pricing
+
+Compare every BluSky Trading challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 15 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Launch | $50K | $158 | $110.6 | 30% off | No code required — discount via link |
+| Launch | $100K | $218 | $152.6 | 30% off | No code required — discount via link |
+| Launch | $200K | $258 | $180.6 | 30% off | No code required — discount via link |
+| Propel | $25K | $150 | $105 | 30% off | No code required — discount via link |
+| Propel | $50K | $160 | $112 | 30% off | No code required — discount via link |
+| Propel | $100K | $220 | $154 | 30% off | No code required — discount via link |
+| Propel | $150K | $170 | $119 | 30% off | No code required — discount via link |
+| Propel | $200K | $270 | $189 | 30% off | No code required — discount via link |
+| Propel | $300K | $320 | $224 | 30% off | No code required — discount via link |
+| Orbit | $50K | $199 | $139.3 | 30% off | No code required — discount via link |
+| Orbit | $100K | $299 | $209.3 | 30% off | No code required — discount via link |
+| Orbit | $150K | $419 | $293.3 | 30% off | No code required — discount via link |
+| Orbit | $200K | $419 | $293.3 | 30% off | No code required — discount via link |
+| Instant Funding | $3.5K | $749 | $524.3 | 30% off | No code required — discount via link |
+| Instant Funding | $50K | $599 | $419.3 | 30% off | No code required — discount via link |
+
 ## Most recent deal (ended): BluSky Trading Black Friday: Propel for $100
 
 - Deal last verified: 2026-11-22

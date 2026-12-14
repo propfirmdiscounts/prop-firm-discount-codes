@@ -11,6 +11,18 @@ Topstep currently lists 9 deals (8 with discount codes). Compare available promo
 - Active deal url: https://propfirmdiscount.com/go/topstep
 - Firm page: https://propfirmdiscount.com/prop-firm/topstep/
 
+## Topstep challenge account pricing
+
+Compare every Topstep challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 3 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Trading Combine | $50K | $95 | $71.3 | 25% off | No code required — discount via link |
+| Trading Combine | $100K | $149 | $111.8 | 25% off | No code required — discount via link |
+| Trading Combine | $150K | $229 | $171.8 | 25% off | No code required — discount via link |
+
 ## Most recent deal (ended): Topstep: 25% Off All Challenges and DLL Accounts
 
 - Deal last verified: 2026-11-25

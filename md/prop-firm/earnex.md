@@ -5,7 +5,6 @@ Earnex Prime currently lists 8 deals with discount code. Compare available promo
 - Prop firm: Earnex Prime
 - Deal last verified: 2025-11-25
 - Official web: earnexprime.com
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/earnex
 - Firm page: https://propfirmdiscount.com/prop-firm/earnex/
 

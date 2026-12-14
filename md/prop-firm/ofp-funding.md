@@ -12,6 +12,41 @@ OFP Funding currently lists 60 deals (59 with discount codes). Compare available
 - Active deal url: https://propfirmdiscount.com/go/ofpfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/ofp-funding/
 
+## OFP Funding challenge account pricing
+
+Compare every OFP Funding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 26 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Lite | $10K | $35 | $14 | 60% off | No code required — discount via link |
+| Lite | $25K | $75 | $30 | 60% off | No code required — discount via link |
+| Lite | $50K | $150 | $60 | 60% off | No code required — discount via link |
+| Lite | $100K | $200 | $80 | 60% off | No code required — discount via link |
+| Lite | $200K | $390 | $156 | 60% off | No code required — discount via link |
+| Lite | $300K | $590 | $236 | 60% off | No code required — discount via link |
+| Lite | $400K | $790 | $316 | 60% off | No code required — discount via link |
+| Lite | $500K | $980 | $392 | 60% off | No code required — discount via link |
+| Classic | $5K | $35 | $14 | 60% off | No code required — discount via link |
+| Classic | $10K | $55 | $22 | 60% off | No code required — discount via link |
+| Classic | $25K | $90 | $36 | 60% off | No code required — discount via link |
+| Classic | $50K | $175 | $70 | 60% off | No code required — discount via link |
+| Classic | $100K | $335 | $134 | 60% off | No code required — discount via link |
+| Classic | $200K | $665 | $266 | 60% off | No code required — discount via link |
+| Classic | $300K | $1000 | $400 | 60% off | No code required — discount via link |
+| Classic | $400K | $1335 | $534 | 60% off | No code required — discount via link |
+| Classic | $500K | $1665 | $666 | 60% off | No code required — discount via link |
+| Plus | $5K | $70 | $28 | 60% off | No code required — discount via link |
+| Plus | $10K | $110 | $44 | 60% off | No code required — discount via link |
+| Plus | $25K | $180 | $72 | 60% off | No code required — discount via link |
+| Plus | $50K | $350 | $140 | 60% off | No code required — discount via link |
+| Plus | $100K | $670 | $268 | 60% off | No code required — discount via link |
+| Plus | $200K | $1330 | $532 | 60% off | No code required — discount via link |
+| Plus | $300K | $2000 | $800 | 60% off | No code required — discount via link |
+| Plus | $400K | $2670 | $1068 | 60% off | No code required — discount via link |
+| Plus | $500K | $3330 | $1332 | 60% off | No code required — discount via link |
+
 ## Most recent deal (ended): OFP Funding Black Friday: 60% Off Every Instant Account
 
 - Deal last verified: 2026-11-27

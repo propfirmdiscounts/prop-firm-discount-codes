@@ -10,7 +10,6 @@ YRM Prop currently lists 2 deals with discount code. Compare available promotion
 - Official web: yrmprop.com
 - Email: support@yrmprop.com
 - Address: 85 Broad Street, 17th Floor, New York, 10004, United States
-- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/yrmprop
 - Firm page: https://propfirmdiscount.com/prop-firm/yrm-prop/
 

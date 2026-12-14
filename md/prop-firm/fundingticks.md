@@ -9,7 +9,6 @@ FundingTicks currently lists 4 deals (2 with discount codes). Compare available 
 - Prop firm: FundingTicks
 - Deal last verified: 2025-12-19
 - Official web: fundingticks.com
-- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/fundingticks
 - Firm page: https://propfirmdiscount.com/prop-firm/fundingticks/
 

@@ -13,7 +13,7 @@ The best current E8 Markets discount is 50% off with code PFDC at checkout, veri
 - Official web: e8markets.com
 - Email: support@E8markets.com
 - Address: 4101 McEwen rd, Suite 205, Dallas, 75244, United States
-- Market type: Forex/CFD + Futures + Crypto
+- Market type: Forex/CFD, Perps, Futures
 - Active deal url: https://propfirmdiscount.com/go/e8funding
 - Firm page: https://propfirmdiscount.com/prop-firm/e8-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
@@ -22,7 +22,7 @@ The best current E8 Markets discount is 50% off with code PFDC at checkout, veri
 
 The E8 Markets discount code PFDC offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 30 account options across Forex/CFD, Perpetual Futures and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
+The pricing table covers 30 account options across Forex/CFD, Perps and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
@@ -38,14 +38,14 @@ The pricing table covers 30 account options across Forex/CFD, Perpetual Futures 
 | Forex/CFD | E8 Signature | $50K | $150 | $135 | 10% off | PFDC |
 | Forex/CFD | E8 Signature | $100K | $260 | $234 | 10% off | PFDC |
 | Forex/CFD | E8 Signature | $150K | $390 | $351 | 10% off | PFDC |
-| Perpetual Futures | E8 One | $100K | $488 | $244 | 50% off | PFDC |
-| Perpetual Futures | E8 One | $200K | $798 | $399 | 50% off | PFDC |
-| Perpetual Futures | E8 One | $400K | $1598 | $799 | 50% off | PFDC |
-| Perpetual Futures | E8 One | $500K | $1998 | $999 | 50% off | PFDC |
-| Perpetual Futures | E8 Pro | $100K | $468 | $234 | 50% off | PFDC |
-| Perpetual Futures | E8 Pro | $200K | $949 | $474.5 | 50% off | PFDC |
-| Perpetual Futures | E8 Pro | $400K | $1999 | $999.5 | 50% off | PFDC |
-| Perpetual Futures | E8 Pro | $500K | $2469 | $1234.5 | 50% off | PFDC |
+| Perps | E8 One | $100K | $488 | $244 | 50% off | PFDC |
+| Perps | E8 One | $200K | $798 | $399 | 50% off | PFDC |
+| Perps | E8 One | $400K | $1598 | $799 | 50% off | PFDC |
+| Perps | E8 One | $500K | $1998 | $999 | 50% off | PFDC |
+| Perps | E8 Pro | $100K | $468 | $234 | 50% off | PFDC |
+| Perps | E8 Pro | $200K | $949 | $474.5 | 50% off | PFDC |
+| Perps | E8 Pro | $400K | $1999 | $999.5 | 50% off | PFDC |
+| Perps | E8 Pro | $500K | $2469 | $1234.5 | 50% off | PFDC |
 | Futures | E8 Signature | $25K | $120 | $88 | 20% off | PFDC |
 | Futures | E8 Signature | $50K | $170 | $120 | 20% off | PFDC |
 | Futures | E8 Signature | $100K | $280 | $208 | 20% off | PFDC |

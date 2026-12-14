@@ -14,6 +14,35 @@ Lark Funding currently lists 26 deals (18 with discount codes). Compare availabl
 - Active deal url: https://propfirmdiscount.com/go/larkfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/lark-funding/
 
+## Lark Funding challenge account pricing
+
+Compare every Lark Funding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Instant | $5K | $200 | - | - | No code required — discount via link |
+| Instant | $10K | $400 | - | - | No code required — discount via link |
+| Instant | $25K | $1125 | - | - | No code required — discount via link |
+| Instant | $50K | $2750 | - | - | No code required — discount via link |
+| Instant | $100K | $4500 | - | - | No code required — discount via link |
+| 1-Step | $10K | $200 | - | - | No code required — discount via link |
+| 1-Step | $25K | $300 | - | - | No code required — discount via link |
+| 1-Step | $50K | $500 | - | - | No code required — discount via link |
+| 1-Step | $100K | $800 | - | - | No code required — discount via link |
+| 1-Step | $200K | $1500 | - | - | No code required — discount via link |
+| 1-Step Max | $10K | $99 | - | - | No code required — discount via link |
+| 1-Step Max | $25K | $249 | - | - | No code required — discount via link |
+| 1-Step Max | $50K | $389 | - | - | No code required — discount via link |
+| 1-Step Max | $100K | $599 | - | - | No code required — discount via link |
+| 3-Step | $10K | $105 | - | - | No code required — discount via link |
+| 3-Step | $25K | $175 | - | - | No code required — discount via link |
+| 3-Step | $50K | $280 | - | - | No code required — discount via link |
+| 3-Step | $100K | $370 | - | - | No code required — discount via link |
+| 3-Step | $200K | $750 | - | - | No code required — discount via link |
+| Beta | $100K | $329 | - | - | No code required — discount via link |
+
 ## Most recent deal (ended): Lark Funding Black Friday: Buy 1, Get 3
 
 - Deal last verified: 2026-11-17

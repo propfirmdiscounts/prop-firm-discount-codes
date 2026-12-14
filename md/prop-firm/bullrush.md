@@ -17,7 +17,7 @@ The best current BullRush Prop discount is 5% off with code 7XTG8N at checkout, 
 - Official web: bullrush.com
 - Email: support@bullrush.com
 - Address: 701 S Carson Street, Carson City, 89701, United States
-- Market type: Forex/CFD + Futures
+- Market type: Forex/CFD, Crypto, Stocks, Futures
 - Active deal url: https://propfirmdiscount.com/go/bullrush
 - Firm page: https://propfirmdiscount.com/prop-firm/bullrush/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

@@ -10,9 +10,53 @@ FunderPro currently lists 20 deals (19 with discount codes). Compare available p
 - Official web: funderpro.com
 - Email: info@funderpro.com
 - Address: 30/1, Kenilworth Court, Sir Augustus Bartolo Street, Ta’Xbiex , Malta., Ta’Xbiex, XBX1093, Malta
-- Market type: Forex/CFD + Futures
+- Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/funderpro
 - Firm page: https://propfirmdiscount.com/prop-firm/funderpro/
+
+## FunderPro challenge account pricing
+
+Compare every FunderPro challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 35 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | One Phase | $5K | $69 | $41.4 | 40% off | No code required — discount via link |
+| Forex/CFD | One Phase | $10K | $109 | $65.4 | 40% off | No code required — discount via link |
+| Forex/CFD | One Phase | $25K | $219 | $131.4 | 40% off | No code required — discount via link |
+| Forex/CFD | One Phase | $50K | $319 | $191.4 | 40% off | No code required — discount via link |
+| Forex/CFD | One Phase | $100K | $539 | $323.4 | 40% off | No code required — discount via link |
+| Forex/CFD | One Phase | $150K | $799 | $479.4 | 40% off | No code required — discount via link |
+| Forex/CFD | One Phase | $200K | $989 | $593.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Classic | $5K | $69 | $41.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Classic | $10K | $109 | $65.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Classic | $25K | $219 | $131.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Classic | $50K | $319 | $191.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Classic | $100K | $539 | $323.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Classic | $150K | $799 | $479.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Classic | $200K | $989 | $593.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Pro | $5K | $75 | $45 | 40% off | No code required — discount via link |
+| Forex/CFD | Pro | $10K | $129 | $77.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Pro | $25K | $239 | $143.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Pro | $50K | $419 | $251.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Pro | $100K | $659 | $395.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Pro | $150K | $979 | $587.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Pro | $200K | $1319 | $791.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Program | $5K | $79 | $47.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Program | $10K | $169 | $101.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Program | $25K | $339 | $203.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Program | $50K | $499 | $299.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Program | $100K | $799 | $479.4 | 40% off | No code required — discount via link |
+| Futures | Beginner | $50K | $79 | $47.4 | 40% off | No code required — discount via link |
+| Futures | Beginner | $100K | $149 | $89.4 | 40% off | No code required — discount via link |
+| Futures | Beginner | $150K | $219 | $131.4 | 40% off | No code required — discount via link |
+| Futures | Mid-Level | $50K | $218 | $130.8 | 40% off | No code required — discount via link |
+| Futures | Mid-Level | $100K | $278 | $166.8 | 40% off | No code required — discount via link |
+| Futures | Mid-Level | $150K | $358 | $214.8 | 40% off | No code required — discount via link |
+| Futures | Professional | $50K | $338 | $202.8 | 40% off | No code required — discount via link |
+| Futures | Professional | $100K | $448 | $268.8 | 40% off | No code required — discount via link |
+| Futures | Professional | $150K | $568 | $340.8 | 40% off | No code required — discount via link |
 
 ## Most recent deal (ended): FunderPro Black Friday Deal: 40% Off Every Challenge
 

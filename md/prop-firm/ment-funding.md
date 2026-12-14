@@ -10,16 +10,41 @@ Ment Funding currently lists 33 deals with discount code. Compare available prom
 - Official web: mentfunding.com
 - Email: mentfunding@propaccount.com
 - Address: 5900 Balcones Drive Suite, Austin, 78731, United States
-- Market type: Futures
+- Market type: Forex/CFD, Futures, Stocks
 - Active deal url: https://propfirmdiscount.com/go/mentfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/ment-funding/
 
-## Current deal: Ment Funding Black Friday Extended: 40% Off to 13 Dec
+## Ment Funding challenge account pricing
+
+Compare every Ment Funding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 17 account options across Forex/CFD, Futures and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | 1-Step Evaluation | $25K | $250 | $225 | 10% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $50K | $450 | $405 | 10% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $100K | $750 | $675 | 10% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $200K | $1500 | $1350 | 10% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $400K | $3000 | $2700 | 10% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $1M | $8600 | $7740 | 10% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $2M | $17200 | $15480 | 10% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $25K | $250 | $225 | 10% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $50K | $450 | $405 | 10% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $100K | $750 | $675 | 10% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $200K | $1500 | $1350 | 10% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $400K | $3000 | $2700 | 10% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $5K | $220 | $198 | 10% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $10K | $420 | $378 | 10% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $25K | $850 | $765 | 10% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $50K | $1675 | $1507.5 | 10% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $100K | $4286 | $3857.4 | 10% off | No code required — discount via link |
+
+## Most recent deal (ended): Ment Funding Black Friday Extended: 40% Off to 13 Dec
 
 - Deal last verified: 2026-12-04
-- Deal ends: 2026-12-13
+- Deal ends: 2026-12-13 (ended)
 - Discount: 40% Off
-- Discount code: EXCITEMENT
 - Applied to: Evaluation accounts and add-ons
 - Event: Black Friday
 - Deal url: https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/
@@ -56,7 +81,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% Off | 2026-12-13 | Black Friday | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
+| 2026-12-04 | Ment Funding Black Friday Extended: 40% Off to 13 Dec | 40% Off | 2026-12-13 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-black-friday-extended-40-off-evaluations/ |
 | 2026-12-04 | Ment Funding 4-Year Deal: 10% Off CFT Challenges | 10% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-10-off-cft-challenges/ |
 | 2026-11-15 | Ment Funding Black Friday: 40% Off Evaluations | 40% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-black-friday/ |
 | 2026-11-04 | Ment Funding 40% Off All Evaluation Accounts Until Nov 30 | 40% Off | 2026-11-30 (ended) | - | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-40-off-all-evaluation-accounts/ |

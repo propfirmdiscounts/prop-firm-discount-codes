@@ -12,9 +12,41 @@ HyroTrader currently lists 8 deals with discount code. Compare available promoti
 - Official web: hyrotrader.com
 - Email: support@hyrotrader.com
 - Address: Plynární, Praha 7-Holešovice, 170 00, Czech Republic
-- Market type: Crypto
+- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/hyrotrader
 - Firm page: https://propfirmdiscount.com/prop-firm/hyrotrader/
+
+## HyroTrader challenge account pricing
+
+Compare every HyroTrader challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 23 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| One step | $5K | $69 | $62.1 | 10% off | No code required — discount via link |
+| One step | $10K | $129 | $116.1 | 10% off | No code required — discount via link |
+| One step | $25K | $299 | $269.1 | 10% off | No code required — discount via link |
+| One step | $50K | $499 | $449.1 | 10% off | No code required — discount via link |
+| One step | $100K | $749 | $674.1 | 10% off | No code required — discount via link |
+| One step | $200K | $1299 | $1169.1 | 10% off | No code required — discount via link |
+| Two step | $5K | $59 | $53.1 | 10% off | No code required — discount via link |
+| Two step | $10K | $119 | $107.1 | 10% off | No code required — discount via link |
+| Two step | $25K | $249 | $224.1 | 10% off | No code required — discount via link |
+| Two step | $50K | $379 | $341.1 | 10% off | No code required — discount via link |
+| Two step | $100K | $579 | $521.1 | 10% off | No code required — discount via link |
+| Two step | $200K | $969 | $872.1 | 10% off | No code required — discount via link |
+| Hyro Core | $2.5K | $9 | $7.7 | 15% off | No code required — discount via link |
+| Hyro Core | $5K | $19 | $16.2 | 15% off | No code required — discount via link |
+| Hyro Core | $10K | $39 | $33.2 | 15% off | No code required — discount via link |
+| Hyro Core | $25K | $99 | $84.2 | 15% off | No code required — discount via link |
+| Hyro Core | $50K | $189 | $160.7 | 15% off | No code required — discount via link |
+| Hyro Core | $100K | $349 | $296.7 | 15% off | No code required — discount via link |
+| Hyro Instant | $5K | $169 | $143.7 | 15% off | No code required — discount via link |
+| Hyro Instant | $10K | $319 | $271.2 | 15% off | No code required — discount via link |
+| Hyro Instant | $25K | $699 | $594.2 | 15% off | No code required — discount via link |
+| Hyro Instant | $50K | $1399 | $1189.2 | 15% off | No code required — discount via link |
+| Hyro Instant | $100K | $2799 | $2379.2 | 15% off | No code required — discount via link |
 
 ## Most recent deal (ended): HyroTrader Hyro Instant Launch: 15% Off First 30 Purchases
 

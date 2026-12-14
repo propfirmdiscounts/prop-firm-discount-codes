@@ -14,6 +14,31 @@ My Funded Futures currently lists 34 deals (33 with discount codes). Compare ava
 - Active deal url: https://propfirmdiscount.com/go/myfundedfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/my-funded-futures/
 
+## My Funded Futures challenge account pricing
+
+Compare every My Funded Futures challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 16 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Signature Plan | $5K | $125 | $106.3 | 15% off | No code required — discount via link |
+| Signature Plan | $10K | $233 | $198.1 | 15% off | No code required — discount via link |
+| Signature Plan | $20K | $467 | $397 | 15% off | No code required — discount via link |
+| Builder Plan | $25K | $105 | $89.3 | 15% off | No code required — discount via link |
+| Builder Plan | $50K | $153 | $130.1 | 15% off | No code required — discount via link |
+| Builder Plan | $100K | $282 | $239.7 | 15% off | No code required — discount via link |
+| Builder Plan | $150K | $398 | $338.3 | 15% off | No code required — discount via link |
+| Rapid Plan | $25K | $145 | $123.3 | 15% off | No code required — discount via link |
+| Rapid Plan | $50K | $209 | $177.7 | 15% off | No code required — discount via link |
+| Rapid Plan | $100K | $356 | $302.6 | 15% off | No code required — discount via link |
+| Rapid Plan | $150K | $463 | $393.6 | 15% off | No code required — discount via link |
+| Rapid EOD Plan | $25K | $162 | $137.7 | 15% off | No code required — discount via link |
+| Rapid EOD Plan | $50K | $275 | $233.8 | 15% off | No code required — discount via link |
+| Pro Plan | $50K | $265 | $225.3 | 15% off | No code required — discount via link |
+| Pro Plan | $100K | $401 | $340.9 | 15% off | No code required — discount via link |
+| Pro Plan | $150K | $557 | $473.5 | 15% off | No code required — discount via link |
+
 ## Most recent deal (ended): My Funded Futures: 15% Off Every Direct Account
 
 - Deal last verified: 2026-12-03

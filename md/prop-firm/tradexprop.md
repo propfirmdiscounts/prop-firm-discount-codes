@@ -10,7 +10,6 @@ Tradexprop currently lists 22 deals (21 with discount codes). Compare available 
 - Official web: tradexprop.com
 - Email: support@tradexprop.com
 - Address: Sublot 40, Level 3, Block A2, Saradise Kuching, Off Jalan Stutong, Kuching, 93350, Malaysia
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/tradexprop
 - Firm page: https://propfirmdiscount.com/prop-firm/tradexprop/
 

@@ -11,7 +11,7 @@ The best current NYS Markets discount is 75% off with code PFD at checkout, veri
 - Official web: nysmarkets.com
 - Email: help@nysmarkets.com
 - Address: St. Lucia
-- Market type: Forex/CFD + Futures + Stocks
+- Market type: Forex/CFD, Futures, Perps, Stocks
 - Active deal url: https://propfirmdiscount.com/go/nys-markets
 - Firm page: https://propfirmdiscount.com/prop-firm/nys-markets/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

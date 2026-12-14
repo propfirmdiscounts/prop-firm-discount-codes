@@ -14,7 +14,6 @@ Seacrest Markets currently lists 8 deals with discount code. Compare available p
 - Official web: seacrestmarkets.io
 - Email: support@seacrestmarkets.io
 - Address: Durban, South Africa
-- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/seacrestfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/seacrest-markets/
 

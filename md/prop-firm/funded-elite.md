@@ -11,7 +11,7 @@ The best current Funded Elite discount is 10% off with code AFF1864062 at checko
 - Official web: fundedelite.com
 - Email: support@fundedelite.com
 - Address: Italy
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Futures, Perps
 - Active deal url: https://propfirmdiscount.com/go/fundedelite
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-elite/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

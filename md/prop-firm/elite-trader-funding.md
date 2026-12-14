@@ -14,6 +14,29 @@ Elite Trader Funding currently lists 70 deals (63 with discount codes). Compare 
 - Active deal url: https://propfirmdiscount.com/go/elitetraderfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/elite-trader-funding/
 
+## Elite Trader Funding challenge account pricing
+
+Compare every Elite Trader Funding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 14 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1 Step | $50K | $294 | $29.4 | 90% off | No code required — discount via link |
+| 1 Step | $100K | $344 | $34.4 | 90% off | No code required — discount via link |
+| 1 Step | $150K | $434 | $43.4 | 90% off | No code required — discount via link |
+| Direct to Funded | $10K | $357 | $35.7 | 90% off | No code required — discount via link |
+| Direct to Funded | $50K | $747 | $74.7 | 90% off | No code required — discount via link |
+| Direct to Funded | $100K | $997 | $99.7 | 90% off | No code required — discount via link |
+| Static | $10K | $234 | $23.4 | 90% off | No code required — discount via link |
+| Static | $25K | $364 | $36.4 | 90% off | No code required — discount via link |
+| Static | $50K | $584 | $58.4 | 90% off | No code required — discount via link |
+| Diamond Hands | $100K | $484 | $48.4 | 90% off | No code required — discount via link |
+| End of Day | $50K | $434 | $43.4 | 90% off | No code required — discount via link |
+| End of Day | $100K | $574 | $57.4 | 90% off | No code required — discount via link |
+| Fast Track EOD | $10K | $57 | $5.7 | 90% off | No code required — discount via link |
+| Fast Track Static | $10K | $77 | $7.7 | 90% off | No code required — discount via link |
+
 ## Most recent deal (ended): Elite Trader Funding Thanksgiving: 90% Off Evals
 
 - Deal last verified: 2026-11-16

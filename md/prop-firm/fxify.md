@@ -11,7 +11,7 @@ The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, ve
 - Official web: fxify.com
 - Email: team@fxify.com
 - Address: 142 Central Street, Clerkenwell, London, EC1V 8AR, United Kingdom
-- Market type: Forex/CFD + Futures
+- Market type: Forex/CFD, Crypto
 - Active deal url: https://propfirmdiscount.com/go/fxify
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/

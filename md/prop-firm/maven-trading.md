@@ -14,6 +14,62 @@ Maven Trading currently lists 6 deals with discount code. Compare available prom
 - Active deal url: https://propfirmdiscount.com/go/maventrading
 - Firm page: https://propfirmdiscount.com/prop-firm/maven-trading/
 
+## Maven Trading challenge account pricing
+
+Compare every Maven Trading challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 47 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Standard 1-Step | $2K | $15 | $12 | 20% off | No code required — discount via link |
+| Standard 1-Step | $5K | $19 | $15.2 | 20% off | No code required — discount via link |
+| Standard 1-Step | $10K | $37 | $29.6 | 20% off | No code required — discount via link |
+| Standard 1-Step | $20K | $68 | $54.4 | 20% off | No code required — discount via link |
+| Standard 1-Step | $50K | $170 | $136 | 20% off | No code required — discount via link |
+| Standard 1-Step | $100K | $380 | $304 | 20% off | No code required — discount via link |
+| Standard 2-Step | $2K | $19 | $15.2 | 20% off | No code required — discount via link |
+| Standard 2-Step | $5K | $22 | $17.6 | 20% off | No code required — discount via link |
+| Standard 2-Step | $10K | $44 | $35.2 | 20% off | No code required — discount via link |
+| Standard 2-Step | $20K | $88 | $70.4 | 20% off | No code required — discount via link |
+| Standard 2-Step | $50K | $220 | $176 | 20% off | No code required — discount via link |
+| Standard 2-Step | $100K | $440 | $352 | 20% off | No code required — discount via link |
+| Standard 3-Step | $2K | $13 | $10.4 | 20% off | No code required — discount via link |
+| Standard 3-Step | $5K | $17 | $13.6 | 20% off | No code required — discount via link |
+| Standard 3-Step | $10K | $38 | $30.4 | 20% off | No code required — discount via link |
+| Standard 3-Step | $20K | $76 | $60.8 | 20% off | No code required — discount via link |
+| Standard 3-Step | $50K | $190 | $152 | 20% off | No code required — discount via link |
+| Standard 3-Step | $100K | $299 | $239.2 | 20% off | No code required — discount via link |
+| Instant | $2K | $15 | $12 | 20% off | No code required — discount via link |
+| Instant | $5K | $19 | $15.2 | 20% off | No code required — discount via link |
+| Instant | $10K | $37 | $29.6 | 20% off | No code required — discount via link |
+| Instant | $20K | $68 | $54.4 | 20% off | No code required — discount via link |
+| Instant | $50K | $170 | $136 | 20% off | No code required — discount via link |
+| Instant | $100K | $380 | $304 | 20% off | No code required — discount via link |
+| Instant – Minis | $2K | $17 | $13.6 | 20% off | No code required — discount via link |
+| Instant – Minis | $5K | $22 | $17.6 | 20% off | No code required — discount via link |
+| Instant – Minis | $10K | $44 | $35.2 | 20% off | No code required — discount via link |
+| Instant – Minis | $20K | $88 | $70.4 | 20% off | No code required — discount via link |
+| Instant – Minis | $50K | $220 | $176 | 20% off | No code required — discount via link |
+| Instant – Minis | $100K | $440 | $352 | 20% off | No code required — discount via link |
+| Static 1-step | $2K | $24 | $19.2 | 20% off | No code required — discount via link |
+| Static 1-step | $5K | $29 | $23.2 | 20% off | No code required — discount via link |
+| Static 1-step | $10K | $58 | $46.4 | 20% off | No code required — discount via link |
+| Static 1-step | $20K | $109 | $87.2 | 20% off | No code required — discount via link |
+| Static 1-step | $50K | $259 | $207.2 | 20% off | No code required — discount via link |
+| Static 1-step | $100K | $540 | $432 | 20% off | No code required — discount via link |
+| Omo 2-Step | $2K | $19 | $15.2 | 20% off | No code required — discount via link |
+| Omo 2-Step | $5K | $32 | $25.6 | 20% off | No code required — discount via link |
+| Omo 2-Step | $10K | $62 | $49.6 | 20% off | No code required — discount via link |
+| Omo 2-Step | $20K | $122 | $97.6 | 20% off | No code required — discount via link |
+| Omo 2-Step | $50K | $238 | $190.4 | 20% off | No code required — discount via link |
+| Omo 2-Step | $100K | $472 | $377.6 | 20% off | No code required — discount via link |
+| Predictions – Essential | $5K | $44 | $35.2 | 20% off | No code required — discount via link |
+| Predictions – Essential | $10K | $84 | $67.2 | 20% off | No code required — discount via link |
+| Predictions – Essential | $20K | $154 | $123.2 | 20% off | No code required — discount via link |
+| Predictions – Essential | $50K | $359 | $287.2 | 20% off | No code required — discount via link |
+| Predictions – Essential | $100K | $599 | $479.2 | 20% off | No code required — discount via link |
+
 ## Most recent deal (ended): Maven Trading Black Friday: 20% Off Static 1-Step Accounts
 
 - Deal last verified: 2026-11-27

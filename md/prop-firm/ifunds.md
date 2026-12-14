@@ -14,6 +14,24 @@ Ifunds currently lists 1 deal with a discount code. Compare available promotions
 - Active deal url: https://propfirmdiscount.com/go/ifunds
 - Firm page: https://propfirmdiscount.com/prop-firm/ifunds/
 
+## Ifunds challenge account pricing
+
+Compare every Ifunds challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 9 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Instant Funding | $2.5K | $250 | $225 | 10% off | No code required — discount via link |
+| Instant Funding | $5K | $400 | $360 | 10% off | No code required — discount via link |
+| Instant Funding | $10K | $700 | $630 | 10% off | No code required — discount via link |
+| Instant Funding | $25K | $1600 | $1440 | 10% off | No code required — discount via link |
+| Instant Funding | $50K | $3000 | $2700 | 10% off | No code required — discount via link |
+| Instant Funding | $85K | $5000 | $4500 | 10% off | No code required — discount via link |
+| Instant Funding | $150K | $8500 | $7650 | 10% off | No code required — discount via link |
+| Instant Funding | $250K | $15000 | $13500 | 10% off | No code required — discount via link |
+| Instant Funding | $500K | $30000 | $27000 | 10% off | No code required — discount via link |
+
 ## Most recent deal (ended): Ifunds Black Friday: 10% Off $10k Funded Account
 
 - Deal last verified: 2025-12-02
