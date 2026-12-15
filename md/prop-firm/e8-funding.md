@@ -9,7 +9,7 @@ The best current E8 Markets discount is 50% off with code PFDC at checkout, veri
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: E8 Markets
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.0/5 (3317 reviews)
+- Trustpilot score: 4.0/5 (3319 reviews)
 - Official web: e8markets.com
 - Email: support@E8markets.com
 - Address: 4101 McEwen rd, Suite 205, Dallas, 75244, United States
@@ -22,40 +22,64 @@ The best current E8 Markets discount is 50% off with code PFDC at checkout, veri
 
 The E8 Markets discount code PFDC offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 30 account options across Forex/CFD, Perps and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
+The pricing table covers 54 account options across Forex/CFD, Perps and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
+| Forex/CFD | E8 One | $5K | $48 | - | 10% off | PFDC |
+| Forex/CFD | E8 One | $10K | $88 | - | 10% off | PFDC |
+| Forex/CFD | E8 One | $25K | $188 | - | 10% off | PFDC |
+| Forex/CFD | E8 One | $50K | $288 | - | 10% off | PFDC |
 | Forex/CFD | E8 One | $100K | $488 | $439.2 | 10% off | PFDC |
 | Forex/CFD | E8 One | $200K | $798 | $718.2 | 10% off | PFDC |
 | Forex/CFD | E8 One | $400K | $1598 | $1438.2 | 10% off | PFDC |
 | Forex/CFD | E8 One | $500K | $1998 | $1798.2 | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $5K | $28 | - | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $10K | $59 | - | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $25K | $138 | - | 10% off | PFDC |
+| Forex/CFD | E8 Pro | $50K | $218 | - | 10% off | PFDC |
 | Forex/CFD | E8 Pro | $100K | $468 | $421.2 | 10% off | PFDC |
 | Forex/CFD | E8 Pro | $200K | $949 | $854.1 | 10% off | PFDC |
 | Forex/CFD | E8 Pro | $400K | $1999 | $1799.1 | 10% off | PFDC |
 | Forex/CFD | E8 Pro | $500K | $2469 | $2222.1 | 10% off | PFDC |
-| Forex/CFD | E8 Signature | $25K | $110 | $99 | 10% off | PFDC |
-| Forex/CFD | E8 Signature | $50K | $150 | $135 | 10% off | PFDC |
-| Forex/CFD | E8 Signature | $100K | $260 | $234 | 10% off | PFDC |
-| Forex/CFD | E8 Signature | $150K | $390 | $351 | 10% off | PFDC |
+| Forex/CFD | E8 Classic | $2K | $29 | $99 | 10% off | PFDC |
+| Forex/CFD | E8 Classic | $5K | $59 | $135 | 10% off | PFDC |
+| Forex/CFD | E8 Classic | $10K | $119 | $234 | 10% off | PFDC |
+| Forex/CFD | E8 Classic | $25K | $229 | $351 | 10% off | PFDC |
+| Forex/CFD | E8 Classic | $50K | $449 | - | 10% off | PFDC |
+| Perps | E8 One | $5K | $48 | - | 50% off | PFDC |
+| Perps | E8 One | $10K | $88 | - | 50% off | PFDC |
+| Perps | E8 One | $25K | $188 | - | 50% off | PFDC |
+| Perps | E8 One | $50K | $288 | - | 50% off | PFDC |
 | Perps | E8 One | $100K | $488 | $244 | 50% off | PFDC |
 | Perps | E8 One | $200K | $798 | $399 | 50% off | PFDC |
 | Perps | E8 One | $400K | $1598 | $799 | 50% off | PFDC |
 | Perps | E8 One | $500K | $1998 | $999 | 50% off | PFDC |
+| Perps | E8 Pro | $5K | $28 | - | 50% off | PFDC |
+| Perps | E8 Pro | $10K | $59 | - | 50% off | PFDC |
+| Perps | E8 Pro | $25K | $138 | - | 50% off | PFDC |
+| Perps | E8 Pro | $50K | $218 | - | 50% off | PFDC |
 | Perps | E8 Pro | $100K | $468 | $234 | 50% off | PFDC |
 | Perps | E8 Pro | $200K | $949 | $474.5 | 50% off | PFDC |
 | Perps | E8 Pro | $400K | $1999 | $999.5 | 50% off | PFDC |
 | Perps | E8 Pro | $500K | $2469 | $1234.5 | 50% off | PFDC |
+| Perps | E8 Classic | $2K | $29 | $14.5 | 50% off | PFDC |
+| Perps | E8 Classic | $5K | $59 | $29.5 | 50% off | PFDC |
+| Perps | E8 Classic | $10K | $119 | $59.5 | 50% off | PFDC |
+| Perps | E8 Classic | $25K | $229 | $114.5 | 50% off | PFDC |
+| Perps | E8 Classic | $50K | $449 | $224.5 | 50% off | PFDC |
 | Futures | E8 Signature | $25K | $120 | $88 | 20% off | PFDC |
 | Futures | E8 Signature | $50K | $170 | $120 | 20% off | PFDC |
 | Futures | E8 Signature | $100K | $280 | $208 | 20% off | PFDC |
 | Futures | E8 Signature | $150K | $450 | $312 | 20% off | PFDC |
+| Futures | E8 Zero MAX | $25K | $228 | - | 35% off | PFDC |
 | Futures | E8 Zero MAX | $50K | $328 | $213.2 | 35% off | PFDC |
 | Futures | E8 Zero MAX | $100K | $588 | $382.2 | 35% off | PFDC |
 | Futures | E8 Zero MAX | $200K | $1088 | $707.2 | 35% off | PFDC |
+| Futures | E8 Zero Starter | $25K | $128 | - | 35% off | PFDC |
 | Futures | E8 Zero Starter | $50K | $218 | $115.7 | 35% off | PFDC |
 | Futures | E8 Zero Starter | $100K | $338 | $180.7 | 35% off | PFDC |
-| Futures | E8 Zero Starter | $200K | $558 | $362.7 | 35% off | PFDC |
+| Futures | E8 Zero Starter | $150K | $438 | $362.7 | 35% off | PFDC |
 
 ## Most recent deal (ended): E8 Markets Black Friday Sale Extended: 53% Off (code PFDC)
 

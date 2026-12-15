@@ -6,12 +6,30 @@ TradeDay currently lists 6 deals (5 with discount codes). Compare available prom
 
 - Prop firm: TradeDay
 - Deal last verified: 2026-11-12
-- Trustpilot score: 4.5/5 (1464 reviews)
+- Trustpilot score: 4.5/5 (1461 reviews)
 - Official web: tradeday.com
 - Email: support@tradeday.com
 - Address: 412 S.Wells,, Chicago, 60607, United States
+- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/tradeday
 - Firm page: https://propfirmdiscount.com/prop-firm/tradeday/
+
+## TradeDay challenge account pricing
+
+Compare every TradeDay challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 8 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Quick Pay | $25K | $99 | $39.6 | 60% off | No code required — discount via link |
+| Quick Pay | $50K | $124 | $49.6 | 60% off | No code required — discount via link |
+| Quick Pay | $100K | $248 | $99.2 | 60% off | No code required — discount via link |
+| Quick Pay | $150K | $398 | $159.2 | 60% off | No code required — discount via link |
+| Fast Pass | $25K | $173 | $69.2 | 60% off | No code required — discount via link |
+| Fast Pass | $50K | $248 | $99.2 | 60% off | No code required — discount via link |
+| Fast Pass | $100K | $498 | $199.2 | 60% off | No code required — discount via link |
+| Fast Pass | $150K | $725 | $290 | 60% off | No code required — discount via link |
 
 ## Most recent deal (ended): TradeDay: 60% Off Every Account, No Subscription
 

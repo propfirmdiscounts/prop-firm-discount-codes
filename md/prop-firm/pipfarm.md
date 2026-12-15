@@ -10,8 +10,48 @@ PipFarm currently lists 73 deals (67 with discount codes). Compare available pro
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
 - Address: 68 Circular Road #02-01, Singapore, 049422, Singapore
+- Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/pipfarm
 - Firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
+
+## PipFarm challenge account pricing
+
+Compare every PipFarm challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 30 account options across Forex/CFD and Perps markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Instant | $2.5K | $30 | $11.1 | 63% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $60 | $22.2 | 63% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $120 | $44.4 | 63% off | No code required — discount via link |
+| Forex/CFD | Instant | $20K | $200 | $74 | 63% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $400 | $148 | 63% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $600 | $222 | 63% off | No code required — discount via link |
+| Forex/CFD | Instant | $150K | $900 | $333 | 63% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $5K | $25 | $9.3 | 63% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $10K | $40 | $14.8 | 63% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $20K | $75 | $27.8 | 63% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $50K | $180 | $66.6 | 63% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $100K | $320 | $118.4 | 63% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $150K | $420 | $155.4 | 63% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $5K | $25 | $9.3 | 63% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $10K | $40 | $14.8 | 63% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $20K | $75 | $27.8 | 63% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $50K | $180 | $66.6 | 63% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $100K | $320 | $118.4 | 63% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $150K | $420 | $155.4 | 63% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $5K | $7 | $2.6 | 63% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $10K | $15 | $5.6 | 63% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $20K | $27 | $10 | 63% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $50K | $47 | $17.4 | 63% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $100K | $79 | $29.2 | 63% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $150K | $119 | $44 | 63% off | No code required — discount via link |
+| Perps | One-Stage | $5K | $39 | $14.4 | 63% off | No code required — discount via link |
+| Perps | One-Stage | $10K | $69 | $25.5 | 63% off | No code required — discount via link |
+| Perps | One-Stage | $20K | $139 | $51.4 | 63% off | No code required — discount via link |
+| Perps | One-Stage | $50K | $329 | $121.7 | 63% off | No code required — discount via link |
+| Perps | One-Stage | $100K | $639 | $236.4 | 63% off | No code required — discount via link |
 
 ## Most recent deal (ended): PipFarm Secret Santa: 63% Off 100K Pay With Profits
 
@@ -55,6 +95,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-09 | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% Off | 2026-12-11 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
-| 2026-11-30 | PipFarm Perpetuals On Cleo: 80% Off First Challenge | 80% Off | Limited time | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/ |
+| 2026-11-30 | PipFarm Perpetuals On Cleo: 80% Off First Challenge | 80% Off | Ended | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/ |
 | 2026-11-20 | PipFarm Black Friday: Buy One Get One Free + 25% Off | 25% Off | 2026-12-01 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/ |
 | 2026-11-09 | PipFarm Classic: 40% Off Pay with Profits Challenges | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/ |

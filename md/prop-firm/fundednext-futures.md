@@ -7,7 +7,7 @@ The best current FundedNext Futures discount is 20% off with code PFDC at checko
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundedNext Futures
 - Deal last verified: 2026-10-22
-- Trustpilot score: 4.5/5 (86177 reviews)
+- Trustpilot score: 4.5/5 (86450 reviews)
 - Official web: fundednext.com/futures
 - Email: support@fundednext.com
 - Address: Office no. 7, AI Robotics HUB, C1 Building, AFZ,, Ajman, U.A.E.
@@ -20,7 +20,7 @@ The best current FundedNext Futures discount is 20% off with code PFDC at checko
 
 The FundedNext Futures discount code PFDC offers 20% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 31 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
+The pricing table covers 35 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
@@ -46,6 +46,7 @@ The pricing table covers 31 account options across Forex/CFD and Futures markets
 | Forex/CFD | Stellar Instant | $5K | $149.99 | $120 | 20% off | PFDC |
 | Forex/CFD | Stellar Instant | $10K | $299.99 | $240 | 20% off | PFDC |
 | Forex/CFD | Stellar Instant | $20K | $599.99 | $480 | 20% off | PFDC |
+| Forex/CFD | Unbound (FNL:007) | $25K | $199.99 | $160 | 20% off | PFDC |
 | Futures | Flex | $50K | $141.99 | $74.99 | 20% off | PFDC |
 | Futures | Flex | $100K | $273.99 | $145.13 | 20% off | PFDC |
 | Futures | Flex | $150K | $490.99 | $259.99 | 20% off | PFDC |
@@ -55,6 +56,9 @@ The pricing table covers 31 account options across Forex/CFD and Futures markets
 | Futures | Rapid Daily | $25K | $125.99 | $79.99 | 20% off | PFDC |
 | Futures | Rapid Daily | $50K | $299.99 | $159.99 | 20% off | PFDC |
 | Futures | Rapid Daily | $100K | $483.99 | $279.99 | 20% off | PFDC |
+| Futures | Futures Direct | $50K | $284.99 | $228 | 20% off | PFDC |
+| Futures | Futures Direct | $100K | $584.99 | $468 | 20% off | PFDC |
+| Futures | Futures Direct | $150K | $754.99 | $604 | 20% off | PFDC |
 
 ## Most recent deal (ended): FundedNext Futures 50K Direct at $169.99, 40.1% Off
 

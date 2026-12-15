@@ -7,7 +7,7 @@ The best current Funded Elite discount is 10% off with code AFF1864062 at checko
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Elite
 - Deal last verified: 2026-12-11
-- Trustpilot score: 4.0/5 (766 reviews)
+- Trustpilot score: 4.0/5 (768 reviews)
 - Official web: fundedelite.com
 - Email: support@fundedelite.com
 - Address: Italy
@@ -120,7 +120,7 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-12-11 | Funded Elite: 60% Off Rebuilt Instant Accounts | 60% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/ |
 | 2026-12-06 | Funded Elite 35% Off All Accounts – Red News Deal | 35% Off | 2026-12-11 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/ |
-| 2026-12-05 | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |
+| 2026-12-05 | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |
 | 2026-11-23 | Funded Elite Black Friday: Up to 60% Off + $1 Flash | 60% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-black-friday-up-to-60-off/ |
 | 2026-11-05 | Funded Elite 30% Off Atom Accounts | 30% Off | 2026-11-22 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-30-off-atom-accounts-november/ |
 | 2026-11-04 | Funded Elite 20% Off Activation Fee | 20% Off | 2026-11-22 18:59 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-20-off-activation-fee-november/ |

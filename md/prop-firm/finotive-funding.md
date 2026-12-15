@@ -1,6 +1,6 @@
 # Finotive Funding Discount Code
 
-The best current Finotive Funding discount is 65% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. Finotive Funding currently has 63 deals (53 with discount codes).
+The best current Finotive Funding discount is 65% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. Finotive Funding currently has 64 deals (54 with discount codes).
 
 > Finotive Funding is a next-generation proprietary trading firm built for serious traders who want real opportunity. We provide funded trading accounts where traders can prove their skills, access real capital, and keep up to 100% of their profits. Our mission is simple — to build the fairest, most transparent, and most flexible funding model in the industry. With static drawdown, on-demand payouts, no hidden rules, and weekly withdrawals, we’ve redefined what traders can expect from a prop firm. Since 2021, Finotive Funding has paid out millions of dollars to traders worldwide and continues to lead the way in technology, transparency, and trader support. Every account is supported by our in-house dashboard, advanced risk tools, and a dedicated global team that genuinely cares about trader success. Trade fairly. Trade freely. Trade Finotive.
 
@@ -8,8 +8,8 @@ The best current Finotive Funding discount is 65% off with code PFDC at checkout
 - Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Finotive Funding
-- Deal last verified: 2026-12-07
-- Trustpilot score: 3.4/5 (1111 reviews)
+- Deal last verified: 2026-12-14
+- Trustpilot score: 3.3/5 (1111 reviews)
 - Official web: finotivefunding.com
 - Email: support@finotivefunding.com
 - Address: Innovation One Building, Level 2, DIFC, Dubai, UAE, Dubai, U.A.E.
@@ -22,78 +22,84 @@ The best current Finotive Funding discount is 65% off with code PFDC at checkout
 
 The Finotive Funding discount code PFDC offers 65% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 32 account options across the Forex/CFD market. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
+The pricing table covers 39 account options across the Forex/CFD market. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Challenge - Two stages | $5K | $55 | $19.3 | 65% off | PFDC |
-| Challenge - Two stages | $10K | $100 | $35 | 65% off | PFDC |
-| Challenge - Two stages | $2,5K | $30 | $10.5 | 65% off | PFDC |
-| Challenge - Two stages | $25K | $225 | $78.8 | 65% off | PFDC |
-| Challenge - Two stages | $50K | $440 | $154 | 65% off | PFDC |
-| Challenge - Two stages | $100K | $595 | $208.3 | 65% off | PFDC |
-| Challenge - Two stages | $200K | $995 | $348.3 | 65% off | PFDC |
-| Challenge - One stages | $5K | $70 | $24.5 | 65% off | PFDC |
-| Challenge - One stages | $10K | $110 | $38.5 | 65% off | PFDC |
-| Challenge - One stages | $2,5K | $40 | $14 | 65% off | PFDC |
-| Challenge - One stages | $25K | $250 | $87.5 | 65% off | PFDC |
-| Challenge - One stages | $50K | $450 | $157.5 | 65% off | PFDC |
-| Challenge - One stages | $100K | $650 | $227.5 | 65% off | PFDC |
-| Challenge - One stages | $200K | $1160 | $406 | 65% off | PFDC |
-| Instant Funding - Standard | $5K | $275 | $96.3 | 65% off | PFDC |
-| Instant Funding - Standard | $10K | $500 | $175 | 65% off | PFDC |
-| Instant Funding - Standard | $2,5K | $150 | $52.5 | 65% off | PFDC |
-| Instant Funding - Standard | $25K | $1100 | $385 | 65% off | PFDC |
-| Instant Funding - Standard | $50K | $1900 | $665 | 65% off | PFDC |
-| Instant Funding - Standard | $100K | $3275 | $1146.3 | 65% off | PFDC |
-| Instant Funding - Lite | $5K | $139 | $48.7 | 65% off | PFDC |
-| Instant Funding - Lite | $10K | $250 | $87.5 | 65% off | PFDC |
-| Instant Funding - Lite | $2,5K | $75 | $26.3 | 65% off | PFDC |
-| Instant Funding - Lite | $25K | $550 | $192.5 | 65% off | PFDC |
-| Instant Funding - Lite | $50K | $950 | $332.5 | 65% off | PFDC |
-| Instant Funding - Lite | $100K | $1639 | $573.7 | 65% off | PFDC |
-| Finotive Pro - Two stages | $50K | $469 | $164.2 | 65% off | PFDC |
-| Finotive Pro - Two stages | $100K | $744 | $260.4 | 65% off | PFDC |
-| Finotive Pro - Two stages | $200K | $1484 | $519.4 | 65% off | PFDC |
-| Finotive Pro - One stages | $50K | $514 | $179.9 | 65% off | PFDC |
-| Finotive Pro - One stages | $100K | $914 | $319.9 | 65% off | PFDC |
-| Finotive Pro - One stages | $200K | $1799 | $629.7 | 65% off | PFDC |
+| Challenge - Two stages | $2.5K | $30 | $18.8 | 25% off | PFDC |
+| Challenge - Two stages | $5K | $55 | $33.8 | 25% off | PFDC |
+| Challenge - Two stages | $10K | $100 | $60 | 25% off | PFDC |
+| Challenge - Two stages | $25K | $225 | $153.8 | 25% off | PFDC |
+| Challenge - Two stages | $50K | $440 | $300 | 25% off | PFDC |
+| Challenge - Two stages | $100K | $595 | $416.3 | 25% off | PFDC |
+| Challenge - Two stages | $200K | $995 | $671.3 | 25% off | PFDC |
+| Challenge - One stages | $2.5K | $40 | $26.3 | 25% off | PFDC |
+| Challenge - One stages | $5K | $70 | $37.5 | 25% off | PFDC |
+| Challenge - One stages | $10K | $110 | $60 | 25% off | PFDC |
+| Challenge - One stages | $25K | $250 | $150 | 25% off | PFDC |
+| Challenge - One stages | $50K | $450 | $266.3 | 25% off | PFDC |
+| Challenge - One stages | $100K | $650 | $435 | 25% off | PFDC |
+| Challenge - One stages | $200K | $1160 | $870 | 25% off | PFDC |
+| Instant Funding - Standard | $2.5K | $150 | $78.8 | 25% off | PFDC |
+| Instant Funding - Standard | $5K | $275 | $153.8 | 25% off | PFDC |
+| Instant Funding - Standard | $10K | $500 | $299.3 | 25% off | PFDC |
+| Instant Funding - Standard | $25K | $1100 | $711.8 | 25% off | PFDC |
+| Instant Funding - Standard | $50K | $1900 | $1049.3 | 25% off | PFDC |
+| Instant Funding - Standard | $100K | $3275 | $2024.3 | 25% off | PFDC |
+| Instant Funding - Lite | $2.5K | $75 | $41.3 | 25% off | PFDC |
+| Instant Funding - Lite | $5K | $139 | $71.3 | 25% off | PFDC |
+| Instant Funding - Lite | $10K | $250 | $141.8 | 25% off | PFDC |
+| Instant Funding - Lite | $25K | $550 | $336.8 | 25% off | PFDC |
+| Instant Funding - Lite | $50K | $950 | $524.3 | 25% off | PFDC |
+| Instant Funding - Lite | $100K | $1639 | $899.3 | 25% off | PFDC |
+| Finotive Pro - Two stages | $50K | $469 | $351.8 | 25% off | PFDC |
+| Finotive Pro - Two stages | $100K | $744 | $558 | 25% off | PFDC |
+| Finotive Pro - Two stages | $200K | $1484 | $1113 | 25% off | PFDC |
+| Finotive Pro - One stages | $50K | $514 | $385.5 | 25% off | PFDC |
+| Finotive Pro - One stages | $100K | $914 | $685.5 | 25% off | PFDC |
+| Finotive Pro - One stages | $200K | $1799 | $1349.3 | 25% off | PFDC |
+| 2 Step Solo FX | $2.5K | $12.5 | $4.4 | 65% off | PFDC |
+| 2 Step Solo FX | $5K | $22.5 | $7.9 | 65% off | PFDC |
+| 2 Step Solo FX | $10K | $40 | $14 | 65% off | PFDC |
+| 2 Step Solo FX | $25K | $100 | $35 | 65% off | PFDC |
+| 2 Step Solo FX | $50K | $175 | $61.3 | 65% off | PFDC |
+| 2 Step Solo FX | $100K | $325 | $113.8 | 65% off | PFDC |
+| 2 Step Solo FX | $200K | $600 | $210 | 65% off | PFDC |
 
-## Current deal: Finotive Funding 65% Off Every Account Christmas
+## Current deal: Finotive Funding Holiday Sale: 65% Off Every Account
 
-- Deal last verified: 2026-12-07
-- Deal ends: 2026-12-23 17:59
+- Deal last verified: 2026-12-14
+- Deal ends: 2026-12-23 23:59
 - Discount: 65% Off
-- Discount code: PFDC
-- Applied to: All account types, all plans and sizes, including Pro, Instant Funding and Challenge accounts
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/
+- Discount code: HOLIDAY65
+- Applied to: Instant Funding, Challenge, Pro, Solo FX, all accounts, funding up to 200K
+- Deal url: https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/
 
 ## Finotive Funding deal FAQ
 
-**What discount does Finotive Funding offer in this Christmas promotion?**
+**Which Finotive Funding accounts does the holiday offer cover?**
 
-Finotive Funding takes 65% off all account types, across every plan and size, including Pro, Instant Funding and Challenge accounts. The offer runs from 7 December 2026 until Wednesday 23 December 2026 at 23:59 CET.
+All four routes are covered at 65% Off: Instant Funding, Challenge, Pro and Solo FX, with funding up to 200K across the range.
 
-**Which accounts and customers does the 65% cover?**
+**When does the Finotive Funding holiday offer close?**
 
-The discount covers all account types and all sizes, for new and returning customers alike. It applies to new and repeat purchases, so a further purchase inside the window is priced the same way as a first one.
+It closes on 23 December at 11:59 PM, as stated in the offer terms.
 
-**What is the extra 5 percentage points on the profit split?**
+**Does the discount change Finotive Funding trading rules?**
 
-It is a separate part of the same offer: using the deal code at checkout adds 5 percentage points to the profit split. It is a split term that rides with the code's standard benefit alongside the holiday discount, not a further reduction in the purchase price.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**How do I apply the Finotive Funding Christmas offer?**
+**How does Instant Funding differ from Challenge here?**
 
-Choose the account you want, then enter the deal code at checkout and confirm the reduced total shows before you pay. The code needs to be in place before the purchase is completed for both the 65% and the profit split addition to apply.
+Instant Funding has no evaluation and the first payout is on request, while Challenge requires clearing the evaluation first, with the same payout terms afterwards.
 
-**When does the Finotive Funding Christmas offer end?**
+**What makes Solo FX different in this offer?**
 
-The offer opened on Monday 7 December 2026 at 10:00 CET and runs until Wednesday 23 December 2026 at 23:59 CET. The firm states the same offer runs for the whole campaign, right up to 23 December.
+Solo FX is FX only with raw spreads, 1:33 leverage, no consistency rule, no profit concentration rule and HFT allowed.
 
-**Does the promotion change Finotive Funding's trading rules?**
+**What does the Pro route add?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The 65% lowers the cost of buying an account; it does not reduce the risk the account carries.
+Pro includes a monthly salary alongside a profit split that reaches up to 100% under the program terms.
 
 ## Deals (last 2 months, newest first)
 
@@ -101,6 +107,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Finotive Funding Holiday Sale: 65% Off Every Account | 65% Off | 2026-12-23 23:59 | - | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/ |
 | 2026-12-07 | Finotive Funding 65% Off Every Account Christmas | 65% Off | 2026-12-23 17:59 | Christmas | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/ |
 | 2026-11-23 | Finotive Funding 65% Off Every Account – Black Friday | 65% Off | 2026-12-04 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/ |
 | 2026-11-17 | Finotive Funding Launch Week: Win a PS5 With GTA VI | Prize Draw | 2026-11-23 13:00 (ended) | - | No Code Required | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-launch-week-ps5-gta-vi-draw/ |

@@ -6,7 +6,7 @@ FundedSquad currently lists 45 deals (41 with discount codes). Compare available
 
 - Prop firm: FundedSquad
 - Deal last verified: 2026-12-11
-- Trustpilot score: 1.8/5 (456 reviews)
+- Trustpilot score: 1.8/5 (458 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
 - Address: DDO IFZA Business Park-Dubai Silicon Oasis, Dubai , PO BOX- 342001, U.A.E.
@@ -95,7 +95,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-11 | FundedSquad: 60% Off Evaluation, 55% Off Instant | 60% Off | 2026-12-21 | Christmas | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/ |
 | 2026-12-07 | FundedSquad: 55% Off CFD Models + Buy 1 Get 1 Free | 55% Off | 2026-12-11 07:00 (ended) | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-offer-55-off-cfd-models/ |
 | 2026-12-03 | FundedSquad Winter Offer: 50% Off All CFD Models | 50% Off | 2026-12-11 07:00 (ended) | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-50-off-all-cfd-models/ |
-| 2026-12-01 | FundedSquad Perps Launch: 25% Off All Perps Models | 25% Off | Limited time | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |
+| 2026-12-01 | FundedSquad Perps Launch: 25% Off All Perps Models | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |
 | 2026-11-30 | FundedSquad Cyber Monday Offer: 60% Off Instant Models | 60% Off | 2026-12-01 03:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/ |
 | 2026-11-27 | FundedSquad Black Friday: 65% Off Everything + BOGO | 65% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/ |
 | 2026-11-23 | FundedSquad Up to 65% Off + BOGO – Black Friday | 65% Off | 2026-12-03 07:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-up-to-65-off-bogo-black-friday/ |

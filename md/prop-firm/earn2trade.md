@@ -9,11 +9,11 @@ The best current Earn2Trade discount is 50% off with code PFD at checkout, verif
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Earn2Trade
 - Deal last verified: 2026-11-25
-- Trustpilot score: 4.5/5 (5152 reviews)
+- Trustpilot score: 4.5/5 (5163 reviews)
 - Official web: earn2trade.com
 - Email: support@earn2trade.com
 - Address: North Gould Street 30, Sheridan, 82801, United States
-- Market type: Forex/CFD
+- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/earn2trade
 - Firm page: https://propfirmdiscount.com/prop-firm/earn2trade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
@@ -22,7 +22,7 @@ The best current Earn2Trade discount is 50% off with code PFD at checkout, verif
 
 The Earn2Trade discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 7 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 11 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -33,6 +33,10 @@ The pricing table covers 7 account options across the Forex/CFD market. Prices s
 | The Gauntlet Mini™ | $100K | $315 | $157.5 | 50% off | PFD |
 | The Gauntlet Mini™ | $150K | $375 | $187.5 | 50% off | PFD |
 | The Gauntlet Mini™ | $200K | $550 | $275 | 50% off | PFD |
+| Access | $25K | $109 | $54.5 | 50% off | PFD |
+| Access | $50K | $165 | $82.5 | 50% off | PFD |
+| Access | $100K | $265 | $132.5 | 50% off | PFD |
+| Access | $150K | $369 | $184.5 | 50% off | PFD |
 
 ## Most recent deal (ended): Earn2Trade Black Week: Up to 70% Off (code PFD)
 

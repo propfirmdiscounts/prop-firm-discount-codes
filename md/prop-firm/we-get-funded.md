@@ -6,12 +6,32 @@ We Get Funded currently lists 24 deals with discount code. Compare available pro
 
 - Prop firm: We Get Funded
 - Deal last verified: 2026-12-08
-- Trustpilot score: 4.4/5 (1286 reviews)
+- Trustpilot score: 4.4/5 (1287 reviews)
 - Official web: wegetfunded.com
 - Email: support@wegetfunded.com
 - Address: IFZA Business Park, DDP - 24522, Dubai, 0000, U.A.E.
+- Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/wegetfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/we-get-funded/
+
+## We Get Funded challenge account pricing
+
+Compare every We Get Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+
+The pricing table covers 10 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1 Step | $50K | $337 | $269.6 | 20% off | No code required — discount via link |
+| 1 Step | $100K | $477 | $381.6 | 20% off | No code required — discount via link |
+| 1 Step | $200K | $697 | $557.6 | 20% off | No code required — discount via link |
+| 2 Step | $25K | $417 | $333.6 | 20% off | No code required — discount via link |
+| 2 Step | $50K | $557 | $445.6 | 20% off | No code required — discount via link |
+| 2 Step | $100K | $697 | $557.6 | 20% off | No code required — discount via link |
+| 2 Step | $200K | $1177 | $941.6 | 20% off | No code required — discount via link |
+| Instant Funded | $15K | $598 | $478.4 | 20% off | No code required — discount via link |
+| Instant Funded | $30K | $798 | $638.4 | 20% off | No code required — discount via link |
+| Instant Funded | $60K | $1398 | $1118.4 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): We Get Funded: 4 Challenges for the Price of 1
 

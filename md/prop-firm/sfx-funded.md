@@ -6,7 +6,7 @@ SFX Funded currently lists 32 deals (21 with discount codes). Compare available 
 
 - Prop firm: SFX Funded
 - Deal last verified: 2026-12-07
-- Trustpilot score: 2.3/5 (130 reviews)
+- Trustpilot score: 2.2/5 (131 reviews)
 - Official web: sfxfunded.com
 - Email: support@sfxfunded.com
 - Address: Dubai , U.A.E.
@@ -42,12 +42,11 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 | Instant | $300K | $1599 | $799.5 | 50% off | No code required — discount via link |
 | Instant | $400K | $1999 | $999.5 | 50% off | No code required — discount via link |
 
-## Current deal: SFX Funded Christmas: 50% Off All Accounts + BOGO
+## Most recent deal (ended): SFX Funded Christmas: 50% Off All Accounts + BOGO
 
 - Deal last verified: 2026-12-07
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 50% Off
-- Discount code: XMAS
 - Applied to: All accounts
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/
@@ -80,6 +79,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-07 | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
+| 2026-12-07 | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% Off | Ended | Christmas | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
 | 2026-11-23 | SFX Funded 60% Off All Accounts – Black Friday | 60% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-60-off-all-accounts-black-friday/ |
 | 2026-11-02 | SFX Funded 55% Off All Accounts Black Friday | 55% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-55-off-all-accounts-black-friday/ |

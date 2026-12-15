@@ -13,7 +13,7 @@ The best current Funded Trading Plus discount is 20% off with code PFD at checko
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Trading Plus
 - Deal last verified: 2026-12-07
-- Trustpilot score: 3.9/5 (2679 reviews)
+- Trustpilot score: 3.8/5 (2681 reviews)
 - Official web: fundedtradingplus.com
 - Email: info@fundedtradingplus.com
 - Address: FTP London, 7 Bell Yard, London, WC2A 2JR, United Kingdom
@@ -26,7 +26,7 @@ The best current Funded Trading Plus discount is 20% off with code PFD at checko
 
 The Funded Trading Plus discount code PFD offers 20% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 14 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -40,17 +40,19 @@ The pricing table covers 14 account options across the Forex/CFD market. Prices 
 | 1-Step Express | $50K | $349 | $279.2 | 20% off | PFD |
 | 1-Step Express | $100K | $549 | $439.2 | 20% off | PFD |
 | 1-Step Express | $200K | $999 | $799.2 | 20% off | PFD |
-| 2-Step Classic | $10K | $99 | $79.2 | 20% off | PFD |
-| 2-Step Classic | $25K | $219 | $175.2 | 20% off | PFD |
-| 2-Step Classic | $50K | $399 | $319.2 | 20% off | PFD |
-| 2-Step Classic | $100K | $649 | $519.2 | 20% off | PFD |
+| 2-Step Classic | $10K | $99 | $71.2 | 20% off | PFD |
+| 2-Step Classic | $25K | $219 | $135.2 | 20% off | PFD |
+| 2-Step Classic | $50K | $399 | $255.2 | 20% off | PFD |
+| 2-Step Classic | $100K | $649 | $439.2 | 20% off | PFD |
+| Activation Accounts | $25K | $183 | $146.4 | 20% off | PFD |
+| Activation Accounts | $50K | $303 | $242.4 | 20% off | PFD |
+| Activation Accounts | $100K | $493 | $394.4 | 20% off | PFD |
 
-## Current deal: Funded Trading Plus: 37.5% Off Instant Funding
+## Most recent deal (ended): Funded Trading Plus: 37.5% Off Instant Funding
 
 - Deal last verified: 2026-12-07
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 37.5% Off
-- Discount code: INSTANT375
 - Applied to: Instant Funding accounts
 - Deal url: https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/
 
@@ -82,8 +84,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-07 | Funded Trading Plus: 37.5% Off Instant Funding | 37.5% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/ |
-| 2026-12-04 | Funded Trading Plus: 35% Off FT+ Programmes | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/ |
+| 2026-12-07 | Funded Trading Plus: 37.5% Off Instant Funding | 37.5% Off | Ended | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/ |
+| 2026-12-04 | Funded Trading Plus: 35% Off FT+ Programmes | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/ |
 | 2026-11-30 | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
 | 2026-11-24 | Funded Trading Plus Black Friday: 40% Off Instant | 40% Off | 2026-11-25 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-40-off-instant-funding/ |
 | 2026-11-22 | Funded Trading Plus Black Friday: 35% Off $25K-$50K | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k-2/ |

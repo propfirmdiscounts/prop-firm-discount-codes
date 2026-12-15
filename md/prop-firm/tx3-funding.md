@@ -1,13 +1,13 @@
 # TX3 Funding Discount Code
 
-The best current TX3 Funding discount is 25% off with code PFD1 at checkout, verified by the PropFirmDiscount team in December 2026. TX3 Funding currently has 67 deals (65 with discount codes).
+The best current TX3 Funding discount is 25% off with code PFD1 at checkout, verified by the PropFirmDiscount team in December 2026. TX3 Funding currently has 68 deals (66 with discount codes).
 
 - Discount code: PFD1
 - Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: TX3 Funding
-- Deal last verified: 2026-12-03
-- Trustpilot score: 3.0/5 (4317 reviews)
+- Deal last verified: 2026-12-14
+- Trustpilot score: 3.0/5 (4316 reviews)
 - Official web: tx3funding.com
 - Email: support@tx3funding.com
 - Address: U.A.E.
@@ -62,43 +62,41 @@ The pricing table covers 37 account options across Forex/CFD and Futures markets
 | Futures | Prestige | $100K | $434 | $325.5 | 25% off | PFD1 |
 | Futures | Prestige | $150K | $594 | $445.5 | 25% off | PFD1 |
 
-## Most recent deal (ended): TX3 Funding Winter Sale: 25% Off Every Account
+## Current deal: TX3 Funding TX3mas 35% Off Every Account
 
-- Deal last verified: 2026-12-03
-- Deal ends: 2026-12-12 23:59 (ended)
-- Discount: 25% Off
-- Applied to: Instant, Instant Pro, 1 Phase, Flex, Pro, every size
-- Deal url: https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/
+- Deal last verified: 2026-12-14
+- Deal ends: 2026-12-25
+- Discount: 35% Off
+- Discount code: TX3MAS
+- Applied to: Every account; Day 1 spotlight 1 Phase Challenges
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/
 
 ## TX3 Funding deal FAQ
 
-**What does the TX3 Funding Winter Sale include?**
+**What does Day 1 of TX3mas cover?**
 
-The Winter Sale takes 25% off every TX3 Funding account - Instant, Instant Pro, 1 Phase, Flex and Pro - at every size. It runs from December 1 to December 12 and ends on Saturday, Dec 12 at 11:59 PM ET.
+It gives 35% Off every account, with 1 Phase Challenges as the Day 1 spotlight.
 
-**Which account types and sizes does the 25% cover?**
+**Is the discount limited to 1 Phase accounts?**
 
-The 25% covers the whole range named in the offer: Instant, Instant Pro, 1 Phase, Flex and Pro accounts, with no size excluded. The rate is the same on each type and each size.
+No, the stated rate applies to every account; the spotlight is the daily focus.
 
-**How do I apply the TX3 Funding discount code?**
+**How long does the series run?**
 
-The sale's discount code is shown on the deal page. Enter it at checkout and check that the reduced total shows for the account selected before paying.
+The series runs 12 days from 14 December 2026, through 25 December 2026, with a new spotlight daily.
 
-**When does the TX3 Funding Winter Sale end?**
+**Does the code change each day?**
 
-The window closes on Saturday, Dec 12 at 11:59 PM ET. The sale began on December 1 and no separate end date is stated for any account type or size.
+No, one code runs across the 12 days while the spotlight rotates.
 
-**Does the sale change the rules on Instant accounts?**
+**Why spotlight 1 Phase Challenges first?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The 25% changes what an Instant or Instant Pro account costs, not how it is traded.
+The route is built around one phase between a trader and a funded account.
 
-**What is the December Series at TX3 Funding?**
+**How does 35% Off compare with recent TX3 offers?**
 
-The Winter Sale is presented as Winter Blizzard, entry 01 of a 3-part December Series. The later entries have not been announced, so nothing about their rates, scope or dates is stated in this offer.
-
-**How does the Winter Sale compare with TX3 Funding's Black Friday offers?**
-
-The firm's Black Friday rounds reached 50% off parts of the range in November, including 50% off all accounts. The Winter Sale's 25% is shallower and the firm frames it as a second chance for anyone who missed Black Friday.
+It is deeper than the 25% Winter Sale and shallower than selected 50% Black Friday routes.
 
 ## Deals (last 2 months, newest first)
 
@@ -106,6 +104,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | TX3 Funding TX3mas 35% Off Every Account | 35% Off | 2026-12-25 | Christmas | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/ |
 | 2026-12-03 | TX3 Funding Winter Sale: 25% Off Every Account | 25% Off | 2026-12-12 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/ |
 | 2026-11-26 | TX3 Funding Black Friday: 35% Off Flex & Pro Challenges | 35% Off | 2026-11-30 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/ |
 | 2026-11-26 | TX3 Funding Black Friday: 50% Off Instant & 1 Phase | 50% Off | 2026-11-30 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-instant-1-phase/ |

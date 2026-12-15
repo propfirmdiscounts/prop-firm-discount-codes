@@ -7,7 +7,7 @@ The best current Phidias Propfirm discount is 80% off with code PFD at checkout,
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phidias Propfirm
 - Deal last verified: 2026-12-11
-- Trustpilot score: 2.9/5 (346 reviews)
+- Trustpilot score: 3.0/5 (344 reviews)
 - Official web: phidiaspropfirm.com
 - Address: Gibraltar
 - Market type: Futures
@@ -33,7 +33,7 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 | Premium | $50K | $723 | $144.6 | 80% off | PFD |
 | Premium | $100K | $900 | $180 | 80% off | PFD |
 | Premium | $150K | $1123 | $224.6 | 80% off | PFD |
-| 10K Challenge | $10K | $66 | $13.2 | 80% off | PFD |
+| 10K Challenge Advent Edition | $10K | $50 | $10 | 80% off | PFD |
 
 ## Current deal: Phidias Propfirm Snowball: Up to 80% Off (code PFD)
 

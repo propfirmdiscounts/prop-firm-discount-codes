@@ -7,7 +7,7 @@ The best current NYS Markets discount is 75% off with code PFD at checkout, veri
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: NYS Markets
 - Deal last verified: 2026-12-12
-- Trustpilot score: 3.7/5 (3491 reviews)
+- Trustpilot score: 3.7/5 (3500 reviews)
 - Official web: nysmarkets.com
 - Email: help@nysmarkets.com
 - Address: St. Lucia

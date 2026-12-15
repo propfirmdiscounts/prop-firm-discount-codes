@@ -24,7 +24,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 |---|---|---|---|
 | [FundedSquad: 55% Off CFD Models + Buy 1 Get 1 Free](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-offer-55-off-cfd-models/) | - | 55% Off | 2026-12-11 07:00 (ended) |
 | [FundedSquad Winter Offer: 50% Off All CFD Models](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-50-off-all-cfd-models/) | - | 50% Off | 2026-12-11 07:00 (ended) |
-| [FundedSquad Perps Launch: 25% Off All Perps Models](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/) | - | 25% Off | Limited time |
+| [FundedSquad Perps Launch: 25% Off All Perps Models](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/) | - | 25% Off | Ended |
 | [FundedSquad Cyber Monday Offer: 60% Off Instant Models](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-cyber-monday-60-off-instant-65-off-evaluation/) | Flash Sale | 60% Off | 2026-12-01 03:00 (ended) |
 | [FundedSquad Black Friday: 65% Off Everything + BOGO](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-black-friday-65-off-everything-bogo/) | Flash Sale | 65% Off | 2026-11-28 (ended) |
 

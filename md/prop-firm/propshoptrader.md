@@ -6,11 +6,11 @@ PropShopTrader currently lists 22 deals (18 with discount codes). Compare availa
 
 - Prop firm: PropShopTrader
 - Deal last verified: 2026-04-28
-- Trustpilot score: 3.6/5 (546 reviews)
+- Trustpilot score: 3.5/5 (547 reviews)
 - Official web: propshoptrader.com
 - Email: support@propshoptrader.com
 - Address: Estonia
-- Market type: Futures, Stocks, Forex/CFD
+- Market type: Futures, Stocks, Forex/CFD, Predictions
 - Active deal url: https://propfirmdiscount.com/go/propshoptrader
 - Firm page: https://propfirmdiscount.com/prop-firm/propshoptrader/
 
@@ -18,7 +18,7 @@ PropShopTrader currently lists 22 deals (18 with discount codes). Compare availa
 
 Compare every PropShopTrader challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 39 account options across Futures, Stocks and Forex/CFD markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 39 account options across Futures, Stocks, Forex/CFD and Predictions markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
@@ -38,9 +38,6 @@ The pricing table covers 39 account options across Futures, Stocks and Forex/CFD
 | Stocks | Equities One-step Assessment | $50K | $429 | $214.5 | 50% off | No code required — discount via link |
 | Stocks | Equities One-step Assessment | $100K | $859 | $429.5 | 50% off | No code required — discount via link |
 | Stocks | Equities One-step Assessment | $150K | $1429 | $714.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Prediction Markets One Step | $5K | $95 | $47.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Prediction Markets One Step | $10K | $189 | $94.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Prediction Markets One Step | $25K | $499 | $249.5 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD One Step | $5K | $74 | $37 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD One Step | $10K | $128 | $64 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD One Step | $25K | $289 | $144.5 | 50% off | No code required — discount via link |
@@ -61,6 +58,9 @@ The pricing table covers 39 account options across Futures, Stocks and Forex/CFD
 | Forex/CFD | CFD Instant Funding Lite | $25K | $965 | $482.5 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD Instant Funding Lite | $50K | $2145 | $1072.5 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD Instant Funding Lite | $100K | $4290 | $2145 | 50% off | No code required — discount via link |
+| Predictions | Prediction Markets One Step | $5K | $95 | $47.5 | 50% off | No code required — discount via link |
+| Predictions | Prediction Markets One Step | $10K | $189 | $94.5 | 50% off | No code required — discount via link |
+| Predictions | Prediction Markets One Step | $25K | $499 | $249.5 | 50% off | No code required — discount via link |
 
 ## Most recent deal (ended): PropShopTrader: Futures Resets Transition Path
 

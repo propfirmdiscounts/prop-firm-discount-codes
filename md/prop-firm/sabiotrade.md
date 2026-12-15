@@ -9,7 +9,7 @@ The best current SabioTrade discount is 30% off with code PFD at checkout, verif
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: SabioTrade
 - Deal last verified: 2026-11-18
-- Trustpilot score: 3.6/5 (698 reviews)
+- Trustpilot score: 3.5/5 (700 reviews)
 - Official web: sabiotrade.com
 - Address: Ireland
 - Market type: Forex/CFD
@@ -21,12 +21,14 @@ The best current SabioTrade discount is 30% off with code PFD at checkout, verif
 
 The SabioTrade discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 14 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
+| Single Accounts | $1K | $10 | $7 | 30% off | PFD |
 | Single Accounts | $20K | $139 | $97.3 | 30% off | PFD |
 | Single Accounts | $50K | $339 | $237.3 | 30% off | PFD |
+| Single Accounts | $75K | $709 | $496.3 | 30% off | PFD |
 | Single Accounts | $100K | $549 | $384.3 | 30% off | PFD |
 | Single Accounts | $200K | $1079 | $755.3 | 30% off | PFD |
 | Single Accounts | $650K | $3449 | $2414.3 | 30% off | PFD |

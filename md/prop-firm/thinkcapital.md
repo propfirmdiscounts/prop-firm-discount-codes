@@ -1,6 +1,6 @@
 # ThinkCapital Discount Code
 
-The best current ThinkCapital discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. ThinkCapital currently has 32 deals (31 with discount codes).
+The best current ThinkCapital discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. ThinkCapital currently has 33 deals (32 with discount codes).
 
 > The only Prop Firm to build your personal account. - Trade directly from TradingView. - Trader's Gym. Free buil-in backtest tool. Trade with ThinkCapital and manage up to $1M.
 
@@ -8,7 +8,7 @@ The best current ThinkCapital discount is 50% off with code PFD at checkout, ver
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: ThinkCapital
-- Deal last verified: 2026-11-30
+- Deal last verified: 2026-12-14
 - Trustpilot score: 4.0/5 (604 reviews)
 - Official web: thinkcapital.com
 - Email: support@thinkcapital.com
@@ -22,65 +22,72 @@ The best current ThinkCapital discount is 50% off with code PFD at checkout, ver
 
 The ThinkCapital discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 26 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| LIGHTNING | $5K | $59 | $29.5 | 50% off | PFD |
-| LIGHTNING | $10K | $99 | $49.5 | 50% off | PFD |
-| LIGHTNING | $25K | $199 | $99.5 | 50% off | PFD |
-| LIGHTNING | $50K | $299 | $149.5 | 50% off | PFD |
-| LIGHTNING | $100K | $499 | $249.5 | 50% off | PFD |
-| DUAL STEP | $5K | $59 | $29.5 | 50% off | PFD |
-| DUAL STEP | $10K | $99 | $49.5 | 50% off | PFD |
-| DUAL STEP | $25K | $199 | $99.5 | 50% off | PFD |
-| DUAL STEP | $50K | $299 | $149.5 | 50% off | PFD |
-| DUAL STEP | $100K | $499 | $249.5 | 50% off | PFD |
-| NEXUS | $5K | $39 | $19.5 | 50% off | PFD |
-| NEXUS | $10K | $79 | $39.5 | 50% off | PFD |
-| NEXUS | $25K | $139 | $69.5 | 50% off | PFD |
-| NEXUS | $50K | $199 | $99.5 | 50% off | PFD |
-| NEXUS | $100K | $349 | $174.5 | 50% off | PFD |
-| BOLT | $2.5K | $39 | $19.5 | 50% off | PFD |
-| BOLT | $5K | $71 | $35.5 | 50% off | PFD |
-| BOLT | $10K | $127 | $63.5 | 50% off | PFD |
-| BOLT | $25K | $279 | $139.5 | 50% off | PFD |
-| BOLT | $50K | $479 | $239.5 | 50% off | PFD |
+| LIGHTNING | $5K | $59 | $53.1 | 10% off | PFD |
+| LIGHTNING | $10K | $99 | $89.1 | 10% off | PFD |
+| LIGHTNING | $25K | $199 | $179.1 | 10% off | PFD |
+| LIGHTNING | $50K | $299 | $269.1 | 10% off | PFD |
+| LIGHTNING | $100K | $499 | $449.1 | 10% off | PFD |
+| DUAL STEP | $5K | $59 | $53.1 | 10% off | PFD |
+| DUAL STEP | $10K | $99 | $89.1 | 10% off | PFD |
+| DUAL STEP | $25K | $199 | $179.1 | 10% off | PFD |
+| DUAL STEP | $50K | $299 | $269.1 | 10% off | PFD |
+| DUAL STEP | $100K | $499 | $449.1 | 10% off | PFD |
+| NEXUS | $5K | $39 | $35.1 | 10% off | PFD |
+| NEXUS | $10K | $79 | $71.1 | 10% off | PFD |
+| NEXUS | $25K | $139 | $125.1 | 10% off | PFD |
+| NEXUS | $50K | $199 | $179.1 | 10% off | PFD |
+| NEXUS | $100K | $349 | $314.1 | 10% off | PFD |
+| BOLT | $2.5K | $39 | $44.1 | 10% off | PFD |
+| BOLT | $5K | $71 | $80.1 | 10% off | PFD |
+| BOLT | $10K | $127 | $143.1 | 10% off | PFD |
+| BOLT | $25K | $279 | $314.1 | 10% off | PFD |
+| BOLT | $50K | $479 | $539.1 | 10% off | PFD |
+| BOLT | $100K | $899 | - | 10% off | PFD |
+| BOLT FLEX | $2.5K | $59 | $29.5 | 50% off | PFD |
+| BOLT FLEX | $5K | $107 | $53.5 | 50% off | PFD |
+| BOLT FLEX | $10K | $191 | $95.5 | 50% off | PFD |
+| BOLT FLEX | $25K | $419 | $209.5 | 50% off | PFD |
+| BOLT FLEX | $50K | $719 | $359.5 | 50% off | PFD |
 
-## Most recent deal (ended): ThinkCapital Cyber Monday: 50% Off Every Account (code PFD)
+## Current deal: ThinkCapital Christmas: 30% Off Plus Free Repeat Account (code PFD)
 
-- Deal last verified: 2026-11-30
-- Deal ends: 2026-12-07 (ended)
-- Discount: 50% Off
-- Applied to: All challenges and instant accounts
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/
+- Deal last verified: 2026-12-14
+- Deal ends: 2026-12-30
+- Discount: 30% Off
+- Discount code: PFD
+- Applied to: Any account
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/
 
 ## ThinkCapital deal FAQ
 
-**What does the ThinkCapital Cyber Monday promotion cover?**
+**What does the ThinkCapital Christmas offer include?**
 
-It takes 50% off every challenge and every instant account, with no narrower tier or account band stated.
+It includes 30% Off any account, plus the same account again free when that account gets its first payout.
 
-**How do I claim the 50% discount?**
+**Is the free account guaranteed?**
 
-Choose your account, then enter the deal code at checkout via the deal page and confirm the reduced total before paying.
+No. The repeat account depends on the purchased account reaching its first payout.
 
-**When does the Cyber Monday promotion end?**
+**When does the ThinkCapital Christmas offer end?**
 
-It ends on 6 December 2026; no closing clock time is stated.
+It ends on 30 December.
 
-**Does the discount change the trading rules on an instant account?**
+**Which accounts does the 30% Off rate cover?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+The offer states any account, with no narrower scope given.
 
-**Is this really the firm's biggest discount?**
+**How does this compare with recent ThinkCapital offers?**
 
-The firm bills it as the biggest discount it has ever run and at 50% it is deeper than the 40% Black Friday rate in the firm's listed record.
+A recent Cyber Monday offer reached 50% Off every account on entry alone, while this Christmas offer pairs a smaller entry cut with a conditional repeat account.
 
-**Does a lower price make the evaluation easier?**
+**What should traders check before paying?**
 
-No. The discount lowers the purchase cost only; targets, drawdown limits and risk stay exactly as the firm sets them.
+Confirm the chosen account and the discounted checkout total and read the terms covering the first-payout repeat.
 
 ## Deals (last 2 months, newest first)
 
@@ -88,5 +95,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | ThinkCapital Christmas: 30% Off Plus Free Repeat Account (code PFD) | 30% Off | 2026-12-30 | Christmas | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/ |
 | 2026-11-30 | ThinkCapital Cyber Monday: 50% Off Every Account (code PFD) | 50% Off | 2026-12-07 (ended) | Cyber Monday | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/ |
 | 2026-11-12 | ThinkCapital: 40% Off Everything for Black Friday (code PFD) | 40% Off | 2026-11-29 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/ |

@@ -9,7 +9,7 @@ The best current AquaFunded discount is 30% off with code PFD at checkout, verif
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: AquaFunded
 - Deal last verified: 2026-12-11
-- Trustpilot score: 1.9/5 (1240 reviews)
+- Trustpilot score: 1.9/5 (1242 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
 - Address: Dubai silicon Oasis, DDP, Building A2, Dubai , Dubai , U.A.E.
@@ -22,21 +22,20 @@ The best current AquaFunded discount is 30% off with code PFD at checkout, verif
 
 The AquaFunded discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 45 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 55 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
+| Instant Standard | $2.5K | $30 | $21 | 30% off | PFD |
 | Instant Standard | $5K | $52 | $36.4 | 30% off | PFD |
 | Instant Standard | $10K | $78 | $54.6 | 30% off | PFD |
-| Instant Standard | $2,5K | $30 | $21 | 30% off | PFD |
 | Instant Standard | $25K | $172 | $120.4 | 30% off | PFD |
 | Instant Standard | $50K | $278 | $194.6 | 30% off | PFD |
 | Instant Standard | $100K | $505 | $353.5 | 30% off | PFD |
 | Instant Standard | $200K | $852 | $596.4 | 30% off | PFD |
-| Instant Standard | $300K | $1719 | $1203.3 | 30% off | PFD |
+| Instant Pro | $2.5K | $33 | $23.1 | 30% off | PFD |
 | Instant Pro | $5K | $60 | $42 | 30% off | PFD |
 | Instant Pro | $10K | $86 | $60.2 | 30% off | PFD |
-| Instant Pro | $2,5K | $33 | $23.1 | 30% off | PFD |
 | Instant Pro | $25K | $185 | $129.5 | 30% off | PFD |
 | Instant Pro | $50K | $305 | $213.5 | 30% off | PFD |
 | Instant Pro | $100K | $560 | $392 | 30% off | PFD |
@@ -71,13 +70,23 @@ The pricing table covers 45 account options across the Forex/CFD market. Prices 
 | Two Step Elite | $25K | $110 | $77 | 30% off | PFD |
 | Two Step Elite | $50K | $238 | $166.6 | 30% off | PFD |
 | Two Step Elite | $100K | $393 | $275.1 | 30% off | PFD |
+| Instant Flex | $5K | $119 | $83.3 | 30% off | PFD |
+| Instant Flex | $10K | $225 | $157.5 | 30% off | PFD |
+| Instant Flex | $25K | $439 | $307.3 | 30% off | PFD |
+| Instant Flex | $50K | $625 | $437.5 | 30% off | PFD |
+| Instant Flex | $100K | $999 | $699.3 | 30% off | PFD |
+| One Step Turbo | $5K | $29 | $20.3 | 30% off | PFD |
+| One Step Turbo | $10K | $44 | $30.8 | 30% off | PFD |
+| One Step Turbo | $25K | $89 | $62.3 | 30% off | PFD |
+| One Step Turbo | $50K | $179 | $125.3 | 30% off | PFD |
+| One Step Turbo | $100K | $359 | $251.3 | 30% off | PFD |
+| One Step Turbo | $200K | $649 | $454.3 | 30% off | PFD |
 
-## Current deal: AquaFunded 3rd Anniversary: 30% Off Every Account
+## Most recent deal (ended): AquaFunded 3rd Anniversary: 30% Off Every Account
 
 - Deal last verified: 2026-12-11
-- Deal ends: 2026-12-14
+- Deal ends: 2026-12-14 (ended)
 - Discount: 30% Off
-- Discount code: 3YEAR
 - Applied to: Every account
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/
@@ -110,9 +119,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% Off | 2026-12-14 | Flash Sale | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
-| 2026-11-30 | AquaFunded 35% Off CFD Accounts This Week | 35% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/ |
-| 2026-11-30 | AquaFunded Cyber Monday: 35% Off All Accounts | 35% Off | Limited time | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/ |
+| 2026-12-11 | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% Off | 2026-12-14 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
+| 2026-11-30 | AquaFunded 35% Off CFD Accounts This Week | 35% Off | Ended | Cyber Monday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/ |
+| 2026-11-30 | AquaFunded Cyber Monday: 35% Off All Accounts | 35% Off | Ended | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/ |
 | 2026-11-26 | AquaFunded Thanksgiving: 40% Off Every Account | 40% Off | Ended | Thanksgiving | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/ |
 | 2026-11-24 | AquaFunded Mega Sale: 40% Off Every Account | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-mega-sale-40-off-every-account/ |
 | 2026-11-17 | AquaFunded Black Friday: 35% Off Every Account | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/ |

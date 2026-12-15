@@ -1,6 +1,6 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 49 deals (48 with discount codes).
+The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 50 deals (48 with discount codes).
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
 
@@ -8,8 +8,8 @@ The best current Instant Funding discount is 20% off with code PFD at checkout, 
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Instant Funding
-- Deal last verified: 2026-12-12
-- Trustpilot score: 2.8/5 (4397 reviews)
+- Deal last verified: 2026-12-14
+- Trustpilot score: 2.8/5 (4398 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
 - Address: United Kingdom
@@ -22,7 +22,7 @@ The best current Instant Funding discount is 20% off with code PFD at checkout, 
 
 The Instant Funding discount code PFD offers 20% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 19 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 43 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -33,10 +33,11 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 | Instant Funding Lite | $20K | $719 | $575.2 | 20% off | PFD |
 | Instant Funding Lite | $40K | $1479 | $1183.2 | 20% off | PFD |
 | Instant Funding Lite | $80K | $2959 | $2367.2 | 20% off | PFD |
-| IF Micro Lite Micro | $5K | $59 | $47.2 | 20% off | PFD |
-| IF Micro Lite Micro | $10K | $99 | $79.2 | 20% off | PFD |
-| IF Micro Lite Micro | $25K | $193 | $154.4 | 20% off | PFD |
-| IF Micro Lite Micro | $50K | $341 | $272.8 | 20% off | PFD |
+| IF Micro Lite | $5K | $82 | $47.2 | 20% off | PFD |
+| IF Micro Lite | $10K | $115 | $79.2 | 20% off | PFD |
+| IF Micro Lite | $25K | $248 | $154.4 | 20% off | PFD |
+| IF Micro Lite | $50K | $398 | $272.8 | 20% off | PFD |
+| IF Micro Lite | $100K | $798 | - | 20% off | PFD |
 | One-Phase Lite | $5K | $57 | $45.6 | 20% off | PFD |
 | One-Phase Lite | $10K | $100 | $80 | 20% off | PFD |
 | One-Phase Lite | $25K | $185 | $148 | 20% off | PFD |
@@ -45,37 +46,63 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 | Evolve | $10K | $49 | $39.2 | 20% off | PFD |
 | Evolve | $25K | $69 | $55.2 | 20% off | PFD |
 | Evolve | $50K | $99 | $79.2 | 20% off | PFD |
+| Instant Funding Pro | $0.625K | $44 | $35.2 | 20% off | PFD |
+| Instant Funding Pro | $1.25K | $84 | $67.2 | 20% off | PFD |
+| Instant Funding Pro | $2.5K | $129 | $103.2 | 20% off | PFD |
+| Instant Funding Pro | $5K | $239 | $191.2 | 20% off | PFD |
+| Instant Funding Pro | $10K | $459 | $367.2 | 20% off | PFD |
+| Instant Funding Pro | $20K | $899 | $719.2 | 20% off | PFD |
+| Instant Funding Pro | $40K | $1849 | $1479.2 | 20% off | PFD |
+| Instant Funding Pro | $80K | $3699 | $2959.2 | 20% off | PFD |
+| Instant Funding Pro | $120K | $5499 | $4399.2 | 20% off | PFD |
+| IF Micro Pro | $5K | $91 | $72.8 | 20% off | PFD |
+| IF Micro Pro | $10K | $153 | $122.4 | 20% off | PFD |
+| IF Micro Pro | $25K | $307 | $245.6 | 20% off | PFD |
+| IF Micro Pro | $50K | $614 | $491.2 | 20% off | PFD |
+| IF Micro Pro | $100K | $1076 | $860.8 | 20% off | PFD |
+| One-Phase Pro | $10K | $159 | $127.2 | 20% off | PFD |
+| One-Phase Pro | $25K | $256 | $204.8 | 20% off | PFD |
+| One-Phase Pro | $50K | $530 | $424 | 20% off | PFD |
+| One-Phase Pro | $100K | $933 | $746.4 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $5K | $89 | $71.2 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $10K | $152 | $121.6 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $25K | $254 | $203.2 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $50K | $417 | $333.6 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $100K | $703 | $562.4 | 20% off | PFD |
 
-## Most recent deal (ended): Instant Funding Festive: 35% Off One-Phase Pro
+## Current deal: Instant Funding Festive: Double PlusPoints Every Order
 
-- Deal last verified: 2026-12-12
-- Deal ends: 2026-12-13 (ended)
-- Discount: 35% Off
-- Applied to: One-Phase Pro accounts
+- Deal last verified: 2026-12-14
+- Deal ends: 2026-12-15 04:00
+- Applied to: All orders
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/
+- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/
 
 ## Instant Funding deal FAQ
 
-**What does Festive Offer No. 10 cover?**
+**What does Instant Funding Festive Offer No. 12 give?**
 
-It covers 35% off One-Phase Pro during the stated one-day window.
+Every order placed before 9am UK time on Tuesday, 15 December earns double PlusPoints, twice the usual credit.
 
-**When does the ticket end?**
+**Is a code needed to earn the double PlusPoints?**
 
-It runs until 9am UK time on Sunday 13 December 2026.
+No. All orders qualify during the window simply by completing the purchase in time.
 
-**What are the One-Phase Pro terms?**
+**What can PlusPoints be used for?**
 
-A 10% simulated profit target, minimum 3 trading days, 3% daily drawdown, 8% max drawdown and an 80% standard profit split.
+Once available, PlusPoints can be exchanged for a promo code toward a future eligible purchase, under standard crediting and redemption terms.
 
-**How are payouts handled?**
+**Does the offer change Instant Funding trading rules?**
 
-At the simulated funded stage, payouts are on demand when the programme's payout requirements are met.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**How does it compare with recent tickets?**
+**How does this compare with recent festive tickets?**
 
-Recent tickets included 30% off with a free split add-on and 40% off One-Phase Lite. This ticket is 35% off One-Phase Pro.
+Recent tickets reduced entry prices directly, while this one doubles points toward a later purchase instead of cutting today's total.
+
+**What is the deadline in New York time?**
+
+The 9am UK time deadline on 15 December is 4am New York time the same day.
 
 ## Deals (last 2 months, newest first)
 
@@ -83,6 +110,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Instant Funding Festive: Double PlusPoints Every Order |  | 2026-12-15 04:00 | Christmas | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 | 2026-12-12 | Instant Funding Festive: 35% Off One-Phase Pro | 35% Off | 2026-12-13 (ended) | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-11 | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% Off | 2026-12-12 04:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
 | 2026-12-10 | Instant Funding: 40% Off One-Phase Lite Today | 40% Off | 2026-12-11 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/ |
@@ -90,7 +118,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-06 | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% Off | 2026-12-07 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
 | 2026-12-05 | Instant Funding: 45% Off Instant Funding Pro Today | 45% Off | 2026-12-06 04:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
 | 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
-| 2026-12-02 | Instant Funding: 30% Off Accounts, Free 90% Split Add-On | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/ |
+| 2026-12-02 | Instant Funding: 30% Off Accounts, Free 90% Split Add-On | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/ |
 | 2026-11-30 | Instant Funding Cyber Monday: 45% Off Pro, Bundles to 60% | 45% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/ |
 | 2026-11-23 | Instant Funding Black Friday: 35% Off Three Programs | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/ |
 | 2026-11-23 | Instant Funding 45% Off Pro and Lite This Black Friday | 45% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-and-lite/ |

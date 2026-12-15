@@ -1,9 +1,9 @@
 # The Concept Trading Discount Code
 
-The Concept Trading currently lists 48 deals with discount code. Compare available promotions below to find the latest savings on The Concept Trading challenge accounts, checked December 2026 by the PropFirmDiscount team.
+The Concept Trading currently lists 49 deals with discount code. Compare available promotions below to find the latest savings on The Concept Trading challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 - Prop firm: The Concept Trading
-- Deal last verified: 2026-12-03
+- Deal last verified: 2026-12-14
 - Trustpilot score: 4.5/5 (469 reviews)
 - Official web: theconcepttrading.com
 - Email: admin@theconcepttrading.com
@@ -20,71 +20,72 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Premier | $3K | $297 | $207.9 | 30% off | No code required — discount via link |
-| Premier | $5K | $497 | $347.9 | 30% off | No code required — discount via link |
-| Premier | $10K | $997 | $697.9 | 30% off | No code required — discount via link |
-| Premier | $25K | $2497 | $1747.9 | 30% off | No code required — discount via link |
-| Traditional | $1K | $97 | $67.9 | 30% off | No code required — discount via link |
-| Traditional | $1.5K | $147 | $102.9 | 30% off | No code required — discount via link |
-| Traditional | $2K | $197 | $137.9 | 30% off | No code required — discount via link |
-| Traditional | $2.5K | $247 | $172.9 | 30% off | No code required — discount via link |
-| Empire | $10K | $997 | $697.9 | 30% off | No code required — discount via link |
-| Empire | $25K | $2497 | $1747.9 | 30% off | No code required — discount via link |
-| Empire | $50K | $4997 | $3497.9 | 30% off | No code required — discount via link |
-| Empire | $100K | $9997 | $6997.9 | 30% off | No code required — discount via link |
-| Empire | $200K | $19997 | $13997.9 | 30% off | No code required — discount via link |
-| Xtreme | $10K | $300 | $210 | 30% off | No code required — discount via link |
-| Xtreme | $20K | $600 | $420 | 30% off | No code required — discount via link |
-| Xtreme | $50K | $2000 | $1400 | 30% off | No code required — discount via link |
-| Xtreme | $100K | $5000 | $3500 | 30% off | No code required — discount via link |
-| Foundation | $5K | $65 | $45.5 | 30% off | No code required — discount via link |
-| Foundation | $10K | $110 | $77 | 30% off | No code required — discount via link |
-| Foundation | $25K | $260 | $182 | 30% off | No code required — discount via link |
-| Instant Funded - Traditional Starter L1 | $500K | $15 | $10.5 | 30% off | No code required — discount via link |
-| Instant Funded - Empire Starter L1 | $1K | $97 | $67.9 | 30% off | No code required — discount via link |
-| Instant Funded - Jr Associate | $1K | $117 | $81.9 | 30% off | No code required — discount via link |
-| Instant Funded - Asst Manager | $2K | $237 | $165.9 | 30% off | No code required — discount via link |
-| Instant Funded - Associate | $5.1K | $357 | $249.9 | 30% off | No code required — discount via link |
-| Instant Funded - Explorer | $10K | $360 | $252 | 30% off | No code required — discount via link |
-| Instant Funded - Spanish | $10K | $1197 | $837.9 | 30% off | No code required — discount via link |
-| Instant Funded - Executive | $17K | $1197 | $837.9 | 30% off | No code required — discount via link |
-| Instant Funded - Legend | $50K | $2400 | $1680 | 30% off | No code required — discount via link |
-| Instant Funded - Mongol | $50K | $5997 | $4197.9 | 30% off | No code required — discount via link |
+| Premier | $3K | $297 | $178.2 | 40% off | No code required — discount via link |
+| Premier | $5K | $497 | $298.2 | 40% off | No code required — discount via link |
+| Premier | $10K | $997 | $598.2 | 40% off | No code required — discount via link |
+| Premier | $25K | $2497 | $1498.2 | 40% off | No code required — discount via link |
+| Traditional | $1K | $97 | $58.2 | 40% off | No code required — discount via link |
+| Traditional | $1.5K | $147 | $88.2 | 40% off | No code required — discount via link |
+| Traditional | $2K | $197 | $118.2 | 40% off | No code required — discount via link |
+| Traditional | $2.5K | $247 | $148.2 | 40% off | No code required — discount via link |
+| Empire | $10K | $997 | $598.2 | 40% off | No code required — discount via link |
+| Empire | $25K | $2497 | $1498.2 | 40% off | No code required — discount via link |
+| Empire | $50K | $4997 | $2998.2 | 40% off | No code required — discount via link |
+| Empire | $100K | $9997 | $5998.2 | 40% off | No code required — discount via link |
+| Empire | $200K | $19997 | $11998.2 | 40% off | No code required — discount via link |
+| Xtreme | $10K | $300 | $180 | 40% off | No code required — discount via link |
+| Xtreme | $20K | $600 | $360 | 40% off | No code required — discount via link |
+| Xtreme | $50K | $2000 | $1200 | 40% off | No code required — discount via link |
+| Xtreme | $100K | $5000 | $3000 | 40% off | No code required — discount via link |
+| Foundation | $5K | $65 | $39 | 40% off | No code required — discount via link |
+| Foundation | $10K | $110 | $66 | 40% off | No code required — discount via link |
+| Foundation | $25K | $260 | $156 | 40% off | No code required — discount via link |
+| Instant Funded - Traditional Starter L1 | $500K | $15 | $9 | 40% off | No code required — discount via link |
+| Instant Funded - Empire Starter L1 | $1K | $97 | $58.2 | 40% off | No code required — discount via link |
+| Instant Funded - Jr Associate | $1K | $117 | $70.2 | 40% off | No code required — discount via link |
+| Instant Funded - Asst Manager | $2K | $237 | $142.2 | 40% off | No code required — discount via link |
+| Instant Funded - Associate | $5.1K | $357 | $214.2 | 40% off | No code required — discount via link |
+| Instant Funded - Explorer | $10K | $360 | $216 | 40% off | No code required — discount via link |
+| Instant Funded - Spanish | $10K | $1197 | $718.2 | 40% off | No code required — discount via link |
+| Instant Funded - Executive | $17K | $1197 | $718.2 | 40% off | No code required — discount via link |
+| Instant Funded - Legend | $50K | $2400 | $1440 | 40% off | No code required — discount via link |
+| Instant Funded - Mongol | $50K | $5997 | $3598.2 | 40% off | No code required — discount via link |
 
-## Most recent deal (ended): The Concept Trading: 30% Off Eligible Programs, Christmas
+## Current deal: The Concept Trading Christmas: 40% Off Eligible Programs
 
-- Deal last verified: 2026-12-03
-- Deal ends: 2026-12-10 08:59 (ended)
-- Discount: 30% Off
-- Applied to: Eligible programs (excluding Foundation & Starter Models)
+- Deal last verified: 2026-12-14
+- Deal ends: 2026-12-25
+- Discount: 40% Off
+- Discount code: XMAS40
+- Applied to: Eligible trading programs, excluding Starter Models
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-30-off-eligible-programs-christmas/
+- Deal url: https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-christmas-40-off-eligible-programs/
 
 ## The Concept Trading deal FAQ
 
-**What discount does The Concept Trading offer this December?**
+**Which programs does The Concept Trading Christmas offer cover?**
 
-The firm offers 30% off its eligible programs during its Christmas season window. The offer runs from 2 December to 10 December and ends on 10 December at 11:59 PM AEST.
+Eligible trading programs are covered at 40% Off, with Starter Models excluded.
 
-**Which programs are excluded from the 30% offer?**
+**What extra comes with the 12 Days of Christmas offer?**
 
-Foundation & Starter Models are excluded. The 30% applies to eligible programs only, so a purchase of one of the excluded models receives no reduction under this promotion.
+Intern Programs carry a Free Retry, which must be claimed within 60 days of account failure.
 
-**How do I apply The Concept Trading discount code?**
+**When does the Christmas celebration run?**
 
-Choose an eligible program, proceed to checkout and enter the discount code there. Check that the reduced total shows before paying and confirm the selected program is not a Foundation or Starter Model.
+It runs from 14 December to 25 December.
 
-**When does The Concept Trading's December offer end?**
+**Is the Free Retry automatic?**
 
-The window closes on 10 December at 11:59 PM AEST. The offer began on 2 December and no later end date is stated for it.
+No, it applies to Intern Programs and must be claimed within 60 days of account failure.
 
-**Does the discount change how a program works?**
+**How does this compare with recent offers?**
 
-No. The 30% changes the purchase price of an eligible program only. Its rules, requirements and trading risk stay exactly as they are.
+An earlier December Christmas offer sat at 30% Off eligible programs, while Black Friday reached 45% Off with a Free Retry.
 
-**Who may this December window suit?**
+**What should traders check before paying?**
 
-It may suit a buyer who had already planned to buy an eligible program in December and wants the same purchase at a lower price. Buyers set on a Foundation or Starter Model gain nothing from it, because those models are excluded.
+Confirm the program is eligible and not a Starter Model, then check the discounted total at checkout.
 
 ## Deals (last 2 months, newest first)
 
@@ -92,6 +93,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | The Concept Trading Christmas: 40% Off Eligible Programs | 40% Off | 2026-12-25 | Christmas | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-christmas-40-off-eligible-programs/ |
 | 2026-12-03 | The Concept Trading: 30% Off Eligible Programs, Christmas | 30% Off | 2026-12-10 08:59 (ended) | Christmas | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-30-off-eligible-programs-christmas/ |
 | 2026-11-17 | The Concept Trading Black Friday: 45% Off + Free Retry | 45% Off | 2026-11-30 08:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-black-friday-45-off-free-retry/ |
 | 2026-11-11 | The Concept Trading: 35% Off Instant Programs | 35% Off | 2026-11-13 08:59 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-35-off-instant-programs-48-hours/ |

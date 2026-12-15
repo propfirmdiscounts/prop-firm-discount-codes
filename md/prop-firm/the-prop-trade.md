@@ -89,5 +89,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-11 | thePropTrade: 25% Off Instant Zero, 1-Step Classic | 25% Off | 2027-01-06 | - | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-25-off-instant-zero-1-step-classic/ |
-| 2026-12-05 | thePropTrade December Special: 20% Off Next Purchase | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/ |
+| 2026-12-05 | thePropTrade December Special: 20% Off Next Purchase | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/ |
 | 2026-11-20 | thePropTrade Black Friday: 30% Off Three Challenges | 30% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/ |

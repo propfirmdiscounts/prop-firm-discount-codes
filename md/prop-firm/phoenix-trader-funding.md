@@ -9,11 +9,11 @@ The best current Phoenix Trader Funding discount is 30% off with code PFD at che
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Trader Funding
 - Deal last verified: 2026-11-25
-- Trustpilot score: 4.5/5 (268 reviews)
+- Trustpilot score: 4.4/5 (271 reviews)
 - Official web: phoenixtraderfunding.com
 - Email: contact@phoenixtraderfunding.com
 - Address: 60 Rue François 1er, Paris, 75008, France
-- Market type: Forex/CFD
+- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/phoenixtraderfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
@@ -22,19 +22,18 @@ The best current Phoenix Trader Funding discount is 30% off with code PFD at che
 
 The Phoenix Trader Funding discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 9 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 8 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Classic | $25K | $89 | $84.6 | 5% off | PFD |
-| Classic | $50K | $128 | $121.6 | 5% off | PFD |
-| Classic | $100K | $269 | $255.6 | 5% off | PFD |
-| Daily | $10K | $99 | $94.1 | 5% off | PFD |
-| Daily | $25K | $169 | $189 | 5% off | PFD |
-| Daily | $50K | $329 | $312.6 | 5% off | PFD |
-| Spark | $10K | $44 | $35.2 | 20% off | PFD |
-| Spark | $25K | $74 | $59.2 | 20% off | PFD |
-| Merit | $2K | $69 | $65.6 | 5% off | PFD |
+| Classic | $25K | $89 | $62.3 | 30% off | PFD |
+| Classic | $50K | $128 | $89.6 | 30% off | PFD |
+| Classic | $100K | $269 | $188.3 | 30% off | PFD |
+| Daily | $10K | $99 | $69.3 | 30% off | PFD |
+| Daily | $25K | $169 | $118.3 | 30% off | PFD |
+| Spark | $10K | $73 | $51.1 | 30% off | PFD |
+| Spark | $25K | $103 | $72.1 | 30% off | PFD |
+| Merit | $2K | $69 | $48.3 | 30% off | PFD |
 
 ## Most recent deal (ended): Phoenix Trader Funding: 40% Off Daily and Spark (code PFD)
 

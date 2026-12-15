@@ -21,7 +21,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex](https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/) | - | 20% Off | Limited time |
+| [Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex](https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/) | - | 20% Off | Ended |
 | [Hola Prime Black Friday 50% Off 2-Step Fly](https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-percent-off-2-step-fly-challenges/) | Black Friday | 50% Off | Ended |
 | [Hola Prime 50% Off $10K-$100K 2-Step Fly Challenges](https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-off-10k-100k-2-step-fly-challenges/) | - | 50% Off | Ended |
 | [Hola Prime: 20% Off Next $5K–$200K Account for Existing Users](https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-existing-users/) | Halloween | 20% Off | Ended |

@@ -6,7 +6,7 @@ FundingPips currently lists 28 deals (24 with discount codes). Compare available
 
 - Prop firm: FundingPips
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.4/5 (77779 reviews)
+- Trustpilot score: 4.5/5 (78185 reviews)
 - Official web: fundingpips.com
 - Email: support@fundingpips.com
 - Address: Premises NO. 19948-001, IFZA Business Park, DDP, Dubai, , U.A.E.
@@ -51,12 +51,11 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 | 2 Step Flex | $50K | $299 | $239.2 | 20% off | No code required — discount via link |
 | 2 Step Flex | $100K | $555 | $444 | 20% off | No code required — discount via link |
 
-## Current deal: FundingPips 20% Off All Accounts – Early Christmas
+## Most recent deal (ended): FundingPips 20% Off All Accounts – Early Christmas
 
 - Deal last verified: 2026-12-03
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 20% Off
-- Discount code: XMAS20
 - Applied to: All account types, All account sizes, New traders, Existing traders, $400K max allocation
 - Deal url: https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-all-accounts-christmas/
 
@@ -92,8 +91,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | FundingPips 20% Off All Accounts – Early Christmas | 20% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-all-accounts-christmas/ |
-| 2026-11-30 | FundingPips Cyber Monday: 20% Off 7 Evaluation Models | 20% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-cyber-monday-20-off-7-evaluation-models/ |
+| 2026-12-03 | FundingPips 20% Off All Accounts – Early Christmas | 20% Off | Ended | - | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-20-off-all-accounts-christmas/ |
+| 2026-11-30 | FundingPips Cyber Monday: 20% Off 7 Evaluation Models | 20% Off | Ended | Cyber Monday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-cyber-monday-20-off-7-evaluation-models/ |
 | 2026-11-25 | FundingPips Black Friday: 22% Off All Evaluations | 22% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-22-off-all-evaluations/ |
 | 2026-11-22 | FundingPips Black Friday: 20% Off All Accounts | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-black-friday-20-off-all-accounts/ |
 | 2026-11-18 | FundingPips: Double First Reward via Likes Challenge | Double First Reward | 2026-11-19 15:00 (ended) | - | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-double-first-reward-likes/ |

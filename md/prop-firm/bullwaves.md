@@ -7,7 +7,7 @@ The best current Bullwaves Prime discount is 10% off with code PFD at checkout, 
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Bullwaves Prime
 - Deal last verified: 2026-12-01
-- Trustpilot score: 3.5/5 (653 reviews)
+- Trustpilot score: 3.4/5 (656 reviews)
 - Official web: bullwaves.com
 - Email: support@bullwaves.com
 - Address: CT House, Mahe, Providence, Seychelles
@@ -38,12 +38,11 @@ The pricing table covers 13 account options across the Forex/CFD market. Prices 
 | 2 Step | $100K | $549 | $494.1 | 10% off | PFD |
 | 2 Step | $200K | $999 | $899.1 | 10% off | PFD |
 
-## Current deal: Bullwaves Prime Christmas Sale: 30% Off All Accounts
+## Most recent deal (ended): Bullwaves Prime Christmas Sale: 30% Off All Accounts
 
 - Deal last verified: 2026-12-01
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 30% Off
-- Discount code: DEC30
 - Applied to: All accounts
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/
@@ -76,7 +75,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
+| 2026-12-01 | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% Off | Ended | Christmas | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
 | 2026-11-30 | Bullwaves Prime Cyber Monday: 65% Off Every Challenge | 65% Off | 2026-11-30 19:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/ |
 | 2026-11-16 | Bullwaves Prime Black Friday: 60% Off Everything | 60% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-black-friday-go-big-60-off/ |
 | 2026-11-12 | Bullwaves Prime: 65% Off Everything, Early Bird | 65% Off | 2026-11-15 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-65-off-everything-black-friday/ |

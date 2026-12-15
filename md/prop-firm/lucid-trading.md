@@ -6,10 +6,10 @@ Lucid Trading currently lists 25 deals (24 with discount codes). Compare availab
 
 - Prop firm: Lucid Trading
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.5/5 (9359 reviews)
+- Trustpilot score: 4.5/5 (9373 reviews)
 - Official web: lucidtrading.com
 - Address: United States
-- Market type: Forex/CFD
+- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/lucidtrading
 - Firm page: https://propfirmdiscount.com/prop-firm/lucid-trading/
 
@@ -17,26 +17,26 @@ Lucid Trading currently lists 25 deals (24 with discount codes). Compare availab
 
 Compare every Lucid Trading challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 16 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 16 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| LucidPro | $25K | $116 | $86.1 | 30% off | No code required — discount via link |
-| LucidPro | $50K | $180 | $134.4 | 30% off | No code required — discount via link |
-| LucidPro | $100K | $272 | $214.9 | 30% off | No code required — discount via link |
-| LucidPro | $150K | $365 | $287 | 30% off | No code required — discount via link |
-| LucidFlex | $25K | $76 | $62.3 | 30% off | No code required — discount via link |
-| LucidFlex | $50K | $127 | $102.2 | 30% off | No code required — discount via link |
-| LucidFlex | $100K | $215 | $205.1 | 30% off | No code required — discount via link |
-| LucidFlex | $150K | $323 | $284.9 | 30% off | No code required — discount via link |
-| LucidDaily | $25K | $86 | $95.9 | 30% off | No code required — discount via link |
-| LucidDaily | $50K | $122 | $129.5 | 30% off | No code required — discount via link |
-| LucidDaily | $100K | $200 | $219.8 | 30% off | No code required — discount via link |
-| LucidDaily | $150K | $286 | $305.2 | 30% off | No code required — discount via link |
-| LucidDirect | $25K | $329 | $95.9 | 30% off | No code required — discount via link |
-| LucidDirect | $50K | $515 | $360.5 | 30% off | No code required — discount via link |
-| LucidDirect | $100K | $700 | $490 | 30% off | No code required — discount via link |
-| LucidDirect | $150K | $836 | $585.2 | 30% off | No code required — discount via link |
+| LucidPro | $25K | $116 | $75.4 | 35% off | No code required — discount via link |
+| LucidPro | $50K | $180 | $117 | 35% off | No code required — discount via link |
+| LucidPro | $100K | $272 | $176.8 | 35% off | No code required — discount via link |
+| LucidPro | $150K | $365 | $237.3 | 35% off | No code required — discount via link |
+| LucidFlex | $25K | $76 | $49.4 | 35% off | No code required — discount via link |
+| LucidFlex | $50K | $127 | $82.6 | 35% off | No code required — discount via link |
+| LucidFlex | $100K | $215 | $139.8 | 35% off | No code required — discount via link |
+| LucidFlex | $150K | $323 | $210 | 35% off | No code required — discount via link |
+| LucidDaily | $25K | $86 | $55.9 | 35% off | No code required — discount via link |
+| LucidDaily | $50K | $122 | $79.3 | 35% off | No code required — discount via link |
+| LucidDaily | $100K | $200 | $130 | 35% off | No code required — discount via link |
+| LucidDaily | $150K | $286 | $185.9 | 35% off | No code required — discount via link |
+| LucidDirect | $25K | $329 | $213.9 | 35% off | No code required — discount via link |
+| LucidDirect | $50K | $515 | $334.8 | 35% off | No code required — discount via link |
+| LucidDirect | $100K | $700 | $455 | 35% off | No code required — discount via link |
+| LucidDirect | $150K | $836 | $543.4 | 35% off | No code required — discount via link |
 
 ## Most recent deal (ended): Lucid Trading 35% Off All Plans – Concrete Day Sale
 

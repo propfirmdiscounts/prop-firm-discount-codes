@@ -9,11 +9,11 @@ The best current Blue Guardian Futures discount is 40% off with code PFD at chec
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Blue Guardian Futures
 - Deal last verified: 2026-06-22
-- Trustpilot score: 3.6/5 (1544 reviews)
+- Trustpilot score: 3.6/5 (1539 reviews)
 - Official web: blueguardianfutures.com
 - Email: support@blueguardianfutures.com
 - Address: Dubai, U.A.E.
-- Market type: Forex/CFD, Futures
+- Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/blueguardianfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/blue-guardian-futures/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
@@ -22,56 +22,27 @@ The best current Blue Guardian Futures discount is 40% off with code PFD at chec
 
 The Blue Guardian Futures discount code PFD offers 40% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 46 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 17 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $5K | $84 | $50.4 | 40% off | PFD |
-| Forex/CFD | Instant | $10K | $116.67 | $70 | 40% off | PFD |
-| Forex/CFD | Instant | $25K | $242.67 | $145.6 | 40% off | PFD |
-| Forex/CFD | Instant | $50K | $378 | $226.8 | 40% off | PFD |
-| Forex/CFD | Instant | $100K | $726.83 | $436.1 | 40% off | PFD |
-| Forex/CFD | Instant | $200K | $1213.33 | $728 | 40% off | PFD |
-| Forex/CFD | Instant | $300K | $1712 | $1027.2 | 40% off | PFD |
-| Forex/CFD | Instant | $400K | $2566.67 | $1540 | 40% off | PFD |
-| Forex/CFD | 1 Step Standard | $5K | $46.67 | $28 | 40% off | PFD |
-| Forex/CFD | 1 Step Standard | $10K | $77 | $46.2 | 40% off | PFD |
-| Forex/CFD | 1 Step Standard | $25K | $156.33 | $93.8 | 40% off | PFD |
-| Forex/CFD | 1 Step Standard | $50K | $233.33 | $140 | 40% off | PFD |
-| Forex/CFD | 1 Step Standard | $100K | $464.33 | $278.6 | 40% off | PFD |
-| Forex/CFD | 1 Step Standard | $200K | $858.67 | $515.2 | 40% off | PFD |
-| Forex/CFD | 1 Step Nano | $5K | $31.10 | $18.7 | 40% off | PFD |
-| Forex/CFD | 1 Step Nano | $10K | $45.10 | $27.1 | 40% off | PFD |
-| Forex/CFD | 1 Step Nano | $25K | $91.77 | $55.1 | 40% off | PFD |
-| Forex/CFD | 1 Step Nano | $50K | $186.67 | $112 | 40% off | PFD |
-| Forex/CFD | 1 Step Nano | $100K | $373.33 | $224 | 40% off | PFD |
-| Forex/CFD | 1 Step Nano | $200K | $682.50 | $409.5 | 40% off | PFD |
-| Forex/CFD | 2 Step Standard | $5K | $37.33 | $22.4 | 40% off | PFD |
-| Forex/CFD | 2 Step Standard | $10K | $87.50 | $52.5 | 40% off | PFD |
-| Forex/CFD | 2 Step Standard | $25K | $179.67 | $107.8 | 40% off | PFD |
-| Forex/CFD | 2 Step Standard | $50K | $270.67 | $162.4 | 40% off | PFD |
-| Forex/CFD | 2 Step Standard | $100K | $540.17 | $324.1 | 40% off | PFD |
-| Forex/CFD | 2 Step Standard | $200K | $1085 | $651 | 40% off | PFD |
-| Forex/CFD | 2 Step Nano | $25K | $77.77 | $46.7 | 40% off | PFD |
-| Forex/CFD | 2 Step Nano | $50K | $148.17 | $88.9 | 40% off | PFD |
-| Forex/CFD | 2 Step Nano | $100K | $278.83 | $167.3 | 40% off | PFD |
-| Forex/CFD | 2 Step Nano | $200K | $536.67 | $322 | 40% off | PFD |
-| Futures | Standard | $25K | $165 | $99 | 40% off | PFD |
-| Futures | Standard | $50K | $231.67 | $139 | 40% off | PFD |
-| Futures | Standard | $100K | $365 | $219 | 40% off | PFD |
-| Futures | Standard | $150K | $498.33 | $299 | 40% off | PFD |
-| Futures | Reserve | $25K | $90 | $54 | 40% off | PFD |
-| Futures | Reserve | $50K | $148.33 | $89 | 40% off | PFD |
-| Futures | Reserve | $100K | $265 | $159 | 40% off | PFD |
-| Futures | Reserve | $150K | $373.33 | $224 | 40% off | PFD |
-| Futures | Express | $25K | $140 | $84 | 40% off | PFD |
-| Futures | Express | $50K | $198.33 | $119 | 40% off | PFD |
-| Futures | Express | $100K | $306.67 | $184 | 40% off | PFD |
-| Futures | Express | $150K | $423.33 | $254 | 40% off | PFD |
-| Futures | Direct | $25K | $365 | $219 | 40% off | PFD |
-| Futures | Direct | $50K | $581.67 | $349 | 40% off | PFD |
-| Futures | Direct | $100K | $748.33 | $449 | 40% off | PFD |
-| Futures | Direct | $150K | $915 | $549 | 40% off | PFD |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| Elite | $25K | $165 | $115.5 | 25% off | PFD |
+| Elite | $50K | $231.67 | $156.8 | 25% off | PFD |
+| Elite | $100K | $365 | $247.5 | 25% off | PFD |
+| Elite | $150K | $498.33 | $318 | 25% off | PFD |
+| Reserve | $25K | $90 | $82.5 | 25% off | PFD |
+| Reserve | $50K | $148.33 | $123 | 25% off | PFD |
+| Reserve | $100K | $265 | $186 | 25% off | PFD |
+| Reserve | $150K | $373.33 | $298.5 | 25% off | PFD |
+| Zero | $25K | $140 | $79.5 | 25% off | PFD |
+| Zero | $50K | $198.33 | $102.8 | 25% off | PFD |
+| Zero | $100K | $306.67 | $171.8 | 25% off | PFD |
+| Zero | $150K | $423.33 | $258.8 | 25% off | PFD |
+| Direct | $25K | $365 | $230.3 | 25% off | PFD |
+| Direct | $50K | $581.67 | $370.5 | 25% off | PFD |
+| Direct | $100K | $748.33 | $494.3 | 25% off | PFD |
+| Direct | $150K | $915 | $618 | 25% off | PFD |
+| Labs Instant Reserve | $50K | $570 | $342 | 40% off | PFD |
 
 ## Most recent deal (ended): Blue Guardian Futures 40% Off Evaluation Accounts (code PFD)
 

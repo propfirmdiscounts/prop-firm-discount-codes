@@ -1,12 +1,12 @@
 # AudaCity Capital Discount Code
 
-AudaCity Capital currently lists 38 deals (33 with discount codes). Compare available promotions below to find the latest savings on AudaCity Capital challenge accounts, checked November 2026 by the PropFirmDiscount team.
+AudaCity Capital currently lists 39 deals (34 with discount codes). Compare available promotions below to find the latest savings on AudaCity Capital challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Founded in 2012 in London, we are the longest-running prop firm dedicated to empowering traders with the capital they need to succeed. Our mission is simple: to give talented traders the resources, support, and freedom to unlock their full potential. With years of experience and a proven track record, we’re here to help you dominate the markets, accelerate your trading career, and achieve long term success.
 
 - Prop firm: AudaCity Capital
-- Deal last verified: 2026-11-21
-- Trustpilot score: 3.1/5 (306 reviews)
+- Deal last verified: 2026-12-14
+- Trustpilot score: 3.3/5 (304 reviews)
 - Official web: audacity.capital
 - Email: support@audacity.capital
 - Address: Dubai Silicon Oasis,, Dubai, Dubai Silicon Oasis,, U.A.E.
@@ -22,48 +22,57 @@ The pricing table covers 15 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Ability Challenge (2 steps) | $5K | $49 | $34.3 | 30% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $10K | $79 | $55.3 | 30% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $25K | $195 | $136.5 | 30% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $50K | $329 | $230.3 | 30% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $100K | $549 | $384.3 | 30% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $200K | $1049 | $734.3 | 30% off | No code required — discount via link |
-| Ability One (1 step) | $5K | $69 | $48.3 | 30% off | No code required — discount via link |
-| Ability One (1 step) | $10K | $99 | $69.3 | 30% off | No code required — discount via link |
-| Ability One (1 step) | $25K | $249 | $174.3 | 30% off | No code required — discount via link |
-| Ability One (1 step) | $50K | $399 | $279.3 | 30% off | No code required — discount via link |
-| Ability One (1 step) | $100K | $699 | $489.3 | 30% off | No code required — discount via link |
-| FTP (Instant Funding) | $5K | $119 | $83.3 | 30% off | No code required — discount via link |
-| FTP (Instant Funding) | $10K | $279 | $195.3 | 30% off | No code required — discount via link |
-| FTP (Instant Funding) | $25K | $449 | $314.3 | 30% off | No code required — discount via link |
-| FTP (Instant Funding) | $50K | $1299 | $909.3 | 30% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $5K | $49 | $39.2 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $10K | $79 | $63.2 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $25K | $195 | $156 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $50K | $329 | $263.2 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $100K | $549 | $439.2 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $200K | $1049 | $839.2 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $5K | $69 | $55.2 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $10K | $99 | $79.2 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $25K | $249 | $199.2 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $50K | $399 | $319.2 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $100K | $699 | $559.2 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $5K | $119 | $95.2 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $10K | $279 | $223.2 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $25K | $449 | $359.2 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $50K | $1299 | $1039.2 | 20% off | No code required — discount via link |
 
-## Most recent deal (ended): AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP
+## Current deal: AudaCity Capital Christmas: 20% Off All Challenges
 
-- Deal last verified: 2026-11-21
-- Deal ends: 2026-11-29 (ended)
-- Discount: 30% Off
-- Applied to: Ability 1-Step & FTP Instant Funding
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-30-off-ability-1-step-ftp/
+- Deal last verified: 2026-12-14
+- Deal ends: 2026-12-20
+- Discount: 20% Off
+- Discount code: EARLY
+- Applied to: All Challenges, Instant Funding, 1-Step, 2-Step
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-all-challenges/
 
 ## AudaCity Capital deal FAQ
 
-**What does the 30% cover?**
+**Which AudaCity Capital challenges does the Christmas offer cover?**
 
-Ability 1-Step and FTP Instant Funding at AudaCity Capital, for Black Friday, through 29 November 2026.
+All Challenges are covered at 20% Off, across Instant Funding, 1-Step and 2-Step options.
 
-**When does the window close?**
+**When does the AudaCity Capital Christmas offer run?**
 
-The offer runs from 20 November through 29 November 2026.
+It runs from 14 December to 20 December.
 
-**What else is discounted in the same announcement?**
-
-Ability 2-Steps carries 50% off under a separate code in the same Black Friday set.
-
-**Does the discount change trading rules on the instant route?**
+**Does the discount change AudaCity Capital trading rules?**
 
 No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+
+**Is the rate the same on every route?**
+
+Yes, Instant Funding, 1-Step and 2-Step challenges all sit at 20% Off in this window.
+
+**How does this compare with recent AudaCity Capital offers?**
+
+A recent Black Friday offer reached 50% Off on Ability 2-Steps only, while this Christmas rate is lower but covers every challenge route.
+
+**What should traders check before paying?**
+
+Read the terms for the exact challenge and size, then confirm the discounted total at checkout before completing the purchase.
 
 ## Deals (last 2 months, newest first)
 
@@ -71,6 +80,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | AudaCity Capital Christmas: 20% Off All Challenges | 20% Off | 2026-12-20 | Christmas | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-all-challenges/ |
 | 2026-11-21 | AudaCity Capital Black Friday: 30% Off Ability 1-Step & FTP | 30% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-30-off-ability-1-step-ftp/ |
 | 2026-11-20 | AudaCity Capital Black Friday: 50% Off Ability 2-Steps | 50% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-black-friday-50-off-ability-2-steps/ |
 | 2026-11-12 | AudaCity Capital: 35% Off Ability 2-Step | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-35-off-ability-2-step-2/ |

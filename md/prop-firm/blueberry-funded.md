@@ -6,7 +6,7 @@ Blueberry Funded currently lists 66 deals with discount code. Compare available 
 
 - Prop firm: Blueberry Funded
 - Deal last verified: 2026-12-11
-- Trustpilot score: 3.4/5 (1804 reviews)
+- Trustpilot score: 3.4/5 (1815 reviews)
 - Official web: blueberryfunded.com
 - Address: Australia
 - Market type: Forex/CFD
@@ -21,68 +21,68 @@ The pricing table covers 62 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Flex 1-Step | $5K | $105 | $78.8 | 25% off | No code required — discount via link |
-| Flex 1-Step | $10K | $155 | $116.3 | 25% off | No code required — discount via link |
-| Flex 1-Step | $25K | $330 | $247.5 | 25% off | No code required — discount via link |
-| Flex 1-Step | $50K | $490 | $367.5 | 25% off | No code required — discount via link |
-| Flex 1-Step | $100K | $835 | $626.3 | 25% off | No code required — discount via link |
-| Prime 2-Step Elite | $2.5K | $39 | $29.3 | 25% off | No code required — discount via link |
-| Prime 2-Step Elite | $5K | $69 | $51.8 | 25% off | No code required — discount via link |
-| Prime 2-Step Elite | $10K | $112 | $84 | 25% off | No code required — discount via link |
-| Prime 2-Step Elite | $25K | $206 | $154.5 | 25% off | No code required — discount via link |
-| Prime 2-Step Elite | $50K | $434 | $325.5 | 25% off | No code required — discount via link |
-| Prime 2-Step Elite | $100K | $893 | $669.8 | 25% off | No code required — discount via link |
-| 1-Step | $5K | $44 | $33 | 25% off | No code required — discount via link |
-| 1-Step | $10K | $82.5 | $61.9 | 25% off | No code required — discount via link |
-| 1-Step | $25K | $202 | $151.5 | 25% off | No code required — discount via link |
-| 1-Step | $50K | $340 | $255 | 25% off | No code required — discount via link |
-| 1-Step | $100K | $605 | $453.8 | 25% off | No code required — discount via link |
-| 1-Step | $200K | $1210 | $907.5 | 25% off | No code required — discount via link |
-| Instant Elite | $2.5K | $100 | $75 | 25% off | No code required — discount via link |
-| Instant Elite | $5K | $200 | $150 | 25% off | No code required — discount via link |
-| Instant Elite | $10K | $400 | $300 | 25% off | No code required — discount via link |
-| Instant Elite | $25K | $800 | $600 | 25% off | No code required — discount via link |
-| Instant Elite | $50K | $1500 | $1125 | 25% off | No code required — discount via link |
-| Instant Elite | $100K | $2800 | $2100 | 25% off | No code required — discount via link |
-| Instant Lite | $1.25K | $42.5 | $31.9 | 25% off | No code required — discount via link |
-| Instant Lite | $2.5K | $58.5 | $43.9 | 25% off | No code required — discount via link |
-| Instant Lite | $5K | $85.5 | $64.1 | 25% off | No code required — discount via link |
-| Instant Lite | $10K | $125 | $93.8 | 25% off | No code required — discount via link |
-| Instant Lite | $25K | $314 | $235.5 | 25% off | No code required — discount via link |
-| Instant Lite | $50K | $404 | $303 | 25% off | No code required — discount via link |
-| Instant Lite | $100K | $707 | $530.3 | 25% off | No code required — discount via link |
-| Synthetic 1-Step | $2.5K | $39 | $29.3 | 25% off | No code required — discount via link |
-| Synthetic 1-Step | $5K | $71 | $53.3 | 25% off | No code required — discount via link |
-| Synthetic 1-Step | $10K | $143 | $107.3 | 25% off | No code required — discount via link |
-| Synthetic 1-Step | $25K | $246 | $184.5 | 25% off | No code required — discount via link |
-| Synthetic 1-Step | $50K | $520 | $390 | 25% off | No code required — discount via link |
-| Synthetic 1-Step | $100K | $800 | $600 | 25% off | No code required — discount via link |
-| Synthetic 2-Step | $2.5K | $34 | $25.5 | 25% off | No code required — discount via link |
-| Synthetic 2-Step | $5K | $62 | $46.5 | 25% off | No code required — discount via link |
-| Synthetic 2-Step | $10K | $125 | $93.8 | 25% off | No code required — discount via link |
-| Synthetic 2-Step | $25K | $216 | $162 | 25% off | No code required — discount via link |
-| Synthetic 2-Step | $50K | $455 | $341.3 | 25% off | No code required — discount via link |
-| Synthetic 2-Step | $100K | $700 | $525 | 25% off | No code required — discount via link |
-| Synthetic Starter | $2.5K | $19 | $14.3 | 25% off | No code required — discount via link |
-| Synthetic Starter | $5K | $25 | $18.8 | 25% off | No code required — discount via link |
-| Synthetic Starter | $10K | $39 | $29.3 | 25% off | No code required — discount via link |
-| Synthetic Starter | $20K | $49 | $36.8 | 25% off | No code required — discount via link |
-| Synthetic Starter | $30K | $69 | $51.8 | 25% off | No code required — discount via link |
-| Synthetic Starter | $50K | $129 | $96.8 | 25% off | No code required — discount via link |
-| Synthetic Starter | $100K | $199 | $149.3 | 25% off | No code required — discount via link |
-| Synthetic Instant | $2.5K | $47 | $35.3 | 25% off | No code required — discount via link |
-| Synthetic Instant | $5K | $95 | $71.3 | 25% off | No code required — discount via link |
-| Synthetic Instant | $10K | $175 | $131.3 | 25% off | No code required — discount via link |
-| Synthetic Instant | $25K | $308 | $231 | 25% off | No code required — discount via link |
-| Synthetic Instant | $50K | $640 | $480 | 25% off | No code required — discount via link |
-| Synthetic Instant | $100K | $1000 | $750 | 25% off | No code required — discount via link |
-| Synthetic Instant Core | $2.5K | $29 | $21.8 | 25% off | No code required — discount via link |
-| Synthetic Instant Core | $5K | $59 | $44.3 | 25% off | No code required — discount via link |
-| Synthetic Instant Core | $10K | $114 | $85.5 | 25% off | No code required — discount via link |
-| Synthetic Instant Core | $20K | $164 | $123 | 25% off | No code required — discount via link |
-| Synthetic Instant Core | $30K | $234 | $175.5 | 25% off | No code required — discount via link |
-| Synthetic Instant Core | $50K | $414 | $310.5 | 25% off | No code required — discount via link |
-| Synthetic Instant Core | $100K | $649 | $486.8 | 25% off | No code required — discount via link |
+| Flex 1-Step | $5K | $105 | $68.3 | 35% off | No code required — discount via link |
+| Flex 1-Step | $10K | $155 | $100.8 | 35% off | No code required — discount via link |
+| Flex 1-Step | $25K | $330 | $214.5 | 35% off | No code required — discount via link |
+| Flex 1-Step | $50K | $490 | $318.5 | 35% off | No code required — discount via link |
+| Flex 1-Step | $100K | $835 | $542.8 | 35% off | No code required — discount via link |
+| Prime 2-Step Elite | $2.5K | $39 | $25.4 | 35% off | No code required — discount via link |
+| Prime 2-Step Elite | $5K | $69 | $44.9 | 35% off | No code required — discount via link |
+| Prime 2-Step Elite | $10K | $112 | $72.8 | 35% off | No code required — discount via link |
+| Prime 2-Step Elite | $25K | $206 | $133.9 | 35% off | No code required — discount via link |
+| Prime 2-Step Elite | $50K | $434 | $282.1 | 35% off | No code required — discount via link |
+| Prime 2-Step Elite | $100K | $893 | $580.5 | 35% off | No code required — discount via link |
+| 1-Step | $5K | $44 | $28.6 | 35% off | No code required — discount via link |
+| 1-Step | $10K | $82.5 | $53.6 | 35% off | No code required — discount via link |
+| 1-Step | $25K | $202 | $131.3 | 35% off | No code required — discount via link |
+| 1-Step | $50K | $340 | $221 | 35% off | No code required — discount via link |
+| 1-Step | $100K | $605 | $393.3 | 35% off | No code required — discount via link |
+| 1-Step | $200K | $1210 | $786.5 | 35% off | No code required — discount via link |
+| Instant Elite | $2.5K | $100 | $65 | 35% off | No code required — discount via link |
+| Instant Elite | $5K | $200 | $130 | 35% off | No code required — discount via link |
+| Instant Elite | $10K | $400 | $260 | 35% off | No code required — discount via link |
+| Instant Elite | $25K | $800 | $520 | 35% off | No code required — discount via link |
+| Instant Elite | $50K | $1500 | $975 | 35% off | No code required — discount via link |
+| Instant Elite | $100K | $2800 | $1820 | 35% off | No code required — discount via link |
+| Instant Lite | $1.25K | $42.5 | $27.6 | 35% off | No code required — discount via link |
+| Instant Lite | $2.5K | $58.5 | $38 | 35% off | No code required — discount via link |
+| Instant Lite | $5K | $85.5 | $55.6 | 35% off | No code required — discount via link |
+| Instant Lite | $10K | $125 | $81.3 | 35% off | No code required — discount via link |
+| Instant Lite | $25K | $314 | $204.1 | 35% off | No code required — discount via link |
+| Instant Lite | $50K | $404 | $262.6 | 35% off | No code required — discount via link |
+| Instant Lite | $100K | $707 | $459.6 | 35% off | No code required — discount via link |
+| Synthetic 1-Step | $2.5K | $39 | $25.4 | 35% off | No code required — discount via link |
+| Synthetic 1-Step | $5K | $71 | $46.2 | 35% off | No code required — discount via link |
+| Synthetic 1-Step | $10K | $143 | $93 | 35% off | No code required — discount via link |
+| Synthetic 1-Step | $25K | $246 | $159.9 | 35% off | No code required — discount via link |
+| Synthetic 1-Step | $50K | $520 | $338 | 35% off | No code required — discount via link |
+| Synthetic 1-Step | $100K | $800 | $520 | 35% off | No code required — discount via link |
+| Synthetic 2-Step | $2.5K | $34 | $22.1 | 35% off | No code required — discount via link |
+| Synthetic 2-Step | $5K | $62 | $40.3 | 35% off | No code required — discount via link |
+| Synthetic 2-Step | $10K | $125 | $81.3 | 35% off | No code required — discount via link |
+| Synthetic 2-Step | $25K | $216 | $140.4 | 35% off | No code required — discount via link |
+| Synthetic 2-Step | $50K | $455 | $295.8 | 35% off | No code required — discount via link |
+| Synthetic 2-Step | $100K | $700 | $455 | 35% off | No code required — discount via link |
+| Synthetic Starter | $2.5K | $19 | $12.4 | 35% off | No code required — discount via link |
+| Synthetic Starter | $5K | $25 | $16.3 | 35% off | No code required — discount via link |
+| Synthetic Starter | $10K | $39 | $25.4 | 35% off | No code required — discount via link |
+| Synthetic Starter | $20K | $49 | $31.9 | 35% off | No code required — discount via link |
+| Synthetic Starter | $30K | $69 | $44.9 | 35% off | No code required — discount via link |
+| Synthetic Starter | $50K | $129 | $83.9 | 35% off | No code required — discount via link |
+| Synthetic Starter | $100K | $199 | $129.4 | 35% off | No code required — discount via link |
+| Synthetic Instant | $2.5K | $47 | $30.6 | 35% off | No code required — discount via link |
+| Synthetic Instant | $5K | $95 | $61.8 | 35% off | No code required — discount via link |
+| Synthetic Instant | $10K | $175 | $113.8 | 35% off | No code required — discount via link |
+| Synthetic Instant | $25K | $308 | $200.2 | 35% off | No code required — discount via link |
+| Synthetic Instant | $50K | $640 | $416 | 35% off | No code required — discount via link |
+| Synthetic Instant | $100K | $1000 | $650 | 35% off | No code required — discount via link |
+| Synthetic Instant Core | $2.5K | $29 | $18.9 | 35% off | No code required — discount via link |
+| Synthetic Instant Core | $5K | $59 | $38.4 | 35% off | No code required — discount via link |
+| Synthetic Instant Core | $10K | $114 | $74.1 | 35% off | No code required — discount via link |
+| Synthetic Instant Core | $20K | $164 | $106.6 | 35% off | No code required — discount via link |
+| Synthetic Instant Core | $30K | $234 | $152.1 | 35% off | No code required — discount via link |
+| Synthetic Instant Core | $50K | $414 | $269.1 | 35% off | No code required — discount via link |
+| Synthetic Instant Core | $100K | $649 | $421.9 | 35% off | No code required — discount via link |
 
 ## Most recent deal (ended): Blueberry Funded: 35% Off Prime 2-Step Flash Sale
 
@@ -127,7 +127,7 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-12-11 | Blueberry Funded: 35% Off Prime 2-Step Flash Sale | 35% Off | 2026-12-13 18:59 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-35-off-prime-2-step-flash-sale/ |
 | 2026-12-04 | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% Off | 2026-12-06 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |
-| 2026-11-30 | Blueberry Funded Cyber Monday: 25% Off New Challenges | 25% Off | Limited time | Cyber Monday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-25-off-new-challenges/ |
+| 2026-11-30 | Blueberry Funded Cyber Monday: 25% Off New Challenges | 25% Off | Ended | Cyber Monday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-25-off-new-challenges/ |
 | 2026-11-25 | Blueberry Funded 50% Off Instant Lite – Black Friday | 50% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-50-off-instant-lite-black-friday/ |
 | 2026-11-24 | Blueberry Funded 25% Off Prime + Free Reset – Black Friday | 25% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-25-off-prime-free-reset-black-friday/ |
 | 2026-11-23 | Blueberry Funded 40% Off Prime 2-Step – Black Friday | 40% Off | 2026-11-29 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-prime-2-step-black-friday/ |

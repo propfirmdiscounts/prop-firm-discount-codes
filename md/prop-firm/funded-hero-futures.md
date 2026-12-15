@@ -9,7 +9,7 @@ The best current Funded Hero Futures discount is 65% off with code PFD at checko
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Hero Futures
 - Deal last verified: 2026-11-25
-- Trustpilot score: 4.0/5 (40 reviews)
+- Trustpilot score: 3.8/5 (43 reviews)
 - Official web: fundedherofutures.com
 - Email: trade@fundedhero.com
 - Address: United States

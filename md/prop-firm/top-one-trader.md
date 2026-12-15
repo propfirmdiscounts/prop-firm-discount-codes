@@ -6,7 +6,7 @@ Top One Trader currently lists 24 deals (16 with discount codes). Compare availa
 
 - Prop firm: Top One Trader
 - Deal last verified: 2026-12-01
-- Trustpilot score: 4.4/5 (3514 reviews)
+- Trustpilot score: 4.4/5 (3508 reviews)
 - Official web: toponetrader.com
 - Email: Admin@toponetrader.com
 - Address: 30 North Gould Street Ste R, Sheridan, 82801, United States
@@ -61,12 +61,11 @@ The pricing table covers 38 account options across the Forex/CFD market. Prices 
 | X-DAILY | $50K | $299 | $89.7 | 70% off | No code required — discount via link |
 | X-DAILY | $100K | $599 | $179.7 | 70% off | No code required — discount via link |
 
-## Current deal: Top One Trader December Deals: Up to 70% Off Sitewide
+## Most recent deal (ended): Top One Trader December Deals: Up to 70% Off Sitewide
 
 - Deal last verified: 2026-12-01
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 70% Off
-- Discount code: XMAS
 - Applied to: Sitewide; Nova Challenges
 - Deal url: https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-december-deals-up-to-70-off/
 
@@ -102,7 +101,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | Top One Trader December Deals: Up to 70% Off Sitewide | 70% Off | Limited time | - | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-december-deals-up-to-70-off/ |
+| 2026-12-01 | Top One Trader December Deals: Up to 70% Off Sitewide | 70% Off | Ended | - | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-december-deals-up-to-70-off/ |
 | 2026-11-23 | Top One Trader: Profit Target 3% + 50% Off Fee | 50% Off | 2026-11-27 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-profit-target-3-percent-activation-fee/ |
 | 2026-11-17 | Top One Trader Super Nova: Nova Entry for $1 | $1 Entry | 2026-11-24 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-super-nova-1-dollar-entry/ |
 | 2026-11-16 | Top One Trader Black Friday: Up to 65% Off | 65% Off | Ended | Black Friday | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-black-friday-up-to-65-off/ |

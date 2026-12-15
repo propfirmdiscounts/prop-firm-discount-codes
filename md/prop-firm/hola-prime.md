@@ -4,7 +4,7 @@ Hola Prime currently lists 83 deals (76 with discount codes). Compare available 
 
 - Prop firm: Hola Prime
 - Deal last verified: 2026-12-09
-- Trustpilot score: 4.6/5 (4552 reviews)
+- Trustpilot score: 4.6/5 (4589 reviews)
 - Official web: holaprime.com
 - Email: contactus@holaprime.com
 - Address: L1, Shaw House, 201 Wan Po Road, Tseung Kwan O, Hong Kong
@@ -106,5 +106,5 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-09 | Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct | 20% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct-forex/ |
-| 2026-12-03 | Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex | 20% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/ |
+| 2026-12-03 | Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex | 20% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/ |
 | 2026-11-02 | Hola Prime Black Friday 50% Off 2-Step Fly | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-percent-off-2-step-fly-challenges/ |

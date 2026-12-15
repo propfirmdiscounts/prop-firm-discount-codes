@@ -9,7 +9,7 @@ The best current Equity Edge discount is 20% off with code PFD at checkout, veri
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Equity Edge
 - Deal last verified: 2026-12-02
-- Trustpilot score: 4.2/5 (2922 reviews)
+- Trustpilot score: 4.2/5 (2924 reviews)
 - Official web: equityedge.io
 - Email: support@equityedge.io
 - Address: Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, LC01 401, St. Lucia
@@ -73,10 +73,10 @@ The pricing table covers 46 account options across the Forex/CFD market. Prices 
 | Flagship 2 Step | $100K | $565 | $452 | 20% off | PFD |
 | Flagship 2 Step | $200K | $1125 | $900 | 20% off | PFD |
 
-## Current deal: Equity Edge: 50% Off All Plans, Instant From $40
+## Most recent deal (ended): Equity Edge: 50% Off All Plans, Instant From $40
 
 - Deal last verified: 2026-12-02
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 50% Off
 - Applied to: Instant accounts, All plans excluding Flagship
 - Deal url: https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/
@@ -113,7 +113,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-02 | Equity Edge: 50% Off All Plans, Instant From $40 | 50% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/ |
-| 2026-12-01 | Equity Edge 200K Instant Funded Account For $199 | $199 | Limited time | - | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/ |
-| 2026-12-01 | Equity Edge 300K Instant Funded Account For $379 | $379 | Limited time | - | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-funded-379/ |
+| 2026-12-02 | Equity Edge: 50% Off All Plans, Instant From $40 | 50% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/ |
+| 2026-12-01 | Equity Edge 200K Instant Funded Account For $199 | $199 | Ended | - | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/ |
+| 2026-12-01 | Equity Edge 300K Instant Funded Account For $379 | $379 | Ended | - | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-funded-379/ |
 | 2026-11-27 | Equity Edge Black Friday: Flat Prices From $69 To $299 | $69-$299 | 2026-11-30 23:59 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-black-friday-flat-prices-instant-legacy/ |

@@ -11,12 +11,39 @@ The best current Breakout Prop discount is 5% off with code 3GVKFT at checkout, 
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Breakout Prop
 - Deal last verified: 2026-11-27
-- Trustpilot score: 4.6/5 (1399 reviews)
+- Trustpilot score: 4.6/5 (1408 reviews)
 - Official web: breakoutprop.com
 - Address: United States
+- Market type: Crypto
 - Active deal url: https://propfirmdiscount.com/go/breakoutprop
 - Firm page: https://propfirmdiscount.com/prop-firm/breakout-prop/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
+
+## Breakout Prop challenge account pricing
+
+The Breakout Prop discount code 3GVKFT offers 5% off eligible accounts. Select your account type and size below to view the discounted price.
+
+The pricing table covers 17 account options across the Crypto market. Prices shown include the discount applied using code 3GVKFT. Discounts may vary by account type and size.
+
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Step Classic | $5K | $45 | $42.8 | 5% off | 3GVKFT |
+| 1-Step Classic | $10K | $85 | $80.8 | 5% off | 3GVKFT |
+| 1-Step Classic | $25K | $215 | $204.3 | 5% off | 3GVKFT |
+| 1-Step Classic | $50K | $400 | $380 | 5% off | 3GVKFT |
+| 1-Step Classic | $100K | $800 | $760 | 5% off | 3GVKFT |
+| 1-Step Pro | $5K | $33 | $31.4 | 5% off | 3GVKFT |
+| 1-Step Pro | $10K | $65 | $61.8 | 5% off | 3GVKFT |
+| 1-Step Pro | $25K | $150 | $142.5 | 5% off | 3GVKFT |
+| 1-Step Pro | $50K | $280 | $266 | 5% off | 3GVKFT |
+| 1-Step Pro | $100K | $545 | $517.8 | 5% off | 3GVKFT |
+| 1-Step Pro | $200K | $1090 | $1035.5 | 5% off | 3GVKFT |
+| 1-Step Turbo | $5K | $20 | $19 | 5% off | 3GVKFT |
+| 1-Step Turbo | $10K | $40 | $38 | 5% off | 3GVKFT |
+| 1-Step Turbo | $25K | $95 | $90.3 | 5% off | 3GVKFT |
+| 1-Step Turbo | $50K | $180 | $171 | 5% off | 3GVKFT |
+| 1-Step Turbo | $100K | $330 | $313.5 | 5% off | 3GVKFT |
+| 1-Step Turbo | $200K | $660 | $627 | 5% off | 3GVKFT |
 
 ## Most recent deal (ended): Breakout Prop: 25% Off Everything, Fees Halved
 

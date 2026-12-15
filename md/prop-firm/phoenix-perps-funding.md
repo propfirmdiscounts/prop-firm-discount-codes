@@ -7,6 +7,7 @@ The best current Phoenix Perpetuals discount is 30% off with code PFD at checkou
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Perpetuals
 - Deal last verified: 2026-12-05
+- Trustpilot score: 3.9/5 (3 reviews)
 - Official web: phoenixperpsfunding.com
 - Address: United States
 - Market type: Perps
@@ -38,12 +39,11 @@ The pricing table covers 15 account options across the Perps market. Prices show
 | Forge | $50K | $686 | $480.2 | 30% off | PFD |
 | Forge | $100K | $1371 | $959.7 | 30% off | PFD |
 
-## Current deal: Phoenix Perpetuals: 30% Off Every Challenge
+## Most recent deal (ended): Phoenix Perpetuals: 30% Off Every Challenge
 
 - Deal last verified: 2026-12-05
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 30% Off
-- Discount code: PFD
 - Applied to: Every challenge (Sharp, Steady and Forge)
 - Deal url: https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/
 
@@ -79,5 +79,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-05 | Phoenix Perpetuals: 30% Off Every Challenge | 30% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/ |
+| 2026-12-05 | Phoenix Perpetuals: 30% Off Every Challenge | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/ |
 | 2026-11-26 | Phoenix Perpetuals: 40% Off Every Challenge at Launch | 40% Off | 2026-12-01 00:00 (ended) | - | No Code Required | https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-40-off-every-challenge-launch/ |

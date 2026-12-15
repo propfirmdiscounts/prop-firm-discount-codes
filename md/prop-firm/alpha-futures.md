@@ -10,7 +10,7 @@ Alpha Futures currently lists 41 deals (40 with discount codes). Compare availab
 
 - Prop firm: Alpha Futures
 - Deal last verified: 2026-12-02
-- Trustpilot score: 4.3/5 (6427 reviews)
+- Trustpilot score: 4.3/5 (6372 reviews)
 - Official web: alpha-futures.com
 - Address: United States
 - Market type: Futures
@@ -40,12 +40,11 @@ The pricing table covers 14 account options across the Futures market. Prices sh
 | Direct | $150K | $859 | $515.4 | 40% off | No code required — discount via link |
 | Alpha Daily | $50K | $329 | $197.4 | 40% off | No code required — discount via link |
 
-## Current deal: Alpha Futures: 40% Off All Account Plans in December
+## Most recent deal (ended): Alpha Futures: 40% Off All Account Plans in December
 
 - Deal last verified: 2026-12-02
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 40% Off
-- Discount code: DEC40
 - Applied to: All account plans
 - Deal url: https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/
 
@@ -77,7 +76,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-02 | Alpha Futures: 40% Off All Account Plans in December | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/ |
+| 2026-12-02 | Alpha Futures: 40% Off All Account Plans in December | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/ |
 | 2026-11-28 | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
 | 2026-11-28 | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |
 | 2026-11-22 | Alpha Futures Black Friday: BOGO + 50% Off 25K Direct | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct/ |
