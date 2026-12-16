@@ -20,7 +20,7 @@ The pricing table covers 16 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1-Step Nova | $5K | $84 | $67.2 | 20% off | No code required — discount via link |
+| 1-Step Nova | $10K | $84 | $67.2 | 20% off | No code required — discount via link |
 | 1-Step Nova | $25K | $189 | $151.2 | 20% off | No code required — discount via link |
 | 1-Step Nova | $50K | $350 | $280 | 20% off | No code required — discount via link |
 | 1-Step Nova | $100K | $574 | $459.2 | 20% off | No code required — discount via link |

@@ -27,13 +27,13 @@ The pricing table covers 12 account options across the Futures market. Prices sh
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
 | One Step Evaluation | $25K | $129 | $96.8 | 25% off | PFDC1 |
-| One Step Evaluation | $50K | $179 | $134.3 | 25% off | PFDC1 |
-| One Step Evaluation | $100K | $299 | $224.3 | 25% off | PFDC1 |
-| One Step Evaluation | $150K | $399 | $299.3 | 25% off | PFDC1 |
+| One Step Evaluation | $50K | $199 | $149.3 | 25% off | PFDC1 |
+| One Step Evaluation | $100K | $349 | $261.8 | 25% off | PFDC1 |
+| One Step Evaluation | $150K | $499 | $374.3 | 25% off | PFDC1 |
 | One Step Funded | $25K | $129 | $96.8 | 25% off | PFDC1 |
-| One Step Funded | $50K | $179 | $134.3 | 25% off | PFDC1 |
-| One Step Funded | $100K | $299 | $224.3 | 25% off | PFDC1 |
-| One Step Funded | $150K | $399 | $299.3 | 25% off | PFDC1 |
+| One Step Funded | $50K | $199 | $149.3 | 25% off | PFDC1 |
+| One Step Funded | $100K | $349 | $261.8 | 25% off | PFDC1 |
+| One Step Funded | $150K | $499 | $374.3 | 25% off | PFDC1 |
 | Instant | $25K | $349 | $261.8 | 25% off | PFDC1 |
 | Instant | $50K | $549 | $411.8 | 25% off | PFDC1 |
 | Instant | $100K | $899 | $674.3 | 25% off | PFDC1 |

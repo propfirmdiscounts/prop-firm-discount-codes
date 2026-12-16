@@ -20,7 +20,7 @@ The best current The5ers discount is 5% off with code NKY03MTJGM at checkout, ve
 
 The The5ers discount code NKY03MTJGM offers 5% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 24 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code NKY03MTJGM. Discounts may vary by account type and size.
+The pricing table covers 26 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code NKY03MTJGM. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
@@ -42,6 +42,8 @@ The pricing table covers 24 account options across Forex/CFD and Futures markets
 | Forex/CFD | Summer Plan 2 Steps | $50K | $99 | $94.1 | 5% off | NKY03MTJGM |
 | Forex/CFD | Summer Plan 2 Steps | $100K | $149 | $141.6 | 5% off | NKY03MTJGM |
 | Forex/CFD | Summer Plan 2 Steps | $200K | $299 | $284.1 | 5% off | NKY03MTJGM |
+| Forex/CFD | Winter Plan 2 Steps | $50K | $89 | $84.6 | 5% off | NKY03MTJGM |
+| Forex/CFD | Winter Plan 2 Steps | $100K | $139 | $132.1 | 5% off | NKY03MTJGM |
 | Futures | Futures Daytrade | $25K | $57 | $54.2 | 5% off | NKY03MTJGM |
 | Futures | Futures Daytrade | $50K | $97 | $92.2 | 5% off | NKY03MTJGM |
 | Futures | Futures Swing | $25K | $67 | $63.7 | 5% off | NKY03MTJGM |

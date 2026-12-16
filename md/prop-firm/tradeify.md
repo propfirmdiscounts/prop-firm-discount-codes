@@ -18,7 +18,7 @@ Tradeify currently lists 22 deals (20 with discount codes). Compare available pr
 
 Compare every Tradeify challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 38 account options across Futures, Perps and Forex/CFD markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 42 account options across Futures, Perps and Forex/CFD markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
@@ -38,6 +38,10 @@ The pricing table covers 38 account options across Futures, Perps and Forex/CFD 
 | Futures | Inter Miami | $10K | $113 | $67.8 | 40% off | No code required — discount via link |
 | Futures | Inter Miami | $25K | $219 | $131.4 | 40% off | No code required — discount via link |
 | Futures | Inter Miami | $50K | $376 | $225.6 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $10K | $113 | $67.8 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $25K | $199 | $119.4 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $50K | $322 | $193.2 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $100K | $499 | $299.4 | 40% off | No code required — discount via link |
 | Perps | Evaluation | $5K | $66 | $39.6 | 40% off | No code required — discount via link |
 | Perps | Evaluation | $10K | $129 | $77.4 | 40% off | No code required — discount via link |
 | Perps | Evaluation | $25K | $318 | $190.8 | 40% off | No code required — discount via link |

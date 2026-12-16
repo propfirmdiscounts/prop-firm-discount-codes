@@ -2,14 +2,17 @@
 
 Explore **prop firm flash sale deals** from leading proprietary trading firms. This collection features limited-time discounts, special promotions, and exclusive offers across Forex, Futures, and Instant Funding programs. Browse current and past flash sales to discover promotional opportunities and see which firms have offered the biggest discounts.
 
-As of 2026-12-09, the biggest offers this month: 63% OFF with code STOCKING at PipFarm, 50% OFF with code PFD at FundingTraders, 50% OFF with code PFD at Top One Futures, 40% OFF with code JOY4 at Instant Funding, and 35% OFF with code JOY6 at Instant Funding.
+As of 2026-12-15, the biggest offers this month: 59% OFF with code REBELS20K at RebelsFunding, 50% OFF with code SANTA50 at FTUK, 50% OFF with code PFD at FundingTraders, 40% OFF with code JOY4 at Instant Funding, and 35% OFF with code JOY6 at Instant Funding.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | FTUK | FTUK Pre-Christmas 50% Off Instant and PRO | 50% OFF | 2026-12-18 | - | https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/ |
+| 2026-12-15 | RebelsFunding | RebelsFunding $20,000 Account 59% Off for 3 Days | 59% OFF | 2026-12-17 | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/ |
+| 2026-12-15 | City Traders Imperium (CTI) | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% OFF | 2026-12-16 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
 | 2026-12-14 | FundingTraders | FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD) | 50% OFF | 2026-12-15 | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/ |
-| 2026-12-14 | Instant Funding | Instant Funding Festive: Double PlusPoints Every Order |  | 2026-12-15 04:00 | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
+| 2026-12-14 | Instant Funding | Instant Funding Festive: Double PlusPoints Every Order |  | 2026-12-15 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 | 2026-12-12 | Instant Funding | Instant Funding Festive: 35% Off One-Phase Pro | 35% OFF | 2026-12-13 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-11 | AquaFunded | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% OFF | 2026-12-14 (ended) | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
 | 2026-12-11 | For Traders | For Traders: 30% Off Classic 2-Step This Weekend | 30% OFF | 2026-12-13 (ended) | - | https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/ |
@@ -35,9 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-03 | Tradeify | Tradeify Day 3: 40% Off Any Account This Christmas | 40% OFF | 2026-12-04 08:00 (ended) | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |
 | 2026-12-03 | Tradeify | Tradeify: 36% Off the $300K Account This Christmas | 36% OFF | 2026-12-03 03:00 (ended) | - | https://propfirmdiscount.com/deals/tradeify/tradeify-36-off-christmas-day-2-flash-sale/ |
 | 2026-12-03 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off 2-Step $50K and $100K | 20% OFF | 2026-12-04 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-2-step-50k-100k-christmas/ |
-| 2026-12-03 | WSFunded | WSFunded: 60% Off All Instant Accounts, Today Only | 60% OFF | 2026-12-03 (ended) | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
-| 2026-12-01 | City Traders Imperium (CTI) | City Traders Imperium (CTI) Christmas: 15% Off 1-Step $5K | 15% OFF | 2026-12-02 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-1-step-5k-christmas-day-1/ |
-| 2026-12-01 | RebelsFunding | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 (ended) | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 
 ## About this archive
 

@@ -71,7 +71,7 @@ The pricing table covers 39 account options across the Forex/CFD market. Prices 
 - Deal last verified: 2026-12-14
 - Deal ends: 2026-12-23 23:59
 - Discount: 65% Off
-- Discount code: HOLIDAY65
+- Discount code: PFDC
 - Applied to: Instant Funding, Challenge, Pro, Solo FX, all accounts, funding up to 200K
 - Deal url: https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/
 
@@ -107,7 +107,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-14 | Finotive Funding Holiday Sale: 65% Off Every Account | 65% Off | 2026-12-23 23:59 | - | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/ |
+| 2026-12-14 | Finotive Funding Holiday Sale: 65% Off Every Account | 65% Off | 2026-12-23 23:59 | - | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/ |
 | 2026-12-07 | Finotive Funding 65% Off Every Account Christmas | 65% Off | 2026-12-23 17:59 | Christmas | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/ |
 | 2026-11-23 | Finotive Funding 65% Off Every Account – Black Friday | 65% Off | 2026-12-04 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/ |
 | 2026-11-17 | Finotive Funding Launch Week: Win a PS5 With GTA VI | Prize Draw | 2026-11-23 13:00 (ended) | - | No Code Required | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-launch-week-ps5-gta-vi-draw/ |

@@ -1,6 +1,6 @@
 # Atlas Funded Discount Code
 
-The best current Atlas Funded discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Atlas Funded currently has 48 deals with discount codes.
+The best current Atlas Funded discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Atlas Funded currently has 49 deals with discount codes.
 
 > At Atlas Funded, we provide a platform where skilled, disciplined traders can transform talent into long-term opportunity. Our mission is simple: to fund the next generation of smart, strategic traders — and to do it with transparency, accountability, and real support. We believe trading success isn’t just about strategy — it’s about access. That’s why we offer capital to traders who prove they can manage risk, maintain consistency, and perform under pressure. Whether you're a short-term scalper or a swing trader with a long view, Atlas Funded gives you the structure to grow and the capital to scale. Our programs are designed with real traders in mind — no gimmicks, no hidden rules, just a clear path to payouts and progression. From our fair challenge models to fast scaling plans, we’re here to reward performance, not perfection. Join a global community of focused, funded traders who are rewriting what’s possible. With Atlas Funded behind you, you’re not just taking trades — you're building a future.
 
@@ -8,7 +8,7 @@ The best current Atlas Funded discount is 50% off with code PFD at checkout, ver
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Atlas Funded
-- Deal last verified: 2026-12-06
+- Deal last verified: 2026-12-15
 - Trustpilot score: 3.9/5 (2516 reviews)
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
@@ -75,35 +75,41 @@ The pricing table covers 48 account options across Forex/CFD and Futures markets
 | Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD |
 | Futures | Atlas Access Futures | $150K | $484 | $242 | 50% off | PFD |
 
-## Most recent deal (ended): Atlas Funded Deal: 40% Off Evaluations in December
+## Current deal: Atlas Funded Advent Gift 40% Off Evaluations
 
-- Deal last verified: 2026-12-06
-- Deal ends: 2026-12-12 (ended)
+- Deal last verified: 2026-12-15
+- Deal ends: 2026-12-24
 - Discount: 40% Off
-- Applied to: Evaluations
-- Deal url: https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/
+- Discount code: GIFTME
+- Applied to: Every evaluation
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/
 
 ## Atlas Funded deal FAQ
 
-**What discount does Atlas Funded offer in this promotion?**
+**What does the Advent Gift cover?**
 
-Atlas Funded is offering 40% off evaluations in its December deal. The discount is claimed by entering the deal code at checkout and the same offer also carries a 125% fee refund as a separate component.
+Every evaluation at 40% Off, running 13 to 24 December 2026 until Christmas Eve.
 
-**When does the Atlas Funded December deal end?**
+**What sits beside the reduction?**
 
-The deal ends on 12 December 2026. Purchases of an evaluation need to fall before that end date for the 40% reduction to apply.
+A 125% fee refund, kept distinct from the entry-price percentage under its own terms.
 
-**What is the 125% fee refund in this offer?**
+**When does the window close?**
 
-The offer words it as a 125% fee refund carried alongside the 40% discount. It is a refund of the fee rather than an additional percentage off the price, so the two parts of the promotion should be read separately.
+It ends 24 December 2026, on Christmas Eve.
 
-**Does the discount change the evaluation rules at Atlas Funded?**
+**Who can take part?**
 
-No. The promotion lowers the purchase price of an evaluation only; the rules, targets and account terms stay as published and a cheaper entry does not lower the risk of trading.
+Traders aged 18 or over, with simulated trading only and terms and conditions applying.
 
-**Who may this Atlas Funded offer suit?**
+**How does this compare with recent offers?**
 
-It may suit a trader who had already planned to buy an Atlas Funded evaluation during December. Anyone who is not ready to start an evaluation should be cautious about letting the 12 December 2026 end date rush the decision.
+December already saw 40% Off evaluations and Cyber Week reached 45% Off; this window adds the fee-refund component.
+
+**What should be checked before paying?**
+
+The evaluation size, the reduced total and the fee-refund terms before completing payment.
 
 ## Deals (last 2 months, newest first)
 
@@ -111,6 +117,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Atlas Funded Advent Gift 40% Off Evaluations | 40% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/ |
 | 2026-12-06 | Atlas Funded Deal: 40% Off Evaluations in December | 40% Off | 2026-12-12 (ended) | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/ |
 | 2026-11-30 | Atlas Funded Cyber Week: 45% Off Evaluations | 45% Off | 2026-12-04 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/ |
 | 2026-11-29 | Atlas Funded Black Friday: 45% Off Evaluations | 45% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/ |

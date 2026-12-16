@@ -147,7 +147,7 @@
                 "Instant Funding Accounts"
             ],
             "date_published": "2026-12-07",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/"
         },
@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13835,
-            "title": "Double PlusPoints, Festive Offer No. 12",
-            "offer_type": "deal",
-            "discount_value": null,
+            "deal_id": 13855,
+            "title": "Micro Routes At 40% Off",
+            "offer_type": "coupon",
+            "discount_value": "40%",
             "scope": [
-                "All Orders"
+                "If Micro Pro, If Micro Lite"
             ],
-            "date_published": "2026-12-14",
-            "date_exp": "2026-12-15 04:00",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/"
+            "date_published": "2026-12-15",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/"
         },
         "deal_count": {
-            "total": 50,
-            "this_year": 44,
+            "total": 51,
+            "this_year": 45,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -337,21 +337,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13847,
-            "title": "Christmas 50% Off Evaluation Challenges",
+            "deal_id": 13849,
+            "title": "55% Off Instant Accounts for Christmas",
             "offer_type": "coupon",
-            "discount_value": "50%",
+            "discount_value": "55%",
             "scope": [
-                "1-Step Challenge, 2-Step Challenge, Christmas"
+                "Instant Accounts, Christmas"
             ],
-            "date_published": "2026-12-14",
+            "date_published": "2026-12-15",
             "date_exp": "2026-12-27",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/"
+            "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/"
         },
         "deal_count": {
-            "total": 58,
-            "this_year": 38,
+            "total": 59,
+            "this_year": 39,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/goatfunded",
@@ -477,7 +477,7 @@
                 "Every Account"
             ],
             "date_published": "2026-12-11",
-            "date_exp": "2026-12-14",
+            "date_exp": "2026-12-14 (ended)",
             "event": "Flash Sale",
             "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/"
         },
@@ -1358,21 +1358,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13481,
-            "title": "40% Off Daily and Spark Challenges",
+            "deal_id": 13857,
+            "title": "Christmas Rush At 30% Off",
             "offer_type": "coupon",
-            "discount_value": "40%",
+            "discount_value": "30%",
             "scope": [
-                "Daily Challenges, Spark Challenges"
+                "New Classic, Daily And Spark Challenges"
             ],
-            "date_published": "2026-11-25",
-            "date_exp": "2026-12-12 17:59 (ended)",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/"
+            "date_published": "2026-12-15",
+            "date_exp": "2026-12-24",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/"
         },
         "deal_count": {
-            "total": 25,
-            "this_year": 24,
+            "total": 26,
+            "this_year": 25,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/phoenixtraderfunding",

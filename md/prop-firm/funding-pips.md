@@ -18,7 +18,7 @@ FundingPips currently lists 28 deals (24 with discount codes). Compare available
 
 Compare every FundingPips challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 28 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 29 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -50,6 +50,7 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 | 2 Step Flex | $25K | $175 | $140 | 20% off | No code required — discount via link |
 | 2 Step Flex | $50K | $299 | $239.2 | 20% off | No code required — discount via link |
 | 2 Step Flex | $100K | $555 | $444 | 20% off | No code required — discount via link |
+| 1 Step Infinity | $25K | $99 | $79.2 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): FundingPips 20% Off All Accounts – Early Christmas
 

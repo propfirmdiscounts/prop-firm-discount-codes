@@ -42,10 +42,10 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 | Fast Funding Standard | $25K | $280 | $140 | 50% off | PFD |
 | Fast Funding Standard | $50K | $350 | $175 | 50% off | PFD |
 | Fast Funding Standard | $100K | $590 | $295 | 50% off | PFD |
-| Instant Funding | $15K | $50 | $25 | 50% off | PFD |
+| Instant Funding | $5K | $50 | $25 | 50% off | PFD |
+| Instant Funding | $10K | $98 | $49 | 50% off | PFD |
 | Instant Funding | $25K | $340 | $170 | 50% off | PFD |
 | Instant Funding | $50K | $450 | $225 | 50% off | PFD |
-| Instant Funding | $100K | $50 | $25 | 50% off | PFD |
 
 ## Most recent deal (ended): Direct Funded Trader Turbo Challenge: Free Entry
 

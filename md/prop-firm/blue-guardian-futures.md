@@ -22,7 +22,7 @@ The best current Blue Guardian Futures discount is 40% off with code PFD at chec
 
 The Blue Guardian Futures discount code PFD offers 40% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 17 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 18 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -42,7 +42,8 @@ The pricing table covers 17 account options across the Futures market. Prices sh
 | Direct | $50K | $581.67 | $370.5 | 25% off | PFD |
 | Direct | $100K | $748.33 | $494.3 | 25% off | PFD |
 | Direct | $150K | $915 | $618 | 25% off | PFD |
-| Labs Instant Reserve | $50K | $570 | $342 | 40% off | PFD |
+| Labs Instant Reserve | $50K | $350 | $210 | 40% off | PFD |
+| Labs The Gauntlet | $50K | $69 | $41.4 | 40% off | PFD |
 
 ## Most recent deal (ended): Blue Guardian Futures 40% Off Evaluation Accounts (code PFD)
 

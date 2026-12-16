@@ -18,7 +18,7 @@ Alpha Capital Group currently lists 53 deals (51 with discount codes). Compare a
 
 Compare every Alpha Capital Group challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 25 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 26 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@ The pricing table covers 25 account options across the Forex/CFD market. Prices 
 | Swing | $50K | $357 | $232.1 | 35% off | No code required — discount via link |
 | Swing | $100K | $577 | $375.1 | 35% off | No code required — discount via link |
 | Swing | $200K | $1097 | $713.1 | 35% off | No code required — discount via link |
+| Ops 001 | $100K | $99 | $64.4 | 35% off | No code required — discount via link |
 
 ## Current deal: Alpha Capital Group: 35% Off Alpha Pro Plans
 

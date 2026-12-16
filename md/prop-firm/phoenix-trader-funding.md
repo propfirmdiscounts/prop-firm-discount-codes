@@ -1,6 +1,6 @@
 # Phoenix Trader Funding Discount Code
 
-The best current Phoenix Trader Funding discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Trader Funding currently has 25 deals with discount codes.
+The best current Phoenix Trader Funding discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Trader Funding currently has 26 deals with discount codes.
 
 > We provide traders with capital under the guise of a test to demonstrate their trading skills. Our goal is to be the best prop firm worldwide, so feel free to leave a positive or negative review whether or not you're satisfied with our service
 
@@ -8,7 +8,7 @@ The best current Phoenix Trader Funding discount is 30% off with code PFD at che
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Trader Funding
-- Deal last verified: 2026-11-25
+- Deal last verified: 2026-12-15
 - Trustpilot score: 4.4/5 (271 reviews)
 - Official web: phoenixtraderfunding.com
 - Email: contact@phoenixtraderfunding.com
@@ -35,44 +35,41 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 | Spark | $25K | $103 | $72.1 | 30% off | PFD |
 | Merit | $2K | $69 | $48.3 | 30% off | PFD |
 
-## Most recent deal (ended): Phoenix Trader Funding: 40% Off Daily and Spark (code PFD)
+## Current deal: Phoenix Trader Funding Christmas Rush 30% Off (code PFD)
 
-- Deal last verified: 2026-11-25
-- Deal ends: 2026-12-12 17:59 (ended)
-- Discount: 40% Off
-- Applied to: Daily challenges, Spark challenges
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/
+- Deal last verified: 2026-12-15
+- Deal ends: 2026-12-24
+- Discount: 30% Off
+- Discount code: PFD
+- Applied to: New Classic, Daily and Spark challenges
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/
 
 ## Phoenix Trader Funding deal FAQ
 
-**What does the Phoenix Trader Funding Black Friday deal take off?**
+**What does the 30% Off rate cover?**
 
-This deal takes 40% off every Daily and Spark challenge. Daily prices run from $59.40 on the 10K Daily Seed to $197.40 on the 50K Daily Growth; Spark prices run from $26.40 on the 10K Spark Seed to $44.40 on the 25K Spark Starter.
+A new Classic, Daily or Spark challenge, with cheapest examples from $30.80.
 
-**Are the prices all in?**
+**Who can enter the Christmas Rush free?**
 
-Daily prices are paid once and all in: checkout adds nothing. Spark prices are paid once, plus a $29 one-time activation fee.
+Anyone with a Phoenix challenge bought in December on Phoenix Labs or Phoenix Trader Funding, new, reset or renewal, one entry per person aged 18 or over.
 
-**When does the code end?**
+**What are the gifts?**
 
-The code ends on Saturday 12 December 2026, at 11:59 PM CET.
+First place an iPhone Duo or $2,000 cash, second a PS5 Digital with GTA VI or $680, third GTA VI or $80, plus GTA VI or $80 to the best trader each day.
 
-**How do I apply the discount code?**
+**What account does the race use?**
 
-Enter the deal code at checkout to apply the 40% rate. Check that the sale price shows before you pay.
+The same $50,000 simulated account for everyone, out at $47,500 with a threshold that never trails, flat before each daily close.
 
-**Which platform do the Daily accounts use?**
+**When does it end?**
 
-Daily accounts are on TFeed only. Confirm the platform suits you before you buy a Daily challenge.
+Trading ends Thursday 24 December 2026 at 1:00 PM New York time, entries close one hour before and a place needs at least 3 trading days.
 
-**Does the deal change the challenge rules or lower the risk?**
+**Are there prize restrictions?**
 
-No. The promotion reduces entry cost only and does not reduce trading risk. The challenge rules, the drawdown limits and the market risk on each account stay exactly as they are.
-
-**What does Trustpilot show for Phoenix Trader Funding?**
-
-Trustpilot shows 4.5/5 from 263 reviews as of November 2026.
+A funded account is not a ticket, a cancelled or refunded ticket can cost the prize and New York and Florida residents cannot receive a prize.
 
 ## Deals (last 2 months, newest first)
 
@@ -80,6 +77,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Phoenix Trader Funding Christmas Rush 30% Off (code PFD) | 30% Off | 2026-12-24 | Christmas | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/ |
 | 2026-11-25 | Phoenix Trader Funding: 40% Off Daily and Spark (code PFD) | 40% Off | 2026-12-12 17:59 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/ |
 | 2026-11-04 | Phoenix Trader Funding 40% Off 25K Daily Starter – $119.40 (code PFD) | 40% Off | 2026-11-18 17:59 (ended) | - | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-25k-daily-starter/ |
 | 2026-11-04 | Phoenix Trader Funding 30% Off Classic Accounts on TFeed (code PFD) | 30% Off | 2026-11-18 17:59 (ended) | - | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-tfeed/ |

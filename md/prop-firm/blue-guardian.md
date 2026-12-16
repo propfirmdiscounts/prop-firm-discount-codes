@@ -71,7 +71,7 @@ The pricing table covers 46 account options across Forex/CFD and Futures markets
 | Futures | Direct | $50K | $581.67 | $345.8 | 30% off | PFD |
 | Futures | Direct | $100K | $748.33 | $461.3 | 30% off | PFD |
 | Futures | Direct | $150K | $915 | $576.8 | 30% off | PFD |
-| Futures | Labs Instant Reserve | $50K | $570 | $342 | 40% off | PFD |
+| Futures | Labs Instant Reserve | $50K | $350 | $210 | 40% off | PFD |
 
 ## Current deal: Blue Guardian 40% Off All Accounts December (code PFD)
 

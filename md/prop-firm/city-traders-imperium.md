@@ -1,11 +1,11 @@
 # City Traders Imperium (CTI) Discount Code
 
-City Traders Imperium (CTI) currently lists 66 deals (64 with discount codes). Compare available promotions below to find the latest savings on City Traders Imperium (CTI) challenge accounts, checked December 2026 by the PropFirmDiscount team.
+City Traders Imperium (CTI) currently lists 67 deals (65 with discount codes). Compare available promotions below to find the latest savings on City Traders Imperium (CTI) challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > City Traders Imperium (CTI) is a prop trading firm that has been funding traders since 2018, built by traders for traders. We offer flexible funding options, including the 1-Step Challenge, 2-Step Challenge, and Instant Funding, allowing traders to scale their accounts up to $4 million and earn up to a 100% profit share, as well as receive anytime payouts in our VIP Program. Also, the CTI Academy is designed to help traders develop the skills and mindset needed for long-term success. At CTI, we’re committed to helping traders grow, stay funded, and thrive.
 
 - Prop firm: City Traders Imperium (CTI)
-- Deal last verified: 2026-12-09
+- Deal last verified: 2026-12-15
 - Trustpilot score: 4.3/5 (1652 reviews)
 - Official web: citytradersimperium.com
 - Email: support@citytradersimperium.com
@@ -46,40 +46,41 @@ The pricing table covers 23 account options across the Forex/CFD market. Prices 
 | Direct Funding | $40K | $1999 | $1599.2 | 20% off | No code required — discount via link |
 | Direct Funding | $80K | $3999 | $3199.2 | 20% off | No code required — discount via link |
 
-## Most recent deal (ended): City Traders Imperium (CTI): 20% Off Instant Funding $10K
+## Current deal: CTI Day 15: 20% Off 2-Step $25K Challenge
 
-- Deal last verified: 2026-12-09
-- Deal ends: 2026-12-10 09:00 (ended)
+- Deal last verified: 2026-12-15
+- Deal ends: 2026-12-16
 - Discount: 20% Off
-- Applied to: Instant Funding, $10K account, Christmas Advent calendar
+- Discount code: XMAS15
+- Applied to: 2-Step $25K challenge
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/
+- Deal url: https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/
 
 ## City Traders Imperium (CTI) deal FAQ
 
-**What discount does City Traders Imperium (CTI) offer in this promotion?**
+**What does Advent Day 15 cover?**
 
-The Day 9 door of the Christmas Advent calendar takes 20% off the Instant Funding $10K account. The door runs for 24 hours from its unlock at 14:00 GMT on 9 December 2026.
+The 2-Step $25K challenge at $159.20 instead of $199, a 20% Off reduction.
 
-**How long is the Day 9 door open at City Traders Imperium (CTI)?**
+**How long is the door open?**
 
-The door opened at 14:00 GMT on 9 December 2026 and closes at 14:00 GMT on 10 December 2026. Every door in this calendar follows the same pattern: one unlock a day, each lasting 24 hours.
+Day 15 is live for 24 hours only and the door closes tomorrow, 16 December 2026.
 
-**Does the Instant Funding $10K account require an evaluation?**
+**How does the calendar work?**
 
-No. The Instant Funding route carries no evaluation phase on this account, so trading starts straight away once the account is open.
+One offer unlocks every day at 14:00 GMT until Christmas Eve and each one lasts 24 hours.
 
-**Does the Day 9 discount change the trading rules of the account?**
+**Are there time limits on the challenge?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. Only the price paid for the account is reduced.
+No time limits are stated, so traders can trade at their own pace.
 
-**Which account does the 20% discount cover?**
+**Is news trading allowed?**
 
-The 20% applies to the Instant Funding $10K account only. Other account sizes and the firm's challenge routes sit outside this door's terms.
+Yes, news trading is allowed with no restrictions stated and scaling plans apply.
 
-**What happens after the Day 9 door closes?**
+**How does this compare with earlier doors?**
 
-The calendar continues with a new door opening each day at 14:00 GMT until Christmas Eve. The contents of the later doors have not been announced.
+Earlier doors centred on Instant Funding accounts; Day 15 moves to a 2-Step challenge.
 
 ## Deals (last 2 months, newest first)
 
@@ -87,6 +88,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% Off | 2026-12-16 | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
 | 2026-12-09 | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% Off | 2026-12-10 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
 | 2026-12-03 | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% Off | 2026-12-04 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |
 | 2026-12-03 | City Traders Imperium (CTI): 20% Off 2-Step $50K and $100K | 20% Off | 2026-12-04 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-2-step-50k-100k-christmas/ |

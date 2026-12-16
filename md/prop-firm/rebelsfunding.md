@@ -1,11 +1,11 @@
 # RebelsFunding Discount Code
 
-RebelsFunding currently lists 47 deals (44 with discount codes). Compare available promotions below to find the latest savings on RebelsFunding challenge accounts, checked December 2026 by the PropFirmDiscount team.
+RebelsFunding currently lists 48 deals (45 with discount codes). Compare available promotions below to find the latest savings on RebelsFunding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > We provide unique trading programs for Forex traders, based upon which we search for the best options to work together with. We provide you with accounts that you can use to trade and earn commission without the risk of losing your own funds! You are presented with a choice of the widest variety of training programs on the market – it is up to you to choose based on your experience and preference. Whether you are a rookie, advanced or experienced trader, we are certain that you will find the most perfectly suited program. https://www.rebelsfunding.com
 
 - Prop firm: RebelsFunding
-- Deal last verified: 2026-12-08
+- Deal last verified: 2026-12-15
 - Trustpilot score: 4.2/5 (3015 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
@@ -22,60 +22,61 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Copper (4-phase) | $40K | $135 | $36.5 | 73% off | No code required — discount via link |
-| Copper (4-phase) | $80K | $259 | $69.9 | 73% off | No code required — discount via link |
-| Copper (4-phase) | $160K | $516 | $139.3 | 73% off | No code required — discount via link |
-| Copper (4-phase) | $320K | $989 | $267 | 73% off | No code required — discount via link |
-| Bronze (3-phase) | $20K | $109 | $29.4 | 73% off | No code required — discount via link |
-| Bronze (3-phase) | $40K | $192 | $51.8 | 73% off | No code required — discount via link |
-| Bronze (3-phase) | $80K | $373 | $100.7 | 73% off | No code required — discount via link |
-| Bronze (3-phase) | $160K | $714 | $192.8 | 73% off | No code required — discount via link |
-| Silver (2-phase) | $10K | $80 | $21.6 | 73% off | No code required — discount via link |
-| Silver (2-phase) | $20K | $142 | $38.3 | 73% off | No code required — discount via link |
-| Silver (2-phase) | $40K | $252 | $68 | 73% off | No code required — discount via link |
-| Silver (2-phase) | $80K | $459 | $123.9 | 73% off | No code required — discount via link |
-| Gold (1-phase) | $10K | $114 | $30.8 | 73% off | No code required — discount via link |
-| Gold (1-phase) | $20K | $184 | $49.7 | 73% off | No code required — discount via link |
-| Gold (1-phase) | $40K | $319 | $86.1 | 73% off | No code required — discount via link |
-| Gold (1-phase) | $80K | $609 | $164.4 | 73% off | No code required — discount via link |
-| Diamond (Semi-instant) | $5K | $192 | $51.8 | 73% off | No code required — discount via link |
-| Diamond (Semi-instant) | $10K | $360 | $97.2 | 73% off | No code required — discount via link |
-| Diamond (Semi-instant) | $20K | $690 | $186.3 | 73% off | No code required — discount via link |
+| Copper (4-phase) | $40K | $135 | $55.4 | 59% off | No code required — discount via link |
+| Copper (4-phase) | $80K | $259 | $106.2 | 59% off | No code required — discount via link |
+| Copper (4-phase) | $160K | $516 | $211.6 | 59% off | No code required — discount via link |
+| Copper (4-phase) | $320K | $989 | $405.5 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $20K | $109 | $44.7 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $40K | $192 | $78.7 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $80K | $373 | $152.9 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $160K | $714 | $292.7 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $10K | $80 | $32.8 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $20K | $142 | $58.2 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $40K | $252 | $103.3 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $80K | $459 | $188.2 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $10K | $114 | $46.7 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $20K | $184 | $75.4 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $40K | $319 | $130.8 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $80K | $609 | $249.7 | 59% off | No code required — discount via link |
+| Diamond (Semi-instant) | $5K | $192 | $78.7 | 59% off | No code required — discount via link |
+| Diamond (Semi-instant) | $10K | $360 | $147.6 | 59% off | No code required — discount via link |
+| Diamond (Semi-instant) | $20K | $690 | $282.9 | 59% off | No code required — discount via link |
 
-## Most recent deal (ended): RebelsFunding: 73% Off the $5,000 Program, €7 Entry
+## Current deal: RebelsFunding $20,000 Account 59% Off for 3 Days
 
-- Deal last verified: 2026-12-08
-- Deal ends: 2026-12-10 (ended)
-- Discount: 73% Off
-- Applied to: $5,000 program, Forex trading program
+- Deal last verified: 2026-12-15
+- Deal ends: 2026-12-17
+- Discount: 59% Off
+- Discount code: REBELS20K
+- Applied to: $20,000 trading account
 - Event: Flash Sale
-- Deal url: https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/
+- Deal url: https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/
 
 ## RebelsFunding deal FAQ
 
-**What discount does RebelsFunding offer in this promotion?**
+**What does the RebelsFunding offer cover?**
 
-RebelsFunding is offering 73% off its $5,000 program, bringing the entry price to u20ac7 instead of the u20ac26 list price. The reduction applies to that one program size only.
+It covers the $20,000 trading account at u20ac29 instead of u20ac70, a 59% Off reduction.
 
-**Which RebelsFunding program does the discount cover?**
+**When does the window close?**
 
-Only the $5,000 program is priced under this offer. No other account size or program carries a stated price in this promotion, so the discount does not extend beyond that single size.
+It runs for 3 days only, until Thursday 17 December 2026 or until all 500 accounts are sold.
 
-**When does the RebelsFunding offer end?**
+**Is there a deadline to complete the program?**
 
-The offer runs until Thursday, 10 December 2026, or until 1,000 accounts are sold, whichever comes first. The account cap can therefore close the promotion before the date arrives.
+No, unlimited time to complete the rules is stated.
 
-**Is there a time limit to complete the RebelsFunding program?**
+**How are the rules described?**
 
-No - the program allows unlimited time to complete it. RebelsFunding presents its rules as simple and clearly explained, with no hidden conditions.
+The firm describes them as simple and clearly explained, with no hidden conditions.
 
-**How do I claim the RebelsFunding discount?**
+**How does this compare with recent December offers?**
 
-Follow the Start here link on this page to reach the firm's site, then enter the deal code at checkout before completing the purchase. The u20ac7 price applies to the $5,000 program while the offer window and the 1,000-account allocation last.
+Recent offers centred on $5,000 and $1,000 programs at lower prices; this window steps up to a $20,000 account.
 
-**Does the lower price change the RebelsFunding program rules?**
+**What should be checked before paying?**
 
-The discount changes the entry price only. The program's structure and rules remain the ones the firm publishes for the $5,000 program, so buyers should read those rules in full before purchasing.
+Confirm the account size and that the checkout total shows u20ac29 before completing payment.
 
 ## Deals (last 2 months, newest first)
 
@@ -83,6 +84,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | RebelsFunding $20,000 Account 59% Off for 3 Days | 59% Off | 2026-12-17 | Flash Sale | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/ |
 | 2026-12-08 | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% Off | 2026-12-10 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
 | 2026-12-01 | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 (ended) | Christmas | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-11-17 | RebelsFunding Diamond: 72% Off the $5,000 Program | 72% Off | 2026-11-19 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-diamond-72-off-5000-program/ |
