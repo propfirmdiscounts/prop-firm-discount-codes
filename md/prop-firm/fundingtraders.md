@@ -22,7 +22,7 @@ The best current FundingTraders discount is 50% off with code PFD at checkout, v
 
 The FundingTraders discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 39 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 42 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -65,6 +65,9 @@ The pricing table covers 39 account options across the Forex/CFD market. Prices 
 | 2-Step Swing | $100K | $900 | $450 | 50% off | PFD |
 | 2-Step Swing | $200K | $1500 | $750 | 50% off | PFD |
 | 2-Step Swing | $500K | $4497 | $2248.5 | 50% off | PFD |
+| 1-Step Rush | $5K | $39 | $19.5 | 50% off | PFD |
+| 1-Step Rush | $10K | $69 | $34.5 | 50% off | PFD |
+| 1-Step Rush | $20K | $119 | $59.5 | 50% off | PFD |
 
 ## Most recent deal (ended): FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD)
 

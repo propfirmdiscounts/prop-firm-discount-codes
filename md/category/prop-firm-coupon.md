@@ -2,12 +2,17 @@
 
 > Every deal from the last 2 months (since 2026-11-01), newest first, as one table with how each code redeems. Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
-Every prop firm promo code on PropFirmDiscount in one place: 3,481 listed deals covering challenges, evaluations, resets and funded-account add-ons from 125 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
+Every prop firm promo code on PropFirmDiscount in one place: 3,487 listed deals covering challenges, evaluations, resets and funded-account add-ons from 125 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Finotive Futures | Finotive Futures Flex 70% Off Christmas Launch | 70% OFF | 2027-01-01 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/ |
+| 2026-12-16 | Alpha Futures | Alpha Futures BOGO Plus 50% Off $25K Direct | 50% OFF | 2026-12-20 | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-bogo-50-off-25k-direct-christmas/ |
+| 2026-12-16 | AquaFunded | AquaFunded $2.5K Instant Account for $10 Flash Sale | Only $10 | 2026-12-17 | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/ |
+| 2026-12-16 | Instant Funding | Instant Funding 20% Off PNPL Step 2 Activation | 20% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/ |
+| 2026-12-16 | QT Funded | QT Funded QT Perps 35% Off $5K Account | 35% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/ |
 | 2026-12-16 | Ment Funding | Ment Funding 35% Off Any Evaluation to 31 Dec | 35% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-35-off-any-evaluation-wallet/ |
 | 2026-12-15 | AquaFunded | AquaFunded Christmas 35% Off Every Account | 35% OFF | Limited time | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/ |
 | 2026-12-15 | Atlas Funded | Atlas Funded Advent Gift 40% Off Evaluations | 40% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/ |
@@ -24,11 +29,11 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-14 | Funding Your Trades | Funding Your Trades Christmas 50% Off Pro Prime Trio | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/ |
 | 2026-12-14 | The Concept Trading | The Concept Trading Christmas: 40% Off Eligible Programs | 40% OFF | 2026-12-25 | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-christmas-40-off-eligible-programs/ |
 | 2026-12-14 | BrightFunded | BrightFunded Christmas: 30% Off All Challenges | 30% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-30-off-all-challenges/ |
-| 2026-12-14 | Instant Funding | Instant Funding Festive: Double PlusPoints Every Order |  | 2026-12-15 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 | 2026-12-14 | ThinkCapital | ThinkCapital Christmas: 30% Off Plus Free Repeat Account (code PFD) | 30% OFF | 2026-12-30 | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/ |
 | 2026-12-14 | AudaCity Capital | AudaCity Capital Christmas: 20% Off All Challenges | 20% OFF | 2026-12-20 | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-all-challenges/ |
 | 2026-12-14 | Finotive Funding | Finotive Funding Holiday Sale: 65% Off Every Account | 65% OFF | 2026-12-23 23:59 | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/ |
 | 2026-12-14 | Trade The Pool | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Limited time | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
+| 2026-12-14 | Instant Funding | Instant Funding Festive: Double PlusPoints Every Order | doubles PlusPoints | 2026-12-15 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 | 2026-12-12 | NYS Markets | NYS Markets Discount Increased: 75% Off Accounts (code PFD) | 75% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/ |
 | 2026-12-12 | Forexive | Forexive Christmas: 20% Off All Challenges | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/ |
 | 2026-12-12 | Instant Funding | Instant Funding Festive: 35% Off One-Phase Pro | 35% OFF | 2026-12-13 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |

@@ -1,6 +1,6 @@
 # Finotive Futures Discount Code
 
-The best current Finotive Futures discount is 25% off with code PFDC1 at checkout, verified by the PropFirmDiscount team in December 2026. Finotive Futures currently has 8 deals with discount codes.
+The best current Finotive Futures discount is 25% off with code PFDC1 at checkout, verified by the PropFirmDiscount team in December 2026. Finotive Futures currently has 9 deals with discount codes.
 
 > Finotive Futures s a futures trading evaluation and funding platform built for traders who want to demonstrate their ability, develop consistency, and access performance-based earning opportunities without risking substantial personal capital. As part of the wider Finotive One ecosystem, Finotive Futures connects seamlessly with Finotive Funding, Finotive Markets and Finotive Pay. Traders benefit from one Finotive One account, one identity-verification process and one connected wallet, creating a simpler and more efficient experience across the entire Finotive ecosystem. Through Finotive Futures, traders can select an account programme that matches their preferred trading style and experience level. Each programme is supported by clearly defined objectives, transparent risk parameters and technology designed to provide traders with real-time visibility over their account performance. Successful traders who meet the applicable requirements can progress to a funded account and become eligible to receive performance-based reward payments. Reward payments are credited directly to the trader’s Finotive Pay account, where funds can be withdrawn through available payment methods or used across other eligible Finotive products and services. Finotive Futures is backed by the technology, operational experience and global community developed by Finotive One. What began with Finotive Funding has grown into a connected trading ecosystem supporting traders across funding, brokerage, payments and futures. Finotive One is also the official front-of-shirt and training-wear partner of Burnley Football Club, reflecting the company’s commitment to building a visible, trusted and internationally recognised trading brand. Finotive Futures is designed to provide traders with more than access to an account. It provides a structured pathway, transparent conditions and a connected financial ecosystem built around the modern trader.
 
@@ -8,7 +8,7 @@ The best current Finotive Futures discount is 25% off with code PFDC1 at checkou
 - Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Finotive Futures
-- Deal last verified: 2026-12-07
+- Deal last verified: 2026-12-16
 - Trustpilot score: 4.0/5 (17 reviews)
 - Official web: finotivefutures.com
 - Email: support@finotivefutures.com
@@ -22,56 +22,61 @@ The best current Finotive Futures discount is 25% off with code PFDC1 at checkou
 
 The Finotive Futures discount code PFDC1 offers 25% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 12 account options across the Futures market. Prices shown include the discount applied using code PFDC1. Discounts may vary by account type and size.
+The pricing table covers 15 account options across the Futures market. Prices shown include the discount applied using code PFDC1. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
 | One Step Evaluation | $25K | $129 | $96.8 | 25% off | PFDC1 |
-| One Step Evaluation | $50K | $199 | $149.3 | 25% off | PFDC1 |
-| One Step Evaluation | $100K | $349 | $261.8 | 25% off | PFDC1 |
-| One Step Evaluation | $150K | $499 | $374.3 | 25% off | PFDC1 |
+| One Step Evaluation | $50K | $199 | $134.3 | 25% off | PFDC1 |
+| One Step Evaluation | $100K | $349 | $224.3 | 25% off | PFDC1 |
+| One Step Evaluation | $150K | $499 | $299.3 | 25% off | PFDC1 |
 | One Step Funded | $25K | $129 | $96.8 | 25% off | PFDC1 |
-| One Step Funded | $50K | $199 | $149.3 | 25% off | PFDC1 |
-| One Step Funded | $100K | $349 | $261.8 | 25% off | PFDC1 |
-| One Step Funded | $150K | $499 | $374.3 | 25% off | PFDC1 |
+| One Step Funded | $50K | $199 | $134.3 | 25% off | PFDC1 |
+| One Step Funded | $100K | $349 | $224.3 | 25% off | PFDC1 |
+| One Step Funded | $150K | $499 | $224.3 | 25% off | PFDC1 |
 | Instant | $25K | $349 | $261.8 | 25% off | PFDC1 |
 | Instant | $50K | $549 | $411.8 | 25% off | PFDC1 |
 | Instant | $100K | $899 | $674.3 | 25% off | PFDC1 |
 | Instant | $150K | $1249 | $936.8 | 25% off | PFDC1 |
+| Flex Challenge | $50K | $240 | $180 | 25% off | PFDC1 |
+| Flex Challenge | $100K | $473 | $354.8 | 25% off | PFDC1 |
+| Flex Challenge | $150K | $833 | $624.8 | 25% off | PFDC1 |
 
-## Most recent deal (ended): Finotive Futures: 60% Off Instant, 45% Off One Step
+## Current deal: Finotive Futures Flex 70% Off Christmas Launch
 
-- Deal last verified: 2026-12-07
-- Deal ends: 2026-12-15 (ended)
-- Discount: 60% Off
-- Applied to: Instant accounts, One Step accounts, futures
-- Deal url: https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/
+- Deal last verified: 2026-12-16
+- Deal ends: 2027-01-01
+- Discount: 70% Off
+- Discount code: XMAS
+- Applied to: Flex, Instant and One Step accounts
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/
 
 ## Finotive Futures deal FAQ
 
-**What discount does Finotive Futures offer in this promotion?**
+**What does the Finotive Futures Christmas offer cover?**
 
-One deal code takes 60% off every Instant account and 45% off every One Step account. The two rates are route-specific: the 60% applies to Instant accounts only and the 45% applies to One Step accounts only, with the offer running until 15 December 2026.
+Flex at 70% Off, Instant at 60% Off and One Step at 50% Off, until 1 January 2027 at 11:59 PM.
 
-**Does the promotion change the Instant account rules?**
+**What are the Flex prices?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. An Instant account bought at 60% off starts funded from day one on the same terms as a full-price account.
+The $50K evaluation is $72, the $100K is $142 and the $150K is $250.
 
-**How do I claim the Finotive Futures discount?**
+**What terms does Flex state?**
 
-Choose the Instant or One Step account, proceed to checkout and enter the deal code at checkout. Check that the reduced total for your route - 60% off Instant or 45% off One Step - shows before paying.
+One step, no profit buffer, no daily drawdown, no minimum profitable days in evaluation, payouts on demand and a 90% split.
 
-**When does the Finotive Futures offer end?**
+**Is there an activation fee on Flex?**
 
-The offer is stated to run until 15 December 2026. No earlier closing condition or usage cap is stated for either rate.
+No activation fee is stated, with a one-time fee instead.
 
-**Which account sizes does the promotion cover?**
+**How does this compare with recent offers?**
 
-Account sizes run from $25,000 to $150,000 across both routes. Pricing is one-time, there are no activation fees and payouts are on demand once a trader is eligible.
+Recent windows covered Instant and One Step; this window adds Flex as the deepest tier.
 
-**Who may this pricing suit and who should be cautious?**
+**What should be checked before paying?**
 
-It may suit buyers who had already chosen between the Instant route and the One Step evaluation and were waiting on price. Buyers should be cautious if the discount itself is the reason to buy: it lowers the purchase cost only and does not reduce trading risk.
+Confirm the account type, size, reduced total and programme terms before payment.
 
 ## Deals (last 2 months, newest first)
 
@@ -79,6 +84,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Finotive Futures Flex 70% Off Christmas Launch | 70% Off | 2027-01-01 | Christmas | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/ |
 | 2026-12-07 | Finotive Futures: 60% Off Instant, 45% Off One Step | 60% Off | 2026-12-15 (ended) | - | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/ |
 | 2026-11-27 | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% Off | 2026-11-29 13:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-23 | Finotive Futures Black Friday: 60% Off Instant Accounts | 60% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/ |

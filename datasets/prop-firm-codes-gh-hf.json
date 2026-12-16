@@ -172,21 +172,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13592,
-            "title": "50% Off Evaluations, Second Account Free",
+            "deal_id": 13871,
+            "title": "QT Perps Entry At 35% Off",
             "offer_type": "coupon",
-            "discount_value": "50%",
+            "discount_value": "35%",
             "scope": [
-                "Evaluation Accounts, 1-Step Evaluations, 2-Step Evaluations, 3-Step Evaluations"
+                "Qt Perps $5K Simulated Account Evaluation Fee"
             ],
-            "date_published": "2026-12-03",
-            "date_exp": "Ended",
+            "date_published": "2026-12-16",
+            "date_exp": "2026-12-31",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/"
+            "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/"
         },
         "deal_count": {
-            "total": 68,
-            "this_year": 45,
+            "total": 69,
+            "this_year": 46,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/qtfunded",
@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13855,
-            "title": "Micro Routes At 40% Off",
+            "deal_id": 13873,
+            "title": "PNPL Activation Entry At 20% Off",
             "offer_type": "coupon",
-            "discount_value": "40%",
+            "discount_value": "20%",
             "scope": [
-                "If Micro Pro, If Micro Lite"
+                "Pnpl Step 2 Activation Fees, $5K To $100K, After Purchasing And Passing Step 1"
             ],
-            "date_published": "2026-12-15",
-            "date_exp": "Limited time",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/"
+            "date_published": "2026-12-16",
+            "date_exp": "2026-12-24",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/"
         },
         "deal_count": {
-            "total": 51,
-            "this_year": 45,
+            "total": 52,
+            "this_year": 46,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -469,21 +469,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13867,
-            "title": "Every Account At 35% Off",
+            "deal_id": 13875,
+            "title": "$2.5K Instant Account Entry For $10",
             "offer_type": "coupon",
-            "discount_value": "35%",
+            "discount_value": "Only $10",
             "scope": [
-                "Every Cfd And Futures Account, All Sizes"
+                "$2,500 Instant Account"
             ],
-            "date_published": "2026-12-15",
-            "date_exp": "Limited time",
+            "date_published": "2026-12-16",
+            "date_exp": "2026-12-17",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/"
+            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/"
         },
         "deal_count": {
-            "total": 72,
-            "this_year": 38,
+            "total": 73,
+            "this_year": 39,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/aquafunded",
@@ -637,7 +637,7 @@
             "deal_id": 13839,
             "title": "Christmas Buying Power Upgrade",
             "offer_type": "deal",
-            "discount_value": null,
+            "discount_value": "Same Price",
             "scope": [
                 "$50K And $100K Accounts"
             ],
@@ -1424,21 +1424,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13647,
-            "title": "Instant Accounts at 60% Off, One Step at 45% Off",
+            "deal_id": 13879,
+            "title": "Flex Evaluation Entry At 70% Off",
             "offer_type": "coupon",
-            "discount_value": "60%",
+            "discount_value": "70%",
             "scope": [
-                "Instant Accounts, One Step Accounts, Futures"
+                "Flex, Instant And One Step Accounts"
             ],
-            "date_published": "2026-12-07",
-            "date_exp": "2026-12-15 (ended)",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/"
+            "date_published": "2026-12-16",
+            "date_exp": "2027-01-01",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/"
         },
         "deal_count": {
-            "total": 8,
-            "this_year": 8,
+            "total": 9,
+            "this_year": 9,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/finotivefutures",

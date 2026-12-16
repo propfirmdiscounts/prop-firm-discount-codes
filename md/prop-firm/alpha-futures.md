@@ -1,6 +1,6 @@
 # Alpha Futures Discount Code
 
-Alpha Futures currently lists 41 deals (40 with discount codes). Compare available promotions below to find the latest savings on Alpha Futures challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Alpha Futures currently lists 42 deals (41 with discount codes). Compare available promotions below to find the latest savings on Alpha Futures challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > At Alpha Futures, we provide traders with cutting-edge tools, top-tier funding opportunities, and unwavering support to help them thrive in the financial markets. Our mission is to empower traders of all levels by offering fair and transparent trading conditions, competitive capital allocations, and a structured path to success. We prioritize integrity, risk management, and trader development, ensuring that every trader has the resources needed to grow and succeed. With our commitment to excellence, a strong trading community, and a team of professionals ready to support you, Alpha Futures is the ultimate destination for serious traders looking to advance their skills. Join Alpha Futures today and unlock your full trading potential!
 
@@ -9,7 +9,7 @@ Alpha Futures currently lists 41 deals (40 with discount codes). Compare availab
 > Alpha Futures discount code (Tran009503) is no longer available. Please check other active offers for the latest discounts.
 
 - Prop firm: Alpha Futures
-- Deal last verified: 2026-12-02
+- Deal last verified: 2026-12-16
 - Trustpilot score: 4.3/5 (6372 reviews)
 - Official web: alpha-futures.com
 - Address: United States
@@ -25,50 +25,56 @@ The pricing table covers 14 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Zero | $25K | $89 | $53.4 | 40% off | No code required — discount via link |
-| Zero | $50K | $169 | $101.4 | 40% off | No code required — discount via link |
-| Zero | $100K | $279 | $167.4 | 40% off | No code required — discount via link |
-| Standard | $50K | $129 | $77.4 | 40% off | No code required — discount via link |
-| Standard | $100K | $239 | $143.4 | 40% off | No code required — discount via link |
-| Standard | $150K | $349 | $209.4 | 40% off | No code required — discount via link |
-| Advanced | $50K | $209 | $125.4 | 40% off | No code required — discount via link |
-| Advanced | $100K | $349 | $209.4 | 40% off | No code required — discount via link |
-| Advanced | $150K | $489 | $293.4 | 40% off | No code required — discount via link |
-| Direct | $25K | $349 | $209.4 | 40% off | No code required — discount via link |
-| Direct | $50K | $519 | $311.4 | 40% off | No code required — discount via link |
-| Direct | $100K | $689 | $413.4 | 40% off | No code required — discount via link |
-| Direct | $150K | $859 | $515.4 | 40% off | No code required — discount via link |
-| Alpha Daily | $50K | $329 | $197.4 | 40% off | No code required — discount via link |
+| Zero | $25K | $89 | $44.5 | 50% off | No code required — discount via link |
+| Zero | $50K | $169 | $84.5 | 50% off | No code required — discount via link |
+| Zero | $100K | $279 | $139.5 | 50% off | No code required — discount via link |
+| Standard | $50K | $129 | $64.5 | 50% off | No code required — discount via link |
+| Standard | $100K | $239 | $119.5 | 50% off | No code required — discount via link |
+| Standard | $150K | $349 | $174.5 | 50% off | No code required — discount via link |
+| Advanced | $50K | $209 | $104.5 | 50% off | No code required — discount via link |
+| Advanced | $100K | $349 | $174.5 | 50% off | No code required — discount via link |
+| Advanced | $150K | $489 | $244.5 | 50% off | No code required — discount via link |
+| Direct | $25K | $349 | $174.5 | 50% off | No code required — discount via link |
+| Direct | $50K | $519 | $259.5 | 50% off | No code required — discount via link |
+| Direct | $100K | $689 | $344.5 | 50% off | No code required — discount via link |
+| Direct | $150K | $859 | $429.5 | 50% off | No code required — discount via link |
+| Alpha Daily | $50K | $329 | $164.5 | 50% off | No code required — discount via link |
 
-## Most recent deal (ended): Alpha Futures: 40% Off All Account Plans in December
+## Current deal: Alpha Futures BOGO Plus 50% Off $25K Direct
 
-- Deal last verified: 2026-12-02
-- Deal ends: Ended
-- Discount: 40% Off
-- Applied to: All account plans
-- Deal url: https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/
+- Deal last verified: 2026-12-16
+- Deal ends: 2026-12-20
+- Discount: 50% Off
+- Discount code: BOGODIRECT
+- Applied to: $25,000 Direct plan
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-bogo-50-off-25k-direct-christmas/
 
 ## Alpha Futures deal FAQ
 
-**What discount does Alpha Futures offer in this promotion?**
+**What does the Alpha Futures early Christmas offer cover?**
 
-Alpha Futures takes 40% off all account plans in this December promotion. The rate is flat across the firm's plans rather than tied to one tier.
+The $25,000 Direct plan at 50% Off, with a second $25,000 Direct account free.
 
-**Which Alpha Futures plans does the 40% cover?**
+**Are the percentage and free account the same component?**
 
-The discount applies to all account plans, with no plan named as excluded. The December pricing covers the whole plan range at the same 40% rate.
+No. The percentage reduces the purchased plan, while the second account is added free under its own terms.
 
-**How long does the Alpha Futures December offer run?**
+**When is the window available?**
 
-The offer is available throughout December only. No specific closing date or cutoff time is stated, so the month itself is the stated window.
+From 16 to 20 December 2026.
 
-**How do I get the 40% at Alpha Futures?**
+**How many times can it be used?**
 
-The discount is applied with the deal code at checkout and the code itself is shown on the deal page. Follow the Start here link at the end of the article to reach it.
+A 3-time use limit is stated.
 
-**Does this Alpha Futures promotion change any trading rules?**
+**How does this compare with recent offers?**
 
-No. The promotion reduces the purchase price only. Trading rules, drawdown limits and risk parameters stay exactly as each Alpha Futures plan sets them.
+Early December spread 40% Off across all plans; this window focuses deeper on one Direct plan with a second account.
+
+**What should be checked before paying?**
+
+Confirm the $25,000 Direct plan, reduced total and free second account are reflected before payment.
 
 ## Deals (last 2 months, newest first)
 
@@ -76,6 +82,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Alpha Futures BOGO Plus 50% Off $25K Direct | 50% Off | 2026-12-20 | Christmas | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-bogo-50-off-25k-direct-christmas/ |
 | 2026-12-02 | Alpha Futures: 40% Off All Account Plans in December | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/ |
 | 2026-11-28 | Alpha Futures Black Friday: BOGO + 50% Off $25K Direct | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/ |
 | 2026-11-28 | Alpha Futures Black Friday: BOGO + 40% Off $25K Zero | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/ |

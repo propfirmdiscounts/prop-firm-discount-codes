@@ -1,6 +1,6 @@
 # QT Funded Discount Code
 
-The best current QT Funded discount is 50% off with code PFDDEAL at checkout, verified by the PropFirmDiscount team in December 2026. QT Funded currently has 68 deals (67 with discount codes).
+The best current QT Funded discount is 50% off with code PFDDEAL at checkout, verified by the PropFirmDiscount team in December 2026. QT Funded currently has 69 deals (68 with discount codes).
 
 > At QT Funded, innovation meets opportunity in the trading industry. We empower traders—whether beginners or seasoned professionals—with cutting-edge tools, industry-leading platforms, and a vibrant community dedicated to trading success. Our comprehensive evaluation models are designed to identify and nurture top talent, offering traders the chance to showcase their skills and secure funding. We provide a range of challenges, including 1-step, 2-step, and 3-step evaluations, with funding options from $10,000 to $200,000. Each challenge is tailored to help traders demonstrate their abilities while gaining the confidence needed to navigate the markets effectively. At QT Funded, our mission is to ensure a seamless trading experience. We equip our traders with the best tools and dedicated support at every step of their journey, from initial evaluation to ongoing trading. Join our community and take your trading to the next level with Quant Tekel, your trusted partner in achieving financial success. Whether you're aiming to start your trading career or elevate your existing skills, we are here to guide you towards realizing your trading potential.
 
@@ -12,12 +12,12 @@ The best current QT Funded discount is 50% off with code PFDDEAL at checkout, ve
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: QT Funded
-- Deal last verified: 2026-12-03
+- Deal last verified: 2026-12-16
 - Trustpilot score: 3.4/5 (13453 reviews)
 - Official web: qtfunded.com
 - Email: support@qtfunded.com
 - Address: London, United Kingdom
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/qtfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/qt-funded/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
@@ -26,65 +26,72 @@ The best current QT Funded discount is 50% off with code PFDDEAL at checkout, ve
 
 The QT Funded discount code PFDDEAL offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 21 account options across the Forex/CFD market. Prices shown include the discount applied using code PFDDEAL. Discounts may vary by account type and size.
+The pricing table covers 27 account options across Forex/CFD and Perps markets. Prices shown include the discount applied using code PFDDEAL. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| QT ONE | $5K | $140 | $55 | 50% off | PFDDEAL |
-| QT ONE | $10K | $225 | $95 | 50% off | PFDDEAL |
-| QT ONE | $25K | $400 | $175 | 50% off | PFDDEAL |
-| QT ONE | $50K | $750 | $312.5 | 50% off | PFDDEAL |
-| QT ONE | $100K | $1200 | $500 | 50% off | PFDDEAL |
-| QT TWO | $5K | $65 | $21.3 | 50% off | PFDDEAL |
-| QT TWO | $10K | $85 | $35 | 50% off | PFDDEAL |
-| QT TWO | $25K | $170 | $70 | 50% off | PFDDEAL |
-| QT TWO | $50K | $325 | $137.5 | 50% off | PFDDEAL |
-| QT TWO | $100K | $675 | $275 | 50% off | PFDDEAL |
-| QT TWO | $200K | $1200 | $500 | 50% off | PFDDEAL |
-| QT INSTANT | $5K | $85 | $37.5 | 50% off | PFDDEAL |
-| QT INSTANT | $10K | $150 | $62.5 | 50% off | PFDDEAL |
-| QT INSTANT | $25K | $275 | $115 | 50% off | PFDDEAL |
-| QT INSTANT | $50K | $450 | $187.5 | 50% off | PFDDEAL |
-| QT INSTANT | $100K | $850 | $375 | 50% off | PFDDEAL |
-| QT POWER | $5K | $42 | $21 | 50% off | PFDDEAL |
-| QT POWER | $10K | $80 | $40 | 50% off | PFDDEAL |
-| QT POWER | $25K | $150 | $75 | 50% off | PFDDEAL |
-| QT POWER | $50K | $280 | $140 | 50% off | PFDDEAL |
-| QT POWER | $100K | $550 | $275 | 50% off | PFDDEAL |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | QT ONE | $5K | $140 | $55 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $10K | $225 | $95 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $25K | $400 | $175 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $50K | $750 | $312.5 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $100K | $1200 | $500 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $5K | $65 | $21.3 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $10K | $85 | $35 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $25K | $170 | $70 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $50K | $325 | $137.5 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $100K | $675 | $275 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $200K | $1200 | $500 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $5K | $85 | $37.5 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $10K | $150 | $62.5 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $25K | $275 | $115 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $50K | $450 | $187.5 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $100K | $850 | $375 | 50% off | PFDDEAL |
+| Forex/CFD | QT POWER | $5K | $42 | $21 | 50% off | PFDDEAL |
+| Forex/CFD | QT POWER | $10K | $80 | $40 | 50% off | PFDDEAL |
+| Forex/CFD | QT POWER | $25K | $150 | $75 | 50% off | PFDDEAL |
+| Forex/CFD | QT POWER | $50K | $280 | $140 | 50% off | PFDDEAL |
+| Forex/CFD | QT POWER | $100K | $550 | $275 | 50% off | PFDDEAL |
+| Perps | QT One Perps | $5K | $40 | $20 | 50% off | PFDDEAL |
+| Perps | QT One Perps | $10K | $70 | $35 | 50% off | PFDDEAL |
+| Perps | QT One Perps | $25K | $140 | $70 | 50% off | PFDDEAL |
+| Perps | QT One Perps | $50K | $270 | $135 | 50% off | PFDDEAL |
+| Perps | QT One Perps | $100K | $520 | $260 | 50% off | PFDDEAL |
+| Perps | QT One Perps | $150K | $770 | $385 | 50% off | PFDDEAL |
 
-## Most recent deal (ended): QT Funded: 50% Off Evaluations Plus a Free Second Account
+## Current deal: QT Funded QT Perps 35% Off $5K Account
 
-- Deal last verified: 2026-12-03
-- Deal ends: Ended
-- Discount: 50% Off
-- Applied to: Evaluation accounts, 1-step evaluations, 2-step evaluations, 3-step evaluations
-- Deal url: https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/
+- Deal last verified: 2026-12-16
+- Deal ends: 2026-12-31
+- Discount: 35% Off
+- Discount code: PERPS35
+- Applied to: QT Perps $5K simulated account evaluation fee
+- Deal url: https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/
 
 ## QT Funded deal FAQ
 
-**What does QT Funded offer in this promotion?**
+**What does the QT Perps offer cover?**
 
-QT Funded takes 50% off its evaluation accounts and a second account is included free with the same purchase. The offer covers the firm's evaluation range rather than a single model.
+The $5K simulated account evaluation fee at 35% Off, priced at $26 instead of $40 for December.
 
-**How is the QT Funded discount applied?**
+**What market does QT Perps cover?**
 
-The buyer chooses an evaluation account and enters the deal code at checkout, where the 50% reduction is applied to the purchase price. Checking the reduced total before paying confirms the discount has landed.
+Crypto perpetuals traded 24/7, with pricing stated as direct from Hyperliquid.
 
-**Is the free second account a further discount?**
+**Are QT Perps accounts live trading accounts?**
 
-No. The 50% applies to the account bought and the second account is included at no additional cost as part of the same purchase - the two are separate parts of one promotion and are never added together.
+No. QT Funded states accounts are simulated with virtual funds and orders are not sent to live markets.
 
-**Which accounts does the QT Funded promotion cover?**
+**Is QT Funded acting as a broker or exchange here?**
 
-The promotion is presented across the firm's evaluation accounts: the 1-step, 2-step and 3-step models, with funding from $10,000 to $200,000 according to the firm's published information.
+The firm states QT Perps is not a broker or an exchange and does not take deposits.
 
-**Does the promotion change the evaluation rules?**
+**When does the December window close?**
 
-No. The promotion reduces the purchase price only; it does not modify trading rules, drawdown limits or risk parameters on any account.
+The stated December-only window runs to 31 December 2026.
 
-**When does the QT Funded promotion end?**
+**What should be checked before paying?**
 
-No closing date is stated for this promotion, so no end date can be given here. The offer's terms are those stated on the deal page.
+Confirm the $5K simulated account, the reduced total and the programme terms before payment.
 
 ## Deals (last 2 months, newest first)
 
@@ -92,6 +99,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | QT Funded QT Perps 35% Off $5K Account | 35% Off | 2026-12-31 | - | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/ |
 | 2026-12-03 | QT Funded: 50% Off Evaluations Plus a Free Second Account | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/ |
 | 2026-12-01 | QT Funded: 75% Off All Accounts | 75% Off | Ended | - | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/ |
 | 2026-11-16 | QT Funded Black Friday: 60% Off, Free Account | 60% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/ |

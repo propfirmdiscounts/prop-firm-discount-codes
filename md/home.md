@@ -6,20 +6,20 @@ The top prop firm offer this month is **PFD** from Phidias Propfirm — 80% off 
 
 ## Top December 2026 Discount Code
 
-As of 2026-12-16, the biggest prop firm offers this month: 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code PFD at NYS Markets, 70% OFF with code BIG70 at Alpha Funded, 65% OFF with code PFDC at Finotive Funding, and 65% OFF with code GRAB65 at FundYourFX.
+As of 2026-12-16, the biggest prop firm offers this month: 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code PFD at NYS Markets, 70% OFF with code XMAS at Finotive Futures, 70% OFF with code BIG70 at Alpha Funded, and 65% OFF with code PFDC at Finotive Funding.
 
 | # | Prop firm | Event | Discount code | Discount | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | Christmas | PFD | 80% | Ends Dec 23, 2026 | Futures | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
 | 2 | NYS Markets | - | PFD | 75% | Limited time | Forex/CFD, Futures, Perps, Stocks | https://propfirmdiscount.com/prop-firm/nys-markets/ |
-| 3 | Alpha Funded | - | - | 70% | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
-| 4 | Finotive Funding | - | PFDC | 65% | Ends Dec 23, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
-| 5 | FundYourFX | - | - | 65% | Ends Dec 21, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
-| 6 | Funded Elite | - | - | 60% | Limited time | Forex/CFD, Futures, Perps | https://propfirmdiscount.com/prop-firm/funded-elite/ |
-| 7 | FundedSquad | Christmas | - | 60% | Ends Dec 21, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
-| 8 | RebelsFunding | Flash Sale | - | 59% | Ends Dec 17, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/rebelsfunding/ |
-| 9 | Goat Funded Trader | Christmas | CSV | 55% | Ends Dec 27, 2026 | Forex/CFD, Futures, Perps, Predictions | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
-| 10 | ThinkCapital | Christmas | PFD | 50% | Ends Dec 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
+| 3 | Finotive Futures | Christmas | - | 70% | Ends Jan 1, 2027 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
+| 4 | Alpha Funded | - | - | 70% | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
+| 5 | Finotive Funding | - | PFDC | 65% | Ends Dec 23, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
+| 6 | FundYourFX | - | - | 65% | Ends Dec 21, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundyourfx/ |
+| 7 | Funded Elite | - | - | 60% | Limited time | Forex/CFD, Futures, Perps | https://propfirmdiscount.com/prop-firm/funded-elite/ |
+| 8 | FundedSquad | Christmas | - | 60% | Ends Dec 21, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
+| 9 | RebelsFunding | Flash Sale | - | 59% | Ends Dec 17, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/rebelsfunding/ |
+| 10 | Goat Funded Trader | Christmas | CSV | 55% | Ends Dec 27, 2026 | Forex/CFD, Futures, Perps, Predictions | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
 
 ## Best Active & Exclusive Prop Firm Discount Code
 
@@ -31,7 +31,7 @@ As of 2026-12-16, the biggest verified prop firm discount code are 80% OFF with 
 | 2 | Finotive Funding | PFDC | 65% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | 3 | Atlas Funded | PFD | 50% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
 | 4 | E8 Markets | PFDC | 50% | No expiry | Forex/CFD, Perps, Futures | https://propfirmdiscount.com/prop-firm/e8-funding/ |
-| 5 | QT Funded | PFDDEAL | 50% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/qt-funded/ |
+| 5 | QT Funded | PFDDEAL | 50% | No expiry | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/qt-funded/ |
 | 6 | AquaFunded | PFD | 30% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/aquafunded/ |
 | 7 | TX3 Funding | PFD1 | 25% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
@@ -40,20 +40,20 @@ As of 2026-12-16, the biggest verified prop firm discount code are 80% OFF with 
 
 ## Top Christmas Discount Code — December 2026
 
-As of 2026-12-16, the biggest Christmas prop firm offers are 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFDC at Finotive Funding, 60% OFF at FundedSquad (code on the deal page), 60% OFF at Alpha Funded (code on the deal page), and 55% OFF with code CSV at Goat Funded Trader.
+As of 2026-12-16, the biggest Christmas prop firm offers are 80% OFF with code PFD at Phidias Propfirm, 70% OFF at Finotive Futures (code on the deal page), 65% OFF with code PFDC at Finotive Funding, 60% OFF at FundedSquad (code on the deal page), and 60% OFF at Alpha Funded (code on the deal page).
 
 | # | Prop firm | Discount code | Discount | Offer ends | Firm page |
 |---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 80% | Ends Dec 23, 2026 | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 2 | Finotive Funding | PFDC | 65% | Ends Dec 23, 2026 | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
-| 3 | FundedSquad | - | 60% | Ends Dec 21, 2026 | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
-| 4 | Alpha Funded | - | 60% | Ends Dec 31, 2026 | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
-| 5 | Goat Funded Trader | CSV | 55% | Ends Dec 27, 2026 | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
-| 6 | FTUK | - | 50% | Ends Dec 18, 2026 | https://propfirmdiscount.com/prop-firm/ftuk/ |
-| 7 | Funding Your Trades | - | 50% | Limited time | https://propfirmdiscount.com/prop-firm/funding-your-trades/ |
-| 8 | Atlas Funded | - | 40% | Ends Dec 24, 2026 | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
-| 9 | The Concept Trading | - | 40% | Ends Dec 25, 2026 | https://propfirmdiscount.com/prop-firm/the-concept-trading/ |
-| 10 | Tradexprop | - | 40% | Ends Dec 31, 2026 | https://propfirmdiscount.com/prop-firm/tradexprop/ |
+| 2 | Finotive Futures | - | 70% | Ends Jan 1, 2027 | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
+| 3 | Finotive Funding | PFDC | 65% | Ends Dec 23, 2026 | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
+| 4 | FundedSquad | - | 60% | Ends Dec 21, 2026 | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
+| 5 | Alpha Funded | - | 60% | Ends Dec 31, 2026 | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
+| 6 | Goat Funded Trader | CSV | 55% | Ends Dec 27, 2026 | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
+| 7 | Alpha Futures | - | 50% | Ends Dec 20, 2026 | https://propfirmdiscount.com/prop-firm/alpha-futures/ |
+| 8 | FTUK | - | 50% | Ends Dec 18, 2026 | https://propfirmdiscount.com/prop-firm/ftuk/ |
+| 9 | Funding Your Trades | - | 50% | Limited time | https://propfirmdiscount.com/prop-firm/funding-your-trades/ |
+| 10 | Atlas Funded | - | 40% | Ends Dec 24, 2026 | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
 
 One row per firm: the firm's best-percentage deal filed under Christmas in December 2026, highest first. Only live deals are listed; ended promotions are left out. Every Christmas deal: https://propfirmdiscount.com/tag/christmas/
 
@@ -63,6 +63,11 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-16 | Finotive Futures | Finotive Futures Flex 70% Off Christmas Launch | 70% Off | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/ |
+| 2026-12-16 | Alpha Futures | Alpha Futures BOGO Plus 50% Off $25K Direct | 50% Off | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-bogo-50-off-25k-direct-christmas/ |
+| 2026-12-16 | AquaFunded | AquaFunded $2.5K Instant Account for $10 Flash Sale | Only $10 | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/ |
+| 2026-12-16 | Instant Funding | Instant Funding 20% Off PNPL Step 2 Activation | 20% Off | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/ |
+| 2026-12-16 | QT Funded | QT Funded QT Perps 35% Off $5K Account | 35% Off | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/ |
 | 2026-12-16 | Ment Funding | Ment Funding 35% Off Any Evaluation to 31 Dec | 35% Off | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-35-off-any-evaluation-wallet/ |
 | 2026-12-15 | AquaFunded | AquaFunded Christmas 35% Off Every Account | 35% Off | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/ |
 | 2026-12-15 | Atlas Funded | Atlas Funded Advent Gift 40% Off Evaluations | 40% Off | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/ |
@@ -88,8 +93,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-11 | Phidias Propfirm | Phidias Propfirm Snowball: Up to 80% Off (code PFD) | 80% Off | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/ |
 | 2026-12-11 | Funded Elite | Funded Elite: 60% Off Rebuilt Instant Accounts | 60% Off | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/ |
 | 2026-12-11 | thePropTrade | thePropTrade: 25% Off Instant Zero, 1-Step Classic | 25% Off | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-25-off-instant-zero-1-step-classic/ |
-| 2026-12-11 | FundedSquad | FundedSquad: 60% Off Evaluation, 55% Off Instant | 60% Off | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/ |
-| 2026-12-11 | Alpha Capital Group | Alpha Capital Group: 35% Off Alpha Pro Plans | 35% Off | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-35-off-alpha-pro-plans-final-call/ |
-| 2026-12-10 | FXIFY | FXIFY Christmas: 30% Off All Programs | 30% Off | - | https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/ |
-| 2026-12-09 | Hola Prime | Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct | 20% Off | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct-forex/ |
-| 2026-12-09 | Blue Guardian | Blue Guardian 40% Off All Accounts December (code PFD) | 40% Off | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/ |
