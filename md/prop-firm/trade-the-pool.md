@@ -42,6 +42,7 @@ The pricing table covers 11 account options across the Stocks market. Prices sho
 
 - Deal last verified: 2026-12-14
 - Deal ends: Limited time
+- Discount: Same Price
 - Applied to: $50K and $100K accounts
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/
@@ -78,5 +79,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-14 | Trade The Pool Christmas: Bigger Account, Same Price |  | Limited time | Christmas | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
+| 2026-12-14 | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Limited time | Christmas | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
 | 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% Off | 2026-11-30 23:59 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/ |

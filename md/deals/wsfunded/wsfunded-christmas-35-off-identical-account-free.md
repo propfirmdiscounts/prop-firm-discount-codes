@@ -22,7 +22,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [WSFunded Winter: FLASH Challenge 55% Off at $44.55](https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/) | - | 55% Off | Limited time |
+| [WSFunded Winter: FLASH Challenge 55% Off at $44.55](https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/) | - | 55% Off | Ended |
 | [WSFunded: 60% Off All Instant Accounts, Today Only](https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/) | Flash Sale | 60% Off | 2026-12-03 (ended) |
 | [WSFunded 55% Off All Challenges – Cyber Week Pack](https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/) | Cyber Monday | 55% Off | Ended |
 | [WSFunded Black Friday: 50% Off Instant Accounts](https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/) | Black Friday | 50% Off | Ended |

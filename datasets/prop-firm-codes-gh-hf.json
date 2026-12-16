@@ -246,7 +246,7 @@
                 "Every Challenge; 100% Profit Split, 200% Refund Rate, 300% Cashback In Ft Points"
             ],
             "date_published": "2026-12-14",
-            "date_exp": "2026-12-15",
+            "date_exp": "2026-12-15 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/"
         },
@@ -333,7 +333,7 @@
         "prop_firm": "Goat Funded Trader",
         "slug": "goat-funded-trader",
         "code": "CSV",
-        "discount": "50%",
+        "discount": "55%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
@@ -469,21 +469,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13803,
-            "title": "Third Birthday Account Offer",
+            "deal_id": 13867,
+            "title": "Every Account At 35% Off",
             "offer_type": "coupon",
-            "discount_value": "30%",
+            "discount_value": "35%",
             "scope": [
-                "Every Account"
+                "Every Cfd And Futures Account, All Sizes"
             ],
-            "date_published": "2026-12-11",
-            "date_exp": "2026-12-14 (ended)",
-            "event": "Flash Sale",
-            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/"
+            "date_published": "2026-12-15",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/"
         },
         "deal_count": {
-            "total": 71,
-            "this_year": 37,
+            "total": 72,
+            "this_year": 38,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/aquafunded",
@@ -1432,7 +1432,7 @@
                 "Instant Accounts, One Step Accounts, Futures"
             ],
             "date_published": "2026-12-07",
-            "date_exp": "2026-12-15",
+            "date_exp": "2026-12-15 (ended)",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/"
         },
@@ -1457,21 +1457,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13623,
-            "title": "Evaluations at 40% Off in the December Deal",
+            "deal_id": 13865,
+            "title": "Every Evaluation At 40% Off",
             "offer_type": "coupon",
             "discount_value": "40%",
             "scope": [
-                "Evaluations"
+                "Every Evaluation"
             ],
-            "date_published": "2026-12-06",
-            "date_exp": "2026-12-12 (ended)",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/"
+            "date_published": "2026-12-15",
+            "date_exp": "2026-12-24",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/"
         },
         "deal_count": {
-            "total": 48,
-            "this_year": 23,
+            "total": 49,
+            "this_year": 24,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/atlasfunded",

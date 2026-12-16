@@ -114,7 +114,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-09 | Blue Guardian 40% Off All Accounts December (code PFD) | 40% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/ |
-| 2026-12-08 | Blue Guardian Futures: 40% Off Every Account (code PFD) | 40% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/ |
+| 2026-12-08 | Blue Guardian Futures: 40% Off Every Account (code PFD) | 40% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/ |
 | 2026-12-03 | Blue Guardian: 30% Off All Accounts in December (code PFD) | 30% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-all-accounts-december/ |
 | 2026-12-01 | Blue Guardian: 25% Off All Accounts (code PFD) | 25% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/ |
 | 2026-11-23 | Blue Guardian Black Friday: 35% Off Everything (code PFD) | 35% Off | 2026-11-30 18:59 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/ |

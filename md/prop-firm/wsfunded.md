@@ -22,41 +22,41 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Flash | $10K | $99 | $44.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Flash | $25K | $199 | $89.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Flash | $50K | $299 | $134.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Flash | $100K | $499 | $224.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Instant | $2.5K | $49 | $22.1 | 55% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $79 | $35.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $102 | $45.9 | 55% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $199 | $89.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $299 | $134.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $499 | $224.6 | 55% off | No code required — discount via link |
-| Forex/CFD | Power | $5K | $57.99 | $26.1 | 55% off | No code required — discount via link |
-| Forex/CFD | Power | $10K | $85.99 | $38.7 | 55% off | No code required — discount via link |
-| Forex/CFD | Power | $25K | $189.99 | $85.5 | 55% off | No code required — discount via link |
-| Forex/CFD | Power | $50K | $349.99 | $157.5 | 55% off | No code required — discount via link |
-| Forex/CFD | Power | $100K | $549.99 | $247.5 | 55% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $2.5K | $27 | $12.2 | 55% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $5K | $55 | $24.8 | 55% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $10K | $87 | $39.2 | 55% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $25K | $193 | $86.9 | 55% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $50K | $319 | $143.6 | 55% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $100K | $563 | $253.4 | 55% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $2.5K | $25 | $11.3 | 55% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $5K | $57 | $25.7 | 55% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $10K | $95 | $42.8 | 55% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $25K | $199 | $89.6 | 55% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $50K | $299 | $134.6 | 55% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $100K | $529 | $238.1 | 55% off | No code required — discount via link |
-| Futures | Flex | $25K | $69 | $31.1 | 55% off | No code required — discount via link |
-| Futures | Flex | $50K | $115 | $51.8 | 55% off | No code required — discount via link |
-| Futures | Flex | $100K | $179 | $80.6 | 55% off | No code required — discount via link |
-| Futures | Flex | $150K | $249 | $112.1 | 55% off | No code required — discount via link |
-| Futures | Sprint | $25K | $79 | $35.6 | 55% off | No code required — discount via link |
-| Futures | Sprint | $50K | $129 | $58.1 | 55% off | No code required — discount via link |
-| Futures | Sprint | $100K | $199 | $89.6 | 55% off | No code required — discount via link |
-| Futures | Sprint | $150K | $279 | $125.6 | 55% off | No code required — discount via link |
+| Forex/CFD | Flash | $10K | $99 | $64.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Flash | $25K | $199 | $129.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Flash | $50K | $299 | $194.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Flash | $100K | $499 | $324.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $2.5K | $49 | $31.9 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $79 | $51.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $102 | $66.3 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $199 | $129.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $299 | $194.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $499 | $324.4 | 35% off | No code required — discount via link |
+| Forex/CFD | Power | $5K | $57.99 | $37.7 | 35% off | No code required — discount via link |
+| Forex/CFD | Power | $10K | $85.99 | $55.9 | 35% off | No code required — discount via link |
+| Forex/CFD | Power | $25K | $189.99 | $123.5 | 35% off | No code required — discount via link |
+| Forex/CFD | Power | $50K | $349.99 | $227.5 | 35% off | No code required — discount via link |
+| Forex/CFD | Power | $100K | $549.99 | $357.5 | 35% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $2.5K | $27 | $17.6 | 35% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $5K | $55 | $35.8 | 35% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $10K | $87 | $56.6 | 35% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $25K | $193 | $125.5 | 35% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $50K | $319 | $207.4 | 35% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $100K | $563 | $366 | 35% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $2.5K | $25 | $16.3 | 35% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $5K | $57 | $37.1 | 35% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $10K | $95 | $61.8 | 35% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $25K | $199 | $129.4 | 35% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $50K | $299 | $194.4 | 35% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $100K | $529 | $343.9 | 35% off | No code required — discount via link |
+| Futures | Flex | $25K | $69 | $44.9 | 35% off | No code required — discount via link |
+| Futures | Flex | $50K | $115 | $74.8 | 35% off | No code required — discount via link |
+| Futures | Flex | $100K | $179 | $116.4 | 35% off | No code required — discount via link |
+| Futures | Flex | $150K | $249 | $161.9 | 35% off | No code required — discount via link |
+| Futures | Sprint | $25K | $79 | $51.4 | 35% off | No code required — discount via link |
+| Futures | Sprint | $50K | $129 | $83.9 | 35% off | No code required — discount via link |
+| Futures | Sprint | $100K | $199 | $129.4 | 35% off | No code required — discount via link |
+| Futures | Sprint | $150K | $279 | $181.4 | 35% off | No code required — discount via link |
 
 ## Current deal: WSFunded Christmas 35% Off Plus Identical Free
 
@@ -101,7 +101,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-15 | WSFunded Christmas 35% Off Plus Identical Free | 35% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-35-off-identical-account-free/ |
-| 2026-12-08 | WSFunded Winter: FLASH Challenge 55% Off at $44.55 | 55% Off | Limited time | - | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/ |
+| 2026-12-08 | WSFunded Winter: FLASH Challenge 55% Off at $44.55 | 55% Off | Ended | - | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/ |
 | 2026-12-03 | WSFunded: 60% Off All Instant Accounts, Today Only | 60% Off | 2026-12-03 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
 | 2026-11-30 | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% Off | Ended | Cyber Monday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-27 | WSFunded Black Friday: 50% Off Instant Accounts | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-black-friday-50-off-instant-accounts/ |

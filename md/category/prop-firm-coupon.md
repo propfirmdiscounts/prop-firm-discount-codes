@@ -8,6 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Ment Funding | Ment Funding 35% Off Any Evaluation to 31 Dec | 35% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/ment-funding/ment-funding-35-off-any-evaluation-wallet/ |
 | 2026-12-15 | AquaFunded | AquaFunded Christmas 35% Off Every Account | 35% OFF | Limited time | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/ |
 | 2026-12-15 | Atlas Funded | Atlas Funded Advent Gift 40% Off Evaluations | 40% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/ |
 | 2026-12-15 | WSFunded | WSFunded Christmas 35% Off Plus Identical Free | 35% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-35-off-identical-account-free/ |
@@ -17,17 +18,17 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-15 | RebelsFunding | RebelsFunding $20,000 Account 59% Off for 3 Days | 59% OFF | 2026-12-17 | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/ |
 | 2026-12-15 | Goat Funded Trader | Goat Funded Trader 55% Off Instant Accounts Christmas (code CSV) | 55% OFF | 2026-12-27 | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/ |
 | 2026-12-15 | City Traders Imperium (CTI) | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% OFF | 2026-12-16 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
-| 2026-12-14 | FundingTraders | FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD) | 50% OFF | 2026-12-15 | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/ |
+| 2026-12-14 | FundingTraders | FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD) | 50% OFF | 2026-12-15 (ended) | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/ |
 | 2026-12-14 | Goat Funded Trader | Goat Funded Trader Christmas 50% Off 1-Step and 2-Step (code CSV) | 50% OFF | 2026-12-27 | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/ |
 | 2026-12-14 | TX3 Funding | TX3 Funding TX3mas 35% Off Every Account | 35% OFF | 2026-12-25 | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/ |
 | 2026-12-14 | Funding Your Trades | Funding Your Trades Christmas 50% Off Pro Prime Trio | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/ |
 | 2026-12-14 | The Concept Trading | The Concept Trading Christmas: 40% Off Eligible Programs | 40% OFF | 2026-12-25 | - | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-christmas-40-off-eligible-programs/ |
-| 2026-12-14 | Trade The Pool | Trade The Pool Christmas: Bigger Account, Same Price |  | Limited time | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
 | 2026-12-14 | BrightFunded | BrightFunded Christmas: 30% Off All Challenges | 30% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-30-off-all-challenges/ |
 | 2026-12-14 | Instant Funding | Instant Funding Festive: Double PlusPoints Every Order |  | 2026-12-15 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 | 2026-12-14 | ThinkCapital | ThinkCapital Christmas: 30% Off Plus Free Repeat Account (code PFD) | 30% OFF | 2026-12-30 | PFD | https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/ |
 | 2026-12-14 | AudaCity Capital | AudaCity Capital Christmas: 20% Off All Challenges | 20% OFF | 2026-12-20 | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-all-challenges/ |
 | 2026-12-14 | Finotive Funding | Finotive Funding Holiday Sale: 65% Off Every Account | 65% OFF | 2026-12-23 23:59 | PFDC | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/ |
+| 2026-12-14 | Trade The Pool | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Limited time | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
 | 2026-12-12 | NYS Markets | NYS Markets Discount Increased: 75% Off Accounts (code PFD) | 75% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/ |
 | 2026-12-12 | Forexive | Forexive Christmas: 20% Off All Challenges | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/ |
 | 2026-12-12 | Instant Funding | Instant Funding Festive: 35% Off One-Phase Pro | 35% OFF | 2026-12-13 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
@@ -51,17 +52,17 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-09 | City Traders Imperium (CTI) | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% OFF | 2026-12-10 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
 | 2026-12-09 | Blue Guardian | Blue Guardian 40% Off All Accounts December (code PFD) | 40% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/ |
 | 2026-12-09 | Instant Funding | Instant Funding: 35% Off IF Micro Pro Festive Ticket | 35% OFF | 2026-12-10 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/ |
-| 2026-12-08 | Blue Guardian | Blue Guardian Futures: 40% Off Every Account (code PFD) | 40% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/ |
-| 2026-12-08 | BrightFunded | BrightFunded: 30% Off All Challenges + Free Account | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-30-off-all-challenges-free-account/ |
+| 2026-12-08 | Blue Guardian | Blue Guardian Futures: 40% Off Every Account (code PFD) | 40% OFF | Ended | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/ |
+| 2026-12-08 | BrightFunded | BrightFunded: 30% Off All Challenges + Free Account | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-30-off-all-challenges-free-account/ |
 | 2026-12-08 | CK PropFirm | CK PropFirm 85% Off Challenges – Offer Kept Live | 85% OFF | 2026-12-12 (ended) | - | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/ |
 | 2026-12-08 | RebelsFunding | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% OFF | 2026-12-10 (ended) | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
 | 2026-12-08 | We Get Funded | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 | 2026-12-09 17:59 (ended) | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
-| 2026-12-08 | WSFunded | WSFunded Winter: FLASH Challenge 55% Off at $44.55 | 55% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/ |
+| 2026-12-08 | WSFunded | WSFunded Winter: FLASH Challenge 55% Off at $44.55 | 55% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/ |
 | 2026-12-08 | Tradexprop | Tradexprop Christmas Sale: 40% Off Evaluation Plans | 40% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/tradexprop/tradexprop-holiday-sale-40-off-evaluation-plans/ |
-| 2026-12-08 | FTUK | FTUK New Week Offer: 40% Off All Instant Plans | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
+| 2026-12-08 | FTUK | FTUK New Week Offer: 40% Off All Instant Plans | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
 | 2026-12-07 | BrightFunded | BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD | 40% OFF | 2026-12-07 (ended) | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/ |
 | 2026-12-07 | Funded Trading Plus | Funded Trading Plus: 37.5% Off Instant Funding | 37.5% OFF | Ended | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/ |
-| 2026-12-07 | Finotive Futures | Finotive Futures: 60% Off Instant, 45% Off One Step | 60% OFF | 2026-12-15 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/ |
+| 2026-12-07 | Finotive Futures | Finotive Futures: 60% Off Instant, 45% Off One Step | 60% OFF | 2026-12-15 (ended) | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/ |
 | 2026-12-07 | Goat Funded Trader | Goat Funded Trader: 50% Off Every Instant Account (code CSV) | 50% OFF | Ended | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/ |
 | 2026-12-07 | Goat Funded Trader | Goat Funded Trader: 45% Off Every Evaluation Account (code CSV) | 45% OFF | Ended | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-45-off-evaluations/ |
 | 2026-12-07 | SFX Funded | SFX Funded Christmas: 50% Off All Accounts + BOGO | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-christmas-50-off-all-accounts-bogo/ |
@@ -121,7 +122,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-01 | FundYourFX | FundYourFX December Sale: 60% Off All Plans | 60% OFF | 2026-12-06 (ended) | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/ |
 | 2026-12-01 | Equity Edge | Equity Edge 200K Instant Funded Account For $199 | $199 | Ended | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/ |
 | 2026-12-01 | Equity Edge | Equity Edge 300K Instant Funded Account For $379 | $379 | Ended | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-funded-379/ |
-| 2026-12-01 | Funded Trader Markets | Funded Trader Markets: Up To 75% Off 1-Step & 2-Step | 75% OFF | 2026-12-15 | - | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-up-to-75-off-challenges/ |
+| 2026-12-01 | Funded Trader Markets | Funded Trader Markets: Up To 75% Off 1-Step & 2-Step | 75% OFF | 2026-12-15 (ended) | - | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-up-to-75-off-challenges/ |
 | 2026-12-01 | FTUK | FTUK 50% Off Instant Funding Accounts $5K to $200K | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-funding-accounts/ |
 | 2026-11-30 | PipFarm | PipFarm Perpetuals On Cleo: 80% Off First Challenge | 80% OFF | Ended | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/ |
 | 2026-11-30 | AquaFunded | AquaFunded 35% Off CFD Accounts This Week | 35% OFF | Ended | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/ |

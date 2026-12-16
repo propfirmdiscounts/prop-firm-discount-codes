@@ -22,7 +22,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [FTUK New Week Offer: 40% Off All Instant Plans](https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/) | - | 40% Off | Limited time |
+| [FTUK New Week Offer: 40% Off All Instant Plans](https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/) | - | 40% Off | Ended |
 | [FTUK 50% Off Instant Accounts – 24 Hours Only](https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/) | Flash Sale | 50% Off | 2026-12-04 (ended) |
 | [FTUK Winter Offer: 40% Off All Instant Accounts](https://propfirmdiscount.com/deals/ftuk/ftuk-winter-offer-40-off-all-instant-accounts/) | - | 40% Off | Ended |
 | [FTUK 50% Off Instant Funding Accounts $5K to $200K](https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-funding-accounts/) | - | 50% Off | Ended |

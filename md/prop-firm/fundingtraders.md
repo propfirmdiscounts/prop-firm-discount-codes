@@ -66,12 +66,11 @@ The pricing table covers 39 account options across the Forex/CFD market. Prices 
 | 2-Step Swing | $200K | $1500 | $750 | 50% off | PFD |
 | 2-Step Swing | $500K | $4497 | $2248.5 | 50% off | PFD |
 
-## Current deal: FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD)
+## Most recent deal (ended): FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD)
 
 - Deal last verified: 2026-12-14
-- Deal ends: 2026-12-15
+- Deal ends: 2026-12-15 (ended)
 - Discount: 50% Off
-- Discount code: PFD
 - Applied to: Every challenge; 100% Profit Split, 200% Refund Rate, 300% Cashback in FT Points
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/
@@ -108,7 +107,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-14 | FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD) | 50% Off | 2026-12-15 | Christmas | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/ |
+| 2026-12-14 | FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD) | 50% Off | 2026-12-15 (ended) | Christmas | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/ |
 | 2026-12-01 | FundingTraders Winter: 50% Off All Accounts (code PFD) | 50% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-winter-50-off-free-matching-account/ |
 | 2026-11-30 | FundingTraders Cyber Monday: 70% Off All Accounts (code PFD) | 70% Off | Ended | Cyber Monday | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-70-off-all-accounts/ |
 | 2026-11-26 | FundingTraders Thanksgiving: 70% Off Next Account (code PFD) | 70% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-thanksgiving-70-off-next-account/ |

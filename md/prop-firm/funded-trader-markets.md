@@ -61,12 +61,11 @@ The pricing table covers 38 account options across Forex/CFD and Perps markets. 
 | Perps | One-Step Infinity | $10K | $138 | $34.5 | 75% off | No code required — discount via link |
 | Perps | One-Step Infinity | $20K | $258 | $64.5 | 75% off | No code required — discount via link |
 
-## Current deal: Funded Trader Markets: Up To 75% Off 1-Step & 2-Step
+## Most recent deal (ended): Funded Trader Markets: Up To 75% Off 1-Step & 2-Step
 
 - Deal last verified: 2026-12-01
-- Deal ends: 2026-12-15
+- Deal ends: 2026-12-15 (ended)
 - Discount: 75% Off
-- Discount code: DEC
 - Applied to: 1-Step and 2-Step evaluations up to 75% off; Instant Funding up to 50% off
 - Deal url: https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-up-to-75-off-challenges/
 
@@ -102,4 +101,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | Funded Trader Markets: Up To 75% Off 1-Step & 2-Step | 75% Off | 2026-12-15 | - | - | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-up-to-75-off-challenges/ |
+| 2026-12-01 | Funded Trader Markets: Up To 75% Off 1-Step & 2-Step | 75% Off | 2026-12-15 (ended) | - | - | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-up-to-75-off-challenges/ |

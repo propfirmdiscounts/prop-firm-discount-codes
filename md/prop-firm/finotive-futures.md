@@ -39,12 +39,11 @@ The pricing table covers 12 account options across the Futures market. Prices sh
 | Instant | $100K | $899 | $674.3 | 25% off | PFDC1 |
 | Instant | $150K | $1249 | $936.8 | 25% off | PFDC1 |
 
-## Current deal: Finotive Futures: 60% Off Instant, 45% Off One Step
+## Most recent deal (ended): Finotive Futures: 60% Off Instant, 45% Off One Step
 
 - Deal last verified: 2026-12-07
-- Deal ends: 2026-12-15
+- Deal ends: 2026-12-15 (ended)
 - Discount: 60% Off
-- Discount code: BOGO
 - Applied to: Instant accounts, One Step accounts, futures
 - Deal url: https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/
 
@@ -80,7 +79,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-07 | Finotive Futures: 60% Off Instant, 45% Off One Step | 60% Off | 2026-12-15 | - | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/ |
+| 2026-12-07 | Finotive Futures: 60% Off Instant, 45% Off One Step | 60% Off | 2026-12-15 (ended) | - | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/ |
 | 2026-11-27 | Finotive Futures: 65% Off Instant, 50% Off One Step | 65% Off | 2026-11-29 13:00 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/ |
 | 2026-11-23 | Finotive Futures Black Friday: 60% Off Instant Accounts | 60% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/ |
 | 2026-11-12 | Finotive Futures: 60% Off Instant for New Traders | 60% Off | Ended | - | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-new-traders/ |

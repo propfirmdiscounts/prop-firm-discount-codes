@@ -96,7 +96,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-15 | FTUK Pre-Christmas 50% Off Instant and PRO | 50% Off | 2026-12-18 | Christmas | - | https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/ |
-| 2026-12-08 | FTUK New Week Offer: 40% Off All Instant Plans | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
+| 2026-12-08 | FTUK New Week Offer: 40% Off All Instant Plans | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
 | 2026-12-03 | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% Off | 2026-12-04 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |
 | 2026-12-03 | FTUK Winter Offer: 40% Off All Instant Accounts | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-winter-offer-40-off-all-instant-accounts/ |
 | 2026-12-01 | FTUK 50% Off Instant Funding Accounts $5K to $200K | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-funding-accounts/ |
