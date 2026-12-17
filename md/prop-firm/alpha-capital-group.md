@@ -1,11 +1,11 @@
 # Alpha Capital Group Discount Code
 
-Alpha Capital Group currently lists 53 deals (51 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Alpha Capital Group currently lists 54 deals (52 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Alpha Capital Group is a proprietary trading company set up for traders, by traders! We are looking for profitable traders who can demonstrate an ability to react to the markets, manage risk and be consistent with their trading strategy.
 
 - Prop firm: Alpha Capital Group
-- Deal last verified: 2026-12-11
+- Deal last verified: 2026-12-17
 - Trustpilot score: 4.4/5 (22431 reviews)
 - Official web: alphacapitalgroup.uk
 - Email: support@alphacapitalgroup.uk
@@ -49,40 +49,37 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 | Swing | $200K | $1097 | $713.1 | 35% off | No code required — discount via link |
 | Ops 001 | $100K | $99 | $64.4 | 35% off | No code required — discount via link |
 
-## Current deal: Alpha Capital Group: 35% Off Alpha Pro Plans
+## Current deal: Alpha Capital Group $200K Direct for $197 Door 17
 
-- Deal last verified: 2026-12-11
-- Deal ends: Limited time
-- Discount: 35% Off
-- Discount code: DAY10
-- Applied to: All Alpha Pro Plans
-- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-35-off-alpha-pro-plans-final-call/
+- Deal last verified: 2026-12-17
+- Deal ends: 2026-12-17
+- Discount: Only $197
+- Discount code: DAY17
+- Applied to: Direct account, $200K size, Advent Door 17
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-200k-direct-197-door-17/
 
 ## Alpha Capital Group deal FAQ
 
-**What does the Alpha Capital Group final call include?**
+**What does Alpha Capital Group Door 17 cover?**
 
-It takes 35% off all Alpha Pro Plans. The firm frames the offer as a final last call in a seasonal window, with the saving applied through the deal code at checkout.
+It covers the $200K Direct account at $197 instead of $897, as the Advent Door 17 offer for today, 17 December.
 
-**Which plans does the 35% discount cover?**
+**How much do traders save on entry fee?**
 
-It covers all Alpha Pro Plans. The offer does not extend the cut beyond that line.
+The saving reads $700, from the $897 list price to the $197 Door 17 entry fee.
 
-**When does the offer end?**
+**How long does the Door 17 window run?**
 
-The firm says the offer expires soon. No closing date or closing time is stated, so the final-call wording is the only timing signal attached to the deal.
+It is stated for today only, 17 December, with no closing time zone stated.
 
-**Does the discount change how a plan trades?**
+**How is the reduced entry fee claimed?**
 
-No. The discount reduces the entry cost only. The trading task inside the account stays as it is at full price.
+The campaign code is entered in the checkout code field and the $197 total should show before payment.
 
-**How does this offer compare with November pricing?**
+**Does the lower entry fee change trading rules?**
 
-November ran deeper: 40% off all evaluations for Black Friday on 19 November, plus 40% off all plans at Diwali earlier that month. This final call sits at 35%, scoped to Alpha Pro Plans.
-
-**What kind of firm is Alpha Capital Group?**
-
-It is a proprietary trading company set up for traders, by traders, looking for profitable traders who can react to the markets, manage risk and stay consistent. It holds a 4.4/5 rating from 22,471 reviews as of December 2026, according to Trustpilot.
+No. It lowers entry cost only; profit target, drawdown limits and payout terms stay as set for the account.
 
 ## Deals (last 2 months, newest first)
 
@@ -90,6 +87,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Alpha Capital Group $200K Direct for $197 Door 17 | Only $197 | 2026-12-17 | Christmas | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-200k-direct-197-door-17/ |
 | 2026-12-11 | Alpha Capital Group: 35% Off Alpha Pro Plans | 35% Off | Limited time | - | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-35-off-alpha-pro-plans-final-call/ |
 | 2026-11-19 | Alpha Capital Group: 40% Off All Evaluations | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-evaluations-40-off-black-friday/ |
 | 2026-11-18 | Alpha Capital Group: Direct BOGO Plus 20% Off | 20% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-direct-bogo-black-friday/ |

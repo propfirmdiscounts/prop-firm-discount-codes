@@ -46,12 +46,11 @@ The pricing table covers 23 account options across the Forex/CFD market. Prices 
 | Direct Funding | $40K | $1999 | $1499.3 | 25% off | No code required — discount via link |
 | Direct Funding | $80K | $3999 | $2999.3 | 25% off | No code required — discount via link |
 
-## Current deal: City Traders Imperium 25% Off 1-Step $50K Door 16
+## Most recent deal (ended): City Traders Imperium 25% Off 1-Step $50K Door 16
 
 - Deal last verified: 2026-12-17
-- Deal ends: 2026-12-17 09:00
+- Deal ends: 2026-12-17 09:00 (ended)
 - Discount: 25% Off
-- Discount code: XMAS16
 - Applied to: 1-Step, $50K, Advent calendar, Christmas
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/
@@ -84,7 +83,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | City Traders Imperium 25% Off 1-Step $50K Door 16 | 25% Off | 2026-12-17 09:00 | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/ |
+| 2026-12-17 | City Traders Imperium 25% Off 1-Step $50K Door 16 | 25% Off | 2026-12-17 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/ |
 | 2026-12-15 | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% Off | 2026-12-16 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
 | 2026-12-09 | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% Off | 2026-12-10 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |
 | 2026-12-03 | City Traders Imperium (CTI): 25% Off Instant Funding $5K | 25% Off | 2026-12-04 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-25-off-instant-funding-5k-christmas-day-3/ |

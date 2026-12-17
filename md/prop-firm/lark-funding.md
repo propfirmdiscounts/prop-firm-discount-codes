@@ -1,11 +1,11 @@
 # Lark Funding Discount Code
 
-Lark Funding currently lists 26 deals (18 with discount codes). Compare available promotions below to find the latest savings on Lark Funding challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Lark Funding currently lists 27 deals (18 with discount codes). Compare available promotions below to find the latest savings on Lark Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Demo Prop Trading. Minus The Nonsense.
 
 - Prop firm: Lark Funding
-- Deal last verified: 2026-11-17
+- Deal last verified: 2026-12-17
 - Trustpilot score: 4.2/5 (516 reviews)
 - Official web: larkfunding.com
 - Email: support@larkfunding.com
@@ -43,40 +43,36 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 | 3-Step | $200K | $750 | - | - | No code required — discount via link |
 | Beta | $100K | $329 | - | - | No code required — discount via link |
 
-## Most recent deal (ended): Lark Funding Black Friday: Buy 1, Get 3
+## Current deal: Lark Funding Buy 1 Get 3 Christmas Bundle $25K+
 
-- Deal last verified: 2026-11-17
-- Deal ends: 2026-11-30 23:59 (ended)
+- Deal last verified: 2026-12-17
+- Deal ends: 2026-12-31 23:59
 - Discount: Buy 1 Get 3
-- Applied to: $100K Evaluations (1-Step Max, 1-Step, 3-Step)
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/lark-funding/lark-funding-black-friday-buy-1-get-3/
+- Applied to: 1-Step, 1-Step Max, 3-Step, $25K+ accounts, Christmas Bundle
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/lark-funding/lark-funding-buy-1-get-3-christmas-bundle/
 
 ## Lark Funding deal FAQ
 
-**How does Buy 1, Get 3 work?**
+**What does the Lark Funding Christmas Bundle include?**
 
-Buy one $100K evaluation and you get two $50K bonus evaluations in the same program - three separate accounts for one fee.
+It includes 3 gifts with every eligible $25K+ account: the entry fee refunded back with the first payout, a free $1K Instant account and a Lark Cup seat for 4 to 15 January.
 
-**What does the $100K evaluation cost?**
+**Which Lark Funding accounts are eligible?**
 
-$499 on 3-Step, $719 on 1-Step Max and $999 on 1-Step. The two $50K bonus evaluations are included in that fee.
+Accounts of $25K or larger on 1-Step, 1-Step Max or 3-Step are eligible, for purchases made between 16 and 31 December 2026.
 
-**How does the Win Your Money Back wheel work?**
+**When is the fee refund paid?**
 
-Only Black Friday orders count. The first 10 orders each day (ET) go on the next day's wheel, spun live on YouTube at 11 AM ET. One winner gets a 100% refund of their fee and keeps all three accounts. The 11th order of a day does not qualify.
+The fee refund is paid with the first payout. It is not an upfront reduction at checkout.
 
-**Which days qualify for the wheel?**
+**How does the Lark Cup seat work?**
 
-Orders from 17 to 23 November qualify, with spins running 18 to 24 November. Orders from 24 to 30 November still get Buy 1, Get 3 but do not get a spin.
+The seat is for the Lark Cup running 4 to 15 January, where the winner takes the pot. Seats are limited and the outcome is chance-based.
 
-**Are other account sizes included?**
+**Does the bundle change trading rules?**
 
-No. The purchase is the $100K evaluation only; the bonus evaluations are $50K each.
-
-**Does the promotion change the trading rules?**
-
-No. The bundle changes what the set of accounts costs; the evaluations carry no consistency rules, no trailing drawdown, no news restrictions and no minimum trading days, as stated in the offer.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. All accounts are simulated.
 
 ## Deals (last 2 months, newest first)
 
@@ -84,5 +80,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Lark Funding Buy 1 Get 3 Christmas Bundle $25K+ | Buy 1 Get 3 | 2026-12-31 23:59 | Christmas | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-buy-1-get-3-christmas-bundle/ |
 | 2026-11-17 | Lark Funding Black Friday: Buy 1, Get 3 | Buy 1 Get 3 | 2026-11-30 23:59 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-black-friday-buy-1-get-3/ |
 | 2026-11-02 | Lark Funding Double Up Free Second Account on 30-Day Pass | Free second account | 2026-11-22 (ended) | - | - | https://propfirmdiscount.com/deals/lark-funding/lark-funding-double-up-free-second-account-30-day/ |

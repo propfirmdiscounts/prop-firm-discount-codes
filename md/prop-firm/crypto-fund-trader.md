@@ -1,12 +1,12 @@
 # Crypto Fund Trader Discount Code
 
-The best current Crypto Fund Trader discount is 5% off with code platinum5 at checkout, verified by the PropFirmDiscount team in December 2026. Crypto Fund Trader currently has 10 deals with discount codes.
+The best current Crypto Fund Trader discount is 5% off with code platinum5 at checkout, verified by the PropFirmDiscount team in December 2026. Crypto Fund Trader currently has 11 deals with discount codes.
 
 - Discount code: platinum5
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Crypto Fund Trader
-- Deal last verified: 2026-12-05
+- Deal last verified: 2026-12-17
 - Trustpilot score: 4.2/5 (1127 reviews)
 - Official web: cryptofundtrader.com
 - Email: support@cryptofundtrader.com
@@ -37,39 +37,37 @@ The pricing table covers 12 account options across the Crypto market. Prices sho
 | 2 Phases | $100K | $660 | $627 | 5% off | platinum5 |
 | 2 Phases | $200K | $1250 | $1187.5 | 5% off | platinum5 |
 
-## Most recent deal (ended): Crypto Fund Trader: 10% Off CFT Challenges, 4 Years
+## Current deal: Crypto Fund Trader 20% Off Christmas Roulette
 
-- Deal last verified: 2026-12-05
-- Deal ends: Ended
-- Discount: 10% Off
-- Applied to: All CFT challenges
-- Deal url: https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/
+- Deal last verified: 2026-12-17
+- Deal ends: 2026-12-17
+- Discount: 20% Off
+- Discount code: XMAS
+- Applied to: All accounts, Christmas Roulette, spin tomorrow per account
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/
 
 ## Crypto Fund Trader deal FAQ
 
-**What does the Crypto Fund Trader anniversary offer include?**
+**What does the Crypto Fund Trader Christmas Roulette include?**
 
-The offer takes 10% off all CFT challenges with the deal code at checkout. It also adds a free challenge when the trader reaches payout.
+It starts with 20% Off all accounts today and every account started today earns a free Roulette spin tomorrow.
 
-**Why is Crypto Fund Trader running this celebration?**
+**How many spins can a trader earn?**
 
-The firm is marking 4 years since it says it pioneered crypto prop trading. The anniversary day is 6 December 2026 and the celebration starts early.
+One spin per account started today, with no limit stated. Three accounts started today mean three spins tomorrow.
 
-**Is the free challenge a second discount?**
+**What can the wheel land on?**
 
-No. The free challenge is an entitlement that arrives at the payout milestone. It carries no percentage and is not added on top of the 10%.
+Named prizes include 5% Off to 15% Off all evaluations, 50% Off smaller 2-Step accounts, 25% Off larger 2-Step accounts and free 2-Step accounts up to $200K. Outcomes are chance-based.
 
-**How is the 10% applied?**
+**When does the spin happen?**
 
-Choose a CFT challenge, enter the deal code at checkout and check the reduced total before paying. The free challenge follows later, once payout is reached.
+The spin is tomorrow, 18 December, for accounts started today, 17 December.
 
-**Does the offer state an end date?**
+**Does the lower entry fee change trading rules?**
 
-No end date is stated for the celebration. The terms shown at checkout govern the purchase.
-
-**Does the discount change how a Crypto Fund Trader challenge works?**
-
-No. The discount lowers the entry price only. The challenge rules stay the same and the trading risk is unchanged.
+No. It lowers entry cost only; profit target, drawdown limits and payout terms stay as set for the account.
 
 ## Deals (last 2 months, newest first)
 
@@ -77,6 +75,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Crypto Fund Trader 20% Off Christmas Roulette | 20% Off | 2026-12-17 | Christmas | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/ |
 | 2026-12-05 | Crypto Fund Trader: 10% Off CFT Challenges, 4 Years | 10% Off | Ended | - | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/ |
 | 2026-11-30 | Crypto Fund Trader Cyber Monday: Up to 40% Off Accounts | 40% Off | 2026-11-30 18:59 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/ |
 | 2026-11-26 | Crypto Fund Trader Black Friday: 30% Off All Challenges | 30% Off | 2026-11-29 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/ |

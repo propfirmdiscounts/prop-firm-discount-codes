@@ -1,6 +1,6 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 52 deals (50 with discount codes).
+The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 53 deals (51 with discount codes).
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
 
@@ -8,7 +8,7 @@ The best current Instant Funding discount is 20% off with code PFD at checkout, 
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Instant Funding
-- Deal last verified: 2026-12-16
+- Deal last verified: 2026-12-17
 - Trustpilot score: 2.8/5 (4382 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
@@ -70,41 +70,37 @@ The pricing table covers 43 account options across the Forex/CFD market. Prices 
 | Activation (Pass Now Pay Later) | $50K | $417 | $333.6 | 20% off | PFD |
 | Activation (Pass Now Pay Later) | $100K | $703 | $562.4 | 20% off | PFD |
 
-## Current deal: Instant Funding 20% Off PNPL Step 2 Activation
+## Current deal: Instant Funding 40% Off Festive Final Ticket
 
-- Deal last verified: 2026-12-16
+- Deal last verified: 2026-12-17
 - Deal ends: 2026-12-24
-- Discount: 20% Off
-- Discount code: PASS20
-- Applied to: PNPL Step 2 activation fees, $5K to $100K, after purchasing and passing Step 1
+- Discount: 40% Off
+- Discount code: JOY8
+- Applied to: All programmes except PNPL and Evolve
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/
+- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/
 
 ## Instant Funding deal FAQ
 
-**What does Festive Offer No. 14 cover?**
+**What does the Instant Funding final festive offer cover?**
 
-It covers eligible PNPL Step 2 activation fees at 20% Off, completed by 24 December 2026.
+It covers all programmes at 40% Off except PNPL and Evolve, as Festive Offer No. 15, the final ticket in the series.
 
-**What must happen before the discount can be used?**
+**How long does the window run?**
 
-The PNPL Step 1 Challenge must be purchased and successfully passed, reaching the 2% simulated profit target in a single phase.
+It runs until 24 December 2026. The firm states there is no new ticket tomorrow, so this closing offer stays open to that date.
 
-**Does it apply to Step 1 purchases?**
+**Are there any limits at checkout?**
 
-No. The discount is for the Step 2 activation fee and does not apply to Step 1 purchases.
+One promo code applies per order. Confirm the 40% Off reduction shows in the total before completing payment.
 
-**What if Step 1 is already passed?**
+**Which programmes are excluded?**
 
-Head to the dashboard and use the offer on the eligible Step 2 activation fee, checking the discount before payment.
+PNPL and Evolve are excluded from this rate. Every other programme is in scope, subject to account rules and payout requirements.
 
-**What are the reduced activation fees?**
+**Does the discount change trading rules?**
 
-Fees run from $68.00 at $5K to $559.20 at $100K, against list fees of $85 to $699.
-
-**What is issued after activation?**
-
-Once the activation fee is paid, the simulated funded account is issued under the published terms.
+No. It lowers entry fee only; account rules, drawdown limits and payout requirements stay as set and trading takes place in a simulated environment.
 
 ## Deals (last 2 months, newest first)
 
@@ -112,6 +108,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Instant Funding 40% Off Festive Final Ticket | 40% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/ |
 | 2026-12-16 | Instant Funding 20% Off PNPL Step 2 Activation | 20% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/ |
 | 2026-12-15 | Instant Funding Micro Pro and Lite 40% Off | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/ |
 | 2026-12-14 | Instant Funding Festive: Double PlusPoints Every Order | doubles PlusPoints | 2026-12-15 04:00 (ended) | Christmas | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |

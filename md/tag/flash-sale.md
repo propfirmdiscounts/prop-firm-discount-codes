@@ -2,16 +2,22 @@
 
 Explore **prop firm flash sale deals** from leading proprietary trading firms. This collection features limited-time discounts, special promotions, and exclusive offers across Forex, Futures, and Instant Funding programs. Browse current and past flash sales to discover promotional opportunities and see which firms have offered the biggest discounts.
 
-As of 2026-12-17, the biggest offers this month: 70% OFF with code WELCOME70 at Purdia Capital, 59% OFF with code REBELS20K at RebelsFunding, 50% OFF with code WELCOME50 at Sure Leverage Funding, 50% OFF with code SANTA50 at FTUK, and 50% OFF with code PFD at FundingTraders.
+As of 2026-12-16, the biggest offers this month: 77% OFF with code SNOWFLAKE at PipFarm, 70% OFF with code WELCOME70 at Purdia Capital, 59% OFF with code REBELS20K at RebelsFunding, 50% OFF with code WELCOME50 at Sure Leverage Funding, and 50% OFF with code SANTA50 at FTUK.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Funded Trading Plus | Funded Trading Plus 40% Off Festive Flash Sale | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/ |
+| 2026-12-17 | Crypto Fund Trader | Crypto Fund Trader 20% Off Christmas Roulette | 20% OFF | 2026-12-17 | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/ |
+| 2026-12-17 | Alpha Capital Group | Alpha Capital Group $200K Direct for $197 Door 17 | Only $197 | 2026-12-17 | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-200k-direct-197-door-17/ |
+| 2026-12-17 | Blue Guardian | Blue Guardian 45% Off Zero 5-Pack Christmas Day 4 (code PFD) | 45% OFF | 2026-12-17 | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/ |
 | 2026-12-17 | Purdia Capital | Purdia Capital 70% Off First $25K Instant Funding | 70% OFF | 2026-12-18 23:59 | - | https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/ |
-| 2026-12-17 | City Traders Imperium (CTI) | City Traders Imperium 25% Off 1-Step $50K Door 16 | 25% OFF | 2026-12-17 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/ |
+| 2026-12-17 | City Traders Imperium (CTI) | City Traders Imperium 25% Off 1-Step $50K Door 16 | 25% OFF | 2026-12-17 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/ |
 | 2026-12-17 | Sure Leverage Funding | Sure Leverage Funding 50% Off First Account Christmas | 50% OFF | 2026-12-16 (ended) | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-first-account-christmas/ |
+| 2026-12-16 | PipFarm | PipFarm 77% Off $50K Pay With Profits $11 | 77% OFF | 2026-12-18 07:00 | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/ |
 | 2026-12-16 | AquaFunded | AquaFunded $2.5K Instant Account for $10 Flash Sale | Only $10 | 2026-12-17 | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/ |
+| 2026-12-16 | PipFarm | PipFarm $50K Instant Account for $99 Secret Santa | Only $99 | 2026-12-17 07:00 (ended) | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-50k-instant-account-99-secret-santa/ |
 | 2026-12-15 | FTUK | FTUK Pre-Christmas 50% Off Instant and PRO | 50% OFF | 2026-12-18 | - | https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/ |
 | 2026-12-15 | RebelsFunding | RebelsFunding $20,000 Account 59% Off for 3 Days | 59% OFF | 2026-12-17 | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/ |
 | 2026-12-15 | City Traders Imperium (CTI) | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% OFF | 2026-12-16 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
@@ -32,12 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-08 | We Get Funded | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 | 2026-12-09 17:59 (ended) | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
 | 2026-12-07 | BrightFunded | BrightFunded Cyber Week: 40% Off Futures, 25% Off CFD | 40% OFF | 2026-12-07 (ended) | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-week-40-off-futures-25-off-cfd/ |
 | 2026-12-07 | NYS Markets | NYS Markets Final 24 Hours: 70% Off (code PFD) | 70% OFF | 2026-12-08 (ended) | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-final-24-hours-70-off-accounts/ |
-| 2026-12-06 | Instant Funding | Instant Funding: 45% Off Lite Accounts in Festive Ticket | 45% OFF | 2026-12-07 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/ |
-| 2026-12-05 | Instant Funding | Instant Funding: 45% Off Instant Funding Pro Today | 45% OFF | 2026-12-06 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/ |
-| 2026-12-04 | Instant Funding | Instant Funding: Buy 3 IF Pro Accounts, Get 1 Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/ |
-| 2026-12-04 | Blueberry Funded | Blueberry Funded 20% Off Synthetic Indices Challenges | 20% OFF | 2026-12-06 (ended) | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-20-off-synthetic-indices-challenges/ |
-| 2026-12-03 | My Funded Futures | My Funded Futures: 15% Off Every Direct Account | 15% OFF | 2026-12-03 17:00 (ended) | - | https://propfirmdiscount.com/deals/my-funded-futures/my-funded-futures-15-off-direct-accounts-flash-sale/ |
-| 2026-12-03 | FTUK | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% OFF | 2026-12-04 (ended) | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |
 
 ## About this archive
 

@@ -1,11 +1,11 @@
 # Take Profit Trader Discount Code
 
-Take Profit Trader currently lists 4 deals with discount code. Compare available promotions below to find the latest savings on Take Profit Trader challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Take Profit Trader currently lists 5 deals (4 with discount codes). Compare available promotions below to find the latest savings on Take Profit Trader challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > We fund futures traders. We’re a no-nonsense futures funding company with helpful 24/5 live trader support and an industry-leading payout program which allows you to get paid from day-one of your PRO account. Progress on your trading journey with us to live market PRO+ accounts and 90% profit splits. Come trade futures with the TPT team!
 
 - Prop firm: Take Profit Trader
-- Deal last verified: 2026-11-03
+- Deal last verified: 2026-12-17
 - Trustpilot score: 4.4/5 (11597 reviews)
 - Official web: takeprofittrader.com
 - Email: support@takeprofittrader.com
@@ -32,40 +32,36 @@ The pricing table covers 9 account options across the Futures market. Prices sho
 | EOD | $50K | $339 | $169.5 | 50% off | No code required — discount via link |
 | EOD | $150K | $629 | $314.5 | 50% off | No code required — discount via link |
 
-## Most recent deal (ended): Take Profit Trader Black Friday 50% Off Test Accounts
+## Current deal: Take Profit Trader Advent Free PRO Account Door 1
 
-- Deal last verified: 2026-11-03
-- Deal ends: 2026-11-09 (ended)
-- Discount: 50% Off
-- Applied to: Test accounts (evaluation accounts), new accounts
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-black-friday-50-off-test-accounts/
+- Deal last verified: 2026-12-17
+- Deal ends: 2026-12-24
+- Discount: Free PRO Account
+- Applied to: PRO account, Advent series, Discord #giveaways entry
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-advent-free-pro-account-door-1/
 
 ## Take Profit Trader deal FAQ
 
-**What discount does Take Profit Trader offer in the Early Black Friday Flash Sale?**
+**What does Take Profit Trader Advent Door 1 offer?**
 
-Take Profit Trader offers 50% off test accounts with no activation fee on the same accounts. The two savings form one promotion on the same purchase.
+Door 1 gives away a free PRO account as the first of 7 Advent doors running from 18 to 24 December.
 
-**Is there an activation fee on Take Profit Trader test accounts in this sale?**
+**How do traders enter Door 1?**
 
-No. Test accounts in this promotion carry no activation fee alongside the 50% discount. No other fee figure is stated for this promotion.
+Join the Discord, find the Door 1 thread in #giveaways and reply in that thread before midnight ET.
 
-**How many new Take Profit Trader accounts can be created under this promotion?**
+**When are winners announced?**
 
-There is no limit to the number of new accounts that can be created under this promotion. Every new account receives the same 50% saving with no activation fee.
+Winners are announced the next morning after each door and some doors carry multiple winners.
 
-**When does the Take Profit Trader flash sale end?**
+**Is the free PRO account guaranteed?**
 
-The flash sale ends Monday, November 9th. After that date the sale pricing stops being available at purchase and standard pricing resumes.
+No. Entry is chance-based and PRO account rules, drawdown limits and payout terms still apply.
 
-**Do the Take Profit Trader benefits stay on the account after a reset?**
+**Where do the remaining doors appear?**
 
-Yes. The stated benefits stay attached to each active account for its life, whether the trader passes or resets the account.
-
-**Does the Take Profit Trader discount reduce trading risk?**
-
-No. The promotion lowers purchase pricing and waives the activation fee only. Trading rules and drawdown limits stay as set and trading risk is not reduced.
+Daily reveals run on X, Instagram and Discord through 24 December, each with its own entry before midnight ET.
 
 ## Deals (last 2 months, newest first)
 
@@ -73,4 +69,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Take Profit Trader Advent Free PRO Account Door 1 | Free PRO Account | 2026-12-24 | Christmas | No Code Required | https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-advent-free-pro-account-door-1/ |
 | 2026-11-03 | Take Profit Trader Black Friday 50% Off Test Accounts | 50% Off | 2026-11-09 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-black-friday-50-off-test-accounts/ |
