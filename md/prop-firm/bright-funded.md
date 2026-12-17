@@ -22,26 +22,26 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Daily | $5K | $49 | $34.3 | 30% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $10K | $97 | $67.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $25K | $197 | $137.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $50K | $297 | $207.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $100K | $497 | $347.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $200K | $997 | $697.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 2-Step Bright | $5K | $47 | $32.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 2-Step Bright | $10K | $87 | $60.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 2-Step Bright | $25K | $187 | $130.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 2-Step Bright | $50K | $277 | $193.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 2-Step Bright | $100K | $477 | $333.9 | 30% off | No code required — discount via link |
-| Forex/CFD | 2-Step Bright | $200K | $947 | $662.9 | 30% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $45 | $31.5 | 30% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $85 | $59.5 | 30% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $177 | $123.9 | 30% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $267 | $186.9 | 30% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $457 | $319.9 | 30% off | No code required — discount via link |
-| Forex/CFD | Instant | $200K | $897 | $627.9 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $5K | $49 | $34.30 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $10K | $97 | $67.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $25K | $197 | $137.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $50K | $297 | $207.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $100K | $497 | $347.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $200K | $997 | $697.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Bright | $5K | $47 | $32.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Bright | $10K | $87 | $60.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Bright | $25K | $187 | $130.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Bright | $50K | $277 | $193.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Bright | $100K | $477 | $333.90 | 30% off | No code required — discount via link |
+| Forex/CFD | 2-Step Bright | $200K | $947 | $662.90 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $45 | $31.50 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $85 | $59.50 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $177 | $123.90 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $267 | $186.90 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $457 | $319.90 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant | $200K | $897 | $627.90 | 30% off | No code required — discount via link |
 | Futures | BrightPlus | $25K | $120 | $84 | 30% off | No code required — discount via link |
-| Futures | BrightPlus | $50K | $165 | $115.5 | 30% off | No code required — discount via link |
+| Futures | BrightPlus | $50K | $165 | $115.50 | 30% off | No code required — discount via link |
 | Futures | BrightPlus | $100K | $280 | $196 | 30% off | No code required — discount via link |
 | Futures | BrightPlus | $150K | $380 | $266 | 30% off | No code required — discount via link |
 | Futures | BrightCore | $25K | $130 | $91 | 30% off | No code required — discount via link |

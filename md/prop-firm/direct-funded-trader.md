@@ -26,18 +26,18 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Evaluation | $5K | $31 | $15.5 | 50% off | PFD |
-| Evaluation | $10K | $27 | $13.5 | 50% off | PFD |
+| Evaluation | $5K | $31 | $15.50 | 50% off | PFD |
+| Evaluation | $10K | $27 | $13.50 | 50% off | PFD |
 | Evaluation | $15K | $100 | $50 | 50% off | PFD |
-| Evaluation | $25K | $199 | $99.5 | 50% off | PFD |
-| Evaluation | $50K | $299 | $149.5 | 50% off | PFD |
-| Evaluation | $100K | $479 | $239.5 | 50% off | PFD |
-| Evaluation | $200K | $979 | $489.5 | 50% off | PFD |
+| Evaluation | $25K | $199 | $99.50 | 50% off | PFD |
+| Evaluation | $50K | $299 | $149.50 | 50% off | PFD |
+| Evaluation | $100K | $479 | $239.50 | 50% off | PFD |
+| Evaluation | $200K | $979 | $489.50 | 50% off | PFD |
 | Turbo | $15K | $80 | $40 | 50% off | PFD |
-| Turbo | $25K | $159.20 | $79.6 | 50% off | PFD |
-| Turbo | $50K | $239.20 | $119.6 | 50% off | PFD |
-| Turbo | $100K | $383.20 | $191.6 | 50% off | PFD |
-| Turbo | $200K | $783.20 | $391.6 | 50% off | PFD |
+| Turbo | $25K | $159.20 | $79.60 | 50% off | PFD |
+| Turbo | $50K | $239.20 | $119.60 | 50% off | PFD |
+| Turbo | $100K | $383.20 | $191.60 | 50% off | PFD |
+| Turbo | $200K | $783.20 | $391.60 | 50% off | PFD |
 | Fast Funding Standard | $15K | $150 | $75 | 50% off | PFD |
 | Fast Funding Standard | $25K | $280 | $140 | 50% off | PFD |
 | Fast Funding Standard | $50K | $350 | $175 | 50% off | PFD |

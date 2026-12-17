@@ -30,13 +30,13 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 | Trader Career Path® | $50K | $190 | $95 | 50% off | PFD |
 | Trader Career Path® | $100K | $350 | $175 | 50% off | PFD |
 | The Gauntlet Mini™ | $50K | $170 | $85 | 50% off | PFD |
-| The Gauntlet Mini™ | $100K | $315 | $157.5 | 50% off | PFD |
-| The Gauntlet Mini™ | $150K | $375 | $187.5 | 50% off | PFD |
+| The Gauntlet Mini™ | $100K | $315 | $157.50 | 50% off | PFD |
+| The Gauntlet Mini™ | $150K | $375 | $187.50 | 50% off | PFD |
 | The Gauntlet Mini™ | $200K | $550 | $275 | 50% off | PFD |
-| Access | $25K | $109 | $54.5 | 50% off | PFD |
-| Access | $50K | $165 | $82.5 | 50% off | PFD |
-| Access | $100K | $265 | $132.5 | 50% off | PFD |
-| Access | $150K | $369 | $184.5 | 50% off | PFD |
+| Access | $25K | $109 | $54.50 | 50% off | PFD |
+| Access | $50K | $165 | $82.50 | 50% off | PFD |
+| Access | $100K | $265 | $132.50 | 50% off | PFD |
+| Access | $150K | $369 | $184.50 | 50% off | PFD |
 
 ## Most recent deal (ended): Earn2Trade Black Week: Up to 70% Off (code PFD)
 

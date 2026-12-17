@@ -26,52 +26,52 @@ The pricing table covers 46 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Legacy 1 Step | $2.5K | $24 | $19.2 | 20% off | PFD |
-| Legacy 1 Step | $5K | $29 | $23.2 | 20% off | PFD |
-| Legacy 1 Step | $10K | $54 | $43.2 | 20% off | PFD |
-| Legacy 1 Step | $25K | $128 | $102.4 | 20% off | PFD |
-| Legacy 1 Step | $50K | $278 | $222.4 | 20% off | PFD |
-| Legacy 1 Step | $100K | $526 | $420.8 | 20% off | PFD |
+| Legacy 1 Step | $2.5K | $24 | $19.20 | 20% off | PFD |
+| Legacy 1 Step | $5K | $29 | $23.20 | 20% off | PFD |
+| Legacy 1 Step | $10K | $54 | $43.20 | 20% off | PFD |
+| Legacy 1 Step | $25K | $128 | $102.40 | 20% off | PFD |
+| Legacy 1 Step | $50K | $278 | $222.40 | 20% off | PFD |
+| Legacy 1 Step | $100K | $526 | $420.80 | 20% off | PFD |
 | Legacy 2 Step | $2.5K | $25 | $20 | 20% off | PFD |
-| Legacy 2 Step | $5K | $32 | $25.6 | 20% off | PFD |
-| Legacy 2 Step | $10K | $59 | $47.2 | 20% off | PFD |
-| Legacy 2 Step | $25K | $153 | $122.4 | 20% off | PFD |
-| Legacy 2 Step | $50K | $296 | $236.8 | 20% off | PFD |
-| Legacy 2 Step | $100K | $549 | $439.2 | 20% off | PFD |
+| Legacy 2 Step | $5K | $32 | $25.60 | 20% off | PFD |
+| Legacy 2 Step | $10K | $59 | $47.20 | 20% off | PFD |
+| Legacy 2 Step | $25K | $153 | $122.40 | 20% off | PFD |
+| Legacy 2 Step | $50K | $296 | $236.80 | 20% off | PFD |
+| Legacy 2 Step | $100K | $549 | $439.20 | 20% off | PFD |
 | Swift 1 Step | $2.5K | $15 | $12 | 20% off | PFD |
-| Swift 1 Step | $5K | $19 | $15.2 | 20% off | PFD |
-| Swift 1 Step | $10K | $42 | $33.6 | 20% off | PFD |
-| Swift 1 Step | $25K | $117 | $93.6 | 20% off | PFD |
-| Swift 1 Step | $50K | $257 | $205.6 | 20% off | PFD |
-| Swift 1 Step | $100K | $407 | $325.6 | 20% off | PFD |
-| Swift 2 Step | $2.5K | $18 | $14.4 | 20% off | PFD |
-| Swift 2 Step | $5K | $22 | $17.6 | 20% off | PFD |
-| Swift 2 Step | $10K | $46 | $36.8 | 20% off | PFD |
-| Swift 2 Step | $25K | $142 | $113.6 | 20% off | PFD |
-| Swift 2 Step | $50K | $274 | $219.2 | 20% off | PFD |
-| Swift 2 Step | $100K | $472 | $377.6 | 20% off | PFD |
-| Instant | $2.5K | $24 | $19.2 | 20% off | PFD |
+| Swift 1 Step | $5K | $19 | $15.20 | 20% off | PFD |
+| Swift 1 Step | $10K | $42 | $33.60 | 20% off | PFD |
+| Swift 1 Step | $25K | $117 | $93.60 | 20% off | PFD |
+| Swift 1 Step | $50K | $257 | $205.60 | 20% off | PFD |
+| Swift 1 Step | $100K | $407 | $325.60 | 20% off | PFD |
+| Swift 2 Step | $2.5K | $18 | $14.40 | 20% off | PFD |
+| Swift 2 Step | $5K | $22 | $17.60 | 20% off | PFD |
+| Swift 2 Step | $10K | $46 | $36.80 | 20% off | PFD |
+| Swift 2 Step | $25K | $142 | $113.60 | 20% off | PFD |
+| Swift 2 Step | $50K | $274 | $219.20 | 20% off | PFD |
+| Swift 2 Step | $100K | $472 | $377.60 | 20% off | PFD |
+| Instant | $2.5K | $24 | $19.20 | 20% off | PFD |
 | Instant | $5K | $50 | $40 | 20% off | PFD |
 | Instant | $10K | $75 | $60 | 20% off | PFD |
-| Instant | $25K | $151 | $120.8 | 20% off | PFD |
+| Instant | $25K | $151 | $120.80 | 20% off | PFD |
 | Instant | $50K | $175 | $140 | 20% off | PFD |
 | Instant | $100K | $305 | $244 | 20% off | PFD |
 | Instant | $200K | $605 | $484 | 20% off | PFD |
-| Instant | $300K | $899 | $719.2 | 20% off | PFD |
+| Instant | $300K | $899 | $719.20 | 20% off | PFD |
 | Flagship 1 Step | $2.5K | $35 | $28 | 20% off | PFD |
 | Flagship 1 Step | $5K | $55 | $44 | 20% off | PFD |
-| Flagship 1 Step | $10K | $98 | $78.4 | 20% off | PFD |
-| Flagship 1 Step | $25K | $198 | $158.4 | 20% off | PFD |
+| Flagship 1 Step | $10K | $98 | $78.40 | 20% off | PFD |
+| Flagship 1 Step | $25K | $198 | $158.40 | 20% off | PFD |
 | Flagship 1 Step | $50K | $315 | $252 | 20% off | PFD |
 | Flagship 1 Step | $100K | $550 | $440 | 20% off | PFD |
-| Flagship 1 Step | $200K | $1099 | $879.2 | 20% off | PFD |
+| Flagship 1 Step | $200K | $1,099 | $879.20 | 20% off | PFD |
 | Flagship 2 Step | $2.5K | $40 | $32 | 20% off | PFD |
 | Flagship 2 Step | $5K | $60 | $48 | 20% off | PFD |
 | Flagship 2 Step | $10K | $105 | $84 | 20% off | PFD |
 | Flagship 2 Step | $25K | $205 | $164 | 20% off | PFD |
 | Flagship 2 Step | $50K | $325 | $260 | 20% off | PFD |
 | Flagship 2 Step | $100K | $565 | $452 | 20% off | PFD |
-| Flagship 2 Step | $200K | $1125 | $900 | 20% off | PFD |
+| Flagship 2 Step | $200K | $1,125 | $900 | 20% off | PFD |
 
 ## Most recent deal (ended): Equity Edge: 50% Off All Plans, Instant From $40
 

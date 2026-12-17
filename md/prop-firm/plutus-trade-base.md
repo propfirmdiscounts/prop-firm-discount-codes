@@ -22,27 +22,27 @@ The pricing table covers 21 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1 Step Freedom | $10K | $98 | $39.2 | 60% off | No code required — discount via link |
-| 1 Step Freedom | $20K | $198 | $79.2 | 60% off | No code required — discount via link |
-| 1 Step Freedom | $50K | $398 | $159.2 | 60% off | No code required — discount via link |
-| 1 Step Freedom | $100K | $598 | $239.2 | 60% off | No code required — discount via link |
-| 1 Step Lightning | $20K | $157 | $62.8 | 60% off | No code required — discount via link |
-| 1 Step Lightning | $50K | $207 | $82.8 | 60% off | No code required — discount via link |
-| 1 Step Lightning | $100K | $247 | $98.8 | 60% off | No code required — discount via link |
-| 1 Step Lightning | $200K | $397 | $158.8 | 60% off | No code required — discount via link |
-| 1 Step Lightning | $500K | $647 | $258.8 | 60% off | No code required — discount via link |
-| Adventure | $500K | $199 | $79.6 | 60% off | No code required — discount via link |
-| 2 Step Challenge | $5K | $98 | $39.2 | 60% off | No code required — discount via link |
-| 2 Step Challenge | $10K | $238 | $95.2 | 60% off | No code required — discount via link |
+| 1 Step Freedom | $10K | $98 | $39.20 | 60% off | No code required — discount via link |
+| 1 Step Freedom | $20K | $198 | $79.20 | 60% off | No code required — discount via link |
+| 1 Step Freedom | $50K | $398 | $159.20 | 60% off | No code required — discount via link |
+| 1 Step Freedom | $100K | $598 | $239.20 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $20K | $157 | $62.80 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $50K | $207 | $82.80 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $100K | $247 | $98.80 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $200K | $397 | $158.80 | 60% off | No code required — discount via link |
+| 1 Step Lightning | $500K | $647 | $258.80 | 60% off | No code required — discount via link |
+| Adventure | $500K | $199 | $79.60 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $5K | $98 | $39.20 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $10K | $238 | $95.20 | 60% off | No code required — discount via link |
 | 2 Step Challenge | $20K | $400 | $160 | 60% off | No code required — discount via link |
-| 2 Step Challenge | $50K | $749 | $299.6 | 60% off | No code required — discount via link |
-| 2 Step Challenge | $100K | $749 | $299.6 | 60% off | No code required — discount via link |
-| 2 Step Challenge | $200K | $1202 | $480.8 | 60% off | No code required — discount via link |
-| Instant | $5K | $328 | $131.2 | 60% off | No code required — discount via link |
-| Instant | $20K | $1198 | $479.2 | 60% off | No code required — discount via link |
-| Instant | $50K | $1650 | $660 | 60% off | No code required — discount via link |
-| Instant | $100K | $628 | $251.2 | 60% off | No code required — discount via link |
-| Instant | $200K | $1650 | $660 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $50K | $749 | $299.60 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $100K | $749 | $299.60 | 60% off | No code required — discount via link |
+| 2 Step Challenge | $200K | $1,202 | $480.80 | 60% off | No code required — discount via link |
+| Instant | $5K | $328 | $131.20 | 60% off | No code required — discount via link |
+| Instant | $20K | $1,198 | $479.20 | 60% off | No code required — discount via link |
+| Instant | $50K | $1,650 | $660 | 60% off | No code required — discount via link |
+| Instant | $100K | $628 | $251.20 | 60% off | No code required — discount via link |
+| Instant | $200K | $1,650 | $660 | 60% off | No code required — discount via link |
 
 ## Most recent deal (ended): Plutus Trade Base Black Friday: 60% Off Every Challenge
 

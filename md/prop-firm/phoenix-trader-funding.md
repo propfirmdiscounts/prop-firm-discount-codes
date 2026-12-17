@@ -26,14 +26,14 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Classic | $25K | $89 | $62.3 | 30% off | PFD |
-| Classic | $50K | $128 | $89.6 | 30% off | PFD |
-| Classic | $100K | $269 | $188.3 | 30% off | PFD |
-| Daily | $10K | $99 | $69.3 | 30% off | PFD |
-| Daily | $25K | $169 | $118.3 | 30% off | PFD |
-| Spark | $10K | $73 | $51.1 | 30% off | PFD |
-| Spark | $25K | $103 | $72.1 | 30% off | PFD |
-| Merit | $2K | $69 | $48.3 | 30% off | PFD |
+| Classic | $25K | $89 | $62.30 | 30% off | PFD |
+| Classic | $50K | $128 | $89.60 | 30% off | PFD |
+| Classic | $100K | $269 | $188.30 | 30% off | PFD |
+| Daily | $10K | $99 | $69.30 | 30% off | PFD |
+| Daily | $25K | $169 | $118.30 | 30% off | PFD |
+| Spark | $10K | $73 | $51.10 | 30% off | PFD |
+| Spark | $25K | $103 | $72.10 | 30% off | PFD |
+| Merit | $2K | $69 | $48.30 | 30% off | PFD |
 
 ## Current deal: Phoenix Trader Funding Christmas Rush 30% Off (code PFD)
 

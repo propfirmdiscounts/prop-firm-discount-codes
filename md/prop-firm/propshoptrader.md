@@ -22,45 +22,45 @@ The pricing table covers 39 account options across Futures, Stocks, Forex/CFD an
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Futures | Pro | $25K | $109 | $54.5 | 50% off | No code required — discount via link |
-| Futures | Pro | $50K | $169 | $84.5 | 50% off | No code required — discount via link |
-| Futures | Pro | $100K | $269 | $134.5 | 50% off | No code required — discount via link |
-| Futures | Pro | $150K | $365 | $182.5 | 50% off | No code required — discount via link |
-| Futures | Flex | $25K | $79 | $39.5 | 50% off | No code required — discount via link |
-| Futures | Flex | $50K | $139 | $69.5 | 50% off | No code required — discount via link |
-| Futures | Flex | $100K | $259 | $129.5 | 50% off | No code required — discount via link |
-| Futures | Flex | $150K | $375 | $187.5 | 50% off | No code required — discount via link |
-| Futures | Direct | $25K | $329 | $164.5 | 50% off | No code required — discount via link |
-| Futures | Direct | $50K | $515 | $257.5 | 50% off | No code required — discount via link |
+| Futures | Pro | $25K | $109 | $54.50 | 50% off | No code required — discount via link |
+| Futures | Pro | $50K | $169 | $84.50 | 50% off | No code required — discount via link |
+| Futures | Pro | $100K | $269 | $134.50 | 50% off | No code required — discount via link |
+| Futures | Pro | $150K | $365 | $182.50 | 50% off | No code required — discount via link |
+| Futures | Flex | $25K | $79 | $39.50 | 50% off | No code required — discount via link |
+| Futures | Flex | $50K | $139 | $69.50 | 50% off | No code required — discount via link |
+| Futures | Flex | $100K | $259 | $129.50 | 50% off | No code required — discount via link |
+| Futures | Flex | $150K | $375 | $187.50 | 50% off | No code required — discount via link |
+| Futures | Direct | $25K | $329 | $164.50 | 50% off | No code required — discount via link |
+| Futures | Direct | $50K | $515 | $257.50 | 50% off | No code required — discount via link |
 | Futures | Direct | $100K | $700 | $350 | 50% off | No code required — discount via link |
 | Futures | Direct | $150K | $836 | $418 | 50% off | No code required — discount via link |
-| Stocks | Equities One-step Assessment | $25K | $215 | $107.5 | 50% off | No code required — discount via link |
-| Stocks | Equities One-step Assessment | $50K | $429 | $214.5 | 50% off | No code required — discount via link |
-| Stocks | Equities One-step Assessment | $100K | $859 | $429.5 | 50% off | No code required — discount via link |
-| Stocks | Equities One-step Assessment | $150K | $1429 | $714.5 | 50% off | No code required — discount via link |
+| Stocks | Equities One-step Assessment | $25K | $215 | $107.50 | 50% off | No code required — discount via link |
+| Stocks | Equities One-step Assessment | $50K | $429 | $214.50 | 50% off | No code required — discount via link |
+| Stocks | Equities One-step Assessment | $100K | $859 | $429.50 | 50% off | No code required — discount via link |
+| Stocks | Equities One-step Assessment | $150K | $1,429 | $714.50 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD One Step | $5K | $74 | $37 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD One Step | $10K | $128 | $64 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD One Step | $25K | $289 | $144.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD One Step | $50K | $559 | $279.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD One Step | $100K | $1096 | $548 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD One Step | $25K | $289 | $144.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD One Step | $50K | $559 | $279.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD One Step | $100K | $1,096 | $548 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD Two Step | $5K | $40 | $20 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Two Step | $10K | $75 | $37.5 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Two Step | $10K | $75 | $37.50 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD Two Step | $25K | $180 | $90 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Two Step | $50K | $325 | $162.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Two Step | $100K | $645 | $322.5 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Two Step | $50K | $325 | $162.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Two Step | $100K | $645 | $322.50 | 50% off | No code required — discount via link |
 | Forex/CFD | CFD Instant Funding | $5K | $290 | $145 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding | $10K | $575 | $287.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding | $25K | $1610 | $805 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding | $50K | $3575 | $1787.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding | $100K | $7145 | $3572.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding Lite | $5K | $175 | $87.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding Lite | $10K | $345 | $172.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding Lite | $25K | $965 | $482.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding Lite | $50K | $2145 | $1072.5 | 50% off | No code required — discount via link |
-| Forex/CFD | CFD Instant Funding Lite | $100K | $4290 | $2145 | 50% off | No code required — discount via link |
-| Predictions | Prediction Markets One Step | $5K | $95 | $47.5 | 50% off | No code required — discount via link |
-| Predictions | Prediction Markets One Step | $10K | $189 | $94.5 | 50% off | No code required — discount via link |
-| Predictions | Prediction Markets One Step | $25K | $499 | $249.5 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding | $10K | $575 | $287.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding | $25K | $1,610 | $805 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding | $50K | $3,575 | $1,787.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding | $100K | $7,145 | $3,572.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding Lite | $5K | $175 | $87.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding Lite | $10K | $345 | $172.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding Lite | $25K | $965 | $482.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding Lite | $50K | $2,145 | $1,072.50 | 50% off | No code required — discount via link |
+| Forex/CFD | CFD Instant Funding Lite | $100K | $4,290 | $2,145 | 50% off | No code required — discount via link |
+| Predictions | Prediction Markets One Step | $5K | $95 | $47.50 | 50% off | No code required — discount via link |
+| Predictions | Prediction Markets One Step | $10K | $189 | $94.50 | 50% off | No code required — discount via link |
+| Predictions | Prediction Markets One Step | $25K | $499 | $249.50 | 50% off | No code required — discount via link |
 
 ## Most recent deal (ended): PropShopTrader: Futures Resets Transition Path
 

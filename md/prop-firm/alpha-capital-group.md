@@ -22,32 +22,32 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Alpha Direct | $2.5K | $30 | $19.5 | 35% off | No code required — discount via link |
-| Alpha Direct | $5K | $67 | $43.6 | 35% off | No code required — discount via link |
-| Alpha Direct | $10K | $97 | $63.1 | 35% off | No code required — discount via link |
-| Alpha Direct | $25K | $197 | $128.1 | 35% off | No code required — discount via link |
-| Alpha Direct | $50K | $257 | $167.1 | 35% off | No code required — discount via link |
-| Alpha Direct | $100K | $457 | $297.1 | 35% off | No code required — discount via link |
-| Alpha Direct | $200K | $897 | $583.1 | 35% off | No code required — discount via link |
-| Alpha One | $5K | $37 | $24.1 | 35% off | No code required — discount via link |
-| Alpha One | $10K | $67 | $43.6 | 35% off | No code required — discount via link |
-| Alpha One | $25K | $157 | $102.1 | 35% off | No code required — discount via link |
-| Alpha One | $50K | $237 | $154.1 | 35% off | No code required — discount via link |
-| Alpha One | $100K | $397 | $258.1 | 35% off | No code required — discount via link |
-| Alpha One | $200K | $647 | $420.6 | 35% off | No code required — discount via link |
-| Alpha Pro | $5K | $37 | $24.1 | 35% off | No code required — discount via link |
-| Alpha Pro | $10K | $57 | $37.1 | 35% off | No code required — discount via link |
-| Alpha Pro | $25K | $177 | $115.1 | 35% off | No code required — discount via link |
-| Alpha Pro | $50K | $297 | $193.1 | 35% off | No code required — discount via link |
-| Alpha Pro | $100K | $527 | $342.6 | 35% off | No code required — discount via link |
-| Alpha Pro | $200K | $997 | $648.1 | 35% off | No code required — discount via link |
-| Swing | $5K | $70 | $45.5 | 35% off | No code required — discount via link |
-| Swing | $10K | $147 | $95.6 | 35% off | No code required — discount via link |
-| Swing | $25K | $247 | $160.6 | 35% off | No code required — discount via link |
-| Swing | $50K | $357 | $232.1 | 35% off | No code required — discount via link |
-| Swing | $100K | $577 | $375.1 | 35% off | No code required — discount via link |
-| Swing | $200K | $1097 | $713.1 | 35% off | No code required — discount via link |
-| Ops 001 | $100K | $99 | $64.4 | 35% off | No code required — discount via link |
+| Alpha Direct | $2.5K | $30 | $19.50 | 35% off | No code required — discount via link |
+| Alpha Direct | $5K | $67 | $43.55 | 35% off | No code required — discount via link |
+| Alpha Direct | $10K | $97 | $63.05 | 35% off | No code required — discount via link |
+| Alpha Direct | $25K | $197 | $128.05 | 35% off | No code required — discount via link |
+| Alpha Direct | $50K | $257 | $167.05 | 35% off | No code required — discount via link |
+| Alpha Direct | $100K | $457 | $297.05 | 35% off | No code required — discount via link |
+| Alpha Direct | $200K | $897 | $583.05 | 35% off | No code required — discount via link |
+| Alpha One | $5K | $37 | $24.05 | 35% off | No code required — discount via link |
+| Alpha One | $10K | $67 | $43.55 | 35% off | No code required — discount via link |
+| Alpha One | $25K | $157 | $102.05 | 35% off | No code required — discount via link |
+| Alpha One | $50K | $237 | $154.05 | 35% off | No code required — discount via link |
+| Alpha One | $100K | $397 | $258.05 | 35% off | No code required — discount via link |
+| Alpha One | $200K | $647 | $420.55 | 35% off | No code required — discount via link |
+| Alpha Pro | $5K | $37 | $24.05 | 35% off | No code required — discount via link |
+| Alpha Pro | $10K | $57 | $37.05 | 35% off | No code required — discount via link |
+| Alpha Pro | $25K | $177 | $115.05 | 35% off | No code required — discount via link |
+| Alpha Pro | $50K | $297 | $193.05 | 35% off | No code required — discount via link |
+| Alpha Pro | $100K | $527 | $342.55 | 35% off | No code required — discount via link |
+| Alpha Pro | $200K | $997 | $648.05 | 35% off | No code required — discount via link |
+| Swing | $5K | $70 | $45.50 | 35% off | No code required — discount via link |
+| Swing | $10K | $147 | $95.55 | 35% off | No code required — discount via link |
+| Swing | $25K | $247 | $160.55 | 35% off | No code required — discount via link |
+| Swing | $50K | $357 | $232.05 | 35% off | No code required — discount via link |
+| Swing | $100K | $577 | $375.05 | 35% off | No code required — discount via link |
+| Swing | $200K | $1,097 | $713.05 | 35% off | No code required — discount via link |
+| Ops 001 | $100K | $99 | $64.35 | 35% off | No code required — discount via link |
 
 ## Current deal: Alpha Capital Group $200K Direct for $197 Door 17
 

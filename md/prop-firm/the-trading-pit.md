@@ -22,24 +22,24 @@ The pricing table covers 18 account options across Forex/CFD, Futures and Stocks
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Prime | $5K | $32 | $20.8 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $10K | $75 | $48.8 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $25K | $189 | $122.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $50K | $303 | $197 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $100K | $474 | $308.1 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $200K | $949 | $616.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $112 | $72.8 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $224 | $145.6 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $5K | $32 | $20.80 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $10K | $75 | $48.75 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $25K | $189 | $122.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $50K | $303 | $196.95 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $100K | $474 | $308.10 | 35% off | No code required — discount via link |
+| Forex/CFD | Prime | $200K | $949 | $616.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $112 | $72.80 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $224 | $145.60 | 35% off | No code required — discount via link |
 | Forex/CFD | Instant | $20K | $440 | $286 | 35% off | No code required — discount via link |
 | Forex/CFD | Instant | $50K | $800 | $520 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $1440 | $936 | 35% off | No code required — discount via link |
-| Futures | Prime | $50K | $99 | $64.4 | 35% off | No code required — discount via link |
-| Futures | Prime | $100K | $189 | $122.9 | 35% off | No code required — discount via link |
-| Futures | Prime | $150K | $289 | $187.9 | 35% off | No code required — discount via link |
-| Futures | Instant | $50K | $499 | $324.4 | 35% off | No code required — discount via link |
-| Futures | Instant | $100K | $699 | $454.4 | 35% off | No code required — discount via link |
-| Stocks | Stock Challenge | $25K | $95 | $61.8 | 35% off | No code required — discount via link |
-| Stocks | Stock Challenge | $50K | $225 | $146.3 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $1,440 | $936 | 35% off | No code required — discount via link |
+| Futures | Prime | $50K | $99 | $64.35 | 35% off | No code required — discount via link |
+| Futures | Prime | $100K | $189 | $122.85 | 35% off | No code required — discount via link |
+| Futures | Prime | $150K | $289 | $187.85 | 35% off | No code required — discount via link |
+| Futures | Instant | $50K | $499 | $324.35 | 35% off | No code required — discount via link |
+| Futures | Instant | $100K | $699 | $454.35 | 35% off | No code required — discount via link |
+| Stocks | Stock Challenge | $25K | $95 | $61.75 | 35% off | No code required — discount via link |
+| Stocks | Stock Challenge | $50K | $225 | $146.25 | 35% off | No code required — discount via link |
 
 ## Current deal: The Trading Pit: Up to 35% Off Instant Accounts
 

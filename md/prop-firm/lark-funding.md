@@ -24,14 +24,14 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 |---|---|---|---|---|---|
 | Instant | $5K | $200 | - | - | No code required — discount via link |
 | Instant | $10K | $400 | - | - | No code required — discount via link |
-| Instant | $25K | $1125 | - | - | No code required — discount via link |
-| Instant | $50K | $2750 | - | - | No code required — discount via link |
-| Instant | $100K | $4500 | - | - | No code required — discount via link |
+| Instant | $25K | $1,125 | - | - | No code required — discount via link |
+| Instant | $50K | $2,750 | - | - | No code required — discount via link |
+| Instant | $100K | $4,500 | - | - | No code required — discount via link |
 | 1-Step | $10K | $200 | - | - | No code required — discount via link |
 | 1-Step | $25K | $300 | - | - | No code required — discount via link |
 | 1-Step | $50K | $500 | - | - | No code required — discount via link |
 | 1-Step | $100K | $800 | - | - | No code required — discount via link |
-| 1-Step | $200K | $1500 | - | - | No code required — discount via link |
+| 1-Step | $200K | $1,500 | - | - | No code required — discount via link |
 | 1-Step Max | $10K | $99 | - | - | No code required — discount via link |
 | 1-Step Max | $25K | $249 | - | - | No code required — discount via link |
 | 1-Step Max | $50K | $389 | - | - | No code required — discount via link |

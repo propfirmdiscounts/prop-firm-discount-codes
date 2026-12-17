@@ -26,17 +26,17 @@ The pricing table covers 11 account options across the Stocks market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Day Trade - Beginner (FLEX) | $5K | $59 | $53.1 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $5K | $59 | $53.10 | 10% off | WWS4GW |
 | Day Trade - Beginner (FLEX) | $25K | $120 | $108 | 10% off | WWS4GW |
-| Day Trade - Beginner (FLEX) | $50K | $285 | $256.5 | 10% off | WWS4GW |
-| Day Trade - Beginner (FLEX) | $100K | $545 | $490.5 | 10% off | WWS4GW |
-| Day Trade - Beginner (FLEX) | $200K | $1475 | $1327.5 | 10% off | WWS4GW |
-| Day Trade - Advanced (Edge) | $50K | $156 | $140.4 | 10% off | WWS4GW |
-| Day Trade - Advanced (Edge) | $100K | $266 | $239.4 | 10% off | WWS4GW |
-| Swing (FLEX) | $2K | $87 | $78.3 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $50K | $285 | $256.50 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $100K | $545 | $490.50 | 10% off | WWS4GW |
+| Day Trade - Beginner (FLEX) | $200K | $1,475 | $1,327.50 | 10% off | WWS4GW |
+| Day Trade - Advanced (Edge) | $50K | $156 | $140.40 | 10% off | WWS4GW |
+| Day Trade - Advanced (Edge) | $100K | $266 | $239.40 | 10% off | WWS4GW |
+| Swing (FLEX) | $2K | $87 | $78.30 | 10% off | WWS4GW |
 | Swing (FLEX) | $10K | $420 | $378 | 10% off | WWS4GW |
 | Swing (FLEX) | $20K | $670 | $603 | 10% off | WWS4GW |
-| Swing (FLEX) | $40K | $1240 | $1116 | 10% off | WWS4GW |
+| Swing (FLEX) | $40K | $1,240 | $1,116 | 10% off | WWS4GW |
 
 ## Current deal: Trade The Pool Christmas: Bigger Account, Same Price
 

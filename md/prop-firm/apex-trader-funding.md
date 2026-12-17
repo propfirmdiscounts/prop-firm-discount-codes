@@ -21,21 +21,21 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Intraday Trail | $25K | $334 | $33.4 | 90% off | No code required — discount via link |
-| Intraday Trail | $50K | $388 | $38.8 | 90% off | No code required — discount via link |
-| Intraday Trail | $100K | $929 | $92.9 | 90% off | No code required — discount via link |
-| Intraday Trail | $150K | $1345 | $134.5 | 90% off | No code required — discount via link |
-| EOD Trail | $25K | $639 | $63.9 | 90% off | No code required — discount via link |
-| EOD Trail | $50K | $748 | $74.8 | 90% off | No code required — discount via link |
-| EOD Trail | $100K | $1339 | $133.9 | 90% off | No code required — discount via link |
-| EOD Trail | $150K | $2339 | $233.9 | 90% off | No code required — discount via link |
-| Instant Sim Funded | $50K | $1970 | $197 | 90% off | No code required — discount via link |
-| Legacy | $25K | $227 | $22.7 | 90% off | No code required — discount via link |
-| Legacy | $50K | $277 | $27.7 | 90% off | No code required — discount via link |
-| Legacy | $100K | $447 | $44.7 | 90% off | No code required — discount via link |
-| Legacy | $150K | $729 | $72.9 | 90% off | No code required — discount via link |
-| Legacy | $250K | $747 | $74.7 | 90% off | No code required — discount via link |
-| Legacy | $300K | $847 | $84.7 | 90% off | No code required — discount via link |
+| Intraday Trail | $25K | $334 | $33.40 | 90% off | No code required — discount via link |
+| Intraday Trail | $50K | $388 | $38.80 | 90% off | No code required — discount via link |
+| Intraday Trail | $100K | $929 | $92.90 | 90% off | No code required — discount via link |
+| Intraday Trail | $150K | $1,345 | $134.50 | 90% off | No code required — discount via link |
+| EOD Trail | $25K | $639 | $63.90 | 90% off | No code required — discount via link |
+| EOD Trail | $50K | $748 | $74.80 | 90% off | No code required — discount via link |
+| EOD Trail | $100K | $1,339 | $133.90 | 90% off | No code required — discount via link |
+| EOD Trail | $150K | $2,339 | $233.90 | 90% off | No code required — discount via link |
+| Instant Sim Funded | $50K | $1,970 | $197 | 90% off | No code required — discount via link |
+| Legacy | $25K | $227 | $22.70 | 90% off | No code required — discount via link |
+| Legacy | $50K | $277 | $27.70 | 90% off | No code required — discount via link |
+| Legacy | $100K | $447 | $44.70 | 90% off | No code required — discount via link |
+| Legacy | $150K | $729 | $72.90 | 90% off | No code required — discount via link |
+| Legacy | $250K | $747 | $74.70 | 90% off | No code required — discount via link |
+| Legacy | $300K | $847 | $84.70 | 90% off | No code required — discount via link |
 
 ## Most recent deal (ended): Apex Trader Funding 5-Year Anniversary: $49 50K Accounts, $199 5-Packs and 90% Off Evaluations
 

@@ -24,32 +24,32 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step Growth | $5K | $52 | $49.4 | 5% off | NKY03MTJGM |
-| Forex/CFD | 1 Step Growth | $10K | $98 | $93.1 | 5% off | NKY03MTJGM |
-| Forex/CFD | 1 Step Growth | $20K | $189 | $179.6 | 5% off | NKY03MTJGM |
-| Forex/CFD | 1 Step Growth | $50K | $329 | $312.6 | 5% off | NKY03MTJGM |
-| Forex/CFD | 2 Step High Stakes | $2.5K | $19 | $18.1 | 5% off | NKY03MTJGM |
-| Forex/CFD | 2 Step High Stakes | $5K | $35 | $33.3 | 5% off | NKY03MTJGM |
-| Forex/CFD | 2 Step High Stakes | $10K | $69 | $65.6 | 5% off | NKY03MTJGM |
-| Forex/CFD | 2 Step High Stakes | $25K | $176 | $167.2 | 5% off | NKY03MTJGM |
-| Forex/CFD | 2 Step High Stakes | $50K | $249 | $236.6 | 5% off | NKY03MTJGM |
-| Forex/CFD | 2 Step High Stakes | $100K | $405 | $384.8 | 5% off | NKY03MTJGM |
-| Forex/CFD | 3 Step Bootcamp | $20K | $72 | $68.4 | 5% off | NKY03MTJGM |
+| Forex/CFD | 1 Step Growth | $5K | $52 | $49.40 | 5% off | NKY03MTJGM |
+| Forex/CFD | 1 Step Growth | $10K | $98 | $93.10 | 5% off | NKY03MTJGM |
+| Forex/CFD | 1 Step Growth | $20K | $189 | $179.55 | 5% off | NKY03MTJGM |
+| Forex/CFD | 1 Step Growth | $50K | $329 | $312.55 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $2.5K | $19 | $18.05 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $5K | $35 | $33.25 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $10K | $69 | $65.55 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $25K | $176 | $167.20 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $50K | $249 | $236.55 | 5% off | NKY03MTJGM |
+| Forex/CFD | 2 Step High Stakes | $100K | $405 | $384.75 | 5% off | NKY03MTJGM |
+| Forex/CFD | 3 Step Bootcamp | $20K | $72 | $68.40 | 5% off | NKY03MTJGM |
 | Forex/CFD | 3 Step Bootcamp | $100K | $300 | $285 | 5% off | NKY03MTJGM |
-| Forex/CFD | 3 Step Bootcamp | $250K | $575 | $546.3 | 5% off | NKY03MTJGM |
-| Forex/CFD | Summer Plan 1 Step | $50K | $179 | $170.1 | 5% off | NKY03MTJGM |
-| Forex/CFD | Summer Plan 1 Step | $100K | $249 | $236.6 | 5% off | NKY03MTJGM |
-| Forex/CFD | Summer Plan 2 Steps | $50K | $99 | $94.1 | 5% off | NKY03MTJGM |
-| Forex/CFD | Summer Plan 2 Steps | $100K | $149 | $141.6 | 5% off | NKY03MTJGM |
-| Forex/CFD | Summer Plan 2 Steps | $200K | $299 | $284.1 | 5% off | NKY03MTJGM |
-| Forex/CFD | Winter Plan 2 Steps | $50K | $89 | $84.6 | 5% off | NKY03MTJGM |
-| Forex/CFD | Winter Plan 2 Steps | $100K | $139 | $132.1 | 5% off | NKY03MTJGM |
-| Futures | Futures Daytrade | $25K | $57 | $54.2 | 5% off | NKY03MTJGM |
-| Futures | Futures Daytrade | $50K | $97 | $92.2 | 5% off | NKY03MTJGM |
-| Futures | Futures Swing | $25K | $67 | $63.7 | 5% off | NKY03MTJGM |
-| Futures | Futures Swing | $50K | $117 | $111.2 | 5% off | NKY03MTJGM |
-| Futures | Summer Plan Futures | $25K | $653 | $620.4 | 5% off | NKY03MTJGM |
-| Futures | Summer Plan Futures | $50K | $94 | $89.3 | 5% off | NKY03MTJGM |
+| Forex/CFD | 3 Step Bootcamp | $250K | $575 | $546.25 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 1 Step | $50K | $179 | $170.05 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 1 Step | $100K | $249 | $236.55 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 2 Steps | $50K | $99 | $94.05 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 2 Steps | $100K | $149 | $141.55 | 5% off | NKY03MTJGM |
+| Forex/CFD | Summer Plan 2 Steps | $200K | $299 | $284.05 | 5% off | NKY03MTJGM |
+| Forex/CFD | Winter Plan 2 Steps | $50K | $89 | $84.55 | 5% off | NKY03MTJGM |
+| Forex/CFD | Winter Plan 2 Steps | $100K | $139 | $132.05 | 5% off | NKY03MTJGM |
+| Futures | Futures Daytrade | $25K | $57 | $54.15 | 5% off | NKY03MTJGM |
+| Futures | Futures Daytrade | $50K | $97 | $92.15 | 5% off | NKY03MTJGM |
+| Futures | Futures Swing | $25K | $67 | $63.65 | 5% off | NKY03MTJGM |
+| Futures | Futures Swing | $50K | $117 | $111.15 | 5% off | NKY03MTJGM |
+| Futures | Summer Plan Futures | $25K | $653 | $620.35 | 5% off | NKY03MTJGM |
+| Futures | Summer Plan Futures | $50K | $94 | $89.30 | 5% off | NKY03MTJGM |
 
 ## Most recent deal (ended): The5ers New Year Offer: $2.5K High Stakes Account for $12
 

@@ -26,28 +26,28 @@ The pricing table covers 22 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 2 Step Plus | $10K | $75.20 | $11.3 | 85% off | No code required — discount via link |
-| 2 Step Plus | $25K | $312.80 | $46.9 | 85% off | No code required — discount via link |
-| 2 Step Plus | $50K | $475.20 | $71.3 | 85% off | No code required — discount via link |
-| 2 Step Plus | $100K | $712.80 | $106.9 | 85% off | No code required — discount via link |
-| 2 Step Plus | $200K | $2796.80 | $419.5 | 85% off | No code required — discount via link |
-| 2 Step Plus | $300K | $3596.80 | $539.5 | 85% off | No code required — discount via link |
-| 2 Step Flex | $10K | $150.40 | $22.6 | 85% off | No code required — discount via link |
-| 2 Step Flex | $25K | $625.60 | $93.8 | 85% off | No code required — discount via link |
-| 2 Step Flex | $50K | $950.40 | $142.6 | 85% off | No code required — discount via link |
-| 2 Step Flex | $100K | $1505.60 | $225.8 | 85% off | No code required — discount via link |
-| 2 Step Flex | $200K | $5593.60 | $839 | 85% off | No code required — discount via link |
-| 2 Step Flex | $300K | $7193.60 | $1079 | 85% off | No code required — discount via link |
-| 1 Step Plus | $10K | $112.80 | $16.9 | 85% off | No code required — discount via link |
-| 1 Step Plus | $25K | $232.80 | $34.9 | 85% off | No code required — discount via link |
-| 1 Step Plus | $50K | $552.80 | $82.9 | 85% off | No code required — discount via link |
-| 1 Step Plus | $100K | $919.20 | $137.9 | 85% off | No code required — discount via link |
-| 1 Step Plus | $200K | $2796.80 | $419.5 | 85% off | No code required — discount via link |
-| 1 Step Plus | $300K | $3596.80 | $539.5 | 85% off | No code required — discount via link |
-| Instant Funding | $10K | $152.80 | $22.9 | 85% off | No code required — discount via link |
-| Instant Funding | $25K | $312.80 | $46.9 | 85% off | No code required — discount via link |
-| Instant Funding | $50K | $792.80 | $118.9 | 85% off | No code required — discount via link |
-| Instant Funding | $100K | $1556.80 | $233.5 | 85% off | No code required — discount via link |
+| 2 Step Plus | $10K | $75.20 | $11.28 | 85% off | No code required — discount via link |
+| 2 Step Plus | $25K | $312.80 | $46.92 | 85% off | No code required — discount via link |
+| 2 Step Plus | $50K | $475.20 | $71.28 | 85% off | No code required — discount via link |
+| 2 Step Plus | $100K | $712.80 | $106.92 | 85% off | No code required — discount via link |
+| 2 Step Plus | $200K | $2,796.80 | $419.52 | 85% off | No code required — discount via link |
+| 2 Step Plus | $300K | $3,596.80 | $539.52 | 85% off | No code required — discount via link |
+| 2 Step Flex | $10K | $150.40 | $22.56 | 85% off | No code required — discount via link |
+| 2 Step Flex | $25K | $625.60 | $93.84 | 85% off | No code required — discount via link |
+| 2 Step Flex | $50K | $950.40 | $142.56 | 85% off | No code required — discount via link |
+| 2 Step Flex | $100K | $1,505.60 | $225.84 | 85% off | No code required — discount via link |
+| 2 Step Flex | $200K | $5,593.60 | $839.04 | 85% off | No code required — discount via link |
+| 2 Step Flex | $300K | $7,193.60 | $1,079.04 | 85% off | No code required — discount via link |
+| 1 Step Plus | $10K | $112.80 | $16.92 | 85% off | No code required — discount via link |
+| 1 Step Plus | $25K | $232.80 | $34.92 | 85% off | No code required — discount via link |
+| 1 Step Plus | $50K | $552.80 | $82.92 | 85% off | No code required — discount via link |
+| 1 Step Plus | $100K | $919.20 | $137.88 | 85% off | No code required — discount via link |
+| 1 Step Plus | $200K | $2,796.80 | $419.52 | 85% off | No code required — discount via link |
+| 1 Step Plus | $300K | $3,596.80 | $539.52 | 85% off | No code required — discount via link |
+| Instant Funding | $10K | $152.80 | $22.92 | 85% off | No code required — discount via link |
+| Instant Funding | $25K | $312.80 | $46.92 | 85% off | No code required — discount via link |
+| Instant Funding | $50K | $792.80 | $118.92 | 85% off | No code required — discount via link |
+| Instant Funding | $100K | $1,556.80 | $233.52 | 85% off | No code required — discount via link |
 
 ## Most recent deal (ended): CK PropFirm 85% Off Challenges – Offer Kept Live
 

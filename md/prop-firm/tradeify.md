@@ -22,48 +22,48 @@ The pricing table covers 42 account options across Futures, Perps and Forex/CFD 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Futures | Growth | $25K | $99 | $59.4 | 40% off | No code required — discount via link |
+| Futures | Growth | $25K | $99 | $59.40 | 40% off | No code required — discount via link |
 | Futures | Growth | $50K | $145 | $87 | 40% off | No code required — discount via link |
 | Futures | Growth | $100K | $255 | $153 | 40% off | No code required — discount via link |
-| Futures | Growth | $150K | $369 | $221.4 | 40% off | No code required — discount via link |
-| Futures | Select | $25K | $109 | $65.4 | 40% off | No code required — discount via link |
-| Futures | Select | $50K | $174 | $104.4 | 40% off | No code required — discount via link |
+| Futures | Growth | $150K | $369 | $221.40 | 40% off | No code required — discount via link |
+| Futures | Select | $25K | $109 | $65.40 | 40% off | No code required — discount via link |
+| Futures | Select | $50K | $174 | $104.40 | 40% off | No code required — discount via link |
 | Futures | Select | $100K | $265 | $159 | 40% off | No code required — discount via link |
-| Futures | Select | $150K | $369 | $221.4 | 40% off | No code required — discount via link |
+| Futures | Select | $150K | $369 | $221.40 | 40% off | No code required — discount via link |
 | Futures | Select | $300K | $525 | $315 | 40% off | No code required — discount via link |
 | Futures | Lightning | $25K | $345 | $207 | 40% off | No code required — discount via link |
-| Futures | Lightning | $50K | $492 | $295.2 | 40% off | No code required — discount via link |
+| Futures | Lightning | $50K | $492 | $295.20 | 40% off | No code required — discount via link |
 | Futures | Lightning | $100K | $660 | $396 | 40% off | No code required — discount via link |
-| Futures | Lightning | $150K | $796 | $477.6 | 40% off | No code required — discount via link |
-| Futures | Inter Miami | $10K | $113 | $67.8 | 40% off | No code required — discount via link |
-| Futures | Inter Miami | $25K | $219 | $131.4 | 40% off | No code required — discount via link |
-| Futures | Inter Miami | $50K | $376 | $225.6 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $10K | $113 | $67.8 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $25K | $199 | $119.4 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $50K | $322 | $193.2 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $100K | $499 | $299.4 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $5K | $66 | $39.6 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $10K | $129 | $77.4 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $25K | $318 | $190.8 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $50K | $644 | $386.4 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $10K | $89 | $53.4 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $25K | $149 | $89.4 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $50K | $249 | $149.4 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $100K | $429 | $257.4 | 40% off | No code required — discount via link |
+| Futures | Lightning | $150K | $796 | $477.60 | 40% off | No code required — discount via link |
+| Futures | Inter Miami | $10K | $113 | $67.80 | 40% off | No code required — discount via link |
+| Futures | Inter Miami | $25K | $219 | $131.40 | 40% off | No code required — discount via link |
+| Futures | Inter Miami | $50K | $376 | $225.60 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $10K | $113 | $67.80 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $25K | $199 | $119.40 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $50K | $322 | $193.20 | 40% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $100K | $499 | $299.40 | 40% off | No code required — discount via link |
+| Perps | Evaluation | $5K | $66 | $39.60 | 40% off | No code required — discount via link |
+| Perps | Evaluation | $10K | $129 | $77.40 | 40% off | No code required — discount via link |
+| Perps | Evaluation | $25K | $318 | $190.80 | 40% off | No code required — discount via link |
+| Perps | Evaluation | $50K | $644 | $386.40 | 40% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $10K | $89 | $53.40 | 40% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $25K | $149 | $89.40 | 40% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $50K | $249 | $149.40 | 40% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $100K | $429 | $257.40 | 40% off | No code required — discount via link |
 | Forex/CFD | 2-Step Classic | $5K | $55 | $33 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $10K | $109 | $65.4 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $25K | $249 | $149.4 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $50K | $499 | $299.4 | 40% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $10K | $109 | $65.40 | 40% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $25K | $249 | $149.40 | 40% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $50K | $499 | $299.40 | 40% off | No code required — discount via link |
 | Forex/CFD | 2-Step Classic | $100K | $915 | $549 | 40% off | No code required — discount via link |
 | Forex/CFD | 2-Step Lite | $10K | $40 | $24 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $25K | $132 | $79.2 | 40% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $25K | $132 | $79.20 | 40% off | No code required — discount via link |
 | Forex/CFD | 2-Step Lite | $50K | $215 | $129 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $100K | $332 | $199.2 | 40% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $100K | $332 | $199.20 | 40% off | No code required — discount via link |
 | Forex/CFD | Direct | $5K | $85 | $51 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $10K | $119 | $71.4 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $25K | $299 | $179.4 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $50K | $579 | $347.4 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $100K | $999 | $599.4 | 40% off | No code required — discount via link |
+| Forex/CFD | Direct | $10K | $119 | $71.40 | 40% off | No code required — discount via link |
+| Forex/CFD | Direct | $25K | $299 | $179.40 | 40% off | No code required — discount via link |
+| Forex/CFD | Direct | $50K | $579 | $347.40 | 40% off | No code required — discount via link |
+| Forex/CFD | Direct | $100K | $999 | $599.40 | 40% off | No code required — discount via link |
 
 ## Most recent deal (ended): Tradeify Day 3: 40% Off Any Account This Christmas
 

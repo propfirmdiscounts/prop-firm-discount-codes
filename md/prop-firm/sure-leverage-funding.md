@@ -22,34 +22,34 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant Funding Zero | $5K | $43 | $21.5 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $10K | $87 | $43.5 | 50% off | No code required — discount via link |
+| Instant Funding Zero | $5K | $43 | $21.50 | 50% off | No code required — discount via link |
+| Instant Funding Zero | $10K | $87 | $43.50 | 50% off | No code required — discount via link |
 | Instant Funding Zero | $25K | $250 | $125 | 50% off | No code required — discount via link |
 | Instant Funding Zero | $50K | $500 | $250 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $100K | $965 | $482.5 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $200K | $1898 | $949 | 50% off | No code required — discount via link |
+| Instant Funding Zero | $100K | $965 | $482.50 | 50% off | No code required — discount via link |
+| Instant Funding Zero | $200K | $1,898 | $949 | 50% off | No code required — discount via link |
 | Instant Funding Static | $5K | $98 | $49 | 50% off | No code required — discount via link |
 | Instant Funding Static | $10K | $190 | $95 | 50% off | No code required — discount via link |
 | Instant Funding Static | $25K | $450 | $225 | 50% off | No code required — discount via link |
 | Instant Funding Static | $50K | $830 | $415 | 50% off | No code required — discount via link |
-| Instant Funding Static | $100K | $1462 | $731 | 50% off | No code required — discount via link |
+| Instant Funding Static | $100K | $1,462 | $731 | 50% off | No code required — discount via link |
 | 1-Step Evaluation | $5K | $70 | $35 | 50% off | No code required — discount via link |
 | 1-Step Evaluation | $10K | $112 | $56 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $25K | $285 | $142.5 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $50K | $455 | $227.5 | 50% off | No code required — discount via link |
+| 1-Step Evaluation | $25K | $285 | $142.50 | 50% off | No code required — discount via link |
+| 1-Step Evaluation | $50K | $455 | $227.50 | 50% off | No code required — discount via link |
 | 1-Step Evaluation | $100K | $710 | $355 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $200K | $1424 | $712 | 50% off | No code required — discount via link |
-| 2-Step Evaluation | $5K | $47 | $23.5 | 50% off | No code required — discount via link |
+| 1-Step Evaluation | $200K | $1,424 | $712 | 50% off | No code required — discount via link |
+| 2-Step Evaluation | $5K | $47 | $23.50 | 50% off | No code required — discount via link |
 | 2-Step Evaluation | $10K | $88 | $44 | 50% off | No code required — discount via link |
 | 2-Step Evaluation | $25K | $208 | $104 | 50% off | No code required — discount via link |
-| 2-Step Evaluation | $50K | $393 | $196.5 | 50% off | No code required — discount via link |
+| 2-Step Evaluation | $50K | $393 | $196.50 | 50% off | No code required — discount via link |
 | 2-Step Evaluation | $100K | $748 | $374 | 50% off | No code required — discount via link |
-| EA Challenge | $5K | $85 | $42.5 | 50% off | No code required — discount via link |
-| EA Challenge | $10K | $185 | $92.5 | 50% off | No code required — discount via link |
-| EA Challenge | $25K | $369 | $184.5 | 50% off | No code required — discount via link |
-| EA Challenge | $50K | $515 | $257.5 | 50% off | No code required — discount via link |
-| EA Challenge | $100K | $759 | $379.5 | 50% off | No code required — discount via link |
-| EA Challenge | $200K | $1359 | $679.5 | 50% off | No code required — discount via link |
+| EA Challenge | $5K | $85 | $42.50 | 50% off | No code required — discount via link |
+| EA Challenge | $10K | $185 | $92.50 | 50% off | No code required — discount via link |
+| EA Challenge | $25K | $369 | $184.50 | 50% off | No code required — discount via link |
+| EA Challenge | $50K | $515 | $257.50 | 50% off | No code required — discount via link |
+| EA Challenge | $100K | $759 | $379.50 | 50% off | No code required — discount via link |
+| EA Challenge | $200K | $1,359 | $679.50 | 50% off | No code required — discount via link |
 
 ## Most recent deal (ended): Sure Leverage Funding 50% Off First Account Christmas
 

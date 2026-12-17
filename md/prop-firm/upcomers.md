@@ -22,87 +22,87 @@ The pricing table covers 81 account options across Forex/CFD, Futures and Perps 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $5K | $399 | $35.1 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $599 | $52.7 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $999 | $87.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $1573.75 | $131.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $2799 | $263.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $150K | $3799 | $17.5 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $200K | $5286.25 | $439.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $300K | $8599 | $615.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $500K | $9299 | $923.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $1000K | $20999 | $1583.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $1500K | $21999 | $2243.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Instant | $2000K | $30373.75 | - | 90% off | No code required — discount via link |
-| Forex/CFD | Labs 1 Step | $5K | $399 | $37.8 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs 1 Step | $10K | $549 | $64.8 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs 1 Step | $25K | $799 | $119.8 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs 1 Step | $50K | $1299 | $169.8 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs 1 Step | $100K | $2499 | $299.8 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs 1 Step | $200K | $4499 | $579.8 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $5K | $139 | $17.5 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $10K | $209 | $26.3 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $25K | $369 | $43.9 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $50K | $561.25 | $65.9 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $100K | $999 | $127.5 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $200K | $1911.25 | $215.5 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $300K | $2299 | $299.1 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $500K | $3599 | $439.9 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $1000K | $6299 | $857.9 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $1500K | $8499 | $1297.9 | 90% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $2000K | $12373.75 | - | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $10K | $229 | $28.5 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $25K | $399 | $47.2 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $50K | $598.75 | $68.1 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $100K | $999 | $131.9 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $200K | $2023.75 | $232 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $300K | $2499 | $316.7 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $500K | $3899 | $475.1 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $1000K | $6799 | $923.9 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $1500K | $8999 | $1388.1 | 90% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $2000K | $13498.75 | - | 90% off | No code required — discount via link |
-| Forex/CFD | Labs Instant | $5K | $399 | $39.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs Instant | $10K | $549 | $54.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs Instant | $25K | $799 | $79.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs Instant | $50K | $1299 | $129.9 | 90% off | No code required — discount via link |
-| Forex/CFD | Labs Instant | $100K | $2499 | $249.9 | 90% off | No code required — discount via link |
-| Futures | Instant | $25K | $1399 | $70.4 | 90% off | No code required — discount via link |
-| Futures | Instant | $50K | $2473.75 | $82.7 | 90% off | No code required — discount via link |
-| Futures | Instant | $100K | $3799 | $148.7 | 90% off | No code required — discount via link |
-| Futures | Instant | $150K | $5299 | $209 | 90% off | No code required — discount via link |
-| Futures | Instant | $200K | $7423.75 | $269.3 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $25K | $429 | $42.9 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $50K | $786.25 | $78.6 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $100K | $1199 | $119.9 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $150K | $1599 | $159.9 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $200K | $2248.75 | $224.9 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $300K | $2799 | $279.9 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $400K | $3499 | $349.9 | 90% off | No code required — discount via link |
-| Futures | 1 Step Horizon | $500K | $3999 | $399.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $5K | $349 | $34.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $10K | $529 | $52.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $25K | $899 | $89.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $50K | $1461.25 | $146.1 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $100K | $2499 | $249.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $150K | $3399 | $339.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $200K | $4723.75 | $472.4 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $300K | $7699 | $769.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 Instant | $500K | $8399 | $839.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $5K | $129 | $12.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $10K | $199 | $19.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $25K | $339 | $33.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $50K | $498.75 | $49.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $100K | $899 | $89.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $200K | $1686.25 | $168.6 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $300K | $1999 | $199.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 1 Step | $400K | $2699 | $269.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 2 Step | $10K | $209 | $20.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 2 Step | $25K | $359 | $35.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 2 Step | $50K | $561.25 | $56.1 | 90% off | No code required — discount via link |
-| Perps | 24/7 2 Step | $100K | $999 | $99.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 2 Step | $200K | $1798.75 | $179.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 2 Step | $300K | $2199 | $219.9 | 90% off | No code required — discount via link |
-| Perps | 24/7 2 Step | $400K | $2899 | $289.9 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $399 | $39.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $599 | $59.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $999 | $99.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $1,573.75 | $157.38 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $2,799 | $279.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $150K | $3,799 | $379.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $200K | $5,286.25 | $528.63 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $300K | $8,599 | $859.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $500K | $9,299 | $929.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $1000K | $20,999 | $2,099.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $1500K | $21,999 | $2,199.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Instant | $2000K | $30,373.75 | $3,037.38 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs 1 Step | $5K | $399 | $39.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs 1 Step | $10K | $549 | $54.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs 1 Step | $25K | $799 | $79.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs 1 Step | $50K | $1,299 | $129.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs 1 Step | $100K | $2,499 | $249.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs 1 Step | $200K | $4,499 | $449.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $5K | $139 | $13.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $10K | $209 | $20.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $25K | $369 | $36.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $50K | $561.25 | $56.13 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $100K | $999 | $99.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $200K | $1,911.25 | $191.13 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $300K | $2,299 | $229.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $500K | $3,599 | $359.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $1000K | $6,299 | $629.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $1500K | $8,499 | $849.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $2000K | $12,373.75 | $1,237.38 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $10K | $229 | $22.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $25K | $399 | $39.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $50K | $598.75 | $59.88 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $100K | $999 | $99.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $200K | $2,023.75 | $202.38 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $300K | $2,499 | $249.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $500K | $3,899 | $389.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $1000K | $6,799 | $679.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $1500K | $8,999 | $899.90 | 90% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $2000K | $13,498.75 | $1,349.88 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs Instant | $5K | $399 | $39.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs Instant | $10K | $549 | $54.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs Instant | $25K | $799 | $79.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs Instant | $50K | $1,299 | $129.90 | 90% off | No code required — discount via link |
+| Forex/CFD | Labs Instant | $100K | $2,499 | $249.90 | 90% off | No code required — discount via link |
+| Futures | Instant | $25K | $1,399 | $139.90 | 90% off | No code required — discount via link |
+| Futures | Instant | $50K | $2,473.75 | $247.38 | 90% off | No code required — discount via link |
+| Futures | Instant | $100K | $3,799 | $379.90 | 90% off | No code required — discount via link |
+| Futures | Instant | $150K | $5,299 | $529.90 | 90% off | No code required — discount via link |
+| Futures | Instant | $200K | $7,423.75 | $742.38 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $25K | $429 | $42.90 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $50K | $786.25 | $78.63 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $100K | $1,199 | $119.90 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $150K | $1,599 | $159.90 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $200K | $2,248.75 | $224.88 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $300K | $2,799 | $279.90 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $400K | $3,499 | $349.90 | 90% off | No code required — discount via link |
+| Futures | 1 Step Horizon | $500K | $3,999 | $399.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $5K | $349 | $34.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $10K | $529 | $52.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $25K | $899 | $89.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $50K | $1,461.25 | $146.13 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $100K | $2,499 | $249.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $150K | $3,399 | $339.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $200K | $4,723.75 | $472.38 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $300K | $7,699 | $769.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 Instant | $500K | $8,399 | $839.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $5K | $129 | $12.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $10K | $199 | $19.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $25K | $339 | $33.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $50K | $498.75 | $49.88 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $100K | $899 | $89.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $200K | $1,686.25 | $168.63 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $300K | $1,999 | $199.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 1 Step | $400K | $2,699 | $269.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 2 Step | $10K | $209 | $20.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 2 Step | $25K | $359 | $35.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 2 Step | $50K | $561.25 | $56.13 | 90% off | No code required — discount via link |
+| Perps | 24/7 2 Step | $100K | $999 | $99.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 2 Step | $200K | $1,798.75 | $179.88 | 90% off | No code required — discount via link |
+| Perps | 24/7 2 Step | $300K | $2,199 | $219.90 | 90% off | No code required — discount via link |
+| Perps | 24/7 2 Step | $400K | $2,899 | $289.90 | 90% off | No code required — discount via link |
 
 ## Most recent deal (ended): Upcomers Promotion: Free Bonus Account on $50K+ Evaluations
 

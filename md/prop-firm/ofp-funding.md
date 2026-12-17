@@ -34,18 +34,18 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 | Classic | $50K | $175 | $70 | 60% off | No code required — discount via link |
 | Classic | $100K | $335 | $134 | 60% off | No code required — discount via link |
 | Classic | $200K | $665 | $266 | 60% off | No code required — discount via link |
-| Classic | $300K | $1000 | $400 | 60% off | No code required — discount via link |
-| Classic | $400K | $1335 | $534 | 60% off | No code required — discount via link |
-| Classic | $500K | $1665 | $666 | 60% off | No code required — discount via link |
+| Classic | $300K | $1,000 | $400 | 60% off | No code required — discount via link |
+| Classic | $400K | $1,335 | $534 | 60% off | No code required — discount via link |
+| Classic | $500K | $1,665 | $666 | 60% off | No code required — discount via link |
 | Plus | $5K | $70 | $28 | 60% off | No code required — discount via link |
 | Plus | $10K | $110 | $44 | 60% off | No code required — discount via link |
 | Plus | $25K | $180 | $72 | 60% off | No code required — discount via link |
 | Plus | $50K | $350 | $140 | 60% off | No code required — discount via link |
 | Plus | $100K | $670 | $268 | 60% off | No code required — discount via link |
-| Plus | $200K | $1330 | $532 | 60% off | No code required — discount via link |
-| Plus | $300K | $2000 | $800 | 60% off | No code required — discount via link |
-| Plus | $400K | $2670 | $1068 | 60% off | No code required — discount via link |
-| Plus | $500K | $3330 | $1332 | 60% off | No code required — discount via link |
+| Plus | $200K | $1,330 | $532 | 60% off | No code required — discount via link |
+| Plus | $300K | $2,000 | $800 | 60% off | No code required — discount via link |
+| Plus | $400K | $2,670 | $1,068 | 60% off | No code required — discount via link |
+| Plus | $500K | $3,330 | $1,332 | 60% off | No code required — discount via link |
 
 ## Most recent deal (ended): OFP Funding Black Friday: 60% Off Every Instant Account
 

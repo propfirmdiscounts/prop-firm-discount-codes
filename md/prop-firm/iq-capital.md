@@ -26,29 +26,29 @@ The pricing table covers 24 account options across Forex/CFD, Futures and Crypto
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
 | Forex/CFD | Core | $50K | $195 | $39 | 80% off | PFD1 |
-| Forex/CFD | Core | $100K | $499 | $99.8 | 80% off | PFD1 |
-| Forex/CFD | Core | $200K | $999 | $199.8 | 80% off | PFD1 |
+| Forex/CFD | Core | $100K | $499 | $99.80 | 80% off | PFD1 |
+| Forex/CFD | Core | $200K | $999 | $199.80 | 80% off | PFD1 |
 | Forex/CFD | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
-| Forex/CFD | Rapid | $100K | $1125 | $225 | 80% off | PFD1 |
-| Forex/CFD | Instant Funding | $50K | $1745 | $349 | 80% off | PFD1 |
-| Forex/CFD | Instant Funding | $100K | $3495 | $699 | 80% off | PFD1 |
+| Forex/CFD | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
+| Forex/CFD | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
+| Forex/CFD | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
 | Futures | Core | $50K | $675 | $135 | 80% off | PFD1 |
-| Futures | Core | $100K | $1125 | $225 | 80% off | PFD1 |
+| Futures | Core | $100K | $1,125 | $225 | 80% off | PFD1 |
 | Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 |
 | Futures | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
-| Futures | Rapid | $100K | $1125 | $225 | 80% off | PFD1 |
+| Futures | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
 | Futures | Flex | $25K | $475 | $95 | 80% off | PFD1 |
 | Futures | Flex | $50K | $695 | $139 | 80% off | PFD1 |
-| Futures | Flex | $100K | $1125 | $225 | 80% off | PFD1 |
-| Futures | Instant Funding | $50K | $1745 | $349 | 80% off | PFD1 |
-| Futures | Instant Funding | $100K | $3495 | $699 | 80% off | PFD1 |
+| Futures | Flex | $100K | $1,125 | $225 | 80% off | PFD1 |
+| Futures | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
+| Futures | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
 | Crypto | Core | $50K | $195 | $39 | 80% off | PFD1 |
-| Crypto | Core | $100K | $499 | $99.8 | 80% off | PFD1 |
-| Crypto | Core | $200K | $999 | $199.8 | 80% off | PFD1 |
+| Crypto | Core | $100K | $499 | $99.80 | 80% off | PFD1 |
+| Crypto | Core | $200K | $999 | $199.80 | 80% off | PFD1 |
 | Crypto | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
-| Crypto | Rapid | $100K | $1125 | $225 | 80% off | PFD1 |
-| Crypto | Instant Funding | $50K | $1745 | $349 | 80% off | PFD1 |
-| Crypto | Instant Funding | $100K | $3495 | $699 | 80% off | PFD1 |
+| Crypto | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
+| Crypto | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
+| Crypto | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
 
 ## Most recent deal (ended): IQ Capital: 80% Off Everything in December (code PFD1)
 

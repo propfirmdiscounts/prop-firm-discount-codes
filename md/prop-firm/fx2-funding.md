@@ -32,16 +32,16 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 | Forex/CFD | 1-Step Challenge | $25K | $190 | $152 | 20% off | No code required — discount via link |
 | Forex/CFD | 1-Step Challenge | $50K | $285 | $228 | 20% off | No code required — discount via link |
 | Forex/CFD | 1-Step Challenge | $100K | $565 | $452 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Challenge | $200K | $1125 | $900 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Challenge | $200K | $1,125 | $900 | 20% off | No code required — discount via link |
 | Forex/CFD | 1-Step Pro Challenge | $5K | $80 | $64 | 20% off | No code required — discount via link |
 | Forex/CFD | 1-Step Pro Challenge | $10K | $135 | $108 | 20% off | No code required — discount via link |
 | Forex/CFD | 1-Step Pro Challenge | $25K | $260 | $208 | 20% off | No code required — discount via link |
 | Forex/CFD | 1-Step Pro Challenge | $50K | $385 | $308 | 20% off | No code required — discount via link |
 | Forex/CFD | Instant Funding | $5K | $200 | $160 | 20% off | No code required — discount via link |
 | Forex/CFD | Instant Funding | $10K | $400 | $320 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $25K | $1125 | $900 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $50K | $2500 | $2000 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $100K | $5000 | $4000 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $25K | $1,125 | $900 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $50K | $2,500 | $2,000 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $100K | $5,000 | $4,000 | 20% off | No code required — discount via link |
 | Futures | Starter Plan | $50K | $225 | $180 | 20% off | No code required — discount via link |
 | Futures | Starter Plan | $100K | $350 | $280 | 20% off | No code required — discount via link |
 | Futures | Starter Plan | $150K | $480 | $384 | 20% off | No code required — discount via link |

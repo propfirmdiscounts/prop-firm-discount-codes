@@ -23,7 +23,7 @@ The pricing table covers 3 account options across Forex/CFD, Futures and Crypto 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
 | Forex/CFD | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link |
-| Futures | Standard Membership | Virtual Account | $56 | $44.8 | 20% off | No code required — discount via link |
+| Futures | Standard Membership | Virtual Account | $56 | $44.80 | 20% off | No code required — discount via link |
 | Crypto | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): Darwinex Zero Black Friday Deal: 20% Off 1 & 3-Year Plans

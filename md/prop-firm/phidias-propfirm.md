@@ -23,16 +23,16 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Express to Live | $25K | $277 | $55.4 | 80% off | PFD |
-| Express to Live | $50K | $723 | $144.6 | 80% off | PFD |
+| Express to Live | $25K | $277 | $55.40 | 80% off | PFD |
+| Express to Live | $50K | $723 | $144.60 | 80% off | PFD |
 | Express to Live | $100K | $900 | $180 | 80% off | PFD |
-| Express to Live | $150K | $1125 | $225 | 80% off | PFD |
+| Express to Live | $150K | $1,125 | $225 | 80% off | PFD |
 | Fundamental | $50K | $580 | $116 | 80% off | PFD |
-| Fundamental | $100K | $723 | $144.6 | 80% off | PFD |
-| Fundamental | $150K | $863 | $172.6 | 80% off | PFD |
-| Premium | $50K | $723 | $144.6 | 80% off | PFD |
+| Fundamental | $100K | $723 | $144.60 | 80% off | PFD |
+| Fundamental | $150K | $863 | $172.60 | 80% off | PFD |
+| Premium | $50K | $723 | $144.60 | 80% off | PFD |
 | Premium | $100K | $900 | $180 | 80% off | PFD |
-| Premium | $150K | $1123 | $224.6 | 80% off | PFD |
+| Premium | $150K | $1,123 | $224.60 | 80% off | PFD |
 | 10K Challenge Advent Edition | $10K | $50 | $10 | 80% off | PFD |
 
 ## Current deal: Phidias Propfirm Snowball: Up to 80% Off (code PFD)

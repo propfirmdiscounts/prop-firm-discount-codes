@@ -26,19 +26,19 @@ The pricing table covers 14 account options across the Forex/CFD market. Prices 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
 | Single Accounts | $1K | $10 | $7 | 30% off | PFD |
-| Single Accounts | $20K | $139 | $97.3 | 30% off | PFD |
-| Single Accounts | $50K | $339 | $237.3 | 30% off | PFD |
-| Single Accounts | $75K | $709 | $496.3 | 30% off | PFD |
-| Single Accounts | $100K | $549 | $384.3 | 30% off | PFD |
-| Single Accounts | $200K | $1079 | $755.3 | 30% off | PFD |
-| Single Accounts | $650K | $3449 | $2414.3 | 30% off | PFD |
-| Single Accounts | $1000K | $6889 | $4822.3 | 30% off | PFD |
-| Day Trading | $35K | $219 | $153.3 | 30% off | PFD |
-| Day Trading | $50K | $559 | $391.3 | 30% off | PFD |
-| Day Trading | $100K | $1689 | $1182.3 | 30% off | PFD |
-| Day Trading | $300K | $3329 | $2330.3 | 30% off | PFD |
-| PRO | $20K (pro 3) | $299 | $209.3 | 30% off | PFD |
-| PRO | $20K (pro 12) | $959 | $671.3 | 30% off | PFD |
+| Single Accounts | $20K | $139 | $97.30 | 30% off | PFD |
+| Single Accounts | $50K | $339 | $237.30 | 30% off | PFD |
+| Single Accounts | $75K | $709 | $496.30 | 30% off | PFD |
+| Single Accounts | $100K | $549 | $384.30 | 30% off | PFD |
+| Single Accounts | $200K | $1,079 | $755.30 | 30% off | PFD |
+| Single Accounts | $650K | $3,449 | $2,414.30 | 30% off | PFD |
+| Single Accounts | $1000K | $6,889 | $4,822.30 | 30% off | PFD |
+| Day Trading | $35K | $219 | $153.30 | 30% off | PFD |
+| Day Trading | $50K | $559 | $391.30 | 30% off | PFD |
+| Day Trading | $100K | $1,689 | $1,182.30 | 30% off | PFD |
+| Day Trading | $300K | $3,329 | $2,330.30 | 30% off | PFD |
+| PRO | $20K (pro 3) | $299 | $209.30 | 30% off | PFD |
+| PRO | $20K (pro 12) | $959 | $671.30 | 30% off | PFD |
 
 ## Most recent deal (ended): SabioTrade GTA VI Giveaway: 10 Copies, Free Entry
 

@@ -25,20 +25,20 @@ The pricing table covers 14 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Zero | $25K | $89 | $44.5 | 50% off | No code required — discount via link |
-| Zero | $50K | $169 | $84.5 | 50% off | No code required — discount via link |
-| Zero | $100K | $279 | $139.5 | 50% off | No code required — discount via link |
-| Standard | $50K | $129 | $64.5 | 50% off | No code required — discount via link |
-| Standard | $100K | $239 | $119.5 | 50% off | No code required — discount via link |
-| Standard | $150K | $349 | $174.5 | 50% off | No code required — discount via link |
-| Advanced | $50K | $209 | $104.5 | 50% off | No code required — discount via link |
-| Advanced | $100K | $349 | $174.5 | 50% off | No code required — discount via link |
-| Advanced | $150K | $489 | $244.5 | 50% off | No code required — discount via link |
-| Direct | $25K | $349 | $174.5 | 50% off | No code required — discount via link |
-| Direct | $50K | $519 | $259.5 | 50% off | No code required — discount via link |
-| Direct | $100K | $689 | $344.5 | 50% off | No code required — discount via link |
-| Direct | $150K | $859 | $429.5 | 50% off | No code required — discount via link |
-| Alpha Daily | $50K | $329 | $164.5 | 50% off | No code required — discount via link |
+| Zero | $25K | $89 | $44.50 | 50% off | No code required — discount via link |
+| Zero | $50K | $169 | $84.50 | 50% off | No code required — discount via link |
+| Zero | $100K | $279 | $139.50 | 50% off | No code required — discount via link |
+| Standard | $50K | $129 | $64.50 | 50% off | No code required — discount via link |
+| Standard | $100K | $239 | $119.50 | 50% off | No code required — discount via link |
+| Standard | $150K | $349 | $174.50 | 50% off | No code required — discount via link |
+| Advanced | $50K | $209 | $104.50 | 50% off | No code required — discount via link |
+| Advanced | $100K | $349 | $174.50 | 50% off | No code required — discount via link |
+| Advanced | $150K | $489 | $244.50 | 50% off | No code required — discount via link |
+| Direct | $25K | $349 | $174.50 | 50% off | No code required — discount via link |
+| Direct | $50K | $519 | $259.50 | 50% off | No code required — discount via link |
+| Direct | $100K | $689 | $344.50 | 50% off | No code required — discount via link |
+| Direct | $150K | $859 | $429.50 | 50% off | No code required — discount via link |
+| Alpha Daily | $50K | $329 | $164.50 | 50% off | No code required — discount via link |
 
 ## Current deal: Alpha Futures BOGO Plus 50% Off $25K Direct
 

@@ -26,21 +26,21 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| One Step Evaluation | $25K | $129 | $96.8 | 25% off | PFDC1 |
-| One Step Evaluation | $50K | $199 | $134.3 | 25% off | PFDC1 |
-| One Step Evaluation | $100K | $349 | $224.3 | 25% off | PFDC1 |
-| One Step Evaluation | $150K | $499 | $299.3 | 25% off | PFDC1 |
-| One Step Funded | $25K | $129 | $96.8 | 25% off | PFDC1 |
-| One Step Funded | $50K | $199 | $134.3 | 25% off | PFDC1 |
-| One Step Funded | $100K | $349 | $224.3 | 25% off | PFDC1 |
-| One Step Funded | $150K | $499 | $224.3 | 25% off | PFDC1 |
-| Instant | $25K | $349 | $261.8 | 25% off | PFDC1 |
-| Instant | $50K | $549 | $411.8 | 25% off | PFDC1 |
-| Instant | $100K | $899 | $674.3 | 25% off | PFDC1 |
-| Instant | $150K | $1249 | $936.8 | 25% off | PFDC1 |
+| One Step Evaluation | $25K | $129 | $96.75 | 25% off | PFDC1 |
+| One Step Evaluation | $50K | $199 | $149.25 | 25% off | PFDC1 |
+| One Step Evaluation | $100K | $349 | $261.75 | 25% off | PFDC1 |
+| One Step Evaluation | $150K | $499 | $374.25 | 25% off | PFDC1 |
+| One Step Funded | $25K | $129 | $96.75 | 25% off | PFDC1 |
+| One Step Funded | $50K | $199 | $149.25 | 25% off | PFDC1 |
+| One Step Funded | $100K | $349 | $261.75 | 25% off | PFDC1 |
+| One Step Funded | $150K | $499 | $374.25 | 25% off | PFDC1 |
+| Instant | $25K | $349 | $261.75 | 25% off | PFDC1 |
+| Instant | $50K | $549 | $411.75 | 25% off | PFDC1 |
+| Instant | $100K | $899 | $674.25 | 25% off | PFDC1 |
+| Instant | $150K | $1,249 | $936.75 | 25% off | PFDC1 |
 | Flex Challenge | $50K | $240 | $180 | 25% off | PFDC1 |
-| Flex Challenge | $100K | $473 | $354.8 | 25% off | PFDC1 |
-| Flex Challenge | $150K | $833 | $624.8 | 25% off | PFDC1 |
+| Flex Challenge | $100K | $473 | $354.75 | 25% off | PFDC1 |
+| Flex Challenge | $150K | $833 | $624.75 | 25% off | PFDC1 |
 
 ## Current deal: Finotive Futures Flex 70% Off Christmas Launch
 

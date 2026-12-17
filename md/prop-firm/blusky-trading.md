@@ -22,21 +22,21 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Launch | $50K | $158 | $110.6 | 30% off | No code required — discount via link |
-| Launch | $100K | $218 | $152.6 | 30% off | No code required — discount via link |
-| Launch | $200K | $258 | $180.6 | 30% off | No code required — discount via link |
+| Launch | $50K | $158 | $110.60 | 30% off | No code required — discount via link |
+| Launch | $100K | $218 | $152.60 | 30% off | No code required — discount via link |
+| Launch | $200K | $258 | $180.60 | 30% off | No code required — discount via link |
 | Propel | $25K | $150 | $105 | 30% off | No code required — discount via link |
 | Propel | $50K | $160 | $112 | 30% off | No code required — discount via link |
 | Propel | $100K | $220 | $154 | 30% off | No code required — discount via link |
 | Propel | $150K | $170 | $119 | 30% off | No code required — discount via link |
 | Propel | $200K | $270 | $189 | 30% off | No code required — discount via link |
 | Propel | $300K | $320 | $224 | 30% off | No code required — discount via link |
-| Orbit | $50K | $199 | $139.3 | 30% off | No code required — discount via link |
-| Orbit | $100K | $299 | $209.3 | 30% off | No code required — discount via link |
-| Orbit | $150K | $419 | $293.3 | 30% off | No code required — discount via link |
-| Orbit | $200K | $419 | $293.3 | 30% off | No code required — discount via link |
-| Instant Funding | $3.5K | $749 | $524.3 | 30% off | No code required — discount via link |
-| Instant Funding | $50K | $599 | $419.3 | 30% off | No code required — discount via link |
+| Orbit | $50K | $199 | $139.30 | 30% off | No code required — discount via link |
+| Orbit | $100K | $299 | $209.30 | 30% off | No code required — discount via link |
+| Orbit | $150K | $419 | $293.30 | 30% off | No code required — discount via link |
+| Orbit | $200K | $419 | $293.30 | 30% off | No code required — discount via link |
+| Instant Funding | $3.5K | $749 | $524.30 | 30% off | No code required — discount via link |
+| Instant Funding | $50K | $599 | $419.30 | 30% off | No code required — discount via link |
 
 ## Most recent deal (ended): BluSky Trading Black Friday: Propel for $100
 

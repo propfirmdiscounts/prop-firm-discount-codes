@@ -26,28 +26,28 @@ The pricing table covers 22 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Access 1-Step | $5K | $94 | $65.8 | 30% off | WHCTXQHRIG |
-| Access 1-Step | $10K | $154 | $107.8 | 30% off | WHCTXQHRIG |
-| Access 1-Step | $25K | $284 | $198.8 | 30% off | WHCTXQHRIG |
-| Access 1-Step | $50K | $404 | $282.8 | 30% off | WHCTXQHRIG |
-| Access 1-Step | $100K | $704 | $492.8 | 30% off | WHCTXQHRIG |
-| Access 1-Step | $200K | $1204 | $842.8 | 30% off | WHCTXQHRIG |
-| 1-Step | $5K | $39 | $27.3 | 30% off | WHCTXQHRIG |
-| 1-Step | $10K | $59 | $41.3 | 30% off | WHCTXQHRIG |
-| 1-Step | $25K | $109 | $76.3 | 30% off | WHCTXQHRIG |
-| 1-Step | $50K | $209 | $146.3 | 30% off | WHCTXQHRIG |
-| 1-Step | $100K | $319 | $223.3 | 30% off | WHCTXQHRIG |
-| 1-Step | $200K | $599 | $419.3 | 30% off | WHCTXQHRIG |
-| 2-Step | $5K | $29 | $20.3 | 30% off | WHCTXQHRIG |
-| 2-Step | $10K | $49 | $34.3 | 30% off | WHCTXQHRIG |
-| 2-Step | $25K | $99 | $69.3 | 30% off | WHCTXQHRIG |
-| 2-Step | $50K | $189 | $132.3 | 30% off | WHCTXQHRIG |
-| 2-Step | $100K | $299 | $209.3 | 30% off | WHCTXQHRIG |
-| 2-Step | $200K | $549 | $384.3 | 30% off | WHCTXQHRIG |
-| Instant | $1K | $15 | $10.5 | 30% off | WHCTXQHRIG |
-| Instant | $2.5K | $29 | $20.3 | 30% off | WHCTXQHRIG |
-| Instant | $5K | $55 | $38.5 | 30% off | WHCTXQHRIG |
-| Instant | $10K | $79 | $55.3 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $5K | $94 | $65.80 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $10K | $154 | $107.80 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $25K | $284 | $198.80 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $50K | $404 | $282.80 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $100K | $704 | $492.80 | 30% off | WHCTXQHRIG |
+| Access 1-Step | $200K | $1,204 | $842.80 | 30% off | WHCTXQHRIG |
+| 1-Step | $5K | $39 | $27.30 | 30% off | WHCTXQHRIG |
+| 1-Step | $10K | $59 | $41.30 | 30% off | WHCTXQHRIG |
+| 1-Step | $25K | $109 | $76.30 | 30% off | WHCTXQHRIG |
+| 1-Step | $50K | $209 | $146.30 | 30% off | WHCTXQHRIG |
+| 1-Step | $100K | $319 | $223.30 | 30% off | WHCTXQHRIG |
+| 1-Step | $200K | $599 | $419.30 | 30% off | WHCTXQHRIG |
+| 2-Step | $5K | $29 | $20.30 | 30% off | WHCTXQHRIG |
+| 2-Step | $10K | $49 | $34.30 | 30% off | WHCTXQHRIG |
+| 2-Step | $25K | $99 | $69.30 | 30% off | WHCTXQHRIG |
+| 2-Step | $50K | $189 | $132.30 | 30% off | WHCTXQHRIG |
+| 2-Step | $100K | $299 | $209.30 | 30% off | WHCTXQHRIG |
+| 2-Step | $200K | $549 | $384.30 | 30% off | WHCTXQHRIG |
+| Instant | $1K | $15 | $10.50 | 30% off | WHCTXQHRIG |
+| Instant | $2.5K | $29 | $20.30 | 30% off | WHCTXQHRIG |
+| Instant | $5K | $55 | $38.50 | 30% off | WHCTXQHRIG |
+| Instant | $10K | $79 | $55.30 | 30% off | WHCTXQHRIG |
 
 ## Current deal: Forexive Christmas: 20% Off All Challenges
 

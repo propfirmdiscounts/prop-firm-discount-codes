@@ -21,55 +21,55 @@ The pricing table covers 50 account options across Forex/CFD and Predictions mar
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Instant24 | $2K | $13 | $8.5 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant24 | $5K | $17 | $11.1 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant24 | $10K | $38 | $24.7 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant24 | $25K | $89 | $57.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant24 | $50K | $190 | $123.5 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant24 | $100K | $299 | $194.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Lite | $1K | $19 | $12.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Lite | $2K | $39 | $25.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Lite | $5K | $79 | $51.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Lite | $10K | $129 | $83.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Lite | $25K | $239 | $155.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Lite | $50K | $369 | $239.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Lite | $100K | $699 | $454.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $1K | $43 | $28 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $2K | $86 | $55.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $5K | $214 | $139.1 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $10K | $428 | $278.2 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $25K | $1069 | $694.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $50K | $2139 | $1390.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Express (1-Step) | $2K | $39 | $25.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Express (1-Step) | $5K | $59 | $38.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Express (1-Step) | $10K | $99 | $64.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Express (1-Step) | $25K | $199 | $129.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Express (1-Step) | $50K | $319 | $207.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Express (1-Step) | $100K | $529 | $343.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Express (1-Step) | $200K | $999 | $649.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Enhanced (2-Step) | $5K | $59 | $38.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Enhanced (2-Step) | $10K | $99 | $64.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Enhanced (2-Step) | $25K | $219 | $142.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Enhanced (2-Step) | $50K | $359 | $233.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Enhanced (2-Step) | $100K | $599 | $389.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Enhanced (2-Step) | $200K | $1169 | $759.9 | 35% off | No code required — discount via link |
-| Forex/CFD | EnhancedX (2-Step) | $5K | $49 | $31.9 | 35% off | No code required — discount via link |
-| Forex/CFD | EnhancedX (2-Step) | $10K | $89 | $57.9 | 35% off | No code required — discount via link |
-| Forex/CFD | EnhancedX (2-Step) | $25K | $179 | $116.4 | 35% off | No code required — discount via link |
-| Forex/CFD | EnhancedX (2-Step) | $50K | $329 | $213.9 | 35% off | No code required — discount via link |
-| Forex/CFD | EnhancedX (2-Step) | $100K | $549 | $356.9 | 35% off | No code required — discount via link |
-| Forex/CFD | EnhancedX (2-Step) | $200K | $999 | $649.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Endurance (3-Step) | $5K | $29 | $18.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Endurance (3-Step) | $10K | $59 | $38.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Endurance (3-Step) | $25K | $109 | $70.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Endurance (3-Step) | $50K | $189 | $122.9 | 35% off | No code required — discount via link |
-| Forex/CFD | Endurance (3-Step) | $100K | $299 | $194.4 | 35% off | No code required — discount via link |
-| Forex/CFD | Endurance (3-Step) | $200K | $499 | $324.4 | 35% off | No code required — discount via link |
-| Predictions | Prediction 1-Step | $1K | $18 | $11.7 | 35% off | No code required — discount via link |
-| Predictions | Prediction 1-Step | $5K | $35 | $22.8 | 35% off | No code required — discount via link |
-| Predictions | Prediction 1-Step | $10K | $70 | $45.5 | 35% off | No code required — discount via link |
-| Predictions | Prediction 1-Step | $25K | $175 | $113.8 | 35% off | No code required — discount via link |
-| Predictions | Prediction 1-Step | $50K | $350 | $227.5 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant24 | $2K | $13 | $8.45 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant24 | $5K | $17 | $11.05 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant24 | $10K | $38 | $24.70 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant24 | $25K | $89 | $57.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant24 | $50K | $190 | $123.50 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant24 | $100K | $299 | $194.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Lite | $1K | $19 | $12.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Lite | $2K | $39 | $25.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Lite | $5K | $79 | $51.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Lite | $10K | $129 | $83.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Lite | $25K | $239 | $155.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Lite | $50K | $369 | $239.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Lite | $100K | $699 | $454.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $1K | $43 | $27.95 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $2K | $86 | $55.90 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $5K | $214 | $139.10 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $10K | $428 | $278.20 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $25K | $1,069 | $694.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $50K | $2,139 | $1,390.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Express (1-Step) | $2K | $39 | $25.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Express (1-Step) | $5K | $59 | $38.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Express (1-Step) | $10K | $99 | $64.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Express (1-Step) | $25K | $199 | $129.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Express (1-Step) | $50K | $319 | $207.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Express (1-Step) | $100K | $529 | $343.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Express (1-Step) | $200K | $999 | $649.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Enhanced (2-Step) | $5K | $59 | $38.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Enhanced (2-Step) | $10K | $99 | $64.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Enhanced (2-Step) | $25K | $219 | $142.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Enhanced (2-Step) | $50K | $359 | $233.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Enhanced (2-Step) | $100K | $599 | $389.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Enhanced (2-Step) | $200K | $1,169 | $759.85 | 35% off | No code required — discount via link |
+| Forex/CFD | EnhancedX (2-Step) | $5K | $49 | $31.85 | 35% off | No code required — discount via link |
+| Forex/CFD | EnhancedX (2-Step) | $10K | $89 | $57.85 | 35% off | No code required — discount via link |
+| Forex/CFD | EnhancedX (2-Step) | $25K | $179 | $116.35 | 35% off | No code required — discount via link |
+| Forex/CFD | EnhancedX (2-Step) | $50K | $329 | $213.85 | 35% off | No code required — discount via link |
+| Forex/CFD | EnhancedX (2-Step) | $100K | $549 | $356.85 | 35% off | No code required — discount via link |
+| Forex/CFD | EnhancedX (2-Step) | $200K | $999 | $649.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Endurance (3-Step) | $5K | $29 | $18.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Endurance (3-Step) | $10K | $59 | $38.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Endurance (3-Step) | $25K | $109 | $70.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Endurance (3-Step) | $50K | $189 | $122.85 | 35% off | No code required — discount via link |
+| Forex/CFD | Endurance (3-Step) | $100K | $299 | $194.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Endurance (3-Step) | $200K | $499 | $324.35 | 35% off | No code required — discount via link |
+| Predictions | Prediction 1-Step | $1K | $18 | $11.70 | 35% off | No code required — discount via link |
+| Predictions | Prediction 1-Step | $5K | $35 | $22.75 | 35% off | No code required — discount via link |
+| Predictions | Prediction 1-Step | $10K | $70 | $45.50 | 35% off | No code required — discount via link |
+| Predictions | Prediction 1-Step | $25K | $175 | $113.75 | 35% off | No code required — discount via link |
+| Predictions | Prediction 1-Step | $50K | $350 | $227.50 | 35% off | No code required — discount via link |
 | Predictions | Prediction 1-Step | $100K | $700 | $455 | 35% off | No code required — discount via link |
 
 ## Most recent deal (ended): Hantec Trader 35% Off Eligible Challenge Pricing

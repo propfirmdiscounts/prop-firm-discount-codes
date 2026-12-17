@@ -22,36 +22,36 @@ The pricing table covers 30 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Flex | $5K | $65 | $32.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $10K | $107 | $53.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $25K | $213 | $106.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $50K | $383 | $191.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $100K | $681 | $340.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $200K | $1209 | $604.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $109 | $54.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $179 | $89.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $349 | $174.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $649 | $324.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $1199 | $599.5 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $200K | $2220 | $1110 | 50% off | No code required — discount via link |
+| Forex/CFD | Flex | $5K | $65 | $32.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Flex | $10K | $107 | $53.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Flex | $25K | $213 | $106.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Flex | $50K | $383 | $191.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Flex | $100K | $681 | $340.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Flex | $200K | $1,209 | $604.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $109 | $54.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $179 | $89.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $349 | $174.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $649 | $324.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $1,199 | $599.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $200K | $2,220 | $1,110 | 50% off | No code required — discount via link |
 | Forex/CFD | Instant Pro | $5K | $198 | $99 | 50% off | No code required — discount via link |
 | Forex/CFD | Instant Pro | $10K | $298 | $149 | 50% off | No code required — discount via link |
 | Forex/CFD | Instant Pro | $25K | $598 | $299 | 50% off | No code required — discount via link |
 | Forex/CFD | Instant Pro | $50K | $898 | $449 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $100K | $1498 | $749 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $200K | $2698 | $1349 | 50% off | No code required — discount via link |
-| Futures | Green Light | $25K | $249 | $124.5 | 50% off | No code required — discount via link |
-| Futures | Green Light | $50K | $379 | $189.5 | 50% off | No code required — discount via link |
-| Futures | Green Light | $100K | $599 | $299.5 | 50% off | No code required — discount via link |
-| Futures | Green Light | $150K | $799 | $399.5 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $100K | $1,498 | $749 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $200K | $2,698 | $1,349 | 50% off | No code required — discount via link |
+| Futures | Green Light | $25K | $249 | $124.50 | 50% off | No code required — discount via link |
+| Futures | Green Light | $50K | $379 | $189.50 | 50% off | No code required — discount via link |
+| Futures | Green Light | $100K | $599 | $299.50 | 50% off | No code required — discount via link |
+| Futures | Green Light | $150K | $799 | $399.50 | 50% off | No code required — discount via link |
 | Futures | Flex | $25K | $208 | $104 | 50% off | No code required — discount via link |
 | Futures | Flex | $50K | $258 | $129 | 50% off | No code required — discount via link |
 | Futures | Flex | $100K | $358 | $179 | 50% off | No code required — discount via link |
 | Futures | Flex | $150K | $458 | $229 | 50% off | No code required — discount via link |
-| Futures | Instant | $25K | $409 | $204.5 | 50% off | No code required — discount via link |
-| Futures | Instant | $50K | $595 | $297.5 | 50% off | No code required — discount via link |
+| Futures | Instant | $25K | $409 | $204.50 | 50% off | No code required — discount via link |
+| Futures | Instant | $50K | $595 | $297.50 | 50% off | No code required — discount via link |
 | Futures | Instant | $100K | $770 | $385 | 50% off | No code required — discount via link |
-| Futures | Instant | $150K | $979 | $489.5 | 50% off | No code required — discount via link |
+| Futures | Instant | $150K | $979 | $489.50 | 50% off | No code required — discount via link |
 
 ## Current deal: FTUK Pre-Christmas 50% Off Instant and PRO
 

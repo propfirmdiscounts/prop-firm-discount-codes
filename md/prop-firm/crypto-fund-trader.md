@@ -24,18 +24,18 @@ The pricing table covers 12 account options across the Crypto market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1 Phase | $5K | $39 | $37.1 | 5% off | platinum5 |
-| 1 Phase | $10K | $79 | $75.1 | 5% off | platinum5 |
-| 1 Phase | $25K | $179 | $170.1 | 5% off | platinum5 |
-| 1 Phase | $50K | $349 | $331.6 | 5% off | platinum5 |
-| 1 Phase | $100K | $689 | $654.6 | 5% off | platinum5 |
-| 1 Phase | $200K | $1299 | $1234.1 | 5% off | platinum5 |
-| 2 Phases | $5K | $58 | $55.1 | 5% off | platinum5 |
-| 2 Phases | $10K | $110 | $104.5 | 5% off | platinum5 |
+| 1 Phase | $5K | $39 | $37.05 | 5% off | platinum5 |
+| 1 Phase | $10K | $79 | $75.05 | 5% off | platinum5 |
+| 1 Phase | $25K | $179 | $170.05 | 5% off | platinum5 |
+| 1 Phase | $50K | $349 | $331.55 | 5% off | platinum5 |
+| 1 Phase | $100K | $689 | $654.55 | 5% off | platinum5 |
+| 1 Phase | $200K | $1,299 | $1,234.05 | 5% off | platinum5 |
+| 2 Phases | $5K | $58 | $55.10 | 5% off | platinum5 |
+| 2 Phases | $10K | $110 | $104.50 | 5% off | platinum5 |
 | 2 Phases | $25K | $240 | $228 | 5% off | platinum5 |
-| 2 Phases | $50K | $389 | $369.6 | 5% off | platinum5 |
+| 2 Phases | $50K | $389 | $369.55 | 5% off | platinum5 |
 | 2 Phases | $100K | $660 | $627 | 5% off | platinum5 |
-| 2 Phases | $200K | $1250 | $1187.5 | 5% off | platinum5 |
+| 2 Phases | $200K | $1,250 | $1,187.50 | 5% off | platinum5 |
 
 ## Current deal: Crypto Fund Trader 20% Off Christmas Roulette
 

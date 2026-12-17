@@ -24,55 +24,55 @@ The pricing table covers 52 account options across Forex/CFD, Futures and Perps 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step | $25K | $225 | $202.5 | 10% off | AFF1864062 |
-| Forex/CFD | 1-Step | $50K | $329 | $296.1 | 10% off | AFF1864062 |
-| Forex/CFD | 1-Step | $100K | $569 | $512.1 | 10% off | AFF1864062 |
-| Forex/CFD | 1-Step | $200K | $1085 | $976.5 | 10% off | AFF1864062 |
-| Forex/CFD | 2-Step | $25K | $219 | $197.1 | 10% off | AFF1864062 |
-| Forex/CFD | 2-Step | $50K | $329 | $296.1 | 10% off | AFF1864062 |
-| Forex/CFD | 2-Step | $100K | $519 | $467.1 | 10% off | AFF1864062 |
-| Forex/CFD | 2-Step | $200K | $989 | $890.1 | 10% off | AFF1864062 |
-| Forex/CFD | Instant | $15K | $247.5 | $222.8 | 10% off | AFF1864062 |
-| Forex/CFD | Instant | $25K | $372.5 | $335.3 | 10% off | AFF1864062 |
-| Forex/CFD | Instant | $50K | $697.5 | $627.8 | 10% off | AFF1864062 |
-| Forex/CFD | Instant | $100K | $1247.5 | $1122.8 | 10% off | AFF1864062 |
+| Forex/CFD | 1-Step | $25K | $225 | $202.50 | 10% off | AFF1864062 |
+| Forex/CFD | 1-Step | $50K | $329 | $296.10 | 10% off | AFF1864062 |
+| Forex/CFD | 1-Step | $100K | $569 | $512.10 | 10% off | AFF1864062 |
+| Forex/CFD | 1-Step | $200K | $1,085 | $976.50 | 10% off | AFF1864062 |
+| Forex/CFD | 2-Step | $25K | $219 | $197.10 | 10% off | AFF1864062 |
+| Forex/CFD | 2-Step | $50K | $329 | $296.10 | 10% off | AFF1864062 |
+| Forex/CFD | 2-Step | $100K | $519 | $467.10 | 10% off | AFF1864062 |
+| Forex/CFD | 2-Step | $200K | $989 | $890.10 | 10% off | AFF1864062 |
+| Forex/CFD | Instant | $15K | $247.50 | $222.75 | 10% off | AFF1864062 |
+| Forex/CFD | Instant | $25K | $372.50 | $335.25 | 10% off | AFF1864062 |
+| Forex/CFD | Instant | $50K | $697.50 | $627.75 | 10% off | AFF1864062 |
+| Forex/CFD | Instant | $100K | $1,247.50 | $1,122.75 | 10% off | AFF1864062 |
 | Forex/CFD | Flash Activation | $25K | $160 | $144 | 10% off | AFF1864062 |
 | Forex/CFD | Flash Activation | $50K | $330 | $297 | 10% off | AFF1864062 |
 | Forex/CFD | Flash Activation | $100K | $500 | $450 | 10% off | AFF1864062 |
 | Forex/CFD | Flash Activation | $200K | $990 | $891 | 10% off | AFF1864062 |
-| Forex/CFD | Catalyst | $25K | $499 | $449.1 | 10% off | AFF1864062 |
-| Forex/CFD | Catalyst | $50K | $899 | $809.1 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 2-Step | $7K | $19 | $17.1 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 2-Step | $25K | $59 | $53.1 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 2-Step | $50K | $114 | $102.6 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 2-Step | $100K | $215 | $193.5 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 2-Step | $200K | $409 | $368.1 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 1-Step | $7K | $29 | $26.1 | 10% off | AFF1864062 |
+| Forex/CFD | Catalyst | $25K | $499 | $449.10 | 10% off | AFF1864062 |
+| Forex/CFD | Catalyst | $50K | $899 | $809.10 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 2-Step | $7K | $19 | $17.10 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 2-Step | $25K | $59 | $53.10 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 2-Step | $50K | $114 | $102.60 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 2-Step | $100K | $215 | $193.50 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 2-Step | $200K | $409 | $368.10 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 1-Step | $7K | $29 | $26.10 | 10% off | AFF1864062 |
 | Forex/CFD | Elite Atom 1-Step | $25K | $70 | $63 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 1-Step | $50K | $145 | $130.5 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 1-Step | $100K | $289 | $260.1 | 10% off | AFF1864062 |
-| Forex/CFD | Elite Atom 1-Step | $200K | $519 | $467.1 | 10% off | AFF1864062 |
-| Futures | Elite | $25K | $99 | $89.1 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 1-Step | $50K | $145 | $130.50 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 1-Step | $100K | $289 | $260.10 | 10% off | AFF1864062 |
+| Forex/CFD | Elite Atom 1-Step | $200K | $519 | $467.10 | 10% off | AFF1864062 |
+| Futures | Elite | $25K | $99 | $89.10 | 10% off | AFF1864062 |
 | Futures | Elite | $50K | $160 | $144 | 10% off | AFF1864062 |
-| Futures | Elite | $100K | $306 | $275.4 | 10% off | AFF1864062 |
-| Futures | Elite | $150K | $368 | $331.2 | 10% off | AFF1864062 |
-| Futures | Nitro | $25K | $137 | $123.3 | 10% off | AFF1864062 |
-| Futures | Nitro | $50K | $152 | $136.8 | 10% off | AFF1864062 |
+| Futures | Elite | $100K | $306 | $275.40 | 10% off | AFF1864062 |
+| Futures | Elite | $150K | $368 | $331.20 | 10% off | AFF1864062 |
+| Futures | Nitro | $25K | $137 | $123.30 | 10% off | AFF1864062 |
+| Futures | Nitro | $50K | $152 | $136.80 | 10% off | AFF1864062 |
 | Futures | Nitro | $100K | $240 | $216 | 10% off | AFF1864062 |
-| Futures | Nitro | $150K | $328 | $295.2 | 10% off | AFF1864062 |
-| Futures | Prime | $25K | $96 | $86.4 | 10% off | AFF1864062 |
-| Futures | Prime | $50K | $179 | $161.1 | 10% off | AFF1864062 |
-| Futures | Prime | $100K | $279 | $251.1 | 10% off | AFF1864062 |
-| Futures | Prime | $150K | $369 | $332.1 | 10% off | AFF1864062 |
-| Futures | Instant | $25K | $449 | $404.1 | 10% off | AFF1864062 |
-| Futures | Instant | $50K | $699 | $629.1 | 10% off | AFF1864062 |
-| Futures | Instant | $100K | $1369 | $1232.1 | 10% off | AFF1864062 |
-| Futures | Instant | $150K | $2068 | $1861.2 | 10% off | AFF1864062 |
-| Perps | Evaluation | $5K | $85.5 | $77 | 10% off | AFF1864062 |
-| Perps | Evaluation | $10K | $166.25 | $149.6 | 10% off | AFF1864062 |
-| Perps | Evaluation | $25K | $407.55 | $366.8 | 10% off | AFF1864062 |
-| Perps | Evaluation | $50K | $835.05 | $751.5 | 10% off | AFF1864062 |
-| Perps | Evaluation | $100K | $1628.11 | $1465.3 | 10% off | AFF1864062 |
+| Futures | Nitro | $150K | $328 | $295.20 | 10% off | AFF1864062 |
+| Futures | Prime | $25K | $96 | $86.40 | 10% off | AFF1864062 |
+| Futures | Prime | $50K | $179 | $161.10 | 10% off | AFF1864062 |
+| Futures | Prime | $100K | $279 | $251.10 | 10% off | AFF1864062 |
+| Futures | Prime | $150K | $369 | $332.10 | 10% off | AFF1864062 |
+| Futures | Instant | $25K | $449 | $404.10 | 10% off | AFF1864062 |
+| Futures | Instant | $50K | $699 | $629.10 | 10% off | AFF1864062 |
+| Futures | Instant | $100K | $1,369 | $1,232.10 | 10% off | AFF1864062 |
+| Futures | Instant | $150K | $2,068 | $1,861.20 | 10% off | AFF1864062 |
+| Perps | Evaluation | $5K | $85.50 | $76.95 | 10% off | AFF1864062 |
+| Perps | Evaluation | $10K | $166.25 | $149.63 | 10% off | AFF1864062 |
+| Perps | Evaluation | $25K | $407.55 | $366.80 | 10% off | AFF1864062 |
+| Perps | Evaluation | $50K | $835.05 | $751.55 | 10% off | AFF1864062 |
+| Perps | Evaluation | $100K | $1,628.11 | $1,465.30 | 10% off | AFF1864062 |
 | Perps | Instant | $500K | $10 | $9 | 10% off | AFF1864062 |
 | Perps | Instant | $5K | $200 | $180 | 10% off | AFF1864062 |
 | Perps | Instant | $10K | $400 | $360 | 10% off | AFF1864062 |

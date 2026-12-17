@@ -22,10 +22,10 @@ The pricing table covers 5 account options across the Forex/CFD market. Prices s
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
 | Two Phase Challenge | $5K | $50 | $10 | 80% off | No code required — discount via link |
-| Two Phase Challenge | $10K | $69 | $13.8 | 80% off | No code required — discount via link |
-| Two Phase Challenge | $25K | $148 | $29.6 | 80% off | No code required — discount via link |
+| Two Phase Challenge | $10K | $69 | $13.80 | 80% off | No code required — discount via link |
+| Two Phase Challenge | $25K | $148 | $29.60 | 80% off | No code required — discount via link |
 | Two Phase Challenge | $50K | $230 | $46 | 80% off | No code required — discount via link |
-| Two Phase Challenge | $100K | $397 | $79.4 | 80% off | No code required — discount via link |
+| Two Phase Challenge | $100K | $397 | $79.40 | 80% off | No code required — discount via link |
 
 ## Most recent deal (ended): Prop Nimbus — 80% OFF 2-Step Challenges + No Max Drawdown (Crypto Exclusive)
 

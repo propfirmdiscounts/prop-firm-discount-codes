@@ -26,32 +26,32 @@ The pricing table covers 26 account options across the Crypto market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Cleo One Step | $5K | $66 | $56.1 | 15% off | PFD |
+| Cleo One Step | $5K | $66 | $56.10 | 15% off | PFD |
 | Cleo One Step | $10K | $120 | $102 | 15% off | PFD |
-| Cleo One Step | $25K | $264 | $224.4 | 15% off | PFD |
-| Cleo One Step | $50K | $504 | $428.4 | 15% off | PFD |
-| Cleo One Step | $100K | $972 | $826.2 | 15% off | PFD |
-| Cleo Flex | $5K | $45 | $38.3 | 15% off | PFD |
-| Cleo Flex | $10K | $82.50 | $70.1 | 15% off | PFD |
-| Cleo Flex | $25K | $195 | $165.8 | 15% off | PFD |
+| Cleo One Step | $25K | $264 | $224.40 | 15% off | PFD |
+| Cleo One Step | $50K | $504 | $428.40 | 15% off | PFD |
+| Cleo One Step | $100K | $972 | $826.20 | 15% off | PFD |
+| Cleo Flex | $5K | $45 | $38.25 | 15% off | PFD |
+| Cleo Flex | $10K | $82.50 | $70.13 | 15% off | PFD |
+| Cleo Flex | $25K | $195 | $165.75 | 15% off | PFD |
 | Cleo Flex | $50K | $360 | $306 | 15% off | PFD |
 | Cleo Flex | $100K | $660 | $561 | 15% off | PFD |
-| Bybit Instant Pro | $1.25K | $70.80 | $60.2 | 15% off | PFD |
-| Bybit Instant Pro | $2.5K | $126 | $107.1 | 15% off | PFD |
-| Bybit Instant Pro | $5K | $189.60 | $161.2 | 15% off | PFD |
-| Bybit Instant Pro | $10K | $355.20 | $301.9 | 15% off | PFD |
-| Bybit Instant Pro | $25K | $870 | $739.5 | 15% off | PFD |
-| Bybit Instant Pro | $50K | $1662 | $1412.7 | 15% off | PFD |
-| Bybit One Step | $5K | $69.30 | $58.9 | 15% off | PFD |
-| Bybit One Step | $10K | $126 | $107.1 | 15% off | PFD |
+| Bybit Instant Pro | $1.25K | $70.80 | $60.18 | 15% off | PFD |
+| Bybit Instant Pro | $2.5K | $126 | $107.10 | 15% off | PFD |
+| Bybit Instant Pro | $5K | $189.60 | $161.16 | 15% off | PFD |
+| Bybit Instant Pro | $10K | $355.20 | $301.92 | 15% off | PFD |
+| Bybit Instant Pro | $25K | $870 | $739.50 | 15% off | PFD |
+| Bybit Instant Pro | $50K | $1,662 | $1,412.70 | 15% off | PFD |
+| Bybit One Step | $5K | $69.30 | $58.91 | 15% off | PFD |
+| Bybit One Step | $10K | $126 | $107.10 | 15% off | PFD |
 | Bybit One Step | $25K | $300 | $255 | 15% off | PFD |
-| Bybit One Step | $50K | $588 | $499.8 | 15% off | PFD |
-| Bybit One Step | $100K | $1140 | $969 | 15% off | PFD |
-| Bybit Two Step | $5K | $78 | $66.3 | 15% off | PFD |
-| Bybit Two Step | $10K | $102 | $86.7 | 15% off | PFD |
+| Bybit One Step | $50K | $588 | $499.80 | 15% off | PFD |
+| Bybit One Step | $100K | $1,140 | $969 | 15% off | PFD |
+| Bybit Two Step | $5K | $78 | $66.30 | 15% off | PFD |
+| Bybit Two Step | $10K | $102 | $86.70 | 15% off | PFD |
 | Bybit Two Step | $25K | $240 | $204 | 15% off | PFD |
-| Bybit Two Step | $50K | $474 | $402.9 | 15% off | PFD |
-| Bybit Two Step | $100K | $1050 | $892.5 | 15% off | PFD |
+| Bybit Two Step | $50K | $474 | $402.90 | 15% off | PFD |
+| Bybit Two Step | $100K | $1,050 | $892.50 | 15% off | PFD |
 
 ## Most recent deal (ended): Klein Funding Black Friday: Free Half-Size Challenge
 

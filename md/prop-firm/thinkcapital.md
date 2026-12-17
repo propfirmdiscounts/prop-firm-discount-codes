@@ -26,32 +26,32 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| LIGHTNING | $5K | $59 | $53.1 | 10% off | PFD |
-| LIGHTNING | $10K | $99 | $89.1 | 10% off | PFD |
-| LIGHTNING | $25K | $199 | $179.1 | 10% off | PFD |
-| LIGHTNING | $50K | $299 | $269.1 | 10% off | PFD |
-| LIGHTNING | $100K | $499 | $449.1 | 10% off | PFD |
-| DUAL STEP | $5K | $59 | $53.1 | 10% off | PFD |
-| DUAL STEP | $10K | $99 | $89.1 | 10% off | PFD |
-| DUAL STEP | $25K | $199 | $179.1 | 10% off | PFD |
-| DUAL STEP | $50K | $299 | $269.1 | 10% off | PFD |
-| DUAL STEP | $100K | $499 | $449.1 | 10% off | PFD |
-| NEXUS | $5K | $39 | $35.1 | 10% off | PFD |
-| NEXUS | $10K | $79 | $71.1 | 10% off | PFD |
-| NEXUS | $25K | $139 | $125.1 | 10% off | PFD |
-| NEXUS | $50K | $199 | $179.1 | 10% off | PFD |
-| NEXUS | $100K | $349 | $314.1 | 10% off | PFD |
-| BOLT | $2.5K | $39 | $44.1 | 10% off | PFD |
-| BOLT | $5K | $71 | $80.1 | 10% off | PFD |
-| BOLT | $10K | $127 | $143.1 | 10% off | PFD |
-| BOLT | $25K | $279 | $314.1 | 10% off | PFD |
-| BOLT | $50K | $479 | $539.1 | 10% off | PFD |
-| BOLT | $100K | $899 | - | 10% off | PFD |
-| BOLT FLEX | $2.5K | $59 | $29.5 | 50% off | PFD |
-| BOLT FLEX | $5K | $107 | $53.5 | 50% off | PFD |
-| BOLT FLEX | $10K | $191 | $95.5 | 50% off | PFD |
-| BOLT FLEX | $25K | $419 | $209.5 | 50% off | PFD |
-| BOLT FLEX | $50K | $719 | $359.5 | 50% off | PFD |
+| LIGHTNING | $5K | $59 | $53.10 | 10% off | PFD |
+| LIGHTNING | $10K | $99 | $89.10 | 10% off | PFD |
+| LIGHTNING | $25K | $199 | $179.10 | 10% off | PFD |
+| LIGHTNING | $50K | $299 | $269.10 | 10% off | PFD |
+| LIGHTNING | $100K | $499 | $449.10 | 10% off | PFD |
+| DUAL STEP | $5K | $59 | $53.10 | 10% off | PFD |
+| DUAL STEP | $10K | $99 | $89.10 | 10% off | PFD |
+| DUAL STEP | $25K | $199 | $179.10 | 10% off | PFD |
+| DUAL STEP | $50K | $299 | $269.10 | 10% off | PFD |
+| DUAL STEP | $100K | $499 | $449.10 | 10% off | PFD |
+| NEXUS | $5K | $39 | $35.10 | 10% off | PFD |
+| NEXUS | $10K | $79 | $71.10 | 10% off | PFD |
+| NEXUS | $25K | $139 | $125.10 | 10% off | PFD |
+| NEXUS | $50K | $199 | $179.10 | 10% off | PFD |
+| NEXUS | $100K | $349 | $314.10 | 10% off | PFD |
+| BOLT | $2.5K | $39 | $35.10 | 10% off | PFD |
+| BOLT | $5K | $71 | $63.90 | 10% off | PFD |
+| BOLT | $10K | $127 | $114.30 | 10% off | PFD |
+| BOLT | $25K | $279 | $251.10 | 10% off | PFD |
+| BOLT | $50K | $479 | $431.10 | 10% off | PFD |
+| BOLT | $100K | $899 | $809.10 | 10% off | PFD |
+| BOLT FLEX | $2.5K | $59 | $29.50 | 50% off | PFD |
+| BOLT FLEX | $5K | $107 | $53.50 | 50% off | PFD |
+| BOLT FLEX | $10K | $191 | $95.50 | 50% off | PFD |
+| BOLT FLEX | $25K | $419 | $209.50 | 50% off | PFD |
+| BOLT FLEX | $50K | $719 | $359.50 | 50% off | PFD |
 
 ## Current deal: ThinkCapital Christmas: 30% Off Plus Free Repeat Account (code PFD)
 

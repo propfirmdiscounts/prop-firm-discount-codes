@@ -22,33 +22,33 @@ The pricing table covers 27 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| StartTrader | $5K | $34 | $27.2 | 20% off | No code required — discount via link |
-| SwiftTrader | $5K | $44 | $35.2 | 20% off | No code required — discount via link |
-| SwiftTrader | $10K | $89 | $71.2 | 20% off | No code required — discount via link |
-| SwiftTrader | $20K | $144 | $115.2 | 20% off | No code required — discount via link |
-| SwiftTrader | $50K | $299 | $239.2 | 20% off | No code required — discount via link |
-| SwiftTrader | $100K | $499 | $399.2 | 20% off | No code required — discount via link |
-| SwiftTrader | $200K | $1099 | $879.2 | 20% off | No code required — discount via link |
-| ProTrader | $5K | $49 | $39.2 | 20% off | No code required — discount via link |
-| ProTrader | $10K | $99 | $79.2 | 20% off | No code required — discount via link |
-| ProTrader | $20K | $159 | $127.2 | 20% off | No code required — discount via link |
-| ProTrader | $50K | $329 | $263.2 | 20% off | No code required — discount via link |
-| ProTrader | $100K | $549 | $439.2 | 20% off | No code required — discount via link |
-| ProTrader | $200K | $1249 | $999.2 | 20% off | No code required — discount via link |
-| ProTrader | $400K | $2599 | $2079.2 | 20% off | No code required — discount via link |
-| ProTrader Swing | $5K | $69 | $55.2 | 20% off | No code required — discount via link |
-| ProTrader Swing | $10K | $119 | $95.2 | 20% off | No code required — discount via link |
-| ProTrader Swing | $20K | $199 | $159.2 | 20% off | No code required — discount via link |
-| ProTrader Swing | $50K | $419 | $335.2 | 20% off | No code required — discount via link |
-| ProTrader Swing | $100K | $679 | $543.2 | 20% off | No code required — discount via link |
-| ProTrader Swing | $200K | $1499 | $1199.2 | 20% off | No code required — discount via link |
-| ProTrader Scalp | $5K | $69 | $55.2 | 20% off | No code required — discount via link |
-| ProTrader Scalp | $10K | $119 | $95.2 | 20% off | No code required — discount via link |
-| ProTrader Scalp | $20K | $199 | $159.2 | 20% off | No code required — discount via link |
-| ProTrader Scalp | $50K | $419 | $335.2 | 20% off | No code required — discount via link |
-| ProTrader Scalp | $100K | $679 | $543.2 | 20% off | No code required — discount via link |
-| ProTrader Scalp | $200K | $1499 | $1199.2 | 20% off | No code required — discount via link |
-| ProTrader Scalp | $400K | $3099 | $2479.2 | 20% off | No code required — discount via link |
+| StartTrader | $5K | $34 | $27.20 | 20% off | No code required — discount via link |
+| SwiftTrader | $5K | $44 | $35.20 | 20% off | No code required — discount via link |
+| SwiftTrader | $10K | $89 | $71.20 | 20% off | No code required — discount via link |
+| SwiftTrader | $20K | $144 | $115.20 | 20% off | No code required — discount via link |
+| SwiftTrader | $50K | $299 | $239.20 | 20% off | No code required — discount via link |
+| SwiftTrader | $100K | $499 | $399.20 | 20% off | No code required — discount via link |
+| SwiftTrader | $200K | $1,099 | $879.20 | 20% off | No code required — discount via link |
+| ProTrader | $5K | $49 | $39.20 | 20% off | No code required — discount via link |
+| ProTrader | $10K | $99 | $79.20 | 20% off | No code required — discount via link |
+| ProTrader | $20K | $159 | $127.20 | 20% off | No code required — discount via link |
+| ProTrader | $50K | $329 | $263.20 | 20% off | No code required — discount via link |
+| ProTrader | $100K | $549 | $439.20 | 20% off | No code required — discount via link |
+| ProTrader | $200K | $1,249 | $999.20 | 20% off | No code required — discount via link |
+| ProTrader | $400K | $2,599 | $2,079.20 | 20% off | No code required — discount via link |
+| ProTrader Swing | $5K | $69 | $55.20 | 20% off | No code required — discount via link |
+| ProTrader Swing | $10K | $119 | $95.20 | 20% off | No code required — discount via link |
+| ProTrader Swing | $20K | $199 | $159.20 | 20% off | No code required — discount via link |
+| ProTrader Swing | $50K | $419 | $335.20 | 20% off | No code required — discount via link |
+| ProTrader Swing | $100K | $679 | $543.20 | 20% off | No code required — discount via link |
+| ProTrader Swing | $200K | $1,499 | $1,199.20 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $5K | $69 | $55.20 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $10K | $119 | $95.20 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $20K | $199 | $159.20 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $50K | $419 | $335.20 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $100K | $679 | $543.20 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $200K | $1,499 | $1,199.20 | 20% off | No code required — discount via link |
+| ProTrader Scalp | $400K | $3,099 | $2,479.20 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): Fintokei Black Friday XP Boost: 20% Off + 100 XP
 

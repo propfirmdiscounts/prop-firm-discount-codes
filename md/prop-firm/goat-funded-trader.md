@@ -24,82 +24,82 @@ The pricing table covers 100 account options across Forex/CFD, Futures, Perps an
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step GOAT | $5K | $57 | $25.7 | 55% off | CSV |
-| Forex/CFD | 1 Step GOAT | $10K | $90 | $40.5 | 55% off | CSV |
-| Forex/CFD | 1 Step GOAT | $25K | $163 | $73.4 | 55% off | CSV |
-| Forex/CFD | 1 Step GOAT | $50K | $247 | $111.2 | 55% off | CSV |
-| Forex/CFD | 1 Step GOAT | $100K | $413 | $185.9 | 55% off | CSV |
-| Forex/CFD | 1 Step GOAT | $200K | $747 | $336.2 | 55% off | CSV |
-| Forex/CFD | 2 Step GOAT | $5K | $37 | $16.7 | 55% off | CSV |
-| Forex/CFD | 2 Step GOAT | $10K | $78 | $35.1 | 55% off | CSV |
-| Forex/CFD | 2 Step GOAT | $25K | $176 | $79.2 | 55% off | CSV |
-| Forex/CFD | 2 Step GOAT | $50K | $346 | $155.7 | 55% off | CSV |
-| Forex/CFD | 2 Step GOAT | $100K | $521 | $234.5 | 55% off | CSV |
-| Forex/CFD | 2 Step GOAT | $150K | $842 | $378.9 | 55% off | CSV |
-| Forex/CFD | 2 Step Premium | $5K | $27 | $12.2 | 55% off | CSV |
-| Forex/CFD | 2 Step Premium | $10K | $50 | $22.5 | 55% off | CSV |
-| Forex/CFD | 2 Step Premium | $25K | $133 | $59.9 | 55% off | CSV |
-| Forex/CFD | 2 Step Premium | $50K | $233 | $104.9 | 55% off | CSV |
-| Forex/CFD | 2 Step Premium | $100K | $450 | $202.5 | 55% off | CSV |
-| Forex/CFD | 2 Step Premium | $200K | $950 | $427.5 | 55% off | CSV |
-| Forex/CFD | 100K 2-Step | $100K | $478 | $215.1 | 55% off | CSV |
-| Forex/CFD | Instant Daily | $1K | $28 | $12.6 | 55% off | CSV |
-| Forex/CFD | Instant Daily | $2.5K | $68 | $30.6 | 55% off | CSV |
-| Forex/CFD | Instant Daily | $5K | $128 | $57.6 | 55% off | CSV |
-| Forex/CFD | Instant Daily | $10K | $228 | $102.6 | 55% off | CSV |
-| Forex/CFD | Instant Daily | $25K | $528 | $237.6 | 55% off | CSV |
-| Forex/CFD | Instant Daily | $50K | $916 | $412.2 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $5K | $28 | $12.6 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $10K | $107 | $48.2 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $15K | $157 | $70.7 | 55% off | CSV |
+| Forex/CFD | 1 Step GOAT | $5K | $57 | $25.65 | 55% off | CSV |
+| Forex/CFD | 1 Step GOAT | $10K | $90 | $40.50 | 55% off | CSV |
+| Forex/CFD | 1 Step GOAT | $25K | $163 | $73.35 | 55% off | CSV |
+| Forex/CFD | 1 Step GOAT | $50K | $247 | $111.15 | 55% off | CSV |
+| Forex/CFD | 1 Step GOAT | $100K | $413 | $185.85 | 55% off | CSV |
+| Forex/CFD | 1 Step GOAT | $200K | $747 | $336.15 | 55% off | CSV |
+| Forex/CFD | 2 Step GOAT | $5K | $37 | $16.65 | 55% off | CSV |
+| Forex/CFD | 2 Step GOAT | $10K | $78 | $35.10 | 55% off | CSV |
+| Forex/CFD | 2 Step GOAT | $25K | $176 | $79.20 | 55% off | CSV |
+| Forex/CFD | 2 Step GOAT | $50K | $346 | $155.70 | 55% off | CSV |
+| Forex/CFD | 2 Step GOAT | $100K | $521 | $234.45 | 55% off | CSV |
+| Forex/CFD | 2 Step GOAT | $150K | $842 | $378.90 | 55% off | CSV |
+| Forex/CFD | 2 Step Premium | $5K | $27 | $12.15 | 55% off | CSV |
+| Forex/CFD | 2 Step Premium | $10K | $50 | $22.50 | 55% off | CSV |
+| Forex/CFD | 2 Step Premium | $25K | $133 | $59.85 | 55% off | CSV |
+| Forex/CFD | 2 Step Premium | $50K | $233 | $104.85 | 55% off | CSV |
+| Forex/CFD | 2 Step Premium | $100K | $450 | $202.50 | 55% off | CSV |
+| Forex/CFD | 2 Step Premium | $200K | $950 | $427.50 | 55% off | CSV |
+| Forex/CFD | 100K 2-Step | $100K | $478 | $215.10 | 55% off | CSV |
+| Forex/CFD | Instant Daily | $1K | $28 | $12.60 | 55% off | CSV |
+| Forex/CFD | Instant Daily | $2.5K | $68 | $30.60 | 55% off | CSV |
+| Forex/CFD | Instant Daily | $5K | $128 | $57.60 | 55% off | CSV |
+| Forex/CFD | Instant Daily | $10K | $228 | $102.60 | 55% off | CSV |
+| Forex/CFD | Instant Daily | $25K | $528 | $237.60 | 55% off | CSV |
+| Forex/CFD | Instant Daily | $50K | $916 | $412.20 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $5K | $28 | $12.60 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $10K | $107 | $48.15 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $15K | $157 | $70.65 | 55% off | CSV |
 | Forex/CFD | Instant Hero | $25K | $240 | $108 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $50K | $357 | $160.7 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $100K | $657 | $295.7 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $200K | $1157 | $520.7 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $300K | $1663 | $748.4 | 55% off | CSV |
-| Forex/CFD | Instant Hero | $400K | $2330 | $1048.5 | 55% off | CSV |
-| Forex/CFD | Instant GOAT | $5K | $108 | $48.6 | 55% off | CSV |
-| Forex/CFD | Instant GOAT | $10K | $170 | $76.5 | 55% off | CSV |
-| Forex/CFD | Instant GOAT | $25K | $343 | $154.4 | 55% off | CSV |
-| Forex/CFD | Instant GOAT | $50K | $527 | $237.2 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $50K | $357 | $160.65 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $100K | $657 | $295.65 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $200K | $1,157 | $520.65 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $300K | $1,663 | $748.35 | 55% off | CSV |
+| Forex/CFD | Instant Hero | $400K | $2,330 | $1,048.50 | 55% off | CSV |
+| Forex/CFD | Instant GOAT | $5K | $108 | $48.60 | 55% off | CSV |
+| Forex/CFD | Instant GOAT | $10K | $170 | $76.50 | 55% off | CSV |
+| Forex/CFD | Instant GOAT | $25K | $343 | $154.35 | 55% off | CSV |
+| Forex/CFD | Instant GOAT | $50K | $527 | $237.15 | 55% off | CSV |
 | Forex/CFD | Instant GOAT | $100K | $880 | $396 | 55% off | CSV |
-| Forex/CFD | Instant GOAT | $200K | $1796 | $808.2 | 55% off | CSV |
-| Forex/CFD | Instant GOAT | $300K | $2589 | $1165.1 | 55% off | CSV |
-| Forex/CFD | Instant GOAT | $400K | $3237 | $1456.7 | 55% off | CSV |
-| Forex/CFD | Instant Premium | $5K | $148 | $66.6 | 55% off | CSV |
-| Forex/CFD | Instant Premium | $10K | $330 | $148.5 | 55% off | CSV |
+| Forex/CFD | Instant GOAT | $200K | $1,796 | $808.20 | 55% off | CSV |
+| Forex/CFD | Instant GOAT | $300K | $2,589 | $1,165.05 | 55% off | CSV |
+| Forex/CFD | Instant GOAT | $400K | $3,237 | $1,456.65 | 55% off | CSV |
+| Forex/CFD | Instant Premium | $5K | $148 | $66.60 | 55% off | CSV |
+| Forex/CFD | Instant Premium | $10K | $330 | $148.50 | 55% off | CSV |
 | Forex/CFD | Instant Premium | $15K | $480 | $216 | 55% off | CSV |
-| Forex/CFD | Instant Premium | $25K | $663 | $298.4 | 55% off | CSV |
-| Forex/CFD | Instant Premium | $50K | $930 | $418.5 | 55% off | CSV |
-| Forex/CFD | Instant Premium | $100K | $1480 | $666 | 55% off | CSV |
-| Forex/CFD | Instant Premium | $150K | $2480 | $1116 | 55% off | CSV |
-| Futures | GOAT Daily | $25K | $148 | $66.6 | 55% off | CSV |
-| Futures | GOAT Daily | $50K | $198 | $89.1 | 55% off | CSV |
-| Futures | GOAT Daily | $100K | $318 | $143.1 | 55% off | CSV |
-| Futures | GOAT Daily | $150K | $458 | $206.1 | 55% off | CSV |
-| Futures | Flex | $50K | $178 | $80.1 | 55% off | CSV |
-| Futures | Flex | $100K | $316 | $142.2 | 55% off | CSV |
-| Futures | Flex | $150K | $464 | $208.8 | 55% off | CSV |
-| Futures | EOD | $50K | $155 | $69.8 | 55% off | CSV |
-| Futures | EOD | $100K | $297 | $133.7 | 55% off | CSV |
-| Futures | EOD | $150K | $416 | $187.2 | 55% off | CSV |
-| Futures | Instant | $25K | $313 | $140.9 | 55% off | CSV |
-| Futures | Instant | $50K | $448 | $201.6 | 55% off | CSV |
-| Futures | Instant | $100K | $605 | $272.3 | 55% off | CSV |
-| Futures | Instant | $150K | $718 | $323.1 | 55% off | CSV |
-| Futures | GOAT Static | $5K | $98 | $44.1 | 55% off | CSV |
-| Futures | GOAT Static | $10K | $150 | $67.5 | 55% off | CSV |
-| Futures | GOAT Static | $25K | $350 | $157.5 | 55% off | CSV |
+| Forex/CFD | Instant Premium | $25K | $663 | $298.35 | 55% off | CSV |
+| Forex/CFD | Instant Premium | $50K | $930 | $418.50 | 55% off | CSV |
+| Forex/CFD | Instant Premium | $100K | $1,480 | $666 | 55% off | CSV |
+| Forex/CFD | Instant Premium | $150K | $2,480 | $1,116 | 55% off | CSV |
+| Futures | GOAT Daily | $25K | $148 | $66.60 | 55% off | CSV |
+| Futures | GOAT Daily | $50K | $198 | $89.10 | 55% off | CSV |
+| Futures | GOAT Daily | $100K | $318 | $143.10 | 55% off | CSV |
+| Futures | GOAT Daily | $150K | $458 | $206.10 | 55% off | CSV |
+| Futures | Flex | $50K | $178 | $80.10 | 55% off | CSV |
+| Futures | Flex | $100K | $316 | $142.20 | 55% off | CSV |
+| Futures | Flex | $150K | $464 | $208.80 | 55% off | CSV |
+| Futures | EOD | $50K | $155 | $69.75 | 55% off | CSV |
+| Futures | EOD | $100K | $297 | $133.65 | 55% off | CSV |
+| Futures | EOD | $150K | $416 | $187.20 | 55% off | CSV |
+| Futures | Instant | $25K | $313 | $140.85 | 55% off | CSV |
+| Futures | Instant | $50K | $448 | $201.60 | 55% off | CSV |
+| Futures | Instant | $100K | $605 | $272.25 | 55% off | CSV |
+| Futures | Instant | $150K | $718 | $323.10 | 55% off | CSV |
+| Futures | GOAT Static | $5K | $98 | $44.10 | 55% off | CSV |
+| Futures | GOAT Static | $10K | $150 | $67.50 | 55% off | CSV |
+| Futures | GOAT Static | $25K | $350 | $157.50 | 55% off | CSV |
 | Perps | Standard Classic | $5K | $64.44 | $29 | 55% off | CSV |
 | Perps | Standard Classic | $10K | $131.11 | $59 | 55% off | CSV |
 | Perps | Standard Classic | $25K | $308.89 | $139 | 55% off | CSV |
 | Perps | Standard Classic | $50K | $553.33 | $249 | 55% off | CSV |
-| Perps | Standard Classic | $100K | $1097.78 | $494 | 55% off | CSV |
-| Perps | Standard Pro | $5K | $46.36 | $20.9 | 55% off | CSV |
-| Perps | Standard Pro | $10K | $98.56 | $44.4 | 55% off | CSV |
-| Perps | Standard Pro | $25K | $228.11 | $102.6 | 55% off | CSV |
-| Perps | Standard Pro | $50K | $394.18 | $177.4 | 55% off | CSV |
-| Perps | Standard Pro | $100K | $763.81 | $343.7 | 55% off | CSV |
+| Perps | Standard Classic | $100K | $1,097.78 | $494 | 55% off | CSV |
+| Perps | Standard Pro | $5K | $46.36 | $20.86 | 55% off | CSV |
+| Perps | Standard Pro | $10K | $98.56 | $44.35 | 55% off | CSV |
+| Perps | Standard Pro | $25K | $228.11 | $102.65 | 55% off | CSV |
+| Perps | Standard Pro | $50K | $394.18 | $177.38 | 55% off | CSV |
+| Perps | Standard Pro | $100K | $763.81 | $343.71 | 55% off | CSV |
 | Perps | Standard Turbo | $5K | $31.11 | $14 | 55% off | CSV |
 | Perps | Standard Turbo | $10K | $71.11 | $32 | 55% off | CSV |
 | Perps | Standard Turbo | $25K | $160 | $72 | 55% off | CSV |
@@ -110,20 +110,20 @@ The pricing table covers 100 account options across Forex/CFD, Futures, Perps an
 | Perps | Goat | $25K | $86.67 | $39 | 55% off | CSV |
 | Perps | Goat | $50K | $164.44 | $74 | 55% off | CSV |
 | Perps | Goat | $100K | $308.89 | $139 | 55% off | CSV |
-| Perps | Premium | $5K | $79 | $35.6 | 55% off | CSV |
-| Perps | Premium | $10K | $155 | $69.8 | 55% off | CSV |
-| Perps | Premium | $25K | $385 | $173.3 | 55% off | CSV |
-| Perps | Premium | $50K | $765 | $344.3 | 55% off | CSV |
-| Perps | Premium | $100K | $1535 | $690.8 | 55% off | CSV |
-| Predictions | Starter | $2.5K | $10 | $4.5 | 55% off | CSV |
-| Predictions | GOAT | $10K | $58 | $26.1 | 55% off | CSV |
-| Predictions | GOAT | $25K | $108 | $48.6 | 55% off | CSV |
-| Predictions | GOAT | $50K | $198 | $89.1 | 55% off | CSV |
-| Predictions | GOAT | $100K | $328 | $147.6 | 55% off | CSV |
-| Predictions | Premium | $10K | $88 | $39.6 | 55% off | CSV |
-| Predictions | Premium | $25K | $188 | $84.6 | 55% off | CSV |
-| Predictions | Premium | $50K | $348 | $156.6 | 55% off | CSV |
-| Predictions | Premium | $100K | $678 | $305.1 | 55% off | CSV |
+| Perps | Premium | $5K | $79 | $35.55 | 55% off | CSV |
+| Perps | Premium | $10K | $155 | $69.75 | 55% off | CSV |
+| Perps | Premium | $25K | $385 | $173.25 | 55% off | CSV |
+| Perps | Premium | $50K | $765 | $344.25 | 55% off | CSV |
+| Perps | Premium | $100K | $1,535 | $690.75 | 55% off | CSV |
+| Predictions | Starter | $2.5K | $10 | $4.50 | 55% off | CSV |
+| Predictions | GOAT | $10K | $58 | $26.10 | 55% off | CSV |
+| Predictions | GOAT | $25K | $108 | $48.60 | 55% off | CSV |
+| Predictions | GOAT | $50K | $198 | $89.10 | 55% off | CSV |
+| Predictions | GOAT | $100K | $328 | $147.60 | 55% off | CSV |
+| Predictions | Premium | $10K | $88 | $39.60 | 55% off | CSV |
+| Predictions | Premium | $25K | $188 | $84.60 | 55% off | CSV |
+| Predictions | Premium | $50K | $348 | $156.60 | 55% off | CSV |
+| Predictions | Premium | $100K | $678 | $305.10 | 55% off | CSV |
 
 ## Current deal: Goat Funded Trader 55% Off Instant Accounts Christmas (code CSV)
 

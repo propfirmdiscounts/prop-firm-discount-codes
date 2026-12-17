@@ -22,36 +22,36 @@ The pricing table covers 30 account options across Forex/CFD and Perps markets. 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $2.5K | $30 | $6.9 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $60 | $13.8 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $120 | $27.6 | 77% off | No code required — discount via link |
+| Forex/CFD | Instant | $2.5K | $30 | $6.90 | 77% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $60 | $13.80 | 77% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $120 | $27.60 | 77% off | No code required — discount via link |
 | Forex/CFD | Instant | $20K | $200 | $46 | 77% off | No code required — discount via link |
 | Forex/CFD | Instant | $50K | $400 | $92 | 77% off | No code required — discount via link |
 | Forex/CFD | Instant | $100K | $600 | $138 | 77% off | No code required — discount via link |
 | Forex/CFD | Instant | $150K | $900 | $207 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $5K | $25 | $5.8 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $10K | $40 | $9.2 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $20K | $75 | $17.3 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $50K | $180 | $41.4 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $100K | $320 | $73.6 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $150K | $420 | $96.6 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $5K | $25 | $5.8 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $10K | $40 | $9.2 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $20K | $75 | $17.3 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $50K | $180 | $41.4 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $100K | $320 | $73.6 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $150K | $420 | $96.6 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $5K | $7 | $1.6 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $10K | $15 | $3.5 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $20K | $27 | $6.2 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $50K | $47 | $10.8 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $100K | $79 | $18.2 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $150K | $119 | $27.4 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $5K | $39 | $9 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $10K | $69 | $15.9 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $20K | $139 | $32 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $50K | $329 | $75.7 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $100K | $639 | $147 | 77% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $5K | $25 | $5.75 | 77% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $10K | $40 | $9.20 | 77% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $20K | $75 | $17.25 | 77% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $50K | $180 | $41.40 | 77% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $100K | $320 | $73.60 | 77% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $150K | $420 | $96.60 | 77% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $5K | $25 | $5.75 | 77% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $10K | $40 | $9.20 | 77% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $20K | $75 | $17.25 | 77% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $50K | $180 | $41.40 | 77% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $100K | $320 | $73.60 | 77% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $150K | $420 | $96.60 | 77% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $5K | $7 | $1.61 | 77% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $10K | $15 | $3.45 | 77% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $20K | $27 | $6.21 | 77% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $50K | $47 | $10.81 | 77% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $100K | $79 | $18.17 | 77% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $150K | $119 | $27.37 | 77% off | No code required — discount via link |
+| Perps | One-Stage | $5K | $39 | $8.97 | 77% off | No code required — discount via link |
+| Perps | One-Stage | $10K | $69 | $15.87 | 77% off | No code required — discount via link |
+| Perps | One-Stage | $20K | $139 | $31.97 | 77% off | No code required — discount via link |
+| Perps | One-Stage | $50K | $329 | $75.67 | 77% off | No code required — discount via link |
+| Perps | One-Stage | $100K | $639 | $146.97 | 77% off | No code required — discount via link |
 
 ## Current deal: PipFarm 77% Off $50K Pay With Profits $11
 

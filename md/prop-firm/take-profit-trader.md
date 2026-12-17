@@ -27,10 +27,10 @@ The pricing table covers 9 account options across the Futures market. Prices sho
 | Intraday | $150K | $490 | $245 | 50% off | No code required — discount via link |
 | Classic | $25K | $280 | $140 | 50% off | No code required — discount via link |
 | Classic | $50K | $300 | $150 | 50% off | No code required — discount via link |
-| Classic | $150K | $595 | $297.5 | 50% off | No code required — discount via link |
+| Classic | $150K | $595 | $297.50 | 50% off | No code required — discount via link |
 | EOD | $25K | $290 | $145 | 50% off | No code required — discount via link |
-| EOD | $50K | $339 | $169.5 | 50% off | No code required — discount via link |
-| EOD | $150K | $629 | $314.5 | 50% off | No code required — discount via link |
+| EOD | $50K | $339 | $169.50 | 50% off | No code required — discount via link |
+| EOD | $150K | $629 | $314.50 | 50% off | No code required — discount via link |
 
 ## Current deal: Take Profit Trader Advent Free PRO Account Door 1
 

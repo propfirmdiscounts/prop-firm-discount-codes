@@ -26,36 +26,36 @@ The pricing table covers 30 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Hero ZERO 1 Step | $25K | $209 | $62.7 | 70% off | PFD |
-| Hero ZERO 1 Step | $50K | $314 | $94.2 | 70% off | PFD |
-| Hero ZERO 1 Step | $75K | $398 | $119.4 | 70% off | PFD |
-| Hero ZERO 1 Step | $100K | $524 | $157.2 | 70% off | PFD |
-| Hero ZERO 1 Step | $150K | $681 | $204.3 | 70% off | PFD |
-| Hero ZERO 2 Step | $50K | $198 | $59.4 | 70% off | PFD |
+| Hero ZERO 1 Step | $25K | $209 | $62.70 | 70% off | PFD |
+| Hero ZERO 1 Step | $50K | $314 | $94.20 | 70% off | PFD |
+| Hero ZERO 1 Step | $75K | $398 | $119.40 | 70% off | PFD |
+| Hero ZERO 1 Step | $100K | $524 | $157.20 | 70% off | PFD |
+| Hero ZERO 1 Step | $150K | $681 | $204.30 | 70% off | PFD |
+| Hero ZERO 2 Step | $50K | $198 | $59.40 | 70% off | PFD |
 | Hero ZERO 2 Step | $75K | $230 | $69 | 70% off | PFD |
-| Hero ZERO 2 Step | $100K | $282 | $84.6 | 70% off | PFD |
-| Hero ZERO 2 Step | $150K | $387 | $116.1 | 70% off | PFD |
+| Hero ZERO 2 Step | $100K | $282 | $84.60 | 70% off | PFD |
+| Hero ZERO 2 Step | $150K | $387 | $116.10 | 70% off | PFD |
 | Hero ZERO 2 Step | $200K | $450 | $135 | 70% off | PFD |
-| Hero ONE 1 Step | $25K | $93 | $27.9 | 70% off | PFD |
-| Hero ONE 1 Step | $50K | $146 | $43.8 | 70% off | PFD |
-| Hero ONE 1 Step | $75K | $261 | $78.3 | 70% off | PFD |
-| Hero ONE 1 Step | $100K | $314 | $94.2 | 70% off | PFD |
+| Hero ONE 1 Step | $25K | $93 | $27.90 | 70% off | PFD |
+| Hero ONE 1 Step | $50K | $146 | $43.80 | 70% off | PFD |
+| Hero ONE 1 Step | $75K | $261 | $78.30 | 70% off | PFD |
+| Hero ONE 1 Step | $100K | $314 | $94.20 | 70% off | PFD |
 | Hero ONE 1 Step | $150K | $450 | $135 | 70% off | PFD |
-| Hero ONE 2 Step | $50K | $93 | $27.9 | 70% off | PFD |
-| Hero ONE 2 Step | $75K | $135 | $40.5 | 70% off | PFD |
-| Hero ONE 2 Step | $100K | $177 | $53.1 | 70% off | PFD |
-| Hero ONE 2 Step | $150K | $282 | $84.6 | 70% off | PFD |
-| Hero ONE 2 Step | $200K | $345 | $103.5 | 70% off | PFD |
-| Hero Live | $10K | $368 | $110.4 | 70% off | PFD |
+| Hero ONE 2 Step | $50K | $93 | $27.90 | 70% off | PFD |
+| Hero ONE 2 Step | $75K | $135 | $40.50 | 70% off | PFD |
+| Hero ONE 2 Step | $100K | $177 | $53.10 | 70% off | PFD |
+| Hero ONE 2 Step | $150K | $282 | $84.60 | 70% off | PFD |
+| Hero ONE 2 Step | $200K | $345 | $103.50 | 70% off | PFD |
+| Hero Live | $10K | $368 | $110.40 | 70% off | PFD |
 | Hero Live | $25K | $630 | $189 | 70% off | PFD |
-| Hero Live | $50K | $891 | $267.3 | 70% off | PFD |
-| Hero Live | $75K | $1048 | $314.4 | 70% off | PFD |
-| Hero Live | $100K | $1365 | $409.5 | 70% off | PFD |
-| Hero Live | $150K | $1679 | $503.7 | 70% off | PFD |
-| Hero X | $25K | $221 | $66.3 | 70% off | PFD |
-| Hero X | $50K | $388 | $116.4 | 70% off | PFD |
-| Hero X | $100K | $743 | $222.9 | 70% off | PFD |
-| Hero X | $150K | $1110 | $333 | 70% off | PFD |
+| Hero Live | $50K | $891 | $267.30 | 70% off | PFD |
+| Hero Live | $75K | $1,048 | $314.40 | 70% off | PFD |
+| Hero Live | $100K | $1,365 | $409.50 | 70% off | PFD |
+| Hero Live | $150K | $1,679 | $503.70 | 70% off | PFD |
+| Hero X | $25K | $221 | $66.30 | 70% off | PFD |
+| Hero X | $50K | $388 | $116.40 | 70% off | PFD |
+| Hero X | $100K | $743 | $222.90 | 70% off | PFD |
+| Hero X | $150K | $1,110 | $333 | 70% off | PFD |
 
 ## Current deal: Funded Hero Futures 70% Off Hero X Christmas (code PFD)
 

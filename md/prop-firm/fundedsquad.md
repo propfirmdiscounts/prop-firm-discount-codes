@@ -22,33 +22,33 @@ The pricing table covers 27 account options across Forex/CFD and Perps markets. 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step | $5K | $89 | $35.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $10K | $139 | $55.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $25K | $289 | $115.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $50K | $469 | $187.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $100K | $729 | $291.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $200K | $1299 | $519.6 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $2.5K | $69 | $27.6 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $119 | $47.6 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $219 | $87.6 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $479 | $191.6 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $779 | $311.6 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $1299 | $519.6 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $200K | $2399 | $959.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $5K | $79 | $31.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $10K | $129 | $51.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $25K | $279 | $111.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $50K | $399 | $159.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $100K | $649 | $259.6 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $200K | $1199 | $479.6 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $5K | $33 | $13.2 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $10K | $64 | $25.6 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $25K | $139 | $55.6 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $50K | $239 | $95.6 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $5K | $48 | $19.2 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $10K | $98 | $39.2 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $25K | $229 | $91.6 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $50K | $409 | $163.6 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $5K | $89 | $35.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $10K | $139 | $55.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $25K | $289 | $115.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $50K | $469 | $187.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $100K | $729 | $291.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $200K | $1,299 | $519.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $2.5K | $69 | $27.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $119 | $47.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $219 | $87.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $479 | $191.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $779 | $311.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $1,299 | $519.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $200K | $2,399 | $959.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $5K | $79 | $31.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $10K | $129 | $51.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $25K | $279 | $111.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $50K | $399 | $159.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $100K | $649 | $259.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $200K | $1,199 | $479.60 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $5K | $33 | $13.20 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $10K | $64 | $25.60 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $25K | $139 | $55.60 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $50K | $239 | $95.60 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Core | $5K | $48 | $19.20 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Core | $10K | $98 | $39.20 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Core | $25K | $229 | $91.60 | 60% off | No code required — discount via link |
+| Perps | 1 Step - Core | $50K | $409 | $163.60 | 60% off | No code required — discount via link |
 
 ## Current deal: FundedSquad: 60% Off Evaluation, 55% Off Instant
 

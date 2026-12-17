@@ -22,21 +22,21 @@ The pricing table covers 15 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Ability Challenge (2 steps) | $5K | $49 | $39.2 | 20% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $10K | $79 | $63.2 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $5K | $49 | $39.20 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $10K | $79 | $63.20 | 20% off | No code required — discount via link |
 | Ability Challenge (2 steps) | $25K | $195 | $156 | 20% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $50K | $329 | $263.2 | 20% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $100K | $549 | $439.2 | 20% off | No code required — discount via link |
-| Ability Challenge (2 steps) | $200K | $1049 | $839.2 | 20% off | No code required — discount via link |
-| Ability One (1 step) | $5K | $69 | $55.2 | 20% off | No code required — discount via link |
-| Ability One (1 step) | $10K | $99 | $79.2 | 20% off | No code required — discount via link |
-| Ability One (1 step) | $25K | $249 | $199.2 | 20% off | No code required — discount via link |
-| Ability One (1 step) | $50K | $399 | $319.2 | 20% off | No code required — discount via link |
-| Ability One (1 step) | $100K | $699 | $559.2 | 20% off | No code required — discount via link |
-| FTP (Instant Funding) | $5K | $119 | $95.2 | 20% off | No code required — discount via link |
-| FTP (Instant Funding) | $10K | $279 | $223.2 | 20% off | No code required — discount via link |
-| FTP (Instant Funding) | $25K | $449 | $359.2 | 20% off | No code required — discount via link |
-| FTP (Instant Funding) | $50K | $1299 | $1039.2 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $50K | $329 | $263.20 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $100K | $549 | $439.20 | 20% off | No code required — discount via link |
+| Ability Challenge (2 steps) | $200K | $1,049 | $839.20 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $5K | $69 | $55.20 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $10K | $99 | $79.20 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $25K | $249 | $199.20 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $50K | $399 | $319.20 | 20% off | No code required — discount via link |
+| Ability One (1 step) | $100K | $699 | $559.20 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $5K | $119 | $95.20 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $10K | $279 | $223.20 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $25K | $449 | $359.20 | 20% off | No code required — discount via link |
+| FTP (Instant Funding) | $50K | $1,299 | $1,039.20 | 20% off | No code required — discount via link |
 
 ## Current deal: AudaCity Capital Christmas: 20% Off All Challenges
 

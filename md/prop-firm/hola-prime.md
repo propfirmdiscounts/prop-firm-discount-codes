@@ -20,50 +20,50 @@ The pricing table covers 44 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Prime | $2K | $19 | $15.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Prime | $5K | $49 | $39.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Prime | $10K | $89 | $71.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Prime | $25K | $199 | $159.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Prime | $50K | $329 | $263.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Prime | $100K | $549 | $439.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Prime | $200K | $1109 | $887.2 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Prime | $2K | $19 | $15.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Prime | $5K | $49 | $39.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Prime | $10K | $89 | $71.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Prime | $25K | $199 | $159.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Prime | $50K | $329 | $263.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Prime | $100K | $549 | $439.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Prime | $200K | $1,109 | $887.20 | 20% off | No code required — discount via link |
 | Forex/CFD | 2-Step Prime | $5K | $35 | $28 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Prime | $10K | $69 | $55.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Prime | $25K | $159 | $127.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Prime | $50K | $289 | $231.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Prime | $100K | $519 | $415.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Prime | $200K | $1039 | $831.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $10K | $59 | $47.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $25K | $129 | $103.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $50K | $229 | $183.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $100K | $399 | $319.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Account | $5K | $109 | $87.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Account | $10K | $199 | $159.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Account | $25K | $439 | $351.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Account | $50K | $829 | $663.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Account | $100K | $1259 | $1007.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Fly | $10K | $59 | $47.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Fly | $25K | $139 | $111.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Fly | $50K | $229 | $183.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Fly | $100K | $399 | $319.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 1-Step Fly | $200K | $809 | $647.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Fly | $10K | $49 | $39.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Fly | $25K | $109 | $87.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Fly | $50K | $179 | $143.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Fly | $100K | $299 | $239.2 | 20% off | No code required — discount via link |
-| Forex/CFD | 2-Step Fly | $200K | $609 | $487.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Fly | $10K | $169 | $135.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Fly | $25K | $369 | $295.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Fly | $50K | $649 | $519.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Direct Fly | $100K | $1119 | $895.2 | 20% off | No code required — discount via link |
-| Futures | 1-Step Prime (Futures) | $25K | $99 | $79.2 | 20% off | No code required — discount via link |
-| Futures | 1-Step Prime (Futures) | $50K | $159 | $127.2 | 20% off | No code required — discount via link |
-| Futures | 1-Step Prime (Futures) | $100K | $259 | $207.2 | 20% off | No code required — discount via link |
-| Futures | 1-Step Prime (Futures) | $150K | $359 | $287.2 | 20% off | No code required — discount via link |
-| Futures | Direct Account (Futures) | $25K | $348 | $278.4 | 20% off | No code required — discount via link |
-| Futures | Direct Account (Futures) | $50K | $548 | $438.4 | 20% off | No code required — discount via link |
-| Futures | Direct Account (Futures) | $100K | $698 | $558.4 | 20% off | No code required — discount via link |
-| Futures | Direct Account (Futures) | $150K | $998 | $798.4 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Prime | $10K | $69 | $55.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Prime | $25K | $159 | $127.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Prime | $50K | $289 | $231.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Prime | $100K | $519 | $415.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Prime | $200K | $1,039 | $831.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $10K | $59 | $47.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $25K | $129 | $103.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $50K | $229 | $183.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $100K | $399 | $319.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Account | $5K | $109 | $87.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Account | $10K | $199 | $159.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Account | $25K | $439 | $351.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Account | $50K | $829 | $663.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Account | $100K | $1,259 | $1,007.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Fly | $10K | $59 | $47.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Fly | $25K | $139 | $111.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Fly | $50K | $229 | $183.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Fly | $100K | $399 | $319.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 1-Step Fly | $200K | $809 | $647.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Fly | $10K | $49 | $39.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Fly | $25K | $109 | $87.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Fly | $50K | $179 | $143.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Fly | $100K | $299 | $239.20 | 20% off | No code required — discount via link |
+| Forex/CFD | 2-Step Fly | $200K | $609 | $487.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Fly | $10K | $169 | $135.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Fly | $25K | $369 | $295.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Fly | $50K | $649 | $519.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Direct Fly | $100K | $1,119 | $895.20 | 20% off | No code required — discount via link |
+| Futures | 1-Step Prime (Futures) | $25K | $99 | $79.20 | 20% off | No code required — discount via link |
+| Futures | 1-Step Prime (Futures) | $50K | $159 | $127.20 | 20% off | No code required — discount via link |
+| Futures | 1-Step Prime (Futures) | $100K | $259 | $207.20 | 20% off | No code required — discount via link |
+| Futures | 1-Step Prime (Futures) | $150K | $359 | $287.20 | 20% off | No code required — discount via link |
+| Futures | Direct Account (Futures) | $25K | $348 | $278.40 | 20% off | No code required — discount via link |
+| Futures | Direct Account (Futures) | $50K | $548 | $438.40 | 20% off | No code required — discount via link |
+| Futures | Direct Account (Futures) | $100K | $698 | $558.40 | 20% off | No code required — discount via link |
+| Futures | Direct Account (Futures) | $150K | $998 | $798.40 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct
 

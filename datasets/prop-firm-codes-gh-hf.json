@@ -40,21 +40,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13606,
-            "title": "10% Off CFT Challenges For The 4-Year Mark",
+            "deal_id": 13901,
+            "title": "20% Off All Accounts Plus Roulette Spin",
             "offer_type": "coupon",
-            "discount_value": "10%",
+            "discount_value": "20%",
             "scope": [
-                "All Cft Challenges"
+                "All Accounts, Christmas Roulette, Spin Tomorrow Per Account"
             ],
-            "date_published": "2026-12-05",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/"
+            "date_published": "2026-12-17",
+            "date_exp": "2026-12-17",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/"
         },
         "deal_count": {
-            "total": 10,
-            "this_year": 8,
+            "total": 11,
+            "this_year": 9,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader",
@@ -139,21 +139,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13649,
-            "title": "Instant Funding Accounts at 37.5% Off",
+            "deal_id": 13904,
+            "title": "40% Off All Accounts This Christmas",
             "offer_type": "coupon",
-            "discount_value": "37.5%",
+            "discount_value": "40%",
             "scope": [
-                "Instant Funding Accounts"
+                "All Accounts Except Pass Now, Pay Later, Instant Funding And Challenge Programmes"
             ],
-            "date_published": "2026-12-07",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/"
+            "date_published": "2026-12-17",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/"
         },
         "deal_count": {
-            "total": 70,
-            "this_year": 51,
+            "total": 71,
+            "this_year": 52,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedtradingplus",
@@ -271,21 +271,21 @@
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13873,
-            "title": "PNPL Activation Entry At 20% Off",
+            "deal_id": 13891,
+            "title": "40% Off Eligible Programmes Festive",
             "offer_type": "coupon",
-            "discount_value": "20%",
+            "discount_value": "40%",
             "scope": [
-                "Pnpl Step 2 Activation Fees, $5K To $100K, After Purchasing And Passing Step 1"
+                "All Programmes Except Pnpl And Evolve"
             ],
-            "date_published": "2026-12-16",
+            "date_published": "2026-12-17",
             "date_exp": "2026-12-24",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/"
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/"
         },
         "deal_count": {
-            "total": 52,
-            "this_year": 46,
+            "total": 53,
+            "this_year": 47,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
@@ -399,7 +399,7 @@
         "prop_firm": "FundedNext",
         "slug": "fundednext",
         "code": "PFDC",
-        "discount": "20%",
+        "discount": "10%",
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
@@ -762,7 +762,7 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "25%",
+        "discount": "45%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
@@ -1125,7 +1125,7 @@
         "prop_firm": "FundedNext Futures",
         "slug": "fundednext-futures",
         "code": "PFDC",
-        "discount": "20%",
+        "discount": "10%",
         "is_global": 0,
         "validity": "standing",
         "last_deal": {

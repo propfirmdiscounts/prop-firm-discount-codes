@@ -22,22 +22,22 @@ The pricing table covers 16 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Signature Plan | $5K | $125 | $106.3 | 15% off | No code required — discount via link |
-| Signature Plan | $10K | $233 | $198.1 | 15% off | No code required — discount via link |
-| Signature Plan | $20K | $467 | $397 | 15% off | No code required — discount via link |
-| Builder Plan | $25K | $105 | $89.3 | 15% off | No code required — discount via link |
-| Builder Plan | $50K | $153 | $130.1 | 15% off | No code required — discount via link |
-| Builder Plan | $100K | $282 | $239.7 | 15% off | No code required — discount via link |
-| Builder Plan | $150K | $398 | $338.3 | 15% off | No code required — discount via link |
-| Rapid Plan | $25K | $145 | $123.3 | 15% off | No code required — discount via link |
-| Rapid Plan | $50K | $209 | $177.7 | 15% off | No code required — discount via link |
-| Rapid Plan | $100K | $356 | $302.6 | 15% off | No code required — discount via link |
-| Rapid Plan | $150K | $463 | $393.6 | 15% off | No code required — discount via link |
-| Rapid EOD Plan | $25K | $162 | $137.7 | 15% off | No code required — discount via link |
-| Rapid EOD Plan | $50K | $275 | $233.8 | 15% off | No code required — discount via link |
-| Pro Plan | $50K | $265 | $225.3 | 15% off | No code required — discount via link |
-| Pro Plan | $100K | $401 | $340.9 | 15% off | No code required — discount via link |
-| Pro Plan | $150K | $557 | $473.5 | 15% off | No code required — discount via link |
+| Signature Plan | $5K | $125 | $106.25 | 15% off | No code required — discount via link |
+| Signature Plan | $10K | $233 | $198.05 | 15% off | No code required — discount via link |
+| Signature Plan | $20K | $467 | $396.95 | 15% off | No code required — discount via link |
+| Builder Plan | $25K | $105 | $89.25 | 15% off | No code required — discount via link |
+| Builder Plan | $50K | $153 | $130.05 | 15% off | No code required — discount via link |
+| Builder Plan | $100K | $282 | $239.70 | 15% off | No code required — discount via link |
+| Builder Plan | $150K | $398 | $338.30 | 15% off | No code required — discount via link |
+| Rapid Plan | $25K | $145 | $123.25 | 15% off | No code required — discount via link |
+| Rapid Plan | $50K | $209 | $177.65 | 15% off | No code required — discount via link |
+| Rapid Plan | $100K | $356 | $302.60 | 15% off | No code required — discount via link |
+| Rapid Plan | $150K | $463 | $393.55 | 15% off | No code required — discount via link |
+| Rapid EOD Plan | $25K | $162 | $137.70 | 15% off | No code required — discount via link |
+| Rapid EOD Plan | $50K | $275 | $233.75 | 15% off | No code required — discount via link |
+| Pro Plan | $50K | $265 | $225.25 | 15% off | No code required — discount via link |
+| Pro Plan | $100K | $401 | $340.85 | 15% off | No code required — discount via link |
+| Pro Plan | $150K | $557 | $473.45 | 15% off | No code required — discount via link |
 
 ## Most recent deal (ended): My Funded Futures: 15% Off Every Direct Account
 

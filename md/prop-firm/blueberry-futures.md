@@ -20,14 +20,14 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Ascent | $25K | $139 | $55.6 | 60% off | No code required — discount via link |
+| Ascent | $25K | $139 | $55.60 | 60% off | No code required — discount via link |
 | Ascent | $50K | $245 | $98 | 60% off | No code required — discount via link |
-| Ascent | $100K | $368 | $147.2 | 60% off | No code required — discount via link |
-| Ascent | $150K | $607 | $242.8 | 60% off | No code required — discount via link |
-| Accelerated | $25K | $110.4 | $44.2 | 60% off | No code required — discount via link |
-| Accelerated | $50K | $184 | $73.6 | 60% off | No code required — discount via link |
-| Accelerated | $100K | $276 | $110.4 | 60% off | No code required — discount via link |
-| Accelerated | $150K | $454 | $181.6 | 60% off | No code required — discount via link |
+| Ascent | $100K | $368 | $147.20 | 60% off | No code required — discount via link |
+| Ascent | $150K | $607 | $242.80 | 60% off | No code required — discount via link |
+| Accelerated | $25K | $110.40 | $44.16 | 60% off | No code required — discount via link |
+| Accelerated | $50K | $184 | $73.60 | 60% off | No code required — discount via link |
+| Accelerated | $100K | $276 | $110.40 | 60% off | No code required — discount via link |
+| Accelerated | $150K | $454 | $181.60 | 60% off | No code required — discount via link |
 
 ## Most recent deal (ended): Blueberry Futures 60% Off BOGO Discount on Ascent Challenges
 

@@ -20,36 +20,36 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Premier | $3K | $297 | $178.2 | 40% off | No code required — discount via link |
-| Premier | $5K | $497 | $298.2 | 40% off | No code required — discount via link |
-| Premier | $10K | $997 | $598.2 | 40% off | No code required — discount via link |
-| Premier | $25K | $2497 | $1498.2 | 40% off | No code required — discount via link |
-| Traditional | $1K | $97 | $58.2 | 40% off | No code required — discount via link |
-| Traditional | $1.5K | $147 | $88.2 | 40% off | No code required — discount via link |
-| Traditional | $2K | $197 | $118.2 | 40% off | No code required — discount via link |
-| Traditional | $2.5K | $247 | $148.2 | 40% off | No code required — discount via link |
-| Empire | $10K | $997 | $598.2 | 40% off | No code required — discount via link |
-| Empire | $25K | $2497 | $1498.2 | 40% off | No code required — discount via link |
-| Empire | $50K | $4997 | $2998.2 | 40% off | No code required — discount via link |
-| Empire | $100K | $9997 | $5998.2 | 40% off | No code required — discount via link |
-| Empire | $200K | $19997 | $11998.2 | 40% off | No code required — discount via link |
+| Premier | $3K | $297 | $178.20 | 40% off | No code required — discount via link |
+| Premier | $5K | $497 | $298.20 | 40% off | No code required — discount via link |
+| Premier | $10K | $997 | $598.20 | 40% off | No code required — discount via link |
+| Premier | $25K | $2,497 | $1,498.20 | 40% off | No code required — discount via link |
+| Traditional | $1K | $97 | $58.20 | 40% off | No code required — discount via link |
+| Traditional | $1.5K | $147 | $88.20 | 40% off | No code required — discount via link |
+| Traditional | $2K | $197 | $118.20 | 40% off | No code required — discount via link |
+| Traditional | $2.5K | $247 | $148.20 | 40% off | No code required — discount via link |
+| Empire | $10K | $997 | $598.20 | 40% off | No code required — discount via link |
+| Empire | $25K | $2,497 | $1,498.20 | 40% off | No code required — discount via link |
+| Empire | $50K | $4,997 | $2,998.20 | 40% off | No code required — discount via link |
+| Empire | $100K | $9,997 | $5,998.20 | 40% off | No code required — discount via link |
+| Empire | $200K | $19,997 | $11,998.20 | 40% off | No code required — discount via link |
 | Xtreme | $10K | $300 | $180 | 40% off | No code required — discount via link |
 | Xtreme | $20K | $600 | $360 | 40% off | No code required — discount via link |
-| Xtreme | $50K | $2000 | $1200 | 40% off | No code required — discount via link |
-| Xtreme | $100K | $5000 | $3000 | 40% off | No code required — discount via link |
+| Xtreme | $50K | $2,000 | $1,200 | 40% off | No code required — discount via link |
+| Xtreme | $100K | $5,000 | $3,000 | 40% off | No code required — discount via link |
 | Foundation | $5K | $65 | $39 | 40% off | No code required — discount via link |
 | Foundation | $10K | $110 | $66 | 40% off | No code required — discount via link |
 | Foundation | $25K | $260 | $156 | 40% off | No code required — discount via link |
 | Instant Funded - Traditional Starter L1 | $500K | $15 | $9 | 40% off | No code required — discount via link |
-| Instant Funded - Empire Starter L1 | $1K | $97 | $58.2 | 40% off | No code required — discount via link |
-| Instant Funded - Jr Associate | $1K | $117 | $70.2 | 40% off | No code required — discount via link |
-| Instant Funded - Asst Manager | $2K | $237 | $142.2 | 40% off | No code required — discount via link |
-| Instant Funded - Associate | $5.1K | $357 | $214.2 | 40% off | No code required — discount via link |
+| Instant Funded - Empire Starter L1 | $1K | $97 | $58.20 | 40% off | No code required — discount via link |
+| Instant Funded - Jr Associate | $1K | $117 | $70.20 | 40% off | No code required — discount via link |
+| Instant Funded - Asst Manager | $2K | $237 | $142.20 | 40% off | No code required — discount via link |
+| Instant Funded - Associate | $5.1K | $357 | $214.20 | 40% off | No code required — discount via link |
 | Instant Funded - Explorer | $10K | $360 | $216 | 40% off | No code required — discount via link |
-| Instant Funded - Spanish | $10K | $1197 | $718.2 | 40% off | No code required — discount via link |
-| Instant Funded - Executive | $17K | $1197 | $718.2 | 40% off | No code required — discount via link |
-| Instant Funded - Legend | $50K | $2400 | $1440 | 40% off | No code required — discount via link |
-| Instant Funded - Mongol | $50K | $5997 | $3598.2 | 40% off | No code required — discount via link |
+| Instant Funded - Spanish | $10K | $1,197 | $718.20 | 40% off | No code required — discount via link |
+| Instant Funded - Executive | $17K | $1,197 | $718.20 | 40% off | No code required — discount via link |
+| Instant Funded - Legend | $50K | $2,400 | $1,440 | 40% off | No code required — discount via link |
+| Instant Funded - Mongol | $50K | $5,997 | $3,598.20 | 40% off | No code required — discount via link |
 
 ## Current deal: The Concept Trading Christmas: 40% Off Eligible Programs
 

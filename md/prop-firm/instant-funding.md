@@ -26,49 +26,49 @@ The pricing table covers 43 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant Funding Lite | $1.25K | $67 | $53.6 | 20% off | PFD |
-| Instant Funding Lite | $2.5K | $103 | $82.4 | 20% off | PFD |
-| Instant Funding Lite | $5K | $191 | $152.8 | 20% off | PFD |
-| Instant Funding Lite | $10K | $367 | $293.6 | 20% off | PFD |
-| Instant Funding Lite | $20K | $719 | $575.2 | 20% off | PFD |
-| Instant Funding Lite | $40K | $1479 | $1183.2 | 20% off | PFD |
-| Instant Funding Lite | $80K | $2959 | $2367.2 | 20% off | PFD |
-| IF Micro Lite | $5K | $82 | $47.2 | 20% off | PFD |
-| IF Micro Lite | $10K | $115 | $79.2 | 20% off | PFD |
-| IF Micro Lite | $25K | $248 | $154.4 | 20% off | PFD |
-| IF Micro Lite | $50K | $398 | $272.8 | 20% off | PFD |
-| IF Micro Lite | $100K | $798 | - | 20% off | PFD |
-| One-Phase Lite | $5K | $57 | $45.6 | 20% off | PFD |
+| Instant Funding Lite | $1.25K | $67 | $53.60 | 20% off | PFD |
+| Instant Funding Lite | $2.5K | $103 | $82.40 | 20% off | PFD |
+| Instant Funding Lite | $5K | $191 | $152.80 | 20% off | PFD |
+| Instant Funding Lite | $10K | $367 | $293.60 | 20% off | PFD |
+| Instant Funding Lite | $20K | $719 | $575.20 | 20% off | PFD |
+| Instant Funding Lite | $40K | $1,479 | $1,183.20 | 20% off | PFD |
+| Instant Funding Lite | $80K | $2,959 | $2,367.20 | 20% off | PFD |
+| IF Micro Lite | $5K | $82 | $65.60 | 20% off | PFD |
+| IF Micro Lite | $10K | $115 | $92 | 20% off | PFD |
+| IF Micro Lite | $25K | $248 | $198.40 | 20% off | PFD |
+| IF Micro Lite | $50K | $398 | $318.40 | 20% off | PFD |
+| IF Micro Lite | $100K | $798 | $638.40 | 20% off | PFD |
+| One-Phase Lite | $5K | $57 | $45.60 | 20% off | PFD |
 | One-Phase Lite | $10K | $100 | $80 | 20% off | PFD |
 | One-Phase Lite | $25K | $185 | $148 | 20% off | PFD |
-| One-Phase Lite | $50K | $284 | $227.2 | 20% off | PFD |
+| One-Phase Lite | $50K | $284 | $227.20 | 20% off | PFD |
 | One-Phase Lite | $100K | $500 | $400 | 20% off | PFD |
-| Evolve | $10K | $49 | $39.2 | 20% off | PFD |
-| Evolve | $25K | $69 | $55.2 | 20% off | PFD |
-| Evolve | $50K | $99 | $79.2 | 20% off | PFD |
-| Instant Funding Pro | $0.625K | $44 | $35.2 | 20% off | PFD |
-| Instant Funding Pro | $1.25K | $84 | $67.2 | 20% off | PFD |
-| Instant Funding Pro | $2.5K | $129 | $103.2 | 20% off | PFD |
-| Instant Funding Pro | $5K | $239 | $191.2 | 20% off | PFD |
-| Instant Funding Pro | $10K | $459 | $367.2 | 20% off | PFD |
-| Instant Funding Pro | $20K | $899 | $719.2 | 20% off | PFD |
-| Instant Funding Pro | $40K | $1849 | $1479.2 | 20% off | PFD |
-| Instant Funding Pro | $80K | $3699 | $2959.2 | 20% off | PFD |
-| Instant Funding Pro | $120K | $5499 | $4399.2 | 20% off | PFD |
-| IF Micro Pro | $5K | $91 | $72.8 | 20% off | PFD |
-| IF Micro Pro | $10K | $153 | $122.4 | 20% off | PFD |
-| IF Micro Pro | $25K | $307 | $245.6 | 20% off | PFD |
-| IF Micro Pro | $50K | $614 | $491.2 | 20% off | PFD |
-| IF Micro Pro | $100K | $1076 | $860.8 | 20% off | PFD |
-| One-Phase Pro | $10K | $159 | $127.2 | 20% off | PFD |
-| One-Phase Pro | $25K | $256 | $204.8 | 20% off | PFD |
+| Evolve | $10K | $49 | $39.20 | 20% off | PFD |
+| Evolve | $25K | $69 | $55.20 | 20% off | PFD |
+| Evolve | $50K | $99 | $79.20 | 20% off | PFD |
+| Instant Funding Pro | $0.625K | $44 | $35.20 | 20% off | PFD |
+| Instant Funding Pro | $1.25K | $84 | $67.20 | 20% off | PFD |
+| Instant Funding Pro | $2.5K | $129 | $103.20 | 20% off | PFD |
+| Instant Funding Pro | $5K | $239 | $191.20 | 20% off | PFD |
+| Instant Funding Pro | $10K | $459 | $367.20 | 20% off | PFD |
+| Instant Funding Pro | $20K | $899 | $719.20 | 20% off | PFD |
+| Instant Funding Pro | $40K | $1,849 | $1,479.20 | 20% off | PFD |
+| Instant Funding Pro | $80K | $3,699 | $2,959.20 | 20% off | PFD |
+| Instant Funding Pro | $120K | $5,499 | $4,399.20 | 20% off | PFD |
+| IF Micro Pro | $5K | $91 | $72.80 | 20% off | PFD |
+| IF Micro Pro | $10K | $153 | $122.40 | 20% off | PFD |
+| IF Micro Pro | $25K | $307 | $245.60 | 20% off | PFD |
+| IF Micro Pro | $50K | $614 | $491.20 | 20% off | PFD |
+| IF Micro Pro | $100K | $1,076 | $860.80 | 20% off | PFD |
+| One-Phase Pro | $10K | $159 | $127.20 | 20% off | PFD |
+| One-Phase Pro | $25K | $256 | $204.80 | 20% off | PFD |
 | One-Phase Pro | $50K | $530 | $424 | 20% off | PFD |
-| One-Phase Pro | $100K | $933 | $746.4 | 20% off | PFD |
-| Activation (Pass Now Pay Later) | $5K | $89 | $71.2 | 20% off | PFD |
-| Activation (Pass Now Pay Later) | $10K | $152 | $121.6 | 20% off | PFD |
-| Activation (Pass Now Pay Later) | $25K | $254 | $203.2 | 20% off | PFD |
-| Activation (Pass Now Pay Later) | $50K | $417 | $333.6 | 20% off | PFD |
-| Activation (Pass Now Pay Later) | $100K | $703 | $562.4 | 20% off | PFD |
+| One-Phase Pro | $100K | $933 | $746.40 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $5K | $89 | $71.20 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $10K | $152 | $121.60 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $25K | $254 | $203.20 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $50K | $417 | $333.60 | 20% off | PFD |
+| Activation (Pass Now Pay Later) | $100K | $703 | $562.40 | 20% off | PFD |
 
 ## Current deal: Instant Funding 40% Off Festive Final Ticket
 

@@ -26,50 +26,50 @@ The pricing table covers 48 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $5K | $61 | $30.5 | 50% off | PFD |
-| Forex/CFD | Instant | $10K | $97 | $48.5 | 50% off | PFD |
+| Forex/CFD | Instant | $5K | $61 | $30.50 | 50% off | PFD |
+| Forex/CFD | Instant | $10K | $97 | $48.50 | 50% off | PFD |
 | Forex/CFD | Instant | $25K | $186 | $93 | 50% off | PFD |
-| Forex/CFD | Instant | $50K | $381 | $190.5 | 50% off | PFD |
-| Forex/CFD | Instant | $100K | $635 | $317.5 | 50% off | PFD |
-| Forex/CFD | Instant | $200K | $969 | $484.5 | 50% off | PFD |
-| Forex/CFD | Instant | $300K | $1379 | $689.5 | 50% off | PFD |
-| Forex/CFD | Instant | $400K | $1826 | $913 | 50% off | PFD |
-| Forex/CFD | Access | $5K | $57 | $28.5 | 50% off | PFD |
-| Forex/CFD | Access | $10K | $93 | $46.5 | 50% off | PFD |
-| Forex/CFD | Access | $25K | $181 | $90.5 | 50% off | PFD |
+| Forex/CFD | Instant | $50K | $381 | $190.50 | 50% off | PFD |
+| Forex/CFD | Instant | $100K | $635 | $317.50 | 50% off | PFD |
+| Forex/CFD | Instant | $200K | $969 | $484.50 | 50% off | PFD |
+| Forex/CFD | Instant | $300K | $1,379 | $689.50 | 50% off | PFD |
+| Forex/CFD | Instant | $400K | $1,826 | $913 | 50% off | PFD |
+| Forex/CFD | Access | $5K | $57 | $28.50 | 50% off | PFD |
+| Forex/CFD | Access | $10K | $93 | $46.50 | 50% off | PFD |
+| Forex/CFD | Access | $25K | $181 | $90.50 | 50% off | PFD |
 | Forex/CFD | Access | $50K | $268 | $134 | 50% off | PFD |
-| Forex/CFD | Access | $100K | $497 | $248.5 | 50% off | PFD |
+| Forex/CFD | Access | $100K | $497 | $248.50 | 50% off | PFD |
 | Forex/CFD | Access | $200K | $950 | $475 | 50% off | PFD |
-| Forex/CFD | Access | $300K | $1452 | $726 | 50% off | PFD |
-| Forex/CFD | Access | $400K | $1744 | $872 | 50% off | PFD |
-| Forex/CFD | 1-Step | $5K | $61 | $30.5 | 50% off | PFD |
-| Forex/CFD | 1-Step | $10K | $97 | $48.5 | 50% off | PFD |
+| Forex/CFD | Access | $300K | $1,452 | $726 | 50% off | PFD |
+| Forex/CFD | Access | $400K | $1,744 | $872 | 50% off | PFD |
+| Forex/CFD | 1-Step | $5K | $61 | $30.50 | 50% off | PFD |
+| Forex/CFD | 1-Step | $10K | $97 | $48.50 | 50% off | PFD |
 | Forex/CFD | 1-Step | $25K | $186 | $93 | 50% off | PFD |
 | Forex/CFD | 1-Step | $50K | $284 | $142 | 50% off | PFD |
 | Forex/CFD | 1-Step | $100K | $478 | $239 | 50% off | PFD |
-| Forex/CFD | 1-Step | $200K | $867 | $433.5 | 50% off | PFD |
-| Forex/CFD | 2-Step | $5K | $43 | $21.5 | 50% off | PFD |
-| Forex/CFD | 2-Step | $10K | $79 | $39.5 | 50% off | PFD |
+| Forex/CFD | 1-Step | $200K | $867 | $433.50 | 50% off | PFD |
+| Forex/CFD | 2-Step | $5K | $43 | $21.50 | 50% off | PFD |
+| Forex/CFD | 2-Step | $10K | $79 | $39.50 | 50% off | PFD |
 | Forex/CFD | 2-Step | $25K | $160 | $80 | 50% off | PFD |
 | Forex/CFD | 2-Step | $50K | $240 | $120 | 50% off | PFD |
-| Forex/CFD | 2-Step | $100K | $443 | $221.5 | 50% off | PFD |
+| Forex/CFD | 2-Step | $100K | $443 | $221.50 | 50% off | PFD |
 | Forex/CFD | 2-Step | $200K | $816 | $408 | 50% off | PFD |
-| Futures | Atlas Standard | $25K | $105 | $52.5 | 50% off | PFD |
-| Futures | Atlas Standard | $50K | $169 | $84.5 | 50% off | PFD |
-| Futures | Atlas Standard | $100K | $269 | $134.5 | 50% off | PFD |
-| Futures | Atlas Standard | $150K | $359 | $179.5 | 50% off | PFD |
-| Futures | Atlas Apex | $25K | $89 | $44.5 | 50% off | PFD |
-| Futures | Atlas Apex | $50K | $155 | $77.5 | 50% off | PFD |
-| Futures | Atlas Apex | $100K | $239 | $119.5 | 50% off | PFD |
-| Futures | Atlas Apex | $150K | $339 | $169.5 | 50% off | PFD |
-| Futures | Atlas Daily | $25K | $85 | $42.5 | 50% off | PFD |
-| Futures | Atlas Daily | $50K | $129 | $64.5 | 50% off | PFD |
-| Futures | Atlas Daily | $100K | $199 | $99.5 | 50% off | PFD |
-| Futures | Atlas Daily | $150K | $279 | $139.5 | 50% off | PFD |
-| Futures | Atlas Direct | $25K | $349 | $174.5 | 50% off | PFD |
-| Futures | Atlas Direct | $50K | $499 | $249.5 | 50% off | PFD |
-| Futures | Atlas Direct | $100K | $649 | $324.5 | 50% off | PFD |
-| Futures | Atlas Direct | $150K | $799 | $399.5 | 50% off | PFD |
+| Futures | Atlas Standard | $25K | $105 | $52.50 | 50% off | PFD |
+| Futures | Atlas Standard | $50K | $169 | $84.50 | 50% off | PFD |
+| Futures | Atlas Standard | $100K | $269 | $134.50 | 50% off | PFD |
+| Futures | Atlas Standard | $150K | $359 | $179.50 | 50% off | PFD |
+| Futures | Atlas Apex | $25K | $89 | $44.50 | 50% off | PFD |
+| Futures | Atlas Apex | $50K | $155 | $77.50 | 50% off | PFD |
+| Futures | Atlas Apex | $100K | $239 | $119.50 | 50% off | PFD |
+| Futures | Atlas Apex | $150K | $339 | $169.50 | 50% off | PFD |
+| Futures | Atlas Daily | $25K | $85 | $42.50 | 50% off | PFD |
+| Futures | Atlas Daily | $50K | $129 | $64.50 | 50% off | PFD |
+| Futures | Atlas Daily | $100K | $199 | $99.50 | 50% off | PFD |
+| Futures | Atlas Daily | $150K | $279 | $139.50 | 50% off | PFD |
+| Futures | Atlas Direct | $25K | $349 | $174.50 | 50% off | PFD |
+| Futures | Atlas Direct | $50K | $499 | $249.50 | 50% off | PFD |
+| Futures | Atlas Direct | $100K | $649 | $324.50 | 50% off | PFD |
+| Futures | Atlas Direct | $150K | $799 | $399.50 | 50% off | PFD |
 | Futures | Atlas Access Futures | $25K | $174 | $87 | 50% off | PFD |
 | Futures | Atlas Access Futures | $50K | $254 | $127 | 50% off | PFD |
 | Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD |

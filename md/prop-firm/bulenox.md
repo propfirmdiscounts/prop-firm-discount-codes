@@ -26,18 +26,18 @@ The pricing table covers 12 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Qualification | $25K | $145 | $16 | 89% off | PFD |
-| Qualification | $50K | $175 | $19.3 | 89% off | PFD |
-| Qualification | $100K | $215 | $23.7 | 89% off | PFD |
-| Qualification | $150K | $325 | $35.8 | 89% off | PFD |
-| Fast Track | $25K | $338 | $37.2 | 89% off | PFD |
-| Fast Track | $50K | $488 | $53.7 | 89% off | PFD |
-| Fast Track | $100K | $648 | $71.3 | 89% off | PFD |
-| Fast Track | $150K | $788 | $86.7 | 89% off | PFD |
-| Momentum | $25K | $94 | $10.3 | 89% off | PFD |
-| Momentum | $50K | $143 | $15.7 | 89% off | PFD |
-| Momentum | $100K | $248 | $27.3 | 89% off | PFD |
-| Momentum | $150K | $358 | $39.4 | 89% off | PFD |
+| Qualification | $25K | $145 | $15.95 | 89% off | PFD |
+| Qualification | $50K | $175 | $19.25 | 89% off | PFD |
+| Qualification | $100K | $215 | $23.65 | 89% off | PFD |
+| Qualification | $150K | $325 | $35.75 | 89% off | PFD |
+| Fast Track | $25K | $338 | $37.18 | 89% off | PFD |
+| Fast Track | $50K | $488 | $53.68 | 89% off | PFD |
+| Fast Track | $100K | $648 | $71.28 | 89% off | PFD |
+| Fast Track | $150K | $788 | $86.68 | 89% off | PFD |
+| Momentum | $25K | $94 | $10.34 | 89% off | PFD |
+| Momentum | $50K | $143 | $15.73 | 89% off | PFD |
+| Momentum | $100K | $248 | $27.28 | 89% off | PFD |
+| Momentum | $150K | $358 | $39.38 | 89% off | PFD |
 
 ## Most recent deal (ended): Bulenox 91% Off Option 1 Qualification Accounts (25K-150K) (code PFD)
 

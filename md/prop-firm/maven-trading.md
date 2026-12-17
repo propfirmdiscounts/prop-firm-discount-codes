@@ -23,52 +23,52 @@ The pricing table covers 47 account options across Forex/CFD and Predictions mar
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
 | Forex/CFD | Standard 1-Step | $2K | $15 | $12 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 1-Step | $5K | $19 | $15.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 1-Step | $10K | $37 | $29.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 1-Step | $20K | $68 | $54.4 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 1-Step | $5K | $19 | $15.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 1-Step | $10K | $37 | $29.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 1-Step | $20K | $68 | $54.40 | 20% off | No code required — discount via link |
 | Forex/CFD | Standard 1-Step | $50K | $170 | $136 | 20% off | No code required — discount via link |
 | Forex/CFD | Standard 1-Step | $100K | $380 | $304 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 2-Step | $2K | $19 | $15.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 2-Step | $5K | $22 | $17.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 2-Step | $10K | $44 | $35.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 2-Step | $20K | $88 | $70.4 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 2-Step | $2K | $19 | $15.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 2-Step | $5K | $22 | $17.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 2-Step | $10K | $44 | $35.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 2-Step | $20K | $88 | $70.40 | 20% off | No code required — discount via link |
 | Forex/CFD | Standard 2-Step | $50K | $220 | $176 | 20% off | No code required — discount via link |
 | Forex/CFD | Standard 2-Step | $100K | $440 | $352 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 3-Step | $2K | $13 | $10.4 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 3-Step | $5K | $17 | $13.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 3-Step | $10K | $38 | $30.4 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 3-Step | $20K | $76 | $60.8 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 3-Step | $2K | $13 | $10.40 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 3-Step | $5K | $17 | $13.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 3-Step | $10K | $38 | $30.40 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 3-Step | $20K | $76 | $60.80 | 20% off | No code required — discount via link |
 | Forex/CFD | Standard 3-Step | $50K | $190 | $152 | 20% off | No code required — discount via link |
-| Forex/CFD | Standard 3-Step | $100K | $299 | $239.2 | 20% off | No code required — discount via link |
+| Forex/CFD | Standard 3-Step | $100K | $299 | $239.20 | 20% off | No code required — discount via link |
 | Forex/CFD | Instant | $2K | $15 | $12 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $19 | $15.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $37 | $29.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant | $20K | $68 | $54.4 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $19 | $15.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $37 | $29.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant | $20K | $68 | $54.40 | 20% off | No code required — discount via link |
 | Forex/CFD | Instant | $50K | $170 | $136 | 20% off | No code required — discount via link |
 | Forex/CFD | Instant | $100K | $380 | $304 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant – Minis | $2K | $17 | $13.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant – Minis | $5K | $22 | $17.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant – Minis | $10K | $44 | $35.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Instant – Minis | $20K | $88 | $70.4 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant – Minis | $2K | $17 | $13.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant – Minis | $5K | $22 | $17.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant – Minis | $10K | $44 | $35.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Instant – Minis | $20K | $88 | $70.40 | 20% off | No code required — discount via link |
 | Forex/CFD | Instant – Minis | $50K | $220 | $176 | 20% off | No code required — discount via link |
 | Forex/CFD | Instant – Minis | $100K | $440 | $352 | 20% off | No code required — discount via link |
-| Forex/CFD | Static 1-step | $2K | $24 | $19.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Static 1-step | $5K | $29 | $23.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Static 1-step | $10K | $58 | $46.4 | 20% off | No code required — discount via link |
-| Forex/CFD | Static 1-step | $20K | $109 | $87.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Static 1-step | $50K | $259 | $207.2 | 20% off | No code required — discount via link |
+| Forex/CFD | Static 1-step | $2K | $24 | $19.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Static 1-step | $5K | $29 | $23.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Static 1-step | $10K | $58 | $46.40 | 20% off | No code required — discount via link |
+| Forex/CFD | Static 1-step | $20K | $109 | $87.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Static 1-step | $50K | $259 | $207.20 | 20% off | No code required — discount via link |
 | Forex/CFD | Static 1-step | $100K | $540 | $432 | 20% off | No code required — discount via link |
-| Forex/CFD | Omo 2-Step | $2K | $19 | $15.2 | 20% off | No code required — discount via link |
-| Forex/CFD | Omo 2-Step | $5K | $32 | $25.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Omo 2-Step | $10K | $62 | $49.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Omo 2-Step | $20K | $122 | $97.6 | 20% off | No code required — discount via link |
-| Forex/CFD | Omo 2-Step | $50K | $238 | $190.4 | 20% off | No code required — discount via link |
-| Forex/CFD | Omo 2-Step | $100K | $472 | $377.6 | 20% off | No code required — discount via link |
-| Predictions | Predictions – Essential | $5K | $44 | $35.2 | 20% off | No code required — discount via link |
-| Predictions | Predictions – Essential | $10K | $84 | $67.2 | 20% off | No code required — discount via link |
-| Predictions | Predictions – Essential | $20K | $154 | $123.2 | 20% off | No code required — discount via link |
-| Predictions | Predictions – Essential | $50K | $359 | $287.2 | 20% off | No code required — discount via link |
-| Predictions | Predictions – Essential | $100K | $599 | $479.2 | 20% off | No code required — discount via link |
+| Forex/CFD | Omo 2-Step | $2K | $19 | $15.20 | 20% off | No code required — discount via link |
+| Forex/CFD | Omo 2-Step | $5K | $32 | $25.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Omo 2-Step | $10K | $62 | $49.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Omo 2-Step | $20K | $122 | $97.60 | 20% off | No code required — discount via link |
+| Forex/CFD | Omo 2-Step | $50K | $238 | $190.40 | 20% off | No code required — discount via link |
+| Forex/CFD | Omo 2-Step | $100K | $472 | $377.60 | 20% off | No code required — discount via link |
+| Predictions | Predictions – Essential | $5K | $44 | $35.20 | 20% off | No code required — discount via link |
+| Predictions | Predictions – Essential | $10K | $84 | $67.20 | 20% off | No code required — discount via link |
+| Predictions | Predictions – Essential | $20K | $154 | $123.20 | 20% off | No code required — discount via link |
+| Predictions | Predictions – Essential | $50K | $359 | $287.20 | 20% off | No code required — discount via link |
+| Predictions | Predictions – Essential | $100K | $599 | $479.20 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): Maven Trading Black Friday: 20% Off Static 1-Step Accounts
 

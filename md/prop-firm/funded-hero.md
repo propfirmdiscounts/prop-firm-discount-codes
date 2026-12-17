@@ -26,89 +26,89 @@ The pricing table covers 84 account options across the Forex/CFD market. Prices 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
 | 1 Step Hero | $2.5K | $60 | $21 | 65% off | PFD |
-| 1 Step Hero | $5K | $82 | $28.7 | 65% off | PFD |
-| 1 Step Hero | $10K | $166 | $58.1 | 65% off | PFD |
-| 1 Step Hero | $25K | $334 | $116.9 | 65% off | PFD |
-| 1 Step Hero | $50K | $501 | $175.4 | 65% off | PFD |
-| 1 Step Hero | $75K | $664 | $232.4 | 65% off | PFD |
-| 1 Step Hero | $100K | $817 | $286 | 65% off | PFD |
-| 1 Step Hero | $150K | $1171 | $409.9 | 65% off | PFD |
-| 1 Step Hero | $200K | $1366 | $478.1 | 65% off | PFD |
-| 1 Step Villain | $2.5K | $38 | $13.3 | 65% off | PFD |
-| 1 Step Villain | $5K | $57 | $20 | 65% off | PFD |
-| 1 Step Villain | $10K | $82 | $28.7 | 65% off | PFD |
-| 1 Step Villain | $25K | $250 | $87.5 | 65% off | PFD |
-| 1 Step Villain | $50K | $376 | $131.6 | 65% off | PFD |
-| 1 Step Villain | $75K | $502 | $175.7 | 65% off | PFD |
-| 1 Step Villain | $100K | $628 | $219.8 | 65% off | PFD |
-| 1 Step Villain | $150K | $879 | $307.7 | 65% off | PFD |
-| 1 Step Villain | $200K | $1028 | $359.8 | 65% off | PFD |
-| 2 Step Hero | $2.5K | $43 | $15.1 | 65% off | PFD |
+| 1 Step Hero | $5K | $82 | $28.70 | 65% off | PFD |
+| 1 Step Hero | $10K | $166 | $58.10 | 65% off | PFD |
+| 1 Step Hero | $25K | $334 | $116.90 | 65% off | PFD |
+| 1 Step Hero | $50K | $501 | $175.35 | 65% off | PFD |
+| 1 Step Hero | $75K | $664 | $232.40 | 65% off | PFD |
+| 1 Step Hero | $100K | $817 | $285.95 | 65% off | PFD |
+| 1 Step Hero | $150K | $1,171 | $409.85 | 65% off | PFD |
+| 1 Step Hero | $200K | $1,366 | $478.10 | 65% off | PFD |
+| 1 Step Villain | $2.5K | $38 | $13.30 | 65% off | PFD |
+| 1 Step Villain | $5K | $57 | $19.95 | 65% off | PFD |
+| 1 Step Villain | $10K | $82 | $28.70 | 65% off | PFD |
+| 1 Step Villain | $25K | $250 | $87.50 | 65% off | PFD |
+| 1 Step Villain | $50K | $376 | $131.60 | 65% off | PFD |
+| 1 Step Villain | $75K | $502 | $175.70 | 65% off | PFD |
+| 1 Step Villain | $100K | $628 | $219.80 | 65% off | PFD |
+| 1 Step Villain | $150K | $879 | $307.65 | 65% off | PFD |
+| 1 Step Villain | $200K | $1,028 | $359.80 | 65% off | PFD |
+| 2 Step Hero | $2.5K | $43 | $15.05 | 65% off | PFD |
 | 2 Step Hero | $5K | $60 | $21 | 65% off | PFD |
-| 2 Step Hero | $10K | $101 | $35.4 | 65% off | PFD |
-| 2 Step Hero | $25K | $252 | $88.2 | 65% off | PFD |
+| 2 Step Hero | $10K | $101 | $35.35 | 65% off | PFD |
+| 2 Step Hero | $25K | $252 | $88.20 | 65% off | PFD |
 | 2 Step Hero | $50K | $420 | $147 | 65% off | PFD |
-| 2 Step Hero | $75K | $541 | $189.4 | 65% off | PFD |
-| 2 Step Hero | $100K | $656 | $229.6 | 65% off | PFD |
-| 2 Step Hero | $150K | $927 | $324.5 | 65% off | PFD |
-| 2 Step Hero | $200K | $1182 | $413.7 | 65% off | PFD |
-| 2 Step Villain | $2.5K | $28 | $9.8 | 65% off | PFD |
-| 2 Step Villain | $5K | $38 | $13.3 | 65% off | PFD |
-| 2 Step Villain | $10K | $69 | $24.2 | 65% off | PFD |
-| 2 Step Villain | $25K | $189 | $66.2 | 65% off | PFD |
-| 2 Step Villain | $50K | $314 | $109.9 | 65% off | PFD |
-| 2 Step Villain | $75K | $376 | $131.6 | 65% off | PFD |
-| 2 Step Villain | $100K | $502 | $175.7 | 65% off | PFD |
-| 2 Step Villain | $150K | $691 | $241.9 | 65% off | PFD |
-| 2 Step Villain | $200K | $879 | $307.7 | 65% off | PFD |
-| 3 Step Hero | $2.5K | $34 | $11.9 | 65% off | PFD |
-| 3 Step Hero | $5K | $47 | $16.5 | 65% off | PFD |
-| 3 Step Hero | $10K | $79 | $27.7 | 65% off | PFD |
-| 3 Step Hero | $25K | $198 | $69.3 | 65% off | PFD |
-| 3 Step Hero | $50K | $334 | $116.9 | 65% off | PFD |
-| 3 Step Hero | $75K | $435 | $152.3 | 65% off | PFD |
-| 3 Step Hero | $100K | $517 | $181 | 65% off | PFD |
-| 3 Step Hero | $150K | $734 | $256.9 | 65% off | PFD |
-| 3 Step Hero | $200K | $938 | $328.3 | 65% off | PFD |
+| 2 Step Hero | $75K | $541 | $189.35 | 65% off | PFD |
+| 2 Step Hero | $100K | $656 | $229.60 | 65% off | PFD |
+| 2 Step Hero | $150K | $927 | $324.45 | 65% off | PFD |
+| 2 Step Hero | $200K | $1,182 | $413.70 | 65% off | PFD |
+| 2 Step Villain | $2.5K | $28 | $9.80 | 65% off | PFD |
+| 2 Step Villain | $5K | $38 | $13.30 | 65% off | PFD |
+| 2 Step Villain | $10K | $69 | $24.15 | 65% off | PFD |
+| 2 Step Villain | $25K | $189 | $66.15 | 65% off | PFD |
+| 2 Step Villain | $50K | $314 | $109.90 | 65% off | PFD |
+| 2 Step Villain | $75K | $376 | $131.60 | 65% off | PFD |
+| 2 Step Villain | $100K | $502 | $175.70 | 65% off | PFD |
+| 2 Step Villain | $150K | $691 | $241.85 | 65% off | PFD |
+| 2 Step Villain | $200K | $879 | $307.65 | 65% off | PFD |
+| 3 Step Hero | $2.5K | $34 | $11.90 | 65% off | PFD |
+| 3 Step Hero | $5K | $47 | $16.45 | 65% off | PFD |
+| 3 Step Hero | $10K | $79 | $27.65 | 65% off | PFD |
+| 3 Step Hero | $25K | $198 | $69.30 | 65% off | PFD |
+| 3 Step Hero | $50K | $334 | $116.90 | 65% off | PFD |
+| 3 Step Hero | $75K | $435 | $152.25 | 65% off | PFD |
+| 3 Step Hero | $100K | $517 | $180.95 | 65% off | PFD |
+| 3 Step Hero | $150K | $734 | $256.90 | 65% off | PFD |
+| 3 Step Hero | $200K | $938 | $328.30 | 65% off | PFD |
 | 3 Step Villain | $2.5K | $20 | $7 | 65% off | PFD |
-| 3 Step Villain | $5K | $32 | $11.2 | 65% off | PFD |
-| 3 Step Villain | $10K | $57 | $20 | 65% off | PFD |
-| 3 Step Villain | $25K | $125 | $43.8 | 65% off | PFD |
-| 3 Step Villain | $50K | $213 | $74.6 | 65% off | PFD |
-| 3 Step Villain | $75K | $275 | $96.3 | 65% off | PFD |
-| 3 Step Villain | $100K | $376 | $131.6 | 65% off | PFD |
-| 3 Step Villain | $150K | $502 | $175.7 | 65% off | PFD |
-| 3 Step Villain | $200K | $628 | $219.8 | 65% off | PFD |
-| Instant Hero | $2.5K | $88 | $30.8 | 65% off | PFD |
-| Instant Hero | $5K | $122 | $42.7 | 65% off | PFD |
-| Instant Hero | $10K | $268 | $93.8 | 65% off | PFD |
-| Instant Hero | $25K | $633 | $221.6 | 65% off | PFD |
-| Instant Hero | $50K | $1048 | $366.8 | 65% off | PFD |
-| Instant Hero | $75K | $1347 | $471.5 | 65% off | PFD |
-| Instant Hero | $100K | $1635 | $572.3 | 65% off | PFD |
-| Instant Hero | $150K | $2230 | $780.5 | 65% off | PFD |
-| Instant Hero | $200K | $2813 | $984.6 | 65% off | PFD |
-| Instant Hero | $300K | $3978 | $1392.3 | 65% off | PFD |
-| Instant Elite | $2.5K | $158 | $55.3 | 65% off | PFD |
-| Instant Elite | $5K | $263 | $92.1 | 65% off | PFD |
-| Instant Elite | $10K | $408 | $142.8 | 65% off | PFD |
-| Instant Elite | $25K | $839 | $293.7 | 65% off | PFD |
-| Instant Elite | $50K | $1154 | $403.9 | 65% off | PFD |
-| Instant Elite | $75K | $1574 | $550.9 | 65% off | PFD |
-| Instant Elite | $100K | $2099 | $734.7 | 65% off | PFD |
-| Instant Elite | $150K | $2834 | $991.9 | 65% off | PFD |
-| Instant Elite | $200K | $3254 | $1138.9 | 65% off | PFD |
-| Instant Villain | $2.5K | $71 | $24.9 | 65% off | PFD |
-| Instant Villain | $5K | $102 | $35.7 | 65% off | PFD |
-| Instant Villain | $10K | $214 | $74.9 | 65% off | PFD |
-| Instant Villain | $25K | $507 | $177.5 | 65% off | PFD |
-| Instant Villain | $50K | $838 | $293.3 | 65% off | PFD |
-| Instant Villain | $75K | $1078 | $377.3 | 65% off | PFD |
-| Instant Villain | $100K | $1308 | $457.8 | 65% off | PFD |
-| Instant Villain | $150K | $1784 | $624.4 | 65% off | PFD |
-| Instant Villain | $200K | $2250 | $787.5 | 65% off | PFD |
-| Instant Villain | $300K | $2813 | $984.6 | 65% off | PFD |
-| Instant Villain | $400K | $3254 | $1138.9 | 65% off | PFD |
+| 3 Step Villain | $5K | $32 | $11.20 | 65% off | PFD |
+| 3 Step Villain | $10K | $57 | $19.95 | 65% off | PFD |
+| 3 Step Villain | $25K | $125 | $43.75 | 65% off | PFD |
+| 3 Step Villain | $50K | $213 | $74.55 | 65% off | PFD |
+| 3 Step Villain | $75K | $275 | $96.25 | 65% off | PFD |
+| 3 Step Villain | $100K | $376 | $131.60 | 65% off | PFD |
+| 3 Step Villain | $150K | $502 | $175.70 | 65% off | PFD |
+| 3 Step Villain | $200K | $628 | $219.80 | 65% off | PFD |
+| Instant Hero | $2.5K | $88 | $30.80 | 65% off | PFD |
+| Instant Hero | $5K | $122 | $42.70 | 65% off | PFD |
+| Instant Hero | $10K | $268 | $93.80 | 65% off | PFD |
+| Instant Hero | $25K | $633 | $221.55 | 65% off | PFD |
+| Instant Hero | $50K | $1,048 | $366.80 | 65% off | PFD |
+| Instant Hero | $75K | $1,347 | $471.45 | 65% off | PFD |
+| Instant Hero | $100K | $1,635 | $572.25 | 65% off | PFD |
+| Instant Hero | $150K | $2,230 | $780.50 | 65% off | PFD |
+| Instant Hero | $200K | $2,813 | $984.55 | 65% off | PFD |
+| Instant Hero | $300K | $3,978 | $1,392.30 | 65% off | PFD |
+| Instant Elite | $2.5K | $158 | $55.30 | 65% off | PFD |
+| Instant Elite | $5K | $263 | $92.05 | 65% off | PFD |
+| Instant Elite | $10K | $408 | $142.80 | 65% off | PFD |
+| Instant Elite | $25K | $839 | $293.65 | 65% off | PFD |
+| Instant Elite | $50K | $1,154 | $403.90 | 65% off | PFD |
+| Instant Elite | $75K | $1,574 | $550.90 | 65% off | PFD |
+| Instant Elite | $100K | $2,099 | $734.65 | 65% off | PFD |
+| Instant Elite | $150K | $2,834 | $991.90 | 65% off | PFD |
+| Instant Elite | $200K | $3,254 | $1,138.90 | 65% off | PFD |
+| Instant Villain | $2.5K | $71 | $24.85 | 65% off | PFD |
+| Instant Villain | $5K | $102 | $35.70 | 65% off | PFD |
+| Instant Villain | $10K | $214 | $74.90 | 65% off | PFD |
+| Instant Villain | $25K | $507 | $177.45 | 65% off | PFD |
+| Instant Villain | $50K | $838 | $293.30 | 65% off | PFD |
+| Instant Villain | $75K | $1,078 | $377.30 | 65% off | PFD |
+| Instant Villain | $100K | $1,308 | $457.80 | 65% off | PFD |
+| Instant Villain | $150K | $1,784 | $624.40 | 65% off | PFD |
+| Instant Villain | $200K | $2,250 | $787.50 | 65% off | PFD |
+| Instant Villain | $300K | $2,813 | $984.55 | 65% off | PFD |
+| Instant Villain | $400K | $3,254 | $1,138.90 | 65% off | PFD |
 
 ## Most recent deal (ended): Funded Hero 60% Off $100K Instant Elite – Now $799.60 (code PFD)
 

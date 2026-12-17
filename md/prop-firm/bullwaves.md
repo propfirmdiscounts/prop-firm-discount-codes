@@ -24,19 +24,19 @@ The pricing table covers 13 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1 Step | $5K | $89 | $80.1 | 10% off | PFD |
-| 1 Step | $10K | $149 | $134.1 | 10% off | PFD |
-| 1 Step | $25K | $329 | $296.1 | 10% off | PFD |
-| 1 Step | $50K | $449 | $404.1 | 10% off | PFD |
-| 1 Step | $100K | $649 | $584.1 | 10% off | PFD |
-| 1 Step | $200K | $1199 | $1079.1 | 10% off | PFD |
-| 1 Step | $400K | $2199 | $1979.1 | 10% off | PFD |
-| 2 Step | $5K | $59 | $53.1 | 10% off | PFD |
-| 2 Step | $10K | $99 | $89.1 | 10% off | PFD |
-| 2 Step | $25K | $199 | $179.1 | 10% off | PFD |
-| 2 Step | $50K | $299 | $269.1 | 10% off | PFD |
-| 2 Step | $100K | $549 | $494.1 | 10% off | PFD |
-| 2 Step | $200K | $999 | $899.1 | 10% off | PFD |
+| 1 Step | $5K | $89 | $80.10 | 10% off | PFD |
+| 1 Step | $10K | $149 | $134.10 | 10% off | PFD |
+| 1 Step | $25K | $329 | $296.10 | 10% off | PFD |
+| 1 Step | $50K | $449 | $404.10 | 10% off | PFD |
+| 1 Step | $100K | $649 | $584.10 | 10% off | PFD |
+| 1 Step | $200K | $1,199 | $1,079.10 | 10% off | PFD |
+| 1 Step | $400K | $2,199 | $1,979.10 | 10% off | PFD |
+| 2 Step | $5K | $59 | $53.10 | 10% off | PFD |
+| 2 Step | $10K | $99 | $89.10 | 10% off | PFD |
+| 2 Step | $25K | $199 | $179.10 | 10% off | PFD |
+| 2 Step | $50K | $299 | $269.10 | 10% off | PFD |
+| 2 Step | $100K | $549 | $494.10 | 10% off | PFD |
+| 2 Step | $200K | $999 | $899.10 | 10% off | PFD |
 
 ## Most recent deal (ended): Bullwaves Prime Christmas Sale: 30% Off All Accounts
 

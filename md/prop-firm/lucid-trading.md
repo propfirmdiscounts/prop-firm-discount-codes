@@ -21,22 +21,22 @@ The pricing table covers 16 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| LucidPro | $25K | $116 | $75.4 | 35% off | No code required — discount via link |
+| LucidPro | $25K | $116 | $75.40 | 35% off | No code required — discount via link |
 | LucidPro | $50K | $180 | $117 | 35% off | No code required — discount via link |
-| LucidPro | $100K | $272 | $176.8 | 35% off | No code required — discount via link |
-| LucidPro | $150K | $365 | $237.3 | 35% off | No code required — discount via link |
-| LucidFlex | $25K | $76 | $49.4 | 35% off | No code required — discount via link |
-| LucidFlex | $50K | $127 | $82.6 | 35% off | No code required — discount via link |
-| LucidFlex | $100K | $215 | $139.8 | 35% off | No code required — discount via link |
-| LucidFlex | $150K | $323 | $210 | 35% off | No code required — discount via link |
-| LucidDaily | $25K | $86 | $55.9 | 35% off | No code required — discount via link |
-| LucidDaily | $50K | $122 | $79.3 | 35% off | No code required — discount via link |
+| LucidPro | $100K | $272 | $176.80 | 35% off | No code required — discount via link |
+| LucidPro | $150K | $365 | $237.25 | 35% off | No code required — discount via link |
+| LucidFlex | $25K | $76 | $49.40 | 35% off | No code required — discount via link |
+| LucidFlex | $50K | $127 | $82.55 | 35% off | No code required — discount via link |
+| LucidFlex | $100K | $215 | $139.75 | 35% off | No code required — discount via link |
+| LucidFlex | $150K | $323 | $209.95 | 35% off | No code required — discount via link |
+| LucidDaily | $25K | $86 | $55.90 | 35% off | No code required — discount via link |
+| LucidDaily | $50K | $122 | $79.30 | 35% off | No code required — discount via link |
 | LucidDaily | $100K | $200 | $130 | 35% off | No code required — discount via link |
-| LucidDaily | $150K | $286 | $185.9 | 35% off | No code required — discount via link |
-| LucidDirect | $25K | $329 | $213.9 | 35% off | No code required — discount via link |
-| LucidDirect | $50K | $515 | $334.8 | 35% off | No code required — discount via link |
+| LucidDaily | $150K | $286 | $185.90 | 35% off | No code required — discount via link |
+| LucidDirect | $25K | $329 | $213.85 | 35% off | No code required — discount via link |
+| LucidDirect | $50K | $515 | $334.75 | 35% off | No code required — discount via link |
 | LucidDirect | $100K | $700 | $455 | 35% off | No code required — discount via link |
-| LucidDirect | $150K | $836 | $543.4 | 35% off | No code required — discount via link |
+| LucidDirect | $150K | $836 | $543.40 | 35% off | No code required — discount via link |
 
 ## Most recent deal (ended): Lucid Trading 35% Off All Plans – Concrete Day Sale
 

@@ -29,11 +29,11 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 | 1 Step - Daily | $25K | $140 | $70 | 50% off | No code required — discount via link |
 | 1 Step - Daily | $50K | $190 | $95 | 50% off | No code required — discount via link |
 | 1 Step - Daily | $100K | $320 | $160 | 50% off | No code required — discount via link |
-| 1 Step - Daily | $150K | $445 | $222.5 | 50% off | No code required — discount via link |
-| 1 Step - Sprint | $25K | $135 | $67.5 | 50% off | No code required — discount via link |
+| 1 Step - Daily | $150K | $445 | $222.50 | 50% off | No code required — discount via link |
+| 1 Step - Sprint | $25K | $135 | $67.50 | 50% off | No code required — discount via link |
 | 1 Step - Sprint | $50K | $200 | $100 | 50% off | No code required — discount via link |
 | 1 Step - Sprint | $100K | $300 | $150 | 50% off | No code required — discount via link |
-| 1 Step - Sprint | $150K | $475 | $237.5 | 50% off | No code required — discount via link |
+| 1 Step - Sprint | $150K | $475 | $237.50 | 50% off | No code required — discount via link |
 | 1 Step - Daily Ultra | $25K | $230 | $115 | 50% off | No code required — discount via link |
 | 1 Step - Daily Ultra | $50K | $460 | $230 | 50% off | No code required — discount via link |
 | 1 Step - Daily Ultra | $100K | $690 | $345 | 50% off | No code required — discount via link |

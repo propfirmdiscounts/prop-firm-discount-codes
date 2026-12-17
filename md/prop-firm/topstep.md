@@ -19,9 +19,9 @@ The pricing table covers 3 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Trading Combine | $50K | $95 | $71.3 | 25% off | No code required — discount via link |
-| Trading Combine | $100K | $149 | $111.8 | 25% off | No code required — discount via link |
-| Trading Combine | $150K | $229 | $171.8 | 25% off | No code required — discount via link |
+| Trading Combine | $50K | $95 | $71.25 | 25% off | No code required — discount via link |
+| Trading Combine | $100K | $149 | $111.75 | 25% off | No code required — discount via link |
+| Trading Combine | $150K | $229 | $171.75 | 25% off | No code required — discount via link |
 
 ## Most recent deal (ended): Topstep: 25% Off All Challenges and DLL Accounts
 

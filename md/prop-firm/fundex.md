@@ -23,11 +23,11 @@ The pricing table covers 5 account options across the Forex/CFD market. Prices s
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 2-Step Classic | $10K | $89 | $80.1 | 10% off | PFD |
-| 2-Step Classic | $25K | $259 | $233.1 | 10% off | PFD |
-| 2-Step Classic | $50K | $359 | $323.1 | 10% off | PFD |
-| 2-Step Classic | $100K | $529 | $476.1 | 10% off | PFD |
-| 2-Step Classic | $200K | $1139 | $1025.1 | 10% off | PFD |
+| 2-Step Classic | $10K | $89 | $80.10 | 10% off | PFD |
+| 2-Step Classic | $25K | $259 | $233.10 | 10% off | PFD |
+| 2-Step Classic | $50K | $359 | $323.10 | 10% off | PFD |
+| 2-Step Classic | $100K | $529 | $476.10 | 10% off | PFD |
+| 2-Step Classic | $200K | $1,139 | $1,025.10 | 10% off | PFD |
 
 ## Most recent deal (ended): Fundex 20% Off 1-Step Evaluation Accounts
 

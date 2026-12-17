@@ -24,29 +24,29 @@ The pricing table covers 23 account options across the Perps market. Prices show
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| One step | $5K | $69 | $58.7 | 15% off | No code required — discount via link |
-| One step | $10K | $129 | $109.7 | 15% off | No code required — discount via link |
-| One step | $25K | $299 | $254.2 | 15% off | No code required — discount via link |
-| One step | $50K | $499 | $424.2 | 15% off | No code required — discount via link |
-| One step | $100K | $749 | $636.7 | 15% off | No code required — discount via link |
-| One step | $200K | $1299 | $1104.2 | 15% off | No code required — discount via link |
-| Two step | $5K | $59 | $50.2 | 15% off | No code required — discount via link |
-| Two step | $10K | $119 | $101.2 | 15% off | No code required — discount via link |
-| Two step | $25K | $249 | $211.7 | 15% off | No code required — discount via link |
-| Two step | $50K | $379 | $322.2 | 15% off | No code required — discount via link |
-| Two step | $100K | $579 | $492.2 | 15% off | No code required — discount via link |
-| Two step | $200K | $969 | $823.7 | 15% off | No code required — discount via link |
-| Hyro Core | $2.5K | $9 | $7.7 | 15% off | No code required — discount via link |
-| Hyro Core | $5K | $19 | $16.2 | 15% off | No code required — discount via link |
-| Hyro Core | $10K | $39 | $33.2 | 15% off | No code required — discount via link |
-| Hyro Core | $25K | $99 | $84.2 | 15% off | No code required — discount via link |
-| Hyro Core | $50K | $189 | $160.7 | 15% off | No code required — discount via link |
-| Hyro Core | $100K | $349 | $296.7 | 15% off | No code required — discount via link |
-| Hyro Instant | $5K | $169 | $143.7 | 15% off | No code required — discount via link |
-| Hyro Instant | $10K | $319 | $271.2 | 15% off | No code required — discount via link |
-| Hyro Instant | $25K | $699 | $594.2 | 15% off | No code required — discount via link |
-| Hyro Instant | $50K | $1399 | $1189.2 | 15% off | No code required — discount via link |
-| Hyro Instant | $100K | $2799 | $2379.2 | 15% off | No code required — discount via link |
+| One step | $5K | $69 | $58.65 | 15% off | No code required — discount via link |
+| One step | $10K | $129 | $109.65 | 15% off | No code required — discount via link |
+| One step | $25K | $299 | $254.15 | 15% off | No code required — discount via link |
+| One step | $50K | $499 | $424.15 | 15% off | No code required — discount via link |
+| One step | $100K | $749 | $636.65 | 15% off | No code required — discount via link |
+| One step | $200K | $1,299 | $1,104.15 | 15% off | No code required — discount via link |
+| Two step | $5K | $59 | $50.15 | 15% off | No code required — discount via link |
+| Two step | $10K | $119 | $101.15 | 15% off | No code required — discount via link |
+| Two step | $25K | $249 | $211.65 | 15% off | No code required — discount via link |
+| Two step | $50K | $379 | $322.15 | 15% off | No code required — discount via link |
+| Two step | $100K | $579 | $492.15 | 15% off | No code required — discount via link |
+| Two step | $200K | $969 | $823.65 | 15% off | No code required — discount via link |
+| Hyro Core | $2.5K | $9 | $7.65 | 15% off | No code required — discount via link |
+| Hyro Core | $5K | $19 | $16.15 | 15% off | No code required — discount via link |
+| Hyro Core | $10K | $39 | $33.15 | 15% off | No code required — discount via link |
+| Hyro Core | $25K | $99 | $84.15 | 15% off | No code required — discount via link |
+| Hyro Core | $50K | $189 | $160.65 | 15% off | No code required — discount via link |
+| Hyro Core | $100K | $349 | $296.65 | 15% off | No code required — discount via link |
+| Hyro Instant | $5K | $169 | $143.65 | 15% off | No code required — discount via link |
+| Hyro Instant | $10K | $319 | $271.15 | 15% off | No code required — discount via link |
+| Hyro Instant | $25K | $699 | $594.15 | 15% off | No code required — discount via link |
+| Hyro Instant | $50K | $1,399 | $1,189.15 | 15% off | No code required — discount via link |
+| Hyro Instant | $100K | $2,799 | $2,379.15 | 15% off | No code required — discount via link |
 
 ## Most recent deal (ended): HyroTrader Hyro Instant Launch: 15% Off First 30 Purchases
 

@@ -24,19 +24,19 @@ The pricing table covers 13 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| One Phase | $5K | $69 | $38.5 | 30% off | CHUN |
-| One Phase | $10K | $119 | $69.3 | 30% off | CHUN |
-| One Phase | $25K | $259 | $115.5 | 30% off | CHUN |
-| One Phase | $50K | $429 | $209.3 | 30% off | CHUN |
-| One Phase | $100K | $659 | $419.3 | 30% off | CHUN |
-| One Phase | $200K | $1299 | $1028.3 | 30% off | CHUN |
-| Two Phase | $5K | $59 | $23.1 | 30% off | CHUN |
-| Two Phase | $10K | $99 | $69.3 | 30% off | CHUN |
-| Two Phase | $25K | $219 | $110.6 | 30% off | CHUN |
-| Two Phase | $50K | $389 | $208.6 | 30% off | CHUN |
-| Two Phase | $100K | $599 | $385 | 30% off | CHUN |
-| Two Phase | $200K | $1199 | $909.3 | 30% off | CHUN |
-| Day Trader Challenges | $10K | $5 | $3.5 | 30% off | CHUN |
+| One Phase | $5K | $69 | $48.30 | 30% off | CHUN |
+| One Phase | $10K | $119 | $83.30 | 30% off | CHUN |
+| One Phase | $25K | $259 | $181.30 | 30% off | CHUN |
+| One Phase | $50K | $429 | $300.30 | 30% off | CHUN |
+| One Phase | $100K | $659 | $461.30 | 30% off | CHUN |
+| One Phase | $200K | $1,299 | $909.30 | 30% off | CHUN |
+| Two Phase | $5K | $59 | $41.30 | 30% off | CHUN |
+| Two Phase | $10K | $99 | $69.30 | 30% off | CHUN |
+| Two Phase | $25K | $219 | $153.30 | 30% off | CHUN |
+| Two Phase | $50K | $389 | $272.30 | 30% off | CHUN |
+| Two Phase | $100K | $599 | $419.30 | 30% off | CHUN |
+| Two Phase | $200K | $1,199 | $839.30 | 30% off | CHUN |
+| Day Trader Challenges | $10K | $5 | $3.50 | 30% off | CHUN |
 
 ## Most recent deal (ended): Super Funded 30% Off 100K And 200K Trading Challenges
 

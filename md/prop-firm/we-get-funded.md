@@ -22,16 +22,16 @@ The pricing table covers 10 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1 Step | $50K | $337 | $269.6 | 20% off | No code required — discount via link |
-| 1 Step | $100K | $477 | $381.6 | 20% off | No code required — discount via link |
-| 1 Step | $200K | $697 | $557.6 | 20% off | No code required — discount via link |
-| 2 Step | $25K | $417 | $333.6 | 20% off | No code required — discount via link |
-| 2 Step | $50K | $557 | $445.6 | 20% off | No code required — discount via link |
-| 2 Step | $100K | $697 | $557.6 | 20% off | No code required — discount via link |
-| 2 Step | $200K | $1177 | $941.6 | 20% off | No code required — discount via link |
-| Instant Funded | $15K | $598 | $478.4 | 20% off | No code required — discount via link |
-| Instant Funded | $30K | $798 | $638.4 | 20% off | No code required — discount via link |
-| Instant Funded | $60K | $1398 | $1118.4 | 20% off | No code required — discount via link |
+| 1 Step | $50K | $337 | $269.60 | 20% off | No code required — discount via link |
+| 1 Step | $100K | $477 | $381.60 | 20% off | No code required — discount via link |
+| 1 Step | $200K | $697 | $557.60 | 20% off | No code required — discount via link |
+| 2 Step | $25K | $417 | $333.60 | 20% off | No code required — discount via link |
+| 2 Step | $50K | $557 | $445.60 | 20% off | No code required — discount via link |
+| 2 Step | $100K | $697 | $557.60 | 20% off | No code required — discount via link |
+| 2 Step | $200K | $1,177 | $941.60 | 20% off | No code required — discount via link |
+| Instant Funded | $15K | $598 | $478.40 | 20% off | No code required — discount via link |
+| Instant Funded | $30K | $798 | $638.40 | 20% off | No code required — discount via link |
+| Instant Funded | $60K | $1,398 | $1,118.40 | 20% off | No code required — discount via link |
 
 ## Most recent deal (ended): We Get Funded: 4 Challenges for the Price of 1
 

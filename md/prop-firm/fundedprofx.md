@@ -21,32 +21,32 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| One Step | $3K | $29 | $14.5 | 50% off | No code required — discount via link |
-| One Step | $5K | $49 | $24.5 | 50% off | No code required — discount via link |
-| One Step | $10K | $69 | $34.5 | 50% off | No code required — discount via link |
-| One Step | $25K | $129 | $64.5 | 50% off | No code required — discount via link |
-| One Step | $50K | $229 | $114.5 | 50% off | No code required — discount via link |
-| One Step | $100K | $369 | $184.5 | 50% off | No code required — discount via link |
-| One Step | $200K | $549 | $274.5 | 50% off | No code required — discount via link |
-| Two Step | $3K | $19 | $9.5 | 50% off | No code required — discount via link |
-| Two Step | $5K | $29 | $14.5 | 50% off | No code required — discount via link |
-| Two Step | $10K | $49 | $24.5 | 50% off | No code required — discount via link |
-| Two Step | $25K | $119 | $59.5 | 50% off | No code required — discount via link |
-| Two Step | $50K | $209 | $104.5 | 50% off | No code required — discount via link |
-| Two Step | $100K | $339 | $169.5 | 50% off | No code required — discount via link |
-| Two Step | $200K | $449 | $224.5 | 50% off | No code required — discount via link |
-| FPFX PRO | $3K | $39 | $19.5 | 50% off | No code required — discount via link |
-| FPFX PRO | $5K | $69 | $34.5 | 50% off | No code required — discount via link |
-| FPFX PRO | $10K | $99 | $49.5 | 50% off | No code required — discount via link |
-| FPFX PRO | $25K | $149 | $74.5 | 50% off | No code required — discount via link |
-| FPFX PRO | $50K | $299 | $149.5 | 50% off | No code required — discount via link |
-| FPFX PRO | $100K | $399 | $199.5 | 50% off | No code required — discount via link |
-| FPFX PRO | $200K | $649 | $324.5 | 50% off | No code required — discount via link |
-| FPFX INSTANT | $10K | $139 | $69.5 | 50% off | No code required — discount via link |
-| FPFX INSTANT | $25K | $299 | $149.5 | 50% off | No code required — discount via link |
-| FPFX INSTANT | $50K | $399 | $199.5 | 50% off | No code required — discount via link |
-| FPFX INSTANT | $100K | $599 | $299.5 | 50% off | No code required — discount via link |
-| FPFX INSTANT | $200K | $899 | $449.5 | 50% off | No code required — discount via link |
+| One Step | $3K | $29 | $14.50 | 50% off | No code required — discount via link |
+| One Step | $5K | $49 | $24.50 | 50% off | No code required — discount via link |
+| One Step | $10K | $69 | $34.50 | 50% off | No code required — discount via link |
+| One Step | $25K | $129 | $64.50 | 50% off | No code required — discount via link |
+| One Step | $50K | $229 | $114.50 | 50% off | No code required — discount via link |
+| One Step | $100K | $369 | $184.50 | 50% off | No code required — discount via link |
+| One Step | $200K | $549 | $274.50 | 50% off | No code required — discount via link |
+| Two Step | $3K | $19 | $9.50 | 50% off | No code required — discount via link |
+| Two Step | $5K | $29 | $14.50 | 50% off | No code required — discount via link |
+| Two Step | $10K | $49 | $24.50 | 50% off | No code required — discount via link |
+| Two Step | $25K | $119 | $59.50 | 50% off | No code required — discount via link |
+| Two Step | $50K | $209 | $104.50 | 50% off | No code required — discount via link |
+| Two Step | $100K | $339 | $169.50 | 50% off | No code required — discount via link |
+| Two Step | $200K | $449 | $224.50 | 50% off | No code required — discount via link |
+| FPFX PRO | $3K | $39 | $19.50 | 50% off | No code required — discount via link |
+| FPFX PRO | $5K | $69 | $34.50 | 50% off | No code required — discount via link |
+| FPFX PRO | $10K | $99 | $49.50 | 50% off | No code required — discount via link |
+| FPFX PRO | $25K | $149 | $74.50 | 50% off | No code required — discount via link |
+| FPFX PRO | $50K | $299 | $149.50 | 50% off | No code required — discount via link |
+| FPFX PRO | $100K | $399 | $199.50 | 50% off | No code required — discount via link |
+| FPFX PRO | $200K | $649 | $324.50 | 50% off | No code required — discount via link |
+| FPFX INSTANT | $10K | $139 | $69.50 | 50% off | No code required — discount via link |
+| FPFX INSTANT | $25K | $299 | $149.50 | 50% off | No code required — discount via link |
+| FPFX INSTANT | $50K | $399 | $199.50 | 50% off | No code required — discount via link |
+| FPFX INSTANT | $100K | $599 | $299.50 | 50% off | No code required — discount via link |
+| FPFX INSTANT | $200K | $899 | $449.50 | 50% off | No code required — discount via link |
 
 ## Most recent deal (ended): FundedProFX 50% Discount on 100K and 200K Evaluation Accounts
 

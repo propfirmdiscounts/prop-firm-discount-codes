@@ -26,23 +26,23 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1-Step Prime | $5K | $64 | $62.7 | 2% off | PFD |
-| 1-Step Prime | $10K | $123 | $120.5 | 2% off | PFD |
-| 1-Step Prime | $25K | $229 | $224.4 | 2% off | PFD |
-| 1-Step Prime | $50K | $314 | $307.7 | 2% off | PFD |
-| 1-Step Prime | $100K | $472.5 | $463.1 | 2% off | PFD |
-| 1-Step Prime | $200K | $892 | $874.2 | 2% off | PFD |
-| 2-Step Prime | $5K | $44.1 | $43.2 | 2% off | PFD |
-| 2-Step Prime | $10K | $104 | $101.9 | 2% off | PFD |
-| 2-Step Prime | $25K | $209 | $204.8 | 2% off | PFD |
-| 2-Step Prime | $50K | $284 | $278.3 | 2% off | PFD |
-| 2-Step Prime | $100K | $449 | $440 | 2% off | PFD |
-| 2-Step Prime | $200K | $792 | $776.2 | 2% off | PFD |
-| Instant Prime | $5K | $138 | $135.2 | 2% off | PFD |
-| Instant Prime | $10K | $248 | $243 | 2% off | PFD |
-| Instant Prime | $25K | $319 | $312.6 | 2% off | PFD |
-| Instant Prime | $50K | $604 | $591.9 | 2% off | PFD |
-| Instant Prime | $100K | $977.5 | $958 | 2% off | PFD |
+| 1-Step Prime | $5K | $64 | $62.72 | 2% off | PFD |
+| 1-Step Prime | $10K | $123 | $120.54 | 2% off | PFD |
+| 1-Step Prime | $25K | $229 | $224.42 | 2% off | PFD |
+| 1-Step Prime | $50K | $314 | $307.72 | 2% off | PFD |
+| 1-Step Prime | $100K | $472.50 | $463.05 | 2% off | PFD |
+| 1-Step Prime | $200K | $892 | $874.16 | 2% off | PFD |
+| 2-Step Prime | $5K | $44.10 | $43.22 | 2% off | PFD |
+| 2-Step Prime | $10K | $104 | $101.92 | 2% off | PFD |
+| 2-Step Prime | $25K | $209 | $204.82 | 2% off | PFD |
+| 2-Step Prime | $50K | $284 | $278.32 | 2% off | PFD |
+| 2-Step Prime | $100K | $449 | $440.02 | 2% off | PFD |
+| 2-Step Prime | $200K | $792 | $776.16 | 2% off | PFD |
+| Instant Prime | $5K | $138 | $135.24 | 2% off | PFD |
+| Instant Prime | $10K | $248 | $243.04 | 2% off | PFD |
+| Instant Prime | $25K | $319 | $312.62 | 2% off | PFD |
+| Instant Prime | $50K | $604 | $591.92 | 2% off | PFD |
+| Instant Prime | $100K | $977.50 | $957.95 | 2% off | PFD |
 
 ## Current deal: Funding Your Trades Christmas 50% Off Pro Prime Trio
 

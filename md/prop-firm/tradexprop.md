@@ -27,32 +27,32 @@ The pricing table covers 31 account options across Forex/CFD and Crypto markets.
 | Forex/CFD | X-1 Step | $25K | $215 | $129 | 40% off | No code required — discount via link |
 | Forex/CFD | X-1 Step | $50K | $395 | $237 | 40% off | No code required — discount via link |
 | Forex/CFD | X-1 Step | $100K | $795 | $477 | 40% off | No code required — discount via link |
-| Forex/CFD | X-1 Step | $250K | $2155 | $1293 | 40% off | No code required — discount via link |
-| Forex/CFD | X-1 Step | $400K | $3755 | $2253 | 40% off | No code required — discount via link |
+| Forex/CFD | X-1 Step | $250K | $2,155 | $1,293 | 40% off | No code required — discount via link |
+| Forex/CFD | X-1 Step | $400K | $3,755 | $2,253 | 40% off | No code required — discount via link |
 | Forex/CFD | X-2 Step | $5K | $35 | $21 | 40% off | No code required — discount via link |
 | Forex/CFD | X-2 Step | $10K | $75 | $45 | 40% off | No code required — discount via link |
 | Forex/CFD | X-2 Step | $25K | $155 | $93 | 40% off | No code required — discount via link |
 | Forex/CFD | X-2 Step | $50K | $310 | $186 | 40% off | No code required — discount via link |
 | Forex/CFD | X-2 Step | $100K | $615 | $369 | 40% off | No code required — discount via link |
-| Forex/CFD | X-2 Step | $250K | $1540 | $924 | 40% off | No code required — discount via link |
-| Forex/CFD | X-2 Step | $400K | $2465 | $1479 | 40% off | No code required — discount via link |
+| Forex/CFD | X-2 Step | $250K | $1,540 | $924 | 40% off | No code required — discount via link |
+| Forex/CFD | X-2 Step | $400K | $2,465 | $1,479 | 40% off | No code required — discount via link |
 | Forex/CFD | Instant Funded X | $5K | $200 | $120 | 40% off | No code required — discount via link |
 | Forex/CFD | Instant Funded X | $10K | $400 | $240 | 40% off | No code required — discount via link |
-| Forex/CFD | Instant Funded X | $25K | $1125 | $675 | 40% off | No code required — discount via link |
-| Forex/CFD | Instant Funded X | $50K | $2500 | $1500 | 40% off | No code required — discount via link |
-| Forex/CFD | Instant Funded X | $100K | $5000 | $3000 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Funded X | $25K | $1,125 | $675 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Funded X | $50K | $2,500 | $1,500 | 40% off | No code required — discount via link |
+| Forex/CFD | Instant Funded X | $100K | $5,000 | $3,000 | 40% off | No code required — discount via link |
 | Crypto | X-1 Step | $5K | $45 | $27 | 40% off | No code required — discount via link |
 | Crypto | X-1 Step | $10K | $95 | $57 | 40% off | No code required — discount via link |
 | Crypto | X-1 Step | $25K | $250 | $150 | 40% off | No code required — discount via link |
 | Crypto | X-1 Step | $50K | $525 | $315 | 40% off | No code required — discount via link |
-| Crypto | X-1 Step | $100K | $1050 | $630 | 40% off | No code required — discount via link |
-| Crypto | X-1 Step | $200K | $2150 | $1290 | 40% off | No code required — discount via link |
+| Crypto | X-1 Step | $100K | $1,050 | $630 | 40% off | No code required — discount via link |
+| Crypto | X-1 Step | $200K | $2,150 | $1,290 | 40% off | No code required — discount via link |
 | Crypto | X-2 Step | $5K | $35 | $21 | 40% off | No code required — discount via link |
 | Crypto | X-2 Step | $10K | $80 | $48 | 40% off | No code required — discount via link |
 | Crypto | X-2 Step | $25K | $210 | $126 | 40% off | No code required — discount via link |
 | Crypto | X-2 Step | $50K | $430 | $258 | 40% off | No code required — discount via link |
 | Crypto | X-2 Step | $100K | $900 | $540 | 40% off | No code required — discount via link |
-| Crypto | X-2 Step | $200K | $2000 | $1200 | 40% off | No code required — discount via link |
+| Crypto | X-2 Step | $200K | $2,000 | $1,200 | 40% off | No code required — discount via link |
 
 ## Current deal: Tradexprop Christmas Sale: 40% Off Evaluation Plans
 

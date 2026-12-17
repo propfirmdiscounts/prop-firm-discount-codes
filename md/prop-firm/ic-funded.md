@@ -20,26 +20,26 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| IC Funded Professional | $5K | $74 | $40.7 | 45% off | No code required — discount via link |
-| IC Funded Professional | $10K | $125 | $68.8 | 45% off | No code required — discount via link |
-| IC Funded Professional | $25K | $249 | $137 | 45% off | No code required — discount via link |
-| IC Funded Professional | $50K | $449 | $247 | 45% off | No code required — discount via link |
-| IC Funded Professional | $100K | $689 | $379 | 45% off | No code required — discount via link |
-| IC Funded Professional | $200K | $1275 | $701.3 | 45% off | No code required — discount via link |
-| IC Funded Accelerated | $10K | $154 | $84.7 | 45% off | No code required — discount via link |
-| IC Funded Accelerated | $25K | $309 | $170 | 45% off | No code required — discount via link |
-| IC Funded Accelerated | $50K | $469 | $258 | 45% off | No code required — discount via link |
-| IC Funded Accelerated | $100K | $809 | $445 | 45% off | No code required — discount via link |
-| IC Funded Swing | $5K | $74 | $40.7 | 45% off | No code required — discount via link |
-| IC Funded Swing | $10K | $125 | $68.8 | 45% off | No code required — discount via link |
-| IC Funded Swing | $25K | $249 | $137 | 45% off | No code required — discount via link |
-| IC Funded Swing | $50K | $449 | $247 | 45% off | No code required — discount via link |
-| IC Funded Swing | $100K | $689 | $379 | 45% off | No code required — discount via link |
-| IC Funded Instant | $5K | $109 | $60 | 45% off | No code required — discount via link |
-| IC Funded Instant | $10K | $164 | $90.2 | 45% off | No code required — discount via link |
-| IC Funded Instant | $25K | $339 | $186.5 | 45% off | No code required — discount via link |
-| IC Funded Instant | $50K | $519 | $285.5 | 45% off | No code required — discount via link |
-| IC Funded Instant | $100K | $879 | $483.5 | 45% off | No code required — discount via link |
+| IC Funded Professional | $5K | $74 | $40.70 | 45% off | No code required — discount via link |
+| IC Funded Professional | $10K | $125 | $68.75 | 45% off | No code required — discount via link |
+| IC Funded Professional | $25K | $249 | $136.95 | 45% off | No code required — discount via link |
+| IC Funded Professional | $50K | $449 | $246.95 | 45% off | No code required — discount via link |
+| IC Funded Professional | $100K | $689 | $378.95 | 45% off | No code required — discount via link |
+| IC Funded Professional | $200K | $1,275 | $701.25 | 45% off | No code required — discount via link |
+| IC Funded Accelerated | $10K | $154 | $84.70 | 45% off | No code required — discount via link |
+| IC Funded Accelerated | $25K | $309 | $169.95 | 45% off | No code required — discount via link |
+| IC Funded Accelerated | $50K | $469 | $257.95 | 45% off | No code required — discount via link |
+| IC Funded Accelerated | $100K | $809 | $444.95 | 45% off | No code required — discount via link |
+| IC Funded Swing | $5K | $74 | $40.70 | 45% off | No code required — discount via link |
+| IC Funded Swing | $10K | $125 | $68.75 | 45% off | No code required — discount via link |
+| IC Funded Swing | $25K | $249 | $136.95 | 45% off | No code required — discount via link |
+| IC Funded Swing | $50K | $449 | $246.95 | 45% off | No code required — discount via link |
+| IC Funded Swing | $100K | $689 | $378.95 | 45% off | No code required — discount via link |
+| IC Funded Instant | $5K | $109 | $59.95 | 45% off | No code required — discount via link |
+| IC Funded Instant | $10K | $164 | $90.20 | 45% off | No code required — discount via link |
+| IC Funded Instant | $25K | $339 | $186.45 | 45% off | No code required — discount via link |
+| IC Funded Instant | $50K | $519 | $285.45 | 45% off | No code required — discount via link |
+| IC Funded Instant | $100K | $879 | $483.45 | 45% off | No code required — discount via link |
 
 ## Most recent deal (ended): IC Funded Black Friday 45% Off Every Challenge and Account
 

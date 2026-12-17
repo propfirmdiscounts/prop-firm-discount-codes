@@ -22,29 +22,29 @@ The pricing table covers 23 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1-Step Challenge | $2.5K | $29 | $21.8 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $5K | $49 | $36.8 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $10K | $79 | $59.3 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $25K | $159 | $119.3 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $50K | $299 | $224.3 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $100K | $449 | $336.8 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $2.5K | $39 | $29.3 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $5K | $59 | $44.3 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $10K | $99 | $74.3 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $25K | $199 | $149.3 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $50K | $329 | $246.8 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $100K | $549 | $411.8 | 25% off | No code required — discount via link |
-| Instant Funding | $2.5K | $79 | $59.3 | 25% off | No code required — discount via link |
-| Instant Funding | $5K | $139 | $104.3 | 25% off | No code required — discount via link |
-| Instant Funding | $10K | $259 | $194.3 | 25% off | No code required — discount via link |
-| Instant Funding | $20K | $449 | $336.8 | 25% off | No code required — discount via link |
-| Instant Funding | $40K | $849 | $636.8 | 25% off | No code required — discount via link |
-| Instant Funding | $80K | $1599 | $1199.3 | 25% off | No code required — discount via link |
-| Direct Funding | $5K | $229 | $171.8 | 25% off | No code required — discount via link |
-| Direct Funding | $10K | $399 | $299.3 | 25% off | No code required — discount via link |
-| Direct Funding | $20K | $999 | $749.3 | 25% off | No code required — discount via link |
-| Direct Funding | $40K | $1999 | $1499.3 | 25% off | No code required — discount via link |
-| Direct Funding | $80K | $3999 | $2999.3 | 25% off | No code required — discount via link |
+| 1-Step Challenge | $2.5K | $29 | $21.75 | 25% off | No code required — discount via link |
+| 1-Step Challenge | $5K | $49 | $36.75 | 25% off | No code required — discount via link |
+| 1-Step Challenge | $10K | $79 | $59.25 | 25% off | No code required — discount via link |
+| 1-Step Challenge | $25K | $159 | $119.25 | 25% off | No code required — discount via link |
+| 1-Step Challenge | $50K | $299 | $224.25 | 25% off | No code required — discount via link |
+| 1-Step Challenge | $100K | $449 | $336.75 | 25% off | No code required — discount via link |
+| 2-Step Challenge | $2.5K | $39 | $29.25 | 25% off | No code required — discount via link |
+| 2-Step Challenge | $5K | $59 | $44.25 | 25% off | No code required — discount via link |
+| 2-Step Challenge | $10K | $99 | $74.25 | 25% off | No code required — discount via link |
+| 2-Step Challenge | $25K | $199 | $149.25 | 25% off | No code required — discount via link |
+| 2-Step Challenge | $50K | $329 | $246.75 | 25% off | No code required — discount via link |
+| 2-Step Challenge | $100K | $549 | $411.75 | 25% off | No code required — discount via link |
+| Instant Funding | $2.5K | $79 | $59.25 | 25% off | No code required — discount via link |
+| Instant Funding | $5K | $139 | $104.25 | 25% off | No code required — discount via link |
+| Instant Funding | $10K | $259 | $194.25 | 25% off | No code required — discount via link |
+| Instant Funding | $20K | $449 | $336.75 | 25% off | No code required — discount via link |
+| Instant Funding | $40K | $849 | $636.75 | 25% off | No code required — discount via link |
+| Instant Funding | $80K | $1,599 | $1,199.25 | 25% off | No code required — discount via link |
+| Direct Funding | $5K | $229 | $171.75 | 25% off | No code required — discount via link |
+| Direct Funding | $10K | $399 | $299.25 | 25% off | No code required — discount via link |
+| Direct Funding | $20K | $999 | $749.25 | 25% off | No code required — discount via link |
+| Direct Funding | $40K | $1,999 | $1,499.25 | 25% off | No code required — discount via link |
+| Direct Funding | $80K | $3,999 | $2,999.25 | 25% off | No code required — discount via link |
 
 ## Most recent deal (ended): City Traders Imperium 25% Off 1-Step $50K Door 16
 

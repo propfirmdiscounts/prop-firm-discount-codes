@@ -26,24 +26,24 @@ The pricing table covers 18 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Elite | $25K | $165 | $115.5 | 25% off | PFD |
-| Elite | $50K | $231.67 | $156.8 | 25% off | PFD |
-| Elite | $100K | $365 | $247.5 | 25% off | PFD |
-| Elite | $150K | $498.33 | $318 | 25% off | PFD |
-| Reserve | $25K | $90 | $82.5 | 25% off | PFD |
-| Reserve | $50K | $148.33 | $123 | 25% off | PFD |
-| Reserve | $100K | $265 | $186 | 25% off | PFD |
-| Reserve | $150K | $373.33 | $298.5 | 25% off | PFD |
-| Zero | $25K | $140 | $79.5 | 25% off | PFD |
-| Zero | $50K | $198.33 | $102.8 | 25% off | PFD |
-| Zero | $100K | $306.67 | $171.8 | 25% off | PFD |
-| Zero | $150K | $423.33 | $258.8 | 25% off | PFD |
-| Direct | $25K | $365 | $230.3 | 25% off | PFD |
-| Direct | $50K | $581.67 | $370.5 | 25% off | PFD |
-| Direct | $100K | $748.33 | $494.3 | 25% off | PFD |
-| Direct | $150K | $915 | $618 | 25% off | PFD |
+| Elite | $25K | $165 | $123.75 | 25% off | PFD |
+| Elite | $50K | $231.67 | $173.75 | 25% off | PFD |
+| Elite | $100K | $365 | $273.75 | 25% off | PFD |
+| Elite | $150K | $498.33 | $373.75 | 25% off | PFD |
+| Reserve | $25K | $90 | $67.50 | 25% off | PFD |
+| Reserve | $50K | $148.33 | $111.25 | 25% off | PFD |
+| Reserve | $100K | $265 | $198.75 | 25% off | PFD |
+| Reserve | $150K | $373.33 | $280 | 25% off | PFD |
+| Zero | $25K | $140 | $105 | 25% off | PFD |
+| Zero | $50K | $198.33 | $148.75 | 25% off | PFD |
+| Zero | $100K | $306.67 | $230 | 25% off | PFD |
+| Zero | $150K | $423.33 | $317.50 | 25% off | PFD |
+| Direct | $25K | $365 | $273.75 | 25% off | PFD |
+| Direct | $50K | $581.67 | $436.25 | 25% off | PFD |
+| Direct | $100K | $748.33 | $561.25 | 25% off | PFD |
+| Direct | $150K | $915 | $686.25 | 25% off | PFD |
 | Labs Instant Reserve | $50K | $350 | $210 | 40% off | PFD |
-| Labs The Gauntlet | $50K | $69 | $41.4 | 40% off | PFD |
+| Labs The Gauntlet | $50K | $69 | $41.40 | 40% off | PFD |
 
 ## Most recent deal (ended): Blue Guardian Futures 40% Off Evaluation Accounts (code PFD)
 

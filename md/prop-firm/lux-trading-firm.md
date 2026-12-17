@@ -20,13 +20,13 @@ The pricing table covers 9 account options across Forex/CFD and Predictions mark
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Instant Funding | $100K | $299 | $209.3 | 30% off | No code required — discount via link |
-| Forex/CFD | Instant Funding | $400K | $699 | $489.3 | 30% off | No code required — discount via link |
-| Forex/CFD | Classic 1-Step | $100K | $199 | $139.3 | 30% off | No code required — discount via link |
-| Forex/CFD | Classic 1-Step | $400K | $449 | $314.3 | 30% off | No code required — discount via link |
-| Forex/CFD | Classic 1-Step | $1M | $999 | $699.3 | 30% off | No code required — discount via link |
-| Predictions | Prediction Markets | $5K | $45 | $31.5 | 30% off | No code required — discount via link |
-| Predictions | Prediction Markets | $10K | $85 | $59.5 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $100K | $299 | $209.30 | 30% off | No code required — discount via link |
+| Forex/CFD | Instant Funding | $400K | $699 | $489.30 | 30% off | No code required — discount via link |
+| Forex/CFD | Classic 1-Step | $100K | $199 | $139.30 | 30% off | No code required — discount via link |
+| Forex/CFD | Classic 1-Step | $400K | $449 | $314.30 | 30% off | No code required — discount via link |
+| Forex/CFD | Classic 1-Step | $1M | $999 | $699.30 | 30% off | No code required — discount via link |
+| Predictions | Prediction Markets | $5K | $45 | $31.50 | 30% off | No code required — discount via link |
+| Predictions | Prediction Markets | $10K | $85 | $59.50 | 30% off | No code required — discount via link |
 | Predictions | Prediction Markets | $20K | $170 | $119 | 30% off | No code required — discount via link |
 | Predictions | Prediction Markets | $50K | $350 | $245 | 30% off | No code required — discount via link |
 

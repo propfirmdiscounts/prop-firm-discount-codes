@@ -30,23 +30,23 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant Funding | $5K | $249 | $199.2 | 20% off | PFD |
-| Instant Funding | $10K | $429 | $343.2 | 20% off | PFD |
-| Instant Funding | $25K | $1099 | $879.2 | 20% off | PFD |
-| Instant Funding | $50K | $2199 | $1759.2 | 20% off | PFD |
-| Instant Funding | $100K | $4499 | $3599.2 | 20% off | PFD |
-| 1-Step Express | $10K | $99 | $79.2 | 20% off | PFD |
-| 1-Step Express | $25K | $199 | $159.2 | 20% off | PFD |
-| 1-Step Express | $50K | $349 | $279.2 | 20% off | PFD |
-| 1-Step Express | $100K | $549 | $439.2 | 20% off | PFD |
-| 1-Step Express | $200K | $999 | $799.2 | 20% off | PFD |
-| 2-Step Classic | $10K | $99 | $71.2 | 20% off | PFD |
-| 2-Step Classic | $25K | $219 | $135.2 | 20% off | PFD |
-| 2-Step Classic | $50K | $399 | $255.2 | 20% off | PFD |
-| 2-Step Classic | $100K | $649 | $439.2 | 20% off | PFD |
-| Activation Accounts | $25K | $183 | $146.4 | 20% off | PFD |
-| Activation Accounts | $50K | $303 | $242.4 | 20% off | PFD |
-| Activation Accounts | $100K | $493 | $394.4 | 20% off | PFD |
+| Instant Funding | $5K | $249 | $199.20 | 20% off | PFD |
+| Instant Funding | $10K | $429 | $343.20 | 20% off | PFD |
+| Instant Funding | $25K | $1,099 | $879.20 | 20% off | PFD |
+| Instant Funding | $50K | $2,199 | $1,759.20 | 20% off | PFD |
+| Instant Funding | $100K | $4,499 | $3,599.20 | 20% off | PFD |
+| 1-Step Express | $10K | $99 | $79.20 | 20% off | PFD |
+| 1-Step Express | $25K | $199 | $159.20 | 20% off | PFD |
+| 1-Step Express | $50K | $349 | $279.20 | 20% off | PFD |
+| 1-Step Express | $100K | $549 | $439.20 | 20% off | PFD |
+| 1-Step Express | $200K | $999 | $799.20 | 20% off | PFD |
+| 2-Step Classic | $10K | $99 | $79.20 | 20% off | PFD |
+| 2-Step Classic | $25K | $219 | $175.20 | 20% off | PFD |
+| 2-Step Classic | $50K | $399 | $319.20 | 20% off | PFD |
+| 2-Step Classic | $100K | $649 | $519.20 | 20% off | PFD |
+| Activation Accounts | $25K | $183 | $146.40 | 20% off | PFD |
+| Activation Accounts | $50K | $303 | $242.40 | 20% off | PFD |
+| Activation Accounts | $100K | $493 | $394.40 | 20% off | PFD |
 
 ## Current deal: Funded Trading Plus 40% Off Festive Flash Sale
 

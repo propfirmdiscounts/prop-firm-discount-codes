@@ -23,21 +23,21 @@ The pricing table covers 15 account options across the Perps market. Prices show
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Sharp | $5K | $21 | $14.7 | 30% off | PFD |
-| Sharp | $10K | $41 | $28.7 | 30% off | PFD |
-| Sharp | $25K | $107 | $74.9 | 30% off | PFD |
-| Sharp | $50K | $213 | $149.1 | 30% off | PFD |
-| Sharp | $100K | $427 | $298.9 | 30% off | PFD |
-| Steady | $5K | $47 | $32.9 | 30% off | PFD |
-| Steady | $10K | $93 | $65.1 | 30% off | PFD |
-| Steady | $25K | $236 | $165.2 | 30% off | PFD |
+| Sharp | $5K | $21 | $14.70 | 30% off | PFD |
+| Sharp | $10K | $41 | $28.70 | 30% off | PFD |
+| Sharp | $25K | $107 | $74.90 | 30% off | PFD |
+| Sharp | $50K | $213 | $149.10 | 30% off | PFD |
+| Sharp | $100K | $427 | $298.90 | 30% off | PFD |
+| Steady | $5K | $47 | $32.90 | 30% off | PFD |
+| Steady | $10K | $93 | $65.10 | 30% off | PFD |
+| Steady | $25K | $236 | $165.20 | 30% off | PFD |
 | Steady | $50K | $470 | $329 | 30% off | PFD |
-| Steady | $100K | $927 | $648.9 | 30% off | PFD |
-| Forge | $5K | $69 | $48.3 | 30% off | PFD |
-| Forge | $10K | $137 | $95.9 | 30% off | PFD |
-| Forge | $25K | $343 | $240.1 | 30% off | PFD |
-| Forge | $50K | $686 | $480.2 | 30% off | PFD |
-| Forge | $100K | $1371 | $959.7 | 30% off | PFD |
+| Steady | $100K | $927 | $648.90 | 30% off | PFD |
+| Forge | $5K | $69 | $48.30 | 30% off | PFD |
+| Forge | $10K | $137 | $95.90 | 30% off | PFD |
+| Forge | $25K | $343 | $240.10 | 30% off | PFD |
+| Forge | $50K | $686 | $480.20 | 30% off | PFD |
+| Forge | $100K | $1,371 | $959.70 | 30% off | PFD |
 
 ## Most recent deal (ended): Phoenix Perpetuals: 30% Off Every Challenge
 

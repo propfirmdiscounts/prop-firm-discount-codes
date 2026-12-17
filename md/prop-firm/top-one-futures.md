@@ -26,21 +26,21 @@ The pricing table covers 18 account options across the Futures market. Prices sh
 | Elite Daily | $25K | $178 | $89 | 50% off | PFD |
 | Elite Daily | $50K | $218 | $109 | 50% off | PFD |
 | Elite Daily | $100K | $398 | $199 | 50% off | PFD |
-| Elite Daily | $150K | $549 | $274.5 | 50% off | PFD |
-| Elite Access | $25K | $139 | $69.5 | 50% off | PFD |
-| Elite Access | $50K | $189 | $109 | 50% off | PFD |
-| Elite Access | $100K | $259 | $129.5 | 50% off | PFD |
-| Elite Access | $150K | $359 | $179.5 | 50% off | PFD |
-| INSTANT Sim Funded | $25K | $419 | $209.5 | 50% off | PFD |
-| INSTANT Sim Funded | $50K | $679 | $339.5 | 50% off | PFD |
-| INSTANT Sim Funded | $100K | $821 | $410.5 | 50% off | PFD |
-| INSTANT Sim Funded | $150K | $939 | $469.5 | 50% off | PFD |
+| Elite Daily | $150K | $549 | $274.50 | 50% off | PFD |
+| Elite Access | $25K | $139 | $69.50 | 50% off | PFD |
+| Elite Access | $50K | $189 | $94.50 | 50% off | PFD |
+| Elite Access | $100K | $259 | $129.50 | 50% off | PFD |
+| Elite Access | $150K | $359 | $179.50 | 50% off | PFD |
+| INSTANT Sim Funded | $25K | $419 | $209.50 | 50% off | PFD |
+| INSTANT Sim Funded | $50K | $679 | $339.50 | 50% off | PFD |
+| INSTANT Sim Funded | $100K | $821 | $410.50 | 50% off | PFD |
+| INSTANT Sim Funded | $150K | $939 | $469.50 | 50% off | PFD |
 | IGNITE Instant Funding | $25K | $218 | $109 | 50% off | PFD |
 | IGNITE Instant Funding | $50K | $398 | $199 | 50% off | PFD |
-| IGNITE Instant Funding | $100K | $563 | $281.5 | 50% off | PFD |
-| IGNITE Instant Funding | $150K | $799 | $399.5 | 50% off | PFD |
-| X-Zero | $25K | $623 | $311.5 | 50% off | PFD |
-| X-Zero | $50K | $997 | $498.5 | 50% off | PFD |
+| IGNITE Instant Funding | $100K | $563 | $281.50 | 50% off | PFD |
+| IGNITE Instant Funding | $150K | $799 | $399.50 | 50% off | PFD |
+| X-Zero | $25K | $623 | $311.50 | 50% off | PFD |
+| X-Zero | $50K | $997 | $498.50 | 50% off | PFD |
 
 ## Most recent deal (ended): Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD)
 

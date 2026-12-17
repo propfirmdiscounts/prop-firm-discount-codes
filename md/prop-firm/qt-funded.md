@@ -30,22 +30,22 @@ The pricing table covers 27 account options across Forex/CFD and Perps markets. 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | QT ONE | $5K | $140 | $55 | 50% off | PFDDEAL |
-| Forex/CFD | QT ONE | $10K | $225 | $95 | 50% off | PFDDEAL |
-| Forex/CFD | QT ONE | $25K | $400 | $175 | 50% off | PFDDEAL |
-| Forex/CFD | QT ONE | $50K | $750 | $312.5 | 50% off | PFDDEAL |
-| Forex/CFD | QT ONE | $100K | $1200 | $500 | 50% off | PFDDEAL |
-| Forex/CFD | QT TWO | $5K | $65 | $21.3 | 50% off | PFDDEAL |
-| Forex/CFD | QT TWO | $10K | $85 | $35 | 50% off | PFDDEAL |
-| Forex/CFD | QT TWO | $25K | $170 | $70 | 50% off | PFDDEAL |
-| Forex/CFD | QT TWO | $50K | $325 | $137.5 | 50% off | PFDDEAL |
-| Forex/CFD | QT TWO | $100K | $675 | $275 | 50% off | PFDDEAL |
-| Forex/CFD | QT TWO | $200K | $1200 | $500 | 50% off | PFDDEAL |
-| Forex/CFD | QT INSTANT | $5K | $85 | $37.5 | 50% off | PFDDEAL |
-| Forex/CFD | QT INSTANT | $10K | $150 | $62.5 | 50% off | PFDDEAL |
-| Forex/CFD | QT INSTANT | $25K | $275 | $115 | 50% off | PFDDEAL |
-| Forex/CFD | QT INSTANT | $50K | $450 | $187.5 | 50% off | PFDDEAL |
-| Forex/CFD | QT INSTANT | $100K | $850 | $375 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $5K | $140 | $70 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $10K | $225 | $112.50 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $25K | $400 | $200 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $50K | $750 | $375 | 50% off | PFDDEAL |
+| Forex/CFD | QT ONE | $100K | $1,200 | $600 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $5K | $65 | $32.50 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $10K | $85 | $42.50 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $25K | $170 | $85 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $50K | $325 | $162.50 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $100K | $675 | $337.50 | 50% off | PFDDEAL |
+| Forex/CFD | QT TWO | $200K | $1,200 | $600 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $5K | $85 | $42.50 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $10K | $150 | $75 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $25K | $275 | $137.50 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $50K | $450 | $225 | 50% off | PFDDEAL |
+| Forex/CFD | QT INSTANT | $100K | $850 | $425 | 50% off | PFDDEAL |
 | Forex/CFD | QT POWER | $5K | $42 | $21 | 50% off | PFDDEAL |
 | Forex/CFD | QT POWER | $10K | $80 | $40 | 50% off | PFDDEAL |
 | Forex/CFD | QT POWER | $25K | $150 | $75 | 50% off | PFDDEAL |

@@ -19,12 +19,12 @@ The pricing table covers 6 account options across Futures and Crypto markets. Pr
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Futures | Evaluation | $100K | $159 | $111.3 | 30% off | No code required — discount via link |
-| Futures | Evaluation | $200K | $299 | $209.3 | 30% off | No code required — discount via link |
-| Futures | Evaluation | $300K | $599 | $419.3 | 30% off | No code required — discount via link |
+| Futures | Evaluation | $100K | $159 | $111.30 | 30% off | No code required — discount via link |
+| Futures | Evaluation | $200K | $299 | $209.30 | 30% off | No code required — discount via link |
+| Futures | Evaluation | $300K | $599 | $419.30 | 30% off | No code required — discount via link |
 | Crypto | One-Step Evaluation | $5K | $20 | $14 | 30% off | No code required — discount via link |
-| Crypto | One-Step Evaluation | $10K | $69 | $48.3 | 30% off | No code required — discount via link |
-| Crypto | One-Step Evaluation | $20K | $199 | $139.3 | 30% off | No code required — discount via link |
+| Crypto | One-Step Evaluation | $10K | $69 | $48.30 | 30% off | No code required — discount via link |
+| Crypto | One-Step Evaluation | $20K | $199 | $139.30 | 30% off | No code required — discount via link |
 
 ## Most recent deal (ended): Traders Launch Thanksgiving: 30% Off All Accounts
 

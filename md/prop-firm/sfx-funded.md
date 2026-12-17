@@ -22,25 +22,25 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 2-Step Challenge | $5K | $39 | $19.5 | 50% off | No code required — discount via link |
-| 2-Step Challenge | $10K | $89 | $44.5 | 50% off | No code required — discount via link |
-| 2-Step Challenge | $25K | $149 | $74.5 | 50% off | No code required — discount via link |
-| 2-Step Challenge | $50K | $279 | $139.5 | 50% off | No code required — discount via link |
-| 2-Step Challenge | $100K | $499 | $249.5 | 50% off | No code required — discount via link |
-| 2-Step Challenge | $200K | $999 | $499.5 | 50% off | No code required — discount via link |
-| 1-Step Pro | $10K | $119 | $59.5 | 50% off | No code required — discount via link |
-| 1-Step Pro | $25K | $249 | $124.5 | 50% off | No code required — discount via link |
-| 1-Step Pro | $50K | $379 | $189.5 | 50% off | No code required — discount via link |
-| 1-Step Pro | $100K | $699 | $349.5 | 50% off | No code required — discount via link |
-| 1-Step Pro | $200K | $1299 | $649.5 | 50% off | No code required — discount via link |
-| Instant | $5K | $59 | $29.5 | 50% off | No code required — discount via link |
-| Instant | $10K | $89 | $44.5 | 50% off | No code required — discount via link |
-| Instant | $25K | $199 | $99.5 | 50% off | No code required — discount via link |
-| Instant | $50K | $319 | $159.5 | 50% off | No code required — discount via link |
-| Instant | $100K | $599 | $299.5 | 50% off | No code required — discount via link |
-| Instant | $200K | $1099 | $549.5 | 50% off | No code required — discount via link |
-| Instant | $300K | $1599 | $799.5 | 50% off | No code required — discount via link |
-| Instant | $400K | $1999 | $999.5 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $5K | $39 | $19.50 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $10K | $89 | $44.50 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $25K | $149 | $74.50 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $50K | $279 | $139.50 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $100K | $499 | $249.50 | 50% off | No code required — discount via link |
+| 2-Step Challenge | $200K | $999 | $499.50 | 50% off | No code required — discount via link |
+| 1-Step Pro | $10K | $119 | $59.50 | 50% off | No code required — discount via link |
+| 1-Step Pro | $25K | $249 | $124.50 | 50% off | No code required — discount via link |
+| 1-Step Pro | $50K | $379 | $189.50 | 50% off | No code required — discount via link |
+| 1-Step Pro | $100K | $699 | $349.50 | 50% off | No code required — discount via link |
+| 1-Step Pro | $200K | $1,299 | $649.50 | 50% off | No code required — discount via link |
+| Instant | $5K | $59 | $29.50 | 50% off | No code required — discount via link |
+| Instant | $10K | $89 | $44.50 | 50% off | No code required — discount via link |
+| Instant | $25K | $199 | $99.50 | 50% off | No code required — discount via link |
+| Instant | $50K | $319 | $159.50 | 50% off | No code required — discount via link |
+| Instant | $100K | $599 | $299.50 | 50% off | No code required — discount via link |
+| Instant | $200K | $1,099 | $549.50 | 50% off | No code required — discount via link |
+| Instant | $300K | $1,599 | $799.50 | 50% off | No code required — discount via link |
+| Instant | $400K | $1,999 | $999.50 | 50% off | No code required — discount via link |
 
 ## Most recent deal (ended): SFX Funded Christmas: 50% Off All Accounts + BOGO
 

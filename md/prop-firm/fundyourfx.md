@@ -20,26 +20,26 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant Funding Classic | $5K | $99 | $34.7 | 65% off | No code required — discount via link |
-| Instant Funding Classic | $10K | $179 | $62.7 | 65% off | No code required — discount via link |
-| Instant Funding Classic | $25K | $329 | $115.2 | 65% off | No code required — discount via link |
-| Instant Funding Classic | $50K | $829 | $290.2 | 65% off | No code required — discount via link |
-| Instant Funding Classic | $100K | $1599 | $559.7 | 65% off | No code required — discount via link |
-| Instant Funding Classic | $200K | $2499 | $874.7 | 65% off | No code required — discount via link |
-| Instant Funding Classic | $400K | $4869 | $1704.2 | 65% off | No code required — discount via link |
-| Instant Funding Classic | $800K | $9388 | $3285.8 | 65% off | No code required — discount via link |
-| 1-Step Classic | $5K | $41 | $14.4 | 65% off | No code required — discount via link |
-| 1-Step Classic | $10K | $70 | $24.5 | 65% off | No code required — discount via link |
-| 1-Step Classic | $25K | $156 | $54.6 | 65% off | No code required — discount via link |
-| 1-Step Classic | $50K | $284 | $99.4 | 65% off | No code required — discount via link |
-| 1-Step Classic | $100K | $470 | $164.5 | 65% off | No code required — discount via link |
-| 1-Step Classic | $200K | $856 | $299.6 | 65% off | No code required — discount via link |
-| 2-Step Classic | $5K | $45 | $15.8 | 65% off | No code required — discount via link |
-| 2-Step Classic | $10K | $75 | $26.3 | 65% off | No code required — discount via link |
-| 2-Step Classic | $25K | $165 | $57.8 | 65% off | No code required — discount via link |
-| 2-Step Classic | $50K | $295 | $103.3 | 65% off | No code required — discount via link |
-| 2-Step Classic | $100K | $570 | $199.5 | 65% off | No code required — discount via link |
-| 2-Step Classic | $200K | $1099 | $384.7 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $5K | $99 | $34.65 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $10K | $179 | $62.65 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $25K | $329 | $115.15 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $50K | $829 | $290.15 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $100K | $1,599 | $559.65 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $200K | $2,499 | $874.65 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $400K | $4,869 | $1,704.15 | 65% off | No code required — discount via link |
+| Instant Funding Classic | $800K | $9,388 | $3,285.80 | 65% off | No code required — discount via link |
+| 1-Step Classic | $5K | $41 | $14.35 | 65% off | No code required — discount via link |
+| 1-Step Classic | $10K | $70 | $24.50 | 65% off | No code required — discount via link |
+| 1-Step Classic | $25K | $156 | $54.60 | 65% off | No code required — discount via link |
+| 1-Step Classic | $50K | $284 | $99.40 | 65% off | No code required — discount via link |
+| 1-Step Classic | $100K | $470 | $164.50 | 65% off | No code required — discount via link |
+| 1-Step Classic | $200K | $856 | $299.60 | 65% off | No code required — discount via link |
+| 2-Step Classic | $5K | $45 | $15.75 | 65% off | No code required — discount via link |
+| 2-Step Classic | $10K | $75 | $26.25 | 65% off | No code required — discount via link |
+| 2-Step Classic | $25K | $165 | $57.75 | 65% off | No code required — discount via link |
+| 2-Step Classic | $50K | $295 | $103.25 | 65% off | No code required — discount via link |
+| 2-Step Classic | $100K | $570 | $199.50 | 65% off | No code required — discount via link |
+| 2-Step Classic | $200K | $1,099 | $384.65 | 65% off | No code required — discount via link |
 
 ## Current deal: FundYourFX 65% Off All Plans – December Deal
 

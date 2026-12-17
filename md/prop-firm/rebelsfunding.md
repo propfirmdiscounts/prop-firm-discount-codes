@@ -22,25 +22,25 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Copper (4-phase) | $40K | $135 | $55.4 | 59% off | No code required — discount via link |
-| Copper (4-phase) | $80K | $259 | $106.2 | 59% off | No code required — discount via link |
-| Copper (4-phase) | $160K | $516 | $211.6 | 59% off | No code required — discount via link |
-| Copper (4-phase) | $320K | $989 | $405.5 | 59% off | No code required — discount via link |
-| Bronze (3-phase) | $20K | $109 | $44.7 | 59% off | No code required — discount via link |
-| Bronze (3-phase) | $40K | $192 | $78.7 | 59% off | No code required — discount via link |
-| Bronze (3-phase) | $80K | $373 | $152.9 | 59% off | No code required — discount via link |
-| Bronze (3-phase) | $160K | $714 | $292.7 | 59% off | No code required — discount via link |
-| Silver (2-phase) | $10K | $80 | $32.8 | 59% off | No code required — discount via link |
-| Silver (2-phase) | $20K | $142 | $58.2 | 59% off | No code required — discount via link |
-| Silver (2-phase) | $40K | $252 | $103.3 | 59% off | No code required — discount via link |
-| Silver (2-phase) | $80K | $459 | $188.2 | 59% off | No code required — discount via link |
-| Gold (1-phase) | $10K | $114 | $46.7 | 59% off | No code required — discount via link |
-| Gold (1-phase) | $20K | $184 | $75.4 | 59% off | No code required — discount via link |
-| Gold (1-phase) | $40K | $319 | $130.8 | 59% off | No code required — discount via link |
-| Gold (1-phase) | $80K | $609 | $249.7 | 59% off | No code required — discount via link |
-| Diamond (Semi-instant) | $5K | $192 | $78.7 | 59% off | No code required — discount via link |
-| Diamond (Semi-instant) | $10K | $360 | $147.6 | 59% off | No code required — discount via link |
-| Diamond (Semi-instant) | $20K | $690 | $282.9 | 59% off | No code required — discount via link |
+| Copper (4-phase) | $40K | $135 | $55.35 | 59% off | No code required — discount via link |
+| Copper (4-phase) | $80K | $259 | $106.19 | 59% off | No code required — discount via link |
+| Copper (4-phase) | $160K | $516 | $211.56 | 59% off | No code required — discount via link |
+| Copper (4-phase) | $320K | $989 | $405.49 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $20K | $109 | $44.69 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $40K | $192 | $78.72 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $80K | $373 | $152.93 | 59% off | No code required — discount via link |
+| Bronze (3-phase) | $160K | $714 | $292.74 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $10K | $80 | $32.80 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $20K | $142 | $58.22 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $40K | $252 | $103.32 | 59% off | No code required — discount via link |
+| Silver (2-phase) | $80K | $459 | $188.19 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $10K | $114 | $46.74 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $20K | $184 | $75.44 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $40K | $319 | $130.79 | 59% off | No code required — discount via link |
+| Gold (1-phase) | $80K | $609 | $249.69 | 59% off | No code required — discount via link |
+| Diamond (Semi-instant) | $5K | $192 | $78.72 | 59% off | No code required — discount via link |
+| Diamond (Semi-instant) | $10K | $360 | $147.60 | 59% off | No code required — discount via link |
+| Diamond (Semi-instant) | $20K | $690 | $282.90 | 59% off | No code required — discount via link |
 
 ## Current deal: RebelsFunding $20,000 Account 59% Off for 3 Days
 

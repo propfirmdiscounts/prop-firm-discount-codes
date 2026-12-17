@@ -22,23 +22,23 @@ The pricing table covers 17 account options across Forex/CFD, Futures and Stocks
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Evaluation | $25K | $250 | $162.5 | 35% off | No code required — discount via link |
-| Forex/CFD | 1-Step Evaluation | $50K | $450 | $292.5 | 35% off | No code required — discount via link |
-| Forex/CFD | 1-Step Evaluation | $100K | $750 | $487.5 | 35% off | No code required — discount via link |
-| Forex/CFD | 1-Step Evaluation | $200K | $1500 | $975 | 35% off | No code required — discount via link |
-| Forex/CFD | 1-Step Evaluation | $400K | $3000 | $1950 | 35% off | No code required — discount via link |
-| Forex/CFD | 1-Step Evaluation | $1M | $8600 | $5590 | 35% off | No code required — discount via link |
-| Forex/CFD | 1-Step Evaluation | $2M | $17200 | $11180 | 35% off | No code required — discount via link |
-| Futures | 1-Step Evaluation | $25K | $250 | $162.5 | 35% off | No code required — discount via link |
-| Futures | 1-Step Evaluation | $50K | $450 | $292.5 | 35% off | No code required — discount via link |
-| Futures | 1-Step Evaluation | $100K | $750 | $487.5 | 35% off | No code required — discount via link |
-| Futures | 1-Step Evaluation | $200K | $1500 | $975 | 35% off | No code required — discount via link |
-| Futures | 1-Step Evaluation | $400K | $3000 | $1950 | 35% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $1M | $8,600 | $5,590 | 35% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $2M | $17,200 | $11,180 | 35% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link |
+| Futures | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link |
 | Stocks | 1-Step Evaluation – Trailing | $5K | $220 | $143 | 35% off | No code required — discount via link |
 | Stocks | 1-Step Evaluation – Trailing | $10K | $420 | $273 | 35% off | No code required — discount via link |
-| Stocks | 1-Step Evaluation – Trailing | $25K | $850 | $552.5 | 35% off | No code required — discount via link |
-| Stocks | 1-Step Evaluation – Trailing | $50K | $1675 | $1088.8 | 35% off | No code required — discount via link |
-| Stocks | 1-Step Evaluation – Trailing | $100K | $4286 | $2785.9 | 35% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $25K | $850 | $552.50 | 35% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $50K | $1,675 | $1,088.75 | 35% off | No code required — discount via link |
+| Stocks | 1-Step Evaluation – Trailing | $100K | $4,286 | $2,785.90 | 35% off | No code required — discount via link |
 
 ## Current deal: Ment Funding 35% Off Any Evaluation to 31 Dec
 

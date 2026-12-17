@@ -22,14 +22,14 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant Funded | $25K | $349 | $104.7 | 70% off | No code required — discount via link |
-| Instant Funded | $50K | $549 | $164.7 | 70% off | No code required — discount via link |
-| Pioneer (Instant Funding Pilot) | $100K | $849 | $254.7 | 70% off | No code required — discount via link |
-| Static Instant Funded | $100K | $1499 | $449.7 | 70% off | No code required — discount via link |
-| Static Instant Funded | $150K | $2299 | $689.7 | 70% off | No code required — discount via link |
-| Pro Evaluation | $100K | $329 | $98.7 | 70% off | No code required — discount via link |
-| EOD Evaluation | $50K | $309 | $92.7 | 70% off | No code required — discount via link |
-| EOD Evaluation | $100K | $429 | $128.7 | 70% off | No code required — discount via link |
+| Instant Funded | $25K | $349 | $104.70 | 70% off | No code required — discount via link |
+| Instant Funded | $50K | $549 | $164.70 | 70% off | No code required — discount via link |
+| Pioneer (Instant Funding Pilot) | $100K | $849 | $254.70 | 70% off | No code required — discount via link |
+| Static Instant Funded | $100K | $1,499 | $449.70 | 70% off | No code required — discount via link |
+| Static Instant Funded | $150K | $2,299 | $689.70 | 70% off | No code required — discount via link |
+| Pro Evaluation | $100K | $329 | $98.70 | 70% off | No code required — discount via link |
+| EOD Evaluation | $50K | $309 | $92.70 | 70% off | No code required — discount via link |
+| EOD Evaluation | $100K | $429 | $128.70 | 70% off | No code required — discount via link |
 
 ## Current deal: Purdia Capital 70% Off First $25K Instant Funding
 

@@ -22,13 +22,13 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Quick Pay | $25K | $99 | $39.6 | 60% off | No code required — discount via link |
-| Quick Pay | $50K | $124 | $49.6 | 60% off | No code required — discount via link |
-| Quick Pay | $100K | $248 | $99.2 | 60% off | No code required — discount via link |
-| Quick Pay | $150K | $398 | $159.2 | 60% off | No code required — discount via link |
-| Fast Pass | $25K | $173 | $69.2 | 60% off | No code required — discount via link |
-| Fast Pass | $50K | $248 | $99.2 | 60% off | No code required — discount via link |
-| Fast Pass | $100K | $498 | $199.2 | 60% off | No code required — discount via link |
+| Quick Pay | $25K | $99 | $39.60 | 60% off | No code required — discount via link |
+| Quick Pay | $50K | $124 | $49.60 | 60% off | No code required — discount via link |
+| Quick Pay | $100K | $248 | $99.20 | 60% off | No code required — discount via link |
+| Quick Pay | $150K | $398 | $159.20 | 60% off | No code required — discount via link |
+| Fast Pass | $25K | $173 | $69.20 | 60% off | No code required — discount via link |
+| Fast Pass | $50K | $248 | $99.20 | 60% off | No code required — discount via link |
+| Fast Pass | $100K | $498 | $199.20 | 60% off | No code required — discount via link |
 | Fast Pass | $150K | $725 | $290 | 60% off | No code required — discount via link |
 
 ## Most recent deal (ended): TradeDay: 60% Off Every Account, No Subscription

@@ -21,24 +21,24 @@ The pricing table covers 18 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant Funding | $5K | $79 | $31.6 | 60% off | No code required — discount via link |
-| Instant Funding | $10K | $109 | $43.6 | 60% off | No code required — discount via link |
-| Instant Funding | $25K | $219 | $87.6 | 60% off | No code required — discount via link |
-| Instant Funding | $50K | $309 | $123.6 | 60% off | No code required — discount via link |
-| 1 Step | $10K | $89 | $35.6 | 60% off | No code required — discount via link |
-| 1 Step | $25K | $169 | $67.6 | 60% off | No code required — discount via link |
-| 1 Step | $50K | $339 | $135.6 | 60% off | No code required — discount via link |
-| 1 Step | $100K | $489 | $195.6 | 60% off | No code required — discount via link |
-| 2 Step | $10K | $89 | $35.6 | 60% off | No code required — discount via link |
-| 2 Step | $25K | $169 | $67.6 | 60% off | No code required — discount via link |
-| 2 Step | $50K | $339 | $135.6 | 60% off | No code required — discount via link |
-| 2 Step | $100K | $489 | $195.6 | 60% off | No code required — discount via link |
-| 2 Step | $200K | $989 | $395.6 | 60% off | No code required — discount via link |
-| 3 Step | $10K | $69 | $27.6 | 60% off | No code required — discount via link |
-| 3 Step | $25K | $139 | $55.6 | 60% off | No code required — discount via link |
-| 3 Step | $50K | $279 | $111.6 | 60% off | No code required — discount via link |
-| 3 Step | $100K | $389 | $155.6 | 60% off | No code required — discount via link |
-| 3 Step | $200K | $789 | $315.6 | 60% off | No code required — discount via link |
+| Instant Funding | $5K | $79 | $31.60 | 60% off | No code required — discount via link |
+| Instant Funding | $10K | $109 | $43.60 | 60% off | No code required — discount via link |
+| Instant Funding | $25K | $219 | $87.60 | 60% off | No code required — discount via link |
+| Instant Funding | $50K | $309 | $123.60 | 60% off | No code required — discount via link |
+| 1 Step | $10K | $89 | $35.60 | 60% off | No code required — discount via link |
+| 1 Step | $25K | $169 | $67.60 | 60% off | No code required — discount via link |
+| 1 Step | $50K | $339 | $135.60 | 60% off | No code required — discount via link |
+| 1 Step | $100K | $489 | $195.60 | 60% off | No code required — discount via link |
+| 2 Step | $10K | $89 | $35.60 | 60% off | No code required — discount via link |
+| 2 Step | $25K | $169 | $67.60 | 60% off | No code required — discount via link |
+| 2 Step | $50K | $339 | $135.60 | 60% off | No code required — discount via link |
+| 2 Step | $100K | $489 | $195.60 | 60% off | No code required — discount via link |
+| 2 Step | $200K | $989 | $395.60 | 60% off | No code required — discount via link |
+| 3 Step | $10K | $69 | $27.60 | 60% off | No code required — discount via link |
+| 3 Step | $25K | $139 | $55.60 | 60% off | No code required — discount via link |
+| 3 Step | $50K | $279 | $111.60 | 60% off | No code required — discount via link |
+| 3 Step | $100K | $389 | $155.60 | 60% off | No code required — discount via link |
+| 3 Step | $200K | $789 | $315.60 | 60% off | No code required — discount via link |
 
 ## Most recent deal (ended): Titan Capital 60% Off Evaluations Plus Free Second Account
 
