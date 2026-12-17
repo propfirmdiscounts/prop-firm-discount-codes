@@ -9,7 +9,7 @@ The best current thePropTrade discount is 20% off with code PFD at checkout, ver
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: thePropTrade
 - Deal last verified: 2026-12-11
-- Trustpilot score: 3.5/5 (100 reviews)
+- Trustpilot score: 3.5/5 (99 reviews)
 - Official web: theproptrade.com
 - Email: support@theproptrade.com
 - Address: Unit 45679-001, IFZA Business Park, Dubai Silicon Oasis, Dubai , U.A.E.

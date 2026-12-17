@@ -6,7 +6,7 @@ SFX Funded currently lists 32 deals (21 with discount codes). Compare available 
 
 - Prop firm: SFX Funded
 - Deal last verified: 2026-12-07
-- Trustpilot score: 2.2/5 (131 reviews)
+- Trustpilot score: 2.2/5 (128 reviews)
 - Official web: sfxfunded.com
 - Email: support@sfxfunded.com
 - Address: Dubai , U.A.E.

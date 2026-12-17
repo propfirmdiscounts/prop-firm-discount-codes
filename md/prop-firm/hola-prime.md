@@ -4,7 +4,7 @@ Hola Prime currently lists 83 deals (76 with discount codes). Compare available 
 
 - Prop firm: Hola Prime
 - Deal last verified: 2026-12-09
-- Trustpilot score: 4.6/5 (4589 reviews)
+- Trustpilot score: 4.6/5 (4628 reviews)
 - Official web: holaprime.com
 - Email: contactus@holaprime.com
 - Address: L1, Shaw House, 201 Wan Po Road, Tseung Kwan O, Hong Kong
@@ -65,10 +65,10 @@ The pricing table covers 44 account options across Forex/CFD and Futures markets
 | Futures | Direct Account (Futures) | $100K | $698 | $558.4 | 20% off | No code required — discount via link |
 | Futures | Direct Account (Futures) | $150K | $998 | $798.4 | 20% off | No code required — discount via link |
 
-## Current deal: Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct
+## Most recent deal (ended): Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct
 
 - Deal last verified: 2026-12-09
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 20% Off
 - Applied to: Direct Forex and 1-Step Prime $2K-$100K; 2-Step Prime Forex $2K-$100K; 2-Step Lite $2K-$100K; Direct Fly, 1-Step Fly and 2-Step Fly $10K-$100K
 - Deal url: https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct-forex/
@@ -105,6 +105,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-09 | Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct | 20% Off | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct-forex/ |
+| 2026-12-09 | Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct | 20% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct-forex/ |
 | 2026-12-03 | Hola Prime: 20% Off Fly and 2-Step, 10% Off Direct Forex | 20% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct/ |
 | 2026-11-02 | Hola Prime Black Friday 50% Off 2-Step Fly | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/hola-prime/hola-prime-50-percent-off-2-step-fly-challenges/ |

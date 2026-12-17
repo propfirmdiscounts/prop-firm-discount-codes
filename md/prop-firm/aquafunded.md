@@ -1,15 +1,15 @@
 # AquaFunded Discount Code
 
-The best current AquaFunded discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. AquaFunded currently has 73 deals (59 with discount codes).
+The best current AquaFunded discount is 35% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. AquaFunded currently has 73 deals (59 with discount codes).
 
 > At AquaFunded, we’re more than just a prop firm, we’re your partner in creating a successful trading future. Committed to transparency and steadfast support, we empower traders with funded accounts to confidently navigate the financial markets. Join a community where expertise meets opportunity, and together, let’s forge a path to lasting financial success
 
 - Discount code: PFD
-- Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 35% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: AquaFunded
 - Deal last verified: 2026-12-16
-- Trustpilot score: 1.9/5 (1242 reviews)
+- Trustpilot score: 1.8/5 (1201 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
 - Address: Dubai silicon Oasis, DDP, Building A2, Dubai , Dubai , U.A.E.
@@ -20,67 +20,67 @@ The best current AquaFunded discount is 30% off with code PFD at checkout, verif
 
 ## AquaFunded challenge account pricing
 
-The AquaFunded discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
+The AquaFunded discount code PFD offers 35% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 55 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant Standard | $2.5K | $30 | $21 | 30% off | PFD |
-| Instant Standard | $5K | $52 | $36.4 | 30% off | PFD |
-| Instant Standard | $10K | $78 | $54.6 | 30% off | PFD |
-| Instant Standard | $25K | $172 | $120.4 | 30% off | PFD |
-| Instant Standard | $50K | $278 | $194.6 | 30% off | PFD |
-| Instant Standard | $100K | $505 | $353.5 | 30% off | PFD |
-| Instant Standard | $200K | $852 | $596.4 | 30% off | PFD |
-| Instant Pro | $2.5K | $33 | $23.1 | 30% off | PFD |
-| Instant Pro | $5K | $60 | $42 | 30% off | PFD |
-| Instant Pro | $10K | $86 | $60.2 | 30% off | PFD |
-| Instant Pro | $25K | $185 | $129.5 | 30% off | PFD |
-| Instant Pro | $50K | $305 | $213.5 | 30% off | PFD |
-| Instant Pro | $100K | $560 | $392 | 30% off | PFD |
-| Instant Pro | $200K | $905 | $633.5 | 30% off | PFD |
-| Instant Pro | $300K | $1465 | $1025.5 | 30% off | PFD |
-| Instant Pro | $400K | $1865 | $1305.5 | 30% off | PFD |
-| One Step Standard | $5K | $57 | $39.9 | 30% off | PFD |
-| One Step Standard | $10K | $96 | $67.2 | 30% off | PFD |
-| One Step Standard | $25K | $194 | $135.8 | 30% off | PFD |
-| One Step Standard | $50K | $281 | $196.7 | 30% off | PFD |
-| One Step Standard | $100K | $453 | $317.1 | 30% off | PFD |
-| One Step Standard | $200K | $875 | $612.5 | 30% off | PFD |
-| One Step Flex | $5K | $64 | $44.8 | 30% off | PFD |
-| One Step Flex | $10K | $107 | $74.9 | 30% off | PFD |
-| One Step Flex | $25K | $205 | $143.5 | 30% off | PFD |
-| One Step Flex | $50K | $300 | $210 | 30% off | PFD |
-| One Step Flex | $100K | $481 | $336.7 | 30% off | PFD |
-| Two Step Standard | $5K | $30 | $21 | 30% off | PFD |
-| Two Step Standard | $10K | $76 | $53.2 | 30% off | PFD |
-| Two Step Standard | $25K | $142 | $99.4 | 30% off | PFD |
-| Two Step Standard | $50K | $300 | $210 | 30% off | PFD |
-| Two Step Standard | $100K | $472 | $330.4 | 30% off | PFD |
-| Two Step Standard | $200K | $860 | $602 | 30% off | PFD |
-| Two Step Pro | $5K | $23 | $16.1 | 30% off | PFD |
-| Two Step Pro | $10K | $39 | $27.3 | 30% off | PFD |
-| Two Step Pro | $25K | $71 | $49.7 | 30% off | PFD |
-| Two Step Pro | $50K | $143 | $100.1 | 30% off | PFD |
-| Two Step Pro | $100K | $279 | $195.3 | 30% off | PFD |
-| Two Step Pro | $200K | $559 | $391.3 | 30% off | PFD |
-| Two Step Elite | $5K | $28 | $19.6 | 30% off | PFD |
-| Two Step Elite | $10K | $53 | $37.1 | 30% off | PFD |
-| Two Step Elite | $25K | $110 | $77 | 30% off | PFD |
-| Two Step Elite | $50K | $238 | $166.6 | 30% off | PFD |
-| Two Step Elite | $100K | $393 | $275.1 | 30% off | PFD |
-| Instant Flex | $5K | $119 | $83.3 | 30% off | PFD |
-| Instant Flex | $10K | $225 | $157.5 | 30% off | PFD |
-| Instant Flex | $25K | $439 | $307.3 | 30% off | PFD |
-| Instant Flex | $50K | $625 | $437.5 | 30% off | PFD |
-| Instant Flex | $100K | $999 | $699.3 | 30% off | PFD |
-| One Step Turbo | $5K | $29 | $20.3 | 30% off | PFD |
-| One Step Turbo | $10K | $44 | $30.8 | 30% off | PFD |
-| One Step Turbo | $25K | $89 | $62.3 | 30% off | PFD |
-| One Step Turbo | $50K | $179 | $125.3 | 30% off | PFD |
-| One Step Turbo | $100K | $359 | $251.3 | 30% off | PFD |
-| One Step Turbo | $200K | $649 | $454.3 | 30% off | PFD |
+| Instant Standard | $2.5K | $30 | $19.5 | 35% off | PFD |
+| Instant Standard | $5K | $52 | $33.8 | 35% off | PFD |
+| Instant Standard | $10K | $78 | $50.7 | 35% off | PFD |
+| Instant Standard | $25K | $172 | $111.8 | 35% off | PFD |
+| Instant Standard | $50K | $278 | $180.7 | 35% off | PFD |
+| Instant Standard | $100K | $505 | $328.3 | 35% off | PFD |
+| Instant Standard | $200K | $852 | $553.8 | 35% off | PFD |
+| Instant Pro | $2.5K | $33 | $21.5 | 35% off | PFD |
+| Instant Pro | $5K | $60 | $39 | 35% off | PFD |
+| Instant Pro | $10K | $86 | $55.9 | 35% off | PFD |
+| Instant Pro | $25K | $185 | $120.3 | 35% off | PFD |
+| Instant Pro | $50K | $305 | $198.3 | 35% off | PFD |
+| Instant Pro | $100K | $560 | $364 | 35% off | PFD |
+| Instant Pro | $200K | $905 | $588.3 | 35% off | PFD |
+| Instant Pro | $300K | $1465 | $952.3 | 35% off | PFD |
+| Instant Pro | $400K | $1865 | $1212.3 | 35% off | PFD |
+| One Step Standard | $5K | $57 | $37.1 | 35% off | PFD |
+| One Step Standard | $10K | $96 | $62.4 | 35% off | PFD |
+| One Step Standard | $25K | $194 | $126.1 | 35% off | PFD |
+| One Step Standard | $50K | $281 | $182.7 | 35% off | PFD |
+| One Step Standard | $100K | $453 | $294.5 | 35% off | PFD |
+| One Step Standard | $200K | $875 | $568.8 | 35% off | PFD |
+| One Step Flex | $5K | $64 | $41.6 | 35% off | PFD |
+| One Step Flex | $10K | $107 | $69.6 | 35% off | PFD |
+| One Step Flex | $25K | $205 | $133.3 | 35% off | PFD |
+| One Step Flex | $50K | $300 | $195 | 35% off | PFD |
+| One Step Flex | $100K | $481 | $312.7 | 35% off | PFD |
+| Two Step Standard | $5K | $30 | $19.5 | 35% off | PFD |
+| Two Step Standard | $10K | $76 | $49.4 | 35% off | PFD |
+| Two Step Standard | $25K | $142 | $92.3 | 35% off | PFD |
+| Two Step Standard | $50K | $300 | $195 | 35% off | PFD |
+| Two Step Standard | $100K | $472 | $306.8 | 35% off | PFD |
+| Two Step Standard | $200K | $860 | $559 | 35% off | PFD |
+| Two Step Pro | $5K | $23 | $15 | 35% off | PFD |
+| Two Step Pro | $10K | $39 | $25.4 | 35% off | PFD |
+| Two Step Pro | $25K | $71 | $46.2 | 35% off | PFD |
+| Two Step Pro | $50K | $143 | $93 | 35% off | PFD |
+| Two Step Pro | $100K | $279 | $181.4 | 35% off | PFD |
+| Two Step Pro | $200K | $559 | $363.4 | 35% off | PFD |
+| Two Step Elite | $5K | $28 | $18.2 | 35% off | PFD |
+| Two Step Elite | $10K | $53 | $34.5 | 35% off | PFD |
+| Two Step Elite | $25K | $110 | $71.5 | 35% off | PFD |
+| Two Step Elite | $50K | $238 | $154.7 | 35% off | PFD |
+| Two Step Elite | $100K | $393 | $255.5 | 35% off | PFD |
+| Instant Flex | $5K | $119 | $77.4 | 35% off | PFD |
+| Instant Flex | $10K | $225 | $146.3 | 35% off | PFD |
+| Instant Flex | $25K | $439 | $285.4 | 35% off | PFD |
+| Instant Flex | $50K | $625 | $406.3 | 35% off | PFD |
+| Instant Flex | $100K | $999 | $649.4 | 35% off | PFD |
+| One Step Turbo | $5K | $29 | $18.9 | 35% off | PFD |
+| One Step Turbo | $10K | $44 | $28.6 | 35% off | PFD |
+| One Step Turbo | $25K | $89 | $57.9 | 35% off | PFD |
+| One Step Turbo | $50K | $179 | $116.4 | 35% off | PFD |
+| One Step Turbo | $100K | $359 | $233.4 | 35% off | PFD |
+| One Step Turbo | $200K | $649 | $421.9 | 35% off | PFD |
 
 ## Current deal: AquaFunded $2.5K Instant Account for $10 Flash Sale
 

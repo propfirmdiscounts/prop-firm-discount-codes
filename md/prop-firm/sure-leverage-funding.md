@@ -1,12 +1,12 @@
 # Sure Leverage Funding Discount Code
 
-Sure Leverage Funding currently lists 52 deals (40 with discount codes). Compare available promotions below to find the latest savings on Sure Leverage Funding challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Sure Leverage Funding currently lists 53 deals (41 with discount codes). Compare available promotions below to find the latest savings on Sure Leverage Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > SLF is a global prop trading firm built by traders, for traders. We specialize in Instant Funding with the most competitive rules in the industry, including being the only firm to offer Static Drawdown on Instant Funding accounts with a generous 8% maximum. Why 40,000+ Traders Choose SLF: ⚡ 24-Hour Payout Guarantee: Our current average payout time is under 16 hours. 📈 Institutional Infrastructure: We operate on our own dedicated MT5 license for superior execution. 🛡️ Static Drawdown: No trailing drawdown traps—protect your edge with our 8% static limit. 💰 Proven Track Record: Over $1 Billion in funding issued and $2.2 Million+ paid out to date. Join the firm where transparency isn't just a buzzword—it's our standard.
 
 - Prop firm: Sure Leverage Funding
-- Deal last verified: 2026-11-30
-- Trustpilot score: 3.5/5 (1335 reviews)
+- Deal last verified: 2026-12-17
+- Trustpilot score: 3.4/5 (1313 reviews)
 - Official web: sureleveragefunding.com
 - Email: support@sureleveragefunding.com
 - Address: Al Shohada Road 10055, Al Hamra Industrial Zone-FZ, Ras Al Khaimah, 10055, U.A.E.
@@ -51,14 +51,32 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 | EA Challenge | $100K | $759 | $379.5 | 50% off | No code required — discount via link |
 | EA Challenge | $200K | $1359 | $679.5 | 50% off | No code required — discount via link |
 
-## Most recent deal (ended): Sure Leverage Funding Cyber Monday: Up to 50% Off Accounts
+## Most recent deal (ended): Sure Leverage Funding 50% Off First Account Christmas
 
-- Deal last verified: 2026-11-30
-- Deal ends: 2026-12-01 13:00 (ended)
+- Deal last verified: 2026-12-17
+- Deal ends: 2026-12-16 (ended)
 - Discount: 50% Off
-- Applied to: Every account
-- Event: Cyber Monday
-- Deal url: https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-cyber-monday-up-to-50-off/
+- Applied to: First account, new traders, inactive traders, Instant Funding, 1-Step
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-first-account-christmas/
+
+## Sure Leverage Funding deal FAQ
+
+**Who can use the Sure Leverage Funding Day 3 offer?**
+
+New and inactive traders only, on their very first account. Any account and any size qualifies under the stated terms, at 50% Off.
+
+**When does the window close?**
+
+It runs on Wednesday 16 December only, as Day 3 of the 12 Days of Christmas series. The campaign code is entered in the checkout code field.
+
+**What do representative accounts cost after the reduction?**
+
+A $25K Instant Static account reads $225, a $50K Instant Static account $415, a $25K 1-Step account $142.50 and a $100K 1-Step account $355.
+
+**Does the discount change drawdown or payout rules?**
+
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
 ## Deals (last 2 months, newest first)
 
@@ -66,6 +84,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Sure Leverage Funding 50% Off First Account Christmas | 50% Off | 2026-12-16 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-first-account-christmas/ |
 | 2026-11-30 | Sure Leverage Funding Cyber Monday: Up to 50% Off Accounts | 50% Off | 2026-12-01 13:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-cyber-monday-up-to-50-off/ |
 | 2026-11-27 | Sure Leverage Funding Black Friday: Up to 50% Off | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-black-friday-up-to-50-off-everything/ |
 | 2026-11-20 | Sure Leverage Funding Black Friday: Up to 50% Off Sitewide | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-black-friday-up-to-50-off-sitewide/ |

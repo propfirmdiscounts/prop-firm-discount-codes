@@ -6,7 +6,7 @@ AudaCity Capital currently lists 39 deals (34 with discount codes). Compare avai
 
 - Prop firm: AudaCity Capital
 - Deal last verified: 2026-12-14
-- Trustpilot score: 3.3/5 (304 reviews)
+- Trustpilot score: 3.3/5 (299 reviews)
 - Official web: audacity.capital
 - Email: support@audacity.capital
 - Address: Dubai Silicon Oasis,, Dubai, Dubai Silicon Oasis,, U.A.E.

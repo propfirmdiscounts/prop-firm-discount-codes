@@ -6,7 +6,7 @@ FX2 Funding currently lists 8 deals with discount code. Compare available promot
 
 - Prop firm: FX2 Funding
 - Deal last verified: 2026-02-03
-- Trustpilot score: 4.1/5 (455 reviews)
+- Trustpilot score: 4.1/5 (429 reviews)
 - Official web: fx2funding.com
 - Email: support@fx2funding.com
 - Address: 898 Lakeside Dr, Woodmere, 11598, United States

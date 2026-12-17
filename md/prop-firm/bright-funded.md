@@ -6,7 +6,7 @@ BrightFunded currently lists 37 deals (36 with discount codes). Compare availabl
 
 - Prop firm: BrightFunded
 - Deal last verified: 2026-12-14
-- Trustpilot score: 2.9/5 (599 reviews)
+- Trustpilot score: 2.9/5 (596 reviews)
 - Official web: brightfunded.com
 - Email: support@brightfunded.com
 - Address: IFZA Business Park, DDP, Dubai, 00000, U.A.E.

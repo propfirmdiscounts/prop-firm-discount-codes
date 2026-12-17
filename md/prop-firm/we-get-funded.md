@@ -6,7 +6,7 @@ We Get Funded currently lists 24 deals with discount code. Compare available pro
 
 - Prop firm: We Get Funded
 - Deal last verified: 2026-12-08
-- Trustpilot score: 4.4/5 (1287 reviews)
+- Trustpilot score: 4.4/5 (1281 reviews)
 - Official web: wegetfunded.com
 - Email: support@wegetfunded.com
 - Address: IFZA Business Park, DDP - 24522, Dubai, 0000, U.A.E.

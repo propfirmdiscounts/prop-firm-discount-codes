@@ -2,12 +2,16 @@
 
 Holiday and seasonal prop firm discounts (Black Friday, Christmas, New Year, Halloween…). Verified codes and short-window offers, updated in real time.
 
-As of 2026-12-16, the biggest offers this month: 70% OFF with code XMAS at Finotive Futures, 55% OFF with code CSV at Goat Funded Trader, 50% OFF with code BOGODIRECT at Alpha Futures, 50% OFF with code SANTA50 at FTUK, and 40% OFF with code GIFTME at Atlas Funded.
+As of 2026-12-17, the biggest offers this month: 70% OFF with code WELCOME70 at Purdia Capital, 70% OFF with code PFD at Funded Hero Futures, 70% OFF with code XMAS at Finotive Futures, 50% OFF with code WELCOME50 at Sure Leverage Funding, and 50% OFF with code BOGODIRECT at Alpha Futures.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Purdia Capital | Purdia Capital 70% Off First $25K Instant Funding | 70% OFF | 2026-12-18 23:59 | - | https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/ |
+| 2026-12-17 | Funded Hero Futures | Funded Hero Futures 70% Off Hero X Christmas (code PFD) | 70% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/ |
+| 2026-12-17 | City Traders Imperium (CTI) | City Traders Imperium 25% Off 1-Step $50K Door 16 | 25% OFF | 2026-12-17 09:00 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/ |
+| 2026-12-17 | Sure Leverage Funding | Sure Leverage Funding 50% Off First Account Christmas | 50% OFF | 2026-12-16 (ended) | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-first-account-christmas/ |
 | 2026-12-16 | Finotive Futures | Finotive Futures Flex 70% Off Christmas Launch | 70% OFF | 2027-01-01 | - | https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/ |
 | 2026-12-16 | Alpha Futures | Alpha Futures BOGO Plus 50% Off $25K Direct | 50% OFF | 2026-12-20 | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-bogo-50-off-25k-direct-christmas/ |
 | 2026-12-16 | AquaFunded | AquaFunded $2.5K Instant Account for $10 Flash Sale | Only $10 | 2026-12-17 | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/ |
@@ -18,7 +22,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-15 | FTUK | FTUK Pre-Christmas 50% Off Instant and PRO | 50% OFF | 2026-12-18 | - | https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/ |
 | 2026-12-15 | Phoenix Trader Funding | Phoenix Trader Funding Christmas Rush 30% Off (code PFD) | 30% OFF | 2026-12-24 | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/ |
 | 2026-12-15 | Goat Funded Trader | Goat Funded Trader 55% Off Instant Accounts Christmas (code CSV) | 55% OFF | 2026-12-27 | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/ |
-| 2026-12-15 | City Traders Imperium (CTI) | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% OFF | 2026-12-16 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
+| 2026-12-15 | City Traders Imperium (CTI) | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% OFF | 2026-12-16 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
 | 2026-12-14 | FundingTraders | FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD) | 50% OFF | 2026-12-15 (ended) | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/ |
 | 2026-12-14 | Goat Funded Trader | Goat Funded Trader Christmas 50% Off 1-Step and 2-Step (code CSV) | 50% OFF | 2026-12-27 | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/ |
 | 2026-12-14 | TX3 Funding | TX3 Funding TX3mas 35% Off Every Account | 35% OFF | 2026-12-25 | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/ |
@@ -34,10 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-11 | Phidias Propfirm | Phidias Propfirm Snowball: Up to 80% Off (code PFD) | 80% OFF | 2026-12-23 17:00 | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/ |
 | 2026-12-11 | AquaFunded | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% OFF | 2026-12-14 (ended) | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
 | 2026-12-11 | FundedSquad | FundedSquad: 60% Off Evaluation, 55% Off Instant | 60% OFF | 2026-12-21 | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/ |
-| 2026-12-11 | Instant Funding | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% OFF | 2026-12-12 04:00 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |
-| 2026-12-10 | FXIFY | FXIFY Christmas: 30% Off All Programs | 30% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/ |
-| 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD) | 50% OFF | 2026-12-11 (ended) | PFD | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/ |
-| 2026-12-09 | PipFarm | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% OFF | 2026-12-11 07:00 (ended) | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
 
 ## About this archive
 

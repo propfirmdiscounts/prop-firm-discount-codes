@@ -7,7 +7,7 @@ The best current Super Funded discount is 30% off with code CHUN at checkout, ve
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Super Funded
 - Deal last verified: 2026-06-26
-- Trustpilot score: 4.5/5 (60 reviews)
+- Trustpilot score: 4.4/5 (58 reviews)
 - Official web: superfunded.com
 - Email: partner@superfunded.com
 - Address: 500 bourke st, Melbourne, 3000, Australia

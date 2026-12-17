@@ -7,7 +7,7 @@ The best current Fundex discount is 10% off with code PFD at checkout, verified 
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Fundex
 - Deal last verified: 2026-10-09
-- Trustpilot score: 3.0/5 (43 reviews)
+- Trustpilot score: 2.9/5 (41 reviews)
 - Official web: fundex.gg
 - Address: United States
 - Market type: Forex/CFD

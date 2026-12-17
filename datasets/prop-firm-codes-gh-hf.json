@@ -465,7 +465,7 @@
         "prop_firm": "AquaFunded",
         "slug": "aquafunded",
         "code": "PFD",
-        "discount": "30%",
+        "discount": "35%",
         "is_global": 0,
         "validity": "standing",
         "last_deal": {
@@ -762,7 +762,7 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "40%",
+        "discount": "25%",
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
@@ -772,7 +772,7 @@
             "discount_value": "40%",
             "scope": null,
             "date_published": "2026-12-09",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/"
         },
@@ -896,21 +896,21 @@
         "is_global": 1,
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13470,
-            "title": "Welcome Offer, 70% Off Futures",
+            "deal_id": 13885,
+            "title": "70% Off Hero X Futures Accounts",
             "offer_type": "coupon",
             "discount_value": "70%",
             "scope": [
-                "Futures Accounts"
+                "Futures, Hero X, 1-Step Evaluation"
             ],
-            "date_published": "2026-11-25",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/"
+            "date_published": "2026-12-17",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/"
         },
         "deal_count": {
-            "total": 13,
-            "this_year": 11,
+            "total": 14,
+            "this_year": 12,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedherofutures",

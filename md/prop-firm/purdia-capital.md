@@ -1,12 +1,12 @@
 # Purdia Capital Discount Code
 
-Purdia Capital currently lists 6 deals with discount code. Compare available promotions below to find the latest savings on Purdia Capital challenge accounts, checked October 2026 by the PropFirmDiscount team.
+Purdia Capital currently lists 7 deals with discount code. Compare available promotions below to find the latest savings on Purdia Capital challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Purdia Capital is an online proprietary futures trading firm, offering funding, support, trader education, and resources to futures traders. We support day trading a wide range of futures products. Purdia Capital is a leading proprietary futures trading firm that stands out by prioritizing individual trader growth and success. Unlike traditional online funding firms, Purdia Capital is committed to fostering a close partnership with each trader, offering personalized 1:1 risk management and coaching sessions. The firm caters to both newcomers in the futures trading world and more experienced traders, guiding them through the complexities of the markets with confidence and skill.
 
 - Prop firm: Purdia Capital
-- Deal last verified: 2026-10-12
-- Trustpilot score: 3.1/5 (102 reviews)
+- Deal last verified: 2026-12-17
+- Trustpilot score: 3.1/5 (104 reviews)
 - Official web: purdia.com
 - Email: info@purdia.com
 - Address: 651 N Broad Street Suite 201, Middletown, 19709, United States
@@ -31,36 +31,42 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 | EOD Evaluation | $50K | $309 | $92.7 | 70% off | No code required — discount via link |
 | EOD Evaluation | $100K | $429 | $128.7 | 70% off | No code required — discount via link |
 
-## Most recent deal (ended): Purdia Capital 70% Off 50K & 100K Static Instant Funding Prices
+## Current deal: Purdia Capital 70% Off First $25K Instant Funding
 
-- Deal last verified: 2026-10-12
-- Deal ends: 2026-10-14 (ended)
+- Deal last verified: 2026-12-17
+- Deal ends: 2026-12-18 23:59
 - Discount: 70% Off
-- Applied to: 50K, 100K, Static Instant Funding
-- Deal url: https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-static-instant-funding/
+- Discount code: WELCOME70
+- Applied to: Futures, Instant Funding, $25K account, first purchase
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/
 
 ## Purdia Capital deal FAQ
 
-**What specific discount is available in this Purdia Capital promotion?**
+**Who can use the Purdia Capital first-account offer?**
 
-The promotion provides a 70% discount on the purchase price of 50K and 100K Static Instant Funding accounts. This reduces the 50K account to $269.70 and the 100K account to $449.70.
+Registered customers who have never previously purchased an account from Purdia can use it, limited to one $25K Instant Funding account per eligible trader.
 
-**How long is this pricing available?**
+**How much is the account after the reduction?**
 
-The offer is valid for a limited 48-hour window.
+The entry fee reads $104.70, down from the $349 list price, a saving of $244.30, until Friday 18 December at 11:59 PM ET.
 
-**Does this promotion change the fixed drawdown rules?**
+**Is there an evaluation on this account?**
 
-No, the promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+No evaluation is required. Instant Funding accounts begin in a simulated trading environment and payouts are subject to account rules and eligibility requirements.
 
-**What are the payout requirements for the Static Instant Funding accounts?**
+**What does the firm say about payout timing?**
 
-Traders must trade for at least 7 days, including 5 profitable days and reach the profit target to unlock daily payouts. After earning $10,000 in total profits, traders can choose to move to a live account or cash out.
+Purdia states it is currently experiencing payout delays. Read the full payout terms and recent reviews before starting, especially if payout speed matters to your plan.
 
-**Are evaluation accounts included in this discount?**
+**Does the discount change trading rules or drawdown?**
 
-No, the 70% discount applies exclusively to the 50K and 100K Static Instant Funding models.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
 ## Deals (last 2 months, newest first)
 
-- No deal published in the last 2 months. Check back soon for new promotions.
+How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
+
+| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+|---|---|---|---|---|---|---|
+| 2026-12-17 | Purdia Capital 70% Off First $25K Instant Funding | 70% Off | 2026-12-18 23:59 | Christmas | - | https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/ |

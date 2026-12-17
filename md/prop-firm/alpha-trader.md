@@ -6,7 +6,7 @@ Alpha Funded currently lists 68 deals (59 with discount codes). Compare availabl
 
 - Prop firm: Alpha Funded
 - Deal last verified: 2026-12-11
-- Trustpilot score: 4.5/5 (1277 reviews)
+- Trustpilot score: 4.5/5 (1271 reviews)
 - Official web: alphafunded.com
 - Email: Support@alphafunded.com
 - Address: United States

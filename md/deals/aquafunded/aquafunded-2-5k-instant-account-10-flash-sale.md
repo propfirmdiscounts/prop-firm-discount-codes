@@ -10,13 +10,13 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-17
 - Prop firm: AquaFunded
 - Firm page: https://propfirmdiscount.com/prop-firm/aquafunded/
-- Summary: Checked 16 Dec 2026, AquaFunded prices the $2,500 Instant Account at $10 for 24 hours today, while exclusive code PFD (30% Off) remains separately available.
+- Summary: Checked 16 Dec 2026, AquaFunded prices the $2,500 Instant Account at $10 for 24 hours today, while exclusive code PFD (35% Off) remains separately available.
 - Discount: Only $10
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: $2,500 Instant Account
 - Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/
 
-Apply code PFD at checkout for 30% off any AquaFunded challenge account — verified to work any time with no expiration date.
+Apply code PFD at checkout for 35% off any AquaFunded challenge account — verified to work any time with no expiration date.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

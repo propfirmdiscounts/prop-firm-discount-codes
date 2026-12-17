@@ -4,7 +4,7 @@ FundYourFX currently lists 58 deals (55 with discount codes). Compare available 
 
 - Prop firm: FundYourFX
 - Deal last verified: 2026-12-07
-- Trustpilot score: 3.7/5 (919 reviews)
+- Trustpilot score: 3.7/5 (911 reviews)
 - Official web: fundyourfx.io
 - Email: support@fundyourfx.com
 - Address: Hong Kong

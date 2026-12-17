@@ -13,7 +13,7 @@ The best current QT Funded discount is 50% off with code PFDDEAL at checkout, ve
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: QT Funded
 - Deal last verified: 2026-12-16
-- Trustpilot score: 3.4/5 (13453 reviews)
+- Trustpilot score: 3.4/5 (13460 reviews)
 - Official web: qtfunded.com
 - Email: support@qtfunded.com
 - Address: London, United Kingdom

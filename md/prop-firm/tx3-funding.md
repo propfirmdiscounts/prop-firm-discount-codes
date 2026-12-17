@@ -7,7 +7,7 @@ The best current TX3 Funding discount is 25% off with code PFD1 at checkout, ver
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: TX3 Funding
 - Deal last verified: 2026-12-14
-- Trustpilot score: 3.0/5 (4316 reviews)
+- Trustpilot score: 3.0/5 (4295 reviews)
 - Official web: tx3funding.com
 - Email: support@tx3funding.com
 - Address: U.A.E.

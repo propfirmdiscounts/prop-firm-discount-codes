@@ -9,7 +9,7 @@ The best current FundingTraders discount is 50% off with code PFD at checkout, v
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundingTraders
 - Deal last verified: 2026-12-14
-- Trustpilot score: 3.0/5 (3333 reviews)
+- Trustpilot score: 2.9/5 (3291 reviews)
 - Official web: fundingtraders.com
 - Email: help@fundingtraders.com
 - Address: Dubai, U.A.E.

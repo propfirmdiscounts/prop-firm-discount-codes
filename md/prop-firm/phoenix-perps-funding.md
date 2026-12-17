@@ -7,7 +7,7 @@ The best current Phoenix Perpetuals discount is 30% off with code PFD at checkou
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Perpetuals
 - Deal last verified: 2026-12-05
-- Trustpilot score: 3.9/5 (3 reviews)
+- Trustpilot score: 4.0/5 (4 reviews)
 - Official web: phoenixperpsfunding.com
 - Address: United States
 - Market type: Perps

@@ -10,7 +10,7 @@ Alpha Futures currently lists 42 deals (41 with discount codes). Compare availab
 
 - Prop firm: Alpha Futures
 - Deal last verified: 2026-12-16
-- Trustpilot score: 4.3/5 (6372 reviews)
+- Trustpilot score: 4.3/5 (6384 reviews)
 - Official web: alpha-futures.com
 - Address: United States
 - Market type: Futures

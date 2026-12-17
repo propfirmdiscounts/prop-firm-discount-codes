@@ -6,7 +6,7 @@ ATFunded currently lists 26 deals with discount code. Compare available promotio
 
 - Prop firm: ATFunded
 - Deal last verified: 2026-05-07
-- Trustpilot score: 4.4/5 (68 reviews)
+- Trustpilot score: 4.3/5 (67 reviews)
 - Official web: atfunded.com
 - Email: support@atfunded.com
 - Address: St. Vincent & Grenadines
