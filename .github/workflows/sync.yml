@@ -53,7 +53,7 @@ jobs:
           # in the mu-plugin); the tag sitemap does not carry them, so they
           # are listed here to survive both the fetch and the prune pass.
           for t in fathers-day holi-festival international-womens-day international-workers-day lunar-new-year mothers-day presidents-day; do MD_PATHS+=("tag/$t"); done
-          FIRM_SLUGS=$(curl -sf --retry 3 --retry-delay 30 https://propfirmdiscount.com/dealstore-sitemap.xml | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' | sed 's|.*/prop-firm/||;s|/$||')
+          FIRM_SLUGS=$(curl -sf --retry 3 --retry-delay 30 https://propfirmdiscount.com/dealstore-sitemap.xml | grep -o '<loc>[^<]*</loc>' | grep '/prop-firm/' | sed 's/<[^>]*>//g' | sed 's|.*/prop-firm/||;s|/$||' | sort -u)
           mkdir -p md
           for p in "${MD_PATHS[@]}"; do
             name="${p:-home}"
@@ -82,40 +82,46 @@ jobs:
       - name: Fetch deal-post mirrors (latest deal per firm)
         run: |
           set -euo pipefail
-          # Deal-post mirrors, ONE per firm: the firm's newest deal
-          # (highest lastmod in the deal sitemap). The site serves /md for
-          # every published deal post; this repo keeps only the newest of
-          # each firm so the mirror tree stays small — md/ {count of firms}
-          # files instead of one file per deal.
-          curl -sf --retry 3 --retry-delay 30 https://propfirmdiscount.com/deal-sitemap.xml -o deal-sitemap.xml
-          python3 -c "
-          import re
-          xml = open('deal-sitemap.xml', encoding='utf-8').read()
-          newest = {}
-          for loc, lastmod in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>', xml):
-              path = loc.strip().rstrip('/').replace('https://propfirmdiscount.com', '')
-              m = re.match(r'^/deals/([a-z0-9-]+)/', path)
-              if m and (m.group(1) not in newest or lastmod > newest[m.group(1)][0]):
-                  newest[m.group(1)] = (lastmod, path)
-          for lastmod, path in newest.values():
-              print(path)
-          " > deal-paths.txt
-          rm -f deal-sitemap.xml
+          # Deal-post mirrors, ONE per firm: read each firm's newest deal from
+          # last_deal.post_url in datasets/prop-firm-codes-gh-hf.json (rows.json),
+          # keeping the mirror tree small — one deal file per firm.
+          python3 - <<'PY' > deal-paths.txt
+          import json, re
+          from urllib.parse import urlparse
+
+          rows = json.load(open('datasets/prop-firm-codes-gh-hf.json', encoding='utf-8'))
+          paths = []
+          for r in (rows if isinstance(rows, list) else []):
+              if not isinstance(r, dict):
+                  continue
+              pu = ((r.get('last_deal') or {}).get('post_url') or '').strip()
+              if not pu:
+                  continue
+              path = urlparse(pu).path.rstrip('/')
+              if re.match(r'^/deals/[a-z0-9-]+/[a-z0-9-]+$', path):
+                  paths.append(path)
+          for p in sorted(set(paths)):
+              print(p)
+          PY
           DEAL_PATHS=$(cat deal-paths.txt)
-          echo "Mirroring $(echo "$DEAL_PATHS" | grep -c .) firm-latest deals"
-          echo "$DEAL_PATHS" | while read -r p; do
+          rm -f deal-paths.txt
+          DEAL_COUNT=$(printf '%s\n' "$DEAL_PATHS" | sed '/^$/d' | wc -l | tr -d ' ')
+          echo "Mirroring $DEAL_COUNT firm-latest deals"
+          printf '%s\n' "$DEAL_PATHS" | while read -r p; do
             [ -n "$p" ] || continue
             mkdir -p "md$(dirname "$p")"
             curl -sf --retry 2 --retry-delay 15 "https://propfirmdiscount.com$p/md" -o "md$p.md" || echo "WARN: no mirror at $p/md"
           done
           # Keep exactly one deal mirror per firm: anything under md/deals/
           # that is not this run's firm-latest path goes.
-          find md/deals -name '*.md' -print0 2>/dev/null | while IFS= read -r -d '' f; do
-            rel="${f#md}"
-            rel="${rel%.md}"
-            echo "$DEAL_PATHS" | grep -qx "$rel" || rm "$f"
-          done
-          find md/deals -type d -empty -delete 2>/dev/null || true
+          if [ -n "$DEAL_PATHS" ]; then
+            find md/deals -name '*.md' -print0 2>/dev/null | while IFS= read -r -d '' f; do
+              rel="${f#md}"
+              rel="${rel%.md}"
+              printf '%s\n' "$DEAL_PATHS" | grep -qxF "$rel" || rm "$f"
+            done
+            find md/deals -type d -empty -delete 2>/dev/null || true
+          fi
 
       - name: Fetch discovery files
         run: |
@@ -146,22 +152,30 @@ jobs:
                         if 'Exclusive' in l and l.startswith('##')), None)
           if start is None:
               raise SystemExit(0)
-          # Parse the table rows
+          # Parse header & table rows dynamically (supports 6-col or 7-col with Market type)
+          headers = []
           rows = []
           for l in lines[start + 1:]:
               if l.startswith('|') and not l.startswith('|---'):
                   parts = [p.strip() for p in l.split('|')]
-                  # Format: | # | Prop firm | Exclusive code | Discount | Offer ends | Firm page |
-                  if len(parts) >= 6 and parts[1] and parts[1] != '#':
-                      rows.append(parts)
+                  if len(parts) >= 6 and parts[1]:
+                      if parts[1] == '#':
+                          headers = [p.lower() for p in parts]
+                      else:
+                          rows.append(parts)
               elif rows:
                   break
+          idx_firm = next((i for i, h in enumerate(headers) if 'firm' in h and 'page' not in h), 2)
+          idx_code = next((i for i, h in enumerate(headers) if 'code' in h), 3)
+          idx_disc = next((i for i, h in enumerate(headers) if 'discount' in h), 4)
           # Extract firms with discount percentages
           firms = []
           for parts in rows:
-              firm = parts[2]  # Prop firm
-              code = parts[3]  # Exclusive code
-              discount = parts[4]  # Discount
+              if max(idx_firm, idx_code, idx_disc) >= len(parts):
+                  continue
+              firm = parts[idx_firm]
+              code = parts[idx_code]
+              discount = parts[idx_disc]
               m = re.search(r'(\d+(?:\.\d+)?)\s*%', discount)
               if m:
                   firms.append((float(m.group(1)), code, firm))
