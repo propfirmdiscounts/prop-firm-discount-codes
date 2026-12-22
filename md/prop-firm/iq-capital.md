@@ -1,6 +1,6 @@
 # IQ Capital Discount Code
 
-Browse 4 tracked IQ Capital promotions with promo codes — including discount code PFD1 for 80% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+Browse 5 tracked IQ Capital promotions (4 with promo codes) — including discount code PFD1 for 80% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > Three markets come together in this IQ Capital profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Core, Rapid, Flex and Instant Funding routes span Forex/CFD, futures and crypto, and per-plan rules cover profit target, drawdown, consistency, profit split, payout terms and any activation-fee basis before checkout. Current deals and discount codes are listed on the separate IQ Capital deals page.
 
@@ -8,7 +8,7 @@ Browse 4 tracked IQ Capital promotions with promo codes — including discount c
 - Discount: 80% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: IQ Capital
-- Deal last verified: 2026-12-01
+- Deal last verified: 2026-12-22
 - Trustpilot score: 4.6/5 (767 reviews)
 - Official web: iqcapital.io
 - Address: U.A.E.
@@ -81,40 +81,36 @@ The pricing table covers 54 account options across Forex/CFD, Futures and Crypto
 | Crypto | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 |
 | Crypto | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 |
 
-## Most recent deal (ended): IQ Capital: 80% Off Everything in December (code PFD1)
+## Current deal: IQ Capital Christmas 80% Off Instant Advent Deal
 
-- Deal last verified: 2026-12-01
-- Deal ends: 2026-12-02 17:59 (ended)
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-22
 - Discount: 80% Off
-- Applied to: Everything (discount); all Challenges including Flex, all Instant Funding accounts (Door 1 refund and giveaway)
-- Event: Flash Sale
-- Deal url: https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/
+- Applied to: Everything, Instant Funding Advent ticket 22 December
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/
 
 ## IQ Capital deal FAQ
 
-**What does IQ Capital Door 1 include?**
+**What does the IQ Capital Advent day cover?**
 
-Door 1 combines three separate elements: 80% off everything through December, a full refund after your first payout on accounts bought today and automatic entry into a giveaway of 10 Instant Funding 50K accounts with every purchase made today.
+80% Off everything all December, plus buy 2 Instant Funding accounts today and get the 3rd free under its terms.
 
-**How long does the 80% discount run at IQ Capital?**
+**When does the Advent ticket end?**
 
-The 80% discount on everything runs all December. The Door 1 extras are narrower: the first-payout refund and the giveaway entry apply today only, Wednesday 2 December 2026, until 11:59 PM CET.
+The buy 2 get 1 free structure and giveaway entry run today only, 22 December 2026, while 80% Off runs all December.
 
-**How does the IQ Capital first-payout refund work?**
+**How does the giveaway work?**
 
-Buy any Challenge, including Flex, or any Instant Funding account today and the purchase fee is refunded in full after your first payout. It is a refund of the fee after that milestone, not an additional discount at checkout.
+Every purchase today is entered automatically for 10 Flex 50K accounts, conditional with no win guaranteed.
 
-**How do I enter the IQ Capital giveaway?**
+**Does the discount change trading rules?**
 
-Entry is automatic: every purchase made today, 2 December 2026, is entered into the giveaway of 10 Instant Funding 50K accounts. No separate entry step is stated and winning is a matter of chance rather than a guaranteed extra.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**Does this IQ Capital promotion change trading rules?**
+**What is the Trustpilot rating?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters. The firm's stated targets, drawdown approach and payout terms remain as they are.
-
-**What comes in the later IQ Capital Advent doors?**
-
-Nothing beyond Door 1 has been announced. Later doors, their contents and any rates they may carry are unknown, so only Door 1's terms can be weighed today.
+4.6/5 from 767 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -122,6 +118,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | IQ Capital Christmas 80% Off Instant Advent Deal | 80% Off | 2026-12-22 | Christmas | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/ |
 | 2026-12-01 | IQ Capital: 80% Off Everything in December (code PFD1) | 80% Off | 2026-12-02 17:59 (ended) | Flash Sale | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/ |
 | 2026-11-16 | IQ Capital: 85% Off Flex in Black Week (code PFD1) | 85% Off | 2026-11-20 17:59 (ended) | Black Friday | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-black-week-extended/ |
 | 2026-11-09 | IQ Capital 85% Off Flex and Challenges (code PFD1) | 85% Off | 2026-11-13 17:59 (ended) | Black Friday | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-challenges-black-week/ |

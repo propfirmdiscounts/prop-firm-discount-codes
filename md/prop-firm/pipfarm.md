@@ -1,6 +1,6 @@
 # PipFarm Discount Code
 
-PipFarm currently lists 77 deals (71 with discount codes). Compare available promotions below to find the latest savings on PipFarm challenge accounts, checked December 2026 by the PropFirmDiscount team.
+PipFarm currently lists 78 deals (72 with discount codes). Compare available promotions below to find the latest savings on PipFarm challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Singapore-based PipFarm is presented here through company information, contact details and trader reviews, with regular fees listed by market, account type and size across Forex, CFD and perpetuals. Instant, One-Stage and Two-Stage evaluations sit beside the Pay With Profits route, and a perpetuals One-Stage option extends the range, each plan showing profit target, drawdown, consistency and payout rules for side-by-side comparison. Current deals and discount codes are listed on the separate PipFarm deals page.
 
@@ -54,37 +54,37 @@ The pricing table covers 30 account options across Forex/CFD and Perps markets. 
 | Perps | One-Stage | $50K | $329 | $164.50 | 50% off | No code required — discount via link |
 | Perps | One-Stage | $100K | $639 | $319.50 | 50% off | No code required — discount via link |
 
-## Current deal: PipFarm Christmas 50% Off and 50% Cashback Credit
+## Current deal: PipFarm $10K Instant $13 Christmas 89% Off
 
 - Deal last verified: 2026-12-22
-- Deal ends: 2026-12-23
-- Discount: 50% Off
-- Discount code: WREATH
-- Applied to: Everything, store credit toward next account
+- Deal ends: 2026-12-24
+- Discount: Only $13
+- Discount code: BAUBLE
+- Applied to: $10K Instant account, Secret Santa Christmas ticket
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/
+- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/
 
 ## PipFarm deal FAQ
 
-**What does PipFarm Christmas pricing cover?**
+**What does the PipFarm Christmas ticket cover?**
 
-50% Off everything, capped at up to $300 off, until 23 December 2026 at 12:00 GMT.
+The $10K Instant account at $13, down from $120, until 24 December 2026 at 12:00 GMT.
 
-**How does the cashback work?**
+**How much is saved?**
 
-50% of the amount paid returns as store credit toward the next account, capped at up to $300 back.
+$107.00 on the stated list price, at 89% Off.
 
-**Is the cashback paid in cash?**
+**How many can one trader take?**
 
-No. It is store credit for the next account, separate from the 50% Off at checkout.
+Maximum 3 per trader.
 
-**What is the giveaway element?**
+**Can the offer be combined?**
 
-Every festive code earns an extra giveaway entry, conditional with no win guaranteed.
+No. It cannot be combined with other offers, cashback or XP.
 
-**What is the Trustpilot rating?**
+**Does the discount change trading rules?**
 
-3.5/5 from 338 reviews as of December 2026.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
 ## Deals (last 2 months, newest first)
 
@@ -92,6 +92,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | PipFarm $10K Instant $13 Christmas 89% Off | Only $13 | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/ |
 | 2026-12-22 | PipFarm Christmas 50% Off and 50% Cashback Credit | 50% Off | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/ |
 | 2026-12-20 | PipFarm Christmas 30% Off Second Account Free | 30% Off | 2026-12-20 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-30-off-second-account-free/ |
 | 2026-12-16 | PipFarm 77% Off $50K Pay With Profits $11 | 77% Off | 2026-12-18 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/ |

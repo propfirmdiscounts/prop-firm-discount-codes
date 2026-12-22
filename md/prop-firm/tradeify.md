@@ -1,11 +1,11 @@
 # Tradeify Discount Code
 
-Tradeify currently lists 24 deals (22 with discount codes). Compare available promotions below to find the latest savings on Tradeify challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Tradeify currently lists 25 deals (22 with discount codes). Compare available promotions below to find the latest savings on Tradeify challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Tradeify spans futures, perpetuals and Forex and CFD markets, and this profile organises that range with company information, contact details, trader reviews and regular fees by market, account type and size. Growth, Select, Lightning and Forge Lightning futures accounts sit beside perpetuals evaluations and one-step, two-step and Direct Forex routes, each with drawdown, consistency and payout rules shown per plan for comparison. Current deals and discount codes are listed on the separate Tradeify deals page.
 
 - Prop firm: Tradeify
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-22
 - Trustpilot score: 4.6/5 (8441 reviews)
 - Official web: tradeify.co
 - Email: hey@tradeify.co
@@ -67,40 +67,36 @@ The pricing table covers 43 account options across Futures, Perps and Forex/CFD 
 | Forex/CFD | Direct | $50K | $579 | $347.40 | 40% off | No code required — discount via link |
 | Forex/CFD | Direct | $100K | $999 | $599.40 | 40% off | No code required — discount via link |
 
-## Current deal: Tradeify Growth Gauntlet Upgrade From $32
+## Current deal: Tradeify Christmas Day 22 Free Paper Pack Deal
 
-- Deal last verified: 2026-12-21
-- Deal ends: Limited time
-- Discount: From $32
-- Discount code: DEC
-- Applied to: Growth Gauntlet upgrade, $10K to $150K, up to 5 additional funded accounts
-- Deal url: https://propfirmdiscount.com/deals/tradeify/tradeify-growth-gauntlet-upgrade-from-32/
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-22 23:59
+- Discount: Free Paper Pack
+- Applied to: Any account, first purchase, Christmas Day 22
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/
 
 ## Tradeify deal FAQ
 
-**What does the Tradeify Growth Gauntlet upgrade offer?**
+**What does Tradeify Day 22 include?**
 
-One-time upgrade fees from $32 to $269 by account size, with a 40% consistency rule and no 5-day requirement.
+A free Paper Pack with a first purchase of any account, one pack per user, until 22 December 2026 at 11:59 PM EST.
 
-**How much extra funded capacity is stated?**
+**Is a discount code needed?**
 
-Up to 5 additional funded accounts on top of the existing limit, framed as ten funded accounts in total.
+No. The Christmas gift needs no discount code to enter and attaches to the first purchase.
 
-**What are the upgrade fees by size?**
+**What is inside the Paper Pack?**
 
-$10K is $32, $25K is $62, $50K is $95, $100K is $170 and $150K is $269, each one-time.
+Contents are not stated in the announcement, so Tradeify checkout terms should be checked before paying.
 
-**When does the Gauntlet pricing end?**
+**Who can receive the pack?**
 
-No end date is stated in the supplied terms.
-
-**Does the upgrade change trading rules?**
-
-No. It changes entry cost and capacity terms only; drawdown, consistency and payout rules remain as set.
+Purchasers making a first purchase on Day 22, limited to one pack per user.
 
 **What is the Tradeify Trustpilot rating?**
 
-4.6/5 from 8,371 reviews as of December 2026.
+4.6/5 from 8,441 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -108,6 +104,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 | Christmas | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
 | 2026-12-21 | Tradeify Growth Gauntlet Upgrade From $32 | From $32 | Limited time | - | - | https://propfirmdiscount.com/deals/tradeify/tradeify-growth-gauntlet-upgrade-from-32/ |
 | 2026-12-18 | Tradeify $10K Perps Only $19 Christmas Day 19 | Only $19 | 2026-12-20 08:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-10k-perps-only-19-christmas-day-19/ |
 | 2026-12-03 | Tradeify Day 3: 40% Off Any Account This Christmas | 40% Off | 2026-12-04 08:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |

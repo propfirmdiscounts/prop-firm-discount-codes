@@ -255,27 +255,27 @@
         "prop_firm": "FundingTraders",
         "slug": "fundingtraders",
         "code": "PFD",
-        "discount": "50%",
+        "discount": "70%",
         "discount_up_to": 0,
         "is_global": 1,
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13918,
-            "title": "$5K Instant Funded Only $25",
+            "deal_id": 14015,
+            "title": "Christmas 70% Off, Free Upgrades",
             "offer_type": "coupon",
-            "discount_value": "Only $25",
+            "discount_value": "70%",
             "scope": [
-                "$5K Instant Funded Account, No Evaluation"
+                "Christmas Day 12 Account Entry, Free Upgrades"
             ],
-            "date_published": "2026-12-19",
-            "date_exp": "2026-12-31",
+            "date_published": "2026-12-22",
+            "date_exp": "2026-12-25",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/"
+            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/"
         },
         "deal_count": {
-            "total": 106,
-            "this_year": 82,
+            "total": 107,
+            "this_year": 83,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
@@ -441,21 +441,21 @@
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13979,
-            "title": "Miracle 3 Stellar Buy 1 Get 1",
+            "deal_id": 14012,
+            "title": "200% Passing Reward Christmas CFD",
             "offer_type": "coupon",
-            "discount_value": "Buy 1 Get 1",
+            "discount_value": "200%",
             "scope": [
-                "Stellar Plan, Christmas Miracle 3, Double Up Add-Ons Disabled, Resets Excluded, Us Available"
+                "All Cfd Challenges, Excluding Stellar Instant And Resets"
             ],
-            "date_published": "2026-12-21",
-            "date_exp": "2026-12-22",
+            "date_published": "2026-12-22",
+            "date_exp": "2026-12-23",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/"
+            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/"
         },
         "deal_count": {
-            "total": 41,
-            "this_year": 29,
+            "total": 42,
+            "this_year": 30,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundednext",
@@ -549,21 +549,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13564,
-            "title": "30% Off All Accounts in the Christmas Sale",
+            "deal_id": 14017,
+            "title": "Christmas Day 10 40% Off Entry",
             "offer_type": "coupon",
-            "discount_value": "30%",
+            "discount_value": "40%",
             "scope": [
-                "All Accounts"
+                "Challenge Entry, Christmas Day 10 Double Up"
             ],
-            "date_published": "2026-12-01",
-            "date_exp": "Ended",
+            "date_published": "2026-12-22",
+            "date_exp": "2026-12-23 08:59",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/"
+            "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/"
         },
         "deal_count": {
-            "total": 26,
-            "this_year": 17,
+            "total": 27,
+            "this_year": 18,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/bullwaves",
@@ -1665,21 +1665,21 @@
         "market_type": "Forex/CFD, Futures, Crypto",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13569,
-            "title": "80% Off Everything Plus Door 1 Refund",
-            "offer_type": "coupon",
+            "deal_id": 14018,
+            "title": "Christmas 80% Off, Third Instant Free",
+            "offer_type": "deal",
             "discount_value": "80%",
             "scope": [
-                "Everything (Discount); All Challenges Including Flex, All Instant Funding Accounts (Door 1 Refund And Giveaway)"
+                "Everything, Instant Funding Advent Ticket 22 December"
             ],
-            "date_published": "2026-12-01",
-            "date_exp": "2026-12-02 17:59 (ended)",
-            "event": "Flash Sale",
-            "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/"
+            "date_published": "2026-12-22",
+            "date_exp": "2026-12-22",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/"
         },
         "deal_count": {
-            "total": 4,
-            "this_year": 4,
+            "total": 5,
+            "this_year": 5,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/iq-capital",

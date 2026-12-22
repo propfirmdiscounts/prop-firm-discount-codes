@@ -1,11 +1,11 @@
 # Alpha Capital Group Discount Code
 
-Alpha Capital Group currently lists 55 deals (53 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Alpha Capital Group currently lists 56 deals (54 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > London-based Alpha Capital Group is set out here with company information, contact details and trader reviews, followed by official regular fees for its Forex/CFD evaluations by account type and size. Alpha One and Alpha Pro cover the staged routes, Alpha Direct and Swing serve different holding styles, and Ops 001 adds a further structure, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Alpha Capital Group deals page.
 
 - Prop firm: Alpha Capital Group
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-22
 - Trustpilot score: 4.4/5 (22457 reviews)
 - Official web: alphacapitalgroup.uk
 - Email: support@alphacapitalgroup.uk
@@ -23,63 +23,64 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Alpha Direct | $2.5K | $30 | $19.50 | 35% off | No code required — discount via link |
-| Alpha Direct | $5K | $67 | $43.55 | 35% off | No code required — discount via link |
-| Alpha Direct | $10K | $97 | $63.05 | 35% off | No code required — discount via link |
-| Alpha Direct | $25K | $197 | $128.05 | 35% off | No code required — discount via link |
-| Alpha Direct | $50K | $257 | $167.05 | 35% off | No code required — discount via link |
-| Alpha Direct | $100K | $457 | $297.05 | 35% off | No code required — discount via link |
-| Alpha Direct | $200K | $897 | $583.05 | 35% off | No code required — discount via link |
-| Alpha One | $5K | $37 | $24.05 | 35% off | No code required — discount via link |
-| Alpha One | $10K | $67 | $43.55 | 35% off | No code required — discount via link |
-| Alpha One | $25K | $157 | $102.05 | 35% off | No code required — discount via link |
-| Alpha One | $50K | $237 | $154.05 | 35% off | No code required — discount via link |
-| Alpha One | $100K | $397 | $258.05 | 35% off | No code required — discount via link |
-| Alpha One | $200K | $647 | $420.55 | 35% off | No code required — discount via link |
-| Alpha Pro | $5K | $37 | $24.05 | 35% off | No code required — discount via link |
-| Alpha Pro | $10K | $57 | $37.05 | 35% off | No code required — discount via link |
-| Alpha Pro | $25K | $177 | $115.05 | 35% off | No code required — discount via link |
-| Alpha Pro | $50K | $297 | $193.05 | 35% off | No code required — discount via link |
-| Alpha Pro | $100K | $527 | $342.55 | 35% off | No code required — discount via link |
-| Alpha Pro | $200K | $997 | $648.05 | 35% off | No code required — discount via link |
-| Swing | $5K | $70 | $45.50 | 35% off | No code required — discount via link |
-| Swing | $10K | $147 | $95.55 | 35% off | No code required — discount via link |
-| Swing | $25K | $247 | $160.55 | 35% off | No code required — discount via link |
-| Swing | $50K | $357 | $232.05 | 35% off | No code required — discount via link |
-| Swing | $100K | $577 | $375.05 | 35% off | No code required — discount via link |
-| Swing | $200K | $1,097 | $713.05 | 35% off | No code required — discount via link |
-| Ops 001 | $100K | $99 | $64.35 | 35% off | No code required — discount via link |
+| Alpha Direct | $2.5K | $30 | $21 | 30% off | No code required — discount via link |
+| Alpha Direct | $5K | $67 | $46.90 | 30% off | No code required — discount via link |
+| Alpha Direct | $10K | $97 | $67.90 | 30% off | No code required — discount via link |
+| Alpha Direct | $25K | $197 | $137.90 | 30% off | No code required — discount via link |
+| Alpha Direct | $50K | $257 | $179.90 | 30% off | No code required — discount via link |
+| Alpha Direct | $100K | $457 | $319.90 | 30% off | No code required — discount via link |
+| Alpha Direct | $200K | $897 | $627.90 | 30% off | No code required — discount via link |
+| Alpha One | $5K | $37 | $25.90 | 30% off | No code required — discount via link |
+| Alpha One | $10K | $67 | $46.90 | 30% off | No code required — discount via link |
+| Alpha One | $25K | $157 | $109.90 | 30% off | No code required — discount via link |
+| Alpha One | $50K | $237 | $165.90 | 30% off | No code required — discount via link |
+| Alpha One | $100K | $397 | $277.90 | 30% off | No code required — discount via link |
+| Alpha One | $200K | $647 | $452.90 | 30% off | No code required — discount via link |
+| Alpha Pro | $5K | $37 | $25.90 | 30% off | No code required — discount via link |
+| Alpha Pro | $10K | $57 | $39.90 | 30% off | No code required — discount via link |
+| Alpha Pro | $25K | $177 | $123.90 | 30% off | No code required — discount via link |
+| Alpha Pro | $50K | $297 | $207.90 | 30% off | No code required — discount via link |
+| Alpha Pro | $100K | $527 | $368.90 | 30% off | No code required — discount via link |
+| Alpha Pro | $200K | $997 | $697.90 | 30% off | No code required — discount via link |
+| Swing | $5K | $70 | $49 | 30% off | No code required — discount via link |
+| Swing | $10K | $147 | $102.90 | 30% off | No code required — discount via link |
+| Swing | $25K | $247 | $172.90 | 30% off | No code required — discount via link |
+| Swing | $50K | $357 | $249.90 | 30% off | No code required — discount via link |
+| Swing | $100K | $577 | $403.90 | 30% off | No code required — discount via link |
+| Swing | $200K | $1,097 | $767.90 | 30% off | No code required — discount via link |
+| Ops 001 | $100K | $99 | $69.30 | 30% off | No code required — discount via link |
 
-## Most recent deal (ended): Alpha Capital Group Door 19 Free Evaluation Chance
+## Current deal: Alpha Capital Group Door 22 Christmas 30% Off Direct
 
-- Deal last verified: 2026-12-19
-- Deal ends: 2026-12-19 (ended)
-- Discount: Free Evaluation Chance
-- Applied to: Every purchase today, Christmas Door 19
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-23
+- Discount: 30% Off
+- Discount code: BOGO
+- Applied to: All Direct accounts
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-19-free-evaluation-chance/
+- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-22-christmas-30-off-direct/
 
 ## Alpha Capital Group deal FAQ
 
-**What does Alpha Capital Group Door 19 offer?**
+**What does Door 22 cover?**
 
-A chance to win a free evaluation account with every purchase today, under the Lucky Stocking Two door.
+30% Off all Direct accounts, plus a free matching account with every purchase, until 23 December 2026 at 23:59 UK.
 
-**Is a discount rate stated?**
+**Does Direct entry skip evaluation?**
 
-No. No percentage or reduced entry price is stated; the draw is the offer.
+Yes. Direct accounts skip the evaluation stage and the firm describes traders as starting Qualified from day one.
 
-**Does every buyer win a free account?**
+**Is the matching account guaranteed?**
 
-No. The firm states not every buyer wins, while someone will, so winning is conditional on the draw.
+It comes with every purchase under the stated terms, so eligibility and matching details are confirmed at checkout.
 
-**When does Door 19 run?**
+**Does the discount change trading rules?**
 
-Door 19 is today's ticket, 19 December, within the Christmas series.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**Does the draw change account rules?**
+**What is the Trustpilot rating?**
 
-No. Profit target, drawdown, consistency, profit split and payout terms stay as set for the chosen account.
+4.4/5 from 22,457 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -87,6 +88,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Alpha Capital Group Door 22 Christmas 30% Off Direct | 30% Off | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-22-christmas-30-off-direct/ |
 | 2026-12-19 | Alpha Capital Group Door 19 Free Evaluation Chance | Free Evaluation Chance | 2026-12-19 (ended) | Christmas | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-19-free-evaluation-chance/ |
 | 2026-12-17 | Alpha Capital Group $200K Direct for $197 Door 17 | Only $197 | 2026-12-17 (ended) | Christmas | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-200k-direct-197-door-17/ |
 | 2026-12-11 | Alpha Capital Group: 35% Off Alpha Pro Plans | 35% Off | Ended | - | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-35-off-alpha-pro-plans-final-call/ |

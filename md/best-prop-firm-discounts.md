@@ -2,21 +2,21 @@
 
 ## Top Active December 2026 Prop Firm Discount Code & Deals
 
-Compare the best prop firm discount codes and deals available this month, ranked by their advertised savings. The highest December 2026 offers include 80% OFF at Phidias Propfirm with code PFD, 70% OFF at Funded Hero Futures with code PFD, 70% OFF at BullRush Prop with a code you copy from the deal page, and 70% OFF at Finotive Futures with a code you copy from the deal page. PropFirmDiscount tracks 20 promotional offers published this month, including exclusive partner codes and limited-time campaign codes. Only live offers and deals marked "Limited time" appear in the table; ended promotions are excluded.
+Compare the best prop firm discount codes and deals available this month, ranked by their advertised savings. The highest December 2026 offers include 80% OFF at Phidias Propfirm with code PFD, 70% OFF at FundingTraders with code PFD, 70% OFF at Funded Hero Futures with code PFD, and 70% OFF at BullRush Prop with a code you copy from the deal page. PropFirmDiscount tracks 20 promotional offers published this month, including exclusive partner codes and limited-time campaign codes. Only live offers and deals marked "Limited time" appear in the table; ended promotions are excluded.
 
 | # | Prop firm | Event | Discount code | Discount | Type | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | Christmas | PFD | 80% | Exclusive Code | Ends Dec 23, 2026 | Futures | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 2 | Funded Hero Futures | Christmas | PFD | 70% | Exclusive Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
-| 3 | BullRush Prop | Christmas | - | 70% | Campaign Code | Ends Jan 1, 2027 | Forex/CFD, Crypto, Stocks, Futures | https://propfirmdiscount.com/prop-firm/bullrush/ |
-| 4 | Finotive Futures | Christmas | - | 70% | Campaign Code | Ends Jan 1, 2027 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
-| 5 | Finotive Funding | - | PFDC | 65% | Exclusive Code | Ends Dec 23, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
-| 6 | FundedSquad | Christmas | - | 65% | Campaign Code | Ends Dec 31, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
-| 7 | Plutus Trade Base | Christmas | - | 60% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/plutus-trade-base/ |
-| 8 | Alpha Funded | Christmas | - | 60% | Campaign Code | Ends Dec 31, 2026 | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
-| 9 | Goat Funded Trader | New Year's Eve | CSV | 55% | Exclusive Code | Limited time | Forex/CFD, Futures, Perps, Predictions | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
-| 10 | E8 Markets | Christmas | PFDC | 53% | Exclusive Code | Ends Dec 31, 2026 | Forex/CFD, Perps, Futures | https://propfirmdiscount.com/prop-firm/e8-markets/ |
-| 11 | FundingTraders | Christmas | PFD | 50% | Exclusive Code | Ends Dec 31, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
+| 2 | FundingTraders | Christmas | PFD | 70% | Exclusive Code | Ends Dec 31, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
+| 3 | Funded Hero Futures | Christmas | PFD | 70% | Exclusive Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
+| 4 | BullRush Prop | Christmas | - | 70% | Campaign Code | Ends Jan 1, 2027 | Forex/CFD, Crypto, Stocks, Futures | https://propfirmdiscount.com/prop-firm/bullrush/ |
+| 5 | Finotive Futures | Christmas | - | 70% | Campaign Code | Ends Jan 1, 2027 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
+| 6 | Finotive Funding | - | PFDC | 65% | Exclusive Code | Ends Dec 23, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
+| 7 | FundedSquad | Christmas | - | 65% | Campaign Code | Ends Dec 31, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
+| 8 | Plutus Trade Base | Christmas | - | 60% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/plutus-trade-base/ |
+| 9 | Alpha Funded | Christmas | - | 60% | Campaign Code | Ends Dec 31, 2026 | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
+| 10 | Goat Funded Trader | New Year's Eve | CSV | 55% | Exclusive Code | Limited time | Forex/CFD, Futures, Perps, Predictions | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
+| 11 | E8 Markets | Christmas | PFDC | 53% | Exclusive Code | Ends Dec 31, 2026 | Forex/CFD, Perps, Futures | https://propfirmdiscount.com/prop-firm/e8-markets/ |
 | 12 | ThinkCapital | Christmas | PFD | 50% | Exclusive Code | Ends Dec 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
 | 13 | PipFarm | Christmas | - | 50% | Campaign Code | Ends Dec 23, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/pipfarm/ |
 | 14 | FTUK | Christmas | - | 50% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/ftuk/ |

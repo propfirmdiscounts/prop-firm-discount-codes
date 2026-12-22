@@ -1,14 +1,14 @@
 # FundingTraders Discount Code
 
-Browse 106 tracked FundingTraders promotions (105 with promo codes) — including discount code PFD for 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Browse 107 tracked FundingTraders promotions (106 with promo codes) — including discount code PFD for 70% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > Trading-style fit is the thread through this FundingTraders profile: company information, contact details and trader reviews, then regular fees by account type and size. Forex/CFD routes include 1-Step and 1-Step Rush evaluations, 2-Step Day, Pro10 and Swing accounts, and Instant funding, each with profit target, drawdown, consistency, profit split and payout rules to weigh before entering. Current deals and discount codes are listed on the separate FundingTraders deals page.
 
 - Discount code: PFD
-- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 70% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundingTraders
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-22
 - Trustpilot score: 2.9/5 (3296 reviews)
 - Official web: fundingtraders.com
 - Email: help@fundingtraders.com
@@ -21,7 +21,7 @@ Browse 106 tracked FundingTraders promotions (105 with promo codes) — includin
 
 ## FundingTraders challenge account pricing
 
-The FundingTraders discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
+The FundingTraders discount code PFD offers 70% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 42 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
@@ -58,49 +58,49 @@ The pricing table covers 42 account options across the Forex/CFD market. Prices 
 | 1-Step | $100K | $589 | $294.50 | 50% off | PFD |
 | 1-Step | $200K | $999 | $499.50 | 50% off | PFD |
 | 1-Step | $500K | $2,997 | $1,498.50 | 50% off | PFD |
-| 2-Step Swing | $5K | $108 | $54 | 50% off | PFD |
-| 2-Step Swing | $10K | $180 | $90 | 50% off | PFD |
-| 2-Step Swing | $20K | $180 | $90 | 50% off | PFD |
-| 2-Step Swing | $25K | $348 | $174 | 50% off | PFD |
-| 2-Step Swing | $50K | $516 | $258 | 50% off | PFD |
-| 2-Step Swing | $100K | $900 | $450 | 50% off | PFD |
-| 2-Step Swing | $200K | $1,500 | $750 | 50% off | PFD |
-| 2-Step Swing | $500K | $4,497 | $2,248.50 | 50% off | PFD |
-| 1-Step Rush | $5K | $39 | $19.50 | 50% off | PFD |
-| 1-Step Rush | $10K | $69 | $34.50 | 50% off | PFD |
-| 1-Step Rush | $20K | $119 | $59.50 | 50% off | PFD |
+| 2-Step Swing | $5K | $108 | $32.40 | 70% off | PFD |
+| 2-Step Swing | $10K | $180 | $54 | 70% off | PFD |
+| 2-Step Swing | $20K | $180 | $54 | 70% off | PFD |
+| 2-Step Swing | $25K | $348 | $104.40 | 70% off | PFD |
+| 2-Step Swing | $50K | $516 | $154.80 | 70% off | PFD |
+| 2-Step Swing | $100K | $900 | $270 | 70% off | PFD |
+| 2-Step Swing | $200K | $1,500 | $450 | 70% off | PFD |
+| 2-Step Swing | $500K | $4,497 | $1,349.10 | 70% off | PFD |
+| 1-Step Rush | $5K | $39 | $11.70 | 70% off | PFD |
+| 1-Step Rush | $10K | $69 | $20.70 | 70% off | PFD |
+| 1-Step Rush | $20K | $119 | $35.70 | 70% off | PFD |
 
-## Current deal: FundingTraders $5K Instant Funded Only $25 Winter (code PFD)
+## Current deal: FundingTraders Christmas 70% Off Free Upgrades (code PFD)
 
-- Deal last verified: 2026-12-19
-- Deal ends: 2026-12-31
-- Discount: Only $25
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-25
+- Discount: 70% Off
 - Discount code: PFD
-- Applied to: $5K Instant Funded account, no evaluation
+- Applied to: Christmas Day 12 account entry, free upgrades
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/
+- Deal url: https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/
 
 ## FundingTraders deal FAQ
 
-**What does the FundingTraders winter price cover?**
+**What does FundingTraders Day 12 cover?**
 
-The $5K Instant Funded account at $25 instead of $99, saving $74, with no evaluation.
+70% Off the account fee with free upgrades, until 25 December 2026.
 
-**How long does Day 09 stay available?**
+**Which upgrades are stated?**
 
-The firm states the offer is available until the end of the year.
+A 100% profit split, zero fees, 14-day payouts and 50% cashback.
 
-**Is there an evaluation to pass?**
+**Are cashback terms stated?**
 
-No. The Instant Funded route starts without an evaluation stage first.
+No. Cashback terms are unstated, so eligibility and form are confirmed at checkout.
 
-**Which code applies at checkout?**
+**How does Day 12 compare with Day 9?**
 
-Discount code PFD (50% Off) is the standing code readers can use.
+Day 9 priced a $5K Instant account at $25, while Day 12 is a broad 70% Off cut.
 
-**Does the lower price change account rules?**
+**What is the Trustpilot rating?**
 
-The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+2.9/5 from 3,296 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -108,6 +108,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | FundingTraders Christmas 70% Off Free Upgrades (code PFD) | 70% Off | 2026-12-25 | Christmas | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/ |
 | 2026-12-19 | FundingTraders $5K Instant Funded Only $25 Winter (code PFD) | Only $25 | 2026-12-31 | Christmas | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/ |
 | 2026-12-16 | FundingTraders 1-Step Rush From $39 Winter | From $39 | 2026-12-31 | - | No Code Required | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/ |
 | 2026-12-14 | FundingTraders Green Monday 50% Off Plus Add-Ons (code PFD) | 50% Off | 2026-12-15 (ended) | Christmas | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/ |
