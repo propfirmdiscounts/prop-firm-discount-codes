@@ -1,19 +1,22 @@
 # Bullwaves Prime Discount Code
 
-The best current Bullwaves Prime discount is 10% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Bullwaves Prime currently has 26 deals (21 with discount codes).
+Browse 26 tracked Bullwaves Prime promotions (21 with promo codes) — including discount code PFD for 10% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+
+> Choosing between a one-phase and two-phase evaluation is the central question at Bullwaves Prime, and this profile lays out company information, contact details, trader reviews and official regular one-time Forex/CFD fees by account type and size. Both the 1 Step and 2 Step challenges also cover indices, commodities and crypto, with profit target, drawdown, minimum trading days, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Bullwaves Prime deals page.
 
 - Discount code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Bullwaves Prime
 - Deal last verified: 2026-12-01
-- Trustpilot score: 3.5/5 (650 reviews)
+- Trustpilot score: 3.4/5 (649 reviews)
 - Official web: bullwaves.com
 - Email: support@bullwaves.com
 - Address: CT House, Mahe, Providence, Seychelles
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/bullwaves
 - Firm page: https://propfirmdiscount.com/prop-firm/bullwaves/
+- Deals hub: https://propfirmdiscount.com/deals/bullwaves/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Bullwaves Prime challenge account pricing

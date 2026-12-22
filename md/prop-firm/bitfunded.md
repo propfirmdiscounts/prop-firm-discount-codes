@@ -2,17 +2,18 @@
 
 Bitfunded currently lists 11 deals. These are direct discounts — no code needed; the reduction applies automatically when you open the offer, and the newest deal was checked November 2026 by the PropFirmDiscount team.
 
-> First prop trading firm dedicated exclusively to crypto
+> Built for crypto traders, Bitfunded is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. Its 2 Steps, 1 Step, Flex, Express and Instant simulated challenges vary in pacing and drawdown room, so the per-plan profit target, consistency, profit split and payout rules matter as much as account size when choosing a route. Current deals and discount codes are listed on the separate Bitfunded deals page.
 
 - Prop firm: Bitfunded
 - Deal last verified: 2026-11-13
-- Trustpilot score: 4.3/5 (221 reviews)
+- Trustpilot score: 4.3/5 (217 reviews)
 - Official web: bitfunded.com
 - Email: support@bitfunded.com
 - Address: Spain
 - Market type: Crypto
 - Active deal url: https://propfirmdiscount.com/go/bitfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/bitfunded/
+- Deals hub: https://propfirmdiscount.com/deals/bitfunded/
 
 ## Bitfunded challenge account pricing
 

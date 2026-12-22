@@ -1,19 +1,22 @@
 # Crypto Fund Trader Discount Code
 
-The best current Crypto Fund Trader discount is 5% off with code platinum5 at checkout, verified by the PropFirmDiscount team in December 2026. Crypto Fund Trader currently has 11 deals with discount codes.
+Browse 11 tracked Crypto Fund Trader promotions with promo codes — including discount code platinum5 for 5% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+
+> Crypto Fund Trader is profiled here with company information, contact details and trader reviews, followed by official regular fees for its simulated evaluations by account type and size. The 1 Phase and 2 Phases challenges span crypto pairs alongside forex, indices, commodities and stocks through routes such as Bybit, MetaTrader 5 and Match-Trader, with profit target, drawdown, consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Crypto Fund Trader deals page.
 
 - Discount code: platinum5
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Crypto Fund Trader
 - Deal last verified: 2026-12-17
-- Trustpilot score: 4.2/5 (1127 reviews)
+- Trustpilot score: 4.2/5 (1131 reviews)
 - Official web: cryptofundtrader.com
 - Email: support@cryptofundtrader.com
 - Address: Bahnhofstrasse 21, Zug, 6300, Switzerland
 - Market type: Crypto
 - Active deal url: https://propfirmdiscount.com/go/cryptofundtrader
 - Firm page: https://propfirmdiscount.com/prop-firm/crypto-fund-trader/
+- Deals hub: https://propfirmdiscount.com/deals/crypto-fund-trader/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Crypto Fund Trader challenge account pricing
@@ -37,12 +40,11 @@ The pricing table covers 12 account options across the Crypto market. Prices sho
 | 2 Phases | $100K | $660 | $627 | 5% off | platinum5 |
 | 2 Phases | $200K | $1,250 | $1,187.50 | 5% off | platinum5 |
 
-## Current deal: Crypto Fund Trader 20% Off Christmas Roulette
+## Most recent deal (ended): Crypto Fund Trader 20% Off Christmas Roulette
 
 - Deal last verified: 2026-12-17
-- Deal ends: 2026-12-17
+- Deal ends: 2026-12-17 (ended)
 - Discount: 20% Off
-- Discount code: XMAS
 - Applied to: All accounts, Christmas Roulette, spin tomorrow per account
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/
@@ -75,7 +77,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | Crypto Fund Trader 20% Off Christmas Roulette | 20% Off | 2026-12-17 | Christmas | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/ |
+| 2026-12-17 | Crypto Fund Trader 20% Off Christmas Roulette | 20% Off | 2026-12-17 (ended) | Christmas | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/ |
 | 2026-12-05 | Crypto Fund Trader: 10% Off CFT Challenges, 4 Years | 10% Off | Ended | - | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-10-off-cft-challenges-4-years/ |
 | 2026-11-30 | Crypto Fund Trader Cyber Monday: Up to 40% Off Accounts | 40% Off | 2026-11-30 18:59 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-cyber-monday-40-off-accounts/ |
 | 2026-11-26 | Crypto Fund Trader Black Friday: 30% Off All Challenges | 30% Off | 2026-11-29 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/ |

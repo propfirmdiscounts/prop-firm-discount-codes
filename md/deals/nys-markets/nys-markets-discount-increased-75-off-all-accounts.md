@@ -1,18 +1,17 @@
 # NYS Markets Discount Increased: 75% Off Accounts (code PFD)
 
-NYS Markets is offering 75% off — discount code **PFD**.
+NYS Markets was offering 75% off.
 
 > NYS Markets verified 13 Dec 2026: discount increased from 65% to 75% off all accounts with code PFD, the best standing rate to date.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-12
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: NYS Markets
 - Firm page: https://propfirmdiscount.com/prop-firm/nys-markets/
 - Summary: Verified 13 Dec 2026, NYS Markets increased its discount to 75% off all accounts using code PFD, up from the recent 65% standing rate.
 - Discount: 75% Off
-- Discount code: PFD
 - Applied to: All accounts
 - Deal url: https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/
 

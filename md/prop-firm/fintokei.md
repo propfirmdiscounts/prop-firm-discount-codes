@@ -2,17 +2,18 @@
 
 Fintokei currently lists 31 deals (29 with discount codes). Compare available promotions below to find the latest savings on Fintokei challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
-> Fintokei stands as the leading modern proprietary trading firm in Japan, driven by global ambitions. We are dedicated to educating and empowering ambitious and focused traders, rewarding their hard work with well-capitalized trading accounts via our ProTrader and SwiftTrader programs.
+> Fintokei's one-phase and two-phase routes are set out here with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. StartTrader and SwiftTrader sit beside ProTrader, ProTrader Swing and ProTrader Scalp across forex, gold, silver and index markets, each with profit target, drawdown, consistency, profit split and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Fintokei deals page.
 
 - Prop firm: Fintokei
 - Deal last verified: 2026-11-12
-- Trustpilot score: 4.3/5 (1522 reviews)
+- Trustpilot score: 4.4/5 (1531 reviews)
 - Official web: fintokei.com
 - Email: support@fintokei.com
 - Address: Masarykova 409/26, Brno, 60200, Czech Republic
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fintokei
 - Firm page: https://propfirmdiscount.com/prop-firm/fintokei/
+- Deals hub: https://propfirmdiscount.com/deals/fintokei/
 
 ## Fintokei challenge account pricing
 

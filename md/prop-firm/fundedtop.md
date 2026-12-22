@@ -2,7 +2,7 @@
 
 FundedTop currently lists 1 deal with a discount code. Compare available promotions below to find the latest savings on FundedTop challenge accounts, checked September 2025 by the PropFirmDiscount team.
 
-> FundedTop offers beginner and professional Traders an evaluation platform with access to virtual trading capital.
+> FundedTop is recorded here through company information, contact details and trader reviews, with its evaluation platform for beginner and professional traders noted as background. Older records name Quick Hike, Steady Climb and Toppers challenges on a proprietary platform, while current challenge pricing and per-plan rules are not listed, so availability needs official confirmation. Any deal history sits on the separate FundedTop deals page.
 
 - Prop firm: FundedTop
 - Deal last verified: 2025-09-12
@@ -12,6 +12,7 @@ FundedTop currently lists 1 deal with a discount code. Compare available promoti
 - Address: 20 Wenlock Road,, London, N1 7GU, United Kingdom
 - Active deal url: https://propfirmdiscount.com/go/fundedtop
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedtop/
+- Deals hub: https://propfirmdiscount.com/deals/fundedtop/
 
 ## Most recent deal (ended): FundedTop Promo: 40% OFF All Challenges (48 Hours Only)
 

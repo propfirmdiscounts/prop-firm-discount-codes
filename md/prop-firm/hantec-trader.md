@@ -2,16 +2,17 @@
 
 Hantec Trader currently lists 35 deals (32 with discount codes). Compare available promotions below to find the latest savings on Hantec Trader challenge accounts, checked October 2026 by the PropFirmDiscount team.
 
-> RZR Funded provides funded trading programs designed to give aspiring traders access to virtual capital and the opportunity to earn rewards through simulated trading. Our 1-Step, 2-Step, 3-Step, and various Instant Funding programs offer balances of up to $200,000, along with access to premium educational resources and a range of trader benefits.
+> Evaluation styles are separated clearly in this Hantec Trader profile: company information, contact details and trader reviews, followed by regular fees by account type and size. Express one-step, Enhanced and EnhancedX two-step and Endurance three-step routes sit with Instant Funding, Instant Lite and Instant24 accounts, plus prediction-market challenges, each showing profit target, drawdown and payout rules. Check the separate Hantec Trader deals page for whether anything is currently tracked.
 
 - Prop firm: Hantec Trader
 - Deal last verified: 2026-10-14
-- Trustpilot score: 4.3/5 (931 reviews)
+- Trustpilot score: 4.3/5 (942 reviews)
 - Official web: hmarkets.com
 - Address: Mauritius
 - Market type: Forex/CFD, Predictions
 - Active deal url: https://propfirmdiscount.com/go/hantectrader
 - Firm page: https://propfirmdiscount.com/prop-firm/hantec-trader/
+- Deals hub: https://propfirmdiscount.com/deals/hantec-trader/
 
 ## Hantec Trader challenge account pricing
 

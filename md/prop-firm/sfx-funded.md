@@ -2,7 +2,7 @@
 
 SFX Funded currently lists 32 deals (21 with discount codes). Compare available promotions below to find the latest savings on SFX Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Funding Traders Globally. Access the market via our 2 Phase Evaluation or get funded without evaluation through our Instant Funding. Manage up to $3.2MIL USD and receive up to 100% of profits generated. Your Talent, Our Capital, Your Profits.
+> Dubai-based SFX Funded is profiled here with company information, contact details and trader reviews, followed by regular fees by account type and size for its Forex and CFD range. A two-step Challenge, one-step Pro evaluation and Instant accounts cover forex, commodities, indices and crypto, and the per-plan profit target, drawdown, consistency and payout rules show how evaluation routes compare with funded access from day one. Current deals and discount codes are listed on the separate SFX Funded deals page.
 
 - Prop firm: SFX Funded
 - Deal last verified: 2026-12-07
@@ -13,12 +13,13 @@ SFX Funded currently lists 32 deals (21 with discount codes). Compare available 
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/sfxfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/sfx-funded/
+- Deals hub: https://propfirmdiscount.com/deals/sfx-funded/
 
 ## SFX Funded challenge account pricing
 
 Compare every SFX Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 19 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 27 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -28,19 +29,27 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 | 2-Step Challenge | $50K | $279 | $139.50 | 50% off | No code required — discount via link |
 | 2-Step Challenge | $100K | $499 | $249.50 | 50% off | No code required — discount via link |
 | 2-Step Challenge | $200K | $999 | $499.50 | 50% off | No code required — discount via link |
-| 1-Step Pro | $10K | $119 | $59.50 | 50% off | No code required — discount via link |
-| 1-Step Pro | $25K | $249 | $124.50 | 50% off | No code required — discount via link |
-| 1-Step Pro | $50K | $379 | $189.50 | 50% off | No code required — discount via link |
-| 1-Step Pro | $100K | $699 | $349.50 | 50% off | No code required — discount via link |
-| 1-Step Pro | $200K | $1,299 | $649.50 | 50% off | No code required — discount via link |
-| Instant | $5K | $59 | $29.50 | 50% off | No code required — discount via link |
-| Instant | $10K | $89 | $44.50 | 50% off | No code required — discount via link |
-| Instant | $25K | $199 | $99.50 | 50% off | No code required — discount via link |
-| Instant | $50K | $319 | $159.50 | 50% off | No code required — discount via link |
-| Instant | $100K | $599 | $299.50 | 50% off | No code required — discount via link |
-| Instant | $200K | $1,099 | $549.50 | 50% off | No code required — discount via link |
-| Instant | $300K | $1,599 | $799.50 | 50% off | No code required — discount via link |
-| Instant | $400K | $1,999 | $999.50 | 50% off | No code required — discount via link |
+| 1-Step Flex | $10K | $99 | $49.50 | 50% off | No code required — discount via link |
+| 1-Step Flex | $25K | $169 | $84.50 | 50% off | No code required — discount via link |
+| 1-Step Flex | $50K | $279 | $139.50 | 50% off | No code required — discount via link |
+| 1-Step Flex | $100K | $499 | $249.50 | 50% off | No code required — discount via link |
+| Instant | $5K | $49 | $24.50 | 50% off | No code required — discount via link |
+| Instant | $10K | $79 | $39.50 | 50% off | No code required — discount via link |
+| Instant | $25K | $159 | $79.50 | 50% off | No code required — discount via link |
+| Instant | $50K | $289 | $144.50 | 50% off | No code required — discount via link |
+| Instant | $100K | $539 | $269.50 | 50% off | No code required — discount via link |
+| Instant | $200K | $989 | $494.50 | 50% off | No code required — discount via link |
+| Instant | $300K | $1,439 | $719.50 | 50% off | No code required — discount via link |
+| Instant | $400K | $1,799 | $899.50 | 50% off | No code required — discount via link |
+| 2-Step Flex | $10K | $45 | $22.50 | 50% off | No code required — discount via link |
+| 2-Step Flex | $25K | $139 | $69.50 | 50% off | No code required — discount via link |
+| 2-Step Flex | $50K | $239 | $119.50 | 50% off | No code required — discount via link |
+| 2-Step Flex | $100K | $359 | $179.50 | 50% off | No code required — discount via link |
+| Instant Flex | $5K | $99 | $49.50 | 50% off | No code required — discount via link |
+| Instant Flex | $10K | $199 | $99.50 | 50% off | No code required — discount via link |
+| Instant Flex | $25K | $399 | $199.50 | 50% off | No code required — discount via link |
+| Instant Flex | $50K | $599 | $299.50 | 50% off | No code required — discount via link |
+| Instant Flex | $100K | $999 | $499.50 | 50% off | No code required — discount via link |
 
 ## Most recent deal (ended): SFX Funded Christmas: 50% Off All Accounts + BOGO
 

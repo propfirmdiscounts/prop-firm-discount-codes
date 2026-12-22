@@ -1,21 +1,22 @@
 # Klein Funding Discount Code
 
-The best current Klein Funding discount is 15% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Klein Funding currently has 8 deals with discount codes.
+Browse 8 tracked Klein Funding promotions with promo codes — including discount code PFD for 15% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
-> We are Klein Funding, a leading prop trading firm dedicated to empowering traders worldwide. Our mission is to provide innovative funding solutions and advanced tools, enabling traders to unlock their full potential. With a focus on transparency, professionalism, and growth, we support traders in achieving consistent success. Join Klein Funding and take your trading journey to the next level.
+> Crypto traders can use this page as their Klein Funding reference: company information, contact details and trader reviews, plus regular challenge fees by account type and size. Cleo One Step and Cleo Flex routes sit alongside Bybit One Step, Bybit Two Step and Bybit Instant Pro accounts, with profit target, drawdown, consistency, profit split and payout rules shown for each plan. Current deals and discount codes are listed on the separate Klein Funding deals page.
 
 - Discount code: PFD
 - Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Klein Funding
 - Deal last verified: 2026-11-16
-- Trustpilot score: 4.8/5 (454 reviews)
+- Trustpilot score: 4.8/5 (453 reviews)
 - Official web: kleinfunding.com
 - Email: support@kleinfunding.com
 - Address: 71-75 Shelton Street Covent Garden London, London, WC2H 9JQ, United Kingdom
 - Market type: Crypto
 - Active deal url: https://propfirmdiscount.com/go/kleinfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/klein-funding/
+- Deals hub: https://propfirmdiscount.com/deals/klein-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Klein Funding challenge account pricing

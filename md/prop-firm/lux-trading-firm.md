@@ -2,15 +2,18 @@
 
 Lux Trading Firm currently lists 5 deals (1 with discount codes). Compare available promotions below to find the latest savings on Lux Trading Firm challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
+> London-based Lux Trading Firm is profiled here with company information, contact details and trader reviews, followed by regular challenge fees by account type and size. Forex and CFD traders can compare the Classic 1-Step evaluation against Instant Funding, while a dedicated Prediction Markets line covers event contracts, with profit target, drawdown, consistency, profit split and payout rules shown for each route before entry. Check the separate Lux Trading Firm deals page for whether anything is currently tracked.
+
 - Prop firm: Lux Trading Firm
 - Deal last verified: 2026-11-19
-- Trustpilot score: 3.8/5 (630 reviews)
+- Trustpilot score: 3.7/5 (607 reviews)
 - Official web: luxtradingfirm.com
 - Email: info@luxtradingfirm.com
 - Address: 128 City Road,, London, EC1V 2NX, United Kingdom
 - Market type: Forex/CFD, Predictions
 - Active deal url: https://propfirmdiscount.com/go/luxtradingfirm
 - Firm page: https://propfirmdiscount.com/prop-firm/lux-trading-firm/
+- Deals hub: https://propfirmdiscount.com/deals/lux-trading-firm/
 
 ## Lux Trading Firm challenge account pricing
 

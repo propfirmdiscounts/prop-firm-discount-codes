@@ -2,16 +2,17 @@
 
 Lucid Trading currently lists 25 deals (24 with discount codes). Compare available promotions below to find the latest savings on Lucid Trading challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
-> Lucid Trading is a funded firm that helps futures traders practice their strategies, improve risk management, and build capital as they prepare to trade in live markets. The team at Lucid Trading feels that there is an opportunity to merge elements from the new funded firms and old-school proprietary trading desks. Funded firms are an excellent starting point for aspiring traders. However, once they have proven they are ready for live markets, they need to be supported more in the way a traditional prop desk. Lucid Trading’s goal is to provide a clear path forward through all these phases.
+> Futures traders get a clean Lucid Trading reference on this page: company information, contact details and trader reviews, then regular challenge fees by account type and size. LucidPro, LucidFlex and LucidDaily evaluations sit alongside the straight-to-funded LucidDirect route, with profit target, drawdown, consistency, profit split and payout rules set out per plan on a one-time payment basis. Check the separate Lucid Trading deals page for whether anything is currently tracked.
 
 - Prop firm: Lucid Trading
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.5/5 (9393 reviews)
+- Trustpilot score: 4.5/5 (9398 reviews)
 - Official web: lucidtrading.com
 - Address: United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/lucidtrading
 - Firm page: https://propfirmdiscount.com/prop-firm/lucid-trading/
+- Deals hub: https://propfirmdiscount.com/deals/lucid-trading/
 
 ## Lucid Trading challenge account pricing
 

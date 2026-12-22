@@ -2,7 +2,7 @@
 
 Seacrest Markets currently lists 8 deals with discount code. Compare available promotions below to find the latest savings on Seacrest Markets challenge accounts, checked January 2026 by the PropFirmDiscount team.
 
-> At Seacrest Markets, speed meets reliability. We deliver ultra-fast execution, tight spreads, and dynamic leverage up to 500:1 on MetaTrader 5. Choose the account type that fits your strategy and access multiple asset classes — all backed by responsive support and strong risk protection. Trade smarter. Trade faster. Trade with confidence at Seacrest Markets.
+> This Seacrest Markets profile records a firm that is no longer operating, with company information, contact details and trader reviews kept together for reference. Its former one-step, two-step and three-step accounts spanned forex, indices, commodities, energies, metals and crypto CFDs, and no current fee table or rules panel is listed here. Any deal history sits on the separate Seacrest Markets deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -16,6 +16,7 @@ Seacrest Markets currently lists 8 deals with discount code. Compare available p
 - Address: Durban, South Africa
 - Active deal url: https://propfirmdiscount.com/go/seacrestfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/seacrest-markets/
+- Deals hub: https://propfirmdiscount.com/deals/seacrest-markets/
 
 ## Most recent deal (ended): Seacrest Markets New Year Sale: 25% OFF Any Plan + BOGO Upon Payout
 

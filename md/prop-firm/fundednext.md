@@ -1,51 +1,54 @@
 # FundedNext Discount Code
 
-The best current FundedNext discount is 10% off with code PFDC at checkout, verified by the PropFirmDiscount team in December 2026. FundedNext currently has 38 deals (36 with discount codes).
+Browse 41 tracked FundedNext promotions (39 with promo codes) — including discount code PFDC for up to 15% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+
+> Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 
 - Discount code: PFDC
-- Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: up to 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundedNext
-- Deal last verified: 2026-12-05
-- Trustpilot score: 4.5/5 (86705 reviews)
+- Deal last verified: 2026-12-21
+- Trustpilot score: 4.5/5 (87001 reviews)
 - Official web: fundednext.com
 - Email: support@fundednext.com
 - Address: Office no. 7, AI Robotics HUB, C1 Building, AFZ,, Ajman, U.A.E.
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/fundednext
 - Firm page: https://propfirmdiscount.com/prop-firm/fundednext/
+- Deals hub: https://propfirmdiscount.com/deals/fundednext/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## FundedNext challenge account pricing
 
-The FundedNext discount code PFDC offers 10% off eligible accounts. Select your account type and size below to view the discounted price.
+The FundedNext discount code PFDC offers up to 15% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 35 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Stellar 2-Step | $6K | $59.99 | $55.79 | 7% off | PFDC |
-| Forex/CFD | Stellar 2-Step | $15K | $119.99 | $111.59 | 7% off | PFDC |
-| Forex/CFD | Stellar 2-Step | $25K | $199.99 | $185.99 | 7% off | PFDC |
-| Forex/CFD | Stellar 2-Step | $50K | $299.99 | $278.99 | 7% off | PFDC |
-| Forex/CFD | Stellar 2-Step | $100K | $549.99 | $511.49 | 7% off | PFDC |
-| Forex/CFD | Stellar 2-Step | $200K | $1,099.99 | $1,022.99 | 7% off | PFDC |
-| Forex/CFD | Stellar 1-Step | $6K | $65.99 | $61.37 | 7% off | PFDC |
-| Forex/CFD | Stellar 1-Step | $15K | $129.99 | $120.89 | 7% off | PFDC |
-| Forex/CFD | Stellar 1-Step | $25K | $219.99 | $204.59 | 7% off | PFDC |
-| Forex/CFD | Stellar 1-Step | $50K | $329.99 | $306.89 | 7% off | PFDC |
-| Forex/CFD | Stellar 1-Step | $100K | $569.99 | $530.09 | 7% off | PFDC |
-| Forex/CFD | Stellar 1-Step | $200K | $1,099.99 | $1,022.99 | 7% off | PFDC |
-| Forex/CFD | Stellar Lite | $5K | $32.99 | $30.68 | 7% off | PFDC |
-| Forex/CFD | Stellar Lite | $10K | $59.99 | $55.79 | 7% off | PFDC |
-| Forex/CFD | Stellar Lite | $25K | $139.99 | $130.19 | 7% off | PFDC |
-| Forex/CFD | Stellar Lite | $50K | $229.99 | $213.89 | 7% off | PFDC |
-| Forex/CFD | Stellar Lite | $100K | $399.99 | $371.99 | 7% off | PFDC |
-| Forex/CFD | Stellar Lite | $200K | $798.99 | $743.06 | 7% off | PFDC |
-| Forex/CFD | Stellar Instant | $2K | $59.99 | $55.79 | 7% off | PFDC |
-| Forex/CFD | Stellar Instant | $5K | $149.99 | $139.49 | 7% off | PFDC |
-| Forex/CFD | Stellar Instant | $10K | $299.99 | $278.99 | 7% off | PFDC |
-| Forex/CFD | Stellar Instant | $20K | $599.99 | $557.99 | 7% off | PFDC |
+| Forex/CFD | Stellar 2-Step | $6K | $59.99 | $50.99 | 15% off | PFDC |
+| Forex/CFD | Stellar 2-Step | $15K | $119.99 | $101.99 | 15% off | PFDC |
+| Forex/CFD | Stellar 2-Step | $25K | $199.99 | $169.99 | 15% off | PFDC |
+| Forex/CFD | Stellar 2-Step | $50K | $299.99 | $254.99 | 15% off | PFDC |
+| Forex/CFD | Stellar 2-Step | $100K | $549.99 | $467.49 | 15% off | PFDC |
+| Forex/CFD | Stellar 2-Step | $200K | $1,099.99 | $934.99 | 15% off | PFDC |
+| Forex/CFD | Stellar 1-Step | $6K | $65.99 | $56.09 | 15% off | PFDC |
+| Forex/CFD | Stellar 1-Step | $15K | $129.99 | $110.49 | 15% off | PFDC |
+| Forex/CFD | Stellar 1-Step | $25K | $219.99 | $186.99 | 15% off | PFDC |
+| Forex/CFD | Stellar 1-Step | $50K | $329.99 | $280.49 | 15% off | PFDC |
+| Forex/CFD | Stellar 1-Step | $100K | $569.99 | $484.49 | 15% off | PFDC |
+| Forex/CFD | Stellar 1-Step | $200K | $1,099.99 | $934.99 | 15% off | PFDC |
+| Forex/CFD | Stellar Lite | $5K | $32.99 | $28.04 | 15% off | PFDC |
+| Forex/CFD | Stellar Lite | $10K | $59.99 | $50.99 | 15% off | PFDC |
+| Forex/CFD | Stellar Lite | $25K | $139.99 | $118.99 | 15% off | PFDC |
+| Forex/CFD | Stellar Lite | $50K | $229.99 | $195.49 | 15% off | PFDC |
+| Forex/CFD | Stellar Lite | $100K | $399.99 | $339.99 | 15% off | PFDC |
+| Forex/CFD | Stellar Lite | $200K | $798.99 | $679.14 | 15% off | PFDC |
+| Forex/CFD | Stellar Instant | $2K | $59.99 | $50.99 | 15% off | PFDC |
+| Forex/CFD | Stellar Instant | $5K | $149.99 | $127.49 | 15% off | PFDC |
+| Forex/CFD | Stellar Instant | $10K | $299.99 | $254.99 | 15% off | PFDC |
+| Forex/CFD | Stellar Instant | $20K | $599.99 | $509.99 | 15% off | PFDC |
 | Forex/CFD | Unbound (FNL:007) | $25K | $199.99 | $194.99 | $5 off | PFDC |
 | Futures | Flex | $50K | $141.99 | $74.99 | $67 off | PFDC |
 | Futures | Flex | $100K | $273.99 | $144.99 | $129 off | PFDC |
@@ -56,47 +59,45 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 | Futures | Rapid Daily | $25K | $125.99 | $64.99 | $61 off | PFDC |
 | Futures | Rapid Daily | $50K | $299.99 | $149.99 | $150 off | PFDC |
 | Futures | Rapid Daily | $100K | $483.99 | $249.99 | $234 off | PFDC |
-| Futures | Futures Direct | $50K | $284.99 | $149.99 | $135 off | PFDC |
-| Futures | Futures Direct | $100K | $584.99 | $309.99 | $275 off | PFDC |
-| Futures | Futures Direct | $150K | $754.99 | $399.99 | $355 off | PFDC |
+| Futures | Futures Direct | $50K | $249.99 | $129.99 | $120 off | PFDC |
+| Futures | Futures Direct | $100K | $516.99 | $269.99 | $247 off | PFDC |
+| Futures | Futures Direct | $150K | $666.99 | $349.99 | $317 off | PFDC |
 
-## Most recent deal (ended): FundedNext Stellar Instant Plans: Flat 40% Off
+## Current deal: FundedNext Miracle 3 Buy 1 Stellar Get 1 Free
 
-- Deal last verified: 2026-12-05
-- Deal ends: Ended
-- Discount: 40% Off
-- Applied to: Stellar Instant plans (2K, 5K, 10K and 20K)
-- Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/
+- Deal last verified: 2026-12-21
+- Deal ends: 2026-12-22
+- Discount: Buy 1 Get 1
+- Discount code: PFDC
+- Applied to: Stellar Plan, Christmas Miracle 3, Double Up add-ons disabled, resets excluded, US available
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/
 
 ## FundedNext deal FAQ
 
-**What discount does FundedNext offer on Stellar Instant plans in this promotion?**
+**What does FundedNext Miracle 3 include?**
 
-The Stellar Dual Offers include a flat 40% off Stellar Instant plans, at the same rate on every covered size. The sizes covered run from 2K through 5K and 10K up to 20K.
+Buy 1 Stellar Plan Get 1 Free for 24 hours, conditional on the stated terms, ending 22 December 2026.
 
-**Does the discount change the trading rules on a FundedNext Stellar Instant account?**
+**Is the free account the same size and type?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+That is not stated in the supplied terms, so confirm the free account shown at checkout before paying.
 
-**How do I apply the FundedNext deal code for the Instant offer?**
+**Are resets or Double Up add-ons included?**
 
-Choose the Stellar Instant plan, enter the deal code at checkout and check the reduced total before paying. The reduction is applied at checkout, so the lower price should show in the total before you confirm.
+No. The offer is not valid on resets and Double Up add-ons are disabled.
 
-**How many times can the FundedNext Instant offer be used?**
+**Is there a use limit?**
 
-The offer allows a maximum of 5 redemptions per user. It is available to new and existing users, including Global and USA traders and it does not apply to resets.
+Use is unlimited subject to maximum allocation.
 
-**Is the Double-Up add-on available during the Stellar Dual Offers?**
+**Is Miracle 3 available in the US?**
 
-No. The Double-Up add-on is disabled during both offers in the Stellar Dual Offers.
+Yes, with prices that may vary.
 
-**When does the FundedNext Instant offer end?**
+**What is the FundedNext Trustpilot rating?**
 
-No end date is stated for the offer and conditions apply. The terms shown at checkout are the ones that govern a purchase.
-
-**Does FundedNext have a working discount code?**
-
-Alongside this promotion, FundedNext has an exclusive code, PFDC, that is always active and occasionally applied at the highest available rate. It takes {PFD_AFF_DISCOUNT} off at checkout on its own terms, separate from the 40% Instant rate in this offer.
+4.5/5 from 87,001 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -104,6 +105,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | FundedNext Miracle 3 Buy 1 Stellar Get 1 Free | Buy 1 Get 1 | 2026-12-22 | Christmas | PFDC | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/ |
+| 2026-12-19 | FundedNext 15% Off Challenge Christmas Miracle 2 | 15% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/ |
+| 2026-12-19 | FundedNext 15% Off All Plans Christmas Miracle 1 | 15% Off | 2026-12-20 (ended) | Christmas | - | https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/ |
 | 2026-12-05 | FundedNext Stellar Instant Plans: Flat 40% Off | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/ |
 | 2026-12-05 | FundedNext Stellar Challenge: Up to 41% Off Accounts | 41% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/ |
 | 2026-12-01 | FundedNext Up to 41% Off Stellar Challenge Accounts | 41% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/ |

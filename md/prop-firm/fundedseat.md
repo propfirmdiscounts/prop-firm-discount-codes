@@ -2,7 +2,7 @@
 
 FundedSeat currently lists 14 deals with discount code. Compare available promotions below to find the latest savings on FundedSeat challenge accounts, checked September 2026 by the PropFirmDiscount team.
 
-> Funding Traders – Daily Payouts, withdraw from day one.
+> Account structure takes centre stage in this FundedSeat profile: company information, contact details and trader reviews, then regular challenge fees by account type and size. Forex/CFD routes include 1 Step Daily, Daily Ultra and Sprint evaluations plus Instant Funding Direct and Bolt accounts, with profit target, drawdown, consistency, profit split and payout timing shown for every plan. Check the separate FundedSeat deals page for whether anything is currently tracked.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -17,6 +17,7 @@ FundedSeat currently lists 14 deals with discount code. Compare available promot
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundedseat
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedseat/
+- Deals hub: https://propfirmdiscount.com/deals/fundedseat/
 
 ## FundedSeat challenge account pricing
 

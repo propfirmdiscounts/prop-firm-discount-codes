@@ -2,15 +2,18 @@
 
 Blueberry Futures currently lists 6 deals with discount code. Compare available promotions below to find the latest savings on Blueberry Futures challenge accounts, checked April 2026 by the PropFirmDiscount team.
 
+> Blueberry Futures offers Ascent and Accelerated futures evaluations that differ mainly in how drawdown is measured, with end-of-day or trailing options on a monthly basis. This profile pairs company information, contact details and trader reviews with regular fees by account type and size, plus per-plan profit target, consistency, profit split and payout rules for each drawdown style. Any deal history sits on the separate Blueberry Futures deals page.
+
 - Prop firm: Blueberry Futures
 - Deal last verified: 2026-04-27
-- Trustpilot score: 4.5/5 (3305 reviews)
+- Trustpilot score: 4.4/5 (3299 reviews)
 - Official web: blueberryfutures.com
 - Email: support@blueberrymarkets.com
 - Address: Suite 701, Level 7/107 Mount Street, North Sydney, 2060, Australia
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/blueberryfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/blueberry-futures/
+- Deals hub: https://propfirmdiscount.com/deals/blueberry-futures/
 
 ## Blueberry Futures challenge account pricing
 

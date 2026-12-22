@@ -1,6 +1,8 @@
 # TX3 Funding Discount Code
 
-The best current TX3 Funding discount is 25% off with code PFD1 at checkout, verified by the PropFirmDiscount team in December 2026. TX3 Funding currently has 68 deals (66 with discount codes).
+Browse 68 tracked TX3 Funding promotions (66 with promo codes) — including discount code PFD1 for 25% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+
+> TX3 Funding spans Forex/CFD and futures, and this profile organises its company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro evaluations sit alongside futures Instant, Core and Prestige accounts, with per-plan profit target, drawdown, consistency, profit split and payout rules to compare before entering. Current deals and discount codes are listed on the separate TX3 Funding deals page.
 
 - Discount code: PFD1
 - Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -14,6 +16,7 @@ The best current TX3 Funding discount is 25% off with code PFD1 at checkout, ver
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/tx3funding
 - Firm page: https://propfirmdiscount.com/prop-firm/tx3-funding/
+- Deals hub: https://propfirmdiscount.com/deals/tx3-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## TX3 Funding challenge account pricing

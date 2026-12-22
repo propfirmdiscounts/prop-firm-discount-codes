@@ -1,21 +1,22 @@
 # Atlas Funded Discount Code
 
-The best current Atlas Funded discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Atlas Funded currently has 49 deals with discount codes.
+Browse 49 tracked Atlas Funded promotions with promo codes — including discount code PFD for 50% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
-> At Atlas Funded, we provide a platform where skilled, disciplined traders can transform talent into long-term opportunity. Our mission is simple: to fund the next generation of smart, strategic traders — and to do it with transparency, accountability, and real support. We believe trading success isn’t just about strategy — it’s about access. That’s why we offer capital to traders who prove they can manage risk, maintain consistency, and perform under pressure. Whether you're a short-term scalper or a swing trader with a long view, Atlas Funded gives you the structure to grow and the capital to scale. Our programs are designed with real traders in mind — no gimmicks, no hidden rules, just a clear path to payouts and progression. From our fair challenge models to fast scaling plans, we’re here to reward performance, not perfection. Join a global community of focused, funded traders who are rewriting what’s possible. With Atlas Funded behind you, you’re not just taking trades — you're building a future.
+> Spanning Forex/CFD and futures, Atlas Funded is profiled here with company information, contact details and trader reviews, then official regular fees by market, account type and size. Instant, Access, one-step and two-step evaluations cover the CFD side, while Atlas Standard, Apex, Daily and Direct routes serve futures traders, each with profit target, drawdown, consistency and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Atlas Funded deals page.
 
 - Discount code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Atlas Funded
 - Deal last verified: 2026-12-15
-- Trustpilot score: 3.8/5 (2543 reviews)
+- Trustpilot score: 3.8/5 (2559 reviews)
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
 - Address: Building A1, Dubai Business Park, Dubai, United Arab Emirates, U.A.E.
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/atlasfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/atlas-funded/
+- Deals hub: https://propfirmdiscount.com/deals/atlas-funded/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Atlas Funded challenge account pricing

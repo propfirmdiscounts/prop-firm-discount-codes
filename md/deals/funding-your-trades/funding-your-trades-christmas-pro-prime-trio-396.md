@@ -1,18 +1,17 @@
 # Funding Your Trades Christmas 50% Off Pro Prime Trio
 
-Funding Your Trades is offering 50% off.
+Funding Your Trades was offering 50% off.
 
 > Funding Your Trades Christmas bundle, checked 14 Dec 2026, gives three $200K 2-Step Pro Prime accounts for $396 instead of $792, auto-applied.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-14
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: Funding Your Trades
 - Firm page: https://propfirmdiscount.com/prop-firm/funding-your-trades/
 - Summary: Checked 14 Dec 2026, Funding Your Trades bundles three $200K 2-Step Pro Prime accounts for $396 this Christmas, while exclusive code PFD (2% Off) remains separately available for traders.
 - Discount: 50% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: $200K 2-Step Pro Prime three-account bundle
 - Deal url: https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/
 

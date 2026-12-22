@@ -2,7 +2,7 @@
 
 Unlock Black Friday prop firm discounts with heavily reduced evaluation fees, exclusive trading deals, and limited-time offers. Take advantage of the biggest trading promotions of the year.
 
-As of 2026-11-27, the biggest offers: 65% OFF with code SPECIAL at Finotive Futures, 60% OFF at Plutus Trade Base, 60% OFF with code BLACK60 at OFP Funding, 50% OFF with code BOGO50 at Alpha Futures, and 50% OFF with code BLACKRUSH50 at BullRush Prop.
+As of 2026-12-04, the biggest offers this month: 65% OFF with code SPECIAL at Finotive Futures, 60% OFF at Plutus Trade Base, and 60% OFF with code BLACK60 at OFP Funding.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
@@ -35,6 +35,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-26 | TX3 Funding | TX3 Funding Black Friday: 50% Off Instant & 1 Phase | 50% OFF | 2026-11-30 23:59 (ended) | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-instant-1-phase/ |
 | 2026-11-26 | FTUK | FTUK Black Friday: 50% Off All Instant Plans + BOGO | 50% OFF | 2026-11-26 19:00 (ended) | - | https://propfirmdiscount.com/deals/ftuk/ftuk-black-friday-50-off-all-instant-plans-bogo/ |
 | 2026-11-26 | Forexive | Forexive Black Friday: 25% Off 1-Step & 2-Step Challenges | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/ |
-| 2026-11-26 | E8 Markets | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% OFF | 2026-12-02 (ended) | PFDC | https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/ |
+| 2026-11-26 | E8 Markets | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% OFF | 2026-12-02 (ended) | PFDC | https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-50-off-perpetual-futures/ |
 | 2026-11-25 | Phoenix Trader Funding | Phoenix Trader Funding: 40% Off Daily and Spark (code PFD) | 40% OFF | 2026-12-12 17:59 (ended) | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/ |
 | 2026-11-25 | Earn2Trade | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% OFF | 2026-11-29 (ended) | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |

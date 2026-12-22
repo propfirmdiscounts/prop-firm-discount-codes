@@ -1,6 +1,6 @@
 # E8 Markets Discount Code
 
-Browse 22 tracked E8 Markets promotions with promo codes — including exclusive code PFDC for up to 53% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+Browse 22 tracked E8 Markets promotions with promo codes — including discount code PFDC for up to 53% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
 > This E8 Markets profile brings together company information and contact details, trader reviews, and official regular challenge fees across Forex/CFD, perpetuals and futures. E8 One, Pro and Classic evaluations sit alongside Signature and Zero futures routes, with per-plan profit target, drawdown, consistency, profit split and payout rules beside each account size, so traders can compare entry fee against the rules that govern the account. Current deals and discount codes are listed on the separate E8 Markets deals page.
 
@@ -108,7 +108,7 @@ $188 instead of $288 at 35% Off, saving $100.
 
 **Which code applies at checkout?**
 
-Discount code PFDC ({PFD_AFF_DISCOUNT} Off) is the standing code readers can use.
+Discount code PFDC (up to 53% Off) is the standing code readers can use.
 
 **Does the lower price change account rules?**
 

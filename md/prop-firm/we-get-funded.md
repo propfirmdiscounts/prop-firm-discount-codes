@@ -2,7 +2,7 @@
 
 We Get Funded currently lists 24 deals with discount code. Compare available promotions below to find the latest savings on We Get Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> WeGetFunded is an innovative French prop firm, created by Traders for Traders. We offer a unique experience, combining flexibility and growth opportunities tailored to every trader profile. Our challenges, available in one step or two steps, are accessible on a modern and responsive platform, ensuring optimal conditions for your progress. Additionally, we offer the possibility to be funded up to $800,000. Join a dynamic community and take the next step in your trading journey with WeGetFunded.
+> French firm We Get Funded is set out here through its company information, contact details, trader reviews and regular Forex/CFD challenge fees by account type and size. The 1 Step, 2 Step and Instant Funded routes differ in assessment length and the activation step due on funding, so per-plan profit target, drawdown, consistency, profit split and payout rules matter alongside entry fee. Current deals and discount codes are listed on the separate We Get Funded deals page.
 
 - Prop firm: We Get Funded
 - Deal last verified: 2026-12-08
@@ -13,6 +13,7 @@ We Get Funded currently lists 24 deals with discount code. Compare available pro
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/wegetfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/we-get-funded/
+- Deals hub: https://propfirmdiscount.com/deals/we-get-funded/
 
 ## We Get Funded challenge account pricing
 

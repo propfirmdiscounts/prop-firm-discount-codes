@@ -1,21 +1,22 @@
 # Instant Funding Discount Code
 
-The best current Instant Funding discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Instant Funding currently has 53 deals (51 with discount codes).
+Browse 54 tracked Instant Funding promotions (52 with promo codes) — including discount code PFD for 20% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns. By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
+> Instant accounts are only part of the story at Instant Funding, so this profile maps the full range: company information, contact details and trader reviews, plus regular fees by account type and size. Instant Funding Lite and Pro, IF Micro Lite and Pro, One-Phase Lite and Pro, Evolve and Activation routes serve Forex/CFD traders, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Instant Funding deals page.
 
 - Discount code: PFD
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Instant Funding
-- Deal last verified: 2026-12-17
-- Trustpilot score: 2.8/5 (4382 reviews)
+- Deal last verified: 2026-12-21
+- Trustpilot score: 2.8/5 (4380 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
 - Address: United Kingdom
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/instantfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/instant-funding/
+- Deals hub: https://propfirmdiscount.com/deals/instant-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Instant Funding challenge account pricing
@@ -70,37 +71,41 @@ The pricing table covers 43 account options across the Forex/CFD market. Prices 
 | Activation (Pass Now Pay Later) | $50K | $417 | $333.60 | 20% off | PFD |
 | Activation (Pass Now Pay Later) | $100K | $703 | $562.40 | 20% off | PFD |
 
-## Current deal: Instant Funding 40% Off Festive Final Ticket
+## Current deal: Instant Funding Evolve 20% Off Christmas
 
-- Deal last verified: 2026-12-17
-- Deal ends: 2026-12-24
-- Discount: 40% Off
-- Discount code: JOY8
-- Applied to: All programmes except PNPL and Evolve
+- Deal last verified: 2026-12-21
+- Deal ends: Limited time
+- Discount: 20% Off
+- Discount code: EVOLVE20
+- Applied to: Evolve $10K, $25K, $50K, Christmas
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/
+- Deal url: https://propfirmdiscount.com/deals/instant-funding/instant-funding-evolve-20-off-christmas/
 
 ## Instant Funding deal FAQ
 
-**What does the Instant Funding final festive offer cover?**
+**What does the Instant Funding Christmas Evolve offer cover?**
 
-It covers all programmes at 40% Off except PNPL and Evolve, as Festive Offer No. 15, the final ticket in the series.
+20% Off Evolve $10K, $25K and $50K accounts, taking entry to $39.20, $55.20 and $79.20.
 
-**How long does the window run?**
+**When does the Evolve Christmas pricing end?**
 
-It runs until 24 December 2026. The firm states there is no new ticket tomorrow, so this closing offer stays open to that date.
+No end date is stated in the supplied terms.
 
-**Are there any limits at checkout?**
+**Does the saving change Evolve trading rules?**
 
-One promo code applies per order. Confirm the 40% Off reduction shows in the total before completing payment.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**Which programmes are excluded?**
+**How does this compare with earlier festive pricing?**
 
-PNPL and Evolve are excluded from this rate. Every other programme is in scope, subject to account rules and payout requirements.
+An earlier festive ticket reached 40% Off more broadly. This offer is narrower and focused on Evolve.
 
-**Does the discount change trading rules?**
+**Which Evolve size saves most in dollar terms?**
 
-No. It lowers entry fee only; account rules, drawdown limits and payout requirements stay as set and trading takes place in a simulated environment.
+The $50K account, where entry falls from $99 to $79.20, saving $19.80.
+
+**What is the Instant Funding Trustpilot rating?**
+
+2.8/5 from 4,382 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -108,6 +113,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Instant Funding Evolve 20% Off Christmas | 20% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-evolve-20-off-christmas/ |
 | 2026-12-17 | Instant Funding 40% Off Festive Final Ticket | 40% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/ |
 | 2026-12-16 | Instant Funding 20% Off PNPL Step 2 Activation | 20% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/ |
 | 2026-12-15 | Instant Funding Micro Pro and Lite 40% Off | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/ |

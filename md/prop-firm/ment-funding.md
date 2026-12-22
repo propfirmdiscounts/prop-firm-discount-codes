@@ -2,17 +2,18 @@
 
 Ment Funding currently lists 34 deals with discount code. Compare available promotions below to find the latest savings on Ment Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Serious Funding for Serious Traders. Best 1-step model in the entire industry. Looking for high end traders that understand risk management. Get funded in 1-step as a good trader.
+> A single-step evaluation across three markets is the core of Ment Funding, presented here through company information, contact details, trader reviews and regular fees by market, account type and size. The same 1-Step structure covers Forex and CFD plus futures accounts, while stock traders get a trailing variant, so profit target, drawdown, consistency and payout rules can be weighed market by market before committing. Current deals and discount codes are listed on the separate Ment Funding deals page.
 
 - Prop firm: Ment Funding
 - Deal last verified: 2026-12-16
-- Trustpilot score: 4.6/5 (241 reviews)
+- Trustpilot score: 4.7/5 (244 reviews)
 - Official web: mentfunding.com
-- Email: mentfunding@propaccount.com
+- Email: support@mentfunding.com
 - Address: 5900 Balcones Drive Suite, Austin, 78731, United States
 - Market type: Forex/CFD, Futures, Stocks
 - Active deal url: https://propfirmdiscount.com/go/mentfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/ment-funding/
+- Deals hub: https://propfirmdiscount.com/deals/ment-funding/
 
 ## Ment Funding challenge account pricing
 

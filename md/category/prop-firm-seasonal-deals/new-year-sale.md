@@ -1,13 +1,16 @@
 # New Year's Eve Prop Firm Discount & Coupon Hub Prop Firm Deals (2026)
 
-New year prop firm promos: 79 January discount codes from 47 firms on evaluations, resets and challenge bundles — the offers traders reach for when a funded account is the resolution that sticks. Newest deals first.
+New year prop firm promos: 82 January discount codes from 48 firms on evaluations, resets and challenge bundles — the offers traders reach for when a funded account is the resolution that sticks. Newest deals first.
 
-As of 2026-01-22, the biggest offers: 90% OFF with code NYBOGO at Upcomers, 60% OFF with code GALLOP60 at PipFarm, 45% OFF with code JAN45 at FundYourFX, 40% OFF with code JAN40 at FundYourFX, and 32% OFF with code PFD at FundingTraders.
+As of 2026-12-21, the biggest offers this month: 90% OFF with code NYBOGO at Upcomers, 60% OFF with code GALLOP60 at PipFarm, and 55% OFF with code CSV at Goat Funded Trader.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 50% Off Evaluations (code CSV) | 50% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/ |
+| 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 55% Off Instant (code CSV) | 55% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/ |
+| 2026-12-19 | Dominion Funding | Dominion Funding 25% Off Plus Free Second Account | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/ |
 | 2026-02-20 | Phidias Propfirm | Phidias Propfirm $30 Entry Fee for 10K Drawdown Challenge (code PFD) | Only $30 | Ended | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/30-entry-fee-10k-drawdown-challenge-new-year-edition/ |
 | 2026-02-18 | PipFarm | PipFarm Lunar New Year: 60% Off One-Stage Challenges | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-lunar-new-year-60-off/ |
 | 2026-02-17 | FXIFY | FXIFY Chinese New Year Sale: 28% Off Programs + Free Addons | 28% OFF | Ended | - | https://propfirmdiscount.com/deals/fxify/fxify-chinese-new-year-28-off-free-addons/ |

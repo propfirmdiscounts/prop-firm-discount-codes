@@ -2,15 +2,18 @@
 
 OFP Funding currently lists 60 deals (59 with discount codes). Compare available promotions below to find the latest savings on OFP Funding challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
+> Instant funding is the whole model at OFP Funding, and this page sets out the company profile, contact details and trader reviews before the regular fee table by account type and size. Lite, Classic and Plus accounts cover a broad spread of Forex and CFD account sizes, with drawdown limits, consistency requirements, profit split and payout terms listed per plan so the cost of skipping an evaluation is clear. Current deals and discount codes are listed on the separate OFP Funding deals page.
+
 - Prop firm: OFP Funding
 - Deal last verified: 2026-11-27
-- Trustpilot score: 2.2/5 (4474 reviews)
+- Trustpilot score: 2.2/5 (4479 reviews)
 - Official web: ofpfunding.com
 - Email: support@ofpfunding.com
 - Address: United Kingdom
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/ofpfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/ofp-funding/
+- Deals hub: https://propfirmdiscount.com/deals/ofp-funding/
 
 ## OFP Funding challenge account pricing
 

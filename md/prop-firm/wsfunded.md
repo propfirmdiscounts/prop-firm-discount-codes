@@ -2,17 +2,18 @@
 
 WSFunded currently lists 70 deals with discount code. Compare available promotions below to find the latest savings on WSFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Wall Street Funded offers the most modern and up-to-date platforms in the market for Forex. We have 3 evaluation account models: Rapid (1 phase), Classic (2 phases), and Ultra (2 phases). Our rules are transparent and real. You can increase up to a 90% Profit Split and scale your account up to $2,000,000, providing great opportunities in the forex markets. One of the advantages of Wall Street Funded is payouts every 10 days, allowing you to withdraw up to 3 times a month. We process payments quickly. HERE YOU HAVE YOUR TRUSTED PROP FIRM.l
+> Wall Street Funded trades as WSFunded across Forex/CFD and futures, with company information, contact details, trader reviews and regular fees by market, account type and size gathered on this profile. Flash, Instant, Power, 1 Step and 2 Step accounts cover the CFD side, Flex and Sprint cover futures, and every plan shows profit target, drawdown, consistency, profit split and payout rules. Current deals and discount codes are listed on the separate WSFunded deals page.
 
 - Prop firm: WSFunded
 - Deal last verified: 2026-12-15
-- Trustpilot score: 4.2/5 (5402 reviews)
+- Trustpilot score: 4.2/5 (5427 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
 - Address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates, Dubai, AD500, U.A.E.
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/wsfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/wsfunded/
+- Deals hub: https://propfirmdiscount.com/deals/wsfunded/
 
 ## WSFunded challenge account pricing
 

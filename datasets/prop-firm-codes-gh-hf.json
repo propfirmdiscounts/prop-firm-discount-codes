@@ -4,7 +4,9 @@
         "slug": "blue-guardian-futures",
         "code": "PFD",
         "discount": "40%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 12225,
@@ -26,6 +28,7 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/blueguardianfutures",
         "archive_url": "https://propfirmdiscount.com/prop-firm/blue-guardian-futures/",
+        "deals_url": "https://propfirmdiscount.com/deals/blue-guardian-futures/",
         "trustpilot_score": 3.6,
         "trustpilot_reviews": 1506,
         "trustpilot_url": "https://www.trustpilot.com/review/blueguardianfutures.com",
@@ -37,7 +40,9 @@
         "slug": "crypto-fund-trader",
         "code": "platinum5",
         "discount": "5%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Crypto",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13901,
@@ -48,7 +53,7 @@
                 "All Accounts, Christmas Roulette, Spin Tomorrow Per Account"
             ],
             "date_published": "2026-12-17",
-            "date_exp": "2026-12-17",
+            "date_exp": "2026-12-17 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/"
         },
@@ -59,39 +64,43 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader",
         "archive_url": "https://propfirmdiscount.com/prop-firm/crypto-fund-trader/",
+        "deals_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/",
         "trustpilot_score": 4.2,
-        "trustpilot_reviews": 1127,
+        "trustpilot_reviews": 1131,
         "trustpilot_url": "https://www.trustpilot.com/review/cryptofundtrader.com",
-        "description": "",
+        "description": "Crypto Fund Trader is profiled here with company information, contact details and trader reviews, followed by official regular fees for its simulated evaluations by account type and size. The 1 Phase and 2 Phases challenges span crypto pairs alongside forex, indices, commodities and stocks through routes such as Bybit, MetaTrader 5 and Match-Trader, with profit target, drawdown, consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Crypto Fund Trader deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2024/11/Crypto-Fund-Trader-Logo_2-min.jpg"
     },
     {
         "prop_firm": "E8 Markets",
-        "slug": "e8-funding",
+        "slug": "e8-markets",
         "code": "PFDC",
-        "discount": "50%",
+        "discount": "53%",
+        "discount_up_to": 1,
         "is_global": 1,
+        "market_type": "Forex/CFD, Perps, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13596,
-            "title": "Black Friday Sale Extended With Up To 53% Off",
+            "deal_id": 13920,
+            "title": "Up to 53% Off Christmas Prices",
             "offer_type": "coupon",
             "discount_value": "53%",
             "scope": [
-                "E8 Challenges, E8 Classic, Evaluation Accounts"
+                "Perpetual One And Pro, Forex One And Pro And E8 Classic Accounts"
             ],
-            "date_published": "2026-12-03",
-            "date_exp": "2026-12-10 (ended)",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/"
+            "date_published": "2026-12-19",
+            "date_exp": "2026-12-31",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/"
         },
         "deal_count": {
-            "total": 21,
-            "this_year": 17,
+            "total": 22,
+            "this_year": 18,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/e8funding",
-        "archive_url": "https://propfirmdiscount.com/prop-firm/e8-funding/",
+        "archive_url": "https://propfirmdiscount.com/prop-firm/e8-markets/",
+        "deals_url": "https://propfirmdiscount.com/deals/e8-markets/",
         "trustpilot_score": 3.9,
         "trustpilot_reviews": 3309,
         "trustpilot_url": "https://www.trustpilot.com/review/e8markets.com",
@@ -103,7 +112,9 @@
         "slug": "finotive-funding",
         "code": "PFDC",
         "discount": "65%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13829,
@@ -125,8 +136,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/finotivefunding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/finotive-funding/",
+        "deals_url": "https://propfirmdiscount.com/deals/finotive-funding/",
         "trustpilot_score": 3.3,
-        "trustpilot_reviews": 1118,
+        "trustpilot_reviews": 1120,
         "trustpilot_url": "https://www.trustpilot.com/review/finotivefunding.com",
         "description": "Finotive Funding is a next-generation proprietary trading firm built for serious traders who want real opportunity.\nWe provide funded trading accounts where traders can prove their skills, access real capital, and keep up to 100% of their profits.\nOur mission is simple \u2014 to build the fairest, most transparent, and most flexible funding model in the industry.\nWith static drawdown, on-demand payouts, no hidden rules, and weekly withdrawals, we\u2019ve redefined what traders can expect from a prop firm.\nSince 2021, Finotive Funding has paid out millions of dollars to traders worldwide and continues to lead the way in technology, transparency, and trader support.\nEvery account is supported by our in-house dashboard, advanced risk tools, and a dedicated global team that genuinely cares about trader success.\nTrade fairly. Trade freely. Trade Finotive.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/finotive_funding_logo.jpg"
@@ -136,7 +148,9 @@
         "slug": "funded-trading-plus",
         "code": "PFD",
         "discount": "20%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13904,
@@ -158,6 +172,7 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedtradingplus",
         "archive_url": "https://propfirmdiscount.com/prop-firm/funded-trading-plus/",
+        "deals_url": "https://propfirmdiscount.com/deals/funded-trading-plus/",
         "trustpilot_score": 3.8,
         "trustpilot_reviews": 2682,
         "trustpilot_url": "https://www.trustpilot.com/review/fundedtradingplus.com",
@@ -169,7 +184,9 @@
         "slug": "qt-funded",
         "code": "PFDDEAL",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Perps",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13871,
@@ -191,6 +208,7 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/qtfunded",
         "archive_url": "https://propfirmdiscount.com/prop-firm/qt-funded/",
+        "deals_url": "https://propfirmdiscount.com/deals/qt-funded/",
         "trustpilot_score": 3.4,
         "trustpilot_reviews": 13460,
         "trustpilot_url": "https://www.trustpilot.com/review/quanttekel.com",
@@ -202,7 +220,9 @@
         "slug": "equity-edge",
         "code": "PFD",
         "discount": "20%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13573,
@@ -224,8 +244,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/equityedge",
         "archive_url": "https://propfirmdiscount.com/prop-firm/equity-edge/",
+        "deals_url": "https://propfirmdiscount.com/deals/equity-edge/",
         "trustpilot_score": 4.2,
-        "trustpilot_reviews": 2961,
+        "trustpilot_reviews": 2999,
         "trustpilot_url": "https://www.trustpilot.com/review/equityedge.io",
         "description": "Equity Edge Ltd., proudly based in Saint Lucia, is a dynamic prop trading firm dedicated to empowering traders with the virtual capital, tools, and insights they need to thrive in today\u2019s fast-paced markets. Established with a vision to democratize trading, we provide access to simulated accounts ranging from $2,500 to $100,000, enabling our community to test strategies and maximize profits without personal financial risk. Our innovative platform, backed by cutting-edge technology, supports real-time data analysis and seamless execution, making us a go-to choice for serious traders.\nWhat sets us apart is our strategic partnership with top social media influencers, who bring market trends and opportunities directly to our audience. Through engaging content on X, Instagram, TikTok, YouTube, and beyond, our affiliates amplify our reach, connecting with a global network of aspiring traders. We foster a transparent, trader-first culture, ensuring clear communication and fair practices\u2014our commitment to integrity is at the heart of every deal.\nJoin our growing community, where collaboration meets opportunity. Whether you\u2019re scaling your trading career or exploring new revenue streams as an influencer, Equity Edge Ltd. offers the resources and support to succeed. With a team passionate about financial empowerment, we\u2019re here to help you elevate your game. Discover the edge today and see why traders trust us to shape their future. Have questions? Our support team is ready to assist via email, live chat or Discord. Let\u2019s build your success together!",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/equityedge_logo_1.jpg"
@@ -235,30 +256,33 @@
         "slug": "fundingtraders",
         "code": "PFD",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13851,
-            "title": "Green Monday Window Five Bundle",
+            "deal_id": 13918,
+            "title": "$5K Instant Funded Only $25",
             "offer_type": "coupon",
-            "discount_value": "50%",
+            "discount_value": "Only $25",
             "scope": [
-                "Every Challenge; 100% Profit Split, 200% Refund Rate, 300% Cashback In Ft Points"
+                "$5K Instant Funded Account, No Evaluation"
             ],
-            "date_published": "2026-12-14",
-            "date_exp": "2026-12-15 (ended)",
+            "date_published": "2026-12-19",
+            "date_exp": "2026-12-31",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/"
+            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/"
         },
         "deal_count": {
-            "total": 104,
-            "this_year": 80,
+            "total": 106,
+            "this_year": 82,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
         "archive_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+        "deals_url": "https://propfirmdiscount.com/deals/fundingtraders/",
         "trustpilot_score": 2.9,
-        "trustpilot_reviews": 3291,
+        "trustpilot_reviews": 3296,
         "trustpilot_url": "https://www.trustpilot.com/review/fundingtraders.com",
         "description": "FundingTraders is the best prop firm for serious traders that want to monetize their trading. We offer evaluation services for all types of traders. Our evaluations are designed to make you a professional trader and build a lifelong skill that you can take anywhere.\nLed by a veteran Wall Street Trader.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/11/funding-traders-logo_2.jpg"
@@ -268,30 +292,33 @@
         "slug": "instant-funding",
         "code": "PFD",
         "discount": "20%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13891,
-            "title": "40% Off Eligible Programmes Festive",
+            "deal_id": 13965,
+            "title": "Christmas Evolve Entry 20% Off",
             "offer_type": "coupon",
-            "discount_value": "40%",
+            "discount_value": "20%",
             "scope": [
-                "All Programmes Except Pnpl And Evolve"
+                "Evolve $10K, $25K, $50K, Christmas"
             ],
-            "date_published": "2026-12-17",
-            "date_exp": "2026-12-24",
+            "date_published": "2026-12-21",
+            "date_exp": "Limited time",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/"
+            "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-evolve-20-off-christmas/"
         },
         "deal_count": {
-            "total": 53,
-            "this_year": 47,
+            "total": 54,
+            "this_year": 48,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/instantfunding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/instant-funding/",
+        "deals_url": "https://propfirmdiscount.com/deals/instant-funding/",
         "trustpilot_score": 2.8,
-        "trustpilot_reviews": 4382,
+        "trustpilot_reviews": 4380,
         "trustpilot_url": "https://www.trustpilot.com/review/instantfunding.com",
         "description": "Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns.\nBy skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/instantfunding_logo_2.jpg"
@@ -301,7 +328,9 @@
         "slug": "tx3-funding",
         "code": "PFD1",
         "discount": "25%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13845,
@@ -323,10 +352,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/tx3funding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/tx3-funding/",
+        "deals_url": "https://propfirmdiscount.com/deals/tx3-funding/",
         "trustpilot_score": 3,
         "trustpilot_reviews": 4295,
         "trustpilot_url": "https://www.trustpilot.com/review/www.tx3funding.com",
-        "description": "",
+        "description": "TX3 Funding spans Forex/CFD and futures, and this profile organises its company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro evaluations sit alongside futures Instant, Core and Prestige accounts, with per-plan profit target, drawdown, consistency, profit split and payout rules to compare before entering. Current deals and discount codes are listed on the separate TX3 Funding deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/TX3-Funding-logo-2.jpg"
     },
     {
@@ -334,32 +364,35 @@
         "slug": "goat-funded-trader",
         "code": "CSV",
         "discount": "55%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Forex/CFD, Futures, Perps, Predictions",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13849,
-            "title": "55% Off Instant Accounts for Christmas",
+            "deal_id": 13989,
+            "title": "New Year Evaluations 50% Off",
             "offer_type": "coupon",
-            "discount_value": "55%",
+            "discount_value": "50%",
             "scope": [
-                "Instant Accounts, Christmas"
+                "1-Step Accounts, 2-Step Accounts, New Year, Fixed-Price Plans Excluded"
             ],
-            "date_published": "2026-12-15",
-            "date_exp": "2026-12-27",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/"
+            "date_published": "2026-12-21",
+            "date_exp": "Limited time",
+            "event": "New Year's Eve",
+            "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/"
         },
         "deal_count": {
-            "total": 59,
-            "this_year": 39,
+            "total": 61,
+            "this_year": 41,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/goatfunded",
         "archive_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+        "deals_url": "https://propfirmdiscount.com/deals/goat-funded-trader/",
         "trustpilot_score": 2,
-        "trustpilot_reviews": 4420,
+        "trustpilot_reviews": 4423,
         "trustpilot_url": "https://www.trustpilot.com/review/goatfundedtrader.com",
-        "description": "",
+        "description": "Four markets meet in this Goat Funded Trader profile: company information, contact details and trader reviews accompany regular challenge fees by market, account type and size. GOAT one-step and two-step evaluations, a Premium two-step route and Instant Daily, Instant GOAT and Instant Hero accounts serve Forex/CFD traders, with futures, perpetuals and predictions routes also listed, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Goat Funded Trader deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/12/Goat-Funded-Trader-logo.jpg"
     },
     {
@@ -367,7 +400,9 @@
         "slug": "fxify",
         "code": "FXIFY2WRIVW",
         "discount": "10%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Crypto",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13782,
@@ -389,43 +424,47 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fxify",
         "archive_url": "https://propfirmdiscount.com/prop-firm/fxify/",
+        "deals_url": "https://propfirmdiscount.com/deals/fxify/",
         "trustpilot_score": 4.3,
-        "trustpilot_reviews": 6860,
+        "trustpilot_reviews": 6886,
         "trustpilot_url": "https://www.trustpilot.com/review/fxify.com",
-        "description": "",
+        "description": "FXIFY offers more routes than most firms, and this profile holds them in one reference: company information, contact details and trader reviews, plus regular fees by market, account type and size. One Phase, Two Phase and Three Phase evaluations sit with Lightning, Instant Funding, Crypto routes and Pass Now, Pay Later, each carrying profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate FXIFY deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/FXIFY-logo-2.jpg"
     },
     {
         "prop_firm": "FundedNext",
         "slug": "fundednext",
         "code": "PFDC",
-        "discount": "10%",
+        "discount": "15%",
+        "discount_up_to": 1,
         "is_global": 0,
+        "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13611,
-            "title": "Stellar Instant Plans at a Flat 40% Off",
+            "deal_id": 13979,
+            "title": "Miracle 3 Stellar Buy 1 Get 1",
             "offer_type": "coupon",
-            "discount_value": "40%",
+            "discount_value": "Buy 1 Get 1",
             "scope": [
-                "Stellar Instant Plans (2K, 5K, 10K And 20K)"
+                "Stellar Plan, Christmas Miracle 3, Double Up Add-Ons Disabled, Resets Excluded, Us Available"
             ],
-            "date_published": "2026-12-05",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/"
+            "date_published": "2026-12-21",
+            "date_exp": "2026-12-22",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/"
         },
         "deal_count": {
-            "total": 38,
-            "this_year": 26,
+            "total": 41,
+            "this_year": 29,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundednext",
         "archive_url": "https://propfirmdiscount.com/prop-firm/fundednext/",
+        "deals_url": "https://propfirmdiscount.com/deals/fundednext/",
         "trustpilot_score": 4.5,
-        "trustpilot_reviews": 86705,
+        "trustpilot_reviews": 87001,
         "trustpilot_url": "https://www.trustpilot.com/review/fundednext.com",
-        "description": "",
+        "description": "Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/12/fundednext-logo.jpg"
     },
     {
@@ -433,32 +472,35 @@
         "slug": "fortraders",
         "code": "NR14VUWO42",
         "discount": "15%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Perps",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13797,
-            "title": "Classic 2-Step Weekend Pricing",
+            "deal_id": 13983,
+            "title": "Christmas Challenges 25% Off",
             "offer_type": "coupon",
-            "discount_value": "30%",
+            "discount_value": "25%",
             "scope": [
-                "Classic 2-Step Challenges, $6K-$100K"
+                "Challenges, Forex, 24/7 Trading, Christmas, Pay After Pass Excluded, Instant Excluded"
             ],
-            "date_published": "2026-12-11",
-            "date_exp": "2026-12-13 (ended)",
-            "event": "Flash Sale",
-            "post_url": "https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/"
+            "date_published": "2026-12-21",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/"
         },
         "deal_count": {
-            "total": 60,
-            "this_year": 46,
+            "total": 62,
+            "this_year": 48,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fortraders",
         "archive_url": "https://propfirmdiscount.com/prop-firm/fortraders/",
+        "deals_url": "https://propfirmdiscount.com/deals/fortraders/",
         "trustpilot_score": 4.2,
-        "trustpilot_reviews": 1904,
+        "trustpilot_reviews": 1913,
         "trustpilot_url": "https://www.trustpilot.com/review/fortraders.com",
-        "description": "",
+        "description": "Choosing between evaluation and instant access is easier with this For Traders profile in hand: company information, contact details and trader reviews sit above regular challenge fees by market, account type and size. Classic, Fast, Instant, Instant Pro and Pay After Pass routes cover Forex/CFD and perpetuals, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate For Traders deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/fortraders-logo-2.jpg"
     },
     {
@@ -466,30 +508,33 @@
         "slug": "aquafunded",
         "code": "PFD",
         "discount": "35%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Perps",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13875,
-            "title": "$2.5K Instant Account Entry For $10",
+            "deal_id": 13967,
+            "title": "Christmas Door 7: 40% Off Futures",
             "offer_type": "coupon",
-            "discount_value": "Only $10",
+            "discount_value": "40%",
             "scope": [
-                "$2,500 Instant Account"
+                "All Futures Accounts, Instant, Flex, Daily, Bolt, Christmas Door 7"
             ],
-            "date_published": "2026-12-16",
-            "date_exp": "2026-12-17",
+            "date_published": "2026-12-21",
+            "date_exp": "2026-12-21 (ended)",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/"
+            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-door-7-40-off-futures-accounts/"
         },
         "deal_count": {
-            "total": 73,
-            "this_year": 39,
+            "total": 74,
+            "this_year": 40,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/aquafunded",
         "archive_url": "https://propfirmdiscount.com/prop-firm/aquafunded/",
+        "deals_url": "https://propfirmdiscount.com/deals/aquafunded/",
         "trustpilot_score": 1.8,
-        "trustpilot_reviews": 1201,
+        "trustpilot_reviews": 1204,
         "trustpilot_url": "https://www.trustpilot.com/review/aquafunded.com",
         "description": "At AquaFunded, we\u2019re more than just a prop firm, we\u2019re your partner in creating a successful trading future. Committed to transparency and steadfast support, we empower traders with funded accounts to confidently navigate the financial markets. Join a community where expertise meets opportunity, and together, let\u2019s forge a path to lasting financial success",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/AquaFunded-logo.jpg"
@@ -499,7 +544,9 @@
         "slug": "bullwaves",
         "code": "PFD",
         "discount": "10%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13564,
@@ -521,10 +568,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/bullwaves",
         "archive_url": "https://propfirmdiscount.com/prop-firm/bullwaves/",
-        "trustpilot_score": 3.5,
-        "trustpilot_reviews": 650,
+        "deals_url": "https://propfirmdiscount.com/deals/bullwaves/",
+        "trustpilot_score": 3.4,
+        "trustpilot_reviews": 649,
         "trustpilot_url": "https://www.trustpilot.com/review/bullwaves.com",
-        "description": "",
+        "description": "Choosing between a one-phase and two-phase evaluation is the central question at Bullwaves Prime, and this profile lays out company information, contact details, trader reviews and official regular one-time Forex/CFD fees by account type and size. Both the 1 Step and 2 Step challenges also cover indices, commodities and crypto, with profit target, drawdown, minimum trading days, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Bullwaves Prime deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/Bullwaves-Prime-Logo.jpg"
     },
     {
@@ -532,7 +580,9 @@
         "slug": "super-funded",
         "code": "CHUN",
         "discount": "30%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 12674,
@@ -554,10 +604,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/superfunded",
         "archive_url": "https://propfirmdiscount.com/prop-firm/super-funded/",
+        "deals_url": "https://propfirmdiscount.com/deals/super-funded/",
         "trustpilot_score": 4.4,
         "trustpilot_reviews": 58,
         "trustpilot_url": "https://www.trustpilot.com/review/superfunded.com",
-        "description": "",
+        "description": "Super Funded now sits under the Eightcap Challenges brand for new challenges, a status detail this profile keeps visible alongside company information, contact details and trader reviews. Regular fees by account type and size cover One Phase, Two Phase and Day Trader Forex and CFD challenges, with drawdown and payout terms per plan, so readers can confirm the current route before entering any evaluation. Any deal history sits on the separate Super Funded deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2023/08/Super-Funded-min.jpg"
     },
     {
@@ -565,7 +616,9 @@
         "slug": "the-prop-trade",
         "code": "PFD",
         "discount": "20%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13799,
@@ -587,8 +640,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/theproptrade",
         "archive_url": "https://propfirmdiscount.com/prop-firm/the-prop-trade/",
-        "trustpilot_score": 3.5,
-        "trustpilot_reviews": 99,
+        "deals_url": "https://propfirmdiscount.com/deals/the-prop-trade/",
+        "trustpilot_score": 3.4,
+        "trustpilot_reviews": 100,
         "trustpilot_url": "https://www.trustpilot.com/review/theproptrade.com",
         "description": "thePropTrade has designed a distinctive one step and two-step assessment program to identify and empower skilled traders.\nAfter successfully passing the evaluation program,  you are offered to trade on thePropTrader Account with a simulated balance of up to 200,000 USD, with ability to scale up to $5 million.\nAt thePropTrade, we believe in simplicity, transparency and sustainability when it comes to our products. Our trading objectives are based on sustainable risk management principles and they allow our clients to improve their skills and build healthy trading habits.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/theproptrade-logo-2.jpg"
@@ -598,7 +652,9 @@
         "slug": "thinkcapital",
         "code": "PFD",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13833,
@@ -620,6 +676,7 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
         "archive_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+        "deals_url": "https://propfirmdiscount.com/deals/thinkcapital/",
         "trustpilot_score": 4,
         "trustpilot_reviews": 599,
         "trustpilot_url": "https://www.trustpilot.com/review/thinkcapital.com",
@@ -631,7 +688,9 @@
         "slug": "trade-the-pool",
         "code": "WWS4GW",
         "discount": "10%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Stocks",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13839,
@@ -642,7 +701,7 @@
                 "$50K And $100K Accounts"
             ],
             "date_published": "2026-12-14",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/"
         },
@@ -653,8 +712,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/tradethepool",
         "archive_url": "https://propfirmdiscount.com/prop-firm/trade-the-pool/",
+        "deals_url": "https://propfirmdiscount.com/deals/trade-the-pool/",
         "trustpilot_score": 4.5,
-        "trustpilot_reviews": 1081,
+        "trustpilot_reviews": 1097,
         "trustpilot_url": "https://www.trustpilot.com/review/tradethepool.com",
         "description": "Trade The Pool is a brand developed by Five Percent Online Ltd. the company that operates The5ers.com, a well-known and highly reputed online prop firm established in 2016.\nOur experience derived from years of specializing in the funding-traders arena. Our team is made of senior active traders, with first-hand self-experience. Living through all aspects of being a trader is what inspires us to build the best rewarding trading environment. This approach has positioned The5ers.com as a leader and most innovative company in the funding-traders online prop trading industry.\nA similar attitude toward leadership, and innovation and is presented in how we created the Trade The Pool program. Where our key value is building a mutually beneficial relationship between us and our partner traders.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/Trade-The-Pool-logo.jpg"
@@ -664,32 +724,35 @@
         "slug": "the5ers",
         "code": "NKY03MTJGM",
         "discount": "5%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 10435,
-            "title": "New Year Offer: $2.5K High Stakes Account for $12",
-            "offer_type": "deal",
-            "discount_value": "Only $12",
+            "deal_id": 13959,
+            "title": "Christmas Sale: $50K Winter Plan 20% Off",
+            "offer_type": "coupon",
+            "discount_value": "20%",
             "scope": [
-                "$2.5K High Stakes Account"
+                "$50K Winter Plan, Christmas Sale, Reward Bundle"
             ],
-            "date_published": "2025-12-22",
-            "date_exp": "Ended",
-            "event": "New Year's Eve",
-            "post_url": "https://propfirmdiscount.com/deals/the5ers/the5ers-new-year-high-stakes-deal/"
+            "date_published": "2026-12-20",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/"
         },
         "deal_count": {
-            "total": 2,
-            "this_year": 0,
+            "total": 3,
+            "this_year": 1,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/the5ers",
         "archive_url": "https://propfirmdiscount.com/prop-firm/the5ers/",
+        "deals_url": "https://propfirmdiscount.com/deals/the5ers/",
         "trustpilot_score": 4.7,
-        "trustpilot_reviews": 47798,
+        "trustpilot_reviews": 48222,
         "trustpilot_url": "https://www.trustpilot.com/review/the5ers.com",
-        "description": "",
+        "description": "The5ers profile brings company information, contact details and trader reviews together with regular challenge fees across Forex/CFD and futures, listed by account type and size. Growth, High Stakes and Bootcamp evaluations sit beside Futures Daytrade and Futures Swing routes, and each plan sets out profit target, drawdown, leverage, profit split and payout timing, giving traders a clear basis for comparing how the routes scale. Check the separate The5ers deals page for whether anything is currently tracked.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/the5ers_log.png"
     },
     {
@@ -697,7 +760,9 @@
         "slug": "breakout-prop",
         "code": "3GVKFT",
         "discount": "5%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Crypto",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13504,
@@ -719,10 +784,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/breakoutprop",
         "archive_url": "https://propfirmdiscount.com/prop-firm/breakout-prop/",
+        "deals_url": "https://propfirmdiscount.com/deals/breakout-prop/",
         "trustpilot_score": 4.6,
-        "trustpilot_reviews": 1414,
+        "trustpilot_reviews": 1423,
         "trustpilot_url": "https://www.trustpilot.com/review/breakoutprop.com",
-        "description": "",
+        "description": "Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. Its one-step Classic, Pro and Turbo challenges trade entry fee against drawdown room and trading costs in different ways, so profit target, consistency, profit split and payout rules deserve a side-by-side read before entering. Current deals and discount codes are listed on the separate Breakout Prop deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/Breakout-funded-logo-2.jpg"
     },
     {
@@ -730,7 +796,9 @@
         "slug": "funding-your-trades",
         "code": "PFD",
         "discount": "2%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13843,
@@ -741,7 +809,7 @@
                 "$200K 2-Step Pro Prime Three-Account Bundle"
             ],
             "date_published": "2026-12-14",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/"
         },
@@ -752,8 +820,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fundingyourtrades",
         "archive_url": "https://propfirmdiscount.com/prop-firm/funding-your-trades/",
-        "trustpilot_score": 3.1,
-        "trustpilot_reviews": 145,
+        "deals_url": "https://propfirmdiscount.com/deals/funding-your-trades/",
+        "trustpilot_score": 3.2,
+        "trustpilot_reviews": 150,
         "trustpilot_url": "https://www.trustpilot.com/review/fundingyourtrades.com",
         "description": "\u26a0\ufe0f Before You Judge Us by One Platform\nAt FYT, our mission is to help traders access funded capital through transparent evaluation and funding programs. Since launch, we\u2019ve supported traders worldwide, processed rewards across multiple countries, and built a strong, growing community.\nWe encourage every trader to take time to read our rules, explore our website, join our community, and ask questions before deciding. Recently, we\u2019ve faced challenges with review moderation on certain platforms, meaning some genuine reviews may not appear right away. While we respect each platform\u2019s policies, we believe no single source should define a company.\nThat\u2019s why we invite you to explore our website, social media, Discord, trader interviews, payout reports, and educational content to form your own opinion. Most importantly, if you have doubts, you can connect directly with funded FYT traders and hear their experiences firsthand.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/Funding-Your-Trades-logo-2.jpg"
@@ -762,31 +831,34 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "45%",
+        "discount": "40%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13889,
-            "title": "45% Off Zero 5-Pack Bundle",
+            "deal_id": 14009,
+            "title": "300K Reserve Christmas Day 9",
             "offer_type": "coupon",
-            "discount_value": "45%",
+            "discount_value": "300K Reserve",
             "scope": [
-                "Zero Eod, $50K Accounts, 5-Account Bundle, Christmas Day 4"
+                "300K Reserve Account, 24-Hour Window"
             ],
-            "date_published": "2026-12-17",
-            "date_exp": "2026-12-17",
+            "date_published": "2026-12-22",
+            "date_exp": "2026-12-23",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/"
+            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/"
         },
         "deal_count": {
-            "total": 39,
-            "this_year": 29,
+            "total": 45,
+            "this_year": 35,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/blueguardian",
         "archive_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+        "deals_url": "https://propfirmdiscount.com/deals/blue-guardian/",
         "trustpilot_score": 2.7,
-        "trustpilot_reviews": 2176,
+        "trustpilot_reviews": 2177,
         "trustpilot_url": "https://www.trustpilot.com/review/blueguardian.com",
         "description": "At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/09/Blue-Guardian-Logo-2.jpg"
@@ -796,7 +868,9 @@
         "slug": "top-one-futures",
         "code": "PFD",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13780,
@@ -818,10 +892,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/toponefutures",
         "archive_url": "https://propfirmdiscount.com/prop-firm/top-one-futures/",
+        "deals_url": "https://propfirmdiscount.com/deals/top-one-futures/",
         "trustpilot_score": 4.8,
-        "trustpilot_reviews": 5901,
+        "trustpilot_reviews": 5956,
         "trustpilot_url": "https://www.trustpilot.com/review/toponefutures.com",
-        "description": "",
+        "description": "Futures traders can compare Top One Futures account routes here, starting with company information and trader reviews, then regular fees by account type and size. Elite Daily and Elite Access evaluations sit beside INSTANT Sim Funded, IGNITE Instant Funding and X-Zero accounts, each carrying drawdown, consistency, contract limits and payout terms, including caps and timing, so the cost of each path to funding is clear. Current deals and discount codes are listed on the separate Top One Futures deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/Top-One-Futures-logo.jpg"
     },
     {
@@ -829,30 +904,33 @@
         "slug": "earn2trade",
         "code": "PFD",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13480,
-            "title": "Black Week: Up to 70% Off Evaluations",
+            "deal_id": 13998,
+            "title": "Access Entry 40% Off Limited Time",
             "offer_type": "coupon",
-            "discount_value": "70%",
+            "discount_value": "40%",
             "scope": [
-                "Tcp And Gau Evaluations"
+                "Access All Account Sizes $25K, $50K, $100K And $150K"
             ],
-            "date_published": "2026-11-25",
-            "date_exp": "2026-11-29 (ended)",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/"
+            "date_published": "2026-12-02",
+            "date_exp": "Ended",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/"
         },
         "deal_count": {
-            "total": 20,
-            "this_year": 13,
+            "total": 21,
+            "this_year": 14,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/earn2trade",
         "archive_url": "https://propfirmdiscount.com/prop-firm/earn2trade/",
+        "deals_url": "https://propfirmdiscount.com/deals/earn2trade/",
         "trustpilot_score": 4.5,
-        "trustpilot_reviews": 5170,
+        "trustpilot_reviews": 5173,
         "trustpilot_url": "https://www.trustpilot.com/review/www.earn2trade.com",
         "description": "Everything you need to become a professional Futures trader. Educational plans from basic to advanced and an evaluation program for getting funded by trading firms.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/Earn2Trade-logo.jpg"
@@ -862,32 +940,35 @@
         "slug": "dominion-funding",
         "code": "PFD5PC",
         "discount": "5%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13161,
-            "title": "Black Friday 40% Off Evaluations + Free Account",
+            "deal_id": 13926,
+            "title": "25% Off Accounts Plus Free Second Account",
             "offer_type": "coupon",
-            "discount_value": "40%",
+            "discount_value": "25%",
             "scope": [
-                "All Evaluations, Every Program, Every Platform"
+                "Every Account, 1-Step Lite, 2-Step Standard, Instant"
             ],
-            "date_published": "2026-11-05",
-            "date_exp": "Ended",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/"
+            "date_published": "2026-12-19",
+            "date_exp": "Limited time",
+            "event": "New Year's Eve",
+            "post_url": "https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/"
         },
         "deal_count": {
-            "total": 23,
-            "this_year": 15,
+            "total": 24,
+            "this_year": 16,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/dominionfunding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/dominion-funding/",
+        "deals_url": "https://propfirmdiscount.com/deals/dominion-funding/",
         "trustpilot_score": 2.8,
         "trustpilot_reviews": 296,
         "trustpilot_url": "https://www.trustpilot.com/review/dominionfunding.trade",
-        "description": "Join our proprietary trading firm and accelerate your trading career. We offer funding, professional challenges, and growth opportunities for traders worldwide. Forex, Commodities and Metals.",
+        "description": "Dominion Funding is presented here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its 1-Step Lite, Standard and Swing models, 2-Step Standard and Swing evaluations and Instant accounts span forex, metals, indices, commodities and crypto, with profit target, drawdown, leverage, consistency and payout rules listed for each plan before traders commit an entry fee. Current deals and discount codes are listed on the separate Dominion Funding deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/10/Dominion-Funding-logo.jpg"
     },
     {
@@ -895,7 +976,9 @@
         "slug": "funded-hero-futures",
         "code": "PFD",
         "discount": "70%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13885,
@@ -917,8 +1000,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedherofutures",
         "archive_url": "https://propfirmdiscount.com/prop-firm/funded-hero-futures/",
+        "deals_url": "https://propfirmdiscount.com/deals/funded-hero-futures/",
         "trustpilot_score": 3.8,
-        "trustpilot_reviews": 46,
+        "trustpilot_reviews": 49,
         "trustpilot_url": "https://www.trustpilot.com/review/fundedherofutures.com",
         "description": "FundedHero Futures is a futures proprietary trading firm built for traders who want to trade with firm capital instead of risking their own savings.\nHow it works: pick an account, pass the evaluation by trading within the rules, and get funded. We keep our programs simple so you always know where you stand.\nOur programs:\n- Hero ZERO - available as a 1-Step or 2-Step evaluation\n- Hero ONE - available as a 1-Step or 2-Step evaluation\n- Hero Live - one clear rule set\nTrade your way: accounts run on Volumetrica and can also be traded through TradingView, so you can use the charts and tools you already know.\nSupport that shows up: reach our team through live chat on fundedherofutures.com or join the FundedHero Futures community on Discord to connect with other traders, get updates and ask questions.\nFundedHero Futures is part of the FundedHero family. Whether you are taking your first evaluation or scaling up, our goal is to give futures traders a fair, transparent path to funding.\nWe read every review on Trustpilot. If you have traded with us, we would love to hear about your experience - good or bad - so we can keep improving.\nVisit fundedherofutures.com to see current plans and pricing.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/11/fundedhero_futures_logo_2.jpg"
@@ -928,7 +1012,9 @@
         "slug": "funded-elite",
         "code": "AFF1864062",
         "discount": "10%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Futures, Perps",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13801,
@@ -939,7 +1025,7 @@
                 "Instant Accounts, $15K-$100K"
             ],
             "date_published": "2026-12-11",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/"
         },
@@ -950,10 +1036,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedelite",
         "archive_url": "https://propfirmdiscount.com/prop-firm/funded-elite/",
+        "deals_url": "https://propfirmdiscount.com/deals/funded-elite/",
         "trustpilot_score": 4,
-        "trustpilot_reviews": 749,
+        "trustpilot_reviews": 748,
         "trustpilot_url": "https://www.trustpilot.com/review/fundedelite.com",
-        "description": "",
+        "description": "Funded Elite runs a broad multi-market range, and this profile keeps it readable: company information, contact details and trader reviews, followed by regular fees by market, account type and size. Forex/CFD evaluations include 1-Step, 2-Step, Instant, Flash Activation, Catalyst and Elite Atom routes, while Elite, Nitro and Prime cover futures and perpetuals, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Elite deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/11/funded-elite-logo.jpg"
     },
     {
@@ -961,7 +1048,9 @@
         "slug": "funded-hero",
         "code": "PFD",
         "discount": "65%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13136,
@@ -983,8 +1072,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedhero",
         "archive_url": "https://propfirmdiscount.com/prop-firm/funded-hero/",
+        "deals_url": "https://propfirmdiscount.com/deals/funded-hero/",
         "trustpilot_score": 3.8,
-        "trustpilot_reviews": 466,
+        "trustpilot_reviews": 465,
         "trustpilot_url": "https://www.trustpilot.com/review/fundedhero.com",
         "description": "At FundedHero, we pride ourselves on delivering an exceptional experience for traders worldwide. Our customers value our prompt and helpful service we respond quickly, provide clear guidance, and ensure every trader feels supported from day one. As a team, including our two CEO, we stay actively engaged with our community on Discord so you always have direct access to us when you need it.\nGetting started with us is simple. We\u2019ve designed our onboarding process to be straightforward and stress-free, giving you the tools and guidance to focus on your trading performance. When it comes to payouts, we process them quickly and reliably, so you can enjoy your earnings without delays. Our rules are fair and transparent, and our evaluation process is clear and easy to understand.\nOur platform is built with you in mind, featuring powerful tools like a lot size calculator and a P&amp;L calendar to help you trade smarter. And if issues arise such as payment concerns our support team is here to resolve them efficiently, because your trust is our top priority.\nWe\u2019re more than just a prop firm we\u2019re your partner in trading success. At FundedHero, we\u2019re committed to helping you reach your goals with fairness, speed, and a personal touch.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/11/fundedhero_logo_2.jpg"
@@ -994,7 +1084,9 @@
         "slug": "klein-funding",
         "code": "PFD",
         "discount": "15%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Crypto",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13251,
@@ -1016,8 +1108,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/kleinfunding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/klein-funding/",
+        "deals_url": "https://propfirmdiscount.com/deals/klein-funding/",
         "trustpilot_score": 4.8,
-        "trustpilot_reviews": 454,
+        "trustpilot_reviews": 453,
         "trustpilot_url": "https://www.trustpilot.com/review/kleinfunding.com",
         "description": "We are Klein Funding, a leading prop trading firm dedicated to empowering traders worldwide. Our mission is to provide innovative funding solutions and advanced tools, enabling traders to unlock their full potential. With a focus on transparency, professionalism, and growth, we support traders in achieving consistent success. Join Klein Funding and take your trading journey to the next level.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/11/klein-funding-logo.jpg"
@@ -1027,28 +1120,31 @@
         "slug": "bullrush",
         "code": "7XTG8N",
         "discount": "5%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Crypto, Stocks, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13508,
-            "title": "Black Friday: 50% Off $5K-$50K Accounts",
+            "deal_id": 14004,
+            "title": "Christmas 70% Off $5K-$100K",
             "offer_type": "coupon",
-            "discount_value": "50%",
+            "discount_value": "70%",
             "scope": [
-                "$5K, $10K, $25K And $50K Accounts"
+                "Prop Challenges $5K-$100K"
             ],
-            "date_published": "2026-11-28",
-            "date_exp": "2026-11-29 (ended)",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/"
+            "date_published": "2026-12-22",
+            "date_exp": "2027-01-01",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/"
         },
         "deal_count": {
-            "total": 9,
-            "this_year": 3,
+            "total": 10,
+            "this_year": 4,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/bullrush",
         "archive_url": "https://propfirmdiscount.com/prop-firm/bullrush/",
+        "deals_url": "https://propfirmdiscount.com/deals/bullrush/",
         "trustpilot_score": 4.2,
         "trustpilot_reviews": 82,
         "trustpilot_url": "https://www.trustpilot.com/review/bullrush.com",
@@ -1060,30 +1156,33 @@
         "slug": "sabiotrade",
         "code": "PFD",
         "discount": "30%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13284,
-            "title": "GTA VI Giveaway: Free Entry",
-            "offer_type": "deal",
-            "discount_value": "Prize Draw",
+            "deal_id": 13996,
+            "title": "December 1+1 Second Account Free",
+            "offer_type": "coupon",
+            "discount_value": "Buy 1 Get 1",
             "scope": [
-                "Free Trial Sign-Ups"
+                "Any Account, Second Account Free Under Checkout Terms"
             ],
-            "date_published": "2026-11-18",
-            "date_exp": "2026-11-18 (ended)",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/sabiotrade/sabiotrade-gta-vi-giveaway-free-trial-entry/"
+            "date_published": "2026-12-17",
+            "date_exp": "2026-12-18 (ended)",
+            "event": "Flash Sale",
+            "post_url": "https://propfirmdiscount.com/deals/sabiotrade/sabiotrade-buy-1-get-1-free-december-accounts/"
         },
         "deal_count": {
-            "total": 6,
-            "this_year": 4,
+            "total": 7,
+            "this_year": 5,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/sabiotrade",
         "archive_url": "https://propfirmdiscount.com/prop-firm/sabiotrade/",
+        "deals_url": "https://propfirmdiscount.com/deals/sabiotrade/",
         "trustpilot_score": 3.6,
-        "trustpilot_reviews": 701,
+        "trustpilot_reviews": 699,
         "trustpilot_url": "https://www.trustpilot.com/review/sabiotrade.com",
         "description": "SabioTrade is a pioneering prop trading platform that invites talented traders to operate as non-staff traders and provides them with a platform and infrastructure, regardless of their backgrounds since 2021. The company aims to disrupt the financial landscape by simplifying access to cutting-edge and top-tier trading tools for everyone, everywhere. The platform provides an optimal blend of technology, resources, and support each trader requires to make informed trading decisions.\nThe partnership model of SabioTrade is one of many features that uniquely make the company stand out. The model empowers traders to use the company's proprietary capital while taking no personal financial risks. The profits are shared with up to 95 percent ratio, effectively ensuring a win-win scenario for both parties\u200b\u200b.\nAt SabioTrade, traders can access over 100 built-in indicators, widgets, and alerts. The platform offers a range of plans catering to diverse trading needs, with funded accounts of up to $1,000,000 and generous leverage of 30:1, surpassing what most brokerage accounts and proprietary trading firms can offer.\nWith over a hundred and fifty thousand proprietary traders worldwide, SabioTrade is known by its users for straightforward and almost instantaneous registration. Apart from the quick assessment evaluation, which is pretty straightforward for candidates, they are equipped with comprehensive training. The platform provides access to free educational courses in written format, webinars and a trading signals app. covering the basics of trading and fundamental &amp; technical analysis and more. All these features are aimed at making it easier for traders to adapt to the platform and effectively fostering a dynamic trading infrastructure for trading \nSabioTrade is committed to implementing high standards in user support, which includes 24/7 assistance, clear and comprehensive statistics, and multilingual service. There are no hidden charges involved in trading. The company adheres to a transparent cooperation model, where traders clearly understand their trading requirements and the profits they can anticipate.\nSabioTrade offers a platform to interact with fellow traders, gain expert insights, and chart a successful trading path to enhance the trading journey of the platform's users. The company is dedicated to nurturing the growth and success of its traders, whether they're novices or seasoned professionals. Joining Sabio Trade\u2019s ecosystem signifies the beginning of a fruitful trading adventure.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/11/sabiotrade-logo-2.jpg"
@@ -1093,7 +1192,9 @@
         "slug": "qt-futures",
         "code": "PFDDEAL",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "",
         "validity": "standing",
         "last_deal": {
             "deal_id": 10727,
@@ -1115,18 +1216,21 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/qtfunded",
         "archive_url": "https://propfirmdiscount.com/prop-firm/qt-futures/",
+        "deals_url": "https://propfirmdiscount.com/deals/qt-futures/",
         "trustpilot_score": 3.7,
         "trustpilot_reviews": 13197,
         "trustpilot_url": "https://www.trustpilot.com/review/quanttekel.com",
-        "description": "At QT Funded, innovation meets opportunity in the trading industry. We empower traders\u2014whether beginners or seasoned professionals\u2014with cutting-edge tools, industry-leading platforms, and a vibrant community dedicated to trading success. Our comprehensive evaluation models are designed to identify and nurture top talent, offering traders the chance to showcase their skills and secure funding.\nWe provide a range of challenges, including 1-step, 2-step, and 3-step evaluations, with funding options from $10,000 to $200,000. Each challenge is tailored to help traders demonstrate their abilities while gaining the confidence needed to navigate the markets effectively.\nAt QT Funded, our mission is to ensure a seamless trading experience. We equip our traders with the best tools and dedicated support at every step of their journey, from initial evaluation to ongoing trading. Join our community and take your trading to the next level with Quant Tekel, your trusted partner in achieving financial success. Whether you're aiming to start your trading career or elevate your existing skills, we are here to guide you towards realizing your trading potential.",
+        "description": "This QT Futures profile records a closed futures programme that is no longer accepting new traders, keeping company information, contact details and trader reviews together for reference. No challenge pricing table or per-plan rules are currently listed, so former evaluation and activation-fee arrangements should be treated as background when checking the wider QT Funded offering. Any deal history sits on the separate QT Futures deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/11/qt-futures-logo.jpg"
     },
     {
         "prop_firm": "FundedNext Futures",
         "slug": "fundednext-futures",
         "code": "PFDC",
-        "discount": "10%",
+        "discount": "48%",
+        "discount_up_to": 1,
         "is_global": 0,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13008,
@@ -1148,10 +1252,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fundednextfutures",
         "archive_url": "https://propfirmdiscount.com/prop-firm/fundednext-futures/",
+        "deals_url": "https://propfirmdiscount.com/deals/fundednext-futures/",
         "trustpilot_score": 4.5,
-        "trustpilot_reviews": 86705,
+        "trustpilot_reviews": 87001,
         "trustpilot_url": "https://www.trustpilot.com/review/fundednext.com",
-        "description": "",
+        "description": "This page gives futures traders their own FundedNext Futures reference: company information, contact details and trader reviews, with regular fees by account type and size for the futures range. Flex, Rapid Pro and Rapid Daily evaluations sit alongside the Futures Direct route, and per-plan profit target, drawdown, consistency, profit split and payout rules make evaluation and direct funding easy to compare. Current deals and discount codes are listed on the separate FundedNext Futures deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/12/fundednext-futures-logo-2.jpg"
     },
     {
@@ -1159,7 +1264,9 @@
         "slug": "forexive",
         "code": "WHCTXQHRIG",
         "discount": "30%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13821,
@@ -1170,7 +1277,7 @@
                 "Standard Challenges, Instant Funding And Access Program"
             ],
             "date_published": "2026-12-12",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/"
         },
@@ -1181,8 +1288,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/forexive",
         "archive_url": "https://propfirmdiscount.com/prop-firm/forexive/",
+        "deals_url": "https://propfirmdiscount.com/deals/forexive/",
         "trustpilot_score": 3.9,
-        "trustpilot_reviews": 124,
+        "trustpilot_reviews": 125,
         "trustpilot_url": "https://www.trustpilot.com/review/forexive.com",
         "description": "FOREXIVE has developed a unique one-step and two-step evaluation program to identify talented traders. These assessments can also be tailored to accommodate various trading strategies. Upon successfully completing the evaluation, you can remotely manage a FOREXIVE account with an initial balance of up to 250,000 USD once approved.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2025/12/forexive-logo.jpg"
@@ -1192,7 +1300,9 @@
         "slug": "forex-funds-flow",
         "code": "PFD",
         "discount": "10%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 12167,
@@ -1214,6 +1324,7 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/forexfundsflow",
         "archive_url": "https://propfirmdiscount.com/prop-firm/forex-funds-flow/",
+        "deals_url": "https://propfirmdiscount.com/deals/forex-funds-flow/",
         "trustpilot_score": 3.5,
         "trustpilot_reviews": 255,
         "trustpilot_url": "https://www.trustpilot.com/review/forexfundsflow.com",
@@ -1225,7 +1336,9 @@
         "slug": "wemastertrade",
         "code": "PFD",
         "discount": "30%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13515,
@@ -1247,8 +1360,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/wemastertrade",
         "archive_url": "https://propfirmdiscount.com/prop-firm/wemastertrade/",
+        "deals_url": "https://propfirmdiscount.com/deals/wemastertrade/",
         "trustpilot_score": 3.8,
-        "trustpilot_reviews": 2359,
+        "trustpilot_reviews": 2360,
         "trustpilot_url": "https://www.trustpilot.com/review/wemastertrade.com",
         "description": "Best Instant Prop APAC 2026 and Top Instant Funding Innovation Asia 2025 award winner. Read our transparent explanation of the Trustpilot warning at https://wemastertrade.com/understanding-our-trustpilot-page-a-transparent-explanation/ and explore our review page on FXVerify at https://fxverify.com/prop-firms/wemastertrade-review-4594.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/01/WeMasterTrade-logo.jpg"
@@ -1258,7 +1372,9 @@
         "slug": "direct-funded-trader",
         "code": "PFD",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13467,
@@ -1280,8 +1396,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/directfundedtrader",
         "archive_url": "https://propfirmdiscount.com/prop-firm/direct-funded-trader/",
-        "trustpilot_score": 2.7,
-        "trustpilot_reviews": 232,
+        "deals_url": "https://propfirmdiscount.com/deals/direct-funded-trader/",
+        "trustpilot_score": 2.6,
+        "trustpilot_reviews": 234,
         "trustpilot_url": "https://www.trustpilot.com/review/directfundedtrader.com",
         "description": "Direct Funded Trader is the fastest-evolving proprietary trading firm with an extensive vision that comprises groundbreaking technology and modern solutions for clients worldwide.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/02/Direct-Funded-Trader-logo.jpg"
@@ -1291,7 +1408,9 @@
         "slug": "phidias-propfirm",
         "code": "PFD",
         "discount": "80%",
+        "discount_up_to": 1,
         "is_global": 1,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13805,
@@ -1313,10 +1432,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/phidiaspropfirm",
         "archive_url": "https://propfirmdiscount.com/prop-firm/phidias-propfirm/",
+        "deals_url": "https://propfirmdiscount.com/deals/phidias-propfirm/",
         "trustpilot_score": 2.9,
-        "trustpilot_reviews": 346,
+        "trustpilot_reviews": 349,
         "trustpilot_url": "https://www.trustpilot.com/review/www.phidiaspropfirm.com",
-        "description": "",
+        "description": "Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with company information, trader reviews and regular challenge fees by account type and size. Express to Live, Fundamental and Premium evaluations each carry their own profit target, drawdown, holding and payout terms, and the Advent Edition challenge sits in the same table, helping futures traders compare entry fee against the rules governing each route. Current deals and discount codes are listed on the separate Phidias Propfirm deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/02/phidias-prop-firm-logo-2.jpg"
     },
     {
@@ -1324,7 +1444,9 @@
         "slug": "bulenox",
         "code": "PFD",
         "discount": "89%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 12830,
@@ -1346,8 +1468,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/bulenox",
         "archive_url": "https://propfirmdiscount.com/prop-firm/bulenox/",
+        "deals_url": "https://propfirmdiscount.com/deals/bulenox/",
         "trustpilot_score": 4.6,
-        "trustpilot_reviews": 1866,
+        "trustpilot_reviews": 1876,
         "trustpilot_url": "https://www.trustpilot.com/review/bulenox.com",
         "description": "Funded Trader Testing Ecosystem. A platform for traders training. Trade Without Risk Your Own Capital",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/02/Bulenox-logo-2.jpg"
@@ -1357,7 +1480,9 @@
         "slug": "phoenix-trader-funding",
         "code": "PFD",
         "discount": "30%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13857,
@@ -1379,8 +1504,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/phoenixtraderfunding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/",
-        "trustpilot_score": 4.4,
-        "trustpilot_reviews": 267,
+        "deals_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/",
+        "trustpilot_score": 4.5,
+        "trustpilot_reviews": 266,
         "trustpilot_url": "https://www.trustpilot.com/review/phoenixtraderfunding.com",
         "description": "We provide traders with capital under the guise of a test to demonstrate their trading skills.\nOur goal is to be the best prop firm worldwide, so feel free to leave a positive or negative review whether or not you're satisfied with our service",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/02/Phoenix-Trader-Funding-logo.jpg"
@@ -1390,7 +1516,9 @@
         "slug": "fundex",
         "code": "PFD",
         "discount": "10%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
             "deal_id": 12860,
@@ -1412,10 +1540,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/fundex",
         "archive_url": "https://propfirmdiscount.com/prop-firm/fundex/",
+        "deals_url": "https://propfirmdiscount.com/deals/fundex/",
         "trustpilot_score": 2.9,
         "trustpilot_reviews": 41,
         "trustpilot_url": "https://www.trustpilot.com/review/fundex.gg",
-        "description": "",
+        "description": "A single evaluation route keeps this Fundex profile focused: company information, contact details and trader reviews, plus regular fees by account size for the 2-Step Classic challenge. Forex/CFD traders can weigh the entry fee directly against profit target, drawdown, consistency, profit split and payout rules, with the firm's live-market, on-chain verification positioning explained in the profile. Current deals and discount codes are listed on the separate Fundex deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/04/Fundex-logo-2.jpg"
     },
     {
@@ -1423,7 +1552,9 @@
         "slug": "finotive-futures",
         "code": "PFDC1",
         "discount": "25%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13879,
@@ -1445,8 +1576,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/finotivefutures",
         "archive_url": "https://propfirmdiscount.com/prop-firm/finotive-futures/",
+        "deals_url": "https://propfirmdiscount.com/deals/finotive-futures/",
         "trustpilot_score": 4,
-        "trustpilot_reviews": 17,
+        "trustpilot_reviews": 18,
         "trustpilot_url": "https://www.trustpilot.com/review/finotivefutures.com",
         "description": "Finotive Futures s a futures trading evaluation and funding platform built for traders who want to demonstrate their ability, develop consistency, and access performance-based earning opportunities without risking substantial personal capital.\nAs part of the wider Finotive One ecosystem, Finotive Futures connects seamlessly with Finotive Funding, Finotive Markets and Finotive Pay. Traders benefit from one Finotive One account, one identity-verification process and one connected wallet, creating a simpler and more efficient experience across the entire Finotive ecosystem.\nThrough Finotive Futures, traders can select an account programme that matches their preferred trading style and experience level. Each programme is supported by clearly defined objectives, transparent risk parameters and technology designed to provide traders with real-time visibility over their account performance. Successful traders who meet the applicable requirements can progress to a funded account and become eligible to receive performance-based reward payments.\nReward payments are credited directly to the trader\u2019s Finotive Pay account, where funds can be withdrawn through available payment methods or used across other eligible Finotive products and services.\nFinotive Futures is backed by the technology, operational experience and global community developed by Finotive One. What began with Finotive Funding has grown into a connected trading ecosystem supporting traders across funding, brokerage, payments and futures.\nFinotive One is also the official front-of-shirt and training-wear partner of Burnley Football Club, reflecting the company\u2019s commitment to building a visible, trusted and internationally recognised trading brand.\nFinotive Futures is designed to provide traders with more than access to an account. It provides a structured pathway, transparent conditions and a connected financial ecosystem built around the modern trader.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/10/Finotive-Futures-square.jpg"
@@ -1456,7 +1588,9 @@
         "slug": "atlas-funded",
         "code": "PFD",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13865,
@@ -1478,8 +1612,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
         "archive_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/",
+        "deals_url": "https://propfirmdiscount.com/deals/atlas-funded/",
         "trustpilot_score": 3.8,
-        "trustpilot_reviews": 2543,
+        "trustpilot_reviews": 2559,
         "trustpilot_url": "https://www.trustpilot.com/review/atlasfunded.com",
         "description": "At Atlas Funded, we provide a platform where skilled, disciplined traders can transform talent into long-term opportunity. Our mission is simple: to fund the next generation of smart, strategic traders \u2014 and to do it with transparency, accountability, and real support.\nWe believe trading success isn\u2019t just about strategy \u2014 it\u2019s about access. That\u2019s why we offer capital to traders who prove they can manage risk, maintain consistency, and perform under pressure. Whether you're a short-term scalper or a swing trader with a long view, Atlas Funded gives you the structure to grow and the capital to scale.\nOur programs are designed with real traders in mind \u2014 no gimmicks, no hidden rules, just a clear path to payouts and progression. From our fair challenge models to fast scaling plans, we\u2019re here to reward performance, not perfection.\nJoin a global community of focused, funded traders who are rewriting what\u2019s possible. With Atlas Funded behind you, you\u2019re not just taking trades \u2014 you're building a future.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/10/atlas-funded-logo.jpg"
@@ -1489,7 +1624,9 @@
         "slug": "doji-funding",
         "code": "PFD",
         "discount": "50%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Perps",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13542,
@@ -1511,6 +1648,7 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/dojifunding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/doji-funding/",
+        "deals_url": "https://propfirmdiscount.com/deals/doji-funding/",
         "trustpilot_score": 3.7,
         "trustpilot_reviews": 1,
         "trustpilot_url": "https://www.trustpilot.com/review/dojifunding.com",
@@ -1522,7 +1660,9 @@
         "slug": "iq-capital",
         "code": "PFD1",
         "discount": "80%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Forex/CFD, Futures, Crypto",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13569,
@@ -1544,8 +1684,9 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/iq-capital",
         "archive_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
+        "deals_url": "https://propfirmdiscount.com/deals/iq-capital/",
         "trustpilot_score": 4.6,
-        "trustpilot_reviews": 757,
+        "trustpilot_reviews": 767,
         "trustpilot_url": "https://www.trustpilot.com/review/iqcapital.io",
         "description": "IQ Capital was built by traders, for traders. Our mission is simple: give skilled traders fair access to real capital \u2014 without hidden rules, moving targets, or gimmicks. We believe trading should be an opportunity, not a trap.\nEntry starts at $9. Prove your edge in a single-phase Challenge, or skip it entirely with Instant Funding. Either way you end up trading our capital \u2014 funded accounts up to $200,000, and up to $2,000,000 across a maximum of 10 accounts.\n90% of every dollar you make is yours. From the first dollar. No threshold, no tiers, no split that quietly changes later.\nAt the heart of everything we do is one principle: we trade fair, and we expect fairness in return. One clear profit target (8% on crypto and CFDs, 6% on futures), end-of-day drawdown, no consistency rule during the evaluation, no minimum trading days. And a single mistake won't end your run: our Soft Breach system closes the position, not your account \u2014 two soft breaches before a hard breach. While other firms profit from your resets, we count payouts.\nPayouts have no minimum, are guaranteed within 48 hours and average 3 hours \u2014 in crypto or by bank transfer. Because profit only matters when it hits your wallet.\nTop performers go further. The top 5% of funded traders are invited into IQ Elite: real institutional capital on live markets, allocations of $500,000+, institutional-grade access \u2014 a genuine career path inside one firm, not a marketing tier.\nBut IQ Capital is more than a funding provider. We're a network of serious traders who challenge each other, share insights, and grow together. Crypto, CFDs and futures under one roof, on the platforms you already use. We bring the capital, you bring the talent.\nToday more than 20,000 traders across 52 countries trade with us, over $3,500,000 has been paid out, and we're backed by $10M+ in institutional capital from Phemex \u2014 as the first prop trading firm with T\u00dcV-certified expertise.\nWhether you're just getting started or already trading at a high level, IQ Capital gives you a fair, transparent, and scalable path to trade at your full potential.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/11/IQ-Capital-prop-firm-logo-1.jpg"
@@ -1555,7 +1696,9 @@
         "slug": "nys-markets",
         "code": "PFD",
         "discount": "75%",
+        "discount_up_to": 0,
         "is_global": 1,
+        "market_type": "Forex/CFD, Futures, Perps, Stocks",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13823,
@@ -1566,7 +1709,7 @@
                 "All Accounts"
             ],
             "date_published": "2026-12-12",
-            "date_exp": "Limited time",
+            "date_exp": "Ended",
             "event": null,
             "post_url": "https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/"
         },
@@ -1577,10 +1720,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/nys-markets",
         "archive_url": "https://propfirmdiscount.com/prop-firm/nys-markets/",
+        "deals_url": "https://propfirmdiscount.com/deals/nys-markets/",
         "trustpilot_score": 3.7,
-        "trustpilot_reviews": 3578,
+        "trustpilot_reviews": 3627,
         "trustpilot_url": "https://www.trustpilot.com/review/nysmarkets.com",
-        "description": "",
+        "description": "NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profile keeps that breadth readable with company information, contact details, trader reviews and regular fees by market, account type and size. One Rule, Turbo, Flex, Instant and Instant Daily routes sit alongside The Bee and Thunder accounts, each with profit target, drawdown, consistency and payout rules to check against your trading style. Current deals and discount codes are listed on the separate NYS Markets deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/11/NYS-Markets-prop-firm-logo-2.jpg"
     },
     {
@@ -1588,7 +1732,9 @@
         "slug": "phoenix-perps-funding",
         "code": "PFD",
         "discount": "30%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Perps",
         "validity": "standing",
         "last_deal": {
             "deal_id": 13616,
@@ -1610,10 +1756,11 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/phoenixperpsfunding",
         "archive_url": "https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/",
-        "trustpilot_score": 4,
-        "trustpilot_reviews": 4,
+        "deals_url": "https://propfirmdiscount.com/deals/phoenix-perps-funding/",
+        "trustpilot_score": 3.9,
+        "trustpilot_reviews": 3,
         "trustpilot_url": "https://www.trustpilot.com/review/phoenixperpsfunding.com",
-        "description": "",
+        "description": "Perpetuals traders can use this Phoenix Perpetuals profile to compare its three challenge lines before paying a one-time entry fee, with company information, trader reviews and regular fees by account type and size. Sharp and Steady differ mainly in target and static drawdown room, while Forge lets traders shape the limits themselves, and consistency, profit split and on-demand payout rules are shown per plan. Current deals and discount codes are listed on the separate Phoenix Perpetuals deals page.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/12/phoenix-perps-funding-logo-2.jpg"
     },
     {
@@ -1621,7 +1768,9 @@
         "slug": "tradovault",
         "code": "PFD",
         "discount": "40%",
+        "discount_up_to": 0,
         "is_global": 0,
+        "market_type": "Perps, Futures",
         "validity": "standing",
         "last_deal": null,
         "deal_count": {
@@ -1631,7 +1780,8 @@
         },
         "activation_link": "https://propfirmdiscount.com/go/tradovault",
         "archive_url": "https://propfirmdiscount.com/prop-firm/tradovault/",
-        "description": "",
+        "deals_url": "https://propfirmdiscount.com/deals/tradovault/",
+        "description": "Perpetuals and futures traders can compare TradoVault here through company information, contact details, trader reviews and regular challenge fees by market, account type and size for its 1-Step, 2-Step and Futures evaluations, with profit target, drawdown, profit split and payout rules per plan. TradoVault is a perpetual-futures prop firm with 1-Step, 2-Step and Futures-Style challenges, static drawdown, no consistency rule, and USDT payouts. Check the separate TradoVault deals page for whether anything is currently tracked.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/12/tradovault-logo.jpg"
     }
 ]

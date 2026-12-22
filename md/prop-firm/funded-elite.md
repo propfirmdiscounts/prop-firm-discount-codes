@@ -1,19 +1,22 @@
 # Funded Elite Discount Code
 
-The best current Funded Elite discount is 10% off with code AFF1864062 at checkout, verified by the PropFirmDiscount team in December 2026. Funded Elite currently has 44 deals (39 with discount codes).
+Browse 44 tracked Funded Elite promotions (39 with promo codes) — including discount code AFF1864062 for 10% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+
+> Funded Elite runs a broad multi-market range, and this profile keeps it readable: company information, contact details and trader reviews, followed by regular fees by market, account type and size. Forex/CFD evaluations include 1-Step, 2-Step, Instant, Flash Activation, Catalyst and Elite Atom routes, while Elite, Nitro and Prime cover futures and perpetuals, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Elite deals page.
 
 - Discount code: AFF1864062
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Elite
 - Deal last verified: 2026-12-11
-- Trustpilot score: 4.0/5 (749 reviews)
+- Trustpilot score: 4.0/5 (748 reviews)
 - Official web: fundedelite.com
 - Email: support@fundedelite.com
 - Address: Italy
 - Market type: Forex/CFD, Futures, Perps
 - Active deal url: https://propfirmdiscount.com/go/fundedelite
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-elite/
+- Deals hub: https://propfirmdiscount.com/deals/funded-elite/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Funded Elite challenge account pricing
@@ -77,12 +80,11 @@ The pricing table covers 52 account options across Forex/CFD, Futures and Perps 
 | Perps | Instant | $5K | $200 | $180 | 10% off | AFF1864062 |
 | Perps | Instant | $10K | $400 | $360 | 10% off | AFF1864062 |
 
-## Current deal: Funded Elite: 60% Off Rebuilt Instant Accounts
+## Most recent deal (ended): Funded Elite: 60% Off Rebuilt Instant Accounts
 
 - Deal last verified: 2026-12-11
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 60% Off
-- Discount code: INSTANT60
 - Applied to: Instant accounts, $15K-$100K
 - Deal url: https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/
 
@@ -118,7 +120,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | Funded Elite: 60% Off Rebuilt Instant Accounts | 60% Off | Limited time | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/ |
+| 2026-12-11 | Funded Elite: 60% Off Rebuilt Instant Accounts | 60% Off | Ended | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/ |
 | 2026-12-06 | Funded Elite 35% Off All Accounts – Red News Deal | 35% Off | 2026-12-11 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/ |
 | 2026-12-05 | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |
 | 2026-11-23 | Funded Elite Black Friday: Up to 60% Off + $1 Flash | 60% Off | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-black-friday-up-to-60-off/ |

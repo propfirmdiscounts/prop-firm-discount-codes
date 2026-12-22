@@ -1,21 +1,22 @@
 # thePropTrade Discount Code
 
-The best current thePropTrade discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. thePropTrade currently has 40 deals (38 with discount codes).
+Browse 40 tracked thePropTrade promotions (38 with promo codes) — including discount code PFD for 20% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> thePropTrade has designed a distinctive one step and two-step assessment program to identify and empower skilled traders. After successfully passing the evaluation program,  you are offered to trade on thePropTrader Account with a simulated balance of up to 200,000 USD, with ability to scale up to $5 million. At thePropTrade, we believe in simplicity, transparency and sustainability when it comes to our products. Our trading objectives are based on sustainable risk management principles and they allow our clients to improve their skills and build healthy trading habits.
+> Dubai-based thePropTrade is profiled here with company information, contact details and trader reviews, then regular fees by account type and size across its Forex and CFD assessments. Instant Zero funded accounts sit beside one-step and two-step Classic evaluations and the PayFlex Edge route, with scaling potential, drawdown, consistency, profit split and payout terms set out per plan so traders can compare instant access against evaluation. Current deals and discount codes are listed on the separate thePropTrade deals page.
 
 - Discount code: PFD
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: thePropTrade
 - Deal last verified: 2026-12-11
-- Trustpilot score: 3.5/5 (99 reviews)
+- Trustpilot score: 3.4/5 (100 reviews)
 - Official web: theproptrade.com
 - Email: support@theproptrade.com
 - Address: Unit 45679-001, IFZA Business Park, Dubai Silicon Oasis, Dubai , U.A.E.
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/theproptrade
 - Firm page: https://propfirmdiscount.com/prop-firm/the-prop-trade/
+- Deals hub: https://propfirmdiscount.com/deals/the-prop-trade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## thePropTrade challenge account pricing

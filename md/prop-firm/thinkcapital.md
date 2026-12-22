@@ -1,8 +1,8 @@
 # ThinkCapital Discount Code
 
-The best current ThinkCapital discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. ThinkCapital currently has 33 deals (32 with discount codes).
+Browse 33 tracked ThinkCapital promotions (32 with promo codes) — including discount code PFD for 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> The only Prop Firm to build your personal account. - Trade directly from TradingView. - Trader's Gym. Free buil-in backtest tool. Trade with ThinkCapital and manage up to $1M.
+> TradingView-based trading is the hook at ThinkCapital, and this profile pairs company information, contact details and trader reviews with regular fees by account type and size. LIGHTNING, DUAL STEP, NEXUS, BOLT and BOLT FLEX evaluations cover the Forex and CFD range, each with profit target, drawdown, consistency and payout rules, while the built-in backtesting and training tools add context beyond the entry fee. Current deals and discount codes are listed on the separate ThinkCapital deals page.
 
 - Discount code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -16,6 +16,7 @@ The best current ThinkCapital discount is 50% off with code PFD at checkout, ver
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/thinkcapital
 - Firm page: https://propfirmdiscount.com/prop-firm/thinkcapital/
+- Deals hub: https://propfirmdiscount.com/deals/thinkcapital/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## ThinkCapital challenge account pricing

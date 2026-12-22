@@ -1,21 +1,22 @@
 # Trade The Pool Discount Code
 
-The best current Trade The Pool discount is 10% off with code WWS4GW at checkout, verified by the PropFirmDiscount team in December 2026. Trade The Pool currently has 11 deals (1 with discount codes).
+Browse 11 tracked Trade The Pool promotions (1 with promo codes) — including discount code WWS4GW for 10% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> Trade The Pool is a brand developed by Five Percent Online Ltd. the company that operates The5ers.com, a well-known and highly reputed online prop firm established in 2016. Our experience derived from years of specializing in the funding-traders arena. Our team is made of senior active traders, with first-hand self-experience. Living through all aspects of being a trader is what inspires us to build the best rewarding trading environment. This approach has positioned The5ers.com as a leader and most innovative company in the funding-traders online prop trading industry. A similar attitude toward leadership, and innovation and is presented in how we created the Trade The Pool program. Where our key value is building a mutually beneficial relationship between us and our partner traders.
+> Stock traders get a dedicated profile here for Trade The Pool, from the team behind The5ers, with company information, contact details, trader reviews and regular fees by account type and size. Beginner FLEX and Advanced Edge day-trade evaluations differ in timing and structure from the Swing FLEX route, and each plan lists drawdown, consistency, profit split and payout rules for equity-focused comparison before entry. Current deals and discount codes are listed on the separate Trade The Pool deals page.
 
 - Discount code: WWS4GW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Trade The Pool
 - Deal last verified: 2026-12-14
-- Trustpilot score: 4.5/5 (1081 reviews)
+- Trustpilot score: 4.5/5 (1097 reviews)
 - Official web: tradethepool.com
 - Email: help@tradethepool.com
 - Address: Ha'tidhar 2, Raanana, 456100, Israel
 - Market type: Stocks
 - Active deal url: https://propfirmdiscount.com/go/tradethepool
 - Firm page: https://propfirmdiscount.com/prop-firm/trade-the-pool/
+- Deals hub: https://propfirmdiscount.com/deals/trade-the-pool/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Trade The Pool challenge account pricing
@@ -38,10 +39,10 @@ The pricing table covers 11 account options across the Stocks market. Prices sho
 | Swing (FLEX) | $20K | $670 | $603 | 10% off | WWS4GW |
 | Swing (FLEX) | $40K | $1,240 | $1,116 | 10% off | WWS4GW |
 
-## Current deal: Trade The Pool Christmas: Bigger Account, Same Price
+## Most recent deal (ended): Trade The Pool Christmas: Bigger Account, Same Price
 
 - Deal last verified: 2026-12-14
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: Same Price
 - Applied to: $50K and $100K accounts
 - Event: Christmas
@@ -79,5 +80,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-14 | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Limited time | Christmas | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
+| 2026-12-14 | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Ended | Christmas | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
 | 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% Off | 2026-11-30 23:59 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/ |

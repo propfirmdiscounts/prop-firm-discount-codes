@@ -2,7 +2,7 @@
 
 Unlock Cyber Monday prop firm discounts with reduced evaluation fees, exclusive trading deals, and limited-time offers. Take advantage of one of the biggest trading promotions of the year.
 
-As of 2026-11-30, the biggest offers: 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code CYBER at CK PropFirm, 70% OFF with code PFD at Doji Funding, 55% OFF with code CYBERPACK at WSFunded, and 50% OFF with code CYBER at My Funded Futures.
+As of 2026-12-07, the biggest offers this month: 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code CYBER at CK PropFirm, and 70% OFF with code PFD at Doji Funding.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

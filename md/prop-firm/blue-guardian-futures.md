@@ -1,8 +1,8 @@
 # Blue Guardian Futures Discount Code
 
-The best current Blue Guardian Futures discount is 40% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Blue Guardian Futures currently has 19 deals with discount codes.
+Browse 19 tracked Blue Guardian Futures promotions with promo codes — including discount code PFD for 40% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
-> At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best. Built by traders, for traders, our goal is simple: to bridge the gap between skill and opportunity. Many skilled traders never reach their potential because they lack access to meaningful capital. Blue Guardian removes that barrier — giving disciplined traders the chance to prove their edge, earn funding, and scale their performance without risking their own capital.
+> The futures arm of Blue Guardian gets its own profile here, with company information, contact details and trader reviews above official regular fees by account type and size. Elite, Reserve and Zero evaluations differ in drawdown measurement, Direct moves straight to a funded-style account, and Labs Instant Reserve and The Gauntlet add experimental formats, each with consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Blue Guardian Futures deals page.
 
 - Discount code: PFD
 - Discount: 40% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -16,6 +16,7 @@ The best current Blue Guardian Futures discount is 40% off with code PFD at chec
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/blueguardianfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/blue-guardian-futures/
+- Deals hub: https://propfirmdiscount.com/deals/blue-guardian-futures/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Blue Guardian Futures challenge account pricing

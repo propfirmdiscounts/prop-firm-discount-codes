@@ -1,6 +1,8 @@
 # Super Funded Discount Code
 
-The best current Super Funded discount is 30% off with code CHUN at checkout, verified by the PropFirmDiscount team in December 2026. Super Funded currently has 29 deals with discount codes.
+Browse 29 tracked Super Funded promotions with promo codes — including discount code CHUN for 30% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+
+> Super Funded now sits under the Eightcap Challenges brand for new challenges, a status detail this profile keeps visible alongside company information, contact details and trader reviews. Regular fees by account type and size cover One Phase, Two Phase and Day Trader Forex and CFD challenges, with drawdown and payout terms per plan, so readers can confirm the current route before entering any evaluation. Any deal history sits on the separate Super Funded deals page.
 
 - Discount code: CHUN
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -14,6 +16,7 @@ The best current Super Funded discount is 30% off with code CHUN at checkout, ve
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/superfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/super-funded/
+- Deals hub: https://propfirmdiscount.com/deals/super-funded/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Super Funded challenge account pricing

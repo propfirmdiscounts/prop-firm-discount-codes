@@ -1,21 +1,22 @@
 # Bulenox Discount Code
 
-The best current Bulenox discount is 89% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Bulenox currently has 12 deals with discount codes.
+Browse 12 tracked Bulenox promotions with promo codes — including discount code PFD for 89% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
-> Funded Trader Testing Ecosystem. A platform for traders training. Trade Without Risk Your Own Capital
+> Routes to a Bulenox Master Account are explained through this profile, which pairs company information, contact details and trader reviews with official regular futures fees by account type and size. Qualification, Fast Track and Momentum differ in drawdown style, pacing and activation structure, so trailing drawdown, contract limits, consistency and payout conditions should be read alongside the entry fee for each account. Current deals and discount codes are listed on the separate Bulenox deals page.
 
 - Discount code: PFD
 - Discount: 89% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Bulenox
 - Deal last verified: 2026-10-07
-- Trustpilot score: 4.6/5 (1866 reviews)
+- Trustpilot score: 4.6/5 (1876 reviews)
 - Official web: bulenox.com
 - Email: support@bulenox.com
 - Address: 1201 N Orange St, Suite 7149, Wilmington, 19801, United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/bulenox
 - Firm page: https://propfirmdiscount.com/prop-firm/bulenox/
+- Deals hub: https://propfirmdiscount.com/deals/bulenox/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Bulenox challenge account pricing

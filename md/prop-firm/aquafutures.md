@@ -2,7 +2,7 @@
 
 AquaFutures currently lists 15 deals (13 with discount codes). Compare available promotions below to find the latest savings on AquaFutures challenge accounts, checked June 2026 by the PropFirmDiscount team.
 
-> At AquaFunded, we pride ourselves on being a leading prop firm dedicated to transforming trader’s aspirations into reality. With a commitment to transparency and unwavering support, we provide funded accounts, empowering individuals to navigate the financial markets with confidence. Join our community where expertise meets opportunity, and together, we chart a course to financial success.
+> AquaFutures has merged into AquaFunded and now operates as AquaFunded Futures, so this profile preserves its company information, contact details and trader reviews alongside the futures fee table by account type and size. Flex, Instant, Bolt and Daily CME routes were listed on a one-time fee basis, with profit target, drawdown, consistency, profit split and payout rules for reference. Any deal history sits on the separate AquaFutures deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -17,6 +17,7 @@ AquaFutures currently lists 15 deals (13 with discount codes). Compare available
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/aquafutures
 - Firm page: https://propfirmdiscount.com/prop-firm/aquafutures/
+- Deals hub: https://propfirmdiscount.com/deals/aquafutures/
 
 ## AquaFutures challenge account pricing
 

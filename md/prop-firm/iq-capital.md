@@ -1,27 +1,28 @@
 # IQ Capital Discount Code
 
-The best current IQ Capital discount is 80% off with code PFD1 at checkout, verified by the PropFirmDiscount team in December 2026. IQ Capital currently has 4 deals with discount codes.
+Browse 4 tracked IQ Capital promotions with promo codes — including discount code PFD1 for 80% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
-> IQ Capital was built by traders, for traders. Our mission is simple: give skilled traders fair access to real capital — without hidden rules, moving targets, or gimmicks. We believe trading should be an opportunity, not a trap. Entry starts at $9. Prove your edge in a single-phase Challenge, or skip it entirely with Instant Funding. Either way you end up trading our capital — funded accounts up to $200,000, and up to $2,000,000 across a maximum of 10 accounts. 90% of every dollar you make is yours. From the first dollar. No threshold, no tiers, no split that quietly changes later. At the heart of everything we do is one principle: we trade fair, and we expect fairness in return. One clear profit target (8% on crypto and CFDs, 6% on futures), end-of-day drawdown, no consistency rule during the evaluation, no minimum trading days. And a single mistake won't end your run: our Soft Breach system closes the position, not your account — two soft breaches before a hard breach. While other firms profit from your resets, we count payouts. Payouts have no minimum, are guaranteed within 48 hours and average 3 hours — in crypto or by bank transfer. Because profit only matters when it hits your wallet. Top performers go further. The top 5% of funded traders are invited into IQ Elite: real institutional capital on live markets, allocations of $500,000+, institutional-grade access — a genuine career path inside one firm, not a marketing tier. But IQ Capital is more than a funding provider. We're a network of serious traders who challenge each other, share insights, and grow together. Crypto, CFDs and futures under one roof, on the platforms you already use. We bring the capital, you bring the talent. Today more than 20,000 traders across 52 countries trade with us, over $3,500,000 has been paid out, and we're backed by $10M+ in institutional capital from Phemex — as the first prop trading firm with TÜV-certified expertise. Whether you're just getting started or already trading at a high level, IQ Capital gives you a fair, transparent, and scalable path to trade at your full potential.
+> Three markets come together in this IQ Capital profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Core, Rapid, Flex and Instant Funding routes span Forex/CFD, futures and crypto, and per-plan rules cover profit target, drawdown, consistency, profit split, payout terms and any activation-fee basis before checkout. Current deals and discount codes are listed on the separate IQ Capital deals page.
 
 - Discount code: PFD1
 - Discount: 80% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: IQ Capital
 - Deal last verified: 2026-12-01
-- Trustpilot score: 4.6/5 (757 reviews)
+- Trustpilot score: 4.6/5 (767 reviews)
 - Official web: iqcapital.io
 - Address: U.A.E.
 - Market type: Forex/CFD, Futures, Crypto
 - Active deal url: https://propfirmdiscount.com/go/iq-capital
 - Firm page: https://propfirmdiscount.com/prop-firm/iq-capital/
+- Deals hub: https://propfirmdiscount.com/deals/iq-capital/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## IQ Capital challenge account pricing
 
 The IQ Capital discount code PFD1 offers 80% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 24 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the discount applied using code PFD1. Discounts may vary by account type and size.
+The pricing table covers 54 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the discount applied using code PFD1. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
@@ -32,6 +33,21 @@ The pricing table covers 24 account options across Forex/CFD, Futures and Crypto
 | Forex/CFD | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
 | Forex/CFD | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
 | Forex/CFD | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
+| Forex/CFD | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 |
+| Forex/CFD | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 |
+| Forex/CFD | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 |
+| Forex/CFD | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 |
+| Forex/CFD | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 |
+| Forex/CFD | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 |
+| Forex/CFD | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 |
+| Forex/CFD | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 |
+| Forex/CFD | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 |
+| Forex/CFD | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 |
+| Forex/CFD | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 |
+| Forex/CFD | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 |
+| Forex/CFD | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 |
+| Forex/CFD | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 |
+| Forex/CFD | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 |
 | Futures | Core | $50K | $675 | $135 | 80% off | PFD1 |
 | Futures | Core | $100K | $1,125 | $225 | 80% off | PFD1 |
 | Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 |
@@ -49,6 +65,21 @@ The pricing table covers 24 account options across Forex/CFD, Futures and Crypto
 | Crypto | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
 | Crypto | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
 | Crypto | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
+| Crypto | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 |
+| Crypto | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 |
+| Crypto | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 |
+| Crypto | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 |
+| Crypto | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 |
+| Crypto | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 |
+| Crypto | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 |
+| Crypto | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 |
+| Crypto | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 |
+| Crypto | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 |
+| Crypto | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 |
+| Crypto | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 |
+| Crypto | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 |
+| Crypto | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 |
+| Crypto | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 |
 
 ## Most recent deal (ended): IQ Capital: 80% Off Everything in December (code PFD1)
 

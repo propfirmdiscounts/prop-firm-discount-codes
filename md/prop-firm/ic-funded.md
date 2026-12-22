@@ -2,6 +2,8 @@
 
 IC Funded currently lists 6 deals with discount code. Compare available promotions below to find the latest savings on IC Funded challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
+> IC Funded's profile here sets company information, contact details and trader reviews beside regular fees by account type and size. Professional, Accelerated, Instant and Swing routes serve Forex/CFD traders, including overnight and weekend holding on the Swing account, and each plan shows profit target, drawdown, consistency, profit split and payout rules for checking before entering an evaluation. Check the separate IC Funded deals page for whether anything is currently tracked.
+
 - Prop firm: IC Funded
 - Deal last verified: 2026-11-04
 - Trustpilot score: 3.4/5 (223 reviews)
@@ -11,6 +13,7 @@ IC Funded currently lists 6 deals with discount code. Compare available promotio
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/icfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/ic-funded/
+- Deals hub: https://propfirmdiscount.com/deals/ic-funded/
 
 ## IC Funded challenge account pricing
 

@@ -1,8 +1,8 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 278 listings from 74 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 280 listings from 76 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
-As of 2026-12-05, the biggest offers this month: 60% OFF at Funded Elite, 60% OFF at Plutus Trade Base, 50% OFF at Equity Edge, 50% OFF at Plutus Trade Base, and 40% OFF at Phoenix Perpetuals.
+As of 2026-12-09, the biggest offers this month: 60% OFF at Funded Elite, 60% OFF at Plutus Trade Base, and 50% OFF at Equity Edge.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
@@ -10,7 +10,9 @@ How to read the code column: a code value is the firm's discount code and works 
 |---|---|---|---|---|---|---|
 | 2026-12-17 | Take Profit Trader | Take Profit Trader Advent Free PRO Account Door 1 | Free PRO Account | 2026-12-24 | No Code Required | https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-advent-free-pro-account-door-1/ |
 | 2026-12-17 | Lark Funding | Lark Funding Buy 1 Get 3 Christmas Bundle $25K+ | Buy 1 Get 3 | 2026-12-31 23:59 | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-buy-1-get-3-christmas-bundle/ |
-| 2026-12-14 | Trade The Pool | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Limited time | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
+| 2026-12-16 | FundingTraders | FundingTraders 1-Step Rush From $39 Winter | From $39 | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/ |
+| 2026-12-15 | Blue Guardian | Blue Guardian Gauntlet Labs 002 $69 $50K Futures | Only $69 | Limited time | No Code Required | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-gauntlet-labs-002-69-50k-futures/ |
+| 2026-12-14 | Trade The Pool | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Ended | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
 | 2026-12-14 | Instant Funding | Instant Funding Festive: Double PlusPoints Every Order | doubles PlusPoints | 2026-12-15 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 | 2026-12-09 | Hola Prime | Hola Prime: 20% Off FLY and 2-Step, 10% Off Direct | 20% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-20-off-fly-2-step-10-off-direct-forex/ |
 | 2026-12-05 | Funded Elite | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |
@@ -36,8 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-06 | Forexive | Forexive 1-Step Access: Start Any Size for $5 | $5 | Ended | No Code Required | https://propfirmdiscount.com/deals/forexive/forexive-1-step-access-5-dollar-start/ |
 | 2026-11-02 | Funded Trading Plus | Funded Trading Plus $4 Activation Account, 2% Target | Only $4 | Ended | No Code Required | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-4-dollar-activation-account/ |
 | 2026-10-30 | Bitfunded | Bitfunded 55% Off Halloween Drop Plus 20X Leverage | 55% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-halloween-drop-55-off-20x-leverage/ |
-| 2026-10-30 | Bitfunded | Bitfunded Halloween $499 Monster Bundle With Free Instant | Only $499 | Ended | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-halloween-monster-bundle-499-free-instant/ |
-| 2026-10-30 | The Trading Pit | The Trading Pit Halloween 50% Off Challenges Flash Sale | 50% OFF | 2026-11-01 (ended) | No Code Required | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-halloween-50-off-flash-sale/ |
 
 ## About this archive
 

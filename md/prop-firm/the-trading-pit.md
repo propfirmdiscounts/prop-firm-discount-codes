@@ -2,7 +2,7 @@
 
 The Trading Pit currently lists 39 deals (37 with discount codes). Compare available promotions below to find the latest savings on The Trading Pit challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Welcome to The Trading Pit, a prop trading firm where your trading skills meet unparalleled opportunities. We offer a unique challenge-based evaluation process in a simulated trading environment, allowing you to demonstrate your trading expertise. Successfully passing our challenge unlocks access to trade with substantial simulated capital, scaling up to hundreds of thousands of dollars of trading capital. Learn, be part of a great community and trade confidently futures or CFDs/ Forex. Join us to turn your trading potential into real profit. Founded in February 2022, The Trading Pit (TTP) is an award-winning prop trading firm headquartered in Liechtenstein. With a global presence, the firm boasts an operational office in Cyprus and a representative office in Spain.
+> Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks, and this profile brings its routes together with company information, contact details, trader reviews and regular fees by market, account type and size. Prime and Instant accounts cover the core markets while a dedicated Stock Challenge serves equity traders, each plan showing drawdown, consistency, profit split, scaling and payout rules beside the entry fee. Current deals and discount codes are listed on the separate The Trading Pit deals page.
 
 - Prop firm: The Trading Pit
 - Deal last verified: 2026-12-05
@@ -13,6 +13,7 @@ The Trading Pit currently lists 39 deals (37 with discount codes). Compare avail
 - Market type: Forex/CFD, Futures, Stocks
 - Active deal url: https://propfirmdiscount.com/go/thetradingpit
 - Firm page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
+- Deals hub: https://propfirmdiscount.com/deals/the-trading-pit/
 
 ## The Trading Pit challenge account pricing
 
@@ -41,12 +42,11 @@ The pricing table covers 18 account options across Forex/CFD, Futures and Stocks
 | Stocks | Stock Challenge | $25K | $95 | $61.75 | 35% off | No code required — discount via link |
 | Stocks | Stock Challenge | $50K | $225 | $146.25 | 35% off | No code required — discount via link |
 
-## Current deal: The Trading Pit: Up to 35% Off Instant Accounts
+## Most recent deal (ended): The Trading Pit: Up to 35% Off Instant Accounts
 
 - Deal last verified: 2026-12-05
-- Deal ends: 2026-12-18
+- Deal ends: 2026-12-18 (ended)
 - Discount: 35% Off
-- Discount code: HOLIDAYS
 - Applied to: Instant Accounts, Stocks Challenges, Swing, Intraday and Futures Prime Challenges
 - Deal url: https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/
 
@@ -82,7 +82,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-05 | The Trading Pit: Up to 35% Off Instant Accounts | 35% Off | 2026-12-18 | - | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
+| 2026-12-05 | The Trading Pit: Up to 35% Off Instant Accounts | 35% Off | 2026-12-18 (ended) | - | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
 | 2026-11-27 | The Trading Pit Black Friday: 40% Off Futures Prime | 40% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
 | 2026-11-27 | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
 | 2026-11-09 | The Trading Pit Black Friday: 40% Off Prime + Instant | 40% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-prime-instant/ |

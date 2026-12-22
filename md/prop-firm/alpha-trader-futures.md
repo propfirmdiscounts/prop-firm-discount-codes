@@ -2,7 +2,7 @@
 
 Alpha Trader Futures currently lists 10 deals with discount code. Compare available promotions below to find the latest savings on Alpha Trader Futures challenge accounts, checked September 2026 by the PropFirmDiscount team.
 
-> Alpha Trader Futures is a Proprietary Trading Firm that provides virtual trading challenges. Pass the challenge and trade our virtual capital.
+> Alpha Trader Futures is recorded here as a company profile with contact details and trader reviews, covering a futures firm whose past routes have included one-step, two-step, Flex, instant funding and Pay Later accounts. Challenge pricing and per-plan rules are not currently listed on this page, so account availability, entry fees, drawdown terms and payout conditions should be confirmed through official channels before committing. Any deal history sits on the separate Alpha Trader Futures deals page.
 
 - Prop firm: Alpha Trader Futures
 - Deal last verified: 2026-09-01
@@ -12,6 +12,7 @@ Alpha Trader Futures currently lists 10 deals with discount code. Compare availa
 - Address: United States
 - Active deal url: https://propfirmdiscount.com/go/alphatraderfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/alpha-trader-futures/
+- Deals hub: https://propfirmdiscount.com/deals/alpha-trader-futures/
 
 ## Most recent deal (ended): Alpha Trader Futures 60% Off Entry Fee For All Account Types
 

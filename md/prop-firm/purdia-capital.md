@@ -2,17 +2,18 @@
 
 Purdia Capital currently lists 7 deals with discount code. Compare available promotions below to find the latest savings on Purdia Capital challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Purdia Capital is an online proprietary futures trading firm, offering funding, support, trader education, and resources to futures traders. We support day trading a wide range of futures products. Purdia Capital is a leading proprietary futures trading firm that stands out by prioritizing individual trader growth and success. Unlike traditional online funding firms, Purdia Capital is committed to fostering a close partnership with each trader, offering personalized 1:1 risk management and coaching sessions. The firm caters to both newcomers in the futures trading world and more experienced traders, guiding them through the complexities of the markets with confidence and skill.
+> Futures traders weighing instant access against an evaluation can compare Purdia Capital here, starting with company information, contact details and trader reviews, then regular fees by account type and size. Instant Funded, Pioneer and Static Instant accounts run beside Pro and end-of-day evaluations, with drawdown, consistency and payout terms shown per plan, including the payout timing notes traders should read carefully before entering. Current deals and discount codes are listed on the separate Purdia Capital deals page.
 
 - Prop firm: Purdia Capital
 - Deal last verified: 2026-12-17
-- Trustpilot score: 3.1/5 (104 reviews)
+- Trustpilot score: 3.0/5 (103 reviews)
 - Official web: purdia.com
 - Email: info@purdia.com
 - Address: 651 N Broad Street Suite 201, Middletown, 19709, United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/purdia
 - Firm page: https://propfirmdiscount.com/prop-firm/purdia-capital/
+- Deals hub: https://propfirmdiscount.com/deals/purdia-capital/
 
 ## Purdia Capital challenge account pricing
 
@@ -31,12 +32,11 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 | EOD Evaluation | $50K | $309 | $92.70 | 70% off | No code required — discount via link |
 | EOD Evaluation | $100K | $429 | $128.70 | 70% off | No code required — discount via link |
 
-## Current deal: Purdia Capital 70% Off First $25K Instant Funding
+## Most recent deal (ended): Purdia Capital 70% Off First $25K Instant Funding
 
 - Deal last verified: 2026-12-17
-- Deal ends: 2026-12-18 23:59
+- Deal ends: 2026-12-18 23:59 (ended)
 - Discount: 70% Off
-- Discount code: WELCOME70
 - Applied to: Futures, Instant Funding, $25K account, first purchase
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/
@@ -69,4 +69,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | Purdia Capital 70% Off First $25K Instant Funding | 70% Off | 2026-12-18 23:59 | Christmas | - | https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/ |
+| 2026-12-17 | Purdia Capital 70% Off First $25K Instant Funding | 70% Off | 2026-12-18 23:59 (ended) | Christmas | - | https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/ |

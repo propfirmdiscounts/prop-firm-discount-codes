@@ -2,17 +2,18 @@
 
 Take Profit Trader currently lists 5 deals (4 with discount codes). Compare available promotions below to find the latest savings on Take Profit Trader challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> We fund futures traders. We’re a no-nonsense futures funding company with helpful 24/5 live trader support and an industry-leading payout program which allows you to get paid from day-one of your PRO account. Progress on your trading journey with us to live market PRO+ accounts and 90% profit splits. Come trade futures with the TPT team!
+> Take Profit Trader funds futures traders through its Test evaluation, and this page sets out company information, contact details and trader reviews before regular fees by plan and account size. Intraday, Classic and EOD plans lead toward the PRO funded stage and live PRO+ accounts, with the monthly Test subscription, later activation step, drawdown, consistency and payout rules explained per plan for comparison. Current deals and discount codes are listed on the separate Take Profit Trader deals page.
 
 - Prop firm: Take Profit Trader
 - Deal last verified: 2026-12-17
-- Trustpilot score: 4.4/5 (11597 reviews)
+- Trustpilot score: 4.4/5 (11626 reviews)
 - Official web: takeprofittrader.com
 - Email: support@takeprofittrader.com
 - Address: 1317 Edgewater Drive #3797, Orlando, 32804, United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/takeprofittrader
 - Firm page: https://propfirmdiscount.com/prop-firm/take-profit-trader/
+- Deals hub: https://propfirmdiscount.com/deals/take-profit-trader/
 
 ## Take Profit Trader challenge account pricing
 

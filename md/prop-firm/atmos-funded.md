@@ -2,15 +2,18 @@
 
 Atmos Funded currently lists 29 deals with discount code. Compare available promotions below to find the latest savings on Atmos Funded challenge accounts, checked July 2026 by the PropFirmDiscount team.
 
+> Atmos Funded is presented here with company information, contact details and trader reviews, followed by official regular fees for its Forex/CFD accounts by type and size. The 1-Step Nova route, standard 2-Step evaluation and Instant Funding accounts give traders three different paths to a funded account, and the per-plan profit target, drawdown, consistency, profit split and payout rules show what each entry fee actually requires. Current deals and discount codes are listed on the separate Atmos Funded deals page.
+
 - Prop firm: Atmos Funded
 - Deal last verified: 2026-07-28
-- Trustpilot score: 2.8/5 (371 reviews)
+- Trustpilot score: 2.8/5 (372 reviews)
 - Official web: atmosfunded.com
 - Email: support@atmosfunded.com
 - Address: Cyprus
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/atmosfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/atmos-funded/
+- Deals hub: https://propfirmdiscount.com/deals/atmos-funded/
 
 ## Atmos Funded challenge account pricing
 

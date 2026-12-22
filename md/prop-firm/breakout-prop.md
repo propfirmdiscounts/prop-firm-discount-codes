@@ -1,6 +1,8 @@
 # Breakout Prop Discount Code
 
-The best current Breakout Prop discount is 5% off with code 3GVKFT at checkout, verified by the PropFirmDiscount team in December 2026. Breakout Prop currently has 7 deals (6 with discount codes).
+Browse 7 tracked Breakout Prop promotions (6 with promo codes) — including discount code 3GVKFT for 5% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+
+> Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. Its one-step Classic, Pro and Turbo challenges trade entry fee against drawdown room and trading costs in different ways, so profit target, consistency, profit split and payout rules deserve a side-by-side read before entering. Current deals and discount codes are listed on the separate Breakout Prop deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -11,12 +13,13 @@ The best current Breakout Prop discount is 5% off with code 3GVKFT at checkout, 
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Breakout Prop
 - Deal last verified: 2026-11-27
-- Trustpilot score: 4.6/5 (1414 reviews)
+- Trustpilot score: 4.6/5 (1423 reviews)
 - Official web: breakoutprop.com
 - Address: United States
 - Market type: Crypto
 - Active deal url: https://propfirmdiscount.com/go/breakoutprop
 - Firm page: https://propfirmdiscount.com/prop-firm/breakout-prop/
+- Deals hub: https://propfirmdiscount.com/deals/breakout-prop/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Breakout Prop challenge account pricing

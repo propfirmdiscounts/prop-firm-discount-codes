@@ -1,8 +1,8 @@
 # Funded Trading Plus Discount Code
 
-The best current Funded Trading Plus discount is 20% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Funded Trading Plus currently has 71 deals (68 with discount codes).
+Browse 71 tracked Funded Trading Plus promotions (68 with promo codes) — including discount code PFD for 20% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> The Most Trusted Prop Firm in the Industry Since 2021 With 60,000+ traders, $19.5M+ paid out, and traders in 180+ countries, we’re committed to supporting you at every stage. We offer industry leading prop trading education as well as simulated funding challenges. From our 1-Step Express and 2-Step Classic challenges to Instant Funding with payouts from day one. All accounts are swap-free, news trading is allowed, and designed to help you grow and succeed! Get started on your funding here: https://www.fundedtradingplus.com/ For any questions or concerns, please send us an email at Info@fundedtradingplus.com or reach our to our CEO directly at simon@fundedtradingplus.com
+> Funded Trading Plus is profiled here through its account structures: company information, contact details and trader reviews accompany regular fees by account type and size for Forex/CFD traders. The 1-Step Express, 2-Step Classic, Instant Funding and Activation Accounts can be compared on entry fee, profit target, drawdown, consistency, profit split and payout rules, including swap-free and news-trading positioning where it applies. Current deals and discount codes are listed on the separate Funded Trading Plus deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -20,6 +20,7 @@ The best current Funded Trading Plus discount is 20% off with code PFD at checko
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundedtradingplus
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-trading-plus/
+- Deals hub: https://propfirmdiscount.com/deals/funded-trading-plus/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Funded Trading Plus challenge account pricing

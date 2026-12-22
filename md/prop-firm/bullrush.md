@@ -1,8 +1,8 @@
 # BullRush Prop Discount Code
 
-The best current BullRush Prop discount is 5% off with code 7XTG8N at checkout, verified by the PropFirmDiscount team in December 2026. BullRush Prop currently has 9 deals (8 with discount codes).
+Browse 10 tracked BullRush Prop promotions (9 with promo codes) — including discount code 7XTG8N for 5% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> BullRush is a multi participant trading and sports picking competition platform. Users from around the world compete in trading tournaments, sports picking competitions, and challenges for cash and other prizes.  Our trading  challenges are unique as we offer instant cash prizes to users who pass them, as well as offering the first and only prop trading firm that puts users on a path to being a verifiable A-book trader.
+> BullRush Prop spans Forex/CFD, crypto, stocks and futures, and this profile organises that range with company information, contact details, trader reviews and official regular fees by market, account type and size. Two-step and three-step assessments, one-step crypto Classic, Pro and Turbo challenges, an equities route and futures evaluations each carry profit target, drawdown, consistency and payout rules for comparison. Current deals and discount codes are listed on the separate BullRush Prop deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -12,7 +12,7 @@ The best current BullRush Prop discount is 5% off with code 7XTG8N at checkout, 
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: BullRush Prop
-- Deal last verified: 2026-11-28
+- Deal last verified: 2026-12-22
 - Trustpilot score: 4.2/5 (82 reviews)
 - Official web: bullrush.com
 - Email: support@bullrush.com
@@ -20,6 +20,7 @@ The best current BullRush Prop discount is 5% off with code 7XTG8N at checkout, 
 - Market type: Forex/CFD, Crypto, Stocks, Futures
 - Active deal url: https://propfirmdiscount.com/go/bullrush
 - Firm page: https://propfirmdiscount.com/prop-firm/bullrush/
+- Deals hub: https://propfirmdiscount.com/deals/bullrush/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## BullRush Prop challenge account pricing
@@ -78,32 +79,37 @@ The pricing table covers 47 account options across Forex/CFD, Crypto, Stocks and
 | Futures | Instant | $100K | $700 | $665 | 5% off | 7XTG8N |
 | Futures | Instant | $150K | $840 | $798 | 5% off | 7XTG8N |
 
-## Most recent deal (ended): BullRush Prop Black Friday: 50% Off $5K-$50K Accounts
+## Current deal: BullRush Prop Christmas 70% Off Prop Challenges
 
-- Deal last verified: 2026-11-28
-- Deal ends: 2026-11-29 (ended)
-- Discount: 50% Off
-- Applied to: $5K, $10K, $25K and $50K accounts
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/
+- Deal last verified: 2026-12-22
+- Deal ends: 2027-01-01
+- Discount: 70% Off
+- Discount code: GIFTRUSH70
+- Applied to: Prop Challenges $5K-$100K
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/
 
 ## BullRush Prop deal FAQ
 
-**How much does the BullRush Prop Black Friday deal take off?**
+**What does the BullRush Prop Christmas offer cover?**
 
-The deal takes 50% off the $5K, $10K, $25K and $50K account sizes during the 27-29 November window.
+Prop Challenges from $5K to $100K at 70% Off, from 20 December 2026 to 1 January 2027.
 
-**Which accounts does the discount cover?**
+**How is the saving claimed?**
 
-The discount covers the four account sizes listed for the offer: $5K, $10K, $25K and $50K.
+Enter the deal code at checkout and confirm the reduced total before paying.
 
-**How do I apply the discount?**
+**Does 70% Off change challenge rules?**
 
-Pick an account size, then enter the deal code at checkout so the reduced total shows before you pay.
+No. Entry cost falls only, while targets, drawdown and payout conditions stay as set.
 
-**When does the Black Friday window close?**
+**How does Christmas compare with Black Friday?**
 
-The window runs 27-29 November 2026 and closes on 29 Nov 2026.
+November ran 50% Off $5K-$50K, while Christmas reaches 70% Off and extends to $100K.
+
+**When does the window close?**
+
+The stated Christmas window ends on 1 January 2027.
 
 ## Deals (last 2 months, newest first)
 
@@ -111,4 +117,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | BullRush Prop Christmas 70% Off Prop Challenges | 70% Off | 2027-01-01 | Christmas | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/ |
 | 2026-11-28 | BullRush Prop Black Friday: 50% Off $5K-$50K Accounts | 50% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/ |

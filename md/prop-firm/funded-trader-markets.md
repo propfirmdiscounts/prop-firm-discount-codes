@@ -2,17 +2,18 @@
 
 Funded Trader Markets currently lists 9 deals (7 with discount codes). Compare available promotions below to find the latest savings on Funded Trader Markets challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Funded Trader Markets is a premier evaluation service firm dedicated to discovering and funding talented traders by offering them the possibility to trade simulated funding up to $2,000,000. FTM provides traders with opportunities to prove their skills and gain access to simulated trading funds with a focus on innovation, transparency, and support.
+> This Funded Trader Markets profile covers Forex/CFD and perpetuals together: company information, contact details and trader reviews, then regular challenge fees by market, account type and size. The 1-Step Nitro, 1-Step Infinity and 2-Step Plus evaluations sit with Instant Standard, Instant Plus and Instant Pro accounts, while One-Step Infinity routes serve perpetuals traders, each showing target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Trader Markets deals page.
 
 - Prop firm: Funded Trader Markets
 - Deal last verified: 2026-12-01
-- Trustpilot score: 2.5/5 (498 reviews)
+- Trustpilot score: 2.5/5 (504 reviews)
 - Official web: fundedtradermarkets.com
 - Email: support@fundedtradermarkets.com
 - Address: Dubai, U.A.E.
 - Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/fundedtradermarkets
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-trader-markets/
+- Deals hub: https://propfirmdiscount.com/deals/funded-trader-markets/
 
 ## Funded Trader Markets challenge account pricing
 

@@ -1,21 +1,22 @@
 # Funding Your Trades Discount Code
 
-The best current Funding Your Trades discount is 2% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Funding Your Trades currently has 46 deals (42 with discount codes).
+Browse 46 tracked Funding Your Trades promotions (42 with promo codes) — including discount code PFD for 2% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> ⚠️ Before You Judge Us by One Platform At FYT, our mission is to help traders access funded capital through transparent evaluation and funding programs. Since launch, we’ve supported traders worldwide, processed rewards across multiple countries, and built a strong, growing community. We encourage every trader to take time to read our rules, explore our website, join our community, and ask questions before deciding. Recently, we’ve faced challenges with review moderation on certain platforms, meaning some genuine reviews may not appear right away. While we respect each platform’s policies, we believe no single source should define a company. That’s why we invite you to explore our website, social media, Discord, trader interviews, payout reports, and educational content to form your own opinion. Most importantly, if you have doubts, you can connect directly with funded FYT traders and hear their experiences firsthand.
+> The Prime range defines Funding Your Trades, and this profile introduces the firm before its pricing: company information, contact details and trader reviews sit with regular challenge fees by account type and size. Prime 1-Step, 2-Step and Instant routes serve Forex/CFD traders, each showing profit target, drawdown, consistency, profit split and payout rules beside the entry fee for every account size. Current deals and discount codes are listed on the separate Funding Your Trades deals page.
 
 - Discount code: PFD
 - Discount: 2% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funding Your Trades
 - Deal last verified: 2026-12-14
-- Trustpilot score: 3.1/5 (145 reviews)
+- Trustpilot score: 3.2/5 (150 reviews)
 - Official web: fundingyourtrades.com
 - Email: support@fundingyourtrades.com
 - Address: U.A.E.
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundingyourtrades
 - Firm page: https://propfirmdiscount.com/prop-firm/funding-your-trades/
+- Deals hub: https://propfirmdiscount.com/deals/funding-your-trades/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Funding Your Trades challenge account pricing
@@ -44,12 +45,11 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 | Instant Prime | $50K | $604 | $591.92 | 2% off | PFD |
 | Instant Prime | $100K | $977.50 | $957.95 | 2% off | PFD |
 
-## Current deal: Funding Your Trades Christmas 50% Off Pro Prime Trio
+## Most recent deal (ended): Funding Your Trades Christmas 50% Off Pro Prime Trio
 
 - Deal last verified: 2026-12-14
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 50% Off
-- Discount code: XMAS
 - Applied to: $200K 2-Step Pro Prime three-account bundle
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/
@@ -86,7 +86,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-14 | Funding Your Trades Christmas 50% Off Pro Prime Trio | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/ |
+| 2026-12-14 | Funding Your Trades Christmas 50% Off Pro Prime Trio | 50% Off | Ended | Christmas | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/ |
 | 2026-11-30 | Funding Your Trades Cyber Monday: 55% Off Everything | 55% Off | 2026-12-01 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/ |
 | 2026-11-21 | Funding Your Trades Black Friday: 50% Off, Pay 2 Get 5 | 50% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/ |
 | 2026-11-16 | Funding Your Trades Black Friday: 35% Off + BOGO | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/ |

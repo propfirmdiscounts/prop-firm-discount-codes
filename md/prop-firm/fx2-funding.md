@@ -2,17 +2,18 @@
 
 FX2 Funding currently lists 8 deals with discount code. Compare available promotions below to find the latest savings on FX2 Funding challenge accounts, checked February 2026 by the PropFirmDiscount team.
 
-> FX2 Funding is a proprietary trading platform that supports highly skilled yet undercapitalized traders in growing their wealth. Established in 2022, we have quickly become a trusted partner for traders looking to elevate their trading careers. We provide expansive funded accounts to traders who demonstrate advanced currency-trading acumen, equipping them with a comprehensive trading toolkit, world-class support, and a market-leading profit split. Joining us means becoming part of our elite global community of 5000+ funded traders. FX2 Funding is the next-gen prop firm powering the profits of traders from over 150 countries. Save up to 45% on our best-selling program with the code NEWLOOK45, valid until February 15th, 2025.
+> FX2 Funding spans Forex/CFD and futures, and this profile keeps both sides readable with company information, contact details and trader reviews. Regular fees by market, account type and size cover 1-Step, 1-Step Pro and 2-Step Challenges plus Instant Funding, with Starter and Expert futures plans alongside and per-plan payout rules throughout. Any deal history sits on the separate FX2 Funding deals page.
 
 - Prop firm: FX2 Funding
 - Deal last verified: 2026-02-03
-- Trustpilot score: 4.1/5 (429 reviews)
+- Trustpilot score: 4.1/5 (427 reviews)
 - Official web: fx2funding.com
 - Email: support@fx2funding.com
 - Address: 898 Lakeside Dr, Woodmere, 11598, United States
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/fx2funding
 - Firm page: https://propfirmdiscount.com/prop-firm/fx2-funding/
+- Deals hub: https://propfirmdiscount.com/deals/fx2-funding/
 
 ## FX2 Funding challenge account pricing
 

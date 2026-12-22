@@ -1,12 +1,12 @@
 # QT Funded Discount Code
 
-The best current QT Funded discount is 50% off with code PFDDEAL at checkout, verified by the PropFirmDiscount team in December 2026. QT Funded currently has 69 deals (68 with discount codes).
+Browse 69 tracked QT Funded promotions (68 with promo codes) — including discount code PFDDEAL for 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> At QT Funded, innovation meets opportunity in the trading industry. We empower traders—whether beginners or seasoned professionals—with cutting-edge tools, industry-leading platforms, and a vibrant community dedicated to trading success. Our comprehensive evaluation models are designed to identify and nurture top talent, offering traders the chance to showcase their skills and secure funding. We provide a range of challenges, including 1-step, 2-step, and 3-step evaluations, with funding options from $10,000 to $200,000. Each challenge is tailored to help traders demonstrate their abilities while gaining the confidence needed to navigate the markets effectively. At QT Funded, our mission is to ensure a seamless trading experience. We equip our traders with the best tools and dedicated support at every step of their journey, from initial evaluation to ongoing trading. Join our community and take your trading to the next level with Quant Tekel, your trusted partner in achieving financial success. Whether you're aiming to start your trading career or elevate your existing skills, we are here to guide you towards realizing your trading potential.
+> QT Funded covers Forex, CFD and perpetuals, and this profile pairs company information and contact details with trader reviews and regular fees by market, account type and size. QT ONE, QT TWO, QT INSTANT and QT POWER evaluations form the core range, while QT One Perps adds simulated crypto perpetuals trading, each route listing profit target, drawdown, consistency and payout rules beside its entry fee. Current deals and discount codes are listed on the separate QT Funded deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
-> QT Funded discount code has changed from PFD to PFDDEAL. Use PFDDEAL at checkout to get 50% OFF in 2026.
+> QT Funded discount code has changed from PFD to {{CODEBARE}}. Use {{CODEBARE}} at checkout to get {{DISCOUNT}} OFF in {{YEAR}}.
 
 - Discount code: PFDDEAL
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -20,6 +20,7 @@ The best current QT Funded discount is 50% off with code PFDDEAL at checkout, ve
 - Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/qtfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/qt-funded/
+- Deals hub: https://propfirmdiscount.com/deals/qt-funded/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## QT Funded challenge account pricing

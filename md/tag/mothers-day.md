@@ -2,7 +2,7 @@
 
 Mother's Day prop firm offers: 7 listings from 7 firms. Only a few brands run a promo tied to the date rather than folding it into their spring sale, so this archive lists just the genuine dated campaigns — nothing generic is tagged in to pad the count.
 
-As of 2026-05-11, the biggest offers: 60% OFF with code PFD at Funded Hero, 60% OFF with code MOTHERSDAY at AquaFutures, 45% OFF with code MOTHERSDAY at AquaFunded, 42% OFF with code MOTHER at Funding Your Trades, and 35% OFF with code MOTHERSDAYREFUND at Sure Leverage Funding.
+As of 2026-05-11, the biggest offers: 60% OFF with code PFD at Funded Hero, 60% OFF with code MOTHERSDAY at AquaFutures, and 45% OFF with code MOTHERSDAY at AquaFunded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

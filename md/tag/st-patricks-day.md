@@ -2,7 +2,7 @@
 
 St Patrick's Day prop firm offers: 20 March promo codes and flash deals from 16 firms, timed to the holiday week. Every listing is verified against the firm's own checkout before it appears here.
 
-As of 2026-03-17, the biggest offers: 77% OFF with code Lucky at Top One Trader, 60% OFF with code PFD at Funded Hero, 40% OFF with code PFD at FundingTraders, 40% OFF with code TRADE40 at Trading Funds, and 35% OFF with code LUCKY17 at Atmos Funded.
+As of 2026-03-19, the biggest offers: 77% OFF with code Lucky at Top One Trader, 60% OFF with code PFD at Funded Hero, and 40% OFF with code PFD at FundingTraders.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

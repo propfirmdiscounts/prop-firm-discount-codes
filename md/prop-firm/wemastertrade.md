@@ -1,21 +1,22 @@
 # WeMasterTrade Discount Code
 
-The best current WeMasterTrade discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. WeMasterTrade currently has 31 deals (30 with discount codes).
+Browse 31 tracked WeMasterTrade promotions (30 with promo codes) — including discount code PFD for 30% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> Best Instant Prop APAC 2026 and Top Instant Funding Innovation Asia 2025 award winner. Read our transparent explanation of the Trustpilot warning at https://wemastertrade.com/understanding-our-trustpilot-page-a-transparent-explanation/ and explore our review page on FXVerify at https://fxverify.com/prop-firms/wemastertrade-review-4594.
+> WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here with company information, contact details, trader reviews and regular fees by account size. The 1-Phase Challenge assesses traders before funding, while Instant Funding skips that stage, and both routes list profit target, drawdown, consistency, profit split and payout conditions for direct comparison. Current deals and discount codes are listed on the separate WeMasterTrade deals page.
 
 - Discount code: PFD
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: WeMasterTrade
 - Deal last verified: 2026-11-28
-- Trustpilot score: 3.8/5 (2359 reviews)
+- Trustpilot score: 3.8/5 (2360 reviews)
 - Official web: wemastertrade.com
 - Email: support.wmt@wecopytrade.com
 - Address: 1100-1200 West 73rd Avenue, Vancouver, BC, V6P 6G5, Canada
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/wemastertrade
 - Firm page: https://propfirmdiscount.com/prop-firm/wemastertrade/
+- Deals hub: https://propfirmdiscount.com/deals/wemastertrade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## WeMasterTrade challenge account pricing

@@ -2,6 +2,8 @@
 
 Traders Launch currently lists 20 deals with discount code. Compare available promotions below to find the latest savings on Traders Launch challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
+> Traders Launch runs one-step evaluations for futures and crypto, presented here with company information, trader reviews and regular fees by market, account type and size. Futures Evaluation accounts and a separate crypto route are sold on a one-time-fee basis, with Premium and Static drawdown models, consistency requirements and payout terms to check per plan before choosing which market and account size fits your trading. Current deals and discount codes are listed on the separate Traders Launch deals page.
+
 - Prop firm: Traders Launch
 - Deal last verified: 2026-11-26
 - Trustpilot score: 4.4/5 (84 reviews)
@@ -10,6 +12,7 @@ Traders Launch currently lists 20 deals with discount code. Compare available pr
 - Market type: Futures, Crypto
 - Active deal url: https://propfirmdiscount.com/go/traderslaunch
 - Firm page: https://propfirmdiscount.com/prop-firm/traders-launch/
+- Deals hub: https://propfirmdiscount.com/deals/traders-launch/
 
 ## Traders Launch challenge account pricing
 

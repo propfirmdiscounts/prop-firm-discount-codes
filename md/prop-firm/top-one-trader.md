@@ -2,17 +2,18 @@
 
 Top One Trader currently lists 24 deals (16 with discount codes). Compare available promotions below to find the latest savings on Top One Trader challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> As a proprietary trading firm, our business model centers on giving talented traders the opportunity to trade our capital. Through a one-step trading challenge, successful participants become Top One Funded Traders.
+> Top One Trader offers a broad Forex and CFD range, set out here with company information, contact details, trader reviews and regular fees by account type and size. One-step FLASH and two-step PRO challenges sit beside Instant Prime, Instant Funding, Nova Challenge, X-DAILY and Magnum accounts, each showing profit target, drawdown, consistency and payout rules so traders can separate evaluation routes from instant access before entering. Current deals and discount codes are listed on the separate Top One Trader deals page.
 
 - Prop firm: Top One Trader
 - Deal last verified: 2026-12-01
-- Trustpilot score: 4.3/5 (3510 reviews)
+- Trustpilot score: 4.3/5 (3511 reviews)
 - Official web: toponetrader.com
 - Email: Admin@toponetrader.com
 - Address: 30 North Gould Street Ste R, Sheridan, 82801, United States
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/toponetrader
 - Firm page: https://propfirmdiscount.com/prop-firm/top-one-trader/
+- Deals hub: https://propfirmdiscount.com/deals/top-one-trader/
 
 ## Top One Trader challenge account pricing
 

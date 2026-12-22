@@ -2,7 +2,7 @@
 
 Memorial Day prop firm deals: the US long-weekend promos that open the summer sale season — 12 challenge and evaluation codes from 12 firms, checked against live checkout pages before listing.
 
-As of 2026-05-25, the biggest offers: 80% OFF with code PFD at Phidias Propfirm, 60% OFF with code PFD at Earn2Trade, 60% OFF with code ME60 at Alpha Funded, 55% OFF with code PFD at Funded Hero, and 50% OFF with code MEMORIAL50 at Plutus Trade Base.
+As of 2026-05-26, the biggest offers: 80% OFF with code PFD at Phidias Propfirm, 60% OFF with code PFD at Earn2Trade, and 60% OFF with code ME60 at Alpha Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

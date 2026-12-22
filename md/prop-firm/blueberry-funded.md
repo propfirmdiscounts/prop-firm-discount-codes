@@ -2,16 +2,17 @@
 
 Blueberry Funded currently lists 68 deals with discount code. Compare available promotions below to find the latest savings on Blueberry Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Broker-backed proprietary trading firm. Highly rated by genuine traders on Prop Firm Match.
+> Broker-backed Blueberry Funded is set out here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Flex and standard one-step evaluations, Prime two-step accounts, Instant Lite and Elite funding and the Synthetic family cover a wide range of structures, with profit target, drawdown, leverage, consistency and payout rules listed for every plan. Current deals and discount codes are listed on the separate Blueberry Funded deals page.
 
 - Prop firm: Blueberry Funded
 - Deal last verified: 2026-12-17
-- Trustpilot score: 3.4/5 (1818 reviews)
+- Trustpilot score: 3.5/5 (1829 reviews)
 - Official web: blueberryfunded.com
 - Address: Australia
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/blueberryfunded
 - Firm page: https://propfirmdiscount.com/prop-firm/blueberry-funded/
+- Deals hub: https://propfirmdiscount.com/deals/blueberry-funded/
 
 ## Blueberry Funded challenge account pricing
 

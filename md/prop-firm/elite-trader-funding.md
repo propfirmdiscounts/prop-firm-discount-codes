@@ -1,11 +1,11 @@
 # Elite Trader Funding Discount Code
 
-Elite Trader Funding currently lists 70 deals (63 with discount codes). Compare available promotions below to find the latest savings on Elite Trader Funding challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Elite Trader Funding currently lists 72 deals (65 with discount codes). Compare available promotions below to find the latest savings on Elite Trader Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> At Elite Trader Funding (www.elitetraderfunding.app), we're passionate about helping retail traders and giving them the opportunity to make a career in trading. We've created a welcoming community where traders of all levels can succeed, driven by our commitment to innovation and excellence. Our mission is simple: to give futures traders the tools, resources, and support they need to thrive in the exciting world of futures trading. We specialize in giving traders access to a wide range of futures instruments across different asset classes. Our platform is designed to make trading user-friendly and intuitive, with advanced features and user insights that are perfect for futures trading. What sets Elite Trader Funding apart is our unique evaluation process. It's a chance for traders to prove themselves and earn a funded futures trading account without risking their own money. It's a low-risk way to turn your passion for trading into a successful career. At Elite Trader Funding, we're always here to help. Our team of experts is dedicated to supporting traders at every step of their journey. Whether you're a seasoned pro or just starting out, join us today and showcase your skills. Be Elite.
+> CME futures traders can work through this Elite Trader Funding profile in order: company information, contact details, trader reviews, then official regular fees by account type and size. The 1 Step evaluation, billed monthly with activation after passing, sits beside End of Day, Static, Diamond Hands, Fast Track and Direct to Funded routes, each with drawdown, consistency and payout rules to compare. Current deals and discount codes are listed on the separate Elite Trader Funding deals page.
 
 - Prop firm: Elite Trader Funding
-- Deal last verified: 2026-11-16
+- Deal last verified: 2026-12-19
 - Trustpilot score: 3.7/5 (1191 reviews)
 - Official web: elitetraderfunding.app
 - Email: support@elitetraderfunding.com
@@ -13,6 +13,7 @@ Elite Trader Funding currently lists 70 deals (63 with discount codes). Compare 
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/elitetraderfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/elite-trader-funding/
+- Deals hub: https://propfirmdiscount.com/deals/elite-trader-funding/
 
 ## Elite Trader Funding challenge account pricing
 
@@ -37,40 +38,36 @@ The pricing table covers 14 account options across the Futures market. Prices sh
 | Fast Track EOD | $10K | $57 | $5.70 | 90% off | No code required — discount via link |
 | Fast Track Static | $10K | $77 | $7.70 | 90% off | No code required — discount via link |
 
-## Most recent deal (ended): Elite Trader Funding Thanksgiving: 90% Off Evals
+## Most recent deal (ended): Elite Trader Funding Elitemas 10K Static Only $40
 
-- Deal last verified: 2026-11-16
-- Deal ends: 2026-11-30 23:59 (ended)
-- Discount: 90% Off
-- Applied to: Non-Fast Track Evaluations (1-Step, End-of-Day, Static, Diamond Hands)
-- Event: Thanksgiving
-- Deal url: https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-thanksgiving-90-off-evals/
+- Deal last verified: 2026-12-19
+- Deal ends: 2026-12-18 23:59 (ended)
+- Discount: Only $40
+- Applied to: 10K Fast Track Static
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-elitemas-10k-fast-track-static-40/
 
 ## Elite Trader Funding deal FAQ
 
-**What does the Thanksgiving sale include?**
+**What does the Elite Trader Funding Elitemas ticket cover?**
 
-90% off the first month on Non-Fast Track evaluations - 1-Step, End-of-Day, Static and Diamond Hands - ending 30 November 2026 at 11:59 PM Eastern.
+The 10K Fast Track Static account at $40, down from the $77 list price.
 
-**What happens after the first month?**
+**When does entry close?**
 
-The discount renews at 80% off in month two and 70% off in month three and beyond.
+At 23:59 ET on 18 December 2026, as stated for this Christmas ticket.
 
-**Which evaluations are excluded?**
+**How much is saved on entry?**
 
-Fast Track evaluations and DTF are excluded. Only the four Non-Fast Track types are in scope.
+The stated prices give a $37 saving on the entry fee for this account.
 
-**How many evaluations can one checkout hold?**
+**Does the lower fee change account rules?**
 
-The firm's multi-cart allows up to 20 evaluations in a single checkout.
+No. Entry cost drops only; drawdown, consistency and payout terms stay as set.
 
-**When does the sale end?**
+**Which market does the account serve?**
 
-Monday 30 November 2026 at 11:59 PM Eastern.
-
-**Does the discount change the evaluation itself?**
-
-No. It reduces the price of the first month and the renewal months; the evaluation rules and the risk of trading are unchanged.
+It sits in the firm's CME futures range, beside its other evaluation and funded routes.
 
 ## Deals (last 2 months, newest first)
 
@@ -78,5 +75,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Elite Trader Funding Elitemas 10K Static Only $40 | Only $40 | 2026-12-18 23:59 (ended) | Christmas | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-elitemas-10k-fast-track-static-40/ |
+| 2026-12-19 | Elite Trader Funding Elitemas 10K EOD Only $40 | Only $40 | 2026-12-18 (ended) | Christmas | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-elitemas-10k-fast-track-eod-only-40/ |
 | 2026-11-16 | Elite Trader Funding Thanksgiving: 90% Off Evals | 90% Off | 2026-11-30 23:59 (ended) | Thanksgiving | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-thanksgiving-90-off-evals/ |
 | 2026-11-09 | Elite Trader Funding: 75% Off Non-Fast Track Evals | 75% Off | 2026-11-13 23:59 (ended) | - | - | https://propfirmdiscount.com/deals/elite-trader-funding/elite-trader-funding-75-off-non-fast-track-evaluations/ |

@@ -2,19 +2,18 @@
 
 HyroTrader currently lists 8 deals with discount code. Compare available promotions below to find the latest savings on HyroTrader challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
-> **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
->
-> HyroTrader discount code (PFD) is currently inactive. Discounts may not apply at checkout.
+> Perpetuals traders get a focused HyroTrader reference here: company information, contact details and trader reviews, plus regular challenge fees by account type and size. Hyro Core, Hyro Instant and one-step and two-step evaluations can be compared on entry fee, profit target, drawdown, consistency, profit split and payout rules, with the one-time payment basis noted where it applies. Check the separate HyroTrader deals page for whether anything is currently tracked.
 
 - Prop firm: HyroTrader
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.1/5 (287 reviews)
+- Trustpilot score: 4.1/5 (289 reviews)
 - Official web: hyrotrader.com
 - Email: support@hyrotrader.com
 - Address: Plynární, Praha 7-Holešovice, 170 00, Czech Republic
 - Market type: Perps
 - Active deal url: https://propfirmdiscount.com/go/hyrotrader
 - Firm page: https://propfirmdiscount.com/prop-firm/hyrotrader/
+- Deals hub: https://propfirmdiscount.com/deals/hyrotrader/
 
 ## HyroTrader challenge account pricing
 

@@ -2,17 +2,18 @@
 
 TradeDay currently lists 6 deals (5 with discount codes). Compare available promotions below to find the latest savings on TradeDay challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
-> TradeDay is a leading platform for traders looking to get funding for their trading. Join our program and get your day trading evaluated. Pass our evaluation and we guarantee to open a real trading account, with real capital, for you to trade. We then split the profits you make. Futures traders are joining TradeDay because we care about you succeeding. We provide institution-grade tools, daily research, daily meetings, free coaching, webinars, and hours and hours of video content. All of this is designed to help you find your edge in the market. TradeDay is owned and managed by James Thorpe and Steve Miley, both trading industry veterans from proprietary trading, hedge fund, and the Investment banking world. Our team is highly experienced in trading and we know the pitfalls, the challenges, and what it takes to succeed in trading. When you pass our evaluation we fund you with our capital, this means we are aligned. You make money we make money, and we will do what it takes to help you succeed. Come and check out TradeDay and see if you have what it takes to become a funded trader.
+> Chicago-based TradeDay evaluates futures day traders with coaching and research support, profiled here through company information, contact details, trader reviews and regular fees by account type and size. Quick Pay and Fast Pass evaluations run on a one-payment model, with profit target, drawdown, consistency and payout rules per plan, including day-one payout terms on Quick Pay that traders should weigh against the entry fee. Current deals and discount codes are listed on the separate TradeDay deals page.
 
 - Prop firm: TradeDay
 - Deal last verified: 2026-11-12
-- Trustpilot score: 4.5/5 (1469 reviews)
+- Trustpilot score: 4.5/5 (1474 reviews)
 - Official web: tradeday.com
 - Email: support@tradeday.com
 - Address: 412 S.Wells,, Chicago, 60607, United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/tradeday
 - Firm page: https://propfirmdiscount.com/prop-firm/tradeday/
+- Deals hub: https://propfirmdiscount.com/deals/tradeday/
 
 ## TradeDay challenge account pricing
 

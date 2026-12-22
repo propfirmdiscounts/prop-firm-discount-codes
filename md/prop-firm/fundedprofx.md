@@ -2,16 +2,17 @@
 
 FundedProFX currently lists 10 deals (9 with discount codes). Compare available promotions below to find the latest savings on FundedProFX challenge accounts, checked August 2026 by the PropFirmDiscount team.
 
-> FundedProFX is a leading proprietary trading firm dedicated to empowering traders worldwide by providing access to substantial trading capital and comprehensive support. Our mission is to identify and nurture trading talent, offering them the resources and opportunities to excel in the financial markets. Our Programs: Evaluation Model: Traders undergo a two-phase evaluation process with realistic profit targets and drawdown limits, designed to assess and enhance their trading skills. Express Model: For experienced traders seeking immediate funding, our express model offers a fast-track route with a single evaluation phase. Why Choose FundedProFX? Generous Profit Sharing: We offer profit splits of up to 90%, ensuring that our traders reap the rewards of their hard work and dedication. Flexible Trading Conditions: With leverage options up to 1:100 and the ability to trade various instruments, including Forex, commodities, indices, and cryptocurrencies, our traders have the flexibility to implement diverse trading strategies. Advanced Trading Platforms: Access to industry-standard platforms like MetaTrader 4 and MetaTrader 5 ensures a seamless trading experience. Educational Resources: We provide a wealth of educational materials and tools to support our traders' continuous development and success. Our Commitment: At FundedProFX, we are committed to transparency, integrity, and the success of our traders. Our dedicated support team is available 24/7 to assist with any queries, ensuring a smooth and supportive trading environment.
+> FundedProFX's profile here combines company information, contact details and trader reviews with regular fees by account type and size across its Forex/CFD range. One Step and Two Step evaluations sit alongside FPFX PRO and FPFX INSTANT accounts, and the rules for each plan cover profit target, drawdown, consistency, profit split and payout terms, helping traders match account structure to trading style. Check the separate FundedProFX deals page for whether anything is currently tracked.
 
 - Prop firm: FundedProFX
 - Deal last verified: 2026-08-10
-- Trustpilot score: 3.2/5 (117 reviews)
+- Trustpilot score: 3.2/5 (113 reviews)
 - Official web: fundedprofx.com
 - Address: 63 Market Street, #22-00 Singapore 048942, Singapore, Singapore, 048942, Singapore
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundedprofx
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedprofx/
+- Deals hub: https://propfirmdiscount.com/deals/fundedprofx/
 
 ## FundedProFX challenge account pricing
 

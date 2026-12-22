@@ -1,18 +1,19 @@
 # Plutus Trade Base Discount Code
 
-Plutus Trade Base currently lists 47 deals (44 with discount codes). Compare available promotions below to find the latest savings on Plutus Trade Base challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Plutus Trade Base currently lists 48 deals (45 with discount codes). Compare available promotions below to find the latest savings on Plutus Trade Base challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Looking for information about PTB Funding? Visit our official Feefo review page here: https://www.feefo.com/en-GB/reviews/plutustradebase-com PTB Funding, operated by Triple Edge Group Ltd, provides traders with access to flexible evaluation programs and funded trading opportunities. Our plans are designed to support different trading styles through clear objectives, competitive conditions, reliable customer support, and a transparent payout process. We are committed to continuously improving the trading experience and building a trusted environment where skilled traders can demonstrate their abilities, manage risk responsibly, and work toward receiving payouts from their funded accounts.
+> Plutus Trade Base, also known as PTB Funding, is profiled here with company information, contact details and trader reviews ahead of its regular fee table by account type and size. Freedom and Lightning one-step plans, a two-step challenge, Adventure and Instant accounts span forex, crypto and indices, and the per-plan profit target, drawdown and payout rules help traders separate evaluation routes from instant access. Current deals and discount codes are listed on the separate Plutus Trade Base deals page.
 
 - Prop firm: Plutus Trade Base
-- Deal last verified: 2026-11-28
-- Trustpilot score: 3.4/5 (1194 reviews)
+- Deal last verified: 2026-12-19
+- Trustpilot score: 3.4/5 (1197 reviews)
 - Official web: plutustradebase.com
 - Email: support@plutustradebase.com
 - Address: Cyprus
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/plutustradebase
 - Firm page: https://propfirmdiscount.com/prop-firm/plutus-trade-base/
+- Deals hub: https://propfirmdiscount.com/deals/plutus-trade-base/
 
 ## Plutus Trade Base challenge account pricing
 
@@ -44,36 +45,37 @@ The pricing table covers 21 account options across the Forex/CFD market. Prices 
 | Instant | $100K | $628 | $251.20 | 60% off | No code required — discount via link |
 | Instant | $200K | $1,650 | $660 | 60% off | No code required — discount via link |
 
-## Most recent deal (ended): Plutus Trade Base Black Friday: 60% Off Every Challenge
+## Current deal: Plutus Trade Base Christmas 60% Off Any Challenge
 
-- Deal last verified: 2026-11-28
-- Deal ends: 2026-11-30 (ended)
+- Deal last verified: 2026-12-19
+- Deal ends: Limited time
 - Discount: 60% Off
-- Applied to: Every plan and every account size: Lightning, Freedom, 2 Step, Adventure and Instant (per-plan rates 50%-84%)
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/
+- Discount code: PASS60
+- Applied to: Any challenge account
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-christmas-mystery-60-off-challenge/
 
 ## Plutus Trade Base deal FAQ
 
-**Does this promotion cover every Plutus Trade Base plan?**
+**What does the Plutus Trade Base Christmas Mystery Deal cover?**
 
-Yes. All 5 plans take part - Lightning, Freedom, 2 Step, Adventure and Instant - at every account size, each at the rate shown on its plan card.
+Any challenge account, with 60% Off the entry fee applied at checkout.
 
-**Is there a discount code for the Black Friday promotion?**
+**Is an end date stated for the Christmas rate?**
 
-No. There is no discount code to enter; the reduced fee for the chosen plan applies on the firm's site during the promotion.
+No. The firm states no closing date with this round, so confirm the checkout total before paying.
 
-**What does the Instant plan include at the reduced fee?**
+**How is the 60% Off rate claimed?**
 
-Instant places the buyer on a live funded account from day one, with no evaluation and no phases. Its featured $50,000 size is priced at 84% off during the promotion, with a first payout possible within 7 days.
+Reveal the deal code with Show code, enter it in the checkout code field and confirm the reduced total.
 
-**When does the Adventure offer end?**
+**Does the lower fee change challenge rules?**
 
-The Adventure run ends on 30 November 2026 and is limited to the first 250 spots. Its featured $500,000 account is priced at u20ac49 for the promotion.
+No. Entry cost drops only; profit target, drawdown, consistency and payout terms stay as set.
 
-**Do the Black Friday fees change any trading rules?**
+**Which Plutus Trade Base routes sit beside the challenges?**
 
-No, the rules inside each plan stay as published. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+Freedom and Lightning one-step plans, a two-step challenge and Adventure and Instant accounts.
 
 ## Deals (last 2 months, newest first)
 
@@ -81,6 +83,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Plutus Trade Base Christmas 60% Off Any Challenge | 60% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-christmas-mystery-60-off-challenge/ |
 | 2026-11-28 | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% Off | 2026-11-30 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
 | 2026-11-25 | Plutus Trade Base: 50% Off Every Challenge | 50% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-every-challenge/ |
 | 2026-11-18 | Plutus Trade Base: 50% Off Your First Challenge | 50% Off | 2026-11-18 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-first-challenge/ |

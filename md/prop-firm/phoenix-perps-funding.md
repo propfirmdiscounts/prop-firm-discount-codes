@@ -1,18 +1,21 @@
 # Phoenix Perpetuals Discount Code
 
-The best current Phoenix Perpetuals discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Perpetuals currently has 2 deals (1 with discount codes).
+Browse 2 tracked Phoenix Perpetuals promotions (1 with promo codes) — including discount code PFD for 30% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+
+> Perpetuals traders can use this Phoenix Perpetuals profile to compare its three challenge lines before paying a one-time entry fee, with company information, trader reviews and regular fees by account type and size. Sharp and Steady differ mainly in target and static drawdown room, while Forge lets traders shape the limits themselves, and consistency, profit split and on-demand payout rules are shown per plan. Current deals and discount codes are listed on the separate Phoenix Perpetuals deals page.
 
 - Discount code: PFD
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Perpetuals
 - Deal last verified: 2026-12-05
-- Trustpilot score: 4.0/5 (4 reviews)
+- Trustpilot score: 3.9/5 (3 reviews)
 - Official web: phoenixperpsfunding.com
 - Address: United States
 - Market type: Perps
 - Active deal url: https://propfirmdiscount.com/go/phoenixperpsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/
+- Deals hub: https://propfirmdiscount.com/deals/phoenix-perps-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Phoenix Perpetuals challenge account pricing

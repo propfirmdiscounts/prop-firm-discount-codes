@@ -1,19 +1,22 @@
 # FXIFY Discount Code
 
-The best current FXIFY discount is 10% off with code FXIFY2WRIVW at checkout, verified by the PropFirmDiscount team in December 2026. FXIFY currently has 44 deals with discount codes.
+Browse 44 tracked FXIFY promotions with promo codes — including discount code FXIFY2WRIVW for 10% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+
+> FXIFY offers more routes than most firms, and this profile holds them in one reference: company information, contact details and trader reviews, plus regular fees by market, account type and size. One Phase, Two Phase and Three Phase evaluations sit with Lightning, Instant Funding, Crypto routes and Pass Now, Pay Later, each carrying profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate FXIFY deals page.
 
 - Discount code: FXIFY2WRIVW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FXIFY
 - Deal last verified: 2026-12-10
-- Trustpilot score: 4.3/5 (6860 reviews)
+- Trustpilot score: 4.3/5 (6886 reviews)
 - Official web: fxify.com
 - Email: team@fxify.com
 - Address: 142 Central Street, Clerkenwell, London, EC1V 8AR, United Kingdom
 - Market type: Forex/CFD, Crypto
 - Active deal url: https://propfirmdiscount.com/go/fxify
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
+- Deals hub: https://propfirmdiscount.com/deals/fxify/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## FXIFY challenge account pricing

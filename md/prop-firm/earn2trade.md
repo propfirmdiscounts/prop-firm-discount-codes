@@ -1,21 +1,22 @@
 # Earn2Trade Discount Code
 
-The best current Earn2Trade discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Earn2Trade currently has 20 deals (18 with discount codes).
+Browse 21 tracked Earn2Trade promotions (19 with promo codes) — including discount code PFD for 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> Everything you need to become a professional Futures trader. Educational plans from basic to advanced and an evaluation program for getting funded by trading firms.
+> Earn2Trade's futures programmes are compared here through company information, contact details, trader reviews and official regular monthly subscription fees by account type and size. Trader Career Path, The Gauntlet Mini and Access differ in pacing, drawdown structure and progression to a funded account, so consistency, contract limits, profit split and payout terms deserve as much attention as the subscription itself. Current deals and discount codes are listed on the separate Earn2Trade deals page.
 
 - Discount code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Earn2Trade
-- Deal last verified: 2026-11-25
-- Trustpilot score: 4.5/5 (5170 reviews)
+- Deal last verified: 2026-12-02
+- Trustpilot score: 4.5/5 (5173 reviews)
 - Official web: earn2trade.com
 - Email: support@earn2trade.com
 - Address: North Gould Street 30, Sheridan, 82801, United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/earn2trade
 - Firm page: https://propfirmdiscount.com/prop-firm/earn2trade/
+- Deals hub: https://propfirmdiscount.com/deals/earn2trade/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Earn2Trade challenge account pricing
@@ -38,40 +39,35 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 | Access | $100K | $265 | $132.50 | 50% off | PFD |
 | Access | $150K | $369 | $184.50 | 50% off | PFD |
 
-## Most recent deal (ended): Earn2Trade Black Week: Up to 70% Off (code PFD)
+## Most recent deal (ended): Earn2Trade Access 40% Off Introductory Entry (code PFD)
 
-- Deal last verified: 2026-11-25
-- Deal ends: 2026-11-29 (ended)
-- Discount: 70% Off
-- Applied to: TCP and GAU evaluations
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/
+- Deal last verified: 2026-12-02
+- Deal ends: Ended
+- Discount: 40% Off
+- Applied to: Access all account sizes $25K, $50K, $100K and $150K
+- Deal url: https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/
 
 ## Earn2Trade deal FAQ
 
-**What does the Earn2Trade Black Week deal take off?**
+**What does the Earn2Trade Access offer include?**
 
-The deal takes up to 70% off TCP and GAU evaluations. GAU100 and TCP100 take 70% off in month 1 and 60% off in month 2; GAU150 takes 60% off for 2 months; TCP25, GAU50, TCP50 and GAU200 take 50% off for 2 months.
+40% Off Access all account sizes, introductory offer, for a limited time with no end date stated.
 
-**How long do the discounted prices last?**
+**Which accounts are covered?**
 
-The discounted rates cover the first 2 months of the subscription. Standard subscription prices apply to all plans from the third month onward.
+Access all account sizes $25K, $50K, $100K and $150K.
 
-**When does the offer end?**
+**Does the saving change programme rules?**
 
-The offer is valid through 29 November 2026.
+No. Entry cost falls only, while targets, drawdown and payout conditions stay as set.
 
-**How do I apply the discount code?**
+**When does the window close?**
 
-Enter the deal code at checkout to apply your plan's tier rate. Check that the discounted subscription price shows before you pay.
+No closing date is stated, so confirm the live total at checkout.
 
-**Does the deal change the evaluation rules or lower the risk?**
+**What is an example price after the saving?**
 
-No. The promotion only reduces the subscription cost and does not reduce trading risk. The evaluation rules, the drawdown limits and the market risk on each account stay exactly as they are.
-
-**What does Trustpilot show for Earn2Trade?**
-
-Trustpilot shows 4.5/5 from 5,108 reviews as of November 2026.
+Access $50K falls from $165.00 to $99.00.
 
 ## Deals (last 2 months, newest first)
 
@@ -79,5 +75,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | Earn2Trade Access 40% Off Introductory Entry (code PFD) | 40% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/ |
 | 2026-11-25 | Earn2Trade Black Week: Up to 70% Off (code PFD) | 70% Off | 2026-11-29 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/ |
 | 2026-11-02 | Earn2Trade: 50% Off All Evaluations, Ladder Removed (code PFD) | 50% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/ |

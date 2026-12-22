@@ -2,7 +2,7 @@
 
 Independence Day prop firm deals: US July 4th promo codes on evaluations, challenges and resets — 20 tagged offers from 18 firms, the summer equivalent of a Black Friday code and usually the deepest discount before autumn.
 
-As of 2026-07-03, the biggest offers: 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, 65% OFF with code PFD at Funded Hero, 60% OFF with code USA250 at FundYourFX, and 45% OFF with code FREEDOM45 at Hola Prime.
+As of 2026-07-04, the biggest offers: 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, and 65% OFF with code PFD at Funded Hero.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

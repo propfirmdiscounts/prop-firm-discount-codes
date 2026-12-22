@@ -2,7 +2,7 @@
 
 Darwinex Zero currently lists 4 deals with discount code. Compare available promotions below to find the latest savings on Darwinex Zero challenge accounts, checked November 2025 by the PropFirmDiscount team.
 
-> Darwinex Zero (also known as D-Zero) is an ecosystem where you can put your trading skills into practice, build your track record, trade a wide range of financial instruments, manage capital like a professional, and earn performance fees without putting your capital at risk. By subscribing to Darwinex Zero you will be able to trade an account with virtual funds, participate in our monthly virtual seed capital allocation programme, attract investor capital and receive performance fees for the return generated on the allocated capital. You do not risk your own capital, as you do not deposit funds to a live trading account. We provide the account and funds to trade with, so that you can focus on beating the market. Participation in our seed capital allocation programs is automatic and guaranteed, for as long as you are subscribed to the service. Darwinex Zero is the solution for traders with long-term ambition. It is a meritocratic ecosystem that rewards you as you grow, through your ability to generate consistent returns. We offer a professional environment in which to build a trustworthy track record without the pressure to generate quick returns.
+> Darwinex Zero works as a monthly Standard Membership virtual account across Forex/CFD, futures and crypto, building a DARWIN track record toward DarwinIA allocations, investor visibility and performance fees. This profile sets out company information, contact details and trader reviews beside membership fees by market, with the allocation, drawdown and payout terms that shape the model. Any deal history sits on the separate Darwinex Zero deals page.
 
 - Prop firm: Darwinex Zero
 - Deal last verified: 2025-11-21
@@ -13,6 +13,7 @@ Darwinex Zero currently lists 4 deals with discount code. Compare available prom
 - Market type: Forex/CFD, Futures, Crypto
 - Active deal url: https://propfirmdiscount.com/go/darwinexzero
 - Firm page: https://propfirmdiscount.com/prop-firm/darwinex-zero/
+- Deals hub: https://propfirmdiscount.com/deals/darwinex-zero/
 
 ## Darwinex Zero challenge account pricing
 

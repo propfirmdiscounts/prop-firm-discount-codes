@@ -2,7 +2,7 @@
 
 World Cup prop firm promotions: 34 discount codes and challenge offers from 21 funded-trading firms, timed to the football tournament rather than the trading calendar — when several firms price-cut instead of running their usual evergreen coupon.
 
-As of 2026-07-20, the biggest offers: 60% OFF with code MUNDIAL60 at WSFunded, 50% OFF with code PFD at FundingTraders, 50% OFF with code PFD at FundingTraders, 50% OFF with code SPAIN at WSFunded, and 50% OFF with code CSV at Goat Funded Trader.
+As of 2026-07-20, the biggest offers: 60% OFF with code MUNDIAL60 at WSFunded, 50% OFF with code PFD at FundingTraders, and 50% OFF with code PFD at FundingTraders.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

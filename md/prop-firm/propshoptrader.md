@@ -2,7 +2,7 @@
 
 PropShopTrader currently lists 22 deals (18 with discount codes). Compare available promotions below to find the latest savings on PropShopTrader challenge accounts, checked April 2026 by the PropFirmDiscount team.
 
-> PropShopTrader is a proprietary trading firm built to develop traders into real, scalable proprietary capital across multiple asset classes. We operate a structured progression model that allows traders to prove consistency in simulated environments before advancing into live corporate trading. Our approach prioritizes long-term development, disciplined risk management, and professional standards over short-term payouts or repeated resets. With proprietary technology, education, and infrastructure, PropShopTrader supports traders as they grow within a single firm across expanding markets.
+> PropShopTrader covers futures, stocks, Forex/CFD and prediction markets, and this profile organises regular fees by market, account type and size across that range. Futures Pro, Flex and Direct routes sit beside an equities assessment, CFD one-step, two-step and instant accounts, and a prediction-markets evaluation, each with per-plan target, drawdown and payout rules plus company information and trader reviews. Any deal history sits on the separate PropShopTrader deals page.
 
 - Prop firm: PropShopTrader
 - Deal last verified: 2026-04-28
@@ -13,6 +13,7 @@ PropShopTrader currently lists 22 deals (18 with discount codes). Compare availa
 - Market type: Futures, Stocks, Forex/CFD, Predictions
 - Active deal url: https://propfirmdiscount.com/go/propshoptrader
 - Firm page: https://propfirmdiscount.com/prop-firm/propshoptrader/
+- Deals hub: https://propfirmdiscount.com/deals/propshoptrader/
 
 ## PropShopTrader challenge account pricing
 

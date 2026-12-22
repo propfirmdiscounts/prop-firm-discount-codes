@@ -1,15 +1,18 @@
 # Topstep Discount Code
 
-Topstep currently lists 9 deals (8 with discount codes). Compare available promotions below to find the latest savings on Topstep challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Topstep currently lists 10 deals (9 with discount codes). Compare available promotions below to find the latest savings on Topstep challenge accounts, checked December 2026 by the PropFirmDiscount team.
+
+> Chicago-based Topstep is centred on the Trading Combine, and this profile presents company information and trader reviews alongside regular fees by account size. The Combine leads toward Express Funded and live accounts on a monthly subscription basis, with profit target, drawdown, consistency and payout rules set out for each size so futures traders can judge the full path, including activation, before subscribing to an evaluation. Current deals and discount codes are listed on the separate Topstep deals page.
 
 - Prop firm: Topstep
-- Deal last verified: 2026-11-25
-- Trustpilot score: 3.5/5 (15459 reviews)
+- Deal last verified: 2026-12-14
+- Trustpilot score: 3.5/5 (15491 reviews)
 - Official web: topstep.com
 - Address: Chicago, United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/topstep
 - Firm page: https://propfirmdiscount.com/prop-firm/topstep/
+- Deals hub: https://propfirmdiscount.com/deals/topstep/
 
 ## Topstep challenge account pricing
 
@@ -19,43 +22,40 @@ The pricing table covers 3 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Trading Combine | $50K | $95 | $71.25 | 25% off | No code required — discount via link |
-| Trading Combine | $100K | $149 | $111.75 | 25% off | No code required — discount via link |
-| Trading Combine | $150K | $229 | $171.75 | 25% off | No code required — discount via link |
+| Trading Combine | $50K | $95 | $80.75 | 15% off | No code required — discount via link |
+| Trading Combine | $100K | $149 | $126.65 | 15% off | No code required — discount via link |
+| Trading Combine | $150K | $229 | $194.65 | 15% off | No code required — discount via link |
 
-## Most recent deal (ended): Topstep: 25% Off All Challenges and DLL Accounts
+## Most recent deal (ended): Topstep Christmas Day 5 15% Off Trading Combine
 
-- Deal last verified: 2026-11-25
-- Deal ends: 2026-12-01 00:59 (ended)
-- Discount: 25% Off
-- Applied to: All Challenges, DLL accounts
-- Deal url: https://propfirmdiscount.com/deals/topstep/topstep-25-off-all-challenges-dll-accounts/
+- Deal last verified: 2026-12-14
+- Deal ends: 2026-12-14 (ended)
+- Discount: 15% Off
+- Applied to: Trading Combine and Challenges, any account type, $500K Trading Combine excluded
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/topstep/topstep-christmas-day-5-15-off-trading-combine/
 
 ## Topstep deal FAQ
 
-**What does the Topstep celebration code take off?**
+**What does the Topstep Christmas Day 5 offer include?**
 
-25% off all Challenges and DLL accounts. At that rate you pay 75% of the list price, our arithmetic from the stated figure.
+15% Off Trading Combine or Challenges on 14 December 2026 only, excluding the $500K Trading Combine.
 
-**How many times can I use the code?**
+**Which account is excluded?**
 
-Once. The announcement states the code is a one-time use per trader.
+The $500K Trading Combine is not eligible under the stated terms.
 
-**When does the offer end?**
+**Does the saving change Combine rules?**
 
-The window runs from Wednesday 25 November through Cyber Monday 30 November 2026, with the offer expiring 30 November 2026 at 11:59 PM CT.
+No. Entry cost falls only, while profit targets, drawdown limits and payout conditions stay as set.
 
-**What is the milestone behind the offer?**
+**When does Day 5 end?**
 
-Topstep says it has crossed $2 billion paid out to its traders, a figure the firm credits to its trading community.
+The stated window is 14 December 2026 only.
 
-**Does the discount change trading risk?**
+**What are example monthly prices after the saving?**
 
-No. The discount lowers the purchase cost only; the trading itself carries the same risk as at full price.
-
-**How is the firm rated?**
-
-Trustpilot 3.7 out of 5 from 15,140 reviews as of November 2026.
+The $50K Combine falls from $95.00 to $80.75 and the $100K Combine falls from $149.00 to $126.65.
 
 ## Deals (last 2 months, newest first)
 
@@ -63,4 +63,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Topstep Christmas Day 5 15% Off Trading Combine | 15% Off | 2026-12-14 (ended) | Christmas | - | https://propfirmdiscount.com/deals/topstep/topstep-christmas-day-5-15-off-trading-combine/ |
 | 2026-11-25 | Topstep: 25% Off All Challenges and DLL Accounts | 25% Off | 2026-12-01 00:59 (ended) | - | - | https://propfirmdiscount.com/deals/topstep/topstep-25-off-all-challenges-dll-accounts/ |

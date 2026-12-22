@@ -1,18 +1,19 @@
 # FundedSquad Discount Code
 
-FundedSquad currently lists 45 deals (41 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked December 2026 by the PropFirmDiscount team.
+FundedSquad currently lists 46 deals (42 with discount codes). Compare available promotions below to find the latest savings on FundedSquad challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> FundedSquad is a leading prop firm specializing in providing the best instant funding options in the market. With starting prices as low as $249 for a $25,000 account, traders have the unique opportunity to double their initial balance at each milestone. We also offer an exclusive 2-step program with the lowest target in the industry—just 6%. Our accounts range from $10,000 to $200,000, catering to traders at all levels. With over 4 years of experience in the prop trading industry, our team is committed to funding traders worldwide and making professional trading accessible to everyone. At FundedSquad, we’re not just a platform—we're a reliable partner helping traders build successful careers in prop trading.
+> Step evaluations and instant funding sit side by side in this FundedSquad profile, which pairs company information, contact details and trader reviews with regular fees by market, account type and size. One-step Core and Sprint routes, a two-step evaluation and Instant accounts span Forex/CFD and perpetuals, each carrying profit target, drawdown, consistency, profit split and payout rules for comparison. Current deals and discount codes are listed on the separate FundedSquad deals page.
 
 - Prop firm: FundedSquad
-- Deal last verified: 2026-12-11
-- Trustpilot score: 1.8/5 (466 reviews)
+- Deal last verified: 2026-12-21
+- Trustpilot score: 1.8/5 (470 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
 - Address: DDO IFZA Business Park-Dubai Silicon Oasis, Dubai , PO BOX- 342001, U.A.E.
 - Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/fundedsquad
 - Firm page: https://propfirmdiscount.com/prop-firm/fundedsquad/
+- Deals hub: https://propfirmdiscount.com/deals/fundedsquad/
 
 ## FundedSquad challenge account pricing
 
@@ -22,69 +23,69 @@ The pricing table covers 27 account options across Forex/CFD and Perps markets. 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step | $5K | $89 | $35.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $10K | $139 | $55.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $25K | $289 | $115.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $50K | $469 | $187.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $100K | $729 | $291.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $200K | $1,299 | $519.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $2.5K | $69 | $27.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $119 | $47.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $219 | $87.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $479 | $191.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $779 | $311.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $1,299 | $519.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant | $200K | $2,399 | $959.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $5K | $79 | $31.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $10K | $129 | $51.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $25K | $279 | $111.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $50K | $399 | $159.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $100K | $649 | $259.60 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $200K | $1,199 | $479.60 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $5K | $33 | $13.20 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $10K | $64 | $25.60 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $25K | $139 | $55.60 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Sprint | $50K | $239 | $95.60 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $5K | $48 | $19.20 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $10K | $98 | $39.20 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $25K | $229 | $91.60 | 60% off | No code required — discount via link |
-| Perps | 1 Step - Core | $50K | $409 | $163.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $5K | $89 | $31.15 | 65% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $10K | $139 | $48.65 | 65% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $25K | $289 | $101.15 | 65% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $50K | $469 | $164.15 | 65% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $100K | $729 | $255.15 | 65% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $200K | $1,299 | $454.65 | 65% off | No code required — discount via link |
+| Forex/CFD | Instant | $2.5K | $69 | $24.15 | 65% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $119 | $41.65 | 65% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $219 | $76.65 | 65% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $479 | $167.65 | 65% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $779 | $272.65 | 65% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $1,299 | $454.65 | 65% off | No code required — discount via link |
+| Forex/CFD | Instant | $200K | $2,399 | $839.65 | 65% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $5K | $79 | $27.65 | 65% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $10K | $129 | $45.15 | 65% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $25K | $279 | $97.65 | 65% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $50K | $399 | $139.65 | 65% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $100K | $649 | $227.15 | 65% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $200K | $1,199 | $419.65 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $5K | $33 | $11.55 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $10K | $64 | $22.40 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $25K | $139 | $48.65 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Sprint | $50K | $239 | $83.65 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Core | $5K | $48 | $16.80 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Core | $10K | $98 | $34.30 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Core | $25K | $229 | $80.15 | 65% off | No code required — discount via link |
+| Perps | 1 Step - Core | $50K | $409 | $143.15 | 65% off | No code required — discount via link |
 
-## Current deal: FundedSquad: 60% Off Evaluation, 55% Off Instant
+## Current deal: FundedSquad Christmas Up to 65% Off Accounts
 
-- Deal last verified: 2026-12-11
-- Deal ends: 2026-12-21
-- Discount: 60% Off
-- Discount code: FEST
-- Applied to: CFD routes - Instant Models, 1 Step Evaluation, 2 Step Evaluation
+- Deal last verified: 2026-12-21
+- Deal ends: 2026-12-31
+- Discount: 65% Off
+- Discount code: XMAS
+- Applied to: Evaluation Models, Instant Models, Instant Flex, Christmas, second account free conditional
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/
+- Deal url: https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-up-to-65-off-second-free/
 
 ## FundedSquad deal FAQ
 
-**What does the FundedSquad Festive Season offer include?**
+**What does the FundedSquad Christmas offer include?**
 
-Instant Models are 55% off, Evaluation Models are 60% off, with Buy One, Get One on top. The festive code is entered at checkout to apply the route rate.
+Evaluation Models at 65% Off, Instant Models at 60% Off and a second account free on both routes, conditional on the stated terms.
 
-**How long does the festive offer run?**
+**Is Instant Flex included?**
 
-It is valid till 21 December 2026.
+Yes, Instant Flex is stated as included in the Instant Models saving.
 
-**Which routes does the pricing cover?**
+**Are the free account terms stated?**
 
-Both CFD routes: Instant Models for skipping the evaluation, plus 1 Step or 2 Step Evaluation Models. A 2 Step Lite $100K account starts from $259.60 under the festive pricing.
+The asterisk details are not stated in the supplied terms, so confirm size, type and eligibility at checkout before paying.
 
-**How does Buy One, Get One work here?**
+**What are example prices after the saving?**
 
-It is a separate entitlement on top of the percentage cut. No matching mechanics are stated with it, so it reads as an extra account entitlement rather than a deeper discount.
+Evaluation 2 Step $25K is $97.65 from $279 and Instant $25K is $191.60 from $479, before confirming the checkout total.
 
-**Does the discount change the account rules?**
+**When does the offer end?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+31 December 2026.
 
-**How does this compare with recent FundedSquad offers?**
+**What is the FundedSquad Trustpilot rating?**
 
-The 7 December Winter Offer ran 55% off CFD models plus Buy 1 Get 1 Free. Today Instant stays at 55% with the Buy One, Get One, while Evaluation rises to 60%.
+1.8/5 from 470 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -92,7 +93,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | FundedSquad: 60% Off Evaluation, 55% Off Instant | 60% Off | 2026-12-21 | Christmas | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/ |
+| 2026-12-21 | FundedSquad Christmas Up to 65% Off Accounts | 65% Off | 2026-12-31 | Christmas | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-up-to-65-off-second-free/ |
+| 2026-12-11 | FundedSquad: 60% Off Evaluation, 55% Off Instant | 60% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-festive-55-off-instant-60-off-evaluation/ |
 | 2026-12-07 | FundedSquad: 55% Off CFD Models + Buy 1 Get 1 Free | 55% Off | 2026-12-11 07:00 (ended) | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-offer-55-off-cfd-models/ |
 | 2026-12-03 | FundedSquad Winter Offer: 50% Off All CFD Models | 50% Off | 2026-12-11 07:00 (ended) | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-winter-50-off-all-cfd-models/ |
 | 2026-12-01 | FundedSquad Perps Launch: 25% Off All Perps Models | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-perps-launch-25-off-all-models/ |

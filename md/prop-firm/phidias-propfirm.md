@@ -1,29 +1,32 @@
 # Phidias Propfirm Discount Code
 
-The best current Phidias Propfirm discount is 80% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phidias Propfirm currently has 45 deals with discount codes.
+Browse 45 tracked Phidias Propfirm promotions with promo codes — including discount code PFD for up to 80% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+
+> Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with company information, trader reviews and regular challenge fees by account type and size. Express to Live, Fundamental and Premium evaluations each carry their own profit target, drawdown, holding and payout terms, and the Advent Edition challenge sits in the same table, helping futures traders compare entry fee against the rules governing each route. Current deals and discount codes are listed on the separate Phidias Propfirm deals page.
 
 - Discount code: PFD
-- Discount: 80% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: up to 80% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phidias Propfirm
 - Deal last verified: 2026-12-11
-- Trustpilot score: 2.9/5 (346 reviews)
+- Trustpilot score: 2.9/5 (349 reviews)
 - Official web: phidiaspropfirm.com
 - Address: Gibraltar
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/phidiaspropfirm
 - Firm page: https://propfirmdiscount.com/prop-firm/phidias-propfirm/
+- Deals hub: https://propfirmdiscount.com/deals/phidias-propfirm/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Phidias Propfirm challenge account pricing
 
-The Phidias Propfirm discount code PFD offers 80% off eligible accounts. Select your account type and size below to view the discounted price.
+The Phidias Propfirm discount code PFD offers up to 80% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 11 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Express to Live | $25K | $277 | $55.40 | 80% off | PFD |
+| Express to Live | $25K | $277 | $69.25 | 75% off | PFD |
 | Express to Live | $50K | $723 | $144.60 | 80% off | PFD |
 | Express to Live | $100K | $900 | $180 | 80% off | PFD |
 | Express to Live | $150K | $1,125 | $225 | 80% off | PFD |
@@ -33,7 +36,7 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 | Premium | $50K | $723 | $144.60 | 80% off | PFD |
 | Premium | $100K | $900 | $180 | 80% off | PFD |
 | Premium | $150K | $1,123 | $224.60 | 80% off | PFD |
-| 10K Challenge Advent Edition | $10K | $50 | $10 | 80% off | PFD |
+| 10K Challenge Advent Edition | $10K | $50 | $50 | - | PFD |
 
 ## Current deal: Phidias Propfirm Snowball: Up to 80% Off (code PFD)
 

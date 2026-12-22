@@ -1,19 +1,22 @@
 # The5ers Discount Code
 
-The best current The5ers discount is 5% off with code NKY03MTJGM at checkout, verified by the PropFirmDiscount team in December 2026. The5ers currently has no active deal listed right now.
+Browse 3 tracked The5ers promotions (1 with promo codes) — including discount code NKY03MTJGM for 5% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+
+> The5ers profile brings company information, contact details and trader reviews together with regular challenge fees across Forex/CFD and futures, listed by account type and size. Growth, High Stakes and Bootcamp evaluations sit beside Futures Daytrade and Futures Swing routes, and each plan sets out profit target, drawdown, leverage, profit split and payout timing, giving traders a clear basis for comparing how the routes scale. Check the separate The5ers deals page for whether anything is currently tracked.
 
 - Discount code: NKY03MTJGM
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: The5ers
-- Deal last verified: 2025-12-22
-- Trustpilot score: 4.7/5 (47798 reviews)
+- Deal last verified: 2026-12-20
+- Trustpilot score: 4.7/5 (48222 reviews)
 - Official web: the5ers.com
 - Email: help@the5ers.com
 - Address: Hatidhar 2, Raanana, Israel
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/the5ers
 - Firm page: https://propfirmdiscount.com/prop-firm/the5ers/
+- Deals hub: https://propfirmdiscount.com/deals/the5ers/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## The5ers challenge account pricing
@@ -51,15 +54,46 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 | Futures | Summer Plan Futures | $25K | $653 | $620.35 | 5% off | NKY03MTJGM |
 | Futures | Summer Plan Futures | $50K | $94 | $89.30 | 5% off | NKY03MTJGM |
 
-## Most recent deal (ended): The5ers New Year Offer: $2.5K High Stakes Account for $12
+## Current deal: The5ers $50K Winter Plan 20% Off Christmas Sale
 
-- Deal last verified: 2025-12-22
-- Deal ends: Ended
-- Discount: Only $12
-- Applied to: $2.5K High Stakes Account
-- Event: New Year's Eve
-- Deal url: https://propfirmdiscount.com/deals/the5ers/the5ers-new-year-high-stakes-deal/
+- Deal last verified: 2026-12-20
+- Deal ends: Limited time
+- Discount: 20% Off
+- Discount code: WINTER20
+- Applied to: $50K Winter Plan, Christmas Sale, Reward Bundle
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/
+
+## The5ers deal FAQ
+
+**What does The5ers Christmas Sale include?**
+
+20% Off the $50K Winter Plan, from $89 to $71.20, plus a Reward Bundle.
+
+**What is in the Reward Bundle?**
+
+The announcement names the bundle without detailing its contents, so confirm them at checkout before entering.
+
+**When does the Christmas Sale end?**
+
+It is described as limited time with no end date stated.
+
+**Does the saving change Winter Plan rules?**
+
+No. It reduces entry cost only; profit target, drawdown, profit split and payout timing stay as set.
+
+**How does this compare with earlier The5ers offers?**
+
+Earlier seasonal pricing included broader account-wide cuts. This sale focuses on one $50K Winter Plan size with the bundle beside it.
+
+**What is The5ers rated on Trustpilot?**
+
+4.7/5 from 47,798 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
-- No deal published in the last 2 months. Check back soon for new promotions.
+How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
+
+| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | The5ers $50K Winter Plan 20% Off Christmas Sale | 20% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/ |

@@ -2,17 +2,18 @@
 
 Upcomers currently lists 17 deals (16 with discount codes). Compare available promotions below to find the latest savings on Upcomers challenge accounts, checked September 2026 by the PropFirmDiscount team.
 
-> Welcome to Upcomers, where your journey to prop trading success begins. We offer a wide range of products, from 1-Phase to 2-Phase challenges, as well as instant funding options. With top-notch UI/UX and cutting-edge in-house technology, we provide exceptional market conditions across various assets. We’re here to support and empower traders at every level. Unlock funding up to $2,000,000, scalable to $4 million, including loss coverage, and start achieving your trading goals today with Upcomers!"
+> Upcomers covers Forex/CFD, futures and perpetuals from one profile page holding company information, contact details, trader reviews and regular fees by market, account type and size. Instant, Labs Instant, Labs 1 Step, 1 Step, 2 Step and 24/7 variants give traders several evaluation paces, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Upcomers deals page.
 
 - Prop firm: Upcomers
 - Deal last verified: 2026-09-15
-- Trustpilot score: 2.7/5 (606 reviews)
+- Trustpilot score: 2.6/5 (614 reviews)
 - Official web: upcomers.com
 - Email: support@upcomers.com
 - Address: U.A.E.
 - Market type: Forex/CFD, Futures, Perps
 - Active deal url: https://propfirmdiscount.com/go/upcomers
 - Firm page: https://propfirmdiscount.com/prop-firm/upcomers/
+- Deals hub: https://propfirmdiscount.com/deals/upcomers/
 
 ## Upcomers challenge account pricing
 

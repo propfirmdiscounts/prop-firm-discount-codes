@@ -2,7 +2,7 @@
 
 Prop Number One currently lists 11 deals with discount code. Compare available promotions below to find the latest savings on Prop Number One challenge accounts, checked May 2026 by the PropFirmDiscount team.
 
-> With Prop Number One you can access to virtual capital up to $300,000 after passing a simple test.   Withdraw 100% of your profits within 24 hours and after 60 days, get up to $3,000 per month in salary  - Trading Freedom: We accept Expert Advisors and Overweek Trading - No Restrictions: Trade whenever you want, even during the news - You have 100% profit: Withdraw 100% of your profits within 24 hours and get a salary up to $3,000 per month   Prop Number One: Your Success is Our Mission!
+> Company information, contact details and trader reviews for Prop Number One are kept together on this profile, covering its background in one-step, two-step, Pro and instant funding routes for Forex/CFD traders. No current pricing table or per-plan rules panel is listed here, so present availability, entry fees and payout terms should be confirmed officially. Any deal history sits on the separate Prop Number One deals page.
 
 - Prop firm: Prop Number One
 - Deal last verified: 2026-05-18
@@ -12,6 +12,7 @@ Prop Number One currently lists 11 deals with discount code. Compare available p
 - Address: Building A1, Dubai Digital Park, Dubai, 00000, U.A.E.
 - Active deal url: https://propfirmdiscount.com/go/propnumberone
 - Firm page: https://propfirmdiscount.com/prop-firm/prop-number-one/
+- Deals hub: https://propfirmdiscount.com/deals/prop-number-one/
 
 ## Most recent deal (ended): Prop Number One 40% Off All Trading Challenges
 

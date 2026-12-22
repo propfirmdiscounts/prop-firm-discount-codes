@@ -1,21 +1,22 @@
 # Phoenix Trader Funding Discount Code
 
-The best current Phoenix Trader Funding discount is 30% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Phoenix Trader Funding currently has 26 deals with discount codes.
+Browse 26 tracked Phoenix Trader Funding promotions with promo codes — including discount code PFD for 30% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
-> We provide traders with capital under the guise of a test to demonstrate their trading skills. Our goal is to be the best prop firm worldwide, so feel free to leave a positive or negative review whether or not you're satisfied with our service
+> Paris-based Phoenix Trader Funding focuses on futures, and this page brings together its company information, contact details and trader reviews with regular fees by account type and size. Classic, Daily, Spark and Merit evaluations lead toward pre-funded and scaled accounts across equity, FX, metals and energy futures, with consistency, drawdown and payout terms set out for each route so traders can judge the path to funding. Current deals and discount codes are listed on the separate Phoenix Trader Funding deals page.
 
 - Discount code: PFD
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Trader Funding
 - Deal last verified: 2026-12-15
-- Trustpilot score: 4.4/5 (267 reviews)
+- Trustpilot score: 4.5/5 (266 reviews)
 - Official web: phoenixtraderfunding.com
 - Email: contact@phoenixtraderfunding.com
 - Address: 60 Rue François 1er, Paris, 75008, France
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/phoenixtraderfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/
+- Deals hub: https://propfirmdiscount.com/deals/phoenix-trader-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Phoenix Trader Funding challenge account pricing

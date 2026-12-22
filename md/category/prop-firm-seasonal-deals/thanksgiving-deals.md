@@ -2,7 +2,7 @@
 
 Thanksgiving prop firm deals: the US-holiday side of the November sale season, before Black Friday — 11 archived offers from 10 firms that ran a separate Thanksgiving promo. Most firms fold it into one long sale; for the wider list check the Black Friday archive.
 
-As of 2026-11-16, the biggest offers: 90% OFF with code GOBBLE90 at Elite Trader Funding, 70% OFF with code PFD at FundingTraders, 70% OFF with code THANKSGIVING70 at OFP Funding, 40% OFF with code THANKSGIVING at AquaFunded, and 40% OFF with code BF at Tradeify.
+As of 2026-11-26, the biggest offers: 90% OFF with code GOBBLE90 at Elite Trader Funding, 70% OFF with code PFD at FundingTraders, and 70% OFF with code THANKSGIVING70 at OFP Funding.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

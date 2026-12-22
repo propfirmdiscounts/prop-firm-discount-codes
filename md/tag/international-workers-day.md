@@ -2,7 +2,7 @@
 
 International Workers' Day prop firm deals: the May 1st promos run mainly by firms with European and Latin American audiences — 5 listings from 4 firms, each a dated campaign rather than a year-round coupon relabeled for the holiday.
 
-As of 2026-05-01, the biggest offers: 45% OFF with code LABOUR at Funding Your Trades, 30% OFF with code LD30 at Hantec Trader, 30% OFF with code LABOUR30 at WeMasterTrade, 25% OFF with code PFD at ThinkCapital, and 15% OFF with code PFD at ThinkCapital.
+As of 2026-05-01, the biggest offers: 45% OFF with code LABOUR at Funding Your Trades, 30% OFF with code LD30 at Hantec Trader, and 30% OFF with code LABOUR30 at WeMasterTrade.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

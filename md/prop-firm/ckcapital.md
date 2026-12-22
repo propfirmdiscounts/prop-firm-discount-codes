@@ -2,7 +2,7 @@
 
 CK PropFirm currently lists 57 deals (56 with discount codes). Compare available promotions below to find the latest savings on CK PropFirm challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> CK Capital is a premium proprietary trading evaluation firm dedicated to discovering, developing, and scaling trading talent through a structured and transparent two-step evaluation process. This includes the CK Capital Challenge followed by a Verification stage, designed to assess consistency, discipline, and professional risk management. We offer traders access to capital allocation of up to $1.2 million, empowering them to grow responsibly while trading under clearly defined rules. Our evaluation model is built to support sustainable performance rather than short-term speculation. Traders can operate on industry-standard platforms such as MT5 and TradeLocker, with access to multiple markets including Forex, Crypto, and Commodities. We provide a competitive payout model with profit splits of up to 100%, rewarding traders fairly for their performance. At CK Capital, integrity, transparency, and trader success are at the core of everything we do. With 24/7 support, clear guidelines, and a professional trading environment, we are committed to helping both experienced traders and emerging talent refine their strategies and reach their full potential.
+> CK PropFirm, the rebranded CK Capital, is set out here with company information, contact details and trader reviews above official regular one-time Forex/CFD fees by account type and size. The 2 Step Plus and Flex evaluations, 1 Step Plus challenge and Instant Funding accounts trade across forex, crypto and commodities on MT5 or TradeLocker, with profit target, drawdown, consistency and payout rules per plan. Current deals and discount codes are listed on the separate CK PropFirm deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -10,13 +10,14 @@ CK PropFirm currently lists 57 deals (56 with discount codes). Compare available
 
 - Prop firm: CK PropFirm
 - Deal last verified: 2026-12-08
-- Trustpilot score: 2.7/5 (410 reviews)
+- Trustpilot score: 2.6/5 (412 reviews)
 - Official web: ckpropfirm.com
 - Email: service@ckcapital.co.uk
 - Address: 1 Allied Business Centre, Harpenden, AL5 4UT, United Kingdom
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/ckcapital
 - Firm page: https://propfirmdiscount.com/prop-firm/ckcapital/
+- Deals hub: https://propfirmdiscount.com/deals/ckcapital/
 
 ## CK PropFirm challenge account pricing
 

@@ -1,19 +1,22 @@
 # NYS Markets Discount Code
 
-The best current NYS Markets discount is 75% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. NYS Markets currently has 5 deals with discount codes.
+Browse 5 tracked NYS Markets promotions with promo codes — including discount code PFD for 75% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+
+> NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profile keeps that breadth readable with company information, contact details, trader reviews and regular fees by market, account type and size. One Rule, Turbo, Flex, Instant and Instant Daily routes sit alongside The Bee and Thunder accounts, each with profit target, drawdown, consistency and payout rules to check against your trading style. Current deals and discount codes are listed on the separate NYS Markets deals page.
 
 - Discount code: PFD
 - Discount: 75% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: NYS Markets
 - Deal last verified: 2026-12-12
-- Trustpilot score: 3.7/5 (3578 reviews)
+- Trustpilot score: 3.7/5 (3627 reviews)
 - Official web: nysmarkets.com
 - Email: help@nysmarkets.com
 - Address: St. Lucia
 - Market type: Forex/CFD, Futures, Perps, Stocks
 - Active deal url: https://propfirmdiscount.com/go/nys-markets
 - Firm page: https://propfirmdiscount.com/prop-firm/nys-markets/
+- Deals hub: https://propfirmdiscount.com/deals/nys-markets/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## NYS Markets challenge account pricing
@@ -106,12 +109,11 @@ The pricing table covers 81 account options across Forex/CFD, Futures, Perps and
 | Stocks | Thunder | $100K | $779 | $194.75 | 75% off | PFD |
 | Stocks | Thunder | $150K | $1,059 | $264.75 | 75% off | PFD |
 
-## Current deal: NYS Markets Discount Increased: 75% Off Accounts (code PFD)
+## Most recent deal (ended): NYS Markets Discount Increased: 75% Off Accounts (code PFD)
 
 - Deal last verified: 2026-12-12
-- Deal ends: Limited time
+- Deal ends: Ended
 - Discount: 75% Off
-- Discount code: PFD
 - Applied to: All accounts
 - Deal url: https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/
 
@@ -143,7 +145,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-12 | NYS Markets Discount Increased: 75% Off Accounts (code PFD) | 75% Off | Limited time | - | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/ |
+| 2026-12-12 | NYS Markets Discount Increased: 75% Off Accounts (code PFD) | 75% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-discount-increased-75-off-all-accounts/ |
 | 2026-12-12 | NYS Markets: 65% Off All Accounts (code PFD) | 65% Off | 2026-12-12 (ended) | - | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/ |
 | 2026-12-07 | NYS Markets Final 24 Hours: 70% Off (code PFD) | 70% Off | 2026-12-08 (ended) | Flash Sale | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-final-24-hours-70-off-accounts/ |
 | 2026-11-30 | NYS Markets Cyber Monday: 75% Off (code PFD) | 75% Off | 2026-12-10 (ended) | Cyber Monday | PFD | https://propfirmdiscount.com/deals/nys-markets/nys-markets-cyber-monday-75-off-all-accounts/ |

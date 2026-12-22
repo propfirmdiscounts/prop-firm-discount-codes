@@ -2,17 +2,18 @@
 
 FunderPro currently lists 20 deals (19 with discount codes). Compare available promotions below to find the latest savings on FunderPro challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
-> FunderPro is a prop trading firm looking to empower skilled traders globally. Join our funded trader program and manage up to $200k in Funds.
+> FunderPro's tiered range is laid out on this page with company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Beginner, Classic, Mid-Level, Professional and Pro accounts sit with One Phase and Instant Program routes across Forex/CFD and futures, and per-plan rules cover profit target, drawdown, consistency, profit split and payout terms. Check the separate FunderPro deals page for whether anything is currently tracked.
 
 - Prop firm: FunderPro
 - Deal last verified: 2026-11-28
-- Trustpilot score: 2.6/5 (1584 reviews)
+- Trustpilot score: 2.6/5 (1587 reviews)
 - Official web: funderpro.com
 - Email: info@funderpro.com
 - Address: 30/1, Kenilworth Court, Sir Augustus Bartolo Street, Ta’Xbiex , Malta., Ta’Xbiex, XBX1093, Malta
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/funderpro
 - Firm page: https://propfirmdiscount.com/prop-firm/funderpro/
+- Deals hub: https://propfirmdiscount.com/deals/funderpro/
 
 ## FunderPro challenge account pricing
 

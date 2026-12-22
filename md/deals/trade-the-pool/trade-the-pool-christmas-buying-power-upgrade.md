@@ -1,13 +1,13 @@
 # Trade The Pool Christmas: Bigger Account, Same Price
 
-Trade The Pool is offering Same Price.
+Trade The Pool was offering Same Price.
 
 > Trade The Pool Christmas upgrade lifts $50K to $60K and $100K to $120K buying power at the same price, checked 14 Dec 2026, no code needed at all.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-14
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: Trade The Pool
 - Firm page: https://propfirmdiscount.com/prop-firm/trade-the-pool/
 - Summary: Trade The Pool upgrades $50K accounts to $60K buying power and $100K to $120K this Christmas at the same price and max loss, verified 14 Dec 2026, while exclusive code WWS4GW (10% Off) stays available separately.

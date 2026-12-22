@@ -1,6 +1,8 @@
 # Fundex Discount Code
 
-The best current Fundex discount is 10% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Fundex currently has 4 deals with discount codes.
+Browse 4 tracked Fundex promotions with promo codes — including discount code PFD for 10% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+
+> A single evaluation route keeps this Fundex profile focused: company information, contact details and trader reviews, plus regular fees by account size for the 2-Step Classic challenge. Forex/CFD traders can weigh the entry fee directly against profit target, drawdown, consistency, profit split and payout rules, with the firm's live-market, on-chain verification positioning explained in the profile. Current deals and discount codes are listed on the separate Fundex deals page.
 
 - Discount code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -13,6 +15,7 @@ The best current Fundex discount is 10% off with code PFD at checkout, verified 
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundex
 - Firm page: https://propfirmdiscount.com/prop-firm/fundex/
+- Deals hub: https://propfirmdiscount.com/deals/fundex/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Fundex challenge account pricing

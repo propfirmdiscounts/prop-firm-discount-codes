@@ -1,6 +1,8 @@
 # TradoVault Discount Code
 
-The best current TradoVault discount is 40% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. TradoVault currently has no active deal listed right now.
+Track verified TradoVault promotions — including discount code PFD for 40% off (verified by PropFirmDiscount in December 2026). Use the Challenge Discount Calculator below to compare eligible account tiers.
+
+> Perpetuals and futures traders can compare TradoVault here through company information, contact details, trader reviews and regular challenge fees by market, account type and size for its 1-Step, 2-Step and Futures evaluations, with profit target, drawdown, profit split and payout rules per plan. TradoVault is a perpetual-futures prop firm with 1-Step, 2-Step and Futures-Style challenges, static drawdown, no consistency rule, and USDT payouts. Check the separate TradoVault deals page for whether anything is currently tracked.
 
 - Discount code: PFD
 - Discount: 40% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -11,6 +13,7 @@ The best current TradoVault discount is 40% off with code PFD at checkout, verif
 - Market type: Perps, Futures
 - Active deal url: https://propfirmdiscount.com/go/tradovault
 - Firm page: https://propfirmdiscount.com/prop-firm/tradovault/
+- Deals hub: https://propfirmdiscount.com/deals/tradovault/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## TradoVault challenge account pricing

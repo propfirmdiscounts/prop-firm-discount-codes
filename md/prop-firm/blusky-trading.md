@@ -2,17 +2,18 @@
 
 BluSky Trading currently lists 47 deals (45 with discount codes). Compare available promotions below to find the latest savings on BluSky Trading challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
-> We fund and grow day traders.  Those other guys want you to fail. We want you to succeed. Trade our company's live accounts and receive up to 90% of profits.
+> BluSky Trading's futures range is profiled here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Launch and Propel evaluations, the Orbit route and Instant Funding accounts differ in billing model and drawdown style, and the per-plan consistency, contract limit, profit split and payout rules help traders match a route to their trading frequency. Current deals and discount codes are listed on the separate BluSky Trading deals page.
 
 - Prop firm: BluSky Trading
 - Deal last verified: 2026-11-22
-- Trustpilot score: 4.6/5 (1032 reviews)
+- Trustpilot score: 4.6/5 (1039 reviews)
 - Official web: blusky.pro
 - Email: support@blusky.pro
 - Address: 7901 4TH ST N STE 300, St. Petersburg, 33702, United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/bluskypro
 - Firm page: https://propfirmdiscount.com/prop-firm/blusky-trading/
+- Deals hub: https://propfirmdiscount.com/deals/blusky-trading/
 
 ## BluSky Trading challenge account pricing
 

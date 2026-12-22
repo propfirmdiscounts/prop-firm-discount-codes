@@ -2,15 +2,18 @@
 
 Hola Prime currently lists 83 deals (76 with discount codes). Compare available promotions below to find the latest savings on Hola Prime challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
+> Forex/CFD and futures routes share this Hola Prime profile, which pairs company information, contact details and trader reviews with regular challenge fees by market, account type and size. Prime and Fly routes cover one-step and two-step evaluations, with 2-Step Lite, Direct Account and Direct Fly options alongside, and per-plan rules set out target, drawdown, consistency, profit split and payout terms. Current deals and discount codes are listed on the separate Hola Prime deals page.
+
 - Prop firm: Hola Prime
 - Deal last verified: 2026-12-09
-- Trustpilot score: 4.6/5 (4628 reviews)
+- Trustpilot score: 4.6/5 (4661 reviews)
 - Official web: holaprime.com
 - Email: contactus@holaprime.com
 - Address: L1, Shaw House, 201 Wan Po Road, Tseung Kwan O, Hong Kong
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/holaprime
 - Firm page: https://propfirmdiscount.com/prop-firm/hola-prime/
+- Deals hub: https://propfirmdiscount.com/deals/hola-prime/
 
 ## Hola Prime challenge account pricing
 

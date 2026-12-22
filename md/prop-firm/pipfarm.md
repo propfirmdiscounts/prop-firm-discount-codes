@@ -1,18 +1,19 @@
 # PipFarm Discount Code
 
-PipFarm currently lists 75 deals (69 with discount codes). Compare available promotions below to find the latest savings on PipFarm challenge accounts, checked December 2026 by the PropFirmDiscount team.
+PipFarm currently lists 77 deals (71 with discount codes). Compare available promotions below to find the latest savings on PipFarm challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> Power-up your trading with PipFarm. A revolutionary funded trader program that gives you lifetime powers and perks. Unlock incredible features, more funding, higher leverage and much more.
+> Singapore-based PipFarm is presented here through company information, contact details and trader reviews, with regular fees listed by market, account type and size across Forex, CFD and perpetuals. Instant, One-Stage and Two-Stage evaluations sit beside the Pay With Profits route, and a perpetuals One-Stage option extends the range, each plan showing profit target, drawdown, consistency and payout rules for side-by-side comparison. Current deals and discount codes are listed on the separate PipFarm deals page.
 
 - Prop firm: PipFarm
-- Deal last verified: 2026-12-16
-- Trustpilot score: 3.5/5 (340 reviews)
+- Deal last verified: 2026-12-22
+- Trustpilot score: 3.5/5 (338 reviews)
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
 - Address: 68 Circular Road #02-01, Singapore, 049422, Singapore
 - Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/pipfarm
 - Firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
+- Deals hub: https://propfirmdiscount.com/deals/pipfarm/
 
 ## PipFarm challenge account pricing
 
@@ -22,68 +23,68 @@ The pricing table covers 30 account options across Forex/CFD and Perps markets. 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $2.5K | $30 | $6.90 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $60 | $13.80 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $120 | $27.60 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $20K | $200 | $46 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $400 | $92 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $600 | $138 | 77% off | No code required — discount via link |
-| Forex/CFD | Instant | $150K | $900 | $207 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $5K | $25 | $5.75 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $10K | $40 | $9.20 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $20K | $75 | $17.25 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $50K | $180 | $41.40 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $100K | $320 | $73.60 | 77% off | No code required — discount via link |
-| Forex/CFD | One-Stage | $150K | $420 | $96.60 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $5K | $25 | $5.75 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $10K | $40 | $9.20 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $20K | $75 | $17.25 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $50K | $180 | $41.40 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $100K | $320 | $73.60 | 77% off | No code required — discount via link |
-| Forex/CFD | Two-Stage | $150K | $420 | $96.60 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $5K | $7 | $1.61 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $10K | $15 | $3.45 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $20K | $27 | $6.21 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $50K | $47 | $10.81 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $100K | $79 | $18.17 | 77% off | No code required — discount via link |
-| Forex/CFD | Pay With Profits | $150K | $119 | $27.37 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $5K | $39 | $8.97 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $10K | $69 | $15.87 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $20K | $139 | $31.97 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $50K | $329 | $75.67 | 77% off | No code required — discount via link |
-| Perps | One-Stage | $100K | $639 | $146.97 | 77% off | No code required — discount via link |
+| Forex/CFD | Instant | $2.5K | $30 | $15 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $60 | $30 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $120 | $60 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $20K | $200 | $100 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $400 | $200 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $600 | $300 | 50% off | No code required — discount via link |
+| Forex/CFD | Instant | $150K | $900 | $450 | 50% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $5K | $25 | $12.50 | 50% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $10K | $40 | $20 | 50% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $20K | $75 | $37.50 | 50% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $50K | $180 | $90 | 50% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $100K | $320 | $160 | 50% off | No code required — discount via link |
+| Forex/CFD | One-Stage | $150K | $420 | $210 | 50% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $5K | $25 | $12.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $10K | $40 | $20 | 50% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $20K | $75 | $37.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $50K | $180 | $90 | 50% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $100K | $320 | $160 | 50% off | No code required — discount via link |
+| Forex/CFD | Two-Stage | $150K | $420 | $210 | 50% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $5K | $7 | $3.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $10K | $15 | $7.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $20K | $27 | $13.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $50K | $47 | $23.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $100K | $79 | $39.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Pay With Profits | $150K | $119 | $59.50 | 50% off | No code required — discount via link |
+| Perps | One-Stage | $5K | $39 | $19.50 | 50% off | No code required — discount via link |
+| Perps | One-Stage | $10K | $69 | $34.50 | 50% off | No code required — discount via link |
+| Perps | One-Stage | $20K | $139 | $69.50 | 50% off | No code required — discount via link |
+| Perps | One-Stage | $50K | $329 | $164.50 | 50% off | No code required — discount via link |
+| Perps | One-Stage | $100K | $639 | $319.50 | 50% off | No code required — discount via link |
 
-## Current deal: PipFarm 77% Off $50K Pay With Profits $11
+## Current deal: PipFarm Christmas 50% Off and 50% Cashback Credit
 
-- Deal last verified: 2026-12-16
-- Deal ends: 2026-12-18 07:00
-- Discount: 77% Off
-- Discount code: SNOWFLAKE
-- Applied to: Pay With Profits account, $50K size, 2-Stage Consistency, Secret Santa, maximum 3 per trader
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-23
+- Discount: 50% Off
+- Discount code: WREATH
+- Applied to: Everything, store credit toward next account
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/
+- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/
 
 ## PipFarm deal FAQ
 
-**What does the PipFarm Secret Santa window cover?**
+**What does PipFarm Christmas pricing cover?**
 
-It covers the $50K Pay With Profits account, the 2-Stage Consistency route, at $11 instead of $47, with a maximum of 3 accounts per trader.
+50% Off everything, capped at up to $300 off, until 23 December 2026 at 12:00 GMT.
 
-**How much do traders save on entry fee?**
+**How does the cashback work?**
 
-The saving reads $36, from the $47 list price to the $11 Secret Santa entry fee, stated as 77% Off.
+50% of the amount paid returns as store credit toward the next account, capped at up to $300 back.
 
-**When does the window close?**
+**Is the cashback paid in cash?**
 
-It ends Friday 18 December at 12:00 GMT, which is 07:00 New York time.
+No. It is store credit for the next account, separate from the 50% Off at checkout.
 
-**How is the reduced entry fee claimed?**
+**What is the giveaway element?**
 
-The campaign code is entered in the checkout code field and the $11 total should show before payment.
+Every festive code earns an extra giveaway entry, conditional with no win guaranteed.
 
-**Does the lower entry fee change trading rules?**
+**What is the Trustpilot rating?**
 
-No. It lowers entry cost only; profit target, drawdown limits, consistency terms and payout rules stay as set for the account.
+3.5/5 from 338 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -91,7 +92,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | PipFarm 77% Off $50K Pay With Profits $11 | 77% Off | 2026-12-18 07:00 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/ |
+| 2026-12-22 | PipFarm Christmas 50% Off and 50% Cashback Credit | 50% Off | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/ |
+| 2026-12-20 | PipFarm Christmas 30% Off Second Account Free | 30% Off | 2026-12-20 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-30-off-second-account-free/ |
+| 2026-12-16 | PipFarm 77% Off $50K Pay With Profits $11 | 77% Off | 2026-12-18 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/ |
 | 2026-12-16 | PipFarm $50K Instant Account for $99 Secret Santa | Only $99 | 2026-12-17 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-50k-instant-account-99-secret-santa/ |
 | 2026-12-09 | PipFarm Secret Santa: 63% Off 100K Pay With Profits | 63% Off | 2026-12-11 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/ |
 | 2026-11-30 | PipFarm Perpetuals On Cleo: 80% Off First Challenge | 80% Off | Ended | - | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/ |

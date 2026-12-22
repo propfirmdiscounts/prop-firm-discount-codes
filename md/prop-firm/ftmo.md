@@ -2,17 +2,18 @@
 
 FTMO currently lists 7 deals. These are direct discounts — no code needed; the reduction applies automatically when you open the offer, and the newest deal was checked November 2026 by the PropFirmDiscount team.
 
-> FTMO is the Modern Prop Trading firm giving traders access to simulated capital. Traders can choose between the 1-Step and 2-Step FTMO Challenge. By passing the FTMO Challenge, they can gain an FTMO Account with up to $200,000 and earn rewards for their performance. Traders can also choose the FTMO Instant Account with up to $100,000 in simulated funds, where results count towards the monetary reward from day one. To support their trading journey, they can start risk-free with a Free Trial and learn with FTMO Academy, Trading Psychology Coaching and various trading tools, because talent deserves the right environment to grow.
+> FTMO's profile here gathers company information, contact details and trader reviews alongside regular challenge fees by market, account type and size. The 1-Step Challenge, 2-Step Challenge and Instant Account serve Forex/CFD traders, while Growth and Pro extend the range into futures, and every route shows profit target, drawdown, profit split and payout rules for comparing evaluation against instant funding. Check the separate FTMO deals page for whether anything is currently tracked.
 
 - Prop firm: FTMO
 - Deal last verified: 2026-11-30
-- Trustpilot score: 4.8/5 (60027 reviews)
+- Trustpilot score: 4.8/5 (60373 reviews)
 - Official web: ftmo.com
 - Email: support@ftmo.com
 - Address: Purkynova 2121/3, Prague, 11000, Czech Republic
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/ftmo
 - Firm page: https://propfirmdiscount.com/prop-firm/ftmo/
+- Deals hub: https://propfirmdiscount.com/deals/ftmo/
 
 ## FTMO challenge account pricing
 

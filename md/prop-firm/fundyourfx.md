@@ -2,6 +2,8 @@
 
 FundYourFX currently lists 58 deals (55 with discount codes). Compare available promotions below to find the latest savings on FundYourFX challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
+> Side-by-side route comparison shapes this FundYourFX profile, which brings together company information, contact details, trader reviews and regular challenge fees by account type and size. The Classic range covers 1-Step, 2-Step and Instant Funding accounts for Forex/CFD traders, with per-plan profit target, drawdown, consistency, profit split and payout rules shown beside each entry fee and account size. Current deals and discount codes are listed on the separate FundYourFX deals page.
+
 - Prop firm: FundYourFX
 - Deal last verified: 2026-12-07
 - Trustpilot score: 3.7/5 (911 reviews)
@@ -11,6 +13,7 @@ FundYourFX currently lists 58 deals (55 with discount codes). Compare available 
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundyourfx
 - Firm page: https://propfirmdiscount.com/prop-firm/fundyourfx/
+- Deals hub: https://propfirmdiscount.com/deals/fundyourfx/
 
 ## FundYourFX challenge account pricing
 
@@ -41,12 +44,11 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 | 2-Step Classic | $100K | $570 | $199.50 | 65% off | No code required — discount via link |
 | 2-Step Classic | $200K | $1,099 | $384.65 | 65% off | No code required — discount via link |
 
-## Current deal: FundYourFX 65% Off All Plans – December Deal
+## Most recent deal (ended): FundYourFX 65% Off All Plans – December Deal
 
 - Deal last verified: 2026-12-07
-- Deal ends: 2026-12-21
+- Deal ends: 2026-12-21 (ended)
 - Discount: 65% Off
-- Discount code: GRAB65
 - Applied to: All plans
 - Deal url: https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-65-off-all-plans-december/
 
@@ -82,7 +84,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-07 | FundYourFX 65% Off All Plans – December Deal | 65% Off | 2026-12-21 | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-65-off-all-plans-december/ |
+| 2026-12-07 | FundYourFX 65% Off All Plans – December Deal | 65% Off | 2026-12-21 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-65-off-all-plans-december/ |
 | 2026-12-01 | FundYourFX December Sale: 60% Off All Plans | 60% Off | 2026-12-06 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-december-sale-60-off-all-plans/ |
 | 2026-11-23 | FundYourFX Black Friday: 70% Off All Plans | 70% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-black-friday-70-off-all-plans/ |
 | 2026-11-17 | FundYourFX: 60% Off All Plans + GTA VI Draw | 60% Off | 2026-11-22 (ended) | - | - | https://propfirmdiscount.com/deals/fundyourfx/fundyourfx-60-off-all-plans-gta-vi-draw/ |

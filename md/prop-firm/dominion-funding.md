@@ -1,14 +1,14 @@
 # Dominion Funding Discount Code
 
-The best current Dominion Funding discount is 5% off with code PFD5PC at checkout, verified by the PropFirmDiscount team in December 2026. Dominion Funding currently has 23 deals (22 with discount codes).
+Browse 24 tracked Dominion Funding promotions (23 with promo codes) — including discount code PFD5PC for 5% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> Join our proprietary trading firm and accelerate your trading career. We offer funding, professional challenges, and growth opportunities for traders worldwide. Forex, Commodities and Metals.
+> Dominion Funding is presented here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its 1-Step Lite, Standard and Swing models, 2-Step Standard and Swing evaluations and Instant accounts span forex, metals, indices, commodities and crypto, with profit target, drawdown, leverage, consistency and payout rules listed for each plan before traders commit an entry fee. Current deals and discount codes are listed on the separate Dominion Funding deals page.
 
 - Discount code: PFD5PC
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Dominion Funding
-- Deal last verified: 2026-11-05
+- Deal last verified: 2026-12-19
 - Trustpilot score: 2.8/5 (296 reviews)
 - Official web: dominionfunding.trade
 - Email: info@dominionfunding.trade
@@ -16,6 +16,7 @@ The best current Dominion Funding discount is 5% off with code PFD5PC at checkou
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/dominionfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/dominion-funding/
+- Deals hub: https://propfirmdiscount.com/deals/dominion-funding/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Dominion Funding challenge account pricing
@@ -57,36 +58,37 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 | Instant | $50K | $699 | $664.05 | 5% off | PFD5PC |
 | Instant | $100K | $997 | $947.15 | 5% off | PFD5PC |
 
-## Most recent deal (ended): Dominion Funding Black Friday 40% Off Every Evaluation
+## Current deal: Dominion Funding 25% Off Plus Free Second Account
 
-- Deal last verified: 2026-11-05
-- Deal ends: Ended
-- Discount: 40% Off
-- Applied to: All evaluations, every program, every platform
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/
+- Deal last verified: 2026-12-19
+- Deal ends: Limited time
+- Discount: 25% Off
+- Discount code: READY2027
+- Applied to: Every account, 1-Step Lite, 2-Step Standard, Instant
+- Event: New Year's Eve
+- Deal url: https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/
 
 ## Dominion Funding deal FAQ
 
-**What does the Dominion Funding Black Friday promotion include?**
+**What does the Dominion Funding offer cover?**
 
-It includes 40% off every evaluation, plus a free account on the first payout. The rate covers every program and every platform.
+Every account at 25% Off, plus a free second account of the same size after the first approved payout. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**How does the Dominion Funding free account work?**
+**What are the example 100K prices?**
 
-The buyer takes any evaluation at 40% off, passes it and hits a first payout. The firm then hands over a second account of the same size at no cost, so a 100K purchase leads to another 100K free after that payout.
+After the discount, 1 Step Lite is shown at $412, 2 Step Standard at $419 and Instant at $748.
 
-**What payout timing is stated for Dominion Funding?**
+**When does the free second account arrive?**
 
-Payouts are stated at 48 hours and the rules are stated as unchanged. The discounted evaluation runs under the same rules as a full-price one.
+After the first approved payout and it matches the size of the first account.
 
-**Does the Dominion Funding discount change evaluation rules?**
+**Is an end date stated?**
 
-No. The promotion lowers the purchase price only. Trading rules and drawdown limits stay as set and trading risk is not reduced.
+No. Dominion Funding states no closing date with this round, so confirm the checkout total before paying.
 
-**Who may this Dominion Funding structure suit?**
+**How is the 25% Off rate claimed?**
 
-It may suit a buyer who had already chosen an evaluation and was comparing entry prices. A buyer counting the free account as guaranteed value should be cautious because it only follows a pass and a first payout.
+Reveal the deal code with Show code, enter it in the checkout code field and confirm the reduced total.
 
 ## Deals (last 2 months, newest first)
 
@@ -94,4 +96,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Dominion Funding 25% Off Plus Free Second Account | 25% Off | Limited time | New Year's Eve | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/ |
 | 2026-11-05 | Dominion Funding Black Friday 40% Off Every Evaluation | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/ |

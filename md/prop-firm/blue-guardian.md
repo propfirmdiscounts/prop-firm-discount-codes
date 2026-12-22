@@ -1,26 +1,27 @@
 # Blue Guardian Discount Code
 
-The best current Blue Guardian discount is 45% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Blue Guardian currently has 39 deals with discount codes.
+Browse 45 tracked Blue Guardian promotions (44 with promo codes) — including discount code PFD for 40% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.
+> Blue Guardian runs Forex/CFD and futures accounts under one brand, and this profile keeps both in view: company information, contact details, trader reviews and official regular fees by market, account type and size. Instant, one-step and two-step Standard and Nano evaluations sit alongside futures Elite, Reserve, Zero, Direct and Labs routes, each with profit target, drawdown, consistency and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Blue Guardian deals page.
 
 - Discount code: PFD
-- Discount: 45% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 40% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Blue Guardian
-- Deal last verified: 2026-12-17
-- Trustpilot score: 2.7/5 (2176 reviews)
+- Deal last verified: 2026-12-22
+- Trustpilot score: 2.7/5 (2177 reviews)
 - Official web: blueguardian.com
 - Email: support@blueguardianfutures.com
 - Address: U.A.E.
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/blueguardian
 - Firm page: https://propfirmdiscount.com/prop-firm/blue-guardian/
+- Deals hub: https://propfirmdiscount.com/deals/blue-guardian/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Blue Guardian challenge account pricing
 
-The Blue Guardian discount code PFD offers 45% off eligible accounts. Select your account type and size below to view the discounted price.
+The Blue Guardian discount code PFD offers 40% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 46 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
@@ -71,39 +72,39 @@ The pricing table covers 46 account options across Forex/CFD and Futures markets
 | Futures | Direct | $50K | $581.67 | $407.17 | 30% off | PFD |
 | Futures | Direct | $100K | $748.33 | $523.83 | 30% off | PFD |
 | Futures | Direct | $150K | $915 | $640.50 | 30% off | PFD |
-| Futures | Labs Instant Reserve | $50K | $350 | $192.50 | 45% off | PFD |
+| Futures | Labs Instant Reserve | $50K | $350 | $210 | 40% off | PFD |
 
-## Current deal: Blue Guardian 45% Off Zero 5-Pack Christmas Day 4 (code PFD)
+## Current deal: Blue Guardian 300K Reserve Day 9 Christmas (code PFD)
 
-- Deal last verified: 2026-12-17
-- Deal ends: 2026-12-17
-- Discount: 45% Off
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-23
+- Discount: 300K Reserve
 - Discount code: PFD
-- Applied to: Zero EOD, $50K accounts, 5-account bundle, Christmas Day 4
+- Applied to: 300K Reserve account, 24-hour window
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/
+- Deal url: https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/
 
 ## Blue Guardian deal FAQ
 
-**What does the Blue Guardian Day 4 Christmas offer cover?**
+**What is open on Blue Guardian Day 9?**
 
-It covers the Zero 5-Pack, five $50K Zero EOD accounts, at 45% Off as the Day 4 daily deal on 17 December.
+The 300K Reserve is available today only for 24 hours on 22 December 2026.
 
-**What does the bundle cost after the reduction?**
+**What discount percentage applies?**
 
-The bundle reads $545.41, down from the $991.65 list price, which works out at $109.08 per $50K account.
+No discount percentage or entry price is stated, so checkout shows the live total.
 
-**How long does the Day 4 deal run?**
+**What is in the giveaway?**
 
-It is the daily deal for Day 4 of the 12 Days of Christmas series, which runs from 14 to 25 December, so the window is today, 17 December.
+5 x $25K Futures Zero accounts and 5 x $10K CFD 2 Step accounts, conditional with no win guaranteed.
 
-**What is the separate giveaway component?**
+**How does Day 9 compare with recent Christmas pricing?**
 
-Five $25K Futures Reserve accounts and five $10K CFD Instant accounts are listed as prizes. Entry is to follow the firm with notifications on, like and repost the announcement and tag a friend; selection is a chance, not a guarantee.
+Recent pricing reached 40% Off all accounts, while Day 9 is one Reserve route for 24 hours.
 
-**Does the discount change trading rules?**
+**What is the Trustpilot rating?**
 
-No. It lowers entry fee only; profit target, drawdown calculation and payout eligibility stay as set and trading is simulated in a demo environment.
+2.7/5 from 2,177 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -111,7 +112,13 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | Blue Guardian 45% Off Zero 5-Pack Christmas Day 4 (code PFD) | 45% Off | 2026-12-17 | Christmas | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/ |
+| 2026-12-22 | Blue Guardian 300K Reserve Day 9 Christmas (code PFD) | 300K Reserve | 2026-12-23 | Christmas | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/ |
+| 2026-12-21 | Blue Guardian Christmas 40% Off All Accounts (code PFD) | 40% Off | Limited time | Christmas | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-40-off-all-accounts-bundle/ |
+| 2026-12-21 | Blue Guardian Day 8 Christmas Resets 50% Off (code PFD) | 50% Off | 2026-12-21 (ended) | Christmas | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-8-christmas-resets-50-off/ |
+| 2026-12-20 | Blue Guardian Elite 100K 50% Off Christmas Day 7 (code PFD) | 50% Off | 2026-12-20 (ended) | Christmas | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-elite-100k-50-off-christmas-day-7/ |
+| 2026-12-19 | Blue Guardian Direct 50K 45% Off Christmas Day 6 (code PFD) | 45% Off | 2026-12-19 (ended) | Christmas | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-direct-50k-45-off-christmas-day-6/ |
+| 2026-12-17 | Blue Guardian 45% Off Zero 5-Pack Christmas Day 4 (code PFD) | 45% Off | 2026-12-17 (ended) | Christmas | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/ |
+| 2026-12-15 | Blue Guardian Gauntlet Labs 002 $69 $50K Futures | Only $69 | Limited time | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-gauntlet-labs-002-69-50k-futures/ |
 | 2026-12-09 | Blue Guardian 40% Off All Accounts December (code PFD) | 40% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/ |
 | 2026-12-08 | Blue Guardian Futures: 40% Off Every Account (code PFD) | 40% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/ |
 | 2026-12-03 | Blue Guardian: 30% Off All Accounts in December (code PFD) | 30% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-all-accounts-december/ |

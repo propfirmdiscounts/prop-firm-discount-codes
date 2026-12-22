@@ -1,21 +1,22 @@
 # Direct Funded Trader Discount Code
 
-The best current Direct Funded Trader discount is 50% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Direct Funded Trader currently has 12 deals (9 with discount codes).
+Browse 12 tracked Direct Funded Trader promotions (9 with promo codes) — including discount code PFD for 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
-> Direct Funded Trader is the fastest-evolving proprietary trading firm with an extensive vision that comprises groundbreaking technology and modern solutions for clients worldwide.
+> Direct Funded Trader's Forex/CFD range is organised here through company information, contact details and trader reviews, with official regular fees listed by account type and size. The standard Evaluation sits beside Turbo, Fast Funding Standard and Instant Funding accounts covering forex, indices and commodities, and each route sets out profit target, drawdown, consistency, profit split and payout rules so traders can compare structure before entering. Current deals and discount codes are listed on the separate Direct Funded Trader deals page.
 
 - Discount code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Direct Funded Trader
 - Deal last verified: 2026-11-24
-- Trustpilot score: 2.7/5 (232 reviews)
+- Trustpilot score: 2.6/5 (234 reviews)
 - Official web: directfundedtrader.com
 - Email: support@directfundedtrader.com
 - Address: Dubai , Dubai, 000, U.A.E.
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/directfundedtrader
 - Firm page: https://propfirmdiscount.com/prop-firm/direct-funded-trader/
+- Deals hub: https://propfirmdiscount.com/deals/direct-funded-trader/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Direct Funded Trader challenge account pricing

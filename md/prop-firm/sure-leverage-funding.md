@@ -1,82 +1,103 @@
 # Sure Leverage Funding Discount Code
 
-Sure Leverage Funding currently lists 53 deals (41 with discount codes). Compare available promotions below to find the latest savings on Sure Leverage Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Sure Leverage Funding currently lists 57 deals (45 with discount codes). Compare available promotions below to find the latest savings on Sure Leverage Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> SLF is a global prop trading firm built by traders, for traders. We specialize in Instant Funding with the most competitive rules in the industry, including being the only firm to offer Static Drawdown on Instant Funding accounts with a generous 8% maximum. Why 40,000+ Traders Choose SLF: ⚡ 24-Hour Payout Guarantee: Our current average payout time is under 16 hours. 📈 Institutional Infrastructure: We operate on our own dedicated MT5 license for superior execution. 🛡️ Static Drawdown: No trailing drawdown traps—protect your edge with our 8% static limit. 💰 Proven Track Record: Over $1 Billion in funding issued and $2.2 Million+ paid out to date. Join the firm where transparency isn't just a buzzword—it's our standard.
+> Instant funding with static drawdown is the specialism at Sure Leverage Funding, presented here through company information, contact details, trader reviews and regular fees by account type and size. Instant Funding Zero and Static accounts sit beside one-step and two-step evaluations and an EA Challenge for automated strategies, each with drawdown, consistency and payout terms that vary by tier across the Forex and CFD range. Current deals and discount codes are listed on the separate Sure Leverage Funding deals page.
 
 - Prop firm: Sure Leverage Funding
-- Deal last verified: 2026-12-17
-- Trustpilot score: 3.4/5 (1313 reviews)
+- Deal last verified: 2026-12-21
+- Trustpilot score: 3.4/5 (1310 reviews)
 - Official web: sureleveragefunding.com
 - Email: support@sureleveragefunding.com
 - Address: Al Shohada Road 10055, Al Hamra Industrial Zone-FZ, Ras Al Khaimah, 10055, U.A.E.
-- Market type: Forex/CFD
+- Market type: Forex/CFD, Perps
 - Active deal url: https://propfirmdiscount.com/go/sureleverage
 - Firm page: https://propfirmdiscount.com/prop-firm/sure-leverage-funding/
+- Deals hub: https://propfirmdiscount.com/deals/sure-leverage-funding/
 
 ## Sure Leverage Funding challenge account pricing
 
 Compare every Sure Leverage Funding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 28 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 40 account options across Forex/CFD and Perps markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant Funding Zero | $5K | $43 | $21.50 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $10K | $87 | $43.50 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $25K | $250 | $125 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $50K | $500 | $250 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $100K | $965 | $482.50 | 50% off | No code required — discount via link |
-| Instant Funding Zero | $200K | $1,898 | $949 | 50% off | No code required — discount via link |
-| Instant Funding Static | $5K | $98 | $49 | 50% off | No code required — discount via link |
-| Instant Funding Static | $10K | $190 | $95 | 50% off | No code required — discount via link |
-| Instant Funding Static | $25K | $450 | $225 | 50% off | No code required — discount via link |
-| Instant Funding Static | $50K | $830 | $415 | 50% off | No code required — discount via link |
-| Instant Funding Static | $100K | $1,462 | $731 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $5K | $70 | $35 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $10K | $112 | $56 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $25K | $285 | $142.50 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $50K | $455 | $227.50 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $100K | $710 | $355 | 50% off | No code required — discount via link |
-| 1-Step Evaluation | $200K | $1,424 | $712 | 50% off | No code required — discount via link |
-| 2-Step Evaluation | $5K | $47 | $23.50 | 50% off | No code required — discount via link |
-| 2-Step Evaluation | $10K | $88 | $44 | 50% off | No code required — discount via link |
-| 2-Step Evaluation | $25K | $208 | $104 | 50% off | No code required — discount via link |
-| 2-Step Evaluation | $50K | $393 | $196.50 | 50% off | No code required — discount via link |
-| 2-Step Evaluation | $100K | $748 | $374 | 50% off | No code required — discount via link |
-| EA Challenge | $5K | $85 | $42.50 | 50% off | No code required — discount via link |
-| EA Challenge | $10K | $185 | $92.50 | 50% off | No code required — discount via link |
-| EA Challenge | $25K | $369 | $184.50 | 50% off | No code required — discount via link |
-| EA Challenge | $50K | $515 | $257.50 | 50% off | No code required — discount via link |
-| EA Challenge | $100K | $759 | $379.50 | 50% off | No code required — discount via link |
-| EA Challenge | $200K | $1,359 | $679.50 | 50% off | No code required — discount via link |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Forex/CFD | Instant Funding Zero | $5K | $43 | $17.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Zero | $10K | $87 | $34.80 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Zero | $25K | $250 | $100 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Zero | $50K | $500 | $200 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Zero | $100K | $965 | $386 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Zero | $200K | $1,898 | $759.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Static | $5K | $98 | $39.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Static | $10K | $190 | $76 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Static | $25K | $450 | $180 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Static | $50K | $830 | $332 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Static | $100K | $1,462 | $584.80 | 60% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $5K | $70 | $28 | 60% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $10K | $112 | $44.80 | 60% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $25K | $285 | $114 | 60% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $50K | $455 | $182 | 60% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $100K | $710 | $284 | 60% off | No code required — discount via link |
+| Forex/CFD | 1-Step Evaluation | $200K | $1,424 | $569.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2-Step Evaluation | $5K | $47 | $18.80 | 60% off | No code required — discount via link |
+| Forex/CFD | 2-Step Evaluation | $10K | $88 | $35.20 | 60% off | No code required — discount via link |
+| Forex/CFD | 2-Step Evaluation | $25K | $208 | $83.20 | 60% off | No code required — discount via link |
+| Forex/CFD | 2-Step Evaluation | $50K | $393 | $157.20 | 60% off | No code required — discount via link |
+| Forex/CFD | 2-Step Evaluation | $100K | $748 | $299.20 | 60% off | No code required — discount via link |
+| Forex/CFD | EA Challenge | $5K | $85 | $34 | 60% off | No code required — discount via link |
+| Forex/CFD | EA Challenge | $10K | $185 | $74 | 60% off | No code required — discount via link |
+| Forex/CFD | EA Challenge | $25K | $369 | $147.60 | 60% off | No code required — discount via link |
+| Forex/CFD | EA Challenge | $50K | $515 | $206 | 60% off | No code required — discount via link |
+| Forex/CFD | EA Challenge | $100K | $759 | $303.60 | 60% off | No code required — discount via link |
+| Forex/CFD | EA Challenge | $200K | $1,359 | $543.60 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Custom 1-Step | $1K | $22 | $8.80 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Custom 1-Step | $2.5K | $55 | $22 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Custom 1-Step | $5K | $90 | $36 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Custom 1-Step | $10K | $180 | $72 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Custom 1-Step | $25K | $430 | $172 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Custom 1-Step | $50K | $850 | $340 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Instant Funding | $0.5K | $11 | $4.40 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Instant Funding | $1K | $40 | $16 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Instant Funding | $5K | $200 | $80 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Instant Funding | $10K | $400 | $160 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Instant Funding | $25K | $1,000 | $400 | 60% off | No code required — discount via link |
+| Perps | Sure Perps Instant Funding | $50K | $2,000 | $800 | 60% off | No code required — discount via link |
 
-## Most recent deal (ended): Sure Leverage Funding 50% Off First Account Christmas
+## Most recent deal (ended): Sure Leverage Funding 60% Off Instant Zero Day 7
 
-- Deal last verified: 2026-12-17
-- Deal ends: 2026-12-16 (ended)
-- Discount: 50% Off
-- Applied to: First account, new traders, inactive traders, Instant Funding, 1-Step
+- Deal last verified: 2026-12-21
+- Deal ends: 2026-12-20 (ended)
+- Discount: 60% Off
+- Applied to: Instant Funding Zero Trailing, Discord only, Christmas Day 7
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-first-account-christmas/
+- Deal url: https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-60-off-instant-zero-day-7/
 
 ## Sure Leverage Funding deal FAQ
 
-**Who can use the Sure Leverage Funding Day 3 offer?**
+**What does Sure Leverage Funding Christmas Day 7 offer?**
 
-New and inactive traders only, on their very first account. Any account and any size qualifies under the stated terms, at 50% Off.
+60% Off Instant Funding Zero Trailing accounts for Discord members, with entry from $17.20 on the $5K account.
 
-**When does the window close?**
+**When does the Day 7 ticket end?**
 
-It runs on Wednesday 16 December only, as Day 3 of the 12 Days of Christmas series. The campaign code is entered in the checkout code field.
+It ends at midnight on Sunday 20 December 2026.
 
-**What do representative accounts cost after the reduction?**
+**Which trading terms are stated for Zero Trailing?**
 
-A $25K Instant Static account reads $225, a $50K Instant Static account $415, a $25K 1-Step account $142.50 and a $100K 1-Step account $355.
+No profit target, no consistency rule and no minimum trading days are stated for the account.
 
-**Does the discount change drawdown or payout rules?**
+**How do bundle savings work?**
 
-The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+They are stated separately: extra 5% Off on a second account, 10% Off on a third, 15% Off on a fourth and 20% Off on a fifth.
+
+**Does the saving change trading rules?**
+
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+
+**What is the Sure Leverage Funding Trustpilot rating?**
+
+3.4/5 from 1,313 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -84,6 +105,10 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Sure Leverage Funding 60% Off Instant Zero Day 7 | 60% Off | 2026-12-20 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-60-off-instant-zero-day-7/ |
+| 2026-12-21 | Sure Leverage Funding Day 8 Free +10% Profit Split Add-On | 10% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-day-8-free-profit-split-add-on/ |
+| 2026-12-19 | Sure Leverage Funding Free Retry Christmas Day 6 | Free Retry | 2026-12-19 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-free-retry-christmas-day-6/ |
+| 2026-12-19 | Sure Leverage Funding 50% Off Evaluations Day 5 | 50% Off | 2026-12-19 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-evaluations-christmas-day-5/ |
 | 2026-12-17 | Sure Leverage Funding 50% Off First Account Christmas | 50% Off | 2026-12-16 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-50-off-first-account-christmas/ |
 | 2026-11-30 | Sure Leverage Funding Cyber Monday: Up to 50% Off Accounts | 50% Off | 2026-12-01 13:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-cyber-monday-up-to-50-off/ |
 | 2026-11-27 | Sure Leverage Funding Black Friday: Up to 50% Off | 50% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-black-friday-up-to-50-off-everything/ |

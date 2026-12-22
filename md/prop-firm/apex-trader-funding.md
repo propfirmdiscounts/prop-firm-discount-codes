@@ -2,16 +2,17 @@
 
 Apex Trader Funding currently lists 33 deals (4 with discount codes). Compare available promotions below to find the latest savings on Apex Trader Funding challenge accounts, checked October 2026 by the PropFirmDiscount team.
 
-> The Ultimate Source For Trader Funding!   With Over 500 Million paid out since 2022, to date more than any other futures funding evaluation company. We have no hidden caps on payouts like our competitors and post every payout on our website (link at bottom of the page). We have one step evaluations and always have. We have one rule do not go below the trailing stop in your balance for evaluations With one username you can have 20 pa accounts (performance accounts)
+> Futures traders can use this Apex Trader Funding profile to compare its one-step evaluation family before entering: company information, contact details and trader reviews sit above official regular fees by account type and size. Intraday Trail and EOD Trail differ in how trailing drawdown is measured, Legacy keeps the older structure, and Instant Sim Funded skips evaluation, with activation, consistency and payout rules set out per plan. Current deals and discount codes are listed on the separate Apex Trader Funding deals page.
 
 - Prop firm: Apex Trader Funding
 - Deal last verified: 2026-10-01
-- Trustpilot score: 4.2/5 (22301 reviews)
+- Trustpilot score: 4.2/5 (22330 reviews)
 - Official web: apextraderfunding.com
 - Address: United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/apextrader
 - Firm page: https://propfirmdiscount.com/prop-firm/apex-trader-funding/
+- Deals hub: https://propfirmdiscount.com/deals/apex-trader-funding/
 
 ## Apex Trader Funding challenge account pricing
 
@@ -21,19 +22,19 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Intraday Trail | $25K | $334 | $33.40 | 90% off | No code required — discount via link |
-| Intraday Trail | $50K | $388 | $38.80 | 90% off | No code required — discount via link |
-| Intraday Trail | $100K | $929 | $92.90 | 90% off | No code required — discount via link |
-| Intraday Trail | $150K | $1,345 | $134.50 | 90% off | No code required — discount via link |
-| EOD Trail | $25K | $639 | $63.90 | 90% off | No code required — discount via link |
-| EOD Trail | $50K | $748 | $74.80 | 90% off | No code required — discount via link |
-| EOD Trail | $100K | $1,339 | $133.90 | 90% off | No code required — discount via link |
-| EOD Trail | $150K | $2,339 | $233.90 | 90% off | No code required — discount via link |
-| Instant Sim Funded | $50K | $1,970 | $197 | 90% off | No code required — discount via link |
+| Intraday Trail | $25K | $298 | $29.80 | 90% off | No code required — discount via link |
+| Intraday Trail | $50K | $348 | $34.80 | 90% off | No code required — discount via link |
+| Intraday Trail | $100K | $1,069 | $106.90 | 90% off | No code required — discount via link |
+| Intraday Trail | $150K | $1,569 | $156.90 | 90% off | No code required — discount via link |
+| EOD Trail | $25K | $589 | $58.90 | 90% off | No code required — discount via link |
+| EOD Trail | $50K | $698 | $69.80 | 90% off | No code required — discount via link |
+| EOD Trail | $100K | $1,289 | $128.90 | 90% off | No code required — discount via link |
+| EOD Trail | $150K | $2,289 | $228.90 | 90% off | No code required — discount via link |
+| Instant Sim Funded | $50K | $1,790 | $179 | 90% off | No code required — discount via link |
 | Legacy | $25K | $227 | $22.70 | 90% off | No code required — discount via link |
 | Legacy | $50K | $277 | $27.70 | 90% off | No code required — discount via link |
-| Legacy | $100K | $447 | $44.70 | 90% off | No code required — discount via link |
-| Legacy | $150K | $729 | $72.90 | 90% off | No code required — discount via link |
+| Legacy | $100K | $547 | $54.70 | 90% off | No code required — discount via link |
+| Legacy | $150K | $829 | $82.90 | 90% off | No code required — discount via link |
 | Legacy | $250K | $747 | $74.70 | 90% off | No code required — discount via link |
 | Legacy | $300K | $847 | $84.70 | 90% off | No code required — discount via link |
 

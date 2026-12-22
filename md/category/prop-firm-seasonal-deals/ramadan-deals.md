@@ -2,7 +2,7 @@
 
 Ramadan and Eid prop firm offers: 13 codes from 8 firms, timed to the holy month and the celebration that follows it by brands running Middle East and Southeast Asia campaigns. Only firms with a genuine dated promo appear here — no generic coupons relabeled to pad the list.
 
-As of 2026-02-19, the biggest offers: 70% OFF with code RAM70 at CK PropFirm, 44% OFF with code Ramadan at Funding Your Trades, 40% OFF at Funding Your Trades, 40% OFF with code RAMADAN40 at Funding Your Trades, and 35% OFF at Finotive Funding.
+As of 2026-03-16, the biggest offers: 70% OFF with code RAM70 at CK PropFirm, 44% OFF with code Ramadan at Funding Your Trades, and 40% OFF at Funding Your Trades.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

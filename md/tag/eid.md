@@ -2,7 +2,7 @@
 
 Eid prop firm discounts: 20 codes from 14 firms published for Eid al-Fitr and Eid al-Adha, by brands running Ramadan and Gulf-market campaigns. Each offer names the exact product and step it applies to.
 
-As of 2026-03-20, the biggest offers: 70% OFF with code EID70 at CK PropFirm, 65% OFF with code PFD at Funded Hero, 65% OFF with code PFD at Funded Hero, 35% OFF with code EID35 at AudaCity Capital, and 33% OFF with code EID at PipFarm.
+As of 2026-05-27, the biggest offers: 70% OFF with code EID70 at CK PropFirm, 65% OFF with code PFD at Funded Hero, and 65% OFF with code PFD at Funded Hero.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

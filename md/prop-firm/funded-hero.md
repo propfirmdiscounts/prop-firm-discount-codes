@@ -1,20 +1,21 @@
 # Funded Hero Discount Code
 
-The best current Funded Hero discount is 65% off with code PFD at checkout, verified by the PropFirmDiscount team in December 2026. Funded Hero currently has 47 deals with discount codes.
+Browse 47 tracked Funded Hero promotions with promo codes — including discount code PFD for 65% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
 
-> At FundedHero, we pride ourselves on delivering an exceptional experience for traders worldwide. Our customers value our prompt and helpful service we respond quickly, provide clear guidance, and ensure every trader feels supported from day one. As a team, including our two CEO, we stay actively engaged with our community on Discord so you always have direct access to us when you need it. Getting started with us is simple. We’ve designed our onboarding process to be straightforward and stress-free, giving you the tools and guidance to focus on your trading performance. When it comes to payouts, we process them quickly and reliably, so you can enjoy your earnings without delays. Our rules are fair and transparent, and our evaluation process is clear and easy to understand. Our platform is built with you in mind, featuring powerful tools like a lot size calculator and a P&L calendar to help you trade smarter. And if issues arise such as payment concerns our support team is here to resolve them efficiently, because your trust is our top priority. We’re more than just a prop firm we’re your partner in trading success. At FundedHero, we’re committed to helping you reach your goals with fairness, speed, and a personal touch.
+> Hero and Villain account families anchor this Funded Hero profile, which pairs company information, contact details and trader reviews with regular challenge fees by account type and size. One-step, two-step and three-step evaluations in both families, plus Instant Hero, Instant Villain and Instant Elite routes, let Forex/CFD traders compare entry fee against profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate Funded Hero deals page.
 
 - Discount code: PFD
 - Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Hero
 - Deal last verified: 2026-11-04
-- Trustpilot score: 3.8/5 (466 reviews)
+- Trustpilot score: 3.8/5 (465 reviews)
 - Official web: fundedhero.com
 - Address: United States
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/fundedhero
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-hero/
+- Deals hub: https://propfirmdiscount.com/deals/funded-hero/
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## Funded Hero challenge account pricing

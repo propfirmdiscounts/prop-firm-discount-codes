@@ -2,7 +2,7 @@
 
 Titan Capital currently lists 3 deals with discount code. Compare available promotions below to find the latest savings on Titan Capital challenge accounts, checked October 2026 by the PropFirmDiscount team.
 
-> At Titan Capital Markets, we’ve developed an innovative 1,2,3-step Evaluation Process tailored for aspiring traders. This process features a Challenge phase followed by a Verification phase, aimed at uncovering and nurturing trading talent. Upon successfully navigating this journey, you’ll have the chance to manage a Titan Capital Markets Funded Account with a balance of up to 200,000 USD. We’re committed to supporting you every step of the way as you strive for trading success.
+> Titan Capital Markets runs one-step, two-step and three-step evaluations, presented here with company information, trader reviews and regular fees by account type and size. Each route moves through Challenge and Verification phases toward a funded account, with Instant Funding sitting alongside the evaluation ladder, and profit target, drawdown and payout terms shown per plan across the Forex and CFD range for comparison before entering. Check the separate Titan Capital deals page for whether anything is currently tracked.
 
 - Prop firm: Titan Capital
 - Deal last verified: 2026-10-19
@@ -12,6 +12,7 @@ Titan Capital currently lists 3 deals with discount code. Compare available prom
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/titancapital
 - Firm page: https://propfirmdiscount.com/prop-firm/titan-capital/
+- Deals hub: https://propfirmdiscount.com/deals/titan-capital/
 
 ## Titan Capital challenge account pricing
 

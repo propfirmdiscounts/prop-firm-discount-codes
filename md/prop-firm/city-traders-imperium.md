@@ -1,18 +1,19 @@
 # City Traders Imperium (CTI) Discount Code
 
-City Traders Imperium (CTI) currently lists 68 deals (66 with discount codes). Compare available promotions below to find the latest savings on City Traders Imperium (CTI) challenge accounts, checked December 2026 by the PropFirmDiscount team.
+City Traders Imperium (CTI) currently lists 70 deals (68 with discount codes). Compare available promotions below to find the latest savings on City Traders Imperium (CTI) challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> City Traders Imperium (CTI) is a prop trading firm that has been funding traders since 2018, built by traders for traders. We offer flexible funding options, including the 1-Step Challenge, 2-Step Challenge, and Instant Funding, allowing traders to scale their accounts up to $4 million and earn up to a 100% profit share, as well as receive anytime payouts in our VIP Program. Also, the CTI Academy is designed to help traders develop the skills and mindset needed for long-term success. At CTI, we’re committed to helping traders grow, stay funded, and thrive.
+> City Traders Imperium (CTI) is profiled here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its one-step and two-step challenges can be compared with Instant Funding and Direct Funding routes, all structured around one-time entry fees, while profit target, drawdown, consistency, scaling, profit split and payout terms are set out for each plan. Current deals and discount codes are listed on the separate CTI deals page.
 
 - Prop firm: City Traders Imperium (CTI)
-- Deal last verified: 2026-12-17
-- Trustpilot score: 4.3/5 (1640 reviews)
+- Deal last verified: 2026-12-21
+- Trustpilot score: 4.3/5 (1641 reviews)
 - Official web: citytradersimperium.com
 - Email: support@citytradersimperium.com
 - Address: Dubai Silicon Oasis, DDP, Building A1, Dubai, U.A.E.
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/citytradersimperium
 - Firm page: https://propfirmdiscount.com/prop-firm/city-traders-imperium/
+- Deals hub: https://propfirmdiscount.com/deals/city-traders-imperium/
 
 ## City Traders Imperium (CTI) challenge account pricing
 
@@ -22,60 +23,64 @@ The pricing table covers 23 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| 1-Step Challenge | $2.5K | $29 | $21.75 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $5K | $49 | $36.75 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $10K | $79 | $59.25 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $25K | $159 | $119.25 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $50K | $299 | $224.25 | 25% off | No code required — discount via link |
-| 1-Step Challenge | $100K | $449 | $336.75 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $2.5K | $39 | $29.25 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $5K | $59 | $44.25 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $10K | $99 | $74.25 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $25K | $199 | $149.25 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $50K | $329 | $246.75 | 25% off | No code required — discount via link |
-| 2-Step Challenge | $100K | $549 | $411.75 | 25% off | No code required — discount via link |
-| Instant Funding | $2.5K | $79 | $59.25 | 25% off | No code required — discount via link |
-| Instant Funding | $5K | $139 | $104.25 | 25% off | No code required — discount via link |
-| Instant Funding | $10K | $259 | $194.25 | 25% off | No code required — discount via link |
-| Instant Funding | $20K | $449 | $336.75 | 25% off | No code required — discount via link |
-| Instant Funding | $40K | $849 | $636.75 | 25% off | No code required — discount via link |
-| Instant Funding | $80K | $1,599 | $1,199.25 | 25% off | No code required — discount via link |
-| Direct Funding | $5K | $229 | $171.75 | 25% off | No code required — discount via link |
-| Direct Funding | $10K | $399 | $299.25 | 25% off | No code required — discount via link |
-| Direct Funding | $20K | $999 | $749.25 | 25% off | No code required — discount via link |
-| Direct Funding | $40K | $1,999 | $1,499.25 | 25% off | No code required — discount via link |
-| Direct Funding | $80K | $3,999 | $2,999.25 | 25% off | No code required — discount via link |
+| 1-Step Challenge | $2.5K | $29 | $24.65 | 15% off | No code required — discount via link |
+| 1-Step Challenge | $5K | $49 | $41.65 | 15% off | No code required — discount via link |
+| 1-Step Challenge | $10K | $79 | $67.15 | 15% off | No code required — discount via link |
+| 1-Step Challenge | $25K | $159 | $135.15 | 15% off | No code required — discount via link |
+| 1-Step Challenge | $50K | $299 | $254.15 | 15% off | No code required — discount via link |
+| 1-Step Challenge | $100K | $449 | $381.65 | 15% off | No code required — discount via link |
+| 2-Step Challenge | $2.5K | $39 | $33.15 | 15% off | No code required — discount via link |
+| 2-Step Challenge | $5K | $59 | $50.15 | 15% off | No code required — discount via link |
+| 2-Step Challenge | $10K | $99 | $84.15 | 15% off | No code required — discount via link |
+| 2-Step Challenge | $25K | $199 | $169.15 | 15% off | No code required — discount via link |
+| 2-Step Challenge | $50K | $329 | $279.65 | 15% off | No code required — discount via link |
+| 2-Step Challenge | $100K | $549 | $466.65 | 15% off | No code required — discount via link |
+| Instant Funding | $2.5K | $79 | $67.15 | 15% off | No code required — discount via link |
+| Instant Funding | $5K | $139 | $118.15 | 15% off | No code required — discount via link |
+| Instant Funding | $10K | $259 | $220.15 | 15% off | No code required — discount via link |
+| Instant Funding | $20K | $449 | $381.65 | 15% off | No code required — discount via link |
+| Instant Funding | $40K | $849 | $721.65 | 15% off | No code required — discount via link |
+| Instant Funding | $80K | $1,599 | $1,359.15 | 15% off | No code required — discount via link |
+| Direct Funding | $5K | $229 | $194.65 | 15% off | No code required — discount via link |
+| Direct Funding | $10K | $399 | $339.15 | 15% off | No code required — discount via link |
+| Direct Funding | $20K | $999 | $849.15 | 15% off | No code required — discount via link |
+| Direct Funding | $40K | $1,999 | $1,699.15 | 15% off | No code required — discount via link |
+| Direct Funding | $80K | $3,999 | $3,399.15 | 15% off | No code required — discount via link |
 
-## Most recent deal (ended): City Traders Imperium 25% Off 1-Step $50K Door 16
+## Most recent deal (ended): City Traders Imperium 15% Off Direct Funding Day 20
 
-- Deal last verified: 2026-12-17
-- Deal ends: 2026-12-17 09:00 (ended)
-- Discount: 25% Off
-- Applied to: 1-Step, $50K, Advent calendar, Christmas
+- Deal last verified: 2026-12-21
+- Deal ends: 2026-12-21 (ended)
+- Discount: 15% Off
+- Applied to: Direct Funding $10K, $20K, $40K, $80K, Christmas Day 20
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/
+- Deal url: https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-direct-funding-day-20/
 
 ## City Traders Imperium (CTI) deal FAQ
 
-**What does CTI Advent Door 16 cover?**
+**What does CTI Christmas Day 20 offer?**
 
-Door 16 covers the 1-Step $50K challenge at 25% Off, taking the entry fee from $299 to $224.25. The window closes at 14:00 GMT on 17 December, when the next door opens.
+15% Off Direct Funding on $10K, $20K, $40K and $80K accounts, taking entry fees to $339.15, $849.15, $1,699.15 and $3,399.15.
 
-**What are the 1-Step $50K challenge rules?**
+**When did the Day 20 door unlock and how long does it run?**
 
-The stated rules are an 8% profit target, a 5% trailing drawdown, no daily drawdown, a minimum of 3 profitable days and no time limit. News trading is allowed on the account.
+It unlocked at 14:00 GMT on 20 December 2026 and runs for 24 hours, closing on 21 December 2026.
 
-**How does profit share work after passing?**
+**Does the saving change Direct Funding trading rules?**
 
-Profit share starts at 80% and can rise to 100%, with withdrawals every 7 days. Read the full payout terms for the account before starting the phase.
+No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**When does Door 17 unlock?**
+**How does Day 20 compare with earlier Christmas doors?**
 
-CTI states Door 17 unlocks tomorrow at 14:00 GMT, as Door 16 shuts. Each Advent door runs for one day before the next opens.
+Day 18 featured $2.5K Instant Funding and Day 16 cut the 1-Step $50K challenge by 25% Off. Day 20 covers four Direct Funding sizes at one flat rate.
 
-**Does the discount change challenge rules?**
+**Which size saves the most in dollar terms?**
 
-No. The 25% Off rate lowers the entry fee only, while the profit target, trailing drawdown and payout terms remain as set for the 1-Step $50K account.
+The $80K account, where entry falls from $3,999 to $3,399.15, a saving of $599.85.
+
+**What is the CTI Trustpilot rating?**
+
+4.3/5 from 1,640 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -83,6 +88,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | City Traders Imperium 15% Off Direct Funding Day 20 | 15% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-15-off-direct-funding-day-20/ |
+| 2026-12-19 | City Traders Imperium Day 18 $2.5K Instant Funding | $2.5K Instant | 2026-12-20 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-18-2-5k-instant-funding/ |
 | 2026-12-17 | City Traders Imperium 25% Off 1-Step $50K Door 16 | 25% Off | 2026-12-17 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/ |
 | 2026-12-15 | CTI Day 15: 20% Off 2-Step $25K Challenge | 20% Off | 2026-12-16 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-15-20-off-2-step-25k/ |
 | 2026-12-09 | City Traders Imperium (CTI): 20% Off Instant Funding $10K | 20% Off | 2026-12-10 09:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-20-off-instant-funding-10k-christmas-day-9/ |

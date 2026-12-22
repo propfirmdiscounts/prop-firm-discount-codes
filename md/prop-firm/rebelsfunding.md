@@ -2,17 +2,18 @@
 
 RebelsFunding currently lists 48 deals (45 with discount codes). Compare available promotions below to find the latest savings on RebelsFunding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> We provide unique trading programs for Forex traders, based upon which we search for the best options to work together with. We provide you with accounts that you can use to trade and earn commission without the risk of losing your own funds! You are presented with a choice of the widest variety of training programs on the market – it is up to you to choose based on your experience and preference. Whether you are a rookie, advanced or experienced trader, we are certain that you will find the most perfectly suited program. https://www.rebelsfunding.com
+> Slovakia-based RebelsFunding builds its Forex and CFD range around phased programmes, set out here with company information, contact details, trader reviews and regular fees by programme and account size. Copper, Bronze and Silver step down through four, three and two phases, Gold runs a single phase and Diamond is semi-instant, with unlimited time to complete the rules and drawdown and payout terms shown per plan. Current deals and discount codes are listed on the separate RebelsFunding deals page.
 
 - Prop firm: RebelsFunding
 - Deal last verified: 2026-12-15
-- Trustpilot score: 4.2/5 (3022 reviews)
+- Trustpilot score: 4.3/5 (3037 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
 - Address: Landererova 8, Bratislava, 811 09, Slovakia
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/rebelsfunding
 - Firm page: https://propfirmdiscount.com/prop-firm/rebelsfunding/
+- Deals hub: https://propfirmdiscount.com/deals/rebelsfunding/
 
 ## RebelsFunding challenge account pricing
 
@@ -42,12 +43,11 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 | Diamond (Semi-instant) | $10K | $360 | $147.60 | 59% off | No code required — discount via link |
 | Diamond (Semi-instant) | $20K | $690 | $282.90 | 59% off | No code required — discount via link |
 
-## Current deal: RebelsFunding $20,000 Account 59% Off for 3 Days
+## Most recent deal (ended): RebelsFunding $20,000 Account 59% Off for 3 Days
 
 - Deal last verified: 2026-12-15
-- Deal ends: 2026-12-17
+- Deal ends: 2026-12-17 (ended)
 - Discount: 59% Off
-- Discount code: REBELS20K
 - Applied to: $20,000 trading account
 - Event: Flash Sale
 - Deal url: https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/
@@ -84,7 +84,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | RebelsFunding $20,000 Account 59% Off for 3 Days | 59% Off | 2026-12-17 | Flash Sale | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/ |
+| 2026-12-15 | RebelsFunding $20,000 Account 59% Off for 3 Days | 59% Off | 2026-12-17 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-20000-account-59-off-3-days/ |
 | 2026-12-08 | RebelsFunding: 73% Off the $5,000 Program, €7 Entry | 73% Off | 2026-12-10 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-73-off-5000-program/ |
 | 2026-12-01 | RebelsFunding $1,000 Program For €3 – Ends 3 Dec | €3 | 2026-12-03 (ended) | Christmas | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-1000-program-3-euros/ |
 | 2026-11-17 | RebelsFunding Diamond: 72% Off the $5,000 Program | 72% Off | 2026-11-19 (ended) | - | - | https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-diamond-72-off-5000-program/ |

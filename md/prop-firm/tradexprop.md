@@ -2,7 +2,7 @@
 
 Tradexprop currently lists 22 deals (21 with discount codes). Compare available promotions below to find the latest savings on Tradexprop challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> We are a modern proprietary trading firm providing a demo trading evaluation program. Traders can join the program with a minimal initial fee and showcase their trading abilities in a risk-free environment. Upon successful completion of the evaluation, they are eligible for a virtual profit split based on the virtual profits generated in their X Trader Account.
+> Malaysia-based Tradexprop is profiled here with company information, contact details and trader reviews beside regular challenge fees by market, account type and size. X-1 Step and X-2 Step evaluations run across Forex/CFD and crypto, while Instant Funded X gives funded access without an assessment phase, and each plan sets out profit target, drawdown, consistency, profit split and payout terms. Current deals and discount codes are listed on the separate Tradexprop deals page.
 
 - Prop firm: Tradexprop
 - Deal last verified: 2026-12-08
@@ -13,6 +13,7 @@ Tradexprop currently lists 22 deals (21 with discount codes). Compare available 
 - Market type: Forex/CFD, Crypto
 - Active deal url: https://propfirmdiscount.com/go/tradexprop
 - Firm page: https://propfirmdiscount.com/prop-firm/tradexprop/
+- Deals hub: https://propfirmdiscount.com/deals/tradexprop/
 
 ## Tradexprop challenge account pricing
 

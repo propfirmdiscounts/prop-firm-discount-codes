@@ -2,7 +2,7 @@
 
 Prop Nimbus currently lists 24 deals with discount code. Compare available promotions below to find the latest savings on Prop Nimbus challenge accounts, checked November 2025 by the PropFirmDiscount team.
 
-> At Prop Nimbus, we do more than just support traders—we empower them to reach new heights. With access to significant capital, cutting-edge tools, and expert guidance, we turn your trading ambitions into real, measurable success. Join a thriving community where your growth is our mission, and discover how we make every trade an opportunity to excel. Ready to elevate your trading game? Let’s make it happen.
+> Prop Nimbus is profiled here around its Two Phase Challenge, with company information and trader reviews beside regular fees by account size for Forex/CFD traders. Per-plan profit target, drawdown and profit split rules sit with the pricing so readers can judge the two-step evaluation structure, while instant-funded routes across forex, indices, crypto and metals add context. Any deal history sits on the separate Prop Nimbus deals page.
 
 - Prop firm: Prop Nimbus
 - Deal last verified: 2025-11-14
@@ -12,6 +12,7 @@ Prop Nimbus currently lists 24 deals with discount code. Compare available promo
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/propnimbus
 - Firm page: https://propfirmdiscount.com/prop-firm/prop-nimbus/
+- Deals hub: https://propfirmdiscount.com/deals/prop-nimbus/
 
 ## Prop Nimbus challenge account pricing
 

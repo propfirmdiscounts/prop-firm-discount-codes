@@ -2,7 +2,7 @@
 
 Unlock Thanksgiving prop firm discounts with reduced evaluation fees, exclusive trading deals, and limited-time offers. Take advantage of early holiday savings before major year-end promotions.
 
-As of 2026-11-16, the biggest offers: 90% OFF with code GOBBLE90 at Elite Trader Funding, 70% OFF with code THANKSGIVING70 at OFP Funding, 40% OFF with code THANKSGIVING at AquaFunded, 40% OFF with code BF at Tradeify, and 35% OFF with code NOV35 at Alpha Funded.
+As of 2026-11-26, the biggest offers: 90% OFF with code GOBBLE90 at Elite Trader Funding, 70% OFF with code THANKSGIVING70 at OFP Funding, and 40% OFF with code THANKSGIVING at AquaFunded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

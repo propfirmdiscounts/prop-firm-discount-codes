@@ -2,6 +2,8 @@
 
 Toptier Trader currently lists 3 deals with discount code. Compare available promotions below to find the latest savings on Toptier Trader challenge accounts, checked September 2025 by the PropFirmDiscount team.
 
+> Toptier Trader now trades as TX3 Funding, and this profile preserves the former name with company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro routes cover Forex/CFD, while Instant, Core and Prestige accounts cover futures, each with target, drawdown and payout rules for reference. Any deal history sits on the separate Toptier Trader deals page.
+
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > Toptier Trader has rebranded to [TX3 Funding](https://propfirmdiscount.com/prop-firm/tx3-funding/) — same team, new name, with forex and futures now combined.
@@ -12,6 +14,7 @@ Toptier Trader currently lists 3 deals with discount code. Compare available pro
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/toptiertrader
 - Firm page: https://propfirmdiscount.com/prop-firm/toptier-trader/
+- Deals hub: https://propfirmdiscount.com/deals/toptier-trader/
 
 ## Toptier Trader challenge account pricing
 

@@ -2,17 +2,18 @@
 
 Maven Trading currently lists 6 deals with discount code. Compare available promotions below to find the latest savings on Maven Trading challenge accounts, checked November 2026 by the PropFirmDiscount team.
 
-> Looking for information on Maven Trading? Find it at their official review platform here: https://www.feefo.com/en-GB/reviews/maventrading-com At Mavsoft, we are at the forefront of advancing machine learning techniques for the production of risk-adverse intelligence. Our services encompass a wide array of cutting-edge methodologies, encompassing deep neural networks, reinforcement learning, and generative adversarial networks. By harnessing the power of these sophisticated algorithms, we empower our clients to leverage the full potential of AI-driven risk assessment, ensuring enhanced risk aversion in a rapidly evolving landscape.
+> Maven Trading gives Forex and CFD traders an unusually wide ladder of entry routes, and this profile organises them by regular fee, account type and size alongside company information and trader reviews. Standard evaluations run from one step through three steps, with Static, Omo, Instant and Instant Minis variants beside an Essential line for prediction markets, each carrying its own target, drawdown and payout terms. Current deals and discount codes are listed on the separate Maven Trading deals page.
 
 - Prop firm: Maven Trading
 - Deal last verified: 2026-11-27
-- Trustpilot score: 3.7/5 (5263 reviews)
+- Trustpilot score: 3.6/5 (5250 reviews)
 - Official web: maventrading.com
 - Email: support@maventrading.com
 - Address: St. Lucia
 - Market type: Forex/CFD, Predictions
 - Active deal url: https://propfirmdiscount.com/go/maventrading
 - Firm page: https://propfirmdiscount.com/prop-firm/maven-trading/
+- Deals hub: https://propfirmdiscount.com/deals/maven-trading/
 
 ## Maven Trading challenge account pricing
 

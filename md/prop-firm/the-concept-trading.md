@@ -2,15 +2,18 @@
 
 The Concept Trading currently lists 49 deals with discount code. Compare available promotions below to find the latest savings on The Concept Trading challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
+> Australia-based The Concept Trading offers a wide Forex and CFD range, organised here with company information, contact details, trader reviews and regular fees by account type and size. Premier, Traditional, Empire, Xtreme and Foundation evaluations run alongside a large set of Instant Funded tiers at different career-style levels, each carrying profit target, drawdown and payout terms that reward careful comparison before choosing a route. Current deals and discount codes are listed on the separate The Concept Trading deals page.
+
 - Prop firm: The Concept Trading
 - Deal last verified: 2026-12-14
-- Trustpilot score: 4.5/5 (469 reviews)
+- Trustpilot score: 4.5/5 (470 reviews)
 - Official web: theconcepttrading.com
 - Email: admin@theconcepttrading.com
 - Address: Australia
 - Market type: Forex/CFD
 - Active deal url: https://propfirmdiscount.com/go/theconcepttrading
 - Firm page: https://propfirmdiscount.com/prop-firm/the-concept-trading/
+- Deals hub: https://propfirmdiscount.com/deals/the-concept-trading/
 
 ## The Concept Trading challenge account pricing
 

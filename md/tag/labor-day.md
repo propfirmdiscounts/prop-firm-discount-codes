@@ -1,6 +1,6 @@
 # Labor Day - Prop Firm Discount Code & Deals 2026
 
-As of 2026-09-04, the biggest offers: 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code LABOR at Alpha Funded, 60% OFF with code PFD at FundingTraders, 60% OFF with code LABORDAY at WSFunded, and 55% OFF with code USA55 at QT Funded.
+As of 2026-09-07, the biggest offers: 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code LABOR at Alpha Funded, and 60% OFF with code PFD at FundingTraders.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 

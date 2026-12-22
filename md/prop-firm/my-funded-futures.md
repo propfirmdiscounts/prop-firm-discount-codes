@@ -2,17 +2,18 @@
 
 My Funded Futures currently lists 34 deals (33 with discount codes). Compare available promotions below to find the latest savings on My Funded Futures challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> My Funded Futures is a trader-first futures prop firm built around what matters most: clear rules, reliable payouts, flexible plans, and a real path to live capital. More than 100,000 traders have chosen MFFU, with access to zero activation fees, no daily loss limit on most plans, profit splits up to 90%, and daily payout options. Around 80% of eligible payout requests are approved automatically in under a second—because traders should be able to count on getting paid without unnecessary delays or guesswork. In an industry that can change overnight, we are focused on building something traders can rely on for the long run. That means prioritizing stability, communicating clearly, and continuing to put the trader experience first. Raise your standard. Trade MFFU.
+> Futures traders researching My Funded Futures can start with the company profile, contact details and trader reviews on this page, then compare regular entry fees across its plan range by account size. Signature, Builder, Rapid, Rapid EOD and Pro plans differ in drawdown style, consistency requirements and payout timing, and the per-plan rules beside the pricing show how each route behaves after funding. Current deals and discount codes are listed on the separate My Funded Futures deals page.
 
 - Prop firm: My Funded Futures
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.9/5 (23713 reviews)
+- Trustpilot score: 4.9/5 (23777 reviews)
 - Official web: myfundedfutures.com
 - Email: support@myfundedfutures.com
 - Address: United States
 - Market type: Futures
 - Active deal url: https://propfirmdiscount.com/go/myfundedfutures
 - Firm page: https://propfirmdiscount.com/prop-firm/my-funded-futures/
+- Deals hub: https://propfirmdiscount.com/deals/my-funded-futures/
 
 ## My Funded Futures challenge account pricing
 

@@ -1,18 +1,19 @@
 # FTUK Discount Code
 
-FTUK currently lists 86 deals (82 with discount codes). Compare available promotions below to find the latest savings on FTUK challenge accounts, checked December 2026 by the PropFirmDiscount team.
+FTUK currently lists 88 deals (84 with discount codes). Compare available promotions below to find the latest savings on FTUK challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
-> FTUK has been funding traders worldwide since 2021, offering Forex & Futures prop trading programs built for traders. Our Buy After You Pass program lets you prove your trading skills first and only pay once you've passed. With just a 4% profit target, no time limit and straightforward trading rules, it's a simple way to earn your funded account. FTUK also offers Instant Funding, 1-Step and 2-Step programs, giving traders the freedom to choose the path that suits their trading style. Funding traders worldwide since 2021.
+> Route comparison drives this FTUK profile: company information and contact details, trader reviews, and regular fees by market, account type and size across Forex/CFD and futures. Flex, Instant and Instant Pro accounts sit with Green Light on the futures side, and per-plan profit target, drawdown, consistency, profit split and payout terms help traders judge which structure fits their trading style. Current deals and discount codes are listed on the separate FTUK deals page.
 
 - Prop firm: FTUK
-- Deal last verified: 2026-12-15
-- Trustpilot score: 3.9/5 (819 reviews)
+- Deal last verified: 2026-12-22
+- Trustpilot score: 3.9/5 (815 reviews)
 - Official web: ftuk.com
 - Email: support@ftuk.com
 - Address: Casper, United States
 - Market type: Forex/CFD, Futures
 - Active deal url: https://propfirmdiscount.com/go/ftuk
 - Firm page: https://propfirmdiscount.com/prop-firm/ftuk/
+- Deals hub: https://propfirmdiscount.com/deals/ftuk/
 
 ## FTUK challenge account pricing
 
@@ -53,41 +54,41 @@ The pricing table covers 30 account options across Forex/CFD and Futures markets
 | Futures | Instant | $100K | $770 | $385 | 50% off | No code required — discount via link |
 | Futures | Instant | $150K | $979 | $489.50 | 50% off | No code required — discount via link |
 
-## Current deal: FTUK Pre-Christmas 50% Off Instant and PRO
+## Current deal: FTUK Christmas 50% Off Instant and Instant PRO
 
-- Deal last verified: 2026-12-15
-- Deal ends: 2026-12-18
+- Deal last verified: 2026-12-22
+- Deal ends: Limited time
 - Discount: 50% Off
-- Discount code: SANTA50
-- Applied to: Forex Instant and Instant PRO accounts
+- Discount code: XMAS
+- Applied to: All Instant and Instant PRO accounts
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/
+- Deal url: https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-50-off-instant-instant-pro-free-account/
 
 ## FTUK deal FAQ
 
-**Which accounts carry the 50% Off rate?**
+**What does the FTUK Christmas offer cover?**
 
-Forex Instant and Instant PRO accounts, until 18 December 2026.
+All Instant and Instant PRO accounts at 50% Off, plus a free Instant PRO of the same size up to $25K.
 
-**Is a code needed at checkout?**
+**How is the free Instant PRO claimed?**
 
-No, the discount is applied automatically, so confirm the halved total before paying.
+Complete checkout first, then contact FTUK live chat to claim the free account.
 
-**Does the discount change account rules?**
+**Is a discount code needed at checkout?**
 
-The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+No. The 50% saving is auto-applied, so confirm the reduced total before paying.
 
-**How do Instant and PRO differ?**
+**What payout and consistency terms apply?**
 
-Instant offers payouts on demand with up to 90% profit split; PRO has no consistency rule and instant payouts via RISE or crypto.
+FTUK states on-demand payouts at up to 90% profit split and Instant PRO carries no consistency rule.
 
-**What are the example prices?**
+**Which platform and locations apply?**
 
-$25K at $174.50, $50K at $324.50 and $100K at $599.50 on the stated Instant pricing.
+Trading runs on MT5 and the United States is unavailable.
 
-**Is an evaluation required?**
+**When does the Christmas offer end?**
 
-No evaluation and no profit target are stated for these Instant routes.
+No end date is stated, so check the live checkout total before entering.
 
 ## Deals (last 2 months, newest first)
 
@@ -95,7 +96,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | FTUK Pre-Christmas 50% Off Instant and PRO | 50% Off | 2026-12-18 | Christmas | - | https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/ |
+| 2026-12-22 | FTUK Christmas 50% Off Instant and Instant PRO | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-50-off-instant-instant-pro-free-account/ |
+| 2026-12-19 | FTUK Instant Funding 45% Off Every Size | 45% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-funding-45-off-every-size/ |
+| 2026-12-15 | FTUK Pre-Christmas 50% Off Instant and PRO | 50% Off | 2026-12-18 (ended) | Christmas | - | https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/ |
 | 2026-12-08 | FTUK New Week Offer: 40% Off All Instant Plans | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-40-off-all-instant-plans-free-add-ons/ |
 | 2026-12-03 | FTUK 50% Off Instant Accounts – 24 Hours Only | 50% Off | 2026-12-04 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-instant-accounts-24-hours/ |
 | 2026-12-03 | FTUK Winter Offer: 40% Off All Instant Accounts | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-winter-offer-40-off-all-instant-accounts/ |
