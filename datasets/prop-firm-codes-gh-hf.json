@@ -81,21 +81,21 @@
         "market_type": "Forex/CFD, Perps, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13920,
-            "title": "Up to 53% Off Christmas Prices",
-            "offer_type": "coupon",
-            "discount_value": "53%",
+            "deal_id": 14022,
+            "title": "Christmas Drops 5,000 Free Challenges",
+            "offer_type": "deal",
+            "discount_value": "5,000 Free Challenges",
             "scope": [
-                "Perpetual One And Pro, Forex One And Pro And E8 Classic Accounts"
+                "Eligible Verified E8X Accounts, Christmas Drops"
             ],
-            "date_published": "2026-12-19",
+            "date_published": "2026-12-22",
             "date_exp": "2026-12-31",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/"
+            "post_url": "https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/"
         },
         "deal_count": {
-            "total": 22,
-            "this_year": 18,
+            "total": 23,
+            "this_year": 19,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/e8funding",
@@ -945,21 +945,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13926,
-            "title": "25% Off Accounts Plus Free Second Account",
+            "deal_id": 14026,
+            "title": "Christmas 25% Off Instant, 1-Step, 2-Step",
             "offer_type": "coupon",
             "discount_value": "25%",
             "scope": [
-                "Every Account, 1-Step Lite, 2-Step Standard, Instant"
+                "Instant, 1-Step And 2-Step, Tradehawk, Ctrader And Mt5"
             ],
-            "date_published": "2026-12-19",
+            "date_published": "2026-12-22",
             "date_exp": "Limited time",
-            "event": "New Year's Eve",
-            "post_url": "https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/"
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/"
         },
         "deal_count": {
-            "total": 24,
-            "this_year": 16,
+            "total": 25,
+            "this_year": 17,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/dominionfunding",

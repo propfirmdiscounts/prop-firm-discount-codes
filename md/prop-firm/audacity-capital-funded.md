@@ -1,11 +1,11 @@
 # AudaCity Capital Discount Code
 
-AudaCity Capital currently lists 41 deals (36 with discount codes). Compare available promotions below to find the latest savings on AudaCity Capital challenge accounts, checked December 2026 by the PropFirmDiscount team.
+AudaCity Capital currently lists 42 deals (37 with discount codes). Compare available promotions below to find the latest savings on AudaCity Capital challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > AudaCity Capital's profile brings together company information, contact details and trader reviews, with official regular Forex/CFD fees listed by account type and size. The two-step Ability Challenge, one-step Ability One and FTP instant funding route cover different evaluation lengths and holding styles, and each plan sets out profit target, drawdown, consistency, profit split and payout terms so traders can judge fit before paying an entry fee. Current deals and discount codes are listed on the separate AudaCity Capital deals page.
 
 - Prop firm: AudaCity Capital
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-22
 - Trustpilot score: 3.3/5 (301 reviews)
 - Official web: audacity.capital
 - Email: support@audacity.capital
@@ -39,35 +39,35 @@ The pricing table covers 15 account options across the Forex/CFD market. Prices 
 | FTP (Instant Funding) | $25K | $449 | $359.20 | 20% off | No code required — discount via link |
 | FTP (Instant Funding) | $50K | $1,299 | $1,039.20 | 20% off | No code required — discount via link |
 
-## Current deal: AudaCity Capital Christmas 20% Off Everything
+## Current deal: AudaCity Capital Christmas 20% Off Free Account
 
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-22
 - Deal ends: 2026-12-24
 - Discount: 20% Off
-- Discount code: XMAS
-- Applied to: All challenges, Christmas, 21 to 24 December 2026
+- Discount code: XBOGO
+- Applied to: 2 Step $5K to $10K and 1 Step $5K to $50K, free second account
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-everything/
+- Deal url: https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-free-second-account/
 
 ## AudaCity Capital deal FAQ
 
-**What does the AudaCity Capital Christmas offer include?**
+**What does the AudaCity Capital Christmas offer cover?**
 
-20% off everything, running from 21 to 24 December 2026. Confirm eligibility for the exact account at checkout.
+20% Off selected 1 Step and 2 Step challenges, with a free second account on stated sizes, until 24 December 2026.
 
-**Which AudaCity Capital accounts are covered?**
+**Which sizes carry the second account?**
 
-The stated scope is challenge entry across the range. Sizes or routes outside that scope should be checked before payment.
+2 Step $5K to $10K and 1 Step $5K to $50K, conditional on terms.
 
-**Does the saving change AudaCity Capital trading rules?**
+**Is the second account unconditional?**
 
-No. Entry cost falls only, while profit targets, drawdown limits and payout conditions stay as each account sets them.
+No. It is attached on selected sizes under stated terms, confirmed at checkout.
 
-**When does the Christmas window end?**
+**How does this compare with recent pricing?**
 
-The stated window runs through 24 December 2026.
+Recent Christmas pricing was 20% Off everything, while this window adds conditional capacity on selected sizes.
 
-**What is the AudaCity Capital Trustpilot rating?**
+**What is the Trustpilot rating?**
 
 3.3/5 from 301 reviews as of December 2026.
 
@@ -77,6 +77,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | AudaCity Capital Christmas 20% Off Free Account | 20% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-free-second-account/ |
 | 2026-12-21 | AudaCity Capital Christmas 20% Off Everything | 20% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-everything/ |
 | 2026-12-21 | AudaCity Capital Christmas 20% Off Challenges | 20% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-challenges-bogo/ |
 | 2026-12-14 | AudaCity Capital Christmas: 20% Off All Challenges | 20% Off | 2026-12-20 (ended) | Christmas | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-all-challenges/ |

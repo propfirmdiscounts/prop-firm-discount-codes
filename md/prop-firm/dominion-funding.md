@@ -1,6 +1,6 @@
 # Dominion Funding Discount Code
 
-Browse 24 tracked Dominion Funding promotions (23 with promo codes) — including discount code PFD5PC for 5% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Browse 25 tracked Dominion Funding promotions (24 with promo codes) — including discount code PFD5PC for 5% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > Dominion Funding is presented here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its 1-Step Lite, Standard and Swing models, 2-Step Standard and Swing evaluations and Instant accounts span forex, metals, indices, commodities and crypto, with profit target, drawdown, leverage, consistency and payout rules listed for each plan before traders commit an entry fee. Current deals and discount codes are listed on the separate Dominion Funding deals page.
 
@@ -8,7 +8,7 @@ Browse 24 tracked Dominion Funding promotions (23 with promo codes) — includin
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Dominion Funding
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-22
 - Trustpilot score: 2.8/5 (296 reviews)
 - Official web: dominionfunding.trade
 - Email: info@dominionfunding.trade
@@ -58,37 +58,37 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 | Instant | $50K | $699 | $664.05 | 5% off | PFD5PC |
 | Instant | $100K | $997 | $947.15 | 5% off | PFD5PC |
 
-## Current deal: Dominion Funding 25% Off Plus Free Second Account
+## Current deal: Dominion Funding Christmas 25% Off Instant and Steps
 
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-22
 - Deal ends: Limited time
 - Discount: 25% Off
-- Discount code: READY2027
-- Applied to: Every account, 1-Step Lite, 2-Step Standard, Instant
-- Event: New Year's Eve
-- Deal url: https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/
+- Discount code: SANTA25
+- Applied to: Instant, 1-Step and 2-Step, TradeHawk, cTrader and MT5
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/
 
 ## Dominion Funding deal FAQ
 
-**What does the Dominion Funding offer cover?**
+**What does the Dominion Funding Christmas offer cover?**
 
-Every account at 25% Off, plus a free second account of the same size after the first approved payout. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+25% Off Instant, 1-Step and 2-Step models.
 
-**What are the example 100K prices?**
+**Which platforms are named?**
 
-After the discount, 1 Step Lite is shown at $412, 2 Step Standard at $419 and Instant at $748.
+TradeHawk, cTrader and MT5.
 
-**When does the free second account arrive?**
+**Can codes be stacked?**
 
-After the first approved payout and it matches the size of the first account.
+No. One code applies per checkout and stacking is not allowed.
 
-**Is an end date stated?**
+**Does the discount change trading rules?**
 
-No. Dominion Funding states no closing date with this round, so confirm the checkout total before paying.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**How is the 25% Off rate claimed?**
+**What is the Trustpilot rating?**
 
-Reveal the deal code with Show code, enter it in the checkout code field and confirm the reduced total.
+2.8/5 from 296 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -96,5 +96,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Dominion Funding Christmas 25% Off Instant and Steps | 25% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/ |
 | 2026-12-19 | Dominion Funding 25% Off Plus Free Second Account | 25% Off | Limited time | New Year's Eve | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/ |
 | 2026-11-05 | Dominion Funding Black Friday 40% Off Every Evaluation | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/ |

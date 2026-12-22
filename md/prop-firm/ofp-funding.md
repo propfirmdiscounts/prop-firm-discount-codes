@@ -1,11 +1,11 @@
 # OFP Funding Discount Code
 
-OFP Funding currently lists 60 deals (59 with discount codes). Compare available promotions below to find the latest savings on OFP Funding challenge accounts, checked November 2026 by the PropFirmDiscount team.
+OFP Funding currently lists 61 deals (60 with discount codes). Compare available promotions below to find the latest savings on OFP Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Instant funding is the whole model at OFP Funding, and this page sets out the company profile, contact details and trader reviews before the regular fee table by account type and size. Lite, Classic and Plus accounts cover a broad spread of Forex and CFD account sizes, with drawdown limits, consistency requirements, profit split and payout terms listed per plan so the cost of skipping an evaluation is clear. Current deals and discount codes are listed on the separate OFP Funding deals page.
 
 - Prop firm: OFP Funding
-- Deal last verified: 2026-11-27
+- Deal last verified: 2026-12-21
 - Trustpilot score: 2.2/5 (4479 reviews)
 - Official web: ofpfunding.com
 - Email: support@ofpfunding.com
@@ -50,36 +50,37 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 | Plus | $400K | $2,670 | $1,068 | 60% off | No code required — discount via link |
 | Plus | $500K | $3,330 | $1,332 | 60% off | No code required — discount via link |
 
-## Most recent deal (ended): OFP Funding Black Friday: 60% Off Every Instant Account
+## Current deal: OFP Funding Christmas 60% Off Instant Accounts
 
-- Deal last verified: 2026-11-27
-- Deal ends: 2026-11-30 17:59 (ended)
+- Deal last verified: 2026-12-21
+- Deal ends: 2027-01-04
 - Discount: 60% Off
-- Applied to: Instant accounts only, every size
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/
+- Discount code: 60OFF
+- Applied to: Every instant account, Lite, Classic and Plus
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-christmas-60-off-instant-accounts/
 
 ## OFP Funding deal FAQ
 
-**What does the OFP Funding Black Friday deal include?**
+**What does the OFP Funding Christmas offer cover?**
 
-60% off every Instant account in every size, plus a free second account of the same size on any order over $250 after the discount.
+60% Off every account, with a free second account at $290 or more after the discount.
 
-**How does the free second account work?**
+**When does it end?**
 
-Place an order that clears $250 after the discount is applied. A second account of the same size with the same conditions is added at no extra cost.
+4 January 2027 at 23:59 CET.
 
-**How do I apply the discount?**
+**Does the discount change trading rules?**
 
-Enter the deal code at checkout and confirm the discounted total before paying.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**When does the offer end?**
+**Which stated examples include a second account?**
 
-The code ends Monday 30 November 2026 at 23:59 CET. The window opens on 27 November 2026.
+Instant Lite 400K at $316.00, Instant Classic 300K at $400.00 and Instant Classic 200K 100% split at $319.20.
 
-**Are the 400K and 500K accounts included?**
+**How does this compare with recent pricing?**
 
-Yes. The source states both sizes are available at the same 60% off, though it lists no prices for them. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+Recent Black Friday pricing also reached 60% Off, while this window runs across the year-end with the second-account threshold.
 
 ## Deals (last 2 months, newest first)
 
@@ -87,6 +88,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | OFP Funding Christmas 60% Off Instant Accounts | 60% Off | 2027-01-04 | Christmas | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-christmas-60-off-instant-accounts/ |
 | 2026-11-27 | OFP Funding Black Friday: 60% Off Every Instant Account | 60% Off | 2026-11-30 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-black-friday-60-off-instant-accounts/ |
 | 2026-11-23 | OFP Funding 50% Off Every Account – Black Friday | 50% Off | 2026-11-26 17:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-50-off-every-account-black-friday/ |
 | 2026-11-10 | OFP Funding: 55% Off Everything + Free Account | 55% Off | 2026-11-15 (ended) | - | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-55-off-everything-free-account/ |

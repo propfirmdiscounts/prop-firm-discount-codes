@@ -1,11 +1,11 @@
 # BrightFunded Discount Code
 
-BrightFunded currently lists 38 deals (37 with discount codes). Compare available promotions below to find the latest savings on BrightFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+BrightFunded currently lists 39 deals (38 with discount codes). Compare available promotions below to find the latest savings on BrightFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > BrightFunded covers Forex/CFD and futures from one profile: company information, contact details, trader reviews and official regular one-time fees by market, account type and size. The 1-Step Daily, 2-Step Bright and Instant accounts serve CFD traders, while BrightPlus and BrightCore are the futures evaluations, each with profit target, drawdown, consistency, profit split and payout rules set out per plan. Current deals and discount codes are listed on the separate BrightFunded deals page.
 
 - Prop firm: BrightFunded
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-22
 - Trustpilot score: 2.9/5 (594 reviews)
 - Official web: brightfunded.com
 - Email: support@brightfunded.com
@@ -50,36 +50,37 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 | Futures | BrightCore | $100K | $340 | $187 | 45% off | No code required — discount via link |
 | Futures | BrightCore | $150K | $460 | $253 | 45% off | No code required — discount via link |
 
-## Current deal: BrightFunded Futures 45% Off Every Evaluation
+## Current deal: BrightFunded Christmas 35% Off CFD Challenges
 
-- Deal last verified: 2026-12-19
-- Deal ends: Limited time
-- Discount: 45% Off
-- Discount code: BRIGHTNESS
-- Applied to: BrightPlus and BrightCore futures evaluations, $25K to $150K
-- Deal url: https://propfirmdiscount.com/deals/bright-funded/brightfunded-futures-45-off-every-evaluation/
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-27
+- Discount: 35% Off
+- Discount code: XMAS35
+- Applied to: All CFD Challenges, Christmas Flash Sale
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-35-off-cfd-challenges/
 
 ## BrightFunded deal FAQ
 
-**What does the BrightFunded futures round cover?**
+**What does the BrightFunded Christmas Flash Sale cover?**
 
-BrightPlus and BrightCore futures evaluations at every size, with 45% Off the entry fee at checkout.
+35% Off all CFD Challenges, with a free account upon payout stated beside the entry saving.
 
-**What does BrightPlus $100K cost after the discount?**
+**When is the free account attached?**
 
-$154 instead of $280, saving $126 on entry.
+Upon payout, under the stated terms, rather than at checkout.
 
-**Are CFD accounts included?**
+**What is the evaluation profit reward?**
 
-No. This round is stated for futures evaluations; the CFD routes sit outside its scope.
+A 15% evaluation profit reward is described separately from the entry discount.
 
-**Is an end date stated?**
+**When does the Flash Sale end?**
 
-No. The firm states no closing date, so confirm the checkout total before paying.
+27 December 2026 at 23:59 CET.
 
-**Does the lower fee change evaluation rules?**
+**What is the Trustpilot rating?**
 
-No. Entry cost drops only; profit target, drawdown, consistency, profit split and payout terms stay as set.
+2.9/5 from 594 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -87,6 +88,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | BrightFunded Christmas 35% Off CFD Challenges | 35% Off | 2026-12-27 | Christmas | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-35-off-cfd-challenges/ |
 | 2026-12-19 | BrightFunded Futures 45% Off Every Evaluation | 45% Off | Limited time | - | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-futures-45-off-every-evaluation/ |
 | 2026-12-14 | BrightFunded Christmas: 30% Off All Challenges | 30% Off | 2026-12-27 | Christmas | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-30-off-all-challenges/ |
 | 2026-12-08 | BrightFunded: 30% Off All Challenges + Free Account | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-30-off-all-challenges-free-account/ |

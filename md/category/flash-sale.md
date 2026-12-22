@@ -2,12 +2,16 @@
 
 Find the latest **prop firm flash sales and active limited-time deals** in one place. Browse exclusive discounts on Forex, Futures, and Instant Funding challenges from leading proprietary trading firms. Discover special promotions, short-term price cuts, and time-sensitive offers before they expire. Check the latest deals below and find an offer that matches your trading needs.
 
-As of 2026-12-22, the biggest offers this month: 200% OFF with code FNSANTA200 at FundedNext, 80% OFF at IQ Capital, and 60% OFF with code DISCORD60 at Sure Leverage Funding.
+As of 2026-12-22, the biggest offers this month: 200% OFF with code FNSANTA200 at FundedNext, 80% OFF at IQ Capital, and 60% OFF with code START60 at WSFunded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | WSFunded | WSFunded Christmas Booster 60% Off 2.5K to 25K | 60% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-60-off-25k/ |
+| 2026-12-22 | Sure Leverage Funding | Sure Leverage Funding Christmas Day 9 40% Off Today | 40% OFF | 2026-12-22 | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-day-9-40-off/ |
+| 2026-12-22 | BrightFunded | BrightFunded Christmas 35% Off CFD Challenges | 35% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-35-off-cfd-challenges/ |
+| 2026-12-22 | Maven Trading | Maven Trading Christmas 20% Off Maven Minis | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/maven-trading/maven-trading-christmas-20-off-maven-minis/ |
 | 2026-12-22 | City Traders Imperium (CTI) | City Traders Imperium Christmas 25% Off Instant | 25% OFF | 2026-12-23 | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-christmas-25-off-instant-day-22/ |
 | 2026-12-22 | IQ Capital | IQ Capital Christmas 80% Off Instant Advent Deal | 80% OFF | 2026-12-22 | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/ |
 | 2026-12-22 | Bullwaves Prime | Bullwaves Prime Christmas 40% Off Free Account | 40% OFF | 2026-12-23 08:59 | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/ |
@@ -34,10 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-18 | For Traders | For Traders Christmas $6K Challenge Only $9.99 | Only $9.99 | Limited time | - | https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/ |
 | 2026-12-17 | Funded Trading Plus | Funded Trading Plus 40% Off Festive Flash Sale | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/ |
 | 2026-12-17 | Crypto Fund Trader | Crypto Fund Trader 20% Off Christmas Roulette | 20% OFF | 2026-12-17 (ended) | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/ |
-| 2026-12-17 | Alpha Capital Group | Alpha Capital Group $200K Direct for $197 Door 17 | Only $197 | 2026-12-17 (ended) | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-200k-direct-197-door-17/ |
-| 2026-12-17 | Blue Guardian | Blue Guardian 45% Off Zero 5-Pack Christmas Day 4 (code PFD) | 45% OFF | 2026-12-17 (ended) | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/ |
-| 2026-12-17 | Purdia Capital | Purdia Capital 70% Off First $25K Instant Funding | 70% OFF | 2026-12-18 23:59 (ended) | - | https://propfirmdiscount.com/deals/purdia-capital/purdia-capital-70-off-first-25k-instant-funding/ |
-| 2026-12-17 | City Traders Imperium (CTI) | City Traders Imperium 25% Off 1-Step $50K Door 16 | 25% OFF | 2026-12-17 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-door-16-25-off-1-step-50k/ |
 
 ## About this archive
 

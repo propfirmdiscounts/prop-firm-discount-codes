@@ -1,11 +1,11 @@
 # Alpha Funded Discount Code
 
-Alpha Funded currently lists 68 deals (59 with discount codes). Compare available promotions below to find the latest savings on Alpha Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Alpha Funded currently lists 69 deals (60 with discount codes). Compare available promotions below to find the latest savings on Alpha Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Traders comparing Alpha Funded models can work through this profile in order: company information and contact details, trader reviews, then official regular fees across Forex/CFD and futures by account type and size. One-step and two-step evaluations, instant funding tiers, daily and flex variants and the invite-only Pay Later route each carry profit target, drawdown, consistency and payout rules, so entry fee can be weighed against funded-stage conditions. Current deals and discount codes are listed on the separate Alpha Funded deals page.
 
 - Prop firm: Alpha Funded
-- Deal last verified: 2026-12-11
+- Deal last verified: 2026-12-21
 - Trustpilot score: 4.5/5 (1274 reviews)
 - Official web: alphafunded.com
 - Email: Support@alphafunded.com
@@ -91,35 +91,37 @@ The pricing table covers 67 account options across Forex/CFD and Futures markets
 | Futures | Instant Daily | $100K | $2,497.50 | $999 | 60% off | No code required — discount via link |
 | Futures | Instant Daily | $150K | $3,747.50 | $1,499 | 60% off | No code required — discount via link |
 
-## Most recent deal (ended): Alpha Funded Jumbo Special: 70% Off $300K+ Sizes
+## Current deal: Alpha Funded Black Christmas 70% Off Challenges
 
-- Deal last verified: 2026-12-11
-- Deal ends: Ended
+- Deal last verified: 2026-12-21
+- Deal ends: 2026-12-28
 - Discount: 70% Off
-- Applied to: Eligible $300K+ account sizes, Forex and Futures
-- Deal url: https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-jumbo-special-70-off-300k-sizes/
+- Discount code: FRIDAY26
+- Applied to: All Forex and Futures challenges, Black Christmas
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-black-christmas-70-off-challenges/
 
 ## Alpha Funded deal FAQ
 
-**What does the Alpha Funded jumbo special cover?**
+**What does Alpha Funded Black Christmas cover?**
 
-Eligible account sizes of $300,000 and above take 70% off, across Forex and Futures, applied to the account base fee.
+70% Off all Forex and Futures challenges.
 
-**Does the offer apply below $300K?**
+**When does Black Christmas end?**
 
-No. It applies to eligible $300K+ account sizes only, with program terms applying.
+28 December 2026.
 
-**When does the offer end?**
+**Is one market excluded?**
 
-No fixed end date is stated, so check the deal page for the current status before paying.
+No. Forex and Futures challenges are both named in the announcement.
 
-**How is the saving applied?**
+**How does this compare with recent Jumbo pricing?**
 
-Select an eligible jumbo size, enter the deal code at checkout, then confirm the discount shows in the total before paying.
+Recent Jumbo pricing also sat at 70% Off, but only on $300K and above sizes, while Black Christmas widens scope.
 
-**How does it compare with recent offers?**
+**What should traders confirm?**
 
-The Christmas sale took 60% off all challenges and Black Friday reached up to 80% off challenges. This offer takes 70% off $300K+ sizes only.
+Eligible challenge, programme rules and the reduced total before paying.
 
 ## Deals (last 2 months, newest first)
 
@@ -127,6 +129,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Alpha Funded Black Christmas 70% Off Challenges | 70% Off | 2026-12-28 | Christmas | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-black-christmas-70-off-challenges/ |
 | 2026-12-11 | Alpha Funded Jumbo Special: 70% Off $300K+ Sizes | 70% Off | Ended | - | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-jumbo-special-70-off-300k-sizes/ |
 | 2026-12-11 | Alpha Funded: Buy 4 Accounts, Get the 5th Free | Buy 4 Get 1 Free | 2026-12-11 12:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-buy-4-get-5th-free-copy-trading-combo/ |
 | 2026-12-03 | Alpha Funded Christmas Sale: 60% Off All Challenges | 60% Off | 2026-12-31 | Christmas | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-sale-60-off-challenges/ |

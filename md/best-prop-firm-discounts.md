@@ -7,7 +7,7 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | # | Prop firm | Event | Discount code | Discount | Type | Offer ends | Market type | Firm page |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | Christmas | PFD | 80% | Exclusive Code | Ends Dec 23, 2026 | Futures | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 2 | FundingTraders | Christmas | PFD | 70% | Exclusive Code | Ends Dec 31, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
+| 2 | FundingTraders | Christmas | PFD | 70% | Exclusive Code | Ends Dec 25, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
 | 3 | Funded Hero Futures | Christmas | PFD | 70% | Exclusive Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
 | 4 | BullRush Prop | Christmas | - | 70% | Campaign Code | Ends Jan 1, 2027 | Forex/CFD, Crypto, Stocks, Futures | https://propfirmdiscount.com/prop-firm/bullrush/ |
 | 5 | Finotive Futures | Christmas | - | 70% | Campaign Code | Ends Jan 1, 2027 | Futures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
@@ -22,10 +22,10 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | 14 | FTUK | Christmas | - | 50% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/ftuk/ |
 | 15 | BrightFunded | - | - | 45% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/bright-funded/ |
 | 16 | Blue Guardian | Christmas | PFD | 40% | Exclusive Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
-| 17 | Funded Trading Plus | Christmas | - | 40% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
-| 18 | Blueberry Funded | Christmas | - | 40% | Campaign Code | Ends Dec 31, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/blueberry-funded/ |
-| 19 | Instant Funding | Christmas | - | 40% | Campaign Code | Ends Dec 24, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/instant-funding/ |
-| 20 | Atlas Funded | Christmas | - | 40% | Campaign Code | Ends Dec 24, 2026 | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
+| 17 | Sure Leverage Funding | Christmas | - | 40% | Campaign Code | Ends Dec 22, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/sure-leverage-funding/ |
+| 18 | Bullwaves Prime | Christmas | - | 40% | Campaign Code | Ends Dec 23, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/bullwaves/ |
+| 19 | Take Profit Trader | Christmas | - | 40% | Campaign Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/take-profit-trader/ |
+| 20 | Funded Trading Plus | Christmas | - | 40% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
 
 Ranked highest discount first, one row per firm that posted a deal this month - a firm without an affiliate code still appears, carrying its own campaign. The Event column is the deal's own event tag (the emoji a tag may start with is dropped), and "-" means the deal belongs to no event. "Exclusive Code" is a standing code the PropFirmDiscount team distributes through our partnerships - it works any time, and the exclusive table above prints "No expiry" for it. "Campaign Code" is a firm's own promotion. The Offer ends cell only ever repeats what the firm said: "Ends Oct 31, 2026" while the offer is running, or "Limited time" when the firm never stated one, which we print instead of guessing a date. A deal with no stated date is treated as running for one month from the day it was posted; once that month is up, or once a stated end date has passed, it is left out of the table. Discounts are the maximum each firm advertises - exact % depends on the account and program.
 

@@ -1,11 +1,11 @@
 # Maven Trading Discount Code
 
-Maven Trading currently lists 6 deals with discount code. Compare available promotions below to find the latest savings on Maven Trading challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Maven Trading currently lists 7 deals with discount code. Compare available promotions below to find the latest savings on Maven Trading challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Maven Trading gives Forex and CFD traders an unusually wide ladder of entry routes, and this profile organises them by regular fee, account type and size alongside company information and trader reviews. Standard evaluations run from one step through three steps, with Static, Omo, Instant and Instant Minis variants beside an Essential line for prediction markets, each carrying its own target, drawdown and payout terms. Current deals and discount codes are listed on the separate Maven Trading deals page.
 
 - Prop firm: Maven Trading
-- Deal last verified: 2026-11-27
+- Deal last verified: 2026-12-22
 - Trustpilot score: 3.6/5 (5250 reviews)
 - Official web: maventrading.com
 - Email: support@maventrading.com
@@ -71,36 +71,37 @@ The pricing table covers 47 account options across Forex/CFD and Predictions mar
 | Predictions | Predictions – Essential | $50K | $359 | $287.20 | 20% off | No code required — discount via link |
 | Predictions | Predictions – Essential | $100K | $599 | $479.20 | 20% off | No code required — discount via link |
 
-## Most recent deal (ended): Maven Trading Black Friday: 20% Off Static 1-Step Accounts
+## Current deal: Maven Trading Christmas 20% Off Maven Minis
 
-- Deal last verified: 2026-11-27
-- Deal ends: 2026-11-27 18:59 (ended)
+- Deal last verified: 2026-12-22
+- Deal ends: Limited time
 - Discount: 20% Off
-- Applied to: Static 1-Step accounts only; one code per order
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/maven-trading/maven-trading-black-friday-20-off-static-1-step/
+- Discount code: SLEIGH
+- Applied to: Maven Minis, Christmas Flash Sale
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/maven-trading/maven-trading-christmas-20-off-maven-minis/
 
 ## Maven Trading deal FAQ
 
-**What does the Maven Trading flash sale include?**
+**What does the Maven Trading Christmas Flash Sale cover?**
 
-It takes 20% off any Static 1-Step account. The scope is that account line only, with one code per order. The accounts are simulated trading accounts.
+20% Off Maven Minis, with a 100% profit split stated beside the entry saving.
 
-**How do I apply the Maven Trading discount?**
+**What timing does the firm describe?**
 
-Follow the Start here link at the end of the article, select a Static 1-Step account on the Maven Trading official site, then enter the deal code at checkout. Confirm the reduced total shows before completing the purchase.
+Buy today, trade today, with rewards the same day, under the stated terms.
 
-**How long does the flash sale run?**
+**Is an end date stated?**
 
-It runs until 23:59 UTC on Friday 27 November 2026. The firm frames it as a today-only sale.
+No. No end date is stated, so live checkout terms should be checked before paying.
 
-**Does the 20% discount apply to other Maven Trading accounts?**
+**How does this compare with recent pricing?**
 
-No. The flash sale covers Static 1-Step accounts only; other account lines sit outside it.
+Recent Black Friday pricing was 20% Off Static 1-Step accounts, while this window narrows scope to Minis.
 
-**Does the lower price change the Static 1-Step account itself?**
+**What is the Trustpilot rating?**
 
-No. Only the checkout price changes; the account's published terms stay as they are.
+3.6/5 from 5,250 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -108,5 +109,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Maven Trading Christmas 20% Off Maven Minis | 20% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/maven-trading/maven-trading-christmas-20-off-maven-minis/ |
 | 2026-11-27 | Maven Trading Black Friday: 20% Off Static 1-Step Accounts | 20% Off | 2026-11-27 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/maven-trading/maven-trading-black-friday-20-off-static-1-step/ |
 | 2026-11-24 | Maven Trading Black Friday Double Up: Size Upgrade | Size Upgrade | 2026-11-30 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/maven-trading/maven-trading-black-friday-double-up-omo-2-step/ |

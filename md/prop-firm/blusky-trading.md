@@ -1,11 +1,11 @@
 # BluSky Trading Discount Code
 
-BluSky Trading currently lists 47 deals (45 with discount codes). Compare available promotions below to find the latest savings on BluSky Trading challenge accounts, checked November 2026 by the PropFirmDiscount team.
+BluSky Trading currently lists 48 deals (46 with discount codes). Compare available promotions below to find the latest savings on BluSky Trading challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > BluSky Trading's futures range is profiled here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Launch and Propel evaluations, the Orbit route and Instant Funding accounts differ in billing model and drawdown style, and the per-plan consistency, contract limit, profit split and payout rules help traders match a route to their trading frequency. Current deals and discount codes are listed on the separate BluSky Trading deals page.
 
 - Prop firm: BluSky Trading
-- Deal last verified: 2026-11-22
+- Deal last verified: 2026-12-22
 - Trustpilot score: 4.6/5 (1039 reviews)
 - Official web: blusky.pro
 - Email: support@blusky.pro
@@ -39,36 +39,37 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 | Instant Funding | $3.5K | $749 | $524.30 | 30% off | No code required — discount via link |
 | Instant Funding | $50K | $599 | $419.30 | 30% off | No code required — discount via link |
 
-## Most recent deal (ended): BluSky Trading Black Friday: Propel for $100
+## Current deal: BluSky Trading Christmas Launch From $39, Propel $100
 
-- Deal last verified: 2026-11-22
-- Deal ends: 2026-12-01 23:59 (ended)
-- Discount: Propel for $100
-- Applied to: Propel 25K-300K Static, Launch 50K-200K Static, Instant Sim Funded 50K
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-black-friday-propel-100/
+- Deal last verified: 2026-12-22
+- Deal ends: 2027-01-04
+- Discount: Launch From $39
+- Discount code: MERRY
+- Applied to: Launch, Propel, Orbit, Instant Sim Funded 50K and Direct2Funded, Advent Door 4
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-christmas-launch-39-propel-100/
 
 ## BluSky Trading deal FAQ
 
-**What does the BluSky Trading Black Friday sale charge for a Propel?**
+**What does BluSky Trading Advent Door 4 cover?**
 
-$100 flat for the 25K, 50K, 100K and 150K Static Propel accounts with the sale code. The 200K Static is $150 and the 300K Static is $200.
+Launch from $39, Propel from $100, plus separate Orbit, Instant Sim Funded and Direct2Funded savings.
 
-**How much comes off Launch accounts?**
+**What are the Launch totals?**
 
-Exactly $30 at every size: 50K drops from $59 to $29, 100K from $69 to $39 and 200K Static from $79 to $49.
+50K at $39, 100K at $49 and 200K Static at $59, with another $10 off when the optional DLL is added.
 
-**What is the Instant Sim Funded price in the sale?**
+**When does Door 4 end?**
 
-The 50K Instant Sim Funded falls from $599 to $299, the stated $300 Off. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+4 January 2027 at 4pm ET.
 
-**When does the sale end?**
+**Does the discount change trading rules?**
 
-It ends on Tuesday 1 December 2026 at 11:59 PM. The announcement states no timezone for the cutoff, so allowing a margin before the deadline is prudent.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**How does this compare with the firm's last offer?**
+**What is the Trustpilot rating?**
 
-The Veterans Day offer on 11 November 2026 also brought the 100K Propel to $100, through $120 Off. This sale matches that endpoint and flattens the price across the full Propel range.
+4.6/5 from 1,039 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -76,5 +77,6 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | BluSky Trading Christmas Launch From $39, Propel $100 | Launch From $39 | 2027-01-04 | Christmas | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-christmas-launch-39-propel-100/ |
 | 2026-11-22 | BluSky Trading Black Friday: Propel for $100 | Propel for $100 | 2026-12-01 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-black-friday-propel-100/ |
 | 2026-11-11 | BluSky Trading: $120 Off 100K Propel – $100 Total | $120 Off | 2026-11-11 23:59 (ended) | Veterans Day | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-120-off-100k-propel-veterans-day/ |

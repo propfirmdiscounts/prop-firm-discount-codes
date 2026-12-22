@@ -1,6 +1,6 @@
 # E8 Markets Discount Code
 
-Browse 22 tracked E8 Markets promotions with promo codes — including discount code PFDC for up to 53% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+Browse 23 tracked E8 Markets promotions (22 with promo codes) — including discount code PFDC for up to 53% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > This E8 Markets profile brings together company information and contact details, trader reviews, and official regular challenge fees across Forex/CFD, perpetuals and futures. E8 One, Pro and Classic evaluations sit alongside Signature and Zero futures routes, with per-plan profit target, drawdown, consistency, profit split and payout rules beside each account size, so traders can compare entry fee against the rules that govern the account. Current deals and discount codes are listed on the separate E8 Markets deals page.
 
@@ -8,7 +8,7 @@ Browse 22 tracked E8 Markets promotions with promo codes — including discount 
 - Discount: up to 53% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: E8 Markets
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-22
 - Trustpilot score: 3.9/5 (3309 reviews)
 - Official web: e8markets.com
 - Email: support@E8markets.com
@@ -82,37 +82,36 @@ The pricing table covers 54 account options across Forex/CFD, Perps and Futures 
 | Futures | E8 Zero Starter | $100K | $338 | $219.70 | 35% off | PFDC |
 | Futures | E8 Zero Starter | $150K | $438 | $284.70 | 35% off | PFDC |
 
-## Current deal: E8 Markets Christmas Up to 53% Off Perpetuals (code PFDC)
+## Current deal: E8 Markets Christmas Drops 5,000 Free Challenges
 
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-22
 - Deal ends: 2026-12-31
-- Discount: 53% Off
-- Discount code: PFDC
-- Applied to: Perpetual One and Pro, Forex One and Pro and E8 Classic accounts
+- Discount: 5,000 Free Challenges
+- Applied to: Eligible verified E8x accounts, Christmas Drops
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/
+- Deal url: https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/
 
 ## E8 Markets deal FAQ
 
-**What does the E8 Markets Christmas pricing cover?**
+**What do the E8 Markets Christmas Drops include?**
 
-Perpetuals at 53% Off, Forex at 35% Off and E8 Classic by daily-limit choice, until Thursday 31 December.
+5,000 free Challenges across 5 drops starting 5 January 2027.
 
-**What does a Perpetual $100K account cost?**
+**Is a purchase or discount code needed?**
 
-$230 instead of $488 on both One and Pro, saving $258.
+No. No purchase is necessary and there is no discount code to enter for the Drops.
 
-**What does Forex One $50K cost?**
+**Who is entered?**
 
-$188 instead of $288 at 35% Off, saving $100.
+Every eligible, verified E8x account, for traders aged 18 or over in eligible countries only.
 
-**Which code applies at checkout?**
+**When do entries close?**
 
-Discount code PFDC (up to 53% Off) is the standing code readers can use.
+31 December 2026, with verification completed by that date.
 
-**Does the lower price change account rules?**
+**What is the Trustpilot rating?**
 
-No. It lowers entry cost only; target, drawdown, consistency and payout terms stay as set.
+3.9/5 from 3,309 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -120,6 +119,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | E8 Markets Christmas Drops 5,000 Free Challenges | 5,000 Free Challenges | 2026-12-31 | Christmas | No Code Required | https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/ |
 | 2026-12-19 | E8 Markets Christmas Up to 53% Off Perpetuals (code PFDC) | 53% Off | 2026-12-31 | Christmas | PFDC | https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/ |
 | 2026-12-03 | E8 Markets Black Friday Sale Extended: 53% Off (code PFDC) | 53% Off | 2026-12-10 (ended) | - | PFDC | https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-sale-extended-challenges/ |
 | 2026-11-26 | E8 Markets Black Friday Sale: 50% Off Accounts (code PFDC) | 50% Off | 2026-12-02 (ended) | Black Friday | PFDC | https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-50-off-perpetual-futures/ |
