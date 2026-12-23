@@ -67,10 +67,10 @@ The pricing table covers 43 account options across Futures, Perps and Forex/CFD 
 | Forex/CFD | Direct | $50K | $579 | $347.40 | 40% off | No code required — discount via link |
 | Forex/CFD | Direct | $100K | $999 | $599.40 | 40% off | No code required — discount via link |
 
-## Current deal: Tradeify Christmas Day 22 Free Paper Pack Deal
+## Most recent deal (ended): Tradeify Christmas Day 22 Free Paper Pack Deal
 
 - Deal last verified: 2026-12-22
-- Deal ends: 2026-12-22 23:59
+- Deal ends: 2026-12-22 23:59 (ended)
 - Discount: Free Paper Pack
 - Applied to: Any account, first purchase, Christmas Day 22
 - Event: Christmas
@@ -104,7 +104,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 | Christmas | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
+| 2026-12-22 | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 (ended) | Christmas | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
 | 2026-12-21 | Tradeify Growth Gauntlet Upgrade From $32 | From $32 | Limited time | - | - | https://propfirmdiscount.com/deals/tradeify/tradeify-growth-gauntlet-upgrade-from-32/ |
 | 2026-12-18 | Tradeify $10K Perps Only $19 Christmas Day 19 | Only $19 | 2026-12-20 08:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-10k-perps-only-19-christmas-day-19/ |
 | 2026-12-18 | Tradeify Perps Launch 40% Off 5K and 10K Accounts | 40% Off | 2026-12-31 | - | - | https://propfirmdiscount.com/deals/tradeify/tradeify-perps-launch-40-off-5k-10k/ |

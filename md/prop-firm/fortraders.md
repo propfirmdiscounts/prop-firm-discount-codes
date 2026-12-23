@@ -1,6 +1,6 @@
 # For Traders Discount Code
 
-Browse 62 tracked For Traders promotions (60 with promo codes) — including discount code NR14VUWO42 for 15% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Browse 63 tracked For Traders promotions (60 with promo codes) — including discount code NR14VUWO42 for 15% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > Choosing between evaluation and instant access is easier with this For Traders profile in hand: company information, contact details and trader reviews sit above regular challenge fees by market, account type and size. Classic, Fast, Instant, Instant Pro and Pay After Pass routes cover Forex/CFD and perpetuals, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate For Traders deals page.
 
@@ -106,6 +106,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-21 | For Traders Christmas 25% Off Challenges | 25% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/ |
+| 2026-12-21 | For Traders FT Labs 001 No Rules Instant From $90 | From $90 | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/fortraders/for-traders-ft-labs-001-no-rules-instant-90/ |
 | 2026-12-18 | For Traders Christmas $6K Challenge Only $9.99 | Only $9.99 | Limited time | Christmas | - | https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/ |
 | 2026-12-11 | For Traders: 30% Off Classic 2-Step This Weekend | 30% Off | 2026-12-13 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/ |
 | 2026-11-23 | For Traders 25% Off All Challenges – Black Friday | 25% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/ |

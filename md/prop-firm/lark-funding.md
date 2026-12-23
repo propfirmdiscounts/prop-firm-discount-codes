@@ -1,11 +1,11 @@
 # Lark Funding Discount Code
 
-Lark Funding currently lists 28 deals (19 with discount codes). Compare available promotions below to find the latest savings on Lark Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Lark Funding currently lists 29 deals (19 with discount codes). Compare available promotions below to find the latest savings on Lark Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Route structure leads this Lark Funding profile, where company information, contact details and trader reviews accompany regular fees by account type and size. Forex/CFD traders can compare 1-Step, 1-Step Max, 3-Step, Beta and Instant accounts on entry fee, profit target, drawdown, consistency, profit split and payout rules before choosing between an evaluation and instant funding. Check the separate Lark Funding deals page for whether anything is currently tracked.
 
 - Prop firm: Lark Funding
-- Deal last verified: 2026-12-18
+- Deal last verified: 2026-12-19
 - Trustpilot score: 4.2/5 (518 reviews)
 - Official web: larkfunding.com
 - Email: support@larkfunding.com
@@ -44,37 +44,35 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 | 3-Step | $200K | $750 | - | - | No code required — discount via link |
 | Beta | $100K | $329 | - | - | No code required — discount via link |
 
-## Current deal: Lark Funding Christmas Bundle Buy 1 Get 3 $25K+
+## Current deal: Lark Funding Beta $100K Account $329 One-Time
 
-- Deal last verified: 2026-12-18
-- Deal ends: 2026-12-31
-- Discount: Buy 1 Get 3
-- Discount code: DEC2026
-- Applied to: $25K+ 1-Step, 1-Step Max and 3-Step accounts
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/lark-funding/lark-funding-christmas-bundle-buy-1-get-3/
+- Deal last verified: 2026-12-19
+- Deal ends: Limited time
+- Discount: Only $329
+- Applied to: Beta Build 001 $100K account, only 200 keys
+- Deal url: https://propfirmdiscount.com/deals/lark-funding/lark-funding-beta-100k-account-329-one-time/
 
 ## Lark Funding deal FAQ
 
-**Which Lark Funding accounts qualify for the Christmas Bundle?**
+**What does Lark Funding Beta Build 001 cover?**
 
-$25K+ 1-Step, 1-Step Max and 3-Step accounts bought until 31 December.
+A $100K account for $329 one-time, with no monthly fees and only 200 keys stated.
 
-**What are the three gifts?**
+**What are the account terms?**
 
-Your fee back with your first payout, a free $1K Instant account with no evaluation and a free seat in the January Lark Cup.
+A 9% profit target, 4% maximum static drawdown, no daily drawdown, no consistency rule and weekly payouts.
 
-**Does the bundle cut the entry price?**
+**Is a code needed?**
 
-No. The firm adds gifts on top of the account instead of cutting prices.
+No. The beta pricing needs no discount code to enter, so key availability and the total should be confirmed at checkout.
 
-**When does the fee come back?**
+**Is an expiry stated?**
 
-With your first payout, under the bundle terms.
+No. No expiry is stated; the stated limit is 200 keys.
 
-**Does the free Instant account change trading rules?**
+**How does this compare with recent pricing?**
 
-The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+Recent Christmas pricing bundled $25K and above accounts, while Beta Build 001 fixes one $100K account at a stated total.
 
 ## Deals (last 2 months, newest first)
 
@@ -82,6 +80,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Lark Funding Beta $100K Account $329 One-Time | Only $329 | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-beta-100k-account-329-one-time/ |
 | 2026-12-18 | Lark Funding Christmas Bundle Buy 1 Get 3 $25K+ | Buy 1 Get 3 | 2026-12-31 | Christmas | - | https://propfirmdiscount.com/deals/lark-funding/lark-funding-christmas-bundle-buy-1-get-3/ |
 | 2026-12-17 | Lark Funding Buy 1 Get 3 Christmas Bundle $25K+ | Buy 1 Get 3 | 2026-12-31 23:59 | Christmas | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-buy-1-get-3-christmas-bundle/ |
 | 2026-11-17 | Lark Funding Black Friday: Buy 1, Get 3 | Buy 1 Get 3 | 2026-11-30 23:59 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-black-friday-buy-1-get-3/ |

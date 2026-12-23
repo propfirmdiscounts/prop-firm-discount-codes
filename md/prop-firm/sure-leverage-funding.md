@@ -64,12 +64,11 @@ The pricing table covers 40 account options across Forex/CFD and Perps markets. 
 | Perps | Sure Perps Instant Funding | $25K | $1,000 | $600 | 40% off | No code required — discount via link |
 | Perps | Sure Perps Instant Funding | $50K | $2,000 | $1,200 | 40% off | No code required — discount via link |
 
-## Current deal: Sure Leverage Funding Christmas Day 9 40% Off Today
+## Most recent deal (ended): Sure Leverage Funding Christmas Day 9 40% Off Today
 
 - Deal last verified: 2026-12-22
-- Deal ends: 2026-12-22
+- Deal ends: 2026-12-22 (ended)
 - Discount: 40% Off
-- Discount code: SLF40
 - Applied to: Every account, Day 9 of 12 Days of Christmas
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-day-9-40-off/
@@ -102,7 +101,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | Sure Leverage Funding Christmas Day 9 40% Off Today | 40% Off | 2026-12-22 | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-day-9-40-off/ |
+| 2026-12-22 | Sure Leverage Funding Christmas Day 9 40% Off Today | 40% Off | 2026-12-22 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-day-9-40-off/ |
 | 2026-12-21 | Sure Leverage Funding 60% Off Instant Zero Day 7 | 60% Off | 2026-12-20 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-60-off-instant-zero-day-7/ |
 | 2026-12-21 | Sure Leverage Funding Day 8 Free +10% Profit Split Add-On | 10% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-day-8-free-profit-split-add-on/ |
 | 2026-12-19 | Sure Leverage Funding Free Retry Christmas Day 6 | Free Retry | 2026-12-19 (ended) | Christmas | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-free-retry-christmas-day-6/ |

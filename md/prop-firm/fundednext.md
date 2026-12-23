@@ -67,7 +67,7 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 
 - Deal last verified: 2026-12-22
 - Deal ends: 2026-12-23
-- Discount: 200% Off
+- Discount: 200% reward
 - Discount code: FNSANTA200
 - Applied to: All CFD Challenges, excluding Stellar Instant and resets
 - Event: Christmas
@@ -101,8 +101,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | FundedNext Christmas 200% Passing Reward CFD | 200% Off | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/ |
-| 2026-12-21 | FundedNext Miracle 3 Buy 1 Stellar Get 1 Free | Buy 1 Get 1 | 2026-12-22 | Christmas | PFDC | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/ |
+| 2026-12-22 | FundedNext Christmas 200% Passing Reward CFD | 200% reward | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/ |
+| 2026-12-21 | FundedNext Miracle 3 Buy 1 Stellar Get 1 Free | Buy 1 Get 1 | 2026-12-22 (ended) | Christmas | - | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/ |
 | 2026-12-19 | FundedNext 15% Off Challenge Christmas Miracle 2 | 15% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/ |
 | 2026-12-19 | FundedNext 15% Off All Plans Christmas Miracle 1 | 15% Off | 2026-12-20 (ended) | Christmas | - | https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/ |
 | 2026-12-05 | FundedNext Stellar Instant Plans: Flat 40% Off | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/ |

@@ -1,11 +1,11 @@
 # WSFunded Discount Code
 
-WSFunded currently lists 71 deals with discount code. Compare available promotions below to find the latest savings on WSFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+WSFunded currently lists 73 deals with discount code. Compare available promotions below to find the latest savings on WSFunded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Wall Street Funded trades as WSFunded across Forex/CFD and futures, with company information, contact details, trader reviews and regular fees by market, account type and size gathered on this profile. Flash, Instant, Power, 1 Step and 2 Step accounts cover the CFD side, Flex and Sprint cover futures, and every plan shows profit target, drawdown, consistency, profit split and payout rules. Current deals and discount codes are listed on the separate WSFunded deals page.
 
 - Prop firm: WSFunded
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-23
 - Trustpilot score: 4.2/5 (5427 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
@@ -59,33 +59,33 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 | Futures | Sprint | $100K | $199 | $79.60 | 60% off | No code required — discount via link |
 | Futures | Sprint | $150K | $279 | $111.60 | 60% off | No code required — discount via link |
 
-## Current deal: WSFunded Christmas Booster 60% Off 2.5K to 25K
+## Current deal: WSFunded Booster 50% Off, 100% Profit Split
 
-- Deal last verified: 2026-12-22
-- Deal ends: 2026-12-24
-- Discount: 60% Off
-- Discount code: START60
-- Applied to: 2.5K to 25K accounts, first Christmas booster
+- Deal last verified: 2026-12-23
+- Deal ends: Limited time
+- Discount: 50% Off
+- Discount code: SPLIT100
+- Applied to: Booster entry, profit split conditions to confirm at checkout
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-60-off-25k/
+- Deal url: https://propfirmdiscount.com/deals/wsfunded/wsfunded-booster-50-off-100-profit-split/
 
 ## WSFunded deal FAQ
 
-**What does the WSFunded Christmas booster cover?**
+**What does the WSFunded booster cover?**
 
-60% Off accounts from 2.5K to 25K.
+50% Off entry, with a 100% profit split stated separately beside it.
 
-**Which sizes sit outside the scope?**
+**Is the profit split part of the discount?**
 
-Accounts above 25K are not stated in this booster.
+No. The split concerns how stated profits are divided under account terms, separate from the entry saving.
 
-**When is the next unlock?**
+**Is an end date stated?**
 
-Tomorrow at 08:00 CET, which is 07:00 UK time.
+No. The window is described as limited, with no end date stated.
 
-**How does this compare with recent Christmas pricing?**
+**How does this compare with recent boosters?**
 
-Recent pricing paired 35% Off with an identical account free, while this booster cuts smaller-account entry by 60% Off.
+Recent boosters offered 60% Off smaller accounts, then 50% Off with a free Phase 1 reset; this window pairs half-price entry with the split.
 
 **What is the Trustpilot rating?**
 
@@ -97,8 +97,10 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | WSFunded Booster 50% Off, 100% Profit Split | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-booster-50-off-100-profit-split/ |
+| 2026-12-23 | WSFunded Christmas Booster 50% Off Plus Free Reset | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-50-off-free-reset/ |
 | 2026-12-22 | WSFunded Christmas Booster 60% Off 2.5K to 25K | 60% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-60-off-25k/ |
-| 2026-12-15 | WSFunded Christmas 35% Off Plus Identical Free | 35% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-35-off-identical-account-free/ |
+| 2026-12-15 | WSFunded Christmas 35% Off Plus Identical Free | 35% Off | Ended | Christmas | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-35-off-identical-account-free/ |
 | 2026-12-08 | WSFunded Winter: FLASH Challenge 55% Off at $44.55 | 55% Off | Ended | - | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-flash-challenge-55-off-winter-drop/ |
 | 2026-12-03 | WSFunded: 60% Off All Instant Accounts, Today Only | 60% Off | 2026-12-03 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-60-off-instant-accounts-today/ |
 | 2026-11-30 | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% Off | Ended | Cyber Monday | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |

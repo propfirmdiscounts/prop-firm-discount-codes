@@ -1,11 +1,11 @@
 # Plutus Trade Base Discount Code
 
-Plutus Trade Base currently lists 48 deals (45 with discount codes). Compare available promotions below to find the latest savings on Plutus Trade Base challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Plutus Trade Base currently lists 49 deals (46 with discount codes). Compare available promotions below to find the latest savings on Plutus Trade Base challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Plutus Trade Base, also known as PTB Funding, is profiled here with company information, contact details and trader reviews ahead of its regular fee table by account type and size. Freedom and Lightning one-step plans, a two-step challenge, Adventure and Instant accounts span forex, crypto and indices, and the per-plan profit target, drawdown and payout rules help traders separate evaluation routes from instant access. Current deals and discount codes are listed on the separate Plutus Trade Base deals page.
 
 - Prop firm: Plutus Trade Base
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-21
 - Trustpilot score: 3.4/5 (1197 reviews)
 - Official web: plutustradebase.com
 - Email: support@plutustradebase.com
@@ -45,37 +45,36 @@ The pricing table covers 21 account options across the Forex/CFD market. Prices 
 | Instant | $100K | $628 | $251.20 | 60% off | No code required — discount via link |
 | Instant | $200K | $1,650 | $660 | 60% off | No code required — discount via link |
 
-## Current deal: Plutus Trade Base Christmas 60% Off Any Challenge
+## Current deal: Plutus Trade Base VIP $100K Challenge 50% Off
 
-- Deal last verified: 2026-12-19
+- Deal last verified: 2026-12-21
 - Deal ends: Limited time
-- Discount: 60% Off
-- Discount code: PASS60
-- Applied to: Any challenge account
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-christmas-mystery-60-off-challenge/
+- Discount: 50% Off
+- Discount code: PASS50
+- Applied to: VIP $100K 1-challenge account, 10% profit target
+- Deal url: https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-vip-100k-challenge-50-off/
 
 ## Plutus Trade Base deal FAQ
 
-**What does the Plutus Trade Base Christmas Mystery Deal cover?**
+**What does the Plutus Trade Base VIP offer cover?**
 
-Any challenge account, with 60% Off the entry fee applied at checkout.
+50% Off the VIP $100K 1-challenge account, at u20ac299 instead of u20ac598.
 
-**Is an end date stated for the Christmas rate?**
+**What is the profit target?**
 
-No. The firm states no closing date with this round, so confirm the checkout total before paying.
+The stated target is 10% on the $100K 1-challenge account.
 
-**How is the 60% Off rate claimed?**
+**Is there an activation fee after passing?**
 
-Reveal the deal code with Show code, enter it in the checkout code field and confirm the reduced total.
+No. No activation fee applies after passing, separate from the entry saving.
 
-**Does the lower fee change challenge rules?**
+**Is an end date stated?**
 
-No. Entry cost drops only; profit target, drawdown, consistency and payout terms stay as set.
+No. No end date is stated, so live checkout terms should be checked before paying.
 
-**Which Plutus Trade Base routes sit beside the challenges?**
+**How does this compare with recent pricing?**
 
-Freedom and Lightning one-step plans, a two-step challenge and Adventure and Instant accounts.
+Recent Christmas pricing reached 60% Off any challenge, while this window fixes one VIP account at a stated euro total.
 
 ## Deals (last 2 months, newest first)
 
@@ -83,6 +82,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Plutus Trade Base VIP $100K Challenge 50% Off | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-vip-100k-challenge-50-off/ |
 | 2026-12-19 | Plutus Trade Base Christmas 60% Off Any Challenge | 60% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-christmas-mystery-60-off-challenge/ |
 | 2026-11-28 | Plutus Trade Base Black Friday: 60% Off Every Challenge | 60% Off | 2026-11-30 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-black-friday-60-off-every-challenge/ |
 | 2026-11-25 | Plutus Trade Base: 50% Off Every Challenge | 50% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-50-off-every-challenge/ |

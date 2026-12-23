@@ -34,12 +34,11 @@ The pricing table covers 13 account options across the Perps market. Prices show
 | Direct | $25K | $1,000 | $750 | 25% off | No code required — discount via link |
 | Ascent | $5K | $25 | $18.75 | 25% off | No code required — discount via link |
 
-## Current deal: MyFundedPerps Ascent 25% Off $5,000 Account Launch
+## Most recent deal (ended): MyFundedPerps Ascent 25% Off $5,000 Account Launch
 
 - Deal last verified: 2026-12-21
-- Deal ends: 2026-12-22
+- Deal ends: 2026-12-22 (ended)
 - Discount: 25% Off
-- Discount code: ASCENT
 - Applied to: Ascent $5,000 simulated account, 5 levels
 - Deal url: https://propfirmdiscount.com/deals/myfundedperps/myfundedperps-ascent-launch-25-off-first-3/
 
@@ -71,4 +70,4 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-21 | MyFundedPerps Ascent 25% Off $5,000 Account Launch | 25% Off | 2026-12-22 | - | - | https://propfirmdiscount.com/deals/myfundedperps/myfundedperps-ascent-launch-25-off-first-3/ |
+| 2026-12-21 | MyFundedPerps Ascent 25% Off $5,000 Account Launch | 25% Off | 2026-12-22 (ended) | - | - | https://propfirmdiscount.com/deals/myfundedperps/myfundedperps-ascent-launch-25-off-first-3/ |

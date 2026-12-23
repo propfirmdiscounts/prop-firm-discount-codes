@@ -1,11 +1,11 @@
 # PipFarm Discount Code
 
-PipFarm currently lists 78 deals (72 with discount codes). Compare available promotions below to find the latest savings on PipFarm challenge accounts, checked December 2026 by the PropFirmDiscount team.
+PipFarm currently lists 79 deals (73 with discount codes). Compare available promotions below to find the latest savings on PipFarm challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Singapore-based PipFarm is presented here through company information, contact details and trader reviews, with regular fees listed by market, account type and size across Forex, CFD and perpetuals. Instant, One-Stage and Two-Stage evaluations sit beside the Pay With Profits route, and a perpetuals One-Stage option extends the range, each plan showing profit target, drawdown, consistency and payout rules for side-by-side comparison. Current deals and discount codes are listed on the separate PipFarm deals page.
 
 - Prop firm: PipFarm
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-23
 - Trustpilot score: 3.5/5 (338 reviews)
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
@@ -54,37 +54,37 @@ The pricing table covers 30 account options across Forex/CFD and Perps markets. 
 | Perps | One-Stage | $50K | $329 | $164.50 | 50% off | No code required — discount via link |
 | Perps | One-Stage | $100K | $639 | $319.50 | 50% off | No code required — discount via link |
 
-## Current deal: PipFarm $10K Instant $13 Christmas 89% Off
+## Current deal: PipFarm Holiday Bonus 50% Off Any Challenge
 
-- Deal last verified: 2026-12-22
-- Deal ends: 2026-12-24
-- Discount: Only $13
-- Discount code: BAUBLE
-- Applied to: $10K Instant account, Secret Santa Christmas ticket
+- Deal last verified: 2026-12-23
+- Deal ends: 2027-01-02
+- Discount: 50% Off
+- Discount code: HOLIDAYBONUS
+- Applied to: Any challenge
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/
+- Deal url: https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/
 
 ## PipFarm deal FAQ
 
-**What does the PipFarm Christmas ticket cover?**
+**What does the PipFarm Holiday Bonus cover?**
 
-The $10K Instant account at $13, down from $120, until 24 December 2026 at 12:00 GMT.
+50% Off any challenge until 2 January 2027.
 
-**How much is saved?**
+**Is the Day 21 giveaway part of the discount?**
 
-$107.00 on the stated list price, at 89% Off.
+No. The giveaway entry sits beside the saving and any prize is conditional rather than guaranteed.
 
-**How many can one trader take?**
+**When does the window close?**
 
-Maximum 3 per trader.
+2 January 2027.
 
-**Can the offer be combined?**
+**How does this compare with recent pricing?**
 
-No. It cannot be combined with other offers, cashback or XP.
+Recent Christmas pricing also reached 50% Off with store credit back, while this window runs into January 2027.
 
-**Does the discount change trading rules?**
+**What is the Trustpilot rating?**
 
-The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+3.5/5 from 338 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -92,6 +92,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | PipFarm Holiday Bonus 50% Off Any Challenge | 50% Off | 2027-01-02 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/ |
 | 2026-12-22 | PipFarm $10K Instant $13 Christmas 89% Off | Only $13 | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/ |
 | 2026-12-22 | PipFarm Christmas 50% Off and 50% Cashback Credit | 50% Off | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/ |
 | 2026-12-20 | PipFarm Christmas 30% Off Second Account Free | 30% Off | 2026-12-20 07:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-30-off-second-account-free/ |

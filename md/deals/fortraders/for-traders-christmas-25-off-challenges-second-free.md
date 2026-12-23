@@ -24,11 +24,11 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
+| [For Traders FT Labs 001 No Rules Instant From $90](https://propfirmdiscount.com/deals/fortraders/for-traders-ft-labs-001-no-rules-instant-90/) | - | From $90 | Limited time |
 | [For Traders Christmas $6K Challenge Only $9.99](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/) | Flash Sale | Only $9.99 | Limited time |
 | [For Traders: 30% Off Classic 2-Step This Weekend](https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/) | Flash Sale | 30% Off | 2026-12-13 (ended) |
 | [For Traders 25% Off All Challenges – Black Friday](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) | Black Friday | 25% Off | 2026-11-30 (ended) |
 | [For Traders: 20% Off Perps for New Customers](https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/) | - | 20% Off | Ended |
-| [For Traders: $6K Forex Fast Challenge for $9.99](https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/) | - | $9.99 | Ended |
 
 ## Frequently Asked Questions
 

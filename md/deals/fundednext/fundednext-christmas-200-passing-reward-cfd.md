@@ -1,6 +1,6 @@
 # FundedNext Christmas 200% Passing Reward CFD
 
-FundedNext is offering 200% off.
+FundedNext is offering 200% reward.
 
 > FundedNext Christmas pricing, verified 22 Dec 2026, adds a 200% Passing Reward and 85% Lifetime Reward on CFD Challenges for 24 hours in total.
 
@@ -11,7 +11,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Prop firm: FundedNext
 - Firm page: https://propfirmdiscount.com/prop-firm/fundednext/
 - Summary: FundedNext Christmas adds a 200% Passing Reward and 85% Lifetime Reward on CFD Challenges for 24 hours, verified 22 Dec 2026, while exclusive code PFDC (up to 15% Off) stays separate.
-- Discount: 200% Off
+- Discount: 200% reward
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: All CFD Challenges, excluding Stellar Instant and resets
 - Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/
@@ -24,7 +24,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [FundedNext Miracle 3 Buy 1 Stellar Get 1 Free](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) | Flash Sale | Buy 1 Get 1 | 2026-12-22 |
+| [FundedNext Miracle 3 Buy 1 Stellar Get 1 Free](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) | Flash Sale | Buy 1 Get 1 | 2026-12-22 (ended) |
 | [FundedNext 15% Off Challenge Christmas Miracle 2](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) | Flash Sale | 15% Off | 2026-12-21 (ended) |
 | [FundedNext 15% Off All Plans Christmas Miracle 1](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/) | Flash Sale | 15% Off | 2026-12-20 (ended) |
 | [FundedNext Stellar Instant Plans: Flat 40% Off](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/) | - | 40% Off | Ended |

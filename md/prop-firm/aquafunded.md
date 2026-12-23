@@ -1,6 +1,6 @@
 # AquaFunded Discount Code
 
-Browse 74 tracked AquaFunded promotions (60 with promo codes) — including discount code PFD for 35% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Browse 75 tracked AquaFunded promotions (60 with promo codes) — including discount code PFD for 35% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > AquaFunded's Forex/CFD range is laid out here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Instant Standard, Pro and Flex accounts sit beside One Step Standard, Flex and Turbo and Two Step Standard, Pro and Elite evaluations, letting traders compare entry fee against profit target, drawdown, consistency, profit split and payout timing for each route. Current deals and discount codes are listed on the separate AquaFunded deals page.
 
@@ -8,7 +8,7 @@ Browse 74 tracked AquaFunded promotions (60 with promo codes) — including disc
 - Discount: 35% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: AquaFunded
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-23
 - Trustpilot score: 1.8/5 (1204 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
@@ -101,40 +101,36 @@ The pricing table covers 73 account options across Forex/CFD and Perps markets. 
 | Perps | Instant One-Rule | $25K | $813 | $528.45 | 35% off | PFD |
 | Perps | Instant One-Rule | $50K | $1,625 | $1,056.25 | 35% off | PFD |
 
-## Most recent deal (ended): AquaFunded Door 7 40% Off Futures Accounts
+## Current deal: AquaFunded Perps Launch 40% Off Founding Entry
 
-- Deal last verified: 2026-12-21
-- Deal ends: 2026-12-21 (ended)
+- Deal last verified: 2026-12-23
+- Deal ends: 2026-12-25
 - Discount: 40% Off
-- Applied to: All Futures accounts, Instant, Flex, Daily, Bolt, Christmas Door 7
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-door-7-40-off-futures-accounts/
+- Applied to: AquaFunded Perps founding launch entry, 170+ assets
+- Event: Flash Sale
+- Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/
 
 ## AquaFunded deal FAQ
 
-**What does AquaFunded Christmas Door 7 offer?**
+**What does the AquaFunded Perps launch offer cover?**
 
-40% Off all Futures accounts, covering Instant, Flex, Daily and Bolt routes in a 24-hour flash window.
+40% Off launch entry reserved for founding traders.
 
-**When does Door 7 close?**
+**Is a code needed?**
 
-The 24-hour window runs until 21 December 2026.
+No. The launch pricing needs no discount code to enter, so the reduced total should be confirmed at checkout.
 
-**Does the saving change Futures trading rules?**
+**Which markets are stated?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+Crypto, stocks, gold, indices, forex and more, across 170+ assets.
 
-**What are representative $50K prices after the cut?**
+**What split is stated?**
 
-Instant is $273, Flex is $76.20, Daily is $74.40 and Bolt is $93.
+Up to 90% profit split, with exact conditions confirmed at checkout.
 
-**How does Door 7 compare with earlier Christmas pricing?**
+**What is the Trustpilot rating?**
 
-Earlier pricing reached 35% Off every account. Door 7 is 40% Off, focused on Futures and limited to 24 hours.
-
-**What is the AquaFunded Trustpilot rating?**
-
-1.8/5 from 1,201 reviews as of December 2026.
+1.8/5 from 1,204 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -142,9 +138,10 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | AquaFunded Perps Launch 40% Off Founding Entry | 40% Off | 2026-12-25 | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/ |
 | 2026-12-21 | AquaFunded Door 7 40% Off Futures Accounts | 40% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-door-7-40-off-futures-accounts/ |
 | 2026-12-16 | AquaFunded $2.5K Instant Account for $10 Flash Sale | Only $10 | 2026-12-17 (ended) | Christmas | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/ |
-| 2026-12-15 | AquaFunded Christmas 35% Off Every Account | 35% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/ |
+| 2026-12-15 | AquaFunded Christmas 35% Off Every Account | 35% Off | Ended | Christmas | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/ |
 | 2026-12-11 | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% Off | 2026-12-14 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
 | 2026-11-30 | AquaFunded 35% Off CFD Accounts This Week | 35% Off | Ended | Cyber Monday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/ |
 | 2026-11-30 | AquaFunded Cyber Monday: 35% Off All Accounts | 35% Off | Ended | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/ |

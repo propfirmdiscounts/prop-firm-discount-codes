@@ -116,7 +116,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-21 | Instant Funding Evolve 20% Off Christmas | 20% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-evolve-20-off-christmas/ |
 | 2026-12-17 | Instant Funding 40% Off Festive Final Ticket | 40% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/ |
 | 2026-12-16 | Instant Funding 20% Off PNPL Step 2 Activation | 20% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/ |
-| 2026-12-15 | Instant Funding Micro Pro and Lite 40% Off | 40% Off | Limited time | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/ |
+| 2026-12-15 | Instant Funding Micro Pro and Lite 40% Off | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/ |
 | 2026-12-14 | Instant Funding Festive: Double PlusPoints Every Order | doubles PlusPoints | 2026-12-15 04:00 (ended) | Christmas | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 | 2026-12-12 | Instant Funding Festive: 35% Off One-Phase Pro | 35% Off | 2026-12-13 (ended) | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/ |
 | 2026-12-11 | Instant Funding: 30% Off Plus Free 90% Split Add-On | 30% Off | 2026-12-12 04:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/ |

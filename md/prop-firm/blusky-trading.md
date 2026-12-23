@@ -1,6 +1,6 @@
 # BluSky Trading Discount Code
 
-BluSky Trading currently lists 49 deals (47 with discount codes). Compare available promotions below to find the latest savings on BluSky Trading challenge accounts, checked December 2026 by the PropFirmDiscount team.
+BluSky Trading currently lists 50 deals (48 with discount codes). Compare available promotions below to find the latest savings on BluSky Trading challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > BluSky Trading's futures range is profiled here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Launch and Propel evaluations, the Orbit route and Instant Funding accounts differ in billing model and drawdown style, and the per-plan consistency, contract limit, profit split and payout rules help traders match a route to their trading frequency. Current deals and discount codes are listed on the separate BluSky Trading deals page.
 
@@ -78,6 +78,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
 | 2026-12-22 | BluSky Trading Christmas Launch From $39, Propel $100 | Launch From $39 | 2027-01-04 | Christmas | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-christmas-launch-39-propel-100/ |
+| 2026-12-21 | BluSky Trading Propel Accounts 30% Off | 30% Off | Limited time | - | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-propel-accounts-30-off/ |
 | 2026-12-21 | BluSky Trading Launch Plans 50% Off New Customers | 50% Off | Limited time | - | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-launch-plans-50-off-new-customers/ |
 | 2026-11-22 | BluSky Trading Black Friday: Propel for $100 | Propel for $100 | 2026-12-01 23:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-black-friday-propel-100/ |
 | 2026-11-11 | BluSky Trading: $120 Off 100K Propel – $100 Total | $120 Off | 2026-11-11 23:59 (ended) | Veterans Day | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-120-off-100k-propel-veterans-day/ |

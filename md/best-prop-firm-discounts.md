@@ -23,9 +23,9 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | 15 | ThinkCapital | Christmas | PFD | 50% | Exclusive Code | Ends Dec 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
 | 16 | PipFarm | Christmas | - | 50% | Campaign Code | Ends Dec 23, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/pipfarm/ |
 | 17 | FTUK | Christmas | - | 50% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/ftuk/ |
-| 18 | BrightFunded | - | - | 45% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/bright-funded/ |
-| 19 | Blue Guardian | Christmas | PFD | 40% | Exclusive Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
-| 20 | Sure Leverage Funding | Christmas | - | 40% | Campaign Code | Ends Dec 22, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/sure-leverage-funding/ |
+| 18 | BluSky Trading | - | - | 50% | Campaign Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/blusky-trading/ |
+| 19 | BrightFunded | - | - | 45% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/bright-funded/ |
+| 20 | Blue Guardian | Christmas | PFD | 40% | Exclusive Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
 
 Ranked highest discount first, one row per firm that posted a deal this month - a firm without an affiliate code still appears, carrying its own campaign. The Event column is the deal's own event tag (the emoji a tag may start with is dropped), and "-" means the deal belongs to no event. "Exclusive Code" is a standing code the PropFirmDiscount team distributes through our partnerships - it works any time, and the exclusive table above prints "No expiry" for it. "Campaign Code" is a firm's own promotion. The Offer ends cell only ever repeats what the firm said: "Ends Oct 31, 2026" while the offer is running, or "Limited time" when the firm never stated one, which we print instead of guessing a date. A deal with no stated date is treated as running for one month from the day it was posted; once that month is up, or once a stated end date has passed, it is left out of the table. Discounts are the maximum each firm advertises - exact % depends on the account and program.
 
