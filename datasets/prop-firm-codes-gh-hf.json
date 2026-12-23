@@ -189,21 +189,21 @@
         "market_type": "Forex/CFD, Perps",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13871,
-            "title": "QT Perps Entry At 35% Off",
+            "deal_id": 14038,
+            "title": "December 60% Off, Free Second Account",
             "offer_type": "coupon",
-            "discount_value": "35%",
+            "discount_value": "60%",
             "scope": [
-                "Qt Perps $5K Simulated Account Evaluation Fee"
+                "Challenges, December Offer, Choose 1 Code At Checkout"
             ],
-            "date_published": "2026-12-16",
-            "date_exp": "2026-12-31",
+            "date_published": "2026-12-17",
+            "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/"
+            "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/"
         },
         "deal_count": {
-            "total": 69,
-            "this_year": 46,
+            "total": 70,
+            "this_year": 47,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/qtfunded",
@@ -225,21 +225,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13573,
-            "title": "Instant Accounts From $40, Plans at 50% Off",
+            "deal_id": 14037,
+            "title": "Christmas 150K Instant for $109",
             "offer_type": "deal",
-            "discount_value": "50%",
+            "discount_value": "Only $109",
             "scope": [
-                "Instant Accounts, All Plans Excluding Flagship"
+                "Instant Funded Bundle, 100K Plus 50K Accounts"
             ],
-            "date_published": "2026-12-02",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/"
+            "date_published": "2026-12-21",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/"
         },
         "deal_count": {
-            "total": 45,
-            "this_year": 16,
+            "total": 46,
+            "this_year": 17,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/equityedge",
@@ -1017,21 +1017,21 @@
         "market_type": "Forex/CFD, Futures, Perps",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13801,
-            "title": "Rebuilt Instant Launch Offer",
+            "deal_id": 14041,
+            "title": "Christmas 35% Off Free Retry",
             "offer_type": "coupon",
-            "discount_value": "60%",
+            "discount_value": "35%",
             "scope": [
-                "Instant Accounts, $15K-$100K"
+                "Free Retry 1-Step And 2-Step Accounts"
             ],
-            "date_published": "2026-12-11",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/"
+            "date_published": "2026-12-22",
+            "date_exp": "2026-12-23",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/"
         },
         "deal_count": {
-            "total": 44,
-            "this_year": 35,
+            "total": 45,
+            "this_year": 36,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedelite",

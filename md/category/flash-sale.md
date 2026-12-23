@@ -8,6 +8,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | We Get Funded | We Get Funded Christmas Buy 1 Get 3 Free Challenges | Buy 1 Get 3 Free | 2026-12-25 | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/ |
 | 2026-12-22 | WSFunded | WSFunded Christmas Booster 60% Off 2.5K to 25K | 60% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-60-off-25k/ |
 | 2026-12-22 | Sure Leverage Funding | Sure Leverage Funding Christmas Day 9 40% Off Today | 40% OFF | 2026-12-22 | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-day-9-40-off/ |
 | 2026-12-22 | BrightFunded | BrightFunded Christmas 35% Off CFD Challenges | 35% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-35-off-cfd-challenges/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-18 | Tradeify | Tradeify $10K Perps Only $19 Christmas Day 19 | Only $19 | 2026-12-20 08:00 (ended) | - | https://propfirmdiscount.com/deals/tradeify/tradeify-10k-perps-only-19-christmas-day-19/ |
 | 2026-12-18 | For Traders | For Traders Christmas $6K Challenge Only $9.99 | Only $9.99 | Limited time | - | https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/ |
 | 2026-12-17 | Funded Trading Plus | Funded Trading Plus 40% Off Festive Flash Sale | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/ |
-| 2026-12-17 | Crypto Fund Trader | Crypto Fund Trader 20% Off Christmas Roulette | 20% OFF | 2026-12-17 (ended) | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/ |
 
 ## About this archive
 

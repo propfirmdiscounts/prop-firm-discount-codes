@@ -16,7 +16,7 @@ PropMarket has no discount code or deal listed right now — we track the firm a
 
 Compare every PropMarket challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 5 account options across the Predictions market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 6 account options across the Predictions market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@ The pricing table covers 5 account options across the Predictions market. Prices
 | The Evaluation (1-Step) | $25K | $279 | - | - | No code required — discount via link |
 | The Evaluation (1-Step) | $50K | $549 | - | - | No code required — discount via link |
 | The Evaluation (1-Step) | $100K | $1,099 | - | - | No code required — discount via link |
+| Flash | $2K | $24 | - | - | No code required — discount via link |
 
 ## Deals (last 2 months, newest first)
 

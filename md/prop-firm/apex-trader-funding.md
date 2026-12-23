@@ -1,11 +1,11 @@
 # Apex Trader Funding Discount Code
 
-Apex Trader Funding currently lists 33 deals (4 with discount codes). Compare available promotions below to find the latest savings on Apex Trader Funding challenge accounts, checked October 2026 by the PropFirmDiscount team.
+Apex Trader Funding currently lists 34 deals (4 with discount codes). Compare available promotions below to find the latest savings on Apex Trader Funding challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Futures traders can use this Apex Trader Funding profile to compare its one-step evaluation family before entering: company information, contact details and trader reviews sit above official regular fees by account type and size. Intraday Trail and EOD Trail differ in how trailing drawdown is measured, Legacy keeps the older structure, and Instant Sim Funded skips evaluation, with activation, consistency and payout rules set out per plan. Current deals and discount codes are listed on the separate Apex Trader Funding deals page.
 
 - Prop firm: Apex Trader Funding
-- Deal last verified: 2026-10-01
+- Deal last verified: 2026-12-21
 - Trustpilot score: 4.2/5 (22330 reviews)
 - Official web: apextraderfunding.com
 - Address: United States
@@ -38,36 +38,41 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 | Legacy | $250K | $747 | $74.70 | 90% off | No code required — discount via link |
 | Legacy | $300K | $847 | $84.70 | 90% off | No code required — discount via link |
 
-## Most recent deal (ended): Apex Trader Funding 5-Year Anniversary: $49 50K Accounts, $199 5-Packs and 90% Off Evaluations
+## Current deal: Apex Trader Funding Christmas 90% Off Evaluations
 
-- Deal last verified: 2026-10-01
-- Deal ends: 2026-10-05 (ended)
+- Deal last verified: 2026-12-21
+- Deal ends: Limited time
 - Discount: 90% Off
-- Applied to: 50K, 100K, Intraday NAF, Legacy, EOD evaluations
-- Deal url: https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-anniversary-49-50k-90-off/
+- Applied to: All evaluations, Eval 5-Packs, Instant Sim Funded, resets and PA activation
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-christmas-90-off-evaluations/
 
 ## Apex Trader Funding deal FAQ
 
-**What discount does Apex Trader Funding offer for its anniversary?**
+**What does the Apex Trader Funding Christmas sale cover?**
 
-Apex Trader Funding provides 50K Intraday NAF accounts for $49 and 100K Intraday NAF accounts for $59. It also offers bulk 5-packs for $199 and $249, respectively.
+90% Off all evaluations, with separate 5-pack, instant, reset and PA activation figures.
 
-**Do the evaluation rules change with this promotion?**
+**Is a code needed?**
 
-No, the promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+No. There is no discount code to enter in this announcement.
 
-**When does the Apex Trader Funding anniversary pricing expire?**
+**Does the discount change trading rules?**
 
-The 5-pack and single NAF account offers run through Monday, October 5 at 11:59 PM ET.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
-**Are activation fees included in the promotional price?**
+**What is excluded from the 5-pack offer?**
 
-The $49 50K and $59 100K Intraday accounts explicitly state there is no activation fee required upon passing.
+NAF accounts are excluded from buy 5, get 5 free on Eval 5-Packs.
 
-**Does the 90% off apply to all Apex Trader Funding accounts?**
+**Is an end date stated?**
 
-The 90% discount applies to Legacy, Intraday and EOD evaluations, with Legacy accounts also receiving 80% off recurring monthly fees.
+No. No end date is stated, so live checkout terms should be checked before paying.
 
 ## Deals (last 2 months, newest first)
 
-- No deal published in the last 2 months. Check back soon for new promotions.
+How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
+
+| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | Apex Trader Funding Christmas 90% Off Evaluations | 90% Off | Limited time | Christmas | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-christmas-90-off-evaluations/ |

@@ -23,73 +23,73 @@ The pricing table covers 67 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step Lite | $25K | $350 | $140 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step Lite | $50K | $700 | $280 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step Lite | $100K | $900 | $360 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step Lite | $200K | $1,800 | $720 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step Lite | $300K | $2,700 | $1,080 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step Lite | $400K | $3,600 | $1,440 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step PRO | $25K | $275 | $110 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step PRO | $50K | $550 | $220 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step PRO | $100K | $800 | $320 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step PRO | $200K | $1,600 | $640 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step PRO | $300K | $2,400 | $960 | 60% off | No code required — discount via link |
-| Forex/CFD | 1 Step PRO | $400K | $3,200 | $1,280 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Classic | $25K | $350 | $140 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Classic | $50K | $600 | $240 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Classic | $100K | $900 | $360 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Classic | $200K | $1,800 | $720 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Classic | $300K | $2,700 | $1,080 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Classic | $400K | $3,600 | $1,440 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Standard | $25K | $300 | $120 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Standard | $50K | $500 | $200 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Standard | $100K | $800 | $320 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Standard | $200K | $1,600 | $640 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Standard | $300K | $2,400 | $960 | 60% off | No code required — discount via link |
-| Forex/CFD | 2 Step Standard | $400K | $3,200 | $1,280 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding Standard | $25K | $299 | $119.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding Standard | $50K | $449 | $179.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding Standard | $100K | $900 | $360 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding Standard | $200K | $1,800 | $720 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding Standard | $300K | $2,700 | $1,080 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding Standard | $400K | $3,600 | $1,440 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding Standard | $500K | $6,000 | $2,400 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding PRO | $25K | $598 | $239.20 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding PRO | $50K | $898 | $359.20 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding PRO | $100K | $1,498 | $599.20 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding PRO | $200K | $2,700 | $1,080 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding PRO | $300K | $4,200 | $1,680 | 60% off | No code required — discount via link |
-| Forex/CFD | Instant Funding PRO | $400K | $5,400 | $2,160 | 60% off | No code required — discount via link |
-| Forex/CFD | Pay Later (Invite Only) | $50K | $359 | $143.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Pay Later (Invite Only) | $100K | $609 | $243.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Pay Later (Invite Only) | $200K | $909 | $363.60 | 60% off | No code required — discount via link |
-| Forex/CFD | Pay Later (Invite Only) | $300K | $1,310 | $524 | 60% off | No code required — discount via link |
-| Forex/CFD | Pay Later (Invite Only) | $400K | $1,610 | $644 | 60% off | No code required — discount via link |
-| Forex/CFD | Pay Later (Invite Only) | $500K | $2,010 | $804 | 60% off | No code required — discount via link |
-| Futures | Evaluation Elite | $50K | $722.50 | $289 | 60% off | No code required — discount via link |
-| Futures | Evaluation Elite | $100K | $1,247.50 | $499 | 60% off | No code required — discount via link |
-| Futures | Evaluation Elite | $150K | $1,872.50 | $749 | 60% off | No code required — discount via link |
-| Futures | Evaluation Flex | $50K | $383.90 | $153.56 | 60% off | No code required — discount via link |
-| Futures | Evaluation Flex | $100K | $603.90 | $241.56 | 60% off | No code required — discount via link |
-| Futures | Evaluation Flex | $150K | $823.90 | $329.56 | 60% off | No code required — discount via link |
-| Futures | Evaluation Flex | $300K | $1,607.65 | $643.06 | 60% off | No code required — discount via link |
-| Futures | Evaluation Flex | $450K | $2,377.65 | $951.06 | 60% off | No code required — discount via link |
-| Futures | Evaluation Daily | $50K | $345 | $138 | 60% off | No code required — discount via link |
-| Futures | Evaluation Daily | $100K | $488.75 | $195.50 | 60% off | No code required — discount via link |
-| Futures | Evaluation Daily | $150K | $776.25 | $310.50 | 60% off | No code required — discount via link |
-| Futures | Instant Flex | $50K | $889.68 | $355.87 | 60% off | No code required — discount via link |
-| Futures | Instant Flex | $100K | $1,384.68 | $553.87 | 60% off | No code required — discount via link |
-| Futures | Instant Flex | $150K | $2,044.68 | $817.87 | 60% off | No code required — discount via link |
-| Futures | Instant Flex | $300K | $4,089.36 | $1,635.74 | 60% off | No code required — discount via link |
-| Futures | Instant Flex | $450K | $6,134.04 | $2,453.62 | 60% off | No code required — discount via link |
-| Futures | Instant Zero | $50K | $649 | $259.60 | 60% off | No code required — discount via link |
-| Futures | Instant Zero | $100K | $849 | $339.60 | 60% off | No code required — discount via link |
-| Futures | Instant Zero | $150K | $1,049 | $419.60 | 60% off | No code required — discount via link |
-| Futures | Instant Zero | $300K | $2,060.50 | $824.20 | 60% off | No code required — discount via link |
-| Futures | Instant Zero | $450K | $3,059.50 | $1,223.80 | 60% off | No code required — discount via link |
-| Futures | Instant Daily | $50K | $1,372.50 | $549 | 60% off | No code required — discount via link |
-| Futures | Instant Daily | $100K | $2,497.50 | $999 | 60% off | No code required — discount via link |
-| Futures | Instant Daily | $150K | $3,747.50 | $1,499 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step Lite | $25K | $350 | $105 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step Lite | $50K | $700 | $210 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step Lite | $100K | $900 | $270 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step Lite | $200K | $1,800 | $540 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step Lite | $300K | $2,700 | $810 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step Lite | $400K | $3,600 | $1,080 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step PRO | $25K | $275 | $82.50 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step PRO | $50K | $550 | $165 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step PRO | $100K | $800 | $240 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step PRO | $200K | $1,600 | $480 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step PRO | $300K | $2,400 | $720 | 70% off | No code required — discount via link |
+| Forex/CFD | 1 Step PRO | $400K | $3,200 | $960 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Classic | $25K | $350 | $105 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Classic | $50K | $600 | $180 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Classic | $100K | $900 | $270 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Classic | $200K | $1,800 | $540 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Classic | $300K | $2,700 | $810 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Classic | $400K | $3,600 | $1,080 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Standard | $25K | $300 | $90 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Standard | $50K | $500 | $150 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Standard | $100K | $800 | $240 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Standard | $200K | $1,600 | $480 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Standard | $300K | $2,400 | $720 | 70% off | No code required — discount via link |
+| Forex/CFD | 2 Step Standard | $400K | $3,200 | $960 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Standard | $25K | $299 | $89.70 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Standard | $50K | $449 | $134.70 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Standard | $100K | $900 | $270 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Standard | $200K | $1,800 | $540 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Standard | $300K | $2,700 | $810 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Standard | $400K | $3,600 | $1,080 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding Standard | $500K | $6,000 | $1,800 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding PRO | $25K | $598 | $179.40 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding PRO | $50K | $898 | $269.40 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding PRO | $100K | $1,498 | $449.40 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding PRO | $200K | $2,700 | $810 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding PRO | $300K | $4,200 | $1,260 | 70% off | No code required — discount via link |
+| Forex/CFD | Instant Funding PRO | $400K | $5,400 | $1,620 | 70% off | No code required — discount via link |
+| Forex/CFD | Pay Later (Invite Only) | $50K | $359 | $107.70 | 70% off | No code required — discount via link |
+| Forex/CFD | Pay Later (Invite Only) | $100K | $609 | $182.70 | 70% off | No code required — discount via link |
+| Forex/CFD | Pay Later (Invite Only) | $200K | $909 | $272.70 | 70% off | No code required — discount via link |
+| Forex/CFD | Pay Later (Invite Only) | $300K | $1,310 | $393 | 70% off | No code required — discount via link |
+| Forex/CFD | Pay Later (Invite Only) | $400K | $1,610 | $483 | 70% off | No code required — discount via link |
+| Forex/CFD | Pay Later (Invite Only) | $500K | $2,010 | $603 | 70% off | No code required — discount via link |
+| Futures | Evaluation Elite | $50K | $722.50 | $216.75 | 70% off | No code required — discount via link |
+| Futures | Evaluation Elite | $100K | $1,247.50 | $374.25 | 70% off | No code required — discount via link |
+| Futures | Evaluation Elite | $150K | $1,872.50 | $561.75 | 70% off | No code required — discount via link |
+| Futures | Evaluation Flex | $50K | $383.90 | $115.17 | 70% off | No code required — discount via link |
+| Futures | Evaluation Flex | $100K | $603.90 | $181.17 | 70% off | No code required — discount via link |
+| Futures | Evaluation Flex | $150K | $823.90 | $247.17 | 70% off | No code required — discount via link |
+| Futures | Evaluation Flex | $300K | $1,607.65 | $482.30 | 70% off | No code required — discount via link |
+| Futures | Evaluation Flex | $450K | $2,377.65 | $713.30 | 70% off | No code required — discount via link |
+| Futures | Evaluation Daily | $50K | $345 | $103.50 | 70% off | No code required — discount via link |
+| Futures | Evaluation Daily | $100K | $488.75 | $146.63 | 70% off | No code required — discount via link |
+| Futures | Evaluation Daily | $150K | $776.25 | $232.88 | 70% off | No code required — discount via link |
+| Futures | Instant Flex | $50K | $889.68 | $266.90 | 70% off | No code required — discount via link |
+| Futures | Instant Flex | $100K | $1,384.68 | $415.40 | 70% off | No code required — discount via link |
+| Futures | Instant Flex | $150K | $2,044.68 | $613.40 | 70% off | No code required — discount via link |
+| Futures | Instant Flex | $300K | $4,089.36 | $1,226.81 | 70% off | No code required — discount via link |
+| Futures | Instant Flex | $450K | $6,134.04 | $1,840.21 | 70% off | No code required — discount via link |
+| Futures | Instant Zero | $50K | $649 | $194.70 | 70% off | No code required — discount via link |
+| Futures | Instant Zero | $100K | $849 | $254.70 | 70% off | No code required — discount via link |
+| Futures | Instant Zero | $150K | $1,049 | $314.70 | 70% off | No code required — discount via link |
+| Futures | Instant Zero | $300K | $2,060.50 | $618.15 | 70% off | No code required — discount via link |
+| Futures | Instant Zero | $450K | $3,059.50 | $917.85 | 70% off | No code required — discount via link |
+| Futures | Instant Daily | $50K | $1,372.50 | $411.75 | 70% off | No code required — discount via link |
+| Futures | Instant Daily | $100K | $2,497.50 | $749.25 | 70% off | No code required — discount via link |
+| Futures | Instant Daily | $150K | $3,747.50 | $1,124.25 | 70% off | No code required — discount via link |
 
 ## Current deal: Alpha Funded Black Christmas 70% Off Challenges
 

@@ -1,13 +1,15 @@
 # Prop Firm Coupons & Promo Code Prop Firm Deals (2026)
 
-Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,289 offers from 123 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
+Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,297 offers from 123 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
 
-As of 2026-12-22, the biggest offers this month: 70% OFF with code PFD at FundingTraders, 60% OFF with code START60 at WSFunded, and 40% OFF with code SLF40 at Sure Leverage Funding.
+As of 2026-12-22, the biggest offers this month: 60% OFF with code START60 at WSFunded, 40% OFF with code SLF40 at Sure Leverage Funding, and 40% OFF with code DEC40 at Bullwaves Prime.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Funded Elite | Funded Elite Christmas 35% Off Free Retry Accounts | 35% OFF | 2026-12-23 | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/ |
+| 2026-12-22 | We Get Funded | We Get Funded Christmas Buy 1 Get 3 Free Challenges | Buy 1 Get 3 Free | 2026-12-25 | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/ |
 | 2026-12-22 | Upcomers | Upcomers Christmas CFD Up to 10% Cheaper on Trust | 10% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-cfd-up-to-10-cheaper-trust/ |
 | 2026-12-22 | WSFunded | WSFunded Christmas Booster 60% Off 2.5K to 25K | 60% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-60-off-25k/ |
 | 2026-12-22 | Sure Leverage Funding | Sure Leverage Funding Christmas Day 9 40% Off Today | 40% OFF | 2026-12-22 | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-day-9-40-off/ |
@@ -28,16 +30,14 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-22 | Blue Guardian | Blue Guardian 300K Reserve Day 9 Christmas (code PFD) | 300K Reserve | 2026-12-23 | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/ |
 | 2026-12-22 | FTUK | FTUK Christmas 50% Off Instant and Instant PRO | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-50-off-instant-instant-pro-free-account/ |
 | 2026-12-22 | BullRush Prop | BullRush Prop Christmas 70% Off Prop Challenges | 70% OFF | 2027-01-01 | - | https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/ |
+| 2026-12-21 | BluSky Trading | BluSky Trading Launch Plans 50% Off New Customers | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-launch-plans-50-off-new-customers/ |
+| 2026-12-21 | Equity Edge | Equity Edge Christmas 150K Instant Bundle $109 | Only $109 | Limited time | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/ |
+| 2026-12-21 | Top One Trader | Top One Trader Christmas All Add-Ons Free Instant | All Add-Ons Free | 2026-12-23 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-christmas-all-add-ons-free-instant/ |
+| 2026-12-21 | Apex Trader Funding | Apex Trader Funding Christmas 90% Off Evaluations | 90% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-christmas-90-off-evaluations/ |
 | 2026-12-21 | OFP Funding | OFP Funding Christmas 60% Off Instant Accounts | 60% OFF | 2027-01-04 | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-christmas-60-off-instant-accounts/ |
 | 2026-12-21 | Alpha Funded | Alpha Funded Black Christmas 70% Off Challenges | 70% OFF | 2026-12-28 | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-black-christmas-70-off-challenges/ |
 | 2026-12-21 | Take Profit Trader | Take Profit Trader Christmas 40% Off All Plans | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-christmas-40-off-all-plans/ |
 | 2026-12-21 | AudaCity Capital | AudaCity Capital Christmas 20% Off Everything | 20% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-everything/ |
-| 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 50% Off Evaluations (code CSV) | 50% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/ |
-| 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 55% Off Instant (code CSV) | 55% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/ |
-| 2026-12-21 | FundedSquad | FundedSquad Christmas Up to 65% Off Accounts | 65% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-up-to-65-off-second-free/ |
-| 2026-12-21 | For Traders | For Traders Christmas 25% Off Challenges | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/ |
-| 2026-12-21 | Blue Guardian | Blue Guardian Christmas 40% Off All Accounts (code PFD) | 40% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-40-off-all-accounts-bundle/ |
-| 2026-12-21 | FundedNext | FundedNext Miracle 3 Buy 1 Stellar Get 1 Free | Buy 1 Get 1 | 2026-12-22 | PFDC | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/ |
 
 ## About this archive
 

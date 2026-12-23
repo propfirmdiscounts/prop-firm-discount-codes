@@ -1,6 +1,6 @@
 # Funded Elite Discount Code
 
-Browse 44 tracked Funded Elite promotions (39 with promo codes) — including discount code AFF1864062 for 10% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Browse 45 tracked Funded Elite promotions (40 with promo codes) — including discount code AFF1864062 for 10% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > Funded Elite runs a broad multi-market range, and this profile keeps it readable: company information, contact details and trader reviews, followed by regular fees by market, account type and size. Forex/CFD evaluations include 1-Step, 2-Step, Instant, Flash Activation, Catalyst and Elite Atom routes, while Elite, Nitro and Prime cover futures and perpetuals, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Elite deals page.
 
@@ -8,7 +8,7 @@ Browse 44 tracked Funded Elite promotions (39 with promo codes) — including di
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Elite
-- Deal last verified: 2026-12-11
+- Deal last verified: 2026-12-22
 - Trustpilot score: 4.0/5 (748 reviews)
 - Official web: fundedelite.com
 - Email: support@fundedelite.com
@@ -80,39 +80,37 @@ The pricing table covers 52 account options across Forex/CFD, Futures and Perps 
 | Perps | Instant | $5K | $200 | $180 | 10% off | AFF1864062 |
 | Perps | Instant | $10K | $400 | $360 | 10% off | AFF1864062 |
 
-## Most recent deal (ended): Funded Elite: 60% Off Rebuilt Instant Accounts
+## Current deal: Funded Elite Christmas 35% Off Free Retry Accounts
 
-- Deal last verified: 2026-12-11
-- Deal ends: Ended
-- Discount: 60% Off
-- Applied to: Instant accounts, $15K-$100K
-- Deal url: https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/
+- Deal last verified: 2026-12-22
+- Deal ends: 2026-12-23
+- Discount: 35% Off
+- Discount code: DEC35
+- Applied to: Free Retry 1-Step and 2-Step accounts
+- Event: Christmas
+- Deal url: https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/
 
 ## Funded Elite deal FAQ
 
-**What does the Funded Elite launch offer include?**
+**What does the Funded Elite Christmas offer cover?**
 
-It takes 60% off rebuilt Instant accounts, with entry from $99. Use the deal code at checkout. Orders also include 1 Market Maker Pack plus 10,000 Credits free.
+35% Off Free Retry 1-Step and 2-Step accounts, plus a free Market Maker Pack.
 
-**What changed in the rebuilt Instant account?**
+**When does it end?**
 
-The consistency rule is gone. Daily loss is the trader's choice: keep the 3% daily loss limit or remove it entirely at checkout. Profit split runs up to 95%, with a payout cycle from 3 days.
+23 December 2026 at 23:59 UTC.
 
-**What limits still apply inside the account?**
+**What is inside the Market Maker Pack?**
 
-Max loss is 6% EOD, with leverage up to 1:100. Scalping and weekend trading are available as optional add-ons.
+Contents are not stated in the announcement, so the included extras should be confirmed at checkout.
 
-**Does the discount change the account rules?**
+**How does this compare with recent pricing?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+Recent activity put rebuilt Instant accounts at 60% Off, while this window focuses on Free Retry evaluation routes.
 
-**How do the bundle tiers work?**
+**What is the Trustpilot rating?**
 
-Up to 4 Instant accounts can be bundled, at 60% off the 1st, 65% off the 2nd, 70% off the 3rd, 75% off the 4th. Four $25K accounts price at $484.26 against $1,490.00 originally.
-
-**How long does the launch offer run?**
-
-It is a limited-time launch offer with no stated end date.
+4/5 from 748 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -120,6 +118,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Funded Elite Christmas 35% Off Free Retry Accounts | 35% Off | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/ |
 | 2026-12-11 | Funded Elite: 60% Off Rebuilt Instant Accounts | 60% Off | Ended | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/ |
 | 2026-12-06 | Funded Elite 35% Off All Accounts – Red News Deal | 35% Off | 2026-12-11 (ended) | - | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/ |
 | 2026-12-05 | Funded Elite: 60% Off The Rebuilt Instant Challenge | 60% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/ |

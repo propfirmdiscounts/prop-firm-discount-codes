@@ -1,6 +1,6 @@
 # QT Funded Discount Code
 
-Browse 69 tracked QT Funded promotions (68 with promo codes) — including discount code PFDDEAL for 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Browse 70 tracked QT Funded promotions (69 with promo codes) — including discount code PFDDEAL for 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > QT Funded covers Forex, CFD and perpetuals, and this profile pairs company information and contact details with trader reviews and regular fees by market, account type and size. QT ONE, QT TWO, QT INSTANT and QT POWER evaluations form the core range, while QT One Perps adds simulated crypto perpetuals trading, each route listing profit target, drawdown, consistency and payout rules beside its entry fee. Current deals and discount codes are listed on the separate QT Funded deals page.
 
@@ -12,7 +12,7 @@ Browse 69 tracked QT Funded promotions (68 with promo codes) — including disco
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: QT Funded
-- Deal last verified: 2026-12-16
+- Deal last verified: 2026-12-17
 - Trustpilot score: 3.4/5 (13460 reviews)
 - Official web: qtfunded.com
 - Email: support@qtfunded.com
@@ -59,40 +59,36 @@ The pricing table covers 27 account options across Forex/CFD and Perps markets. 
 | Perps | QT One Perps | $100K | $520 | $260 | 50% off | PFDDEAL |
 | Perps | QT One Perps | $150K | $770 | $385 | 50% off | PFDDEAL |
 
-## Current deal: QT Funded QT Perps 35% Off $5K Account
+## Current deal: QT Funded December 60% Off Plus Free Second Account
 
-- Deal last verified: 2026-12-16
-- Deal ends: 2026-12-31
-- Discount: 35% Off
-- Discount code: PERPS35
-- Applied to: QT Perps $5K simulated account evaluation fee
-- Deal url: https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/
+- Deal last verified: 2026-12-17
+- Deal ends: Limited time
+- Discount: 60% Off
+- Discount code: DEC60
+- Applied to: Challenges, December offer, choose 1 code at checkout
+- Deal url: https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/
 
 ## QT Funded deal FAQ
 
-**What does the QT Perps offer cover?**
+**What does the QT Funded December offer cover?**
 
-The $5K simulated account evaluation fee at 35% Off, priced at $26 instead of $40 for December.
+60% Off challenges with a second same-size account free.
 
-**What market does QT Perps cover?**
+**What is the stated 25K example?**
 
-Crypto perpetuals traded 24/7, with pricing stated as direct from Hyperliquid.
+Two 25K Two-Step challenges for $68 total, $34 each.
 
-**Are QT Perps accounts live trading accounts?**
+**Is an end date stated?**
 
-No. QT Funded states accounts are simulated with virtual funds and orders are not sent to live markets.
+No. No end date is stated, so live checkout terms should be checked before paying.
 
-**Is QT Funded acting as a broker or exchange here?**
+**How does this compare with recent pricing?**
 
-The firm states QT Perps is not a broker or an exchange and does not take deposits.
+Recent activity included 35% Off QT Perps entry, while this window focuses on challenges and a second account.
 
-**When does the December window close?**
+**Can December codes be combined?**
 
-The stated December-only window runs to 31 December 2026.
-
-**What should be checked before paying?**
-
-Confirm the $5K simulated account, the reduced total and the programme terms before payment.
+No. Traders choose 1 December code at checkout.
 
 ## Deals (last 2 months, newest first)
 
@@ -100,6 +96,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | QT Funded December 60% Off Plus Free Second Account | 60% Off | Limited time | - | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/ |
 | 2026-12-16 | QT Funded QT Perps 35% Off $5K Account | 35% Off | 2026-12-31 | - | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/ |
 | 2026-12-03 | QT Funded: 50% Off Evaluations Plus a Free Second Account | 50% Off | Ended | - | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/ |
 | 2026-12-01 | QT Funded: 75% Off All Accounts | 75% Off | Ended | - | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/ |

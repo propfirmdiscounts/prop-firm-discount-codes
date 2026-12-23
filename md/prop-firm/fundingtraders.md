@@ -23,41 +23,44 @@ Browse 107 tracked FundingTraders promotions (106 with promo codes) — includin
 
 The FundingTraders discount code PFD offers 70% off eligible accounts. Select your account type and size below to view the discounted price.
 
-The pricing table covers 42 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 46 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|
-| Instant | $5K | $99 | $49.50 | 50% off | PFD |
-| Instant | $10K | $179 | $89.50 | 50% off | PFD |
-| Instant | $20K | $179 | $89.50 | 50% off | PFD |
-| Instant | $25K | $319 | $159.50 | 50% off | PFD |
-| Instant | $50K | $479 | $239.50 | 50% off | PFD |
-| Instant | $100K | $749 | $374.50 | 50% off | PFD |
-| Instant | $200K | $1,349 | $674.50 | 50% off | PFD |
-| Instant | $400K | $2,349 | $1,174.50 | 50% off | PFD |
-| Instant | $500K | $3,997 | $1,998.50 | 50% off | PFD |
-| 2-Step Pro10 | $5K | $90 | $45 | 50% off | PFD |
-| 2-Step Pro10 | $10K | $150 | $75 | 50% off | PFD |
-| 2-Step Pro10 | $25K | $290 | $145 | 50% off | PFD |
-| 2-Step Pro10 | $50K | $430 | $215 | 50% off | PFD |
-| 2-Step Pro10 | $100K | $750 | $375 | 50% off | PFD |
-| 2-Step Pro10 | $200K | $1,250 | $625 | 50% off | PFD |
-| 2-Step Day | $5K | $79 | $39.50 | 50% off | PFD |
-| 2-Step Day | $10K | $129 | $64.50 | 50% off | PFD |
-| 2-Step Day | $20K | $129 | $64.50 | 50% off | PFD |
-| 2-Step Day | $25K | $259 | $129.50 | 50% off | PFD |
-| 2-Step Day | $50K | $379 | $189.50 | 50% off | PFD |
-| 2-Step Day | $100K | $669 | $334.50 | 50% off | PFD |
-| 2-Step Day | $200K | $1,099 | $549.50 | 50% off | PFD |
-| 2-Step Day | $500K | $3,297 | $1,648.50 | 50% off | PFD |
-| 1-Step | $5K | $59 | $29.50 | 50% off | PFD |
-| 1-Step | $10K | $109 | $54.50 | 50% off | PFD |
-| 1-Step | $20K | $109 | $54.50 | 50% off | PFD |
-| 1-Step | $25K | $229 | $114.50 | 50% off | PFD |
-| 1-Step | $50K | $329 | $164.50 | 50% off | PFD |
-| 1-Step | $100K | $589 | $294.50 | 50% off | PFD |
-| 1-Step | $200K | $999 | $499.50 | 50% off | PFD |
-| 1-Step | $500K | $2,997 | $1,498.50 | 50% off | PFD |
+| Instant | $5K | $99 | $29.70 | 70% off | PFD |
+| Instant | $10K | $179 | $53.70 | 70% off | PFD |
+| Instant | $20K | $179 | $53.70 | 70% off | PFD |
+| Instant | $25K | $319 | $95.70 | 70% off | PFD |
+| Instant | $50K | $479 | $143.70 | 70% off | PFD |
+| Instant | $100K | $749 | $224.70 | 70% off | PFD |
+| Instant | $200K | $1,349 | $404.70 | 70% off | PFD |
+| Instant | $250K | $1,349 | $404.70 | 70% off | PFD |
+| Instant | $400K | $2,349 | $704.70 | 70% off | PFD |
+| Instant | $500K | $3,997 | $1,199.10 | 70% off | PFD |
+| 2-Step Pro10 | $5K | $90 | $27 | 70% off | PFD |
+| 2-Step Pro10 | $10K | $150 | $45 | 70% off | PFD |
+| 2-Step Pro10 | $25K | $290 | $87 | 70% off | PFD |
+| 2-Step Pro10 | $50K | $430 | $129 | 70% off | PFD |
+| 2-Step Pro10 | $100K | $750 | $225 | 70% off | PFD |
+| 2-Step Pro10 | $200K | $1,250 | $375 | 70% off | PFD |
+| 2-Step Day | $5K | $79 | $23.70 | 70% off | PFD |
+| 2-Step Day | $10K | $129 | $38.70 | 70% off | PFD |
+| 2-Step Day | $20K | $129 | $38.70 | 70% off | PFD |
+| 2-Step Day | $25K | $259 | $77.70 | 70% off | PFD |
+| 2-Step Day | $50K | $379 | $113.70 | 70% off | PFD |
+| 2-Step Day | $100K | $669 | $200.70 | 70% off | PFD |
+| 2-Step Day | $200K | $1,099 | $329.70 | 70% off | PFD |
+| 2-Step Day | $250K | $1,099 | $329.70 | 70% off | PFD |
+| 2-Step Day | $500K | $3,297 | $989.10 | 70% off | PFD |
+| 1-Step | $5K | $59 | $17.70 | 70% off | PFD |
+| 1-Step | $10K | $109 | $32.70 | 70% off | PFD |
+| 1-Step | $20K | $109 | $32.70 | 70% off | PFD |
+| 1-Step | $25K | $229 | $68.70 | 70% off | PFD |
+| 1-Step | $50K | $329 | $98.70 | 70% off | PFD |
+| 1-Step | $100K | $589 | $176.70 | 70% off | PFD |
+| 1-Step | $200K | $999 | $299.70 | 70% off | PFD |
+| 1-Step | $250K | $999 | $299.70 | 70% off | PFD |
+| 1-Step | $500K | $2,997 | $899.10 | 70% off | PFD |
 | 2-Step Swing | $5K | $108 | $32.40 | 70% off | PFD |
 | 2-Step Swing | $10K | $180 | $54 | 70% off | PFD |
 | 2-Step Swing | $20K | $180 | $54 | 70% off | PFD |
@@ -65,6 +68,7 @@ The pricing table covers 42 account options across the Forex/CFD market. Prices 
 | 2-Step Swing | $50K | $516 | $154.80 | 70% off | PFD |
 | 2-Step Swing | $100K | $900 | $270 | 70% off | PFD |
 | 2-Step Swing | $200K | $1,500 | $450 | 70% off | PFD |
+| 2-Step Swing | $250K | $1,500 | $450 | 70% off | PFD |
 | 2-Step Swing | $500K | $4,497 | $1,349.10 | 70% off | PFD |
 | 1-Step Rush | $5K | $39 | $11.70 | 70% off | PFD |
 | 1-Step Rush | $10K | $69 | $20.70 | 70% off | PFD |

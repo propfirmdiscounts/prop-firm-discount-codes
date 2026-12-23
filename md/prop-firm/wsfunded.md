@@ -23,41 +23,41 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Flash | $10K | $99 | $64.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Flash | $25K | $199 | $129.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Flash | $50K | $299 | $194.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Flash | $100K | $499 | $324.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $2.5K | $49 | $31.85 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $79 | $51.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $102 | $66.30 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $199 | $129.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $299 | $194.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $499 | $324.35 | 35% off | No code required — discount via link |
-| Forex/CFD | Power | $5K | $57.99 | $37.69 | 35% off | No code required — discount via link |
-| Forex/CFD | Power | $10K | $85.99 | $55.89 | 35% off | No code required — discount via link |
-| Forex/CFD | Power | $25K | $189.99 | $123.49 | 35% off | No code required — discount via link |
-| Forex/CFD | Power | $50K | $349.99 | $227.49 | 35% off | No code required — discount via link |
-| Forex/CFD | Power | $100K | $549.99 | $357.49 | 35% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $2.5K | $27 | $17.55 | 35% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $5K | $55 | $35.75 | 35% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $10K | $87 | $56.55 | 35% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $25K | $193 | $125.45 | 35% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $50K | $319 | $207.35 | 35% off | No code required — discount via link |
-| Forex/CFD | 2 Step | $100K | $563 | $365.95 | 35% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $2.5K | $25 | $16.25 | 35% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $5K | $57 | $37.05 | 35% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $10K | $95 | $61.75 | 35% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $25K | $199 | $129.35 | 35% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $50K | $299 | $194.35 | 35% off | No code required — discount via link |
-| Forex/CFD | 1 Step | $100K | $529 | $343.85 | 35% off | No code required — discount via link |
-| Futures | Flex | $25K | $69 | $44.85 | 35% off | No code required — discount via link |
-| Futures | Flex | $50K | $115 | $74.75 | 35% off | No code required — discount via link |
-| Futures | Flex | $100K | $179 | $116.35 | 35% off | No code required — discount via link |
-| Futures | Flex | $150K | $249 | $161.85 | 35% off | No code required — discount via link |
-| Futures | Sprint | $25K | $79 | $51.35 | 35% off | No code required — discount via link |
-| Futures | Sprint | $50K | $129 | $83.85 | 35% off | No code required — discount via link |
-| Futures | Sprint | $100K | $199 | $129.35 | 35% off | No code required — discount via link |
-| Futures | Sprint | $150K | $279 | $181.35 | 35% off | No code required — discount via link |
+| Forex/CFD | Flash | $10K | $99 | $39.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Flash | $25K | $199 | $79.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Flash | $50K | $299 | $119.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Flash | $100K | $499 | $199.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $2.5K | $49 | $19.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $79 | $31.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $102 | $40.80 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $199 | $79.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $299 | $119.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $499 | $199.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Power | $5K | $57.99 | $23.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Power | $10K | $85.99 | $34.40 | 60% off | No code required — discount via link |
+| Forex/CFD | Power | $25K | $189.99 | $76 | 60% off | No code required — discount via link |
+| Forex/CFD | Power | $50K | $349.99 | $140 | 60% off | No code required — discount via link |
+| Forex/CFD | Power | $100K | $549.99 | $220 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $2.5K | $27 | $10.80 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $5K | $55 | $22 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $10K | $87 | $34.80 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $25K | $193 | $77.20 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $50K | $319 | $127.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 2 Step | $100K | $563 | $225.20 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $2.5K | $25 | $10 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $5K | $57 | $22.80 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $10K | $95 | $38 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $25K | $199 | $79.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $50K | $299 | $119.60 | 60% off | No code required — discount via link |
+| Forex/CFD | 1 Step | $100K | $529 | $211.60 | 60% off | No code required — discount via link |
+| Futures | Flex | $25K | $69 | $27.60 | 60% off | No code required — discount via link |
+| Futures | Flex | $50K | $115 | $46 | 60% off | No code required — discount via link |
+| Futures | Flex | $100K | $179 | $71.60 | 60% off | No code required — discount via link |
+| Futures | Flex | $150K | $249 | $99.60 | 60% off | No code required — discount via link |
+| Futures | Sprint | $25K | $79 | $31.60 | 60% off | No code required — discount via link |
+| Futures | Sprint | $50K | $129 | $51.60 | 60% off | No code required — discount via link |
+| Futures | Sprint | $100K | $199 | $79.60 | 60% off | No code required — discount via link |
+| Futures | Sprint | $150K | $279 | $111.60 | 60% off | No code required — discount via link |
 
 ## Current deal: WSFunded Christmas Booster 60% Off 2.5K to 25K
 

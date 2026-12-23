@@ -1,6 +1,6 @@
 # Tradeify Discount Code
 
-Tradeify currently lists 25 deals (22 with discount codes). Compare available promotions below to find the latest savings on Tradeify challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Tradeify currently lists 26 deals (23 with discount codes). Compare available promotions below to find the latest savings on Tradeify challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Tradeify spans futures, perpetuals and Forex and CFD markets, and this profile organises that range with company information, contact details, trader reviews and regular fees by market, account type and size. Growth, Select, Lightning and Forge Lightning futures accounts sit beside perpetuals evaluations and one-step, two-step and Direct Forex routes, each with drawdown, consistency and payout rules shown per plan for comparison. Current deals and discount codes are listed on the separate Tradeify deals page.
 
@@ -107,5 +107,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-22 | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 | Christmas | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
 | 2026-12-21 | Tradeify Growth Gauntlet Upgrade From $32 | From $32 | Limited time | - | - | https://propfirmdiscount.com/deals/tradeify/tradeify-growth-gauntlet-upgrade-from-32/ |
 | 2026-12-18 | Tradeify $10K Perps Only $19 Christmas Day 19 | Only $19 | 2026-12-20 08:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-10k-perps-only-19-christmas-day-19/ |
+| 2026-12-18 | Tradeify Perps Launch 40% Off 5K and 10K Accounts | 40% Off | 2026-12-31 | - | - | https://propfirmdiscount.com/deals/tradeify/tradeify-perps-launch-40-off-5k-10k/ |
 | 2026-12-03 | Tradeify Day 3: 40% Off Any Account This Christmas | 40% Off | 2026-12-04 08:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-day-3-40-off-any-account-christmas/ |
 | 2026-12-03 | Tradeify: 36% Off the $300K Account This Christmas | 36% Off | 2026-12-03 03:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-36-off-christmas-day-2-flash-sale/ |

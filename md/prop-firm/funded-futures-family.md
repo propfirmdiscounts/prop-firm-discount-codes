@@ -20,7 +20,7 @@ Funded Futures Family has no discount code or deal listed right now — we track
 
 Compare every Funded Futures Family challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
 
-The pricing table covers 27 account options across Futures and Perps markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 24 account options across Futures and Perps markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
@@ -42,11 +42,8 @@ The pricing table covers 27 account options across Futures and Perps markets. Pr
 | Futures | S2F | $50K | $489 | - | - | No code required — discount via link |
 | Futures | S2F | $100K | $629 | - | - | No code required — discount via link |
 | Futures | S2F | $150K | $749 | - | - | No code required — discount via link |
-| Futures | Choice | $25K | $113 | - | - | No code required — discount via link |
-| Futures | Choice | $50K | $177 | - | - | No code required — discount via link |
-| Futures | Choice | $100K | $284 | - | - | No code required — discount via link |
-| Futures | Choice | $150K | $399 | - | - | No code required — discount via link |
 | Futures | Sniper | $25K | $69.99 | - | - | No code required — discount via link |
+| Futures | S2F Cashout | $50K | $59 | - | - | No code required — discount via link |
 | Perps | Evaluation | $5K | $43 | - | - | No code required — discount via link |
 | Perps | Evaluation | $10K | $82 | - | - | No code required — discount via link |
 | Perps | Evaluation | $25K | $207 | - | - | No code required — discount via link |
