@@ -1,11 +1,11 @@
 # FundedNext Futures Discount Code
 
-Browse 16 tracked FundedNext Futures promotions (14 with promo codes) — including discount code PFDC for up to 48% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Browse 16 tracked FundedNext Futures promotions (14 with promo codes) — including discount code PFDC for up to 50% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > This page gives futures traders their own FundedNext Futures reference: company information, contact details and trader reviews, with regular fees by account type and size for the futures range. Flex, Rapid Pro and Rapid Daily evaluations sit alongside the Futures Direct route, and per-plan profit target, drawdown, consistency, profit split and payout rules make evaluation and direct funding easy to compare. Current deals and discount codes are listed on the separate FundedNext Futures deals page.
 
 - Discount code: PFDC
-- Discount: up to 48% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: up to 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: FundedNext Futures
 - Deal last verified: 2026-10-22
@@ -21,7 +21,7 @@ Browse 16 tracked FundedNext Futures promotions (14 with promo codes) — includ
 
 ## FundedNext Futures challenge account pricing
 
-The FundedNext Futures discount code PFDC offers up to 48% off eligible accounts. Select your account type and size below to view the discounted price.
+The FundedNext Futures discount code PFDC offers up to 50% off eligible accounts. Select your account type and size below to view the discounted price.
 
 The pricing table covers 12 account options across the Futures market. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 

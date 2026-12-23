@@ -225,21 +225,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14037,
-            "title": "Christmas 150K Instant for $109",
+            "deal_id": 14146,
+            "title": "Day 11 Giveaway 15 x $100,000 Accounts",
             "offer_type": "deal",
-            "discount_value": "Only $109",
+            "discount_value": "15 x $100,000 Accounts",
             "scope": [
-                "Instant Funded Bundle, 100K Plus 50K Accounts"
+                "Christmas Giveaway Entry By Like, Repost And Tagging 3 Traders"
             ],
-            "date_published": "2026-12-21",
-            "date_exp": "Limited time",
+            "date_published": "2026-12-23",
+            "date_exp": "2026-12-23",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/"
+            "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/"
         },
         "deal_count": {
-            "total": 46,
-            "this_year": 17,
+            "total": 47,
+            "this_year": 18,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/equityedge",
@@ -261,21 +261,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14015,
-            "title": "Christmas 70% Off, Free Upgrades",
-            "offer_type": "coupon",
-            "discount_value": "70%",
+            "deal_id": 14155,
+            "title": "Day 13 Giveaway for 6 Winners",
+            "offer_type": "deal",
+            "discount_value": "6 Winners",
             "scope": [
-                "Christmas Day 12 Account Entry, Free Upgrades"
+                "Day 13 Giveaway, 6 Winners, Conditional Prizes"
             ],
-            "date_published": "2026-12-22",
-            "date_exp": "2026-12-25",
+            "date_published": "2026-12-23",
+            "date_exp": "Limited time",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/"
+            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/"
         },
         "deal_count": {
-            "total": 107,
-            "this_year": 83,
+            "total": 108,
+            "this_year": 84,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
@@ -435,27 +435,27 @@
         "prop_firm": "FundedNext",
         "slug": "fundednext",
         "code": "PFDC",
-        "discount": "15%",
+        "discount": "20%",
         "discount_up_to": 1,
         "is_global": 0,
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14012,
-            "title": "200% Passing Reward Christmas CFD",
+            "deal_id": 14141,
+            "title": "Christmas CFD Challenges 20% Off",
             "offer_type": "coupon",
-            "discount_value": "200% reward",
+            "discount_value": "20%",
             "scope": [
-                "All Cfd Challenges, Excluding Stellar Instant And Resets"
+                "Cfd Challenges"
             ],
-            "date_published": "2026-12-22",
-            "date_exp": "2026-12-23",
+            "date_published": "2026-12-23",
+            "date_exp": "2026-12-24",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/"
+            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/"
         },
         "deal_count": {
-            "total": 42,
-            "this_year": 30,
+            "total": 43,
+            "this_year": 31,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundednext",
@@ -557,7 +557,7 @@
                 "Challenge Entry, Christmas Day 10 Double Up"
             ],
             "date_published": "2026-12-22",
-            "date_exp": "2026-12-23 08:59",
+            "date_exp": "2026-12-23 08:59 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/"
         },
@@ -981,21 +981,21 @@
         "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13885,
-            "title": "70% Off Hero X Futures Accounts",
-            "offer_type": "coupon",
-            "discount_value": "70%",
+            "deal_id": 14157,
+            "title": "$50K Account Giveaway, 1 Winner",
+            "offer_type": "deal",
+            "discount_value": "$50K Account Giveaway",
             "scope": [
-                "Futures, Hero X, 1-Step Evaluation"
+                "Giveaway Entry, 1 Winner, $50K Account"
             ],
-            "date_published": "2026-12-17",
+            "date_published": "2026-12-23",
             "date_exp": "Limited time",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/"
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/"
         },
         "deal_count": {
-            "total": 14,
-            "this_year": 12,
+            "total": 15,
+            "this_year": 13,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedherofutures",
@@ -1053,21 +1053,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13136,
-            "title": "60% Off Instant Elite and Every Challenge",
-            "offer_type": "coupon",
-            "discount_value": "60%",
+            "deal_id": 14158,
+            "title": "Giveaway 25K Instant Account",
+            "offer_type": "deal",
+            "discount_value": "25K Instant Account",
             "scope": [
-                "Instant Elite, $100K Account, All Challenges, Instant Accounts"
+                "Giveaway Entry By The Stated Route, No Discount Code To Enter Stated"
             ],
-            "date_published": "2026-11-04",
-            "date_exp": "Ended",
+            "date_published": "2026-12-23",
+            "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/"
+            "post_url": "https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/"
         },
         "deal_count": {
-            "total": 47,
-            "this_year": 44,
+            "total": 48,
+            "this_year": 45,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedhero",
@@ -1227,7 +1227,7 @@
         "prop_firm": "FundedNext Futures",
         "slug": "fundednext-futures",
         "code": "PFDC",
-        "discount": "48%",
+        "discount": "50%",
         "discount_up_to": 1,
         "is_global": 0,
         "market_type": "Futures",
@@ -1678,8 +1678,8 @@
             "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/"
         },
         "deal_count": {
-            "total": 6,
-            "this_year": 6,
+            "total": 7,
+            "this_year": 7,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/iq-capital",

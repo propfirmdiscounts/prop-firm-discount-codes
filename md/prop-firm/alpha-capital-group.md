@@ -1,11 +1,11 @@
 # Alpha Capital Group Discount Code
 
-Alpha Capital Group currently lists 56 deals (54 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Alpha Capital Group currently lists 57 deals (54 with discount codes). Compare available promotions below to find the latest savings on Alpha Capital Group challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > London-based Alpha Capital Group is set out here with company information, contact details and trader reviews, followed by official regular fees for its Forex/CFD evaluations by account type and size. Alpha One and Alpha Pro cover the staged routes, Alpha Direct and Swing serve different holding styles, and Ops 001 adds a further structure, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Alpha Capital Group deals page.
 
 - Prop firm: Alpha Capital Group
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-23
 - Trustpilot score: 4.4/5 (22457 reviews)
 - Official web: alphacapitalgroup.uk
 - Email: support@alphacapitalgroup.uk
@@ -50,31 +50,30 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 | Swing | $200K | $1,097 | $767.90 | 30% off | No code required — discount via link |
 | Ops 001 | $100K | $99 | $69.30 | 30% off | No code required — discount via link |
 
-## Current deal: Alpha Capital Group Door 22 Christmas 30% Off Direct
+## Current deal: Alpha Capital Group Door 23 Free $5K Direct Account
 
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-23
 - Deal ends: 2026-12-23
-- Discount: 30% Off
-- Discount code: BOGO
-- Applied to: All Direct accounts
+- Discount: Free $5K Direct Account
+- Applied to: Any purchase during the Door 23 Advent window
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-22-christmas-30-off-direct/
+- Deal url: https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-23-free-5k-direct/
 
 ## Alpha Capital Group deal FAQ
 
-**What does Door 22 cover?**
+**What does Alpha Capital Group Door 23 offer?**
 
-30% Off all Direct accounts, plus a free matching account with every purchase, until 23 December 2026 at 23:59 UK.
+A free $5K Direct account beside any purchase, conditional on the qualifying order.
 
-**Does Direct entry skip evaluation?**
+**Is a discount code needed?**
 
-Yes. Direct accounts skip the evaluation stage and the firm describes traders as starting Qualified from day one.
+No discount code to enter is stated for Door 23.
 
-**Is the matching account guaranteed?**
+**When does Door 23 close?**
 
-It comes with every purchase under the stated terms, so eligibility and matching details are confirmed at checkout.
+On 23 December 2026, inside the Advent window.
 
-**Does the discount change trading rules?**
+**Does Door 23 change trading rules?**
 
 The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
 
@@ -88,6 +87,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | Alpha Capital Group Door 23 Free $5K Direct Account | Free $5K Direct Account | 2026-12-23 | Christmas | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-23-free-5k-direct/ |
 | 2026-12-22 | Alpha Capital Group Door 22 Christmas 30% Off Direct | 30% Off | 2026-12-23 | Christmas | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-22-christmas-30-off-direct/ |
 | 2026-12-19 | Alpha Capital Group Door 19 Free Evaluation Chance | Free Evaluation Chance | 2026-12-19 (ended) | Christmas | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-19-free-evaluation-chance/ |
 | 2026-12-17 | Alpha Capital Group $200K Direct for $197 Door 17 | Only $197 | 2026-12-17 (ended) | Christmas | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-200k-direct-197-door-17/ |

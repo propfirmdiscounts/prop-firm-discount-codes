@@ -1,6 +1,6 @@
 # Funded Hero Discount Code
 
-Browse 47 tracked Funded Hero promotions with promo codes — including discount code PFD for 65% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+Browse 48 tracked Funded Hero promotions (47 with promo codes) — including discount code PFD for 65% off (checked in December 2026). Compare active campaigns and calculate final fees below.
 
 > Hero and Villain account families anchor this Funded Hero profile, which pairs company information, contact details and trader reviews with regular challenge fees by account type and size. One-step, two-step and three-step evaluations in both families, plus Instant Hero, Instant Villain and Instant Elite routes, let Forex/CFD traders compare entry fee against profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate Funded Hero deals page.
 
@@ -8,7 +8,7 @@ Browse 47 tracked Funded Hero promotions with promo codes — including discount
 - Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Funded Hero
-- Deal last verified: 2026-11-04
+- Deal last verified: 2026-12-23
 - Trustpilot score: 3.8/5 (465 reviews)
 - Official web: fundedhero.com
 - Address: United States
@@ -111,39 +111,35 @@ The pricing table covers 84 account options across the Forex/CFD market. Prices 
 | Instant Villain | $300K | $2,813 | $984.55 | 65% off | PFD |
 | Instant Villain | $400K | $3,254 | $1,138.90 | 65% off | PFD |
 
-## Most recent deal (ended): Funded Hero 60% Off $100K Instant Elite – Now $799.60 (code PFD)
+## Current deal: FundedHero Giveaway 25K Instant Account
 
-- Deal last verified: 2026-11-04
-- Deal ends: Ended
-- Discount: 60% Off
-- Applied to: Instant Elite, $100K account, all challenges, instant accounts
-- Deal url: https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/
+- Deal last verified: 2026-12-23
+- Deal ends: Limited time
+- Discount: 25K Instant Account
+- Applied to: Giveaway entry by the stated route, no discount code to enter stated
+- Deal url: https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/
 
 ## Funded Hero deal FAQ
 
-**What price does Funded Hero offer on the $100K Instant Elite?**
+**What does the FundedHero giveaway offer?**
 
-Funded Hero offers the $100K Instant Elite at $799.60 instead of $1,999. That is a saving of $1,199.40 on the named account.
+A 25K Instant account for 1 winner, conditional on winner selection.
 
-**What else does the Funded Hero 60% rate cover?**
+**How do traders enter?**
 
-The same 60% rate applies to every challenge. The $100K Instant Elite is the named priced account inside the wider challenge scope.
+Follow the stated entry route and confirm eligibility. No discount code to enter is stated for the giveaway.
 
-**What drawdown limits apply to the Funded Hero Instant Elite?**
+**When does entry close?**
 
-The stated limits are a 3% daily drawdown and a 6% max drawdown. News trading, weekend holding and trading bots are allowed, with a 1-minute minimum trade time.
+No end date is stated, so live terms decide how long entry stays open.
 
-**What payout terms are stated for the Funded Hero Instant Elite?**
+**Is the prize guaranteed?**
 
-The stated terms are a 50% profit share, 10 minimum trading days, payouts every 21 days and a 1% minimum profit required to request a payout.
+No. Only 1 winner is selected across entrants.
 
-**Does the Funded Hero discount change the Instant Elite rules?**
+**What is the Trustpilot rating?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
-
-**Who may this Funded Hero pricing suit?**
-
-It may suit a buyer who had already chosen the $100K Instant Elite or a challenge and was comparing entry prices. A buyer expecting the lower price to loosen the drawdown limits should be cautious because those limits stay at 3% daily and 6% maximum.
+3.8/5 as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -151,4 +147,5 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | FundedHero Giveaway 25K Instant Account | 25K Instant Account | Limited time | - | No Code Required | https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/ |
 | 2026-11-04 | Funded Hero 60% Off $100K Instant Elite – Now $799.60 (code PFD) | 60% Off | Ended | - | PFD | https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/ |

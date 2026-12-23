@@ -1,18 +1,17 @@
 # Bullwaves Prime Christmas 40% Off Free Account
 
-Bullwaves Prime is offering 40% off.
+Bullwaves Prime was offering 40% off.
 
 > Bullwaves Prime Christmas Day 10 pricing, verified 22 Dec 2026, cuts challenge entry by 40% Off with a free same-size account after first payout.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-22
-- Deal ends: 2026-12-23 08:59
+- Deal ends: 2026-12-23 08:59 (ended)
 - Prop firm: Bullwaves Prime
 - Firm page: https://propfirmdiscount.com/prop-firm/bullwaves/
 - Summary: Bullwaves Prime Christmas Day 10 cuts challenge entry by 40% Off, verified 22 Dec 2026, with exclusive discount code PFD (10% Off) noted beside the free same-size account after first payout.
 - Discount: 40% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Challenge entry, Christmas Day 10 Double Up
 - Deal url: https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/
 

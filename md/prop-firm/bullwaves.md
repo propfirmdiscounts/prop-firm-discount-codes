@@ -41,12 +41,11 @@ The pricing table covers 13 account options across the Forex/CFD market. Prices 
 | 2 Step | $100K | $549 | $494.10 | 10% off | PFD |
 | 2 Step | $200K | $999 | $899.10 | 10% off | PFD |
 
-## Current deal: Bullwaves Prime Christmas 40% Off Free Account
+## Most recent deal (ended): Bullwaves Prime Christmas 40% Off Free Account
 
 - Deal last verified: 2026-12-22
-- Deal ends: 2026-12-23 08:59
+- Deal ends: 2026-12-23 08:59 (ended)
 - Discount: 40% Off
-- Discount code: DEC40
 - Applied to: Challenge entry, Christmas Day 10 Double Up
 - Event: Christmas
 - Deal url: https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/
@@ -79,7 +78,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | Bullwaves Prime Christmas 40% Off Free Account | 40% Off | 2026-12-23 08:59 | Christmas | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/ |
+| 2026-12-22 | Bullwaves Prime Christmas 40% Off Free Account | 40% Off | 2026-12-23 08:59 (ended) | Christmas | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/ |
 | 2026-12-01 | Bullwaves Prime Christmas Sale: 30% Off All Accounts | 30% Off | Ended | Christmas | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/ |
 | 2026-11-30 | Bullwaves Prime Cyber Monday: 65% Off Every Challenge | 65% Off | 2026-11-30 19:00 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/ |
 | 2026-11-16 | Bullwaves Prime Black Friday: 60% Off Everything | 60% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-black-friday-go-big-60-off/ |

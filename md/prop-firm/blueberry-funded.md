@@ -1,11 +1,11 @@
 # Blueberry Funded Discount Code
 
-Blueberry Funded currently lists 68 deals with discount code. Compare available promotions below to find the latest savings on Blueberry Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Blueberry Funded currently lists 69 deals (68 with discount codes). Compare available promotions below to find the latest savings on Blueberry Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Broker-backed Blueberry Funded is set out here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Flex and standard one-step evaluations, Prime two-step accounts, Instant Lite and Elite funding and the Synthetic family cover a wide range of structures, with profit target, drawdown, leverage, consistency and payout rules listed for every plan. Current deals and discount codes are listed on the separate Blueberry Funded deals page.
 
 - Prop firm: Blueberry Funded
-- Deal last verified: 2026-12-17
+- Deal last verified: 2026-12-19
 - Trustpilot score: 3.5/5 (1829 reviews)
 - Official web: blueberryfunded.com
 - Address: Australia
@@ -85,41 +85,36 @@ The pricing table covers 62 account options across the Forex/CFD market. Prices 
 | Synthetic Instant Core | $50K | $414 | $248.40 | 40% off | No code required — discount via link |
 | Synthetic Instant Core | $100K | $649 | $389.40 | 40% off | No code required — discount via link |
 
-## Current deal: Blueberry Funded 40% Off Instant Lite Christmas Gift
+## Current deal: Blueberry Funded Christmas Scratch Card Up to 50% Off
 
-- Deal last verified: 2026-12-17
-- Deal ends: 2026-12-31 18:59
-- Discount: 40% Off
-- Discount code: XMAS
-- Applied to: Instant Lite, Christmas Gift 2, free $10K 3-Step Challenge
+- Deal last verified: 2026-12-19
+- Deal ends: 2026-12-31
+- Discount: 50% Off
+- Applied to: Challenge accounts, random reward
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-instant-lite-christmas-gift/
+- Deal url: https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-christmas-scratch-card-up-to-50-off/
 
 ## Blueberry Funded deal FAQ
 
-**What does Blueberry Funded Gift 2 include this Christmas?**
+**What can the Blueberry Funded Christmas scratch card reveal?**
 
-Gift 2 takes 40% Off Instant Lite, the account funded from day 1. It also adds a free $10K 3-Step Challenge as a separate evaluation account.
+Up to 50% Off a challenge, a buy one get one deal or a free challenge.
 
-**When does the Blueberry Funded Christmas gift window close?**
+**Is the reward guaranteed?**
 
-Both gifts run until Thursday 31 December 2026 at 23:59 UK time. Orders placed inside the 17 to 31 December window follow the published gift terms.
+No. Rewards are random and subject to terms and the result is not known before scratching.
 
-**Does the 40% Off saving change Instant Lite trading rules?**
+**Is a discount code needed?**
 
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+No discount code to enter is stated. Scratch the card on the website and use the revealed reward at checkout.
 
-**Can a trader combine Gift 1 and Gift 2 in one Blueberry Funded order?**
+**When does it end?**
 
-The Christmas set is a pick-yours choice and Gift 1 is a separate alternative component. Only 1 code applies per order, so the gift routes are not merged.
+The scratch card is live until 31 December 2026.
 
-**Are the Blueberry Funded accounts in this promotion simulated?**
+**How does this compare with recent pricing?**
 
-Yes, the accounts are simulated accounts and terms apply. Traders should read the account rules for Instant Lite and the 3-Step Challenge before paying.
-
-**What sits around the gifts in the Blueberry Funded Christmas campaign?**
-
-A Christmas Competition has started as separate seasonal context. Scratch card rewards are random and chance-conditional and gold trades 24/7 at weekends with XAUUSD pricing that may differ.
+Recent Christmas pricing was fixed at 40% Off and 35% Off on named routes, while this reward is random.
 
 ## Deals (last 2 months, newest first)
 
@@ -127,6 +122,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Blueberry Funded Christmas Scratch Card Up to 50% Off | 50% Off | 2026-12-31 | Christmas | No Code Required | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-christmas-scratch-card-up-to-50-off/ |
 | 2026-12-17 | Blueberry Funded 40% Off Instant Lite Christmas Gift | 40% Off | 2026-12-31 18:59 | Christmas | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-instant-lite-christmas-gift/ |
 | 2026-12-17 | Blueberry Funded 35% Off Prime Challenge Christmas Gift | 35% Off | 2026-12-31 18:59 | Christmas | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-35-off-prime-challenge-christmas-gift1/ |
 | 2026-12-11 | Blueberry Funded: 35% Off Prime 2-Step Flash Sale | 35% Off | 2026-12-13 18:59 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-35-off-prime-2-step-flash-sale/ |

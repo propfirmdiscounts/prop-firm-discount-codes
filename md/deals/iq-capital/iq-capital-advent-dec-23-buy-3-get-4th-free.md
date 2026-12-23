@@ -22,10 +22,10 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | Title | Event | Discount | Expires |
 |---|---|---|---|
 | [IQ Capital Christmas 80% Off Instant Advent Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/) | Flash Sale | 80% Off | 2026-12-22 (ended) |
+| [IQ Capital Giveaway 3 x $100,000 Accounts](https://propfirmdiscount.com/deals/iq-capital/iq-capital-giveaway-3-100k-accounts/) | Christmas | 3 x $100,000 Accounts | 2026-12-28 |
 | [IQ Capital: 80% Off Everything in December](https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/) | Flash Sale | 80% Off | 2026-12-02 17:59 (ended) |
 | [IQ Capital: 85% Off Flex in Black Week](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-black-week-extended/) | Black Friday | 85% Off | 2026-11-20 17:59 (ended) |
 | [IQ Capital 85% Off Flex and Challenges](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-challenges-black-week/) | Black Friday | 85% Off | 2026-11-13 17:59 (ended) |
-| [IQ Capital: Buy 3 Get 1 Free This Halloween](https://propfirmdiscount.com/deals/iq-capital/iq-capital-halloween-buy-3-get-1-free/) | Halloween | 3+1 | 2026-10-31 18:59 (ended) |
 
 ## Frequently Asked Questions
 

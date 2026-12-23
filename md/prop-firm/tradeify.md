@@ -1,11 +1,11 @@
 # Tradeify Discount Code
 
-Tradeify currently lists 26 deals (23 with discount codes). Compare available promotions below to find the latest savings on Tradeify challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Tradeify currently lists 27 deals (24 with discount codes). Compare available promotions below to find the latest savings on Tradeify challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Tradeify spans futures, perpetuals and Forex and CFD markets, and this profile organises that range with company information, contact details, trader reviews and regular fees by market, account type and size. Growth, Select, Lightning and Forge Lightning futures accounts sit beside perpetuals evaluations and one-step, two-step and Direct Forex routes, each with drawdown, consistency and payout rules shown per plan for comparison. Current deals and discount codes are listed on the separate Tradeify deals page.
 
 - Prop firm: Tradeify
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-23
 - Trustpilot score: 4.6/5 (8441 reviews)
 - Official web: tradeify.co
 - Email: hey@tradeify.co
@@ -23,76 +23,77 @@ The pricing table covers 43 account options across Futures, Perps and Forex/CFD 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Futures | Growth Gauntlet | $10K | $46 | $27.60 | 40% off | No code required — discount via link |
-| Futures | Growth Gauntlet | $25K | $89 | $53.40 | 40% off | No code required — discount via link |
-| Futures | Growth Gauntlet | $50K | $136 | $81.60 | 40% off | No code required — discount via link |
-| Futures | Growth Gauntlet | $100K | $243 | $145.80 | 40% off | No code required — discount via link |
-| Futures | Growth Gauntlet | $150K | $384 | $230.40 | 40% off | No code required — discount via link |
-| Futures | Select | $25K | $109 | $65.40 | 40% off | No code required — discount via link |
-| Futures | Select | $50K | $174 | $104.40 | 40% off | No code required — discount via link |
-| Futures | Select | $100K | $265 | $159 | 40% off | No code required — discount via link |
-| Futures | Select | $150K | $369 | $221.40 | 40% off | No code required — discount via link |
-| Futures | Select | $300K | $525 | $315 | 40% off | No code required — discount via link |
-| Futures | Lightning | $25K | $345 | $207 | 40% off | No code required — discount via link |
-| Futures | Lightning | $50K | $492 | $295.20 | 40% off | No code required — discount via link |
-| Futures | Lightning | $100K | $660 | $396 | 40% off | No code required — discount via link |
-| Futures | Lightning | $150K | $796 | $477.60 | 40% off | No code required — discount via link |
-| Futures | Miami V3 | $10K | $191 | $114.60 | 40% off | No code required — discount via link |
-| Futures | Miami V3 | $25K | $368 | $220.80 | 40% off | No code required — discount via link |
-| Futures | Miami V3 | $50K | $591 | $354.60 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $10K | $113 | $67.80 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $25K | $199 | $119.40 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $50K | $322 | $193.20 | 40% off | No code required — discount via link |
-| Futures | Forge Lightning Challenge | $100K | $499 | $299.40 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $5K | $66 | $39.60 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $10K | $129 | $77.40 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $25K | $318 | $190.80 | 40% off | No code required — discount via link |
-| Perps | Evaluation | $50K | $644 | $386.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $10K | $89 | $53.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $25K | $149 | $89.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $50K | $249 | $149.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 1-Step Daily | $100K | $429 | $257.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $5K | $55 | $33 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $10K | $109 | $65.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $25K | $249 | $149.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $50K | $499 | $299.40 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Classic | $100K | $915 | $549 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $10K | $40 | $24 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $25K | $132 | $79.20 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $50K | $215 | $129 | 40% off | No code required — discount via link |
-| Forex/CFD | 2-Step Lite | $100K | $332 | $199.20 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $5K | $85 | $51 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $10K | $119 | $71.40 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $25K | $299 | $179.40 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $50K | $579 | $347.40 | 40% off | No code required — discount via link |
-| Forex/CFD | Direct | $100K | $999 | $599.40 | 40% off | No code required — discount via link |
+| Futures | Growth Gauntlet | $10K | $46 | $23 | 50% off | No code required — discount via link |
+| Futures | Growth Gauntlet | $25K | $89 | $44.50 | 50% off | No code required — discount via link |
+| Futures | Growth Gauntlet | $50K | $136 | $68 | 50% off | No code required — discount via link |
+| Futures | Growth Gauntlet | $100K | $243 | $121.50 | 50% off | No code required — discount via link |
+| Futures | Growth Gauntlet | $150K | $384 | $192 | 50% off | No code required — discount via link |
+| Futures | Select | $25K | $109 | $54.50 | 50% off | No code required — discount via link |
+| Futures | Select | $50K | $174 | $87 | 50% off | No code required — discount via link |
+| Futures | Select | $100K | $265 | $132.50 | 50% off | No code required — discount via link |
+| Futures | Select | $150K | $369 | $184.50 | 50% off | No code required — discount via link |
+| Futures | Select | $300K | $525 | $262.50 | 50% off | No code required — discount via link |
+| Futures | Lightning | $25K | $345 | $172.50 | 50% off | No code required — discount via link |
+| Futures | Lightning | $50K | $492 | $246 | 50% off | No code required — discount via link |
+| Futures | Lightning | $100K | $660 | $330 | 50% off | No code required — discount via link |
+| Futures | Lightning | $150K | $796 | $398 | 50% off | No code required — discount via link |
+| Futures | Miami V3 | $10K | $191 | $95.50 | 50% off | No code required — discount via link |
+| Futures | Miami V3 | $25K | $368 | $184 | 50% off | No code required — discount via link |
+| Futures | Miami V3 | $50K | $591 | $295.50 | 50% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $10K | $113 | $56.50 | 50% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $25K | $199 | $99.50 | 50% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $50K | $322 | $161 | 50% off | No code required — discount via link |
+| Futures | Forge Lightning Challenge | $100K | $499 | $249.50 | 50% off | No code required — discount via link |
+| Perps | Evaluation | $5K | $66 | $33 | 50% off | No code required — discount via link |
+| Perps | Evaluation | $10K | $129 | $64.50 | 50% off | No code required — discount via link |
+| Perps | Evaluation | $25K | $318 | $159 | 50% off | No code required — discount via link |
+| Perps | Evaluation | $50K | $644 | $322 | 50% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $10K | $89 | $44.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $25K | $149 | $74.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $50K | $249 | $124.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 1-Step Daily | $100K | $429 | $214.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $5K | $55 | $27.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $10K | $109 | $54.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $25K | $249 | $124.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $50K | $499 | $249.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Classic | $100K | $915 | $457.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $10K | $40 | $20 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $25K | $132 | $66 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $50K | $215 | $107.50 | 50% off | No code required — discount via link |
+| Forex/CFD | 2-Step Lite | $100K | $332 | $166 | 50% off | No code required — discount via link |
+| Forex/CFD | Direct | $5K | $85 | $42.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Direct | $10K | $119 | $59.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Direct | $25K | $299 | $149.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Direct | $50K | $579 | $289.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Direct | $100K | $999 | $499.50 | 50% off | No code required — discount via link |
 
-## Most recent deal (ended): Tradeify Christmas Day 22 Free Paper Pack Deal
+## Current deal: Tradeify Christmas Ladder Up to 50% Off
 
-- Deal last verified: 2026-12-22
-- Deal ends: 2026-12-22 23:59 (ended)
-- Discount: Free Paper Pack
-- Applied to: Any account, first purchase, Christmas Day 22
+- Deal last verified: 2026-12-23
+- Deal ends: 2026-12-25
+- Discount: 50% Off
+- Discount code: FINAL
+- Applied to: Christmas ladder, tier depends on account
 - Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/
+- Deal url: https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-ladder-up-to-50-off/
 
 ## Tradeify deal FAQ
 
-**What does Tradeify Day 22 include?**
+**What does the Tradeify Christmas ladder offer?**
 
-A free Paper Pack with a first purchase of any account, one pack per user, until 22 December 2026 at 11:59 PM EST.
+A tiered discount reaching up to 50% Off, with the exact saving set by the rung for the chosen account.
 
-**Is a discount code needed?**
+**Is 50% Off applied to every account?**
 
-No. The Christmas gift needs no discount code to enter and attaches to the first purchase.
+No. Up to 50% Off is the top of the ladder, so lower tiers save less and the checkout total confirms the tier.
 
-**What is inside the Paper Pack?**
+**How is the ladder applied?**
 
-Contents are not stated in the announcement, so Tradeify checkout terms should be checked before paying.
+Enter the discount code at checkout and confirm the reduced total for the selected account before paying.
 
-**Who can receive the pack?**
+**When does the window end?**
 
-Purchasers making a first purchase on Day 22, limited to one pack per user.
+25 December 2026.
 
 **What is the Tradeify Trustpilot rating?**
 
@@ -104,6 +105,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | Tradeify Christmas Ladder Up to 50% Off | 50% Off | 2026-12-25 | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-ladder-up-to-50-off/ |
 | 2026-12-22 | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 (ended) | Christmas | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
 | 2026-12-21 | Tradeify Growth Gauntlet Upgrade From $32 | From $32 | Limited time | - | - | https://propfirmdiscount.com/deals/tradeify/tradeify-growth-gauntlet-upgrade-from-32/ |
 | 2026-12-18 | Tradeify $10K Perps Only $19 Christmas Day 19 | Only $19 | 2026-12-20 08:00 (ended) | Christmas | - | https://propfirmdiscount.com/deals/tradeify/tradeify-10k-perps-only-19-christmas-day-19/ |

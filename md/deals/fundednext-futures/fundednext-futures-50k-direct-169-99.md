@@ -15,7 +15,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Applied to: Instant Funded, Direct, 50K account, Futures, No profit goal
 - Deal url: https://propfirmdiscount.com/deals/fundednext-futures/fundednext-futures-50k-direct-169-99/
 
-Apply code PFDC at checkout for up to 48% off any FundedNext Futures challenge account — verified to work any time with no expiration date.
+Apply code PFDC at checkout for up to 50% off any FundedNext Futures challenge account — verified to work any time with no expiration date.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

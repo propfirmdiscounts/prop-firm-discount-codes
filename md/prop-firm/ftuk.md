@@ -1,11 +1,11 @@
 # FTUK Discount Code
 
-FTUK currently lists 88 deals (84 with discount codes). Compare available promotions below to find the latest savings on FTUK challenge accounts, checked December 2026 by the PropFirmDiscount team.
+FTUK currently lists 89 deals (85 with discount codes). Compare available promotions below to find the latest savings on FTUK challenge accounts, checked December 2026 by the PropFirmDiscount team.
 
 > Route comparison drives this FTUK profile: company information and contact details, trader reviews, and regular fees by market, account type and size across Forex/CFD and futures. Flex, Instant and Instant Pro accounts sit with Green Light on the futures side, and per-plan profit target, drawdown, consistency, profit split and payout terms help traders judge which structure fits their trading style. Current deals and discount codes are listed on the separate FTUK deals page.
 
 - Prop firm: FTUK
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-23
 - Trustpilot score: 3.9/5 (815 reviews)
 - Official web: ftuk.com
 - Email: support@ftuk.com
@@ -23,72 +23,71 @@ The pricing table covers 30 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Forex/CFD | Flex | $5K | $65 | $32.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $10K | $107 | $53.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $25K | $213 | $106.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $50K | $383 | $191.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $100K | $681 | $340.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Flex | $200K | $1,209 | $604.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $109 | $54.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $179 | $89.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $25K | $349 | $174.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $649 | $324.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $1,199 | $599.50 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant | $200K | $2,220 | $1,110 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $5K | $198 | $99 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $10K | $298 | $149 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $25K | $598 | $299 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $50K | $898 | $449 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $100K | $1,498 | $749 | 50% off | No code required — discount via link |
-| Forex/CFD | Instant Pro | $200K | $2,698 | $1,349 | 50% off | No code required — discount via link |
-| Futures | Green Light | $25K | $249 | $124.50 | 50% off | No code required — discount via link |
-| Futures | Green Light | $50K | $379 | $189.50 | 50% off | No code required — discount via link |
-| Futures | Green Light | $100K | $599 | $299.50 | 50% off | No code required — discount via link |
-| Futures | Green Light | $150K | $799 | $399.50 | 50% off | No code required — discount via link |
-| Futures | Flex | $25K | $208 | $104 | 50% off | No code required — discount via link |
-| Futures | Flex | $50K | $258 | $129 | 50% off | No code required — discount via link |
-| Futures | Flex | $100K | $358 | $179 | 50% off | No code required — discount via link |
-| Futures | Flex | $150K | $458 | $229 | 50% off | No code required — discount via link |
-| Futures | Instant | $25K | $409 | $204.50 | 50% off | No code required — discount via link |
-| Futures | Instant | $50K | $595 | $297.50 | 50% off | No code required — discount via link |
-| Futures | Instant | $100K | $770 | $385 | 50% off | No code required — discount via link |
-| Futures | Instant | $150K | $979 | $489.50 | 50% off | No code required — discount via link |
+| Forex/CFD | Flex | $5K | $65 | $26 | 60% off | No code required — discount via link |
+| Forex/CFD | Flex | $10K | $107 | $42.80 | 60% off | No code required — discount via link |
+| Forex/CFD | Flex | $25K | $213 | $85.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Flex | $50K | $383 | $153.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Flex | $100K | $681 | $272.40 | 60% off | No code required — discount via link |
+| Forex/CFD | Flex | $200K | $1,209 | $483.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $5K | $109 | $43.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $10K | $179 | $71.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $25K | $349 | $139.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $50K | $649 | $259.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $100K | $1,199 | $479.60 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant | $200K | $2,220 | $888 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $5K | $198 | $79.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $10K | $298 | $119.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $25K | $598 | $239.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $50K | $898 | $359.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $100K | $1,498 | $599.20 | 60% off | No code required — discount via link |
+| Forex/CFD | Instant Pro | $200K | $2,698 | $1,079.20 | 60% off | No code required — discount via link |
+| Futures | Green Light | $25K | $249 | $99.60 | 60% off | No code required — discount via link |
+| Futures | Green Light | $50K | $379 | $151.60 | 60% off | No code required — discount via link |
+| Futures | Green Light | $100K | $599 | $239.60 | 60% off | No code required — discount via link |
+| Futures | Green Light | $150K | $799 | $319.60 | 60% off | No code required — discount via link |
+| Futures | Flex | $25K | $208 | $83.20 | 60% off | No code required — discount via link |
+| Futures | Flex | $50K | $258 | $103.20 | 60% off | No code required — discount via link |
+| Futures | Flex | $100K | $358 | $143.20 | 60% off | No code required — discount via link |
+| Futures | Flex | $150K | $458 | $183.20 | 60% off | No code required — discount via link |
+| Futures | Instant | $25K | $409 | $163.60 | 60% off | No code required — discount via link |
+| Futures | Instant | $50K | $595 | $238 | 60% off | No code required — discount via link |
+| Futures | Instant | $100K | $770 | $308 | 60% off | No code required — discount via link |
+| Futures | Instant | $150K | $979 | $391.60 | 60% off | No code required — discount via link |
 
-## Current deal: FTUK Christmas 50% Off Instant and Instant PRO
+## Current deal: FTUK Instant 60% Off Auto-Applied Pricing
 
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-23
 - Deal ends: Limited time
-- Discount: 50% Off
-- Discount code: XMAS
-- Applied to: All Instant and Instant PRO accounts
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-50-off-instant-instant-pro-free-account/
+- Discount: 60% Off
+- Discount code: 60OFF
+- Applied to: Instant accounts, $5K to $200K
+- Deal url: https://propfirmdiscount.com/deals/ftuk/ftuk-instant-60-off-auto-applied/
 
 ## FTUK deal FAQ
 
-**What does the FTUK Christmas offer cover?**
+**What does the FTUK offer cover?**
 
-All Instant and Instant PRO accounts at 50% Off, plus a free Instant PRO of the same size up to $25K.
-
-**How is the free Instant PRO claimed?**
-
-Complete checkout first, then contact FTUK live chat to claim the free account.
+60% Off Instant accounts from $5K to $200K, with the saving auto-applied.
 
 **Is a discount code needed at checkout?**
 
-No. The 50% saving is auto-applied, so confirm the reduced total before paying.
+No. The saving is auto-applied, so the reduced total should show in the order summary.
 
-**What payout and consistency terms apply?**
+**What does the $100K Instant account cost?**
 
-FTUK states on-demand payouts at up to 90% profit split and Instant PRO carries no consistency rule.
+$479.60, down from a $1,199.00 list price, a saving of $719.40.
 
-**Which platform and locations apply?**
+**Is an end date stated?**
 
-Trading runs on MT5 and the United States is unavailable.
+No. No end date is stated, so live checkout terms should be checked before paying.
 
-**When does the Christmas offer end?**
+**Does the promotion change trading rules?**
 
-No end date is stated, so check the live checkout total before entering.
+The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
+
+**What is the Trustpilot rating?**
+
+3.9/5 from 815 reviews as of December 2026.
 
 ## Deals (last 2 months, newest first)
 
@@ -96,6 +95,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | FTUK Instant 60% Off Auto-Applied Pricing | 60% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-60-off-auto-applied/ |
 | 2026-12-22 | FTUK Christmas 50% Off Instant and Instant PRO | 50% Off | Limited time | Christmas | - | https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-50-off-instant-instant-pro-free-account/ |
 | 2026-12-19 | FTUK Instant Funding 45% Off Every Size | 45% Off | Limited time | - | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-funding-45-off-every-size/ |
 | 2026-12-15 | FTUK Pre-Christmas 50% Off Instant and PRO | 50% Off | 2026-12-18 (ended) | Christmas | - | https://propfirmdiscount.com/deals/ftuk/ftuk-pre-christmas-50-off-instant-pro/ |
