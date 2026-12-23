@@ -1,151 +1,149 @@
-# AquaFunded Discount Code
+# AquaFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-Browse 75 tracked AquaFunded promotions (60 with promo codes) — including discount code PFD for 35% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+AquaFunded's Forex/CFD range is laid out here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Instant Standard, Pro and Flex accounts sit beside One Step Standard, Flex and Turbo and Two Step Standard, Pro and Elite evaluations, letting traders compare entry fee against profit target, drawdown, consistency, profit split and payout timing for each route. Current deals and discount codes are listed on the separate AquaFunded deals page.
 
-> AquaFunded's Forex/CFD range is laid out here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Instant Standard, Pro and Flex accounts sit beside One Step Standard, Flex and Turbo and Two Step Standard, Pro and Elite evaluations, letting traders compare entry fee against profit target, drawdown, consistency, profit split and payout timing for each route. Current deals and discount codes are listed on the separate AquaFunded deals page.
+> **Verified AquaFunded Discount Code:** Enter standing code **PFD** at checkout for **35% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/aquafunded.
 
-- Discount code: PFD
-- Discount: 35% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: AquaFunded
+- Status: Active Prop Firm
+- Standing discount code: PFD
+- Discount: 35% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/aquafunded
 - Deal last verified: 2026-12-23
 - Trustpilot score: 1.8/5 (1204 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
 - Address: Dubai silicon Oasis, DDP, Building A2, Dubai , Dubai , U.A.E.
 - Market type: Forex/CFD, Perps
-- Active deal url: https://propfirmdiscount.com/go/aquafunded
-- Firm page: https://propfirmdiscount.com/prop-firm/aquafunded/
-- Deals hub: https://propfirmdiscount.com/deals/aquafunded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/aquafunded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/aquafunded/ (markdown: https://propfirmdiscount.com/deals/aquafunded/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## AquaFunded challenge account pricing
+## AquaFunded challenge pricing & trading rules
 
-The AquaFunded discount code PFD offers 35% off eligible accounts. Select your account type and size below to view the discounted price.
+The AquaFunded discount code PFD offers 35% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/aquafunded.
 
 The pricing table covers 73 account options across Forex/CFD and Perps markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | Instant Standard | $2.5K | $30 | $19.50 | 35% off | PFD |
-| Forex/CFD | Instant Standard | $5K | $52 | $33.80 | 35% off | PFD |
-| Forex/CFD | Instant Standard | $10K | $78 | $50.70 | 35% off | PFD |
-| Forex/CFD | Instant Standard | $25K | $172 | $111.80 | 35% off | PFD |
-| Forex/CFD | Instant Standard | $50K | $278 | $180.70 | 35% off | PFD |
-| Forex/CFD | Instant Standard | $100K | $505 | $328.25 | 35% off | PFD |
-| Forex/CFD | Instant Standard | $200K | $852 | $553.80 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $2.5K | $33 | $21.45 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $5K | $60 | $39 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $10K | $86 | $55.90 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $25K | $185 | $120.25 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $50K | $305 | $198.25 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $100K | $560 | $364 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $200K | $905 | $588.25 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $300K | $1,465 | $952.25 | 35% off | PFD |
-| Forex/CFD | Instant Pro | $400K | $1,865 | $1,212.25 | 35% off | PFD |
-| Forex/CFD | One Step Standard | $5K | $57 | $37.05 | 35% off | PFD |
-| Forex/CFD | One Step Standard | $10K | $96 | $62.40 | 35% off | PFD |
-| Forex/CFD | One Step Standard | $25K | $194 | $126.10 | 35% off | PFD |
-| Forex/CFD | One Step Standard | $50K | $281 | $182.65 | 35% off | PFD |
-| Forex/CFD | One Step Standard | $100K | $453 | $294.45 | 35% off | PFD |
-| Forex/CFD | One Step Standard | $200K | $875 | $568.75 | 35% off | PFD |
-| Forex/CFD | One Step Flex | $5K | $64 | $41.60 | 35% off | PFD |
-| Forex/CFD | One Step Flex | $10K | $107 | $69.55 | 35% off | PFD |
-| Forex/CFD | One Step Flex | $25K | $205 | $133.25 | 35% off | PFD |
-| Forex/CFD | One Step Flex | $50K | $300 | $195 | 35% off | PFD |
-| Forex/CFD | One Step Flex | $100K | $481 | $312.65 | 35% off | PFD |
-| Forex/CFD | Two Step Standard | $5K | $30 | $19.50 | 35% off | PFD |
-| Forex/CFD | Two Step Standard | $10K | $76 | $49.40 | 35% off | PFD |
-| Forex/CFD | Two Step Standard | $25K | $142 | $92.30 | 35% off | PFD |
-| Forex/CFD | Two Step Standard | $50K | $300 | $195 | 35% off | PFD |
-| Forex/CFD | Two Step Standard | $100K | $472 | $306.80 | 35% off | PFD |
-| Forex/CFD | Two Step Standard | $200K | $860 | $559 | 35% off | PFD |
-| Forex/CFD | Two Step Pro | $5K | $23 | $14.95 | 35% off | PFD |
-| Forex/CFD | Two Step Pro | $10K | $39 | $25.35 | 35% off | PFD |
-| Forex/CFD | Two Step Pro | $25K | $71 | $46.15 | 35% off | PFD |
-| Forex/CFD | Two Step Pro | $50K | $143 | $92.95 | 35% off | PFD |
-| Forex/CFD | Two Step Pro | $100K | $279 | $181.35 | 35% off | PFD |
-| Forex/CFD | Two Step Pro | $200K | $559 | $363.35 | 35% off | PFD |
-| Forex/CFD | Two Step Elite | $5K | $28 | $18.20 | 35% off | PFD |
-| Forex/CFD | Two Step Elite | $10K | $53 | $34.45 | 35% off | PFD |
-| Forex/CFD | Two Step Elite | $25K | $110 | $71.50 | 35% off | PFD |
-| Forex/CFD | Two Step Elite | $50K | $238 | $154.70 | 35% off | PFD |
-| Forex/CFD | Two Step Elite | $100K | $393 | $255.45 | 35% off | PFD |
-| Forex/CFD | Instant Flex | $5K | $119 | $77.35 | 35% off | PFD |
-| Forex/CFD | Instant Flex | $10K | $225 | $146.25 | 35% off | PFD |
-| Forex/CFD | Instant Flex | $25K | $439 | $285.35 | 35% off | PFD |
-| Forex/CFD | Instant Flex | $50K | $625 | $406.25 | 35% off | PFD |
-| Forex/CFD | Instant Flex | $100K | $999 | $649.35 | 35% off | PFD |
-| Forex/CFD | One Step Turbo | $5K | $29 | $18.85 | 35% off | PFD |
-| Forex/CFD | One Step Turbo | $10K | $44 | $28.60 | 35% off | PFD |
-| Forex/CFD | One Step Turbo | $25K | $89 | $57.85 | 35% off | PFD |
-| Forex/CFD | One Step Turbo | $50K | $179 | $116.35 | 35% off | PFD |
-| Forex/CFD | One Step Turbo | $100K | $359 | $233.35 | 35% off | PFD |
-| Forex/CFD | One Step Turbo | $200K | $649 | $421.85 | 35% off | PFD |
-| Perps | Standard \| 1-Step | $5K | $41 | $26.65 | 35% off | PFD |
-| Perps | Standard \| 1-Step | $10K | $79 | $51.35 | 35% off | PFD |
-| Perps | Standard \| 1-Step | $25K | $191 | $124.15 | 35% off | PFD |
-| Perps | Standard \| 1-Step | $50K | $374 | $243.10 | 35% off | PFD |
-| Perps | Standard \| 1-Step | $100K | $733 | $476.45 | 35% off | PFD |
-| Perps | Turbo \| 1-Step | $5K | $25 | $16.25 | 35% off | PFD |
-| Perps | Turbo \| 1-Step | $10K | $49 | $31.85 | 35% off | PFD |
-| Perps | Turbo \| 1-Step | $25K | $115 | $74.75 | 35% off | PFD |
-| Perps | Turbo \| 1-Step | $50K | $219 | $142.35 | 35% off | PFD |
-| Perps | Turbo \| 1-Step | $100K | $419 | $272.35 | 35% off | PFD |
-| Perps | Instant | $5K | $150 | $97.50 | 35% off | PFD |
-| Perps | Instant | $10K | $300 | $195 | 35% off | PFD |
-| Perps | Instant | $25K | $750 | $487.50 | 35% off | PFD |
-| Perps | Instant | $50K | $1,500 | $975 | 35% off | PFD |
-| Perps | Instant One-Rule | $5K | $163 | $105.95 | 35% off | PFD |
-| Perps | Instant One-Rule | $10K | $325 | $211.25 | 35% off | PFD |
-| Perps | Instant One-Rule | $25K | $813 | $528.45 | 35% off | PFD |
-| Perps | Instant One-Rule | $50K | $1,625 | $1,056.25 | 35% off | PFD |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Forex/CFD | Instant Standard | $2.5K | $30 | $19.50 | 35% off | PFD | - Cheapest Instant.- Built for Flexibility.- One-Time Payment. |
+| Forex/CFD | Instant Standard | $5K | $52 | $33.80 | 35% off | PFD | - Cheapest Instant.- Built for Flexibility.- One-Time Payment. |
+| Forex/CFD | Instant Standard | $10K | $78 | $50.70 | 35% off | PFD | - Cheapest Instant.- Built for Flexibility.- One-Time Payment. |
+| Forex/CFD | Instant Standard | $25K | $172 | $111.80 | 35% off | PFD | - Cheapest Instant.- Built for Flexibility.- One-Time Payment. |
+| Forex/CFD | Instant Standard | $50K | $278 | $180.70 | 35% off | PFD | - Cheapest Instant.- Built for Flexibility.- One-Time Payment. |
+| Forex/CFD | Instant Standard | $100K | $505 | $328.25 | 35% off | PFD | - Cheapest Instant.- Built for Flexibility.- One-Time Payment. |
+| Forex/CFD | Instant Standard | $200K | $852 | $553.80 | 35% off | PFD | - Cheapest Instant.- Built for Flexibility.- One-Time Payment. |
+| Forex/CFD | Instant Pro | $2.5K | $33 | $21.45 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $5K | $60 | $39 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $10K | $86 | $55.90 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $25K | $185 | $120.25 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $50K | $305 | $198.25 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $100K | $560 | $364 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $200K | $905 | $588.25 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $300K | $1,465 | $952.25 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Pro | $400K | $1,865 | $1,212.25 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | One Step Standard | $5K | $57 | $37.05 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Standard | $10K | $96 | $62.40 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Standard | $25K | $194 | $126.10 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Standard | $50K | $281 | $182.65 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Standard | $100K | $453 | $294.45 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Standard | $200K | $875 | $568.75 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Flex | $5K | $64 | $41.60 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Flex | $10K | $107 | $69.55 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Flex | $25K | $205 | $133.25 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Flex | $50K | $300 | $195 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Flex | $100K | $481 | $312.65 | 35% off | PFD | - One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Standard | $5K | $30 | $19.50 | 35% off | PFD | - Classic 2-step model- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Standard | $10K | $76 | $49.40 | 35% off | PFD | - Classic 2-step model- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Standard | $25K | $142 | $92.30 | 35% off | PFD | - Classic 2-step model- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Standard | $50K | $300 | $195 | 35% off | PFD | - Classic 2-step model- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Standard | $100K | $472 | $306.80 | 35% off | PFD | - Classic 2-step model- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Standard | $200K | $860 | $559 | 35% off | PFD | - Classic 2-step model- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Pro | $5K | $23 | $14.95 | 35% off | PFD | - Cheapest 2 Step- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Pro | $10K | $39 | $25.35 | 35% off | PFD | - Cheapest 2 Step- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Pro | $25K | $71 | $46.15 | 35% off | PFD | - Cheapest 2 Step- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Pro | $50K | $143 | $92.95 | 35% off | PFD | - Cheapest 2 Step- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Pro | $100K | $279 | $181.35 | 35% off | PFD | - Cheapest 2 Step- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Pro | $200K | $559 | $363.35 | 35% off | PFD | - Cheapest 2 Step- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Elite | $5K | $28 | $18.20 | 35% off | PFD | - Built for flexibility.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Elite | $10K | $53 | $34.45 | 35% off | PFD | - Built for flexibility.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Elite | $25K | $110 | $71.50 | 35% off | PFD | - Built for flexibility.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Elite | $50K | $238 | $154.70 | 35% off | PFD | - Built for flexibility.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Two Step Elite | $100K | $393 | $255.45 | 35% off | PFD | - Built for flexibility.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | Instant Flex | $5K | $119 | $77.35 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Flex | $10K | $225 | $146.25 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Flex | $25K | $439 | $285.35 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Flex | $50K | $625 | $406.25 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | Instant Flex | $100K | $999 | $649.35 | 35% off | PFD | - One-time fee. One-Time Payment. |
+| Forex/CFD | One Step Turbo | $5K | $29 | $18.85 | 35% off | PFD | - Cheapest 1 Step.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Turbo | $10K | $44 | $28.60 | 35% off | PFD | - Cheapest 1 Step.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Turbo | $25K | $89 | $57.85 | 35% off | PFD | - Cheapest 1 Step.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Turbo | $50K | $179 | $116.35 | 35% off | PFD | - Cheapest 1 Step.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Turbo | $100K | $359 | $233.35 | 35% off | PFD | - Cheapest 1 Step.- One-time fee • 100% refundable. One-Time Payment. |
+| Forex/CFD | One Step Turbo | $200K | $649 | $421.85 | 35% off | PFD | - Cheapest 1 Step.- One-time fee • 100% refundable. One-Time Payment. |
+| Perps | Standard \| 1-Step | $5K | $41 | $26.65 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Standard \| 1-Step | $10K | $79 | $51.35 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Standard \| 1-Step | $25K | $191 | $124.15 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Standard \| 1-Step | $50K | $374 | $243.10 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Standard \| 1-Step | $100K | $733 | $476.45 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Turbo \| 1-Step | $5K | $25 | $16.25 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Turbo \| 1-Step | $10K | $49 | $31.85 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Turbo \| 1-Step | $25K | $115 | $74.75 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Turbo \| 1-Step | $50K | $219 | $142.35 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Turbo \| 1-Step | $100K | $419 | $272.35 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. One-step evaluation on live Hyperliquid prices. 80% profit split (90% split add-on +20%); no time limit, no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant | $5K | $150 | $97.50 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices. Sold in $500 steps from $2,500 to $50,000; one-time fee 3% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant | $10K | $300 | $195 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices. Sold in $500 steps from $2,500 to $50,000; one-time fee 3% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant | $25K | $750 | $487.50 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices. Sold in $500 steps from $2,500 to $50,000; one-time fee 3% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant | $50K | $1,500 | $975 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices. Sold in $500 steps from $2,500 to $50,000; one-time fee 3% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant One-Rule | $5K | $163 | $105.95 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices, with one rule: the max drawdown (no daily loss limit). Sold in $500 steps from $5,000 to $50,000; one-time fee about 3.25% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant One-Rule | $10K | $325 | $211.25 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices, with one rule: the max drawdown (no daily loss limit). Sold in $500 steps from $5,000 to $50,000; one-time fee about 3.25% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant One-Rule | $25K | $813 | $528.45 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices, with one rule: the max drawdown (no daily loss limit). Sold in $500 steps from $5,000 to $50,000; one-time fee about 3.25% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
+| Perps | Instant One-Rule | $50K | $1,625 | $1,056.25 | 35% off | PFD | AquaPerps (aquaperps.com) by AquaFunded. Instant funded account (no evaluation) on live Hyperliquid prices, with one rule: the max drawdown (no daily loss limit). Sold in $500 steps from $5,000 to $50,000; one-time fee about 3.25% of account size. 80% profit split (90% split add-on +25%); no minimum trading days, no consistency rule. Payouts in USDC, 3% withdrawal fee. · - One-time fee. One-Time Payment. |
 
-## Current deal: AquaFunded Perps Launch 40% Off Founding Entry
+### AquaFunded evaluation rules by program
 
-- Deal last verified: 2026-12-23
-- Deal ends: 2026-12-25
-- Discount: 40% Off
-- Applied to: AquaFunded Perps founding launch entry, 170+ assets
-- Event: Flash Sale
-- Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/
+- **Forex/CFD — Instant Standard (e.g. $2.5K)**
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% trailing · Min Trading Days: 5 · Consistency Rule: 15% · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Forex/CFD — Instant Pro (e.g. $2.5K)**
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 5 · Consistency Rule: 20% · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Forex/CFD — One Step Standard (e.g. $100K)**
+  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 3 · Consistency Rule: None · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 3 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Forex/CFD — One Step Flex (e.g. $100K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 12% static · Min Trading Days: None · Consistency Rule: None · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 12% static · Min Trading Days: 3 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Forex/CFD — Two Step Standard (e.g. $100K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 8% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 8% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 8% static · Min Trading Days: 3 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Forex/CFD — Two Step Pro (e.g. $100K)**
+  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% trailing · Min Trading Days: None · Consistency Rule: None · Leverage: 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% trailing · Min Trading Days: None · Consistency Rule: None · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% trailing · Min Trading Days: 3 · Consistency Rule: 50% · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Forex/CFD — Two Step Elite (e.g. $100K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 12% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 12% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 12% static · Min Trading Days: 3 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Forex/CFD — Instant Flex (e.g. $5K)**
+  - Performance Rules: Daily Drawdown: 2% · Max Drawdown: 4% trailing · Min Trading Days: 7 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: 5% of initial balance per reward · Leverage: 1:50
+- **Forex/CFD — One Step Turbo (e.g. $5K)**
+  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 4% · Max Drawdown: 6% trailing · Min Trading Days: None · Consistency Rule: 50% · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 6% trailing · Min Trading Days: 3 · Consistency Rule: 50% · Profit Split: 90% · First Payout: 14 days after first funded trade · Payout Cap: First 2 rewards capped at 10,000 USD on 100K+ accounts; none after · Leverage: 1:50
+- **Perps — Standard \| 1-Step (e.g. $5K)**
+  - Challenge Rules: Consistency: None · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 5% (Fixed, equity-based) · Min Trading Days: None · Profit Split: 80% (90% add-on +20%) · First Payout: Anytime (min payout 1% of account size) · Leverage: Up to 1:25 (FX 25x; BTC/ETH/gold/indices 10x)
+  - Performance Rules: Consistency: None · Payout Cap: No payout cap stated (max 5 accounts / $200K total) · Daily Drawdown: 3% · Max Drawdown: 5% (Fixed, equity-based) · Min Trading Days: None · Profit Split: 80% (90% add-on +20%) · First Payout: Anytime (min payout 1% of account size) · Leverage: Up to 1:25 (FX 25x; BTC/ETH/gold/indices 10x)
+- **Perps — Turbo \| 1-Step (e.g. $5K)**
+  - Challenge Rules: Consistency: None · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (Fixed, equity-based) · Min Trading Days: None · Profit Split: 80% (90% add-on +20%) · First Payout: Anytime (min payout 1% of account size) · Leverage: Up to 1:25 (FX 25x; BTC/ETH/gold/indices 10x)
+  - Performance Rules: Consistency: None · Payout Cap: No payout cap stated (max 5 accounts / $200K total) · Daily Drawdown: 3% · Max Drawdown: 3% (Fixed, equity-based) · Min Trading Days: None · Profit Split: 80% (90% add-on +20%) · First Payout: Anytime (min payout 1% of account size) · Leverage: Up to 1:25 (FX 25x; BTC/ETH/gold/indices 10x)
+- **Perps — Instant (e.g. $5K)**
+  - Performance Rules: Consistency: None · Payout Cap: No payout cap stated (max 5 accounts / $200K total) · Daily Drawdown: 2% · Max Drawdown: 5% (Fixed, equity-based) · Min Trading Days: None · Profit Split: 80% (90% add-on +25%) · First Payout: Anytime (min payout $50) · Leverage: Up to 1:25 (FX 25x; BTC/ETH/gold/indices 10x)
+- **Perps — Instant One-Rule (e.g. $5K)**
+  - Performance Rules: Consistency: None · Payout Cap: No payout cap stated (max 5 accounts / $200K total) · Daily Drawdown: None · Max Drawdown: 3% (Fixed, equity-based) · Min Trading Days: None · Profit Split: 80% (90% add-on +25%) · First Payout: Anytime (min payout $50) · Leverage: Up to 1:25 (FX 25x; BTC/ETH/gold/indices 10x)
 
-## AquaFunded deal FAQ
+## AquaFunded active promotions & deal ledger
 
-**What does the AquaFunded Perps launch offer cover?**
-
-40% Off launch entry reserved for founding traders.
-
-**Is a code needed?**
-
-No. The launch pricing needs no discount code to enter, so the reduced total should be confirmed at checkout.
-
-**Which markets are stated?**
-
-Crypto, stocks, gold, indices, forex and more, across 170+ assets.
-
-**What split is stated?**
-
-Up to 90% profit split, with exact conditions confirmed at checkout.
-
-**What is the Trustpilot rating?**
-
-1.8/5 from 1,204 reviews as of December 2026.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-12-23 | AquaFunded Perps Launch 40% Off Founding Entry | 40% Off | 2026-12-25 | Flash Sale | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/ |
-| 2026-12-21 | AquaFunded Door 7 40% Off Futures Accounts | 40% Off | 2026-12-21 (ended) | Christmas | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-door-7-40-off-futures-accounts/ |
-| 2026-12-16 | AquaFunded $2.5K Instant Account for $10 Flash Sale | Only $10 | 2026-12-17 (ended) | Christmas | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/ |
-| 2026-12-15 | AquaFunded Christmas 35% Off Every Account | 35% Off | Ended | Christmas | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/ |
-| 2026-12-11 | AquaFunded 3rd Anniversary: 30% Off Every Account | 30% Off | 2026-12-14 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/ |
-| 2026-11-30 | AquaFunded 35% Off CFD Accounts This Week | 35% Off | Ended | Cyber Monday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/ |
-| 2026-11-30 | AquaFunded Cyber Monday: 35% Off All Accounts | 35% Off | Ended | Cyber Monday | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/ |
-| 2026-11-26 | AquaFunded Thanksgiving: 40% Off Every Account | 40% Off | Ended | Thanksgiving | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/ |
-| 2026-11-24 | AquaFunded Mega Sale: 40% Off Every Account | 40% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-mega-sale-40-off-every-account/ |
-| 2026-11-17 | AquaFunded Black Friday: 35% Off Every Account | 35% Off | Ended | Black Friday | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/ |
-| 2026-11-06 | AquaFunded Honor Sale: 25% Off + 150% CFD Refund | 25% Off | Ended | - | - | https://propfirmdiscount.com/deals/aquafunded/aquafunded-honor-sale-25-off/ |
+- Evergreen standing code: **PFD** (35% off) — claim at https://propfirmdiscount.com/go/aquafunded
+- Latest live campaign: [AquaFunded Perps Launch 40% Off Founding Entry](https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/) — 40% Off (ends: 2026-12-25)
+- Full AquaFunded campaign history (75 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/aquafunded/ (markdown mirror: https://propfirmdiscount.com/deals/aquafunded/md)

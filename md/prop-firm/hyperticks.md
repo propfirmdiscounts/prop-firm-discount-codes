@@ -1,63 +1,94 @@
-# HyperTicks Discount Code
+# HyperTicks Profile, Challenge Rules, Fees & Trader Reviews
 
-HyperTicks has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+HyperTicks covers Forex/CFD, futures and perpetuals under one roof, so this profile organises company information, contact details, trader reviews and regular challenge fees by market, account type and size. One-step, two-step, Beginner and instant routes including Hyper Instant and Instant Plus each carry per-plan profit target, drawdown, consistency and payout rules to compare. Check the separate HyperTicks deals page for whether anything is currently tracked.
 
-> HyperTicks covers Forex/CFD, futures and perpetuals under one roof, so this profile organises company information, contact details, trader reviews and regular challenge fees by market, account type and size. One-step, two-step, Beginner and instant routes including Hyper Instant and Instant Plus each carry per-plan profit target, drawdown, consistency and payout rules to compare. Check the separate HyperTicks deals page for whether anything is currently tracked.
+> **Official HyperTicks Registration & Active Offers:** https://propfirmdiscount.com/go/hyperticks
 
 - Prop firm: HyperTicks
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/hyperticks
 - Deal last verified: none yet
 - Official web: hyperticks.com
 - Market type: Forex/CFD, Futures, Perps
-- Active deal url: https://propfirmdiscount.com/go/hyperticks
-- Firm page: https://propfirmdiscount.com/prop-firm/hyperticks/
-- Deals hub: https://propfirmdiscount.com/deals/hyperticks/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/hyperticks/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/hyperticks/ (markdown: https://propfirmdiscount.com/deals/hyperticks/md)
 
-## HyperTicks challenge account pricing
+## HyperTicks challenge pricing & trading rules
 
-Compare every HyperTicks challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every HyperTicks challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hyperticks.
 
 The pricing table covers 37 account options across Forex/CFD, Futures and Perps markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step | $5K | $90 | - | - | No code required — discount via link |
-| Forex/CFD | 1 Step | $10K | $136 | - | - | No code required — discount via link |
-| Forex/CFD | 1 Step | $25K | $318 | - | - | No code required — discount via link |
-| Forex/CFD | 1 Step | $50K | $490 | - | - | No code required — discount via link |
-| Forex/CFD | 1 Step | $100K | $798 | - | - | No code required — discount via link |
-| Forex/CFD | 2 Step | $5K | $78 | - | - | No code required — discount via link |
-| Forex/CFD | 2 Step | $10K | $118 | - | - | No code required — discount via link |
-| Forex/CFD | 2 Step | $25K | $258 | - | - | No code required — discount via link |
-| Forex/CFD | 2 Step | $50K | $438 | - | - | No code required — discount via link |
-| Forex/CFD | 2 Step | $100K | $698 | - | - | No code required — discount via link |
-| Forex/CFD | Instant Plus | $5K | $158 | - | - | No code required — discount via link |
-| Forex/CFD | Instant Plus | $10K | $298 | - | - | No code required — discount via link |
-| Forex/CFD | Instant Plus | $25K | $490 | - | - | No code required — discount via link |
-| Forex/CFD | Instant Plus | $50K | $900 | - | - | No code required — discount via link |
-| Forex/CFD | Instant Plus | $100K | $1,600 | - | - | No code required — discount via link |
-| Forex/CFD | Hyper Instant | $5K | $158 | - | - | No code required — discount via link |
-| Forex/CFD | Hyper Instant | $10K | $298 | - | - | No code required — discount via link |
-| Forex/CFD | Hyper Instant | $25K | $598 | - | - | No code required — discount via link |
-| Forex/CFD | Hyper Instant | $50K | $998 | - | - | No code required — discount via link |
-| Forex/CFD | Hyper Instant | $100K | $1,500 | - | - | No code required — discount via link |
-| Futures | Beginner | $25K | $116 | - | - | No code required — discount via link |
-| Futures | Beginner | $50K | $156 | - | - | No code required — discount via link |
-| Futures | Beginner | $100K | $278 | - | - | No code required — discount via link |
-| Futures | Instant Flex | $25K | $458 | - | - | No code required — discount via link |
-| Futures | Instant Flex | $50K | $760 | - | - | No code required — discount via link |
-| Futures | Instant Pro Plus | $25K | $400 | - | - | No code required — discount via link |
-| Futures | Instant Pro Plus | $50K | $700 | - | - | No code required — discount via link |
-| Futures | Instant Pro Plus | $100K | $958 | - | - | No code required — discount via link |
-| Perps | Beginner | $5K | $38 | - | - | No code required — discount via link |
-| Perps | Beginner | $10K | $78 | - | - | No code required — discount via link |
-| Perps | Beginner | $20K | $156 | - | - | No code required — discount via link |
-| Perps | 1-Step | $5K | $68 | - | - | No code required — discount via link |
-| Perps | 1-Step | $10K | $138 | - | - | No code required — discount via link |
-| Perps | 1-Step | $20K | $258 | - | - | No code required — discount via link |
-| Perps | 1-Step Plus | $5K | $78 | - | - | No code required — discount via link |
-| Perps | 1-Step Plus | $10K | $158 | - | - | No code required — discount via link |
-| Perps | 1-Step Plus | $20K | $298 | - | - | No code required — discount via link |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Forex/CFD | 1 Step | $5K | $90 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1 Step | $10K | $136 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1 Step | $25K | $318 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1 Step | $50K | $490 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1 Step | $100K | $798 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2 Step | $5K | $78 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2 Step | $10K | $118 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2 Step | $25K | $258 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2 Step | $50K | $438 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2 Step | $100K | $698 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Instant Plus | $5K | $158 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Instant Plus | $10K | $298 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Instant Plus | $25K | $490 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Instant Plus | $50K | $900 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Instant Plus | $100K | $1,600 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Hyper Instant | $5K | $158 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Hyper Instant | $10K | $298 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Hyper Instant | $25K | $598 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Hyper Instant | $50K | $998 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | Hyper Instant | $100K | $1,500 | - | - | No code required — discount via link | One-Time Payment. |
+| Futures | Beginner | $25K | $116 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Futures | Beginner | $50K | $156 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Futures | Beginner | $100K | $278 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Futures | Instant Flex | $25K | $458 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Futures | Instant Flex | $50K | $760 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Futures | Instant Pro Plus | $25K | $400 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Futures | Instant Pro Plus | $50K | $700 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Futures | Instant Pro Plus | $100K | $958 | - | - | No code required — discount via link | Standard account type (official default). No Activation Fee. One-Time Payment. |
+| Perps | Beginner | $5K | $38 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | Beginner | $10K | $78 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | Beginner | $20K | $156 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | 1-Step | $5K | $68 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | 1-Step | $10K | $138 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | 1-Step | $20K | $258 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | 1-Step Plus | $5K | $78 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | 1-Step Plus | $10K | $158 | - | - | No code required — discount via link | One-Time Payment. |
+| Perps | 1-Step Plus | $20K | $298 | - | - | No code required — discount via link | One-Time Payment. |
 
-## Deals (last 2 months, newest first)
+### HyperTicks evaluation rules by program
 
-- No deals published for HyperTicks yet. New promotions appear here first — check back soon.
+- **Forex/CFD — 1 Step (e.g. $5K)**
+  - Challenge Rules: Profit Target: 7% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50
+  - Performance Rules: Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Consistency: None · Profit Split: 80% · First Payout: Bi-weekly · Leverage: 1:50
+- **Forex/CFD — 2 Step (e.g. $5K)**
+  - Phase 1: Profit Target: 6% · Daily Drawdown: 4% (Static) · Max Drawdown: 8% (Static) · Min Trading Days: 5 · Consistency: None · Leverage: 1:50
+  - Phase 2: Profit Target: 7% · Daily Drawdown: 4% (Static) · Max Drawdown: 8% (Static) · Min Trading Days: 5 · Consistency: None · Leverage: 1:50
+  - Performance Rules: Daily Drawdown: 4% (Static) · Max Drawdown: 8% (Static) · Consistency: None · Profit Split: 80% · First Payout: Bi-weekly · Leverage: 1:50
+- **Forex/CFD — Instant Plus (e.g. $5K)**
+  - Performance Rules: Profit Target: 6% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Consistency: 20% · Profit Split: 80% · First Payout: On Demand · Leverage: 1:50
+- **Forex/CFD — Hyper Instant (e.g. $5K)**
+  - Performance Rules: Profit Target: None · Daily Drawdown: 3% (EOD Trailing) · Max Drawdown: 6% (EOD Trailing) · Consistency: None · Profit Split: 80% · First Payout: On Demand · Leverage: 1:50
+- **Futures — Beginner (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: $500 (EOD, soft breach) · Max Drawdown: $1,000 (EOD) · Consistency: 35% · Leverage: 1 Mini / 10 Micros
+  - Performance Rules: Daily Drawdown: $500 (EOD, soft breach) · Max Drawdown: $1,000 (EOD) · Min Trading Days: 5 winning days · Consistency: 40% · Profit Split: 90% · First Payout: On-Demand (5 winning days of $100+) · Payout Cap: $800 flat · Leverage: 1 Mini / 5 Micros
+- **Futures — Instant Flex (e.g. $25K)**
+  - Performance Rules: Profit Target: $850 (buffer) · Daily Drawdown: None · Max Drawdown: $750 (Intraday Trailing) · Min Trading Days: 6 profitable days · Consistency: None · Profit Split: 90% · First Payout: After 6 profitable days ($200+ each) · Payout Cap: $1,000 per request · Leverage: 2 Minis / 20 Micros
+- **Futures — Instant Pro Plus (e.g. $25K)**
+  - Performance Rules: Profit Target: None · Daily Drawdown: $625 (soft breach) · Max Drawdown: $1,000 (EOD) · Min Trading Days: 9 winning days · Consistency: None · Profit Split: 90% · First Payout: On-Demand (after 9 winning days) · Payout Cap: $1,100 per request · Leverage: 2 Minis / 20 Micros
+- **Perps — Beginner (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 3% (Static) · Min Trading Days: None · Consistency: 40% (challenge only) · Leverage: FX up to 50x; Indices 20x; Gold 10x; Crypto 8x
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 3% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 80% to 90% (90% from 6th reward) · First Payout: Any day (1% above starting balance; 50 USD minimum) · Payout Cap: None · Leverage: FX up to 50x; Indices 20x; Gold 10x; Crypto 8x
+- **Perps — 1-Step (e.g. $5K)**
+  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (Static) · Min Trading Days: None · Consistency: None · Leverage: FX up to 50x; Indices 20x; Gold 10x; Crypto 8x
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 3% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 80% to 90% (90% from 6th reward) · First Payout: Any day (1% above starting balance; 50 USD minimum) · Payout Cap: None · Leverage: FX up to 50x; Indices 20x; Gold 10x; Crypto 8x
+- **Perps — 1-Step Plus (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 5% (Static) · Min Trading Days: None · Consistency: None · Leverage: FX up to 50x; Indices 20x; Gold 10x; Crypto 8x
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 80% to 90% (90% from 6th reward) · First Payout: Any day (1% above starting balance; 50 USD minimum) · Payout Cap: None · Leverage: FX up to 50x; Indices 20x; Gold 10x; Crypto 8x
+
+## HyperTicks active promotions & deal ledger
+
+- Full HyperTicks campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/hyperticks/ (markdown mirror: https://propfirmdiscount.com/deals/hyperticks/md)

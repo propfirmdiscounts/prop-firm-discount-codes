@@ -1,41 +1,53 @@
-# Legend Capital Discount Code
+# Legend Capital Profile, Challenge Rules, Fees & Trader Reviews
 
-Legend Capital has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Legend Capital is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Legend Capital Registration & Active Offers:** https://propfirmdiscount.com/go/legend-capital
 
 - Prop firm: Legend Capital
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/legend-capital
 - Deal last verified: none yet
 - Official web: legend.trade
 - Market type: Perps
-- Active deal url: https://propfirmdiscount.com/go/legend-capital
-- Firm page: https://propfirmdiscount.com/prop-firm/legend-capital/
-- Deals hub: https://propfirmdiscount.com/deals/legend-capital/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/legend-capital/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/legend-capital/ (markdown: https://propfirmdiscount.com/deals/legend-capital/md)
 
-## Legend Capital challenge account pricing
+## Legend Capital challenge pricing & trading rules
 
-Compare every Legend Capital challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Legend Capital challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/legend-capital.
 
 The pricing table covers 17 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Classic | $5K | $60 | - | - | No code required — discount via link |
-| Classic | $10K | $110 | - | - | No code required — discount via link |
-| Classic | $25K | $275 | - | - | No code required — discount via link |
-| Classic | $50K | $495 | - | - | No code required — discount via link |
-| Classic | $100K | $1,000 | - | - | No code required — discount via link |
-| Classic | $200K | $2,000 | - | - | No code required — discount via link |
-| Flex | $2.5K | $13 | - | - | No code required — discount via link |
-| Flex | $5K | $26 | - | - | No code required — discount via link |
-| Flex | $10K | $65 | - | - | No code required — discount via link |
-| Flex | $25K | $130 | - | - | No code required — discount via link |
-| Flex | $50K | $260 | - | - | No code required — discount via link |
-| Instant | $0.5K | $10 | - | - | No code required — discount via link |
-| Instant | $1K | $25 | - | - | No code required — discount via link |
-| Instant | $2.5K | $100 | - | - | No code required — discount via link |
-| Instant | $5K | $200 | - | - | No code required — discount via link |
-| Instant | $10K | $400 | - | - | No code required — discount via link |
-| Instant | $25K | $1,000 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Classic | $5K | $60 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $10K | $110 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $25K | $275 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $50K | $495 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $100K | $1,000 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $200K | $2,000 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Flex | $2.5K | $13 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $5K | $26 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $10K | $65 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $25K | $130 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $50K | $260 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Instant | $0.5K | $10 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $1K | $25 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $2.5K | $100 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $5K | $200 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $10K | $400 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $25K | $1,000 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
 
-## Deals (last 2 months, newest first)
+### Legend Capital evaluation rules by program
 
-- No deals published for Legend Capital yet. New promotions appear here first — check back soon.
+- **Classic (e.g. $5K)**
+  - Challenge Rules: Consistency: Not published on official site · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On request, minimum $10 · Leverage: Per-market caps · Payout Cap: $5,000 gross rolling 24h
+- **Flex (e.g. $2.5K)**
+  - Challenge Rules: Consistency: 40% · Profit Target: 5% · Daily Drawdown: 2.4% soft limit · Max Drawdown: 4% EOD Trailing · Min Trading Days: 5 profitable days for payout · Profit Split: 90% · First Payout: After 5 profitable days · Leverage: Per-market caps · Payout Cap: 4% of starting balance
+- **Instant (e.g. $0.5K)**
+  - Challenge Rules: Consistency: None · Profit Target: None · Daily Drawdown: None · Max Drawdown: $10 loss allowance · Min Trading Days: None · Profit Split: 95% · First Payout: Anytime on-chain · Leverage: Per-market caps · Payout Cap: Not published on official site
+
+## Legend Capital active promotions & deal ledger
+
+- Full Legend Capital campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/legend-capital/ (markdown mirror: https://propfirmdiscount.com/deals/legend-capital/md)

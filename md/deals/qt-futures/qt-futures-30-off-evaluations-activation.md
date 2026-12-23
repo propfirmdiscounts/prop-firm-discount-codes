@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: QT Futures
 - Firm page: https://propfirmdiscount.com/prop-firm/qt-futures/
+- Deals hub: https://propfirmdiscount.com/deals/qt-futures/
 - Summary: A 30% price reduction on QT Futures evaluation accounts and activation fees. This offer applies to purchase costs only and is valid for a limited time.
 - Discount: 30% Off
 - Applied to: All evaluations, Activation fees, Instant Funded
+- Claim discount url: https://propfirmdiscount.com/go/qtfunded
 - Deal url: https://propfirmdiscount.com/deals/qt-futures/qt-futures-30-off-evaluations-activation/
 
-Apply code PFDDEAL at checkout for 50% off any QT Futures challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFDDEAL** (50% off eligible QT Futures challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/qtfunded.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

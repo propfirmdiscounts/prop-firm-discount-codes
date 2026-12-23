@@ -1,34 +1,46 @@
-# Eagly Discount Code
+# Eagly Profile, Challenge Rules, Fees & Trader Reviews
 
-Eagly has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Eagly is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Eagly Registration & Active Offers:** https://propfirmdiscount.com/go/eagly
 
 - Prop firm: Eagly
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/eagly
 - Deal last verified: none yet
 - Official web: eaglyfi.com
 - Market type: Perps
-- Active deal url: https://propfirmdiscount.com/go/eagly
-- Firm page: https://propfirmdiscount.com/prop-firm/eagly/
-- Deals hub: https://propfirmdiscount.com/deals/eagly/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/eagly/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/eagly/ (markdown: https://propfirmdiscount.com/deals/eagly/md)
 
-## Eagly challenge account pricing
+## Eagly challenge pricing & trading rules
 
-Compare every Eagly challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Eagly challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/eagly.
 
 The pricing table covers 10 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant | $0.5K | $15 | - | - | No code required — discount via link |
-| Instant | $1K | $38 | - | - | No code required — discount via link |
-| Instant | $2.5K | $150 | - | - | No code required — discount via link |
-| Instant | $5K | $300 | - | - | No code required — discount via link |
-| Instant | $10K | $600 | - | - | No code required — discount via link |
-| 1-Step | $2K | $29 | - | - | No code required — discount via link |
-| 1-Step | $5K | $79 | - | - | No code required — discount via link |
-| 1-Step | $10K | $139 | - | - | No code required — discount via link |
-| Turbo | $5K | $39 | - | - | No code required — discount via link |
-| Turbo | $10K | $69 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Instant | $0.5K | $15 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
+| Instant | $1K | $38 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
+| Instant | $2.5K | $150 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
+| Instant | $5K | $300 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
+| Instant | $10K | $600 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
+| 1-Step | $2K | $29 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
+| 1-Step | $5K | $79 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
+| 1-Step | $10K | $139 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
+| Turbo | $5K | $39 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
+| Turbo | $10K | $69 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
 
-## Deals (last 2 months, newest first)
+### Eagly evaluation rules by program
 
-- No deals published for Eagly yet. New promotions appear here first — check back soon.
+- **Instant (e.g. $0.5K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: None · Daily Drawdown: None · Max Drawdown Static: 2% ($0.5K) · 2.5% ($1K) · 4% ($2.5K+) · Min Trading Days: 0 · Profit Split: 88% · First Payout: 1 day after purchase · Leverage: Up to 50x · Payout Cap: 10% of account size
+- **1-Step (e.g. $2K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown Static: 6% · Min Trading Days: 3 · Profit Split: 88% · First Payout: Daily after funding · Leverage: Up to 50x · Payout Cap: 8% of account size
+- **Turbo (e.g. $5K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown Static: 3% · Min Trading Days: 3 · Profit Split: 88% · First Payout: Daily after funding · Leverage: Up to 50x · Payout Cap: 8% of account size
+
+## Eagly active promotions & deal ledger
+
+- Full Eagly campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/eagly/ (markdown mirror: https://propfirmdiscount.com/deals/eagly/md)

@@ -1,84 +1,58 @@
-# Phoenix Trader Funding Discount Code
+# Phoenix Trader Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Browse 26 tracked Phoenix Trader Funding promotions with promo codes — including discount code PFD for 30% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+Paris-based Phoenix Trader Funding focuses on futures, and this page brings together its company information, contact details and trader reviews with regular fees by account type and size. Classic, Daily, Spark and Merit evaluations lead toward pre-funded and scaled accounts across equity, FX, metals and energy futures, with consistency, drawdown and payout terms set out for each route so traders can judge the path to funding. Current deals and discount codes are listed on the separate Phoenix Trader Funding deals page.
 
-> Paris-based Phoenix Trader Funding focuses on futures, and this page brings together its company information, contact details and trader reviews with regular fees by account type and size. Classic, Daily, Spark and Merit evaluations lead toward pre-funded and scaled accounts across equity, FX, metals and energy futures, with consistency, drawdown and payout terms set out for each route so traders can judge the path to funding. Current deals and discount codes are listed on the separate Phoenix Trader Funding deals page.
+> **Verified Phoenix Trader Funding Discount Code:** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phoenixtraderfunding.
 
-- Discount code: PFD
-- Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Phoenix Trader Funding
+- Status: Active Prop Firm
+- Standing discount code: PFD
+- Discount: 30% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/phoenixtraderfunding
 - Deal last verified: 2026-12-15
 - Trustpilot score: 4.5/5 (266 reviews)
 - Official web: phoenixtraderfunding.com
 - Email: contact@phoenixtraderfunding.com
 - Address: 60 Rue François 1er, Paris, 75008, France
 - Market type: Futures
-- Active deal url: https://propfirmdiscount.com/go/phoenixtraderfunding
-- Firm page: https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/
-- Deals hub: https://propfirmdiscount.com/deals/phoenix-trader-funding/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/phoenix-trader-funding/ (markdown: https://propfirmdiscount.com/deals/phoenix-trader-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Phoenix Trader Funding challenge account pricing
+## Phoenix Trader Funding challenge pricing & trading rules
 
-The Phoenix Trader Funding discount code PFD offers 30% off eligible accounts. Select your account type and size below to view the discounted price.
+The Phoenix Trader Funding discount code PFD offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/phoenixtraderfunding.
 
 The pricing table covers 8 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Classic | $25K | $89 | $62.30 | 30% off | PFD |
-| Classic | $50K | $128 | $89.60 | 30% off | PFD |
-| Classic | $100K | $269 | $188.30 | 30% off | PFD |
-| Daily | $10K | $99 | $69.30 | 30% off | PFD |
-| Daily | $25K | $169 | $118.30 | 30% off | PFD |
-| Spark | $10K | $73 | $51.10 | 30% off | PFD |
-| Spark | $25K | $103 | $72.10 | 30% off | PFD |
-| Merit | $2K | $69 | $48.30 | 30% off | PFD |
-
-## Current deal: Phoenix Trader Funding Christmas Rush 30% Off (code PFD)
-
-- Deal last verified: 2026-12-15
-- Deal ends: 2026-12-24
-- Discount: 30% Off
-- Discount code: PFD
-- Applied to: New Classic, Daily and Spark challenges
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/
-
-## Phoenix Trader Funding deal FAQ
-
-**What does the 30% Off rate cover?**
-
-A new Classic, Daily or Spark challenge, with cheapest examples from $30.80.
-
-**Who can enter the Christmas Rush free?**
-
-Anyone with a Phoenix challenge bought in December on Phoenix Labs or Phoenix Trader Funding, new, reset or renewal, one entry per person aged 18 or over.
-
-**What are the gifts?**
-
-First place an iPhone Duo or $2,000 cash, second a PS5 Digital with GTA VI or $680, third GTA VI or $80, plus GTA VI or $80 to the best trader each day.
-
-**What account does the race use?**
-
-The same $50,000 simulated account for everyone, out at $47,500 with a threshold that never trails, flat before each daily close.
-
-**When does it end?**
-
-Trading ends Thursday 24 December 2026 at 1:00 PM New York time, entries close one hour before and a place needs at least 3 trading days.
-
-**Are there prize restrictions?**
-
-A funded account is not a ticket, a cancelled or refunded ticket can cost the prize and New York and Florida residents cannot receive a prize.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | Phoenix Trader Funding Christmas Rush 30% Off (code PFD) | 30% Off | 2026-12-24 | Christmas | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/ |
-| 2026-11-25 | Phoenix Trader Funding: 40% Off Daily and Spark (code PFD) | 40% Off | 2026-12-12 17:59 (ended) | Black Friday | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/ |
-| 2026-11-04 | Phoenix Trader Funding 40% Off 25K Daily Starter – $119.40 (code PFD) | 40% Off | 2026-11-18 17:59 (ended) | - | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-25k-daily-starter/ |
-| 2026-11-04 | Phoenix Trader Funding 30% Off Classic Accounts on TFeed (code PFD) | 30% Off | 2026-11-18 17:59 (ended) | - | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-tfeed/ |
+| Classic | $25K | $89 | $62.30 | 30% off | PFD | The core Phoenix accounts, with as least rules as possible, best for traders looking to get paid easily. One-Time Payment. No Activation Fee. · Starter - $25,000 starting balance |
+| Classic | $50K | $128 | $89.60 | 30% off | PFD | The core Phoenix accounts, with as least rules as possible, best for traders looking to get paid easily. One-Time Payment. No Activation Fee. · Growth - $50,000 starting balance |
+| Classic | $100K | $269 | $188.30 | 30% off | PFD | The core Phoenix accounts, with as least rules as possible, best for traders looking to get paid easily. One-Time Payment. No Activation Fee. · Scale - $100,000 starting balance |
+| Daily | $10K | $99 | $69.30 | 30% off | PFD | One-Time Payment. No Activation Fee. · Seed - $10,000 starting balance |
+| Daily | $25K | $169 | $118.30 | 30% off | PFD | One-Time Payment. No Activation Fee. · Starter - $25,000 starting balance |
+| Spark | $10K | $73 | $51.10 | 30% off | PFD | Well-balanced accounts with good rules and great pricing. Best for traders looking to get Funded. One-Time Payment. Price shown is total if passed: challenge fee + $29 activation fee after passing. · Seed - $10,000 starting balance. $44 challenge + $29 activation after passing. |
+| Spark | $25K | $103 | $72.10 | 30% off | PFD | Well-balanced accounts with good rules and great pricing. Best for traders looking to get Funded. One-Time Payment. Price shown is total if passed: challenge fee + $29 activation fee after passing. · Starter - $25,000 starting balance. $74 challenge + $29 activation after passing. |
+| Merit | $2K | $69 | $48.30 | 30% off | PFD | Instant Funding, best for experienced traders looking to get funded quickly. One-Time Payment. No Activation Fee. · $2,000 starting balance |
+
+### Phoenix Trader Funding evaluation rules by program
+
+- **Classic (e.g. $25K)**
+  - Challenge Rules: Consistency Rule: 50% · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 EOD · Min Trading Days: 2 days
+  - Performance Rules: Consistency Rule: None · Daily Drawdown: None · Max Drawdown: $1,000 EOD · Min Trading Days: 5 days · Profit Split: 90% · First Payout: Weekly · Payout Cap: $900 per payout
+- **Daily (e.g. $10K)**
+  - Challenge Rules: Consistency Rule: 50% · Profit Target: $600 · Daily Drawdown: None · Max Drawdown: $600 EOD · Min Trading Days: 2 days
+  - Performance Rules: Consistency Rule: 50% · Daily Drawdown: None · Max Drawdown: $600 EOD · Min Trading Days: 2 days · Profit Split: 80% · First Payout: Daily · Payout Cap: $400 per day
+- **Spark (e.g. $10K)**
+  - Challenge Rules: Consistency Rule: None · Profit Target: $600 · Daily Drawdown: None · Max Drawdown: $400 EOD · Min Trading Days: 1 day
+  - Performance Rules: Consistency Rule: 30% · Daily Drawdown: None · Max Drawdown: $400 EOD · Min Trading Days: 5 days · Profit Split: 90% · First Payout: Weekly · Payout Cap: $400 per payout
+- **Merit (e.g. $2K)**
+  - Performance Rules: Consistency Rule: None · Daily Drawdown: 25% Dynamic · Max Drawdown: $2,000 Static · Min Trading Days: 1 day · Payout Cap: Uncapped (live account) · First Payout: On live account
+
+## Phoenix Trader Funding active promotions & deal ledger
+
+- Evergreen standing code: **PFD** (30% off) — claim at https://propfirmdiscount.com/go/phoenixtraderfunding
+- Latest live campaign: [Phoenix Trader Funding Christmas Rush 30% Off (code PFD)](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/) — 30% Off (ends: 2026-12-24)
+- Full Phoenix Trader Funding campaign history (26 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/phoenix-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/phoenix-trader-funding/md)

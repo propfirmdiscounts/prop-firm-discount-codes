@@ -1,36 +1,48 @@
-# Lumen Futures Discount Code
+# Lumen Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Lumen Futures has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Lumen Futures is a proprietary trading firm offering Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Lumen Futures Registration & Active Offers:** https://propfirmdiscount.com/go/lumen-futures
 
 - Prop firm: Lumen Futures
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/lumen-futures
 - Deal last verified: none yet
 - Official web: lumenfutures.com
 - Market type: Futures
-- Active deal url: https://propfirmdiscount.com/go/lumen-futures
-- Firm page: https://propfirmdiscount.com/prop-firm/lumen-futures/
-- Deals hub: https://propfirmdiscount.com/deals/lumen-futures/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/lumen-futures/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/lumen-futures/ (markdown: https://propfirmdiscount.com/deals/lumen-futures/md)
 
-## Lumen Futures challenge account pricing
+## Lumen Futures challenge pricing & trading rules
 
-Compare every Lumen Futures challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Lumen Futures challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/lumen-futures.
 
 The pricing table covers 12 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Classic | $25K | $223 | - | - | No code required — discount via link |
-| Classic | $50K | $373 | - | - | No code required — discount via link |
-| Classic | $100K | $548 | - | - | No code required — discount via link |
-| Classic | $150K | $723 | - | - | No code required — discount via link |
-| Horizon | $25K | $198 | - | - | No code required — discount via link |
-| Horizon | $50K | $323 | - | - | No code required — discount via link |
-| Horizon | $100K | $498 | - | - | No code required — discount via link |
-| Horizon | $150K | $673 | - | - | No code required — discount via link |
-| Zenith | $25K | $573 | - | - | No code required — discount via link |
-| Zenith | $50K | $898 | - | - | No code required — discount via link |
-| Zenith | $100K | $1,223 | - | - | No code required — discount via link |
-| Zenith | $150K | $1,448 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Classic | $25K | $223 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Classic | $50K | $373 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Classic | $100K | $548 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Classic | $150K | $723 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $25K | $198 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $50K | $323 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $100K | $498 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $150K | $673 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Zenith | $25K | $573 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
+| Zenith | $50K | $898 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
+| Zenith | $100K | $1,223 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
+| Zenith | $150K | $1,448 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
 
-## Deals (last 2 months, newest first)
+### Lumen Futures evaluation rules by program
 
-- No deals published for Lumen Futures yet. New promotions appear here first — check back soon.
+- **Classic (e.g. $25K)**
+  - Challenge Rules: Consistency: None in evaluation · 35% funded · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 EOD · Min Trading Days: 1 day · Profit Split: 90% · First Payout: After 5 winning days · request windows 5th-8th and 20th-23rd · Leverage: Max 2 contracts / 20 micros · Payout Cap: $1,000 per request
+- **Horizon (e.g. $25K)**
+  - Challenge Rules: Consistency: 40% in evaluation · None funded · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 EOD · Min Trading Days: 3 days · Profit Split: 90% · First Payout: After 5 winning days · request windows 5th-8th and 20th-23rd · Leverage: Max 2 contracts / 20 micros · Payout Cap: $1,000 per request
+- **Zenith (e.g. $25K)**
+  - Performance Rules: Consistency: 20% · Profit Target: None · Daily Drawdown: None · Max Drawdown: $1,000 EOD · Min Trading Days: 5 winning days · Profit Split: 90% · First Payout: After 5 winning days · request windows 5th-8th and 20th-23rd · Leverage: Max 2 contracts / 20 micros · Payout Cap: $1,000 per request
+
+## Lumen Futures active promotions & deal ledger
+
+- Full Lumen Futures campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/lumen-futures/ (markdown mirror: https://propfirmdiscount.com/deals/lumen-futures/md)

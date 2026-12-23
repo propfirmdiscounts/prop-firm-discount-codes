@@ -1,27 +1,39 @@
-# GhostProp Discount Code
+# GhostProp Profile, Challenge Rules, Fees & Trader Reviews
 
-GhostProp has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+GhostProp is a proprietary trading firm offering Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official GhostProp Registration & Active Offers:** https://propfirmdiscount.com/go/ghostprop
 
 - Prop firm: GhostProp
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/ghostprop
 - Deal last verified: none yet
 - Official web: ghostprop.com
 - Market type: Futures
-- Active deal url: https://propfirmdiscount.com/go/ghostprop
-- Firm page: https://propfirmdiscount.com/prop-firm/ghostprop/
-- Deals hub: https://propfirmdiscount.com/deals/ghostprop/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/ghostprop/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/ghostprop/ (markdown: https://propfirmdiscount.com/deals/ghostprop/md)
 
-## GhostProp challenge account pricing
+## GhostProp challenge pricing & trading rules
 
-Compare every GhostProp challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every GhostProp challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/ghostprop.
 
 The pricing table covers 3 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Shade | $50K | $138 | - | - | No code required — discount via link |
-| Phantom | $50K | $238 | - | - | No code required — discount via link |
-| Specter | $50K | $298 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Shade | $50K | $138 | - | - | No code required — discount via link | Shade · Futures Evaluation · One-Time Payment · Custom build available |
+| Phantom | $50K | $238 | - | - | No code required — discount via link | Phantom · Futures Evaluation · One-Time Payment · No Activation Fee · Custom build available |
+| Specter | $50K | $298 | - | - | No code required — discount via link | Specter · Futures Evaluation · One-Time Payment · No Activation Fee · Custom build available |
 
-## Deals (last 2 months, newest first)
+### GhostProp evaluation rules by program
 
-- No deals published for GhostProp yet. New promotions appear here first — check back soon.
+- **Shade (e.g. $50K)**
+  - Challenge Rules: Consistency: 50% of total profit · Profit Target: $3,000 · Daily Drawdown: None · Max Drawdown: $2,000 Trailing (intraday) · Min Trading Days: 3 trading days · Profit Split: 80% · First Payout: Balance above $52,100 · from $250 · Leverage: Max 4 minis / 40 micros · Payout Cap: $1,000 per payout · 6 payouts per account
+- **Phantom (e.g. $50K)**
+  - Challenge Rules: Consistency: 40% of total profit · Profit Target: $3,000 · Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 3 trading days · Profit Split: 90% · First Payout: Balance above $52,100 · from $250 · Leverage: Max 4 minis · Sim Funded starts at 2, scales to 4 · Payout Cap: $1,000 per payout · 6 payouts per account
+- **Specter (e.g. $50K)**
+  - Challenge Rules: Consistency: 40% of total profit · Profit Target: $3,750 · Daily Drawdown: None · Max Drawdown: $2,500 EOD Trailing · Min Trading Days: 3 trading days · Profit Split: 90% · First Payout: Balance above $52,600 · from $250 · Leverage: Max 5 minis · Sim Funded starts at 2, scales to 5 · Payout Cap: $1,000 per payout · 6 payouts per account
+
+## GhostProp active promotions & deal ledger
+
+- Full GhostProp campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ghostprop/ (markdown mirror: https://propfirmdiscount.com/deals/ghostprop/md)

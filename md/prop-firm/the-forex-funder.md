@@ -1,20 +1,21 @@
-# The Forex Funder Discount Code
+# The Forex Funder Profile, Challenge Rules, Fees & Trader Reviews
 
-The Forex Funder has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+This profile keeps The Forex Funder on record with company information, contact details and trader reviews for readers checking the firm's status. The firm is no longer operating and its website is offline, so no challenge pricing table or per-plan rules are currently listed here; its former one-step and two-step forex evaluations, including the Rapid and Royal routes, remain useful context when recognising older listings. Any deal history sits on the separate The Forex Funder deals page.
 
-> This profile keeps The Forex Funder on record with company information, contact details and trader reviews for readers checking the firm's status. The firm is no longer operating and its website is offline, so no challenge pricing table or per-plan rules are currently listed here; its former one-step and two-step forex evaluations, including the Rapid and Royal routes, remain useful context when recognising older listings. Any deal history sits on the separate The Forex Funder deals page.
+> **Official The Forex Funder Registration & Active Offers:** https://propfirmdiscount.com/go/theforexfunder
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > The Forex Funder is no longer operating, and its website has been offline since October 2026.
 
 - Prop firm: The Forex Funder
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/theforexfunder
 - Deal last verified: none yet
 - Official web: theforexfunder.com
-- Active deal url: https://propfirmdiscount.com/go/theforexfunder
-- Firm page: https://propfirmdiscount.com/prop-firm/the-forex-funder/
-- Deals hub: https://propfirmdiscount.com/deals/the-forex-funder/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/the-forex-funder/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/the-forex-funder/ (markdown: https://propfirmdiscount.com/deals/the-forex-funder/md)
 
-## Deals (last 2 months, newest first)
+## The Forex Funder active promotions & deal ledger
 
-- No deals published for The Forex Funder yet. New promotions appear here first — check back soon.
+- Full The Forex Funder campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-forex-funder/ (markdown mirror: https://propfirmdiscount.com/deals/the-forex-funder/md)

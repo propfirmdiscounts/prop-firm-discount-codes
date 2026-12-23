@@ -1,41 +1,55 @@
-# WenCrypto Discount Code
+# WenCrypto Profile, Challenge Rules, Fees & Trader Reviews
 
-WenCrypto has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+WenCrypto is built for crypto traders, with Single Pass, Double Pass and Buy Now Pay Later challenges traded in its own terminal. This profile brings company information, contact details and trader reviews together with regular one-time fees by account type and size, and per-plan profit target, drawdown, consistency, profit split and payout rules, so the simulated routes can be compared before entry. Check the separate WenCrypto deals page for whether anything is currently tracked.
 
-> WenCrypto is built for crypto traders, with Single Pass, Double Pass and Buy Now Pay Later challenges traded in its own terminal. This profile brings company information, contact details and trader reviews together with regular one-time fees by account type and size, and per-plan profit target, drawdown, consistency, profit split and payout rules, so the simulated routes can be compared before entry. Check the separate WenCrypto deals page for whether anything is currently tracked.
+> **Official WenCrypto Registration & Active Offers:** https://propfirmdiscount.com/go/wencrypto
 
 - Prop firm: WenCrypto
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/wencrypto
 - Deal last verified: none yet
 - Official web: wencrypto.com
 - Market type: Crypto
-- Active deal url: https://propfirmdiscount.com/go/wencrypto
-- Firm page: https://propfirmdiscount.com/prop-firm/wencrypto/
-- Deals hub: https://propfirmdiscount.com/deals/wencrypto/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/wencrypto/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/wencrypto/ (markdown: https://propfirmdiscount.com/deals/wencrypto/md)
 
-## WenCrypto challenge account pricing
+## WenCrypto challenge pricing & trading rules
 
-Compare every WenCrypto challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every WenCrypto challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/wencrypto.
 
 The pricing table covers 15 account options across the Crypto market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Single Pass | $5K | $55 | - | - | No code required — discount via link |
-| Single Pass | $10K | $99 | - | - | No code required — discount via link |
-| Single Pass | $20K | $195 | - | - | No code required — discount via link |
-| Single Pass | $50K | $479 | - | - | No code required — discount via link |
-| Single Pass | $100K | $949 | - | - | No code required — discount via link |
-| Double Pass | $5K | $44 | - | - | No code required — discount via link |
-| Double Pass | $10K | $79 | - | - | No code required — discount via link |
-| Double Pass | $20K | $156 | - | - | No code required — discount via link |
-| Double Pass | $50K | $383 | - | - | No code required — discount via link |
-| Double Pass | $100K | $759 | - | - | No code required — discount via link |
-| Buy Now Pay Later | $5K | $74 | - | - | No code required — discount via link |
-| Buy Now Pay Later | $10K | $124 | - | - | No code required — discount via link |
-| Buy Now Pay Later | $20K | $199 | - | - | No code required — discount via link |
-| Buy Now Pay Later | $50K | $374 | - | - | No code required — discount via link |
-| Buy Now Pay Later | $100K | $609 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Single Pass | $5K | $55 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $10K | $99 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $20K | $195 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $50K | $479 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $100K | $949 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $5K | $44 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $10K | $79 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $20K | $156 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $50K | $383 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $100K | $759 | - | - | No code required — discount via link | One-Time Payment |
+| Buy Now Pay Later | $5K | $74 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $5 now + $69 after passing |
+| Buy Now Pay Later | $10K | $124 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $7 now + $117 after passing |
+| Buy Now Pay Later | $20K | $199 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $10 now + $189 after passing |
+| Buy Now Pay Later | $50K | $374 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $15 now + $359 after passing |
+| Buy Now Pay Later | $100K | $609 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $20 now + $589 after passing |
 
-## Deals (last 2 months, newest first)
+### WenCrypto evaluation rules by program
 
-- No deals published for WenCrypto yet. New promotions appear here first — check back soon.
+- **Single Pass (e.g. $5K)**
+  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% (Equity/Balance) · Max Drawdown: 5% (Static) · Min Trading Days: 3 winning days (>1%) · Leverage: 5:1 BTC/ETH, 2:1 altcoins
+  - Performance Rules: Daily Drawdown: 3% (Equity/Balance) · Max Drawdown: 5% (Static) · Profit Split: 80% · First Payout: 10 business days · Payout Cap: 6% first, 8% second, unlimited after
+- **Double Pass (e.g. $5K)**
+  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% (Equity/Balance) · Max Drawdown: 8% (Static) · Min Trading Days: 3 winning days (>1%) · Leverage: 5:1 BTC/ETH, 2:1 altcoins
+  - Phase 2: Profit Target: 6% · Daily Drawdown: 5% (Equity/Balance) · Max Drawdown: 8% (Static) · Min Trading Days: 3 winning days (>1%)
+  - Performance Rules: Daily Drawdown: 5% (Equity/Balance) · Max Drawdown: 8% (Static) · Profit Split: 80% · First Payout: 10 business days · Payout Cap: 6% first, 8% second, unlimited after
+- **Buy Now Pay Later (e.g. $5K)**
+  - Challenge Rules: Profit Target: 4% · Daily Drawdown: None · Max Drawdown: 8% (Static) · Min Trading Days: None · Consistency: None · Leverage: 5:1 BTC/ETH, 2:1 altcoins
+  - Performance Rules: Daily Drawdown: 3% (Equity/Balance) · Max Drawdown: 5% (Trailing) · Consistency: 20% · Profit Split: 80% · First Payout: 10 business days
+
+## WenCrypto active promotions & deal ledger
+
+- Full WenCrypto campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/wencrypto/ (markdown mirror: https://propfirmdiscount.com/deals/wencrypto/md)

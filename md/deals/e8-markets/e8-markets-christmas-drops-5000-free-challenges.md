@@ -10,10 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-31
 - Prop firm: E8 Markets
 - Firm page: https://propfirmdiscount.com/prop-firm/e8-markets/
+- Deals hub: https://propfirmdiscount.com/deals/e8-markets/
 - Summary: E8 Markets Christmas Drops offer 5,000 free Challenges, verified 23 Dec 2026, across 5 drops from 5 January 2027 for eligible verified E8x accounts.
 - Discount: 5,000 Free Challenges
 - Applied to: Eligible verified E8x accounts, Christmas Drops
+- Claim discount url: https://propfirmdiscount.com/go/e8funding
 - Deal url: https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/
+
+Apply standing code **PFDC** at checkout for up to 53% off any E8 Markets challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/e8funding.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

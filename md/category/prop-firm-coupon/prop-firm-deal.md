@@ -1,6 +1,6 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 304 listings from 84 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 310 listings from 85 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
 As of 2026-12-23, the biggest offers this month: 80% OFF at Hola Prime, 80% OFF at IQ Capital, and 80% OFF at IQ Capital.
 
@@ -8,6 +8,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | PipFarm | PipFarm $20K Instant Account for $25 Christmas | $20K Instant for $25 | Limited time | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/ |
+| 2026-12-23 | Sure Leverage Funding | Sure Leverage Funding 62% Off Instant Zero Day 10 | 62% OFF | Limited time | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-day-10-62-off-instant-zero/ |
+| 2026-12-23 | Goat Funded Trader | Goat Funded Trader Wrapped All 4 Accounts $49 | All 4 Accounts $49 | Limited time | No Code Required | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/ |
 | 2026-12-23 | Lark Funding | Lark Funding Competition Entry $7 and $5K Pool | $7 Competition Entry | Limited time | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-competition-entry-7-5k-pool/ |
 | 2026-12-23 | Funded Hero | FundedHero Giveaway 25K Instant Account | 25K Instant Account | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/ |
 | 2026-12-23 | Funded Hero Futures | Funded Hero Futures $50K Account Giveaway | $50K Account Giveaway | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/ |
@@ -23,6 +26,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-22 | Tradeify | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 (ended) | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
 | 2026-12-22 | IQ Capital | IQ Capital Giveaway 3 x $100,000 Accounts | 3 x $100,000 Accounts | 2026-12-28 | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-giveaway-3-100k-accounts/ |
 | 2026-12-22 | Bitfunded | Bitfunded Giveaway iPhone and 5 x $100,000 Accounts | iPhone + 5 x $100,000 Accounts | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-christmas-giveaway-iphone-5-100k-accounts/ |
+| 2026-12-21 | FTMO | FTMO Referral 20% Off Friend and Referrer | 20% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-referral-20-off-friend-referrer/ |
 | 2026-12-21 | CK PropFirm | CK PropFirm Christmas Free Reset and Giveaway Entry | Free Reset | Limited time | No Code Required | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-christmas-free-reset-giveaway-entry/ |
 | 2026-12-21 | Global Crown Funded | Global Crown Christmas 40% Off Plus 10% Cashback | 40% OFF | 2027-01-02 | - | https://propfirmdiscount.com/deals/global-crown-funded/global-crown-christmas-40-off-cashback/ |
 | 2026-12-21 | For Traders | For Traders FT Labs 001 No Rules Instant From $90 | From $90 | Limited time | No Code Required | https://propfirmdiscount.com/deals/fortraders/for-traders-ft-labs-001-no-rules-instant-90/ |
@@ -31,13 +35,9 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-19 | Blueberry Funded | Blueberry Funded Christmas Scratch Card Up to 50% Off | 50% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-christmas-scratch-card-up-to-50-off/ |
 | 2026-12-19 | Lark Funding | Lark Funding Beta $100K Account $329 One-Time | Only $329 | Limited time | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-beta-100k-account-329-one-time/ |
 | 2026-12-19 | TenTrade | TenTrade Christmas 25% Off All Funded Accounts | 25% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/tentrade/tentrade-christmas-25-off-funded-accounts/ |
+| 2026-12-18 | FXIFY | FXIFY Pass Now, Pay Later From $5 | From $5 Start | Limited time | No Code Required | https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/ |
+| 2026-12-18 | Alpha Futures | Alpha Futures Static OPS 003 From $35 | From $35 | Limited time | No Code Required | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-static-ops-003-from-35/ |
 | 2026-12-17 | Take Profit Trader | Take Profit Trader Advent Free PRO Account Door 1 | Free PRO Account | 2026-12-24 | No Code Required | https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-advent-free-pro-account-door-1/ |
-| 2026-12-17 | Lark Funding | Lark Funding Buy 1 Get 3 Christmas Bundle $25K+ | Buy 1 Get 3 | 2026-12-31 23:59 | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-buy-1-get-3-christmas-bundle/ |
-| 2026-12-17 | Bitfunded | Bitfunded Double Christmas 60% Off Buy 2 Get 5 | 60% OFF | 2026-12-23 | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-double-christmas-60-off-buy-2-get-5/ |
-| 2026-12-16 | FundingTraders | FundingTraders 1-Step Rush From $39 Winter | From $39 | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/ |
-| 2026-12-15 | Blue Guardian | Blue Guardian Gauntlet Labs 002 $69 $50K Futures | Only $69 | Ended | No Code Required | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-gauntlet-labs-002-69-50k-futures/ |
-| 2026-12-14 | Trade The Pool | Trade The Pool Christmas: Bigger Account, Same Price | Same Price | Ended | No Code Required | https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/ |
-| 2026-12-14 | Instant Funding | Instant Funding Festive: Double PlusPoints Every Order | doubles PlusPoints | 2026-12-15 04:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/ |
 
 ## About this archive
 

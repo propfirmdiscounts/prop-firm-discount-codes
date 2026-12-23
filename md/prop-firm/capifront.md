@@ -1,57 +1,73 @@
-# Capifront Discount Code
+# Capifront Profile, Challenge Rules, Fees & Trader Reviews
 
-Capifront has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Capifront is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Capifront Registration & Active Offers:** https://propfirmdiscount.com/go/capifront
 
 - Prop firm: Capifront
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/capifront
 - Deal last verified: none yet
 - Official web: capifront.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/capifront
-- Firm page: https://propfirmdiscount.com/prop-firm/capifront/
-- Deals hub: https://propfirmdiscount.com/deals/capifront/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/capifront/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/capifront/ (markdown: https://propfirmdiscount.com/deals/capifront/md)
 
-## Capifront challenge account pricing
+## Capifront challenge pricing & trading rules
 
-Compare every Capifront challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Capifront challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/capifront.
 
 The pricing table covers 33 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 2-Step | $3K | $19 | - | - | No code required — discount via link |
-| 2-Step | $5K | $29 | - | - | No code required — discount via link |
-| 2-Step | $10K | $49 | - | - | No code required — discount via link |
-| 2-Step | $25K | $119 | - | - | No code required — discount via link |
-| 2-Step | $50K | $209 | - | - | No code required — discount via link |
-| 2-Step | $100K | $339 | - | - | No code required — discount via link |
-| 2-Step | $200K | $449 | - | - | No code required — discount via link |
-| 1-Step | $3K | $29 | - | - | No code required — discount via link |
-| 1-Step | $5K | $49 | - | - | No code required — discount via link |
-| 1-Step | $10K | $69 | - | - | No code required — discount via link |
-| 1-Step | $25K | $129 | - | - | No code required — discount via link |
-| 1-Step | $50K | $229 | - | - | No code required — discount via link |
-| 1-Step | $100K | $369 | - | - | No code required — discount via link |
-| 1-Step | $200K | $549 | - | - | No code required — discount via link |
-| 3-Step | $3K | $17 | - | - | No code required — discount via link |
-| 3-Step | $5K | $27 | - | - | No code required — discount via link |
-| 3-Step | $10K | $45 | - | - | No code required — discount via link |
-| 3-Step | $25K | $109 | - | - | No code required — discount via link |
-| 3-Step | $50K | $189 | - | - | No code required — discount via link |
-| 3-Step | $100K | $299 | - | - | No code required — discount via link |
-| 3-Step | $200K | $399 | - | - | No code required — discount via link |
-| Pro | $3K | $39 | - | - | No code required — discount via link |
-| Pro | $5K | $69 | - | - | No code required — discount via link |
-| Pro | $10K | $99 | - | - | No code required — discount via link |
-| Pro | $25K | $179 | - | - | No code required — discount via link |
-| Pro | $50K | $319 | - | - | No code required — discount via link |
-| Pro | $100K | $519 | - | - | No code required — discount via link |
-| Pro | $200K | $769 | - | - | No code required — discount via link |
-| Instant | $10K | $139 | - | - | No code required — discount via link |
-| Instant | $25K | $299 | - | - | No code required — discount via link |
-| Instant | $50K | $399 | - | - | No code required — discount via link |
-| Instant | $100K | $599 | - | - | No code required — discount via link |
-| Instant | $200K | $899 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 2-Step | $3K | $19 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $5K | $29 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $10K | $49 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $25K | $119 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $50K | $209 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $100K | $339 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $200K | $449 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $3K | $29 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $5K | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $10K | $69 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $25K | $129 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $50K | $229 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $100K | $369 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $200K | $549 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $3K | $17 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $5K | $27 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $10K | $45 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $25K | $109 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $50K | $189 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $100K | $299 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $200K | $399 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| Pro | $3K | $39 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $5K | $69 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $10K | $99 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $25K | $179 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $50K | $319 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $100K | $519 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $200K | $769 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Instant | $10K | $139 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $25K | $299 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $50K | $399 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $100K | $599 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $200K | $899 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
 
-## Deals (last 2 months, newest first)
+### Capifront evaluation rules by program
 
-- No deals published for Capifront yet. New promotions appear here first — check back soon.
+- **2-Step (e.g. $3K)**
+  - Challenge Rules: Consistency: None · Profit Target: 8% / 5% · Daily Drawdown: 6% · Max Drawdown Static: 11% · Min Trading Days: 5 · Profit Split: 80% → 100% (scaling) · First Payout: 14 days after funding · Leverage: 1:100 · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **1-Step (e.g. $3K)**
+  - Challenge Rules: Consistency: None · Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown Static: 9% · Min Trading Days: 5 · Profit Split: 80% → 100% (scaling) · First Payout: 14 days after funding · Leverage: 1:100 · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **3-Step (e.g. $3K)**
+  - Challenge Rules: Consistency: None · Profit Target: 6% / 6% / 6% · Daily Drawdown: 5% · Max Drawdown Static: 10% · Min Trading Days: 3 · Profit Split: 80% → 100% (scaling) · First Payout: 14 days after funding · Leverage: 1:100 · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Pro (e.g. $3K)**
+  - Challenge Rules: Consistency: None · Profit Target: 8% · Daily Drawdown: 6% · Max Drawdown Static: 12% · Min Trading Days: None · Profit Split: 80% → 100% (scaling) · First Payout: 14 days after funding · Leverage: 1:100 · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Instant (e.g. $10K)**
+  - Challenge Rules: Consistency: None · Profit Target: None · Daily Drawdown: 5% · Max Drawdown Static: 9% · Min Trading Days: 5 (per payout cycle) · Profit Split: 70% → 100% (scaling) · First Payout: 14 days after funding · Leverage: 1:50 FX · 1:20 indices/metals · Payout Cap: Not published on official site (checked 23 Dec 2026)
+
+## Capifront active promotions & deal ledger
+
+- Full Capifront campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/capifront/ (markdown mirror: https://propfirmdiscount.com/deals/capifront/md)

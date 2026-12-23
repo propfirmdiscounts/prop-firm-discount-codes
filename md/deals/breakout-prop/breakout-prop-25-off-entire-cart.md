@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Breakout Prop
 - Firm page: https://propfirmdiscount.com/prop-firm/breakout-prop/
+- Deals hub: https://propfirmdiscount.com/deals/breakout-prop/
 - Summary: Breakout Prop takes 25% off the entire cart for Black Friday, verified on 27 Nov 2026, covering evaluations plus the 90/10 split upgrade, with trading fees halved automatically; standing code 3GVKFT (5% Off) sits separate.
 - Discount: 25% Off
 - Applied to: Entire cart (evaluations and the optional 90/10 profit split upgrade); lower trading fees apply automatically to Turbo, Pro and Classic accounts
+- Claim discount url: https://propfirmdiscount.com/go/breakoutprop
 - Deal url: https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/
 
-Apply code 3GVKFT at checkout for 5% off any Breakout Prop challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **3GVKFT** (5% off eligible Breakout Prop challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/breakoutprop.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

@@ -1,73 +1,53 @@
-# MyFundedPerps Discount Code
+# MyFundedPerps Profile, Challenge Rules, Fees & Trader Reviews
 
-MyFundedPerps currently lists 1 deal with a discount code. Compare available promotions below to find the latest savings on MyFundedPerps challenge accounts, checked December 2026 by the PropFirmDiscount team.
+MyFundedPerps structures its perpetuals range into Select, Elite and Direct tiers, priced on this profile by account type and size beside company information, contact details and trader reviews. Per-plan profit target, drawdown, consistency, profit split and payout rules help perps traders from the My Funded Futures group compare evaluation routes against going direct. Any deal history sits on the separate MyFundedPerps deals page.
 
-> MyFundedPerps structures its perpetuals range into Select, Elite and Direct tiers, priced on this profile by account type and size beside company information, contact details and trader reviews. Per-plan profit target, drawdown, consistency, profit split and payout rules help perps traders from the My Funded Futures group compare evaluation routes against going direct. Any deal history sits on the separate MyFundedPerps deals page.
+> **Official MyFundedPerps Registration & Active Offers:** https://propfirmdiscount.com/go/myfundedperps
 
 - Prop firm: MyFundedPerps
+- Status: Active Prop Firm
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/myfundedperps
 - Deal last verified: 2026-12-21
 - Official web: myfundedperpetuals.com
 - Market type: Perps
-- Active deal url: https://propfirmdiscount.com/go/myfundedperps
-- Firm page: https://propfirmdiscount.com/prop-firm/myfundedperps/
-- Deals hub: https://propfirmdiscount.com/deals/myfundedperps/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/myfundedperps/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/myfundedperps/ (markdown: https://propfirmdiscount.com/deals/myfundedperps/md)
 
-## MyFundedPerps challenge account pricing
+## MyFundedPerps challenge pricing & trading rules
 
-Compare every MyFundedPerps challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every MyFundedPerps challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/myfundedperps.
 
 The pricing table covers 13 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Select | $10K | $40 | $30 | 25% off | No code required — discount via link |
-| Select | $25K | $100 | $75 | 25% off | No code required — discount via link |
-| Select | $50K | $190 | $142.50 | 25% off | No code required — discount via link |
-| Select | $100K | $360 | $270 | 25% off | No code required — discount via link |
-| Elite | $5K | $58 | $43.50 | 25% off | No code required — discount via link |
-| Elite | $10K | $115 | $86.25 | 25% off | No code required — discount via link |
-| Elite | $25K | $290 | $217.50 | 25% off | No code required — discount via link |
-| Elite | $50K | $580 | $435 | 25% off | No code required — discount via link |
-| Direct | $2.5K | $100 | $75 | 25% off | No code required — discount via link |
-| Direct | $5K | $200 | $150 | 25% off | No code required — discount via link |
-| Direct | $10K | $400 | $300 | 25% off | No code required — discount via link |
-| Direct | $25K | $1,000 | $750 | 25% off | No code required — discount via link |
-| Ascent | $5K | $25 | $18.75 | 25% off | No code required — discount via link |
-
-## Most recent deal (ended): MyFundedPerps Ascent 25% Off $5,000 Account Launch
-
-- Deal last verified: 2026-12-21
-- Deal ends: 2026-12-22 (ended)
-- Discount: 25% Off
-- Applied to: Ascent $5,000 simulated account, 5 levels
-- Deal url: https://propfirmdiscount.com/deals/myfundedperps/myfundedperps-ascent-launch-25-off-first-3/
-
-## MyFundedPerps deal FAQ
-
-**What does the Ascent launch offer cover?**
-
-25% Off the first 3 Ascent accounts, 20% Off every Ascent after that and a free Ascent Case with every eligible purchase until 22 December 2026 at 11:59 PM EST.
-
-**What does entry cost after the discount?**
-
-The $5,000 simulated account lists at $20.00, so the first 3 cost $15.00 each after 25% Off.
-
-**How do the 5 levels work?**
-
-Targets run $250, $400, $500, $750 and $950, the account resets to $5,000 at each level and prizes unlock at $125, $375, $1,500 and $7,250 from Level 2 onward.
-
-**What happens if maximum loss is hit?**
-
-Maximum loss is a static $250 the whole way and a prize that has not been banked is lost.
-
-**Are there daily loss or consistency rules?**
-
-No daily loss limit and no consistency rule are stated, with a 90/10 split.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 2026-12-21 | MyFundedPerps Ascent 25% Off $5,000 Account Launch | 25% Off | 2026-12-22 (ended) | - | - | https://propfirmdiscount.com/deals/myfundedperps/myfundedperps-ascent-launch-25-off-first-3/ |
+| Select | $10K | $40 | $30 | 25% off | No code required — discount via link | One-Time Payment |
+| Select | $25K | $100 | $75 | 25% off | No code required — discount via link | One-Time Payment |
+| Select | $50K | $190 | $142.50 | 25% off | No code required — discount via link | One-Time Payment |
+| Select | $100K | $360 | $270 | 25% off | No code required — discount via link | One-Time Payment |
+| Elite | $5K | $58 | $43.50 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
+| Elite | $10K | $115 | $86.25 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
+| Elite | $25K | $290 | $217.50 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
+| Elite | $50K | $580 | $435 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
+| Direct | $2.5K | $100 | $75 | 25% off | No code required — discount via link | One-Time Payment |
+| Direct | $5K | $200 | $150 | 25% off | No code required — discount via link | One-Time Payment |
+| Direct | $10K | $400 | $300 | 25% off | No code required — discount via link | One-Time Payment |
+| Direct | $25K | $1,000 | $750 | 25% off | No code required — discount via link | One-Time Payment |
+| Ascent | $5K | $25 | $18.75 | 25% off | No code required — discount via link | One-Time Payment. Five-level prize ladder on a $5,000 simulated account: cash out or climb after Levels 2-4 for one fixed prize up to $7,250 (90% kept, up to $6,525). · 5 levels · prize up to $7,250 |
+
+### MyFundedPerps evaluation rules by program
+
+- **Select (e.g. $10K)**
+  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% (static) · Max Drawdown: 3% (static) · Min Trading Days: None · Consistency: None · Leverage: Varies by market
+  - Performance Rules: Daily Drawdown: 3% (static) · Max Drawdown: 3% (static) · Consistency: None · Profit Split: 80% · First Payout: Daily · Payout Cap: None · Leverage: Varies by market
+- **Elite (e.g. $10K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (static) · Max Drawdown: 5% (static) · Min Trading Days: None · Consistency: None · Leverage: Up to 40x
+  - Performance Rules: Daily Drawdown: 3% (static) · Max Drawdown: 5% (static) · Consistency: None · Profit Split: 80% · First Payout: On demand · Payout Cap: None · Leverage: Up to 40x
+- **Direct (e.g. $2.5K)**
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: 4% (static) · Consistency: None · Profit Split: 95% · First Payout: On demand · Payout Cap: None · Leverage: Varies by market
+- **Ascent (e.g. $5K)**
+  - Challenge Rules: Levels: 5 (each restarts at $5,000) · Profit Target: L1 $250 · L2 $400 · L3 $500 · L4 $750 · L5 $950 · Daily Drawdown: None · Max Drawdown: 5% static ($250; fail at $4,750) · Min Trading Days: None stated · Profit Split: 90% of prize · First Payout: On cash-out or Level 5 win · Time Limit: 30 days per level · Prize by Level: L1 none · L2 $125 · L3 $375 · L4 $1,500 · L5 $7,250 (one fixed prize) · Cash Out or Climb: 24h after L2-L4; no choice = auto cash-out; climbing risks held prize · Consistency Rule: None · Payout Method: Rise cash, store credit or mix; most reviewed within 3 business days · Verification: KYC after Level 1 to unlock Level 2
+
+## MyFundedPerps active promotions & deal ledger
+
+- Full MyFundedPerps campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/myfundedperps/ (markdown mirror: https://propfirmdiscount.com/deals/myfundedperps/md)

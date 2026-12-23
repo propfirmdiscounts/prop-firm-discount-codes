@@ -10,11 +10,25 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-30
 - Prop firm: ThinkCapital
 - Firm page: https://propfirmdiscount.com/prop-firm/thinkcapital/
+- Deals hub: https://propfirmdiscount.com/deals/thinkcapital/
 - Summary: ThinkCapital takes 30% Off any account this Christmas and repeats the same account free on first payout, verified 14 Dec 2026, while the exclusive code PFD (50% Off) stays available separately.
 - Discount: 30% Off
 - Discount code: PFD
 - Applied to: Any account
+- Claim discount url: https://propfirmdiscount.com/go/thinkcapital
 - Deal url: https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/
+
+## Estimated checkout fees with this 30% off deal (LIGHTNING)
+
+| Account Size | Regular Fee | Est. Deal Price (-30%) | Code |
+|---|---|---|---|
+| $5K | $59 | **$41.30** | PFD |
+| $10K | $99 | **$69.30** | PFD |
+| $25K | $199 | **$139.30** | PFD |
+| $50K | $299 | **$209.30** | PFD |
+| $100K | $499 | **$349.30** | PFD |
+
+*Sample regular vs. discounted fees for ThinkCapital; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/thinkcapital.*
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

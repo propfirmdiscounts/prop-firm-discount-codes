@@ -1,20 +1,21 @@
-# My Forex Funds (MFF) Discount Code
+# My Forex Funds (MFF) Profile, Challenge Rules, Fees & Trader Reviews
 
-My Forex Funds (MFF) has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+My Forex Funds was shut down following regulatory action and is recorded here through its company information, contact details and trader reviews. No regular challenge fees or per-plan rules are currently listed, and its former Evolution evaluation and Accelerated account routes belong to the firm's earlier chapter, so any relaunch terms need confirming through official announcements. Check the separate My Forex Funds deals page for whether anything is currently tracked.
 
-> My Forex Funds was shut down following regulatory action and is recorded here through its company information, contact details and trader reviews. No regular challenge fees or per-plan rules are currently listed, and its former Evolution evaluation and Accelerated account routes belong to the firm's earlier chapter, so any relaunch terms need confirming through official announcements. Check the separate My Forex Funds deals page for whether anything is currently tracked.
+> **Official My Forex Funds (MFF) Registration & Active Offers:** https://propfirmdiscount.com/go/myforexfunds
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > My Forex Funds (MFF) was shut down in August 2023 following regulatory action by the CFTC and OSC, and is no longer operating.
 
 - Prop firm: My Forex Funds (MFF)
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/myforexfunds
 - Deal last verified: none yet
 - Official web: myforexfunds.com
-- Active deal url: https://propfirmdiscount.com/go/myforexfunds
-- Firm page: https://propfirmdiscount.com/prop-firm/my-forex-funds-mff/
-- Deals hub: https://propfirmdiscount.com/deals/my-forex-funds-mff/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/my-forex-funds-mff/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/my-forex-funds-mff/ (markdown: https://propfirmdiscount.com/deals/my-forex-funds-mff/md)
 
-## Deals (last 2 months, newest first)
+## My Forex Funds (MFF) active promotions & deal ledger
 
-- No deals published for My Forex Funds (MFF) yet. New promotions appear here first — check back soon.
+- Full My Forex Funds (MFF) campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/my-forex-funds-mff/ (markdown mirror: https://propfirmdiscount.com/deals/my-forex-funds-mff/md)

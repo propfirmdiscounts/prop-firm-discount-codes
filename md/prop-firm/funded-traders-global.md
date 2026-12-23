@@ -1,47 +1,63 @@
-# Funded Traders Global Discount Code
+# Funded Traders Global Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Traders Global has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Funded Traders Global spans three evaluation lengths, and this profile lays them out with company information, contact details and trader reviews. Regular fees by account size cover 1-Step, 2-Step and 3-Step Forex/CFD challenges, whose no-time-limit structure and expert advisor allowance can be weighed against profit target, drawdown and payout rules. Any deal history sits on the separate Funded Traders Global deals page.
 
-> Funded Traders Global spans three evaluation lengths, and this profile lays them out with company information, contact details and trader reviews. Regular fees by account size cover 1-Step, 2-Step and 3-Step Forex/CFD challenges, whose no-time-limit structure and expert advisor allowance can be weighed against profit target, drawdown and payout rules. Any deal history sits on the separate Funded Traders Global deals page.
+> **Official Funded Traders Global Registration & Active Offers:** https://propfirmdiscount.com/go/fundedtradersglobal
 
 - Prop firm: Funded Traders Global
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedtradersglobal
 - Deal last verified: none yet
 - Official web: fundedtradersglobal.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/fundedtradersglobal
-- Firm page: https://propfirmdiscount.com/prop-firm/funded-traders-global/
-- Deals hub: https://propfirmdiscount.com/deals/funded-traders-global/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/funded-traders-global/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-traders-global/ (markdown: https://propfirmdiscount.com/deals/funded-traders-global/md)
 
-## Funded Traders Global challenge account pricing
+## Funded Traders Global challenge pricing & trading rules
 
-Compare every Funded Traders Global challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Funded Traders Global challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedtradersglobal.
 
 The pricing table covers 21 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 1-Step Challenge | $5K | $60 | - | - | No code required — discount via link |
-| 1-Step Challenge | $10K | $100 | - | - | No code required — discount via link |
-| 1-Step Challenge | $25K | $250 | - | - | No code required — discount via link |
-| 1-Step Challenge | $50K | $449 | - | - | No code required — discount via link |
-| 1-Step Challenge | $100K | $749 | - | - | No code required — discount via link |
-| 1-Step Challenge | $250K | $1,875 | - | - | No code required — discount via link |
-| 1-Step Challenge | $500K | $3,749 | - | - | No code required — discount via link |
-| 2-Step Challenge | $5K | $60 | - | - | No code required — discount via link |
-| 2-Step Challenge | $10K | $110 | - | - | No code required — discount via link |
-| 2-Step Challenge | $25K | $250 | - | - | No code required — discount via link |
-| 2-Step Challenge | $50K | $345 | - | - | No code required — discount via link |
-| 2-Step Challenge | $100K | $525 | - | - | No code required — discount via link |
-| 2-Step Challenge | $250K | $1,225 | - | - | No code required — discount via link |
-| 2-Step Challenge | $500K | $2,400 | - | - | No code required — discount via link |
-| 3-Step Challenge | $5K | $60 | - | - | No code required — discount via link |
-| 3-Step Challenge | $10K | $85 | - | - | No code required — discount via link |
-| 3-Step Challenge | $25K | $175 | - | - | No code required — discount via link |
-| 3-Step Challenge | $50K | $245 | - | - | No code required — discount via link |
-| 3-Step Challenge | $100K | $375 | - | - | No code required — discount via link |
-| 3-Step Challenge | $250K | $875 | - | - | No code required — discount via link |
-| 3-Step Challenge | $500K | $1,750 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 1-Step Challenge | $5K | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $10K | $100 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $25K | $250 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $50K | $449 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $100K | $749 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $250K | $1,875 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $500K | $3,749 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $5K | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $10K | $110 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $25K | $250 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $50K | $345 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $100K | $525 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $250K | $1,225 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $500K | $2,400 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $5K | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $10K | $85 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $25K | $175 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $50K | $245 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $100K | $375 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $250K | $875 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $500K | $1,750 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
 
-## Deals (last 2 months, newest first)
+### Funded Traders Global evaluation rules by program
 
-- No deals published for Funded Traders Global yet. New promotions appear here first — check back soon.
+- **1-Step Challenge (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (trailing) · Min Trading Days: None · Leverage: 1:20
+  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (trailing) · Min Trading Days: None · Profit Split: 75% · First Payout: On demand · Leverage: 1:20
+- **2-Step Challenge (e.g. $5K)**
+  - Phase 1: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 8% (non-trailing) · Min Trading Days: None · Leverage: 1:30
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (non-trailing) · Min Trading Days: None · Leverage: 1:30
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (non-trailing) · Min Trading Days: None · Profit Split: 75% · First Payout: On demand · Leverage: 1:30
+- **3-Step Challenge (e.g. $5K)**
+  - Phase 1: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Leverage: 1:20
+  - Phase 2: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Leverage: 1:20
+  - Phase 3: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Leverage: 1:20
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Profit Split: 75% · First Payout: On demand · Leverage: 1:20
+
+## Funded Traders Global active promotions & deal ledger
+
+- Full Funded Traders Global campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-traders-global/ (markdown mirror: https://propfirmdiscount.com/deals/funded-traders-global/md)

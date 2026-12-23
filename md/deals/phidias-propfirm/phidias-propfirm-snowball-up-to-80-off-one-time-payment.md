@@ -1,20 +1,24 @@
 # Phidias Propfirm Snowball: Up to 80% Off (code PFD)
 
-Phidias Propfirm is offering 80% off — discount code **PFD**.
+Phidias Propfirm was offering 80% off — discount code **PFD**.
 
 > Phidias Propfirm snowball pricing takes up to 80% off One-Time Payment accounts with code PFD, verified 11 Dec 2026, until 23 December.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-11
-- Deal ends: 2026-12-23 17:00
+- Deal ends: 2026-12-23 17:00 (ended)
 - Prop firm: Phidias Propfirm
 - Firm page: https://propfirmdiscount.com/prop-firm/phidias-propfirm/
+- Deals hub: https://propfirmdiscount.com/deals/phidias-propfirm/
 - Summary: Phidias Propfirm runs snowball pricing verified on 11 Dec 2026: up to 80% off One-Time Payment accounts using code PFD, evaluations up to 60% off, until 23 December 2026.
 - Discount: 80% Off
 - Discount code: PFD
 - Applied to: One-Time Payment accounts and evaluations
+- Claim discount url: https://propfirmdiscount.com/go/phidiaspropfirm
 - Deal url: https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/
+
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (up to 80% off eligible Phidias Propfirm challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/phidiaspropfirm.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

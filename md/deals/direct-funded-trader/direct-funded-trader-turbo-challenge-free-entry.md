@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Direct Funded Trader
 - Firm page: https://propfirmdiscount.com/prop-firm/direct-funded-trader/
+- Deals hub: https://propfirmdiscount.com/deals/direct-funded-trader/
 - Summary: Direct Funded Trader makes Turbo Challenge entry free with the deal code, as checked on 24 November 2026, with payment due only after passing the challenge.
 - Discount: $0 Entry
 - Applied to: Turbo Challenge, all sizes
+- Claim discount url: https://propfirmdiscount.com/go/directfundedtrader
 - Deal url: https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/
 
-Apply code PFD at checkout for 50% off any Direct Funded Trader challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (50% off eligible Direct Funded Trader challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/directfundedtrader.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

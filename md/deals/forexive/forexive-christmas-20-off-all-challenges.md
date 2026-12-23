@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Forexive
 - Firm page: https://propfirmdiscount.com/prop-firm/forexive/
+- Deals hub: https://propfirmdiscount.com/deals/forexive/
 - Summary: Verified 12 Dec 2026, Forexive offers 20% off all challenges for Christmas, with the exclusive code WHCTXQHRIG (30% Off) also available on its own terms.
 - Discount: 20% Off
 - Applied to: Standard Challenges, Instant Funding and Access Program
+- Claim discount url: https://propfirmdiscount.com/go/forexive
 - Deal url: https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/
 
-Apply code WHCTXQHRIG at checkout for 30% off any Forexive challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **WHCTXQHRIG** (30% off eligible Forexive challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/forexive.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

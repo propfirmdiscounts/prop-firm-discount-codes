@@ -16,18 +16,18 @@ Explore the highest recorded discount rates across tracked proprietary trading f
 
 ## Prop Firms with the Highest Exclusive Discount Codes
 
-| # | Prop firm | Exclusive code | Discount | Offer ends | Market type | Firm page |
-|---|---|---|---|---|---|---|
-| 1 | Phidias Propfirm | PFD | 80% | No expiry | Futures | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
-| 2 | Finotive Funding | PFDC | 65% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
-| 3 | E8 Markets | PFDC | 53% | No expiry | Forex/CFD, Perps, Futures | https://propfirmdiscount.com/prop-firm/e8-markets/ |
-| 4 | Atlas Funded | PFD | 50% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
-| 5 | QT Funded | PFDDEAL | 50% | No expiry | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/qt-funded/ |
-| 6 | AquaFunded | PFD | 35% | No expiry | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/aquafunded/ |
-| 7 | TX3 Funding | PFD1 | 25% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
-| 8 | Funded Trading Plus | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
-| 9 | FundedNext | PFDC | 20% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/fundednext/ |
-| 10 | Instant Funding | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/prop-firm/instant-funding/ |
+| # | Prop firm | Exclusive code | Discount | Offer ends | Market type | Claim url | Firm page |
+|---|---|---|---|---|---|---|---|
+| 1 | Phidias Propfirm | PFD | 80% | No expiry | Futures | https://propfirmdiscount.com/go/phidiaspropfirm | https://propfirmdiscount.com/prop-firm/phidias-propfirm/ |
+| 2 | Finotive Funding | PFDC | 65% | No expiry | Forex/CFD | https://propfirmdiscount.com/go/finotivefunding | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
+| 3 | E8 Markets | PFDC | 53% | No expiry | Forex/CFD, Perps, Futures | https://propfirmdiscount.com/go/e8funding | https://propfirmdiscount.com/prop-firm/e8-markets/ |
+| 4 | Atlas Funded | PFD | 50% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/go/atlasfunded | https://propfirmdiscount.com/prop-firm/atlas-funded/ |
+| 5 | QT Funded | PFDDEAL | 50% | No expiry | Forex/CFD, Perps | https://propfirmdiscount.com/go/qtfunded | https://propfirmdiscount.com/prop-firm/qt-funded/ |
+| 6 | AquaFunded | PFD | 35% | No expiry | Forex/CFD, Perps | https://propfirmdiscount.com/go/aquafunded | https://propfirmdiscount.com/prop-firm/aquafunded/ |
+| 7 | TX3 Funding | PFD1 | 25% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/go/tx3funding | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
+| 8 | Funded Trading Plus | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/go/fundedtradingplus | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
+| 9 | FundedNext | PFDC | 20% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/go/fundednext | https://propfirmdiscount.com/prop-firm/fundednext/ |
+| 10 | Instant Funding | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/go/instantfunding | https://propfirmdiscount.com/prop-firm/instant-funding/ |
 
 <!-- /pfd-exclusive -->
 

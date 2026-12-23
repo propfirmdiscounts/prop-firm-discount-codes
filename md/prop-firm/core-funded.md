@@ -1,55 +1,69 @@
-# Core Funded Discount Code
+# Core Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Core Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Core Funded is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Core Funded Registration & Active Offers:** https://propfirmdiscount.com/go/core-funded
 
 - Prop firm: Core Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/core-funded
 - Deal last verified: none yet
 - Official web: corefunded.io
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/core-funded
-- Firm page: https://propfirmdiscount.com/prop-firm/core-funded/
-- Deals hub: https://propfirmdiscount.com/deals/core-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/core-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/core-funded/ (markdown: https://propfirmdiscount.com/deals/core-funded/md)
 
-## Core Funded challenge account pricing
+## Core Funded challenge pricing & trading rules
 
-Compare every Core Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Core Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/core-funded.
 
 The pricing table covers 31 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant | $5K | $99 | - | - | No code required — discount via link |
-| Instant | $10K | $149 | - | - | No code required — discount via link |
-| Instant | $25K | $249 | - | - | No code required — discount via link |
-| Instant | $50K | $449 | - | - | No code required — discount via link |
-| Instant | $100K | $799 | - | - | No code required — discount via link |
-| Instant | $200K | $1,499 | - | - | No code required — discount via link |
-| Instant | $300K | $2,499 | - | - | No code required — discount via link |
-| Instant | $400K | $4,999 | - | - | No code required — discount via link |
-| 1-Step | $5K | $39 | - | - | No code required — discount via link |
-| 1-Step | $10K | $59 | - | - | No code required — discount via link |
-| 1-Step | $15K | $79 | - | - | No code required — discount via link |
-| 1-Step | $25K | $99 | - | - | No code required — discount via link |
-| 1-Step | $50K | $199 | - | - | No code required — discount via link |
-| 1-Step | $100K | $399 | - | - | No code required — discount via link |
-| 1-Step | $200K | $699 | - | - | No code required — discount via link |
-| 1-Step | $300K | $1,099 | - | - | No code required — discount via link |
-| 1-Step | $400K | $2,099 | - | - | No code required — discount via link |
-| 2-Step | $5K | $49 | - | - | No code required — discount via link |
-| 2-Step | $10K | $69 | - | - | No code required — discount via link |
-| 2-Step | $15K | $89 | - | - | No code required — discount via link |
-| 2-Step | $25K | $109 | - | - | No code required — discount via link |
-| 2-Step | $50K | $229 | - | - | No code required — discount via link |
-| 2-Step | $100K | $449 | - | - | No code required — discount via link |
-| 2-Step | $200K | $799 | - | - | No code required — discount via link |
-| 2-Step | $300K | $1,299 | - | - | No code required — discount via link |
-| 2-Step | $400K | $2,499 | - | - | No code required — discount via link |
-| 2-Step Flex | $10K | $79 | - | - | No code required — discount via link |
-| 2-Step Flex | $25K | $179 | - | - | No code required — discount via link |
-| 2-Step Flex | $50K | $329 | - | - | No code required — discount via link |
-| 2-Step Flex | $100K | $599 | - | - | No code required — discount via link |
-| 2-Step Flex | $200K | $1,099 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Instant | $5K | $99 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $10K | $149 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $25K | $249 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $50K | $449 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $100K | $799 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $200K | $1,499 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $300K | $2,499 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $400K | $4,999 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| 1-Step | $5K | $39 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $10K | $59 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $15K | $79 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $25K | $99 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $50K | $199 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $100K | $399 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $200K | $699 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $300K | $1,099 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $400K | $2,099 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 2-Step | $5K | $49 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $10K | $69 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $15K | $89 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $25K | $109 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $50K | $229 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $100K | $449 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $200K | $799 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $300K | $1,299 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $400K | $2,499 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step Flex | $10K | $79 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $25K | $179 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $50K | $329 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $100K | $599 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $200K | $1,099 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
 
-## Deals (last 2 months, newest first)
+### Core Funded evaluation rules by program
 
-- No deals published for Core Funded yet. New promotions appear here first — check back soon.
+- **Instant (e.g. $5K)**
+  - Challenge Rules: Consistency: 20% · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% Static · Min Trading Days: 5 days live · Profit Split: Up to 95% · First Payout: On-demand · Leverage: 1:100 · Payout Cap: Not published on official site
+- **1-Step (e.g. $5K)**
+  - Challenge Rules: Consistency: Not published on official site · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% Static · Min Trading Days: 3 days challenge and funded · Profit Split: Up to 95% · First Payout: On-demand · Leverage: 1:100 · Payout Cap: Not published on official site
+- **2-Step (e.g. $5K)**
+  - Challenge Rules: Consistency: Not published on official site · Profit Target: 10% · 5% · Daily Drawdown: 5% · Max Drawdown: 8% Static · Min Trading Days: 3 days challenge and funded · Profit Split: Up to 95% · First Payout: On-demand · Leverage: 1:100 · Payout Cap: Not published on official site
+- **2-Step Flex (e.g. $10K)**
+  - Challenge Rules: Consistency: Not published on official site · Profit Target: 10% · 5% · Daily Drawdown: None · Max Drawdown: 12% Static · Min Trading Days: 5 days challenge and funded · Profit Split: Up to 95% · First Payout: On-demand · Leverage: 1:100 · Payout Cap: Not published on official site
+
+## Core Funded active promotions & deal ledger
+
+- Full Core Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/core-funded/ (markdown mirror: https://propfirmdiscount.com/deals/core-funded/md)

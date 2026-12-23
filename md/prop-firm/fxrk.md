@@ -1,16 +1,17 @@
-# FXRK Discount Code
+# FXRK Profile, Challenge Rules, Fees & Trader Reviews
 
-FXRK has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+FXRK's profile brings together company information, contact details and trader reviews so readers can check the firm's monitored position in one place. A regular fee table, per-plan rules and programme details are not currently listed here, which makes official confirmation the sensible step before trusting recycled account claims or any payment is made. Any deal history sits on the separate FXRK deals page.
 
-> FXRK's profile brings together company information, contact details and trader reviews so readers can check the firm's monitored position in one place. A regular fee table, per-plan rules and programme details are not currently listed here, which makes official confirmation the sensible step before trusting recycled account claims or any payment is made. Any deal history sits on the separate FXRK deals page.
+> **Official FXRK Registration & Active Offers:** https://propfirmdiscount.com/go/fxrk
 
 - Prop firm: FXRK
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/fxrk
 - Deal last verified: none yet
 - Official web: fxrk.com
-- Active deal url: https://propfirmdiscount.com/go/fxrk
-- Firm page: https://propfirmdiscount.com/prop-firm/fxrk/
-- Deals hub: https://propfirmdiscount.com/deals/fxrk/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/fxrk/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/fxrk/ (markdown: https://propfirmdiscount.com/deals/fxrk/md)
 
-## Deals (last 2 months, newest first)
+## FXRK active promotions & deal ledger
 
-- No deals published for FXRK yet. New promotions appear here first — check back soon.
+- Full FXRK campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fxrk/ (markdown mirror: https://propfirmdiscount.com/deals/fxrk/md)

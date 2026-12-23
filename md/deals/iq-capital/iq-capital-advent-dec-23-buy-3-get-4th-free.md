@@ -10,10 +10,24 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-23
 - Prop firm: IQ Capital
 - Firm page: https://propfirmdiscount.com/prop-firm/iq-capital/
+- Deals hub: https://propfirmdiscount.com/deals/iq-capital/
 - Summary: IQ Capital Advent Dec 23 pricing, verified 23 Dec 2026, lists 80% Off everything all December beside discount code PFD1, with buy 3 accounts and the 4th free today only.
 - Discount: 80% Off
 - Applied to: All accounts, Advent Dec 23 ticket
+- Claim discount url: https://propfirmdiscount.com/go/iq-capital
 - Deal url: https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/
+
+## Estimated checkout fees with this 80% off deal (Forex/CFD — Core)
+
+| Account Size | Regular Fee | Est. Deal Price (-80%) | Code |
+|---|---|---|---|
+| $50K | $195 | **$39** | No Code Required |
+| $100K | $499 | **$99.80** | No Code Required |
+| $200K | $999 | **$199.80** | No Code Required |
+
+*Sample regular vs. discounted fees for IQ Capital; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/iq-capital.*
+
+Apply standing code **PFD1** at checkout for 80% off any IQ Capital challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/iq-capital.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

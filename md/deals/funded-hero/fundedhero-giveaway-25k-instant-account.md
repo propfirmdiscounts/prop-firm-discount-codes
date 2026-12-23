@@ -10,10 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: Funded Hero
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-hero/
+- Deals hub: https://propfirmdiscount.com/deals/funded-hero/
 - Summary: FundedHero giveaway lists a 25K Instant account for 1 winner, verified 23 Dec 2026, with discount code PFD named for a separate paid start while the prize stays conditional on winner selection.
 - Discount: 25K Instant Account
 - Applied to: Giveaway entry by the stated route, no discount code to enter stated
+- Claim discount url: https://propfirmdiscount.com/go/fundedhero
 - Deal url: https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/
+
+Apply standing code **PFD** at checkout for 65% off any Funded Hero challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundedhero.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

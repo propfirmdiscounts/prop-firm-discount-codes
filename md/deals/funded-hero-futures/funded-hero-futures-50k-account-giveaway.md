@@ -10,10 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: Funded Hero Futures
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-hero-futures/
+- Deals hub: https://propfirmdiscount.com/deals/funded-hero-futures/
 - Summary: Funded Hero Futures gives 1 conditional winner a $50K account, verified 23 Dec 2026, with discount code PFD on record and no end date stated for entry.
 - Discount: $50K Account Giveaway
 - Applied to: Giveaway entry, 1 winner, $50K account
+- Claim discount url: https://propfirmdiscount.com/go/fundedherofutures
 - Deal url: https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/
+
+Apply standing code **PFD** at checkout for 70% off any Funded Hero Futures challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundedherofutures.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

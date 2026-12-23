@@ -10,12 +10,26 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-25
 - Prop firm: AquaFunded
 - Firm page: https://propfirmdiscount.com/prop-firm/aquafunded/
+- Deals hub: https://propfirmdiscount.com/deals/aquafunded/
 - Summary: AquaFunded Perps launch pricing cuts founding entry by 40% Off, verified 23 Dec 2026, beside exclusive code PFD (35% Off).
 - Discount: 40% Off
 - Applied to: AquaFunded Perps founding launch entry, 170+ assets
+- Claim discount url: https://propfirmdiscount.com/go/aquafunded
 - Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/
 
-Apply code PFD at checkout for 35% off any AquaFunded challenge account — verified to work any time with no expiration date.
+## Estimated checkout fees with this 40% off deal (Perps — Standard \| 1-Step)
+
+| Account Size | Regular Fee | Est. Deal Price (-40%) | Code |
+|---|---|---|---|
+| $5K | $41 | **$24.60** | No Code Required |
+| $10K | $79 | **$47.40** | No Code Required |
+| $25K | $191 | **$114.60** | No Code Required |
+| $50K | $374 | **$224.40** | No Code Required |
+| $100K | $733 | **$439.80** | No Code Required |
+
+*Sample regular vs. discounted fees for AquaFunded; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/aquafunded.*
+
+Apply standing code **PFD** at checkout for 35% off any AquaFunded challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/aquafunded.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

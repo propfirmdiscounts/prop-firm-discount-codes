@@ -1,16 +1,17 @@
-# House Of Leverage Discount Code
+# House Of Leverage Profile, Challenge Rules, Fees & Trader Reviews
 
-House Of Leverage has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+This House Of Leverage profile gathers the company information, contact details and trader reviews available for the firm in one place. No challenge pricing table or per-plan trading rules are currently listed here, and its earlier one-step and two-step routes should be confirmed through official channels, including whether accounts are being sold and support is reachable. Any deal history sits on the separate House Of Leverage deals page.
 
-> This House Of Leverage profile gathers the company information, contact details and trader reviews available for the firm in one place. No challenge pricing table or per-plan trading rules are currently listed here, and its earlier one-step and two-step routes should be confirmed through official channels, including whether accounts are being sold and support is reachable. Any deal history sits on the separate House Of Leverage deals page.
+> **Official House Of Leverage Registration & Active Offers:** https://propfirmdiscount.com/go/houseofleverage
 
 - Prop firm: House Of Leverage
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/houseofleverage
 - Deal last verified: none yet
 - Official web: houseofleverage.com
-- Active deal url: https://propfirmdiscount.com/go/houseofleverage
-- Firm page: https://propfirmdiscount.com/prop-firm/house-of-leverage/
-- Deals hub: https://propfirmdiscount.com/deals/house-of-leverage/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/house-of-leverage/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/house-of-leverage/ (markdown: https://propfirmdiscount.com/deals/house-of-leverage/md)
 
-## Deals (last 2 months, newest first)
+## House Of Leverage active promotions & deal ledger
 
-- No deals published for House Of Leverage yet. New promotions appear here first — check back soon.
+- Full House Of Leverage campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/house-of-leverage/ (markdown mirror: https://propfirmdiscount.com/deals/house-of-leverage/md)

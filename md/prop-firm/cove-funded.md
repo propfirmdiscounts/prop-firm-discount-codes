@@ -1,16 +1,17 @@
-# Cove Funded Discount Code
+# Cove Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Cove Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Cove Funded formerly offered One Step, Two Step and Swing Forex/CFD evaluations, and this page keeps its company profile, contact details and trader reviews on record for readers checking the firm. Challenge pricing and per-plan rules are not currently listed, and its old domain no longer presents that prop offer, so operating status should be confirmed officially. Any deal history sits on the separate Cove Funded deals page.
 
-> Cove Funded formerly offered One Step, Two Step and Swing Forex/CFD evaluations, and this page keeps its company profile, contact details and trader reviews on record for readers checking the firm. Challenge pricing and per-plan rules are not currently listed, and its old domain no longer presents that prop offer, so operating status should be confirmed officially. Any deal history sits on the separate Cove Funded deals page.
+> **Official Cove Funded Registration & Active Offers:** https://propfirmdiscount.com/go/covefunded
 
 - Prop firm: Cove Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/covefunded
 - Deal last verified: none yet
 - Official web: covefunded.com
-- Active deal url: https://propfirmdiscount.com/go/covefunded
-- Firm page: https://propfirmdiscount.com/prop-firm/cove-funded/
-- Deals hub: https://propfirmdiscount.com/deals/cove-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/cove-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/cove-funded/ (markdown: https://propfirmdiscount.com/deals/cove-funded/md)
 
-## Deals (last 2 months, newest first)
+## Cove Funded active promotions & deal ledger
 
-- No deals published for Cove Funded yet. New promotions appear here first — check back soon.
+- Full Cove Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/cove-funded/ (markdown mirror: https://propfirmdiscount.com/deals/cove-funded/md)

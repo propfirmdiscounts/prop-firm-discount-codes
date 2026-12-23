@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: FundedNext Futures
 - Firm page: https://propfirmdiscount.com/prop-firm/fundednext-futures/
+- Deals hub: https://propfirmdiscount.com/deals/fundednext-futures/
 - Summary: The FundedNext Futures 50K Direct account is priced at $169.99 instead of $283.99, a 40.1% reduction in the upfront purchase price that leaves trading risk unchanged for buyers considering this single size.
 - Discount: 40.1% Off
 - Applied to: Instant Funded, Direct, 50K account, Futures, No profit goal
+- Claim discount url: https://propfirmdiscount.com/go/fundednextfutures
 - Deal url: https://propfirmdiscount.com/deals/fundednext-futures/fundednext-futures-50k-direct-169-99/
 
-Apply code PFDC at checkout for up to 50% off any FundedNext Futures challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFDC** (up to 50% off eligible FundedNext Futures challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundednextfutures.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

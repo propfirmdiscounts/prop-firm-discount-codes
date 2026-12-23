@@ -10,13 +10,26 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-24
 - Prop firm: FundedNext
 - Firm page: https://propfirmdiscount.com/prop-firm/fundednext/
+- Deals hub: https://propfirmdiscount.com/deals/fundednext/
 - Summary: FundedNext Christmas cuts CFD Challenge entry by 20% Off for 24 hours, verified 23 Dec 2026, while exclusive code PFDC (up to 20% Off) stays separate.
 - Discount: 20% Off
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: CFD Challenges
+- Claim discount url: https://propfirmdiscount.com/go/fundednext
 - Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/
 
-Apply code PFDC at checkout for up to 20% off any FundedNext challenge account — verified to work any time with no expiration date.
+## Estimated checkout fees with this 20% off deal (Forex/CFD — Stellar 2-Step)
+
+| Account Size | Regular Fee | Est. Deal Price (-20%) | Code |
+|---|---|---|---|
+| $25K | $199.99 | **$159.99** | Show Code on Deal Page |
+| $50K | $299.99 | **$239.99** | Show Code on Deal Page |
+| $100K | $549.99 | **$439.99** | Show Code on Deal Page |
+| $200K | $1,099.99 | **$879.99** | Show Code on Deal Page |
+
+*Sample regular vs. discounted fees for FundedNext; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/fundednext.*
+
+Apply standing code **PFDC** at checkout for up to 20% off any FundedNext challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundednext.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

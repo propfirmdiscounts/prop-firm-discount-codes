@@ -1,20 +1,21 @@
-# Funded Peaks Discount Code
+# Funded Peaks Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Peaks has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Funded Peaks remains listed here for reference following its shutdown, bringing together company information, contact details and trader reviews. The former Standard, Rapid and Pro Forex/CFD challenges help readers place older material in context, while current pricing and per-plan rules are not listed on this profile for readers checking its status today. Any deal history sits on the separate Funded Peaks deals page.
 
-> Funded Peaks remains listed here for reference following its shutdown, bringing together company information, contact details and trader reviews. The former Standard, Rapid and Pro Forex/CFD challenges help readers place older material in context, while current pricing and per-plan rules are not listed on this profile for readers checking its status today. Any deal history sits on the separate Funded Peaks deals page.
+> **Official Funded Peaks Registration & Active Offers:** https://propfirmdiscount.com/go/fundedpeaks
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > Funded Peaks has shut down and is no longer accepting new traders.
 
 - Prop firm: Funded Peaks
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedpeaks
 - Deal last verified: none yet
 - Official web: fundedpeaks.com
-- Active deal url: https://propfirmdiscount.com/go/fundedpeaks
-- Firm page: https://propfirmdiscount.com/prop-firm/funded-peaks/
-- Deals hub: https://propfirmdiscount.com/deals/funded-peaks/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/funded-peaks/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-peaks/ (markdown: https://propfirmdiscount.com/deals/funded-peaks/md)
 
-## Deals (last 2 months, newest first)
+## Funded Peaks active promotions & deal ledger
 
-- No deals published for Funded Peaks yet. New promotions appear here first — check back soon.
+- Full Funded Peaks campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-peaks/ (markdown mirror: https://propfirmdiscount.com/deals/funded-peaks/md)

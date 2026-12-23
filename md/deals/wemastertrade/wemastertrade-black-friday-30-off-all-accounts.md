@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-11-30 (ended)
 - Prop firm: WeMasterTrade
 - Firm page: https://propfirmdiscount.com/prop-firm/wemastertrade/
+- Deals hub: https://propfirmdiscount.com/deals/wemastertrade/
 - Summary: WeMasterTrade cuts 30% off every account for Black Friday until 30 November 2026, verified on 28 Nov 2026. The firm's standing code PFD (30% Off) applies separately, on its own terms, all year round.
 - Discount: 30% Off
 - Applied to: All accounts
+- Claim discount url: https://propfirmdiscount.com/go/wemastertrade
 - Deal url: https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/
 
-Apply code PFD at checkout for 30% off any WeMasterTrade challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (30% off eligible WeMasterTrade challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/wemastertrade.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

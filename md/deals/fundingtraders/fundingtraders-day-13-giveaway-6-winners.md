@@ -10,10 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: FundingTraders
 - Firm page: https://propfirmdiscount.com/prop-firm/fundingtraders/
+- Deals hub: https://propfirmdiscount.com/deals/fundingtraders/
 - Summary: FundingTraders Day 13 giveaway names 6 conditional winners, verified 23 Dec 2026, with discount code PFD beside it and no end date stated for entry.
 - Discount: 6 Winners
 - Applied to: Day 13 giveaway, 6 winners, conditional prizes
+- Claim discount url: https://propfirmdiscount.com/go/fundingtraders
 - Deal url: https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/
+
+Apply standing code **PFD** at checkout for 70% off any FundingTraders challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundingtraders.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

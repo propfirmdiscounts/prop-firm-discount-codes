@@ -13,11 +13,11 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-23 | Tradeify | Tradeify Christmas Ladder Up to 50% Off | 50% OFF | 2026-12-25 | - | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-ladder-up-to-50-off/ |
 | 2026-12-23 | WSFunded | WSFunded Christmas Booster 55% Off Entry | 55% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-55-off-entry/ |
 | 2026-12-23 | FTUK | FTUK Instant 60% Off Auto-Applied Pricing | 60% OFF | Limited time | - | https://propfirmdiscount.com/deals/ftuk/ftuk-instant-60-off-auto-applied/ |
-| 2026-12-23 | FundedNext | FundedNext Christmas 20% Off CFD Challenges | 20% OFF | 2026-12-24 | - | https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/ |
 | 2026-12-23 | Blue Guardian | Blue Guardian Bundle 2 Elite 50K Free Christmas (code PFD) | 2 Elite 50K Free | 2026-12-23 | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-bundle-2-elite-50k-free/ |
 | 2026-12-23 | WSFunded | WSFunded Booster 50% Off, 100% Profit Split | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-booster-50-off-100-profit-split/ |
 | 2026-12-23 | Traders Launch | Traders Launch Christmas 30% Off All Accounts | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-christmas-30-off-all-accounts/ |
 | 2026-12-23 | WSFunded | WSFunded Christmas Booster 50% Off Plus Free Reset | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-50-off-free-reset/ |
+| 2026-12-23 | FundedNext | FundedNext Christmas 20% Off CFD Challenges | 20% OFF | 2026-12-24 | PFDC | https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/ |
 | 2026-12-22 | Funded Elite | Funded Elite Christmas 35% Off Free Retry Accounts | 35% OFF | 2026-12-23 | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/ |
 | 2026-12-22 | We Get Funded | We Get Funded Christmas Buy 1 Get 3 Free Challenges | Buy 1 Get 3 Free | 2026-12-25 | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/ |
 | 2026-12-22 | Upcomers | Upcomers Christmas CFD Up to 10% Cheaper on Trust | 10% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-cfd-up-to-10-cheaper-trust/ |

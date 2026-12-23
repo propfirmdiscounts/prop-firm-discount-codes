@@ -10,13 +10,26 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: For Traders
 - Firm page: https://propfirmdiscount.com/prop-firm/fortraders/
+- Deals hub: https://propfirmdiscount.com/deals/fortraders/
 - Summary: For Traders Christmas pricing, checked 21 Dec 2026, cuts eligible challenge entry by 25% Off with a conditional second challenge, beside exclusive code NR14VUWO42 (15% Off) for later.
 - Discount: 25% Off
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Challenges, Forex, 24/7 Trading, Christmas, Pay After Pass excluded, Instant excluded
+- Claim discount url: https://propfirmdiscount.com/go/fortraders
 - Deal url: https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/
 
-Apply code NR14VUWO42 at checkout for 15% off any For Traders challenge account — verified to work any time with no expiration date.
+## Estimated checkout fees with this 25% off deal (Forex/CFD — Pay After Pass)
+
+| Account Size | Regular Fee | Est. Deal Price (-25%) | Code |
+|---|---|---|---|
+| $25K | $29 | **$21.75** | Show Code on Deal Page |
+| $50K | $39 | **$29.25** | Show Code on Deal Page |
+| $100K | $49 | **$36.75** | Show Code on Deal Page |
+| $200K | $69 | **$51.75** | Show Code on Deal Page |
+
+*Sample regular vs. discounted fees for For Traders; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/fortraders.*
+
+Apply standing code **NR14VUWO42** at checkout for 15% off any For Traders challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fortraders.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

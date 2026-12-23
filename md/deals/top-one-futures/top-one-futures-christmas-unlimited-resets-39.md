@@ -10,10 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-31
 - Prop firm: Top One Futures
 - Firm page: https://propfirmdiscount.com/prop-firm/top-one-futures/
+- Deals hub: https://propfirmdiscount.com/deals/top-one-futures/
 - Summary: Top One Futures Christmas pricing lists unlimited Elite Access resets through 31 December 2026, verified 21 Dec 2026, beside discount code PFD with entry starting at $39 for traders comparing evaluation routes.
 - Discount: Only $39
 - Applied to: Elite Access evaluation
+- Claim discount url: https://propfirmdiscount.com/go/toponefutures
 - Deal url: https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/
+
+Apply standing code **PFD** at checkout for 50% off any Top One Futures challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/toponefutures.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

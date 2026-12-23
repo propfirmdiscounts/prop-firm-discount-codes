@@ -10,13 +10,27 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: QT Funded
 - Firm page: https://propfirmdiscount.com/prop-firm/qt-funded/
+- Deals hub: https://propfirmdiscount.com/deals/qt-funded/
 - Summary: QT Funded December pricing cuts challenges by 60% Off with a free second account, verified 17 Dec 2026, beside exclusive code PFDDEAL (50% Off).
 - Discount: 60% Off
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Challenges, December offer, choose 1 code at checkout
+- Claim discount url: https://propfirmdiscount.com/go/qtfunded
 - Deal url: https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/
 
-Apply code PFDDEAL at checkout for 50% off any QT Funded challenge account — verified to work any time with no expiration date.
+## Estimated checkout fees with this 60% off deal (Forex/CFD — QT ONE)
+
+| Account Size | Regular Fee | Est. Deal Price (-60%) | Code |
+|---|---|---|---|
+| $5K | $140 | **$56** | Show Code on Deal Page |
+| $10K | $225 | **$90** | Show Code on Deal Page |
+| $25K | $400 | **$160** | Show Code on Deal Page |
+| $50K | $750 | **$300** | Show Code on Deal Page |
+| $100K | $1,200 | **$480** | Show Code on Deal Page |
+
+*Sample regular vs. discounted fees for QT Funded; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/qtfunded.*
+
+Apply standing code **PFDDEAL** at checkout for 50% off any QT Funded challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/qtfunded.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

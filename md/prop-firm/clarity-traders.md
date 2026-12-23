@@ -1,44 +1,57 @@
-# Clarity Traders Discount Code
+# Clarity Traders Profile, Challenge Rules, Fees & Trader Reviews
 
-Clarity Traders has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Clarity Traders runs Instant, One Step and Two Step Forex/CFD accounts covering indices, commodities and crypto on MT5 or TradeLocker, with USDT payouts. This profile brings together company information, contact details, trader reviews and regular fees by account type and size, so entry fee can be weighed against per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Clarity Traders deals page.
 
-> Clarity Traders runs Instant, One Step and Two Step Forex/CFD accounts covering indices, commodities and crypto on MT5 or TradeLocker, with USDT payouts. This profile brings together company information, contact details, trader reviews and regular fees by account type and size, so entry fee can be weighed against per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Clarity Traders deals page.
+> **Official Clarity Traders Registration & Active Offers:** https://propfirmdiscount.com/go/claritytraders
 
 - Prop firm: Clarity Traders
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/claritytraders
 - Deal last verified: none yet
 - Official web: claritytraders.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/claritytraders
-- Firm page: https://propfirmdiscount.com/prop-firm/clarity-traders/
-- Deals hub: https://propfirmdiscount.com/deals/clarity-traders/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/clarity-traders/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/clarity-traders/ (markdown: https://propfirmdiscount.com/deals/clarity-traders/md)
 
-## Clarity Traders challenge account pricing
+## Clarity Traders challenge pricing & trading rules
 
-Compare every Clarity Traders challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Clarity Traders challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/claritytraders.
 
 The pricing table covers 18 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant | $5K | $95 | - | - | No code required — discount via link |
-| Instant | $10K | $139 | - | - | No code required — discount via link |
-| Instant | $25K | $279 | - | - | No code required — discount via link |
-| Instant | $50K | $415 | - | - | No code required — discount via link |
-| Instant | $100K | $789 | - | - | No code required — discount via link |
-| Instant | $200K | $1,133 | - | - | No code required — discount via link |
-| One Step | $5K | $59 | - | - | No code required — discount via link |
-| One Step | $10K | $117 | - | - | No code required — discount via link |
-| One Step | $25K | $177 | - | - | No code required — discount via link |
-| One Step | $50K | $349 | - | - | No code required — discount via link |
-| One Step | $100K | $687 | - | - | No code required — discount via link |
-| One Step | $200K | $1,133 | - | - | No code required — discount via link |
-| Two Step | $5K | $55 | - | - | No code required — discount via link |
-| Two Step | $10K | $109 | - | - | No code required — discount via link |
-| Two Step | $25K | $169 | - | - | No code required — discount via link |
-| Two Step | $50K | $329 | - | - | No code required — discount via link |
-| Two Step | $100K | $599 | - | - | No code required — discount via link |
-| Two Step | $200K | $1,099 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Instant | $5K | $95 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $10K | $139 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $25K | $279 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $50K | $415 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $100K | $789 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $200K | $1,133 | - | - | No code required — discount via link | One-Time Payment |
+| One Step | $5K | $59 | - | - | No code required — discount via link | One-Time Payment |
+| One Step | $10K | $117 | - | - | No code required — discount via link | One-Time Payment |
+| One Step | $25K | $177 | - | - | No code required — discount via link | One-Time Payment |
+| One Step | $50K | $349 | - | - | No code required — discount via link | One-Time Payment |
+| One Step | $100K | $687 | - | - | No code required — discount via link | One-Time Payment |
+| One Step | $200K | $1,133 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $5K | $55 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $10K | $109 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $25K | $169 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $50K | $329 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $100K | $599 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $200K | $1,099 | - | - | No code required — discount via link | One-Time Payment |
 
-## Deals (last 2 months, newest first)
+### Clarity Traders evaluation rules by program
 
-- No deals published for Clarity Traders yet. New promotions appear here first — check back soon.
+- **Instant (e.g. $5K)**
+  - Performance Rules: Profit Target: None · Daily Drawdown: 3% (trailing) · Max Drawdown: 5% · Min Trading Days: 7 days · Consistency: 10% · Profit Split: 70% first payout, 80% second, 90% thereafter · First Payout: 14 days
+- **One Step (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (trailing) · Max Drawdown: 6% · Min Trading Days: None · Consistency: None
+  - Performance Rules: Profit Target: None · Daily Drawdown: 4% (trailing) · Max Drawdown: 10% · Min Trading Days: 7 days · Consistency: 20% · Profit Split: 70% first payout, 80% second, 90% thereafter · First Payout: 14 days
+- **Two Step (e.g. $5K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (trailing) · Max Drawdown: 8% · Min Trading Days: None · Consistency: None
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (trailing) · Max Drawdown: 8% · Min Trading Days: None · Consistency: None
+  - Performance Rules: Profit Target: None · Daily Drawdown: 5% (trailing) · Max Drawdown: 10% · Min Trading Days: 7 days · Consistency: 20% · Profit Split: 70% first payout, 80% second, 90% thereafter · First Payout: 14 days
+
+## Clarity Traders active promotions & deal ledger
+
+- Full Clarity Traders campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/clarity-traders/ (markdown mirror: https://propfirmdiscount.com/deals/clarity-traders/md)

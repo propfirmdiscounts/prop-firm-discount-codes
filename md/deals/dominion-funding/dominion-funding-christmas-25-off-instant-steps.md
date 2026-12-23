@@ -10,13 +10,27 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Limited time
 - Prop firm: Dominion Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/dominion-funding/
+- Deals hub: https://propfirmdiscount.com/deals/dominion-funding/
 - Summary: Dominion Funding Christmas pricing cuts Instant, 1-Step and 2-Step entry by 25% Off, verified 22 Dec 2026, with exclusive code PFD5PC (5% Off) noted for traders.
 - Discount: 25% Off
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Instant, 1-Step and 2-Step, TradeHawk, cTrader and MT5
+- Claim discount url: https://propfirmdiscount.com/go/dominionfunding
 - Deal url: https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/
 
-Apply code PFD5PC at checkout for 5% off any Dominion Funding challenge account — verified to work any time with no expiration date.
+## Estimated checkout fees with this 25% off deal (1-Step Lite)
+
+| Account Size | Regular Fee | Est. Deal Price (-25%) | Code |
+|---|---|---|---|
+| $7.5K | $79 | **$59.25** | Show Code on Deal Page |
+| $12.5K | $129 | **$96.75** | Show Code on Deal Page |
+| $25K | $249 | **$186.75** | Show Code on Deal Page |
+| $50K | $369 | **$276.75** | Show Code on Deal Page |
+| $100K | $549 | **$411.75** | Show Code on Deal Page |
+
+*Sample regular vs. discounted fees for Dominion Funding; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/dominionfunding.*
+
+Apply standing code **PFD5PC** at checkout for 5% off any Dominion Funding challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/dominionfunding.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

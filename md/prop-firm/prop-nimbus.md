@@ -1,41 +1,41 @@
-# Prop Nimbus Discount Code
+# Prop Nimbus Profile, Challenge Rules, Fees & Trader Reviews
 
-Prop Nimbus currently lists 24 deals with discount code. Compare available promotions below to find the latest savings on Prop Nimbus challenge accounts, checked November 2025 by the PropFirmDiscount team.
+Prop Nimbus is profiled here around its Two Phase Challenge, with company information and trader reviews beside regular fees by account size for Forex/CFD traders. Per-plan profit target, drawdown and profit split rules sit with the pricing so readers can judge the two-step evaluation structure, while instant-funded routes across forex, indices, crypto and metals add context. Any deal history sits on the separate Prop Nimbus deals page.
 
-> Prop Nimbus is profiled here around its Two Phase Challenge, with company information and trader reviews beside regular fees by account size for Forex/CFD traders. Per-plan profit target, drawdown and profit split rules sit with the pricing so readers can judge the two-step evaluation structure, while instant-funded routes across forex, indices, crypto and metals add context. Any deal history sits on the separate Prop Nimbus deals page.
+> **Official Prop Nimbus Registration & Active Offers:** https://propfirmdiscount.com/go/propnimbus
 
 - Prop firm: Prop Nimbus
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/propnimbus
 - Deal last verified: 2025-11-14
 - Trustpilot score: 2.4/5 (190 reviews)
 - Official web: propnimbus.com
 - Address: Seychelles
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/propnimbus
-- Firm page: https://propfirmdiscount.com/prop-firm/prop-nimbus/
-- Deals hub: https://propfirmdiscount.com/deals/prop-nimbus/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/prop-nimbus/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/prop-nimbus/ (markdown: https://propfirmdiscount.com/deals/prop-nimbus/md)
 
-## Prop Nimbus challenge account pricing
+## Prop Nimbus challenge pricing & trading rules
 
-Compare every Prop Nimbus challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Prop Nimbus challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/propnimbus.
 
 The pricing table covers 5 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Two Phase Challenge | $5K | $50 | $10 | 80% off | No code required — discount via link |
-| Two Phase Challenge | $10K | $69 | $13.80 | 80% off | No code required — discount via link |
-| Two Phase Challenge | $25K | $148 | $29.60 | 80% off | No code required — discount via link |
-| Two Phase Challenge | $50K | $230 | $46 | 80% off | No code required — discount via link |
-| Two Phase Challenge | $100K | $397 | $79.40 | 80% off | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Two Phase Challenge | $5K | $50 | $10 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $10K | $69 | $13.80 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $25K | $148 | $29.60 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $50K | $230 | $46 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $100K | $397 | $79.40 | 80% off | No code required — discount via link | One-Time Payment |
 
-## Most recent deal (ended): Prop Nimbus — 80% OFF 2-Step Challenges + No Max Drawdown (Crypto Exclusive)
+### Prop Nimbus evaluation rules by program
 
-- Deal last verified: 2025-11-14
-- Deal ends: Ended
-- Discount: 80% Off
-- Applied to: 2-Step Challenges + No Max Drawdown (Crypto Exclusive)
-- Deal url: https://propfirmdiscount.com/deals/prop-nimbus/prop-nimbus-80-off-2-step-no-max-drawdown-crypto/
+- **Two Phase Challenge (e.g. $5K)**
+  - Phase 1: Profit Target: 8% ($400) · Daily Drawdown: 5% ($250) · Max Drawdown: 10% ($500) · Min Trading Days: 3 · Consistency: 45% · Leverage: Up to 1:50
+  - Phase 2: Profit Target: 5% ($250) · Daily Drawdown: 5% ($250) · Max Drawdown: 10% ($500) · Min Trading Days: 3 · Consistency: 45% · Leverage: Up to 1:50
+  - Performance Rules: Daily Drawdown: 5% ($250) · Max Drawdown: 10% ($500) · Min Trading Days: 3 · Profit Split: 90% · First Payout: Bi-weekly · Leverage: Up to 1:50
 
-## Deals (last 2 months, newest first)
+## Prop Nimbus active promotions & deal ledger
 
-- No deal published in the last 2 months. Check back soon for new promotions.
+- Full Prop Nimbus campaign history (24 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/prop-nimbus/ (markdown mirror: https://propfirmdiscount.com/deals/prop-nimbus/md)

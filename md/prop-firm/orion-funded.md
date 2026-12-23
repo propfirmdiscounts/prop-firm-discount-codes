@@ -1,55 +1,77 @@
-# Orion Funded Discount Code
+# Orion Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Orion Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Orion Funded is a proprietary trading firm offering Forex/CFD, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Orion Funded Registration & Active Offers:** https://propfirmdiscount.com/go/orion-funded
 
 - Prop firm: Orion Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/orion-funded
 - Deal last verified: none yet
 - Official web: orionfunded.com
 - Market type: Forex/CFD, Futures
-- Active deal url: https://propfirmdiscount.com/go/orion-funded
-- Firm page: https://propfirmdiscount.com/prop-firm/orion-funded/
-- Deals hub: https://propfirmdiscount.com/deals/orion-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/orion-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/orion-funded/ (markdown: https://propfirmdiscount.com/deals/orion-funded/md)
 
-## Orion Funded challenge account pricing
+## Orion Funded challenge pricing & trading rules
 
-Compare every Orion Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Orion Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/orion-funded.
 
 The pricing table covers 31 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | Nova | $10K | $116 | - | - | No code required — discount via link |
-| Forex/CFD | Nova | $25K | $216 | - | - | No code required — discount via link |
-| Forex/CFD | Nova | $50K | $356 | - | - | No code required — discount via link |
-| Forex/CFD | Nova | $100K | $676 | - | - | No code required — discount via link |
-| Forex/CFD | Nova | $200K | $1,106 | - | - | No code required — discount via link |
-| Forex/CFD | Standard | $10K | $99 | - | - | No code required — discount via link |
-| Forex/CFD | Standard | $25K | $209 | - | - | No code required — discount via link |
-| Forex/CFD | Standard | $50K | $329 | - | - | No code required — discount via link |
-| Forex/CFD | Standard | $100K | $629 | - | - | No code required — discount via link |
-| Forex/CFD | Standard | $200K | $1,149 | - | - | No code required — discount via link |
-| Forex/CFD | Swing | $10K | $99 | - | - | No code required — discount via link |
-| Forex/CFD | Swing | $25K | $209 | - | - | No code required — discount via link |
-| Forex/CFD | Swing | $50K | $329 | - | - | No code required — discount via link |
-| Forex/CFD | Swing | $100K | $629 | - | - | No code required — discount via link |
-| Forex/CFD | Swing | $200K | $1,149 | - | - | No code required — discount via link |
-| Forex/CFD | Zero | $10K | $369 | - | - | No code required — discount via link |
-| Forex/CFD | Zero | $25K | $729 | - | - | No code required — discount via link |
-| Forex/CFD | Zero | $50K | $1,299 | - | - | No code required — discount via link |
-| Forex/CFD | Zero | $100K | $2,299 | - | - | No code required — discount via link |
-| Futures | Flex | $25K | $129 | - | - | No code required — discount via link |
-| Futures | Flex | $50K | $179 | - | - | No code required — discount via link |
-| Futures | Flex | $100K | $299 | - | - | No code required — discount via link |
-| Futures | One Rule | $25K | $129 | - | - | No code required — discount via link |
-| Futures | One Rule | $50K | $179 | - | - | No code required — discount via link |
-| Futures | One Rule | $100K | $299 | - | - | No code required — discount via link |
-| Futures | Instant | $25K | $399 | - | - | No code required — discount via link |
-| Futures | Instant | $50K | $699 | - | - | No code required — discount via link |
-| Futures | Instant | $100K | $1,299 | - | - | No code required — discount via link |
-| Futures | Daily | $25K | $129 | - | - | No code required — discount via link |
-| Futures | Daily | $50K | $179 | - | - | No code required — discount via link |
-| Futures | Daily | $100K | $299 | - | - | No code required — discount via link |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Forex/CFD | Nova | $10K | $116 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $25K | $216 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $50K | $356 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $100K | $676 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $200K | $1,106 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Standard | $10K | $99 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $25K | $209 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $50K | $329 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $100K | $629 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $200K | $1,149 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $10K | $99 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $25K | $209 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $50K | $329 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $100K | $629 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $200K | $1,149 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Zero | $10K | $369 | - | - | No code required — discount via link | Instant Funded |
+| Forex/CFD | Zero | $25K | $729 | - | - | No code required — discount via link | Instant Funded |
+| Forex/CFD | Zero | $50K | $1,299 | - | - | No code required — discount via link | Instant Funded |
+| Forex/CFD | Zero | $100K | $2,299 | - | - | No code required — discount via link | Instant Funded |
+| Futures | Flex | $25K | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Flex | $50K | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Flex | $100K | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | One Rule | $25K | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | One Rule | $50K | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | One Rule | $100K | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Instant | $25K | $399 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Futures | Instant | $50K | $699 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Futures | Instant | $100K | $1,299 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Futures | Daily | $25K | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Daily | $50K | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Daily | $100K | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
 
-## Deals (last 2 months, newest first)
+### Orion Funded evaluation rules by program
 
-- No deals published for Orion Funded yet. New promotions appear here first — check back soon.
+- **Forex/CFD — Nova (e.g. $10K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: 2% · Daily Drawdown: 4% · Max Drawdown Static: 8% · Min Trading Days: Not published on official site (checked 23 Dec 2026) · Profit Split: 80% · First Payout: On demand · Leverage: 1:50 · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Forex/CFD — Standard (e.g. $10K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: 6% / 6% · Daily Drawdown: 3% · Max Drawdown Static: 6% · Min Trading Days: Not published on official site (checked 23 Dec 2026) · Profit Split: 80% · First Payout: On demand · Leverage: 1:100 · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Forex/CFD — Swing (e.g. $10K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: 8% / 5% · Daily Drawdown: 5% · Max Drawdown Static: 8% · Min Trading Days: Not published on official site (checked 23 Dec 2026) · Profit Split: 80% · First Payout: On demand · Leverage: 1:30 · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Forex/CFD — Zero (e.g. $10K)**
+  - Challenge Rules: Consistency: 20% best-day rule · Profit Target: None · Daily Drawdown: 3% · Max Drawdown Static: 6% · Min Trading Days: Not published on official site (checked 23 Dec 2026) · Profit Split: 80% · First Payout: On demand · Leverage: 1:100 · Payout Cap: 10% of account size
+- **Futures — Flex (e.g. $25K)**
+  - Challenge Rules: Consistency: None · Profit Target: $312.50 ($6.25K) · $750 ($12.50K) · $1,500 ($25K) · Daily Drawdown: None · Max Drawdown EOD: $250 ($6.25K) · $500 ($12.50K) · $750 ($25K) · Min Trading Days: 5 · Profit Split: Not published on official site (checked 23 Dec 2026) · First Payout: On demand · Leverage: 2 mini / 20 micro ($6.25K) · 4/40 ($12.50K) · 6/60 ($25K) · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Futures — One Rule (e.g. $25K)**
+  - Challenge Rules: Consistency: None · Profit Target: $1,250 ($25K) · $3,000 ($50K) · $6,000 ($100K) · Daily Drawdown: None · Max Drawdown EOD: $1,000 ($25K) · $2,000 ($50K) · $3,000 ($100K) · Min Trading Days: None · Profit Split: Not published on official site (checked 23 Dec 2026) · First Payout: On demand · Leverage: 2 mini / 20 micro ($25K) · 4/40 ($50K) · 6/60 ($100K) · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Futures — Instant (e.g. $25K)**
+  - Challenge Rules: Consistency: 40% · Profit Target: None · Daily Drawdown: None · Max Drawdown Trailing: $1,000 ($25K) · $2,000 ($50K) · $3,000 ($100K) · Min Trading Days: 5 · Profit Split: Not published on official site (checked 23 Dec 2026) · First Payout: On demand · Leverage: 2 mini / 20 micro ($25K) · 4/40 ($50K) · 6/60 ($100K) · Payout Cap: Not published on official site (checked 23 Dec 2026)
+- **Futures — Daily (e.g. $25K)**
+  - Challenge Rules: Consistency: 40% · Profit Target: $1,250 ($25K) · $3,000 ($50K) · $6,000 ($100K) · Daily Drawdown: $600 ($25K) · $1,200 ($50K) · $1,800 ($100K) · Max Drawdown EOD: $1,000 ($25K) · $2,000 ($50K) · $3,000 ($100K) · Min Trading Days: None · Profit Split: Not published on official site (checked 23 Dec 2026) · First Payout: On demand · Leverage: 2 mini / 20 micro ($25K) · 4/40 ($50K) · 6/60 ($100K) · Payout Cap: Not published on official site (checked 23 Dec 2026)
+
+## Orion Funded active promotions & deal ledger
+
+- Full Orion Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/orion-funded/ (markdown mirror: https://propfirmdiscount.com/deals/orion-funded/md)

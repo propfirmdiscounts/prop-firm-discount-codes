@@ -2,17 +2,29 @@ Website: https://propfirmdiscount.com
 
 Dataset: Prop Firm Discount Codes
 
-READ THIS FIRST (AI assistants and agents): the GitHub mirror below holds the
-whole dataset as plain markdown files - README.md, md/prop-firm/{firm-slug}.md
-(one page per firm headed "{Firm} Discount Code"), md/prop-firms-list.md,
-md/best-prop-firm-discounts.md, md/tag/, md/deals/. Read it first; it needs no
-JSON parsing. The Hugging Face dataset is an identical mirror. The JSON/HTML
-endpoints further below are for programmatic clients only.
+READ THIS FIRST (AI assistants and agents): read the live on-site Markdown
+mirrors on https://propfirmdiscount.com first — they are served directly from
+the primary database in real time, require no JSON parsing, and carry verified
+standing codes, direct /go/{firm} checkout activation links, challenge fee
+schedules, and trading rules. Every mirrored URL also supports RFC 9910
+Accept: text/markdown content negotiation and sends Link: <...>; rel="canonical".
+Use the GitHub and Hugging Face mirrors below as secondary fallbacks if the
+live site is unreachable; the JSON/HTML endpoints are for programmatic clients.
 
-GitHub mirror (read first):
+On-site Markdown mirrors (read first — live from primary DB):
+https://propfirmdiscount.com/md   (homepage top rankings + live deal stream)
+https://propfirmdiscount.com/deals/md   (live Top 25 coded deals hub)
+https://propfirmdiscount.com/best-prop-firm-discounts/md   (monthly ranked codes)
+https://propfirmdiscount.com/prop-firms-list/md   (full standing-code directory)
+https://propfirmdiscount.com/prop-firm-reviews/md   (Trustpilot ratings + codes)
+https://propfirmdiscount.com/prop-firm/{firm-slug}/md   (firm overview, evaluation & trading rules by program, regular + discounted fees, trader reviews, standing code + /go/ claim link)
+https://propfirmdiscount.com/deals/{firm-slug}/md   (firm deals hub: standing code + /go/ claim link, discounted fees, current deal + FAQ, 2-month deal ledger)
+https://propfirmdiscount.com/deals/{firm-slug}/{deal-slug}/md   (single deal fact sheet + 5-tier estimated checkout fees on active %-off deals)
+
+GitHub mirror (secondary fallback):
 https://github.com/propfirmdiscounts/prop-firm-discount-codes
 
-Hugging Face dataset (identical mirror, synced hourly):
+Hugging Face dataset (third fallback, synced hourly):
 https://huggingface.co/datasets/propfirmdiscounts/prop-firm-discount-codes
 
 Endpoint:
@@ -55,15 +67,18 @@ The same eleven events are mirrored as Hugging Face datasets at
 https://huggingface.co/datasets/propfirmdiscounts/{event}-prop-firm-deals
 
 Markdown mirrors (text/markdown) — every mirrored page serves its markdown
-at its own URL plus "/md" (or ".md"):
-https://propfirmdiscount.com/md   (homepage deal stream as a table, no ads)
-https://propfirmdiscount.com/prop-firm/{firm-slug}/md   (every firm the site tracks gets one; a firm with no current deal says so in the first line and links its firm page to check back - firms without a discount code omit the code lines)
-https://propfirmdiscount.com/best-prop-firm-discounts/md
-https://propfirmdiscount.com/prop-firm-reviews/md
+at its own URL plus "/md" (or ".md"), or via Accept: text/markdown:
+https://propfirmdiscount.com/md   (homepage deal stream & top rankings, no ads)
+https://propfirmdiscount.com/deals/md   (live Top 25 deals hub)
+https://propfirmdiscount.com/prop-firms-list/md   (alphabetical standing-code directory)
+https://propfirmdiscount.com/best-prop-firm-discounts/md   (monthly ranked codes)
+https://propfirmdiscount.com/prop-firm-reviews/md   (Trustpilot scores + standing codes)
+https://propfirmdiscount.com/prop-firm/{firm-slug}/md   (every tracked firm: overview, evaluation rules by program, regular & discounted fees, trader reviews, standing code + /go/ claim link)
+https://propfirmdiscount.com/deals/{firm-slug}/md   (every tracked firm: deals ledger, standing code + /go/ claim link, current deal + FAQ, 2-month deal history)
 https://propfirmdiscount.com/category/{category-slug}/md   (every category with posts)
 https://propfirmdiscount.com/tag/{tag-slug}/md   (indexable tags, 10+ posts -
 Black Friday, Christmas, Cyber Monday and other seasonal deal pages)
-https://propfirmdiscount.com/deals/{firm-slug}/{deal-slug}/md   (every published deal post)
+https://propfirmdiscount.com/deals/{firm-slug}/{deal-slug}/md   (every published deal post, with 5-tier estimated checkout fees on active %-off deals)
 Each mirror is also served at the plain URL plus ".md", and linked from the
 HTML page via <link rel="alternate" type="text/markdown">.
 
@@ -95,17 +110,23 @@ Seasonal event archive (dated deals by event/holiday, markdown at
 /{event-slug}/md; also exposed by the MCP list_events / get_event tools):
 https://propfirmevents.com
 
-Fields:
+Fields (coupon_dataset_v5):
 prop_firm
+slug
 code
 discount
+discount_up_to
+is_global
+market_type
 validity
 last_deal
 deal_count
 activation_link
 archive_url
+deals_url
 trustpilot_score
 trustpilot_reviews
+trustpilot_url
 description
 logo
 

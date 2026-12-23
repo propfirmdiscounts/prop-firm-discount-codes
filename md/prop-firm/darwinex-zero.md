@@ -1,41 +1,42 @@
-# Darwinex Zero Discount Code
+# Darwinex Zero Profile, Challenge Rules, Fees & Trader Reviews
 
-Darwinex Zero currently lists 4 deals with discount code. Compare available promotions below to find the latest savings on Darwinex Zero challenge accounts, checked November 2025 by the PropFirmDiscount team.
+Darwinex Zero works as a monthly Standard Membership virtual account across Forex/CFD, futures and crypto, building a DARWIN track record toward DarwinIA allocations, investor visibility and performance fees. This profile sets out company information, contact details and trader reviews beside membership fees by market, with the allocation, drawdown and payout terms that shape the model. Any deal history sits on the separate Darwinex Zero deals page.
 
-> Darwinex Zero works as a monthly Standard Membership virtual account across Forex/CFD, futures and crypto, building a DARWIN track record toward DarwinIA allocations, investor visibility and performance fees. This profile sets out company information, contact details and trader reviews beside membership fees by market, with the allocation, drawdown and payout terms that shape the model. Any deal history sits on the separate Darwinex Zero deals page.
+> **Official Darwinex Zero Registration & Active Offers:** https://propfirmdiscount.com/go/darwinexzero
 
 - Prop firm: Darwinex Zero
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/darwinexzero
 - Deal last verified: 2025-11-21
 - Trustpilot score: 4.2/5 (354 reviews)
 - Official web: darwinexzero.com
 - Email: info@darwinexzero.com
 - Address: 24 Fitzroy Square, London, W1T 6EP, United Kingdom
 - Market type: Forex/CFD, Futures, Crypto
-- Active deal url: https://propfirmdiscount.com/go/darwinexzero
-- Firm page: https://propfirmdiscount.com/prop-firm/darwinex-zero/
-- Deals hub: https://propfirmdiscount.com/deals/darwinex-zero/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/darwinex-zero/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/darwinex-zero/ (markdown: https://propfirmdiscount.com/deals/darwinex-zero/md)
 
-## Darwinex Zero challenge account pricing
+## Darwinex Zero challenge pricing & trading rules
 
-Compare every Darwinex Zero challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Darwinex Zero challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/darwinexzero.
 
 The pricing table covers 3 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link |
-| Futures | Standard Membership | Virtual Account | $56 | $44.80 | 20% off | No code required — discount via link |
-| Crypto | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Forex/CFD | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Priced on the official default Monthly Standard Membership. |
+| Futures | Standard Membership | Virtual Account | $56 | $44.80 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Priced on the official default Monthly Standard Membership (Futures account: $50 membership + $6/month market data feed). |
+| Crypto | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Priced on the official default Monthly Standard Membership (Crypto CFD account). |
 
-## Most recent deal (ended): Darwinex Zero Black Friday Deal: 20% Off 1 & 3-Year Plans
+### Darwinex Zero evaluation rules by program
 
-- Deal last verified: 2025-11-21
-- Deal ends: Ended
-- Discount: 20% Off
-- Applied to: 1-Year and 3-Year subscription plans.
-- Event: Black Friday
-- Deal url: https://propfirmdiscount.com/deals/darwinex-zero/darwinex-zero-black-friday-20-off-long-term-plans/
+- **Forex/CFD — Standard Membership (e.g. Virtual Account)**
+  - Performance Rules: Profit Split: 15% performance fee · First Payout: Monthly in arrears · Leverage: Forex/CFD up to 1:30; Futures exchange margin; Crypto 1:1
+- **Futures — Standard Membership (e.g. Virtual Account)**
+  - Performance Rules: Profit Split: 15% performance fee · First Payout: Monthly in arrears · Leverage: Up to 1:30
+- **Crypto — Standard Membership (e.g. Virtual Account)**
+  - Performance Rules: Profit Split: 15% performance fee · First Payout: Monthly in arrears · Leverage: Up to 1:30
 
-## Deals (last 2 months, newest first)
+## Darwinex Zero active promotions & deal ledger
 
-- No deal published in the last 2 months. Check back soon for new promotions.
+- Full Darwinex Zero campaign history (4 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/darwinex-zero/ (markdown mirror: https://propfirmdiscount.com/deals/darwinex-zero/md)

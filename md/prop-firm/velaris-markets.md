@@ -1,41 +1,53 @@
-# Velaris Markets Discount Code
+# Velaris Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-Velaris Markets has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Velaris Markets is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Velaris Markets Registration & Active Offers:** https://propfirmdiscount.com/go/velaris-markets
 
 - Prop firm: Velaris Markets
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/velaris-markets
 - Deal last verified: none yet
 - Official web: velarismarkets.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/velaris-markets
-- Firm page: https://propfirmdiscount.com/prop-firm/velaris-markets/
-- Deals hub: https://propfirmdiscount.com/deals/velaris-markets/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/velaris-markets/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/velaris-markets/ (markdown: https://propfirmdiscount.com/deals/velaris-markets/md)
 
-## Velaris Markets challenge account pricing
+## Velaris Markets challenge pricing & trading rules
 
-Compare every Velaris Markets challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Velaris Markets challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/velaris-markets.
 
 The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant | $0.5K | $22 | - | - | No code required — discount via link |
-| Instant | $1K | $44 | - | - | No code required — discount via link |
-| Instant | $2.5K | $110 | - | - | No code required — discount via link |
-| Instant | $5K | $220 | - | - | No code required — discount via link |
-| Instant | $10K | $440 | - | - | No code required — discount via link |
-| Instant | $25K | $1,100 | - | - | No code required — discount via link |
-| Instant | $50K | $2,200 | - | - | No code required — discount via link |
-| 2-Step | $2.5K | $29 | - | - | No code required — discount via link |
-| 2-Step | $5K | $49 | - | - | No code required — discount via link |
-| 2-Step | $10K | $79 | - | - | No code required — discount via link |
-| 2-Step | $25K | $189 | - | - | No code required — discount via link |
-| 2-Step | $50K | $299 | - | - | No code required — discount via link |
-| 2-Step | $100K | $549 | - | - | No code required — discount via link |
-| 1-Step | $2.5K | $49 | - | - | No code required — discount via link |
-| 1-Step | $5K | $79 | - | - | No code required — discount via link |
-| 1-Step | $10K | $129 | - | - | No code required — discount via link |
-| 1-Step | $25K | $249 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Instant | $0.5K | $22 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $1K | $44 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $2.5K | $110 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $5K | $220 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $10K | $440 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $25K | $1,100 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $50K | $2,200 | - | - | No code required — discount via link | Instant funded · Default variant |
+| 2-Step | $2.5K | $29 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $5K | $49 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $10K | $79 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $25K | $189 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $50K | $299 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $100K | $549 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 1-Step | $2.5K | $49 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
+| 1-Step | $5K | $79 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
+| 1-Step | $10K | $129 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
+| 1-Step | $25K | $249 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
 
-## Deals (last 2 months, newest first)
+### Velaris Markets evaluation rules by program
 
-- No deals published for Velaris Markets yet. New promotions appear here first — check back soon.
+- **Instant (e.g. $0.5K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: None · Daily Drawdown: None · Max Drawdown: 4% (type not published on official site, checked 23 Dec 2026) · Min Trading Days: None · Profit Split: 80% · First Payout: Day 1 · Leverage: Forex 1:100 · Indices/Metals 1:20 · Crypto 1:5 · Payout Cap: None
+- **2-Step (e.g. $2.5K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (type not published on official site, checked 23 Dec 2026) · Min Trading Days: 3 profitable days per phase · Profit Split: 80% · First Payout: 14 days · Leverage: Forex 1:100 · Indices/Metals 1:20 · Crypto 1:5 · Payout Cap: None
+- **1-Step (e.g. $2.5K)**
+  - Challenge Rules: Consistency: Not published on official site (checked 23 Dec 2026) · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (type not published on official site, checked 23 Dec 2026) · Min Trading Days: 3 profitable days · Profit Split: 80% · First Payout: 14 days · Leverage: Forex 1:100 · Indices/Metals 1:20 · Crypto 1:5 · Payout Cap: None
+
+## Velaris Markets active promotions & deal ledger
+
+- Full Velaris Markets campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/velaris-markets/ (markdown mirror: https://propfirmdiscount.com/deals/velaris-markets/md)

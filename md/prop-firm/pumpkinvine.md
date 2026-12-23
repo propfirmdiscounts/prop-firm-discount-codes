@@ -1,45 +1,57 @@
-# PumpkinVine Discount Code
+# PumpkinVine Profile, Challenge Rules, Fees & Trader Reviews
 
-PumpkinVine has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+PumpkinVine is a proprietary trading firm offering Futures, Perps, Stocks funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official PumpkinVine Registration & Active Offers:** https://propfirmdiscount.com/go/pumpkinvine
 
 - Prop firm: PumpkinVine
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/pumpkinvine
 - Deal last verified: none yet
 - Official web: pumpkinvine.com.au
 - Market type: Futures, Perps, Stocks
-- Active deal url: https://propfirmdiscount.com/go/pumpkinvine
-- Firm page: https://propfirmdiscount.com/prop-firm/pumpkinvine/
-- Deals hub: https://propfirmdiscount.com/deals/pumpkinvine/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/pumpkinvine/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/pumpkinvine/ (markdown: https://propfirmdiscount.com/deals/pumpkinvine/md)
 
-## PumpkinVine challenge account pricing
+## PumpkinVine challenge pricing & trading rules
 
-Compare every PumpkinVine challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every PumpkinVine challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/pumpkinvine.
 
 The pricing table covers 21 account options across Futures, Perps and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Futures | Futures One-Step | $10K | $22.90 | - | - | No code required — discount via link |
-| Futures | Futures One-Step | $25K | $52.90 | - | - | No code required — discount via link |
-| Futures | Futures One-Step | $50K | $91.90 | - | - | No code required — discount via link |
-| Futures | Futures One-Step | $100K | $134.90 | - | - | No code required — discount via link |
-| Futures | Futures One-Step | $200K | $241.90 | - | - | No code required — discount via link |
-| Futures | Futures One-Step | $300K | $344.90 | - | - | No code required — discount via link |
-| Futures | Futures One-Step | $400K | $425.90 | - | - | No code required — discount via link |
-| Futures | Futures One-Step | $500K | $505.90 | - | - | No code required — discount via link |
-| Perps | Perps Two-Step | $10K | $19.90 | - | - | No code required — discount via link |
-| Perps | Perps Two-Step | $25K | $41.90 | - | - | No code required — discount via link |
-| Perps | Perps Two-Step | $50K | $71.90 | - | - | No code required — discount via link |
-| Perps | Perps Two-Step | $100K | $121.90 | - | - | No code required — discount via link |
-| Perps | Perps Two-Step | $200K | $215.90 | - | - | No code required — discount via link |
-| Perps | Perps Two-Step | $300K | $314.90 | - | - | No code required — discount via link |
-| Perps | Perps Two-Step | $400K | $413.90 | - | - | No code required — discount via link |
-| Stocks | A-Shares One-Step | ¥10K | $99 | - | - | No code required — discount via link |
-| Stocks | A-Shares One-Step | ¥25K | $199 | - | - | No code required — discount via link |
-| Stocks | A-Shares One-Step | ¥50K | $359 | - | - | No code required — discount via link |
-| Stocks | A-Shares One-Step | ¥100K | $649 | - | - | No code required — discount via link |
-| Stocks | A-Shares One-Step | ¥200K | $1,099 | - | - | No code required — discount via link |
-| Stocks | A-Shares One-Step | ¥500K | $2,699 | - | - | No code required — discount via link |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Futures | Futures One-Step | $10K | $22.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Futures | Futures One-Step | $25K | $52.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Futures | Futures One-Step | $50K | $91.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Futures | Futures One-Step | $100K | $134.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Futures | Futures One-Step | $200K | $241.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Futures | Futures One-Step | $300K | $344.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Futures | Futures One-Step | $400K | $425.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Futures | Futures One-Step | $500K | $505.90 | - | - | No code required — discount via link | Futures One-Step · Standard variant (default) · 90% profit split · No Activation Fee · Instant, No Consistency and other split options available |
+| Perps | Perps Two-Step | $10K | $19.90 | - | - | No code required — discount via link | Perps Two-Step · Standard variant (default) · 90% profit split · No Activation Fee · One-Step, Instant, No Consistency and other split options available |
+| Perps | Perps Two-Step | $25K | $41.90 | - | - | No code required — discount via link | Perps Two-Step · Standard variant (default) · 90% profit split · No Activation Fee · One-Step, Instant, No Consistency and other split options available |
+| Perps | Perps Two-Step | $50K | $71.90 | - | - | No code required — discount via link | Perps Two-Step · Standard variant (default) · 90% profit split · No Activation Fee · One-Step, Instant, No Consistency and other split options available |
+| Perps | Perps Two-Step | $100K | $121.90 | - | - | No code required — discount via link | Perps Two-Step · Standard variant (default) · 90% profit split · No Activation Fee · One-Step, Instant, No Consistency and other split options available |
+| Perps | Perps Two-Step | $200K | $215.90 | - | - | No code required — discount via link | Perps Two-Step · Standard variant (default) · 90% profit split · No Activation Fee · One-Step, Instant, No Consistency and other split options available |
+| Perps | Perps Two-Step | $300K | $314.90 | - | - | No code required — discount via link | Perps Two-Step · Standard variant (default) · 90% profit split · No Activation Fee · One-Step, Instant, No Consistency and other split options available |
+| Perps | Perps Two-Step | $400K | $413.90 | - | - | No code required — discount via link | Perps Two-Step · Standard variant (default) · 90% profit split · No Activation Fee · One-Step, Instant, No Consistency and other split options available |
+| Stocks | A-Shares One-Step | ¥10K | $99 | - | - | No code required — discount via link | A-Shares One-Step · Standard variant (default) · 80% profit split · No Activation Fee · Instant and other split options available |
+| Stocks | A-Shares One-Step | ¥25K | $199 | - | - | No code required — discount via link | A-Shares One-Step · Standard variant (default) · 80% profit split · No Activation Fee · Instant and other split options available |
+| Stocks | A-Shares One-Step | ¥50K | $359 | - | - | No code required — discount via link | A-Shares One-Step · Standard variant (default) · 80% profit split · No Activation Fee · Instant and other split options available |
+| Stocks | A-Shares One-Step | ¥100K | $649 | - | - | No code required — discount via link | A-Shares One-Step · Standard variant (default) · 80% profit split · No Activation Fee · Instant and other split options available |
+| Stocks | A-Shares One-Step | ¥200K | $1,099 | - | - | No code required — discount via link | A-Shares One-Step · Standard variant (default) · 80% profit split · No Activation Fee · Instant and other split options available |
+| Stocks | A-Shares One-Step | ¥500K | $2,699 | - | - | No code required — discount via link | A-Shares One-Step · Standard variant (default) · 80% profit split · No Activation Fee · Instant and other split options available |
 
-## Deals (last 2 months, newest first)
+### PumpkinVine evaluation rules by program
 
-- No deals published for PumpkinVine yet. New promotions appear here first — check back soon.
+- **Futures — Futures One-Step (e.g. $10K)**
+  - Challenge Rules: Consistency: 35% funded · Profit Target: $600 · Daily Drawdown: $300 · Funded $200 · Max Drawdown: $400 EOD Trailing · Min Trading Days: 3 days · Profit Split: 90% · First Payout: On demand · Leverage: Max 1 Mini / 10 Micro · Payout Cap: Not published on official site (checked 2026-12-23)
+- **Perps — Perps Two-Step (e.g. $10K)**
+  - Challenge Rules: Consistency: 20% funded · Profit Target: 4% / 4% · Daily Drawdown: 4% · Max Drawdown: 6% EOD Trailing · Min Trading Days: None · Profit Split: 90% · First Payout: On demand · Leverage: 20x · Payout Cap: Not published on official site (checked 2026-12-23)
+- **Stocks — A-Shares One-Step (e.g. ¥10K)**
+  - Challenge Rules: Consistency: 20% funded · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% EOD Trailing · Min Trading Days: 3 days · Profit Split: 80% · First Payout: On demand · Leverage: 1x · Payout Cap: Not published on official site (checked 2026-12-23)
+
+## PumpkinVine active promotions & deal ledger
+
+- Full PumpkinVine campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pumpkinvine/ (markdown mirror: https://propfirmdiscount.com/deals/pumpkinvine/md)

@@ -10,10 +10,12 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-23
 - Prop firm: Blue Guardian
 - Firm page: https://propfirmdiscount.com/prop-firm/blue-guardian/
+- Deals hub: https://propfirmdiscount.com/deals/blue-guardian/
 - Summary: Blue Guardian Christmas bundle adds 2 Elite 50K accounts free conditionally with discount code PFD, verified 23 Dec 2026, beside a conditional CFD Instant giveaway chance.
 - Discount: 2 Elite 50K Free
 - Discount code: PFD
 - Applied to: Christmas bundle entry, daily window
+- Claim discount url: https://propfirmdiscount.com/go/blueguardian
 - Deal url: https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-bundle-2-elite-50k-free/
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/

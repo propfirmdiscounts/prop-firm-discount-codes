@@ -1,16 +1,17 @@
-# Trade Out Loud Discount Code
+# Trade Out Loud Profile, Challenge Rules, Fees & Trader Reviews
 
-Trade Out Loud has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Trade Out Loud centres on trading education and a live futures room, and this profile explains that model through company information, contact details and trader reviews. Funded assessments sit with an affiliated provider, so no challenge pricing table or per-plan rules are currently listed here; readers can use the page to separate course and room costs from any assessment entry fee before enrolling. Check the separate Trade Out Loud deals page for whether anything is currently tracked.
 
-> Trade Out Loud centres on trading education and a live futures room, and this profile explains that model through company information, contact details and trader reviews. Funded assessments sit with an affiliated provider, so no challenge pricing table or per-plan rules are currently listed here; readers can use the page to separate course and room costs from any assessment entry fee before enrolling. Check the separate Trade Out Loud deals page for whether anything is currently tracked.
+> **Official Trade Out Loud Registration & Active Offers:** https://propfirmdiscount.com/go/tradeoutloud
 
 - Prop firm: Trade Out Loud
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/tradeoutloud
 - Deal last verified: none yet
 - Official web: tradeoutloud.com
-- Active deal url: https://propfirmdiscount.com/go/tradeoutloud
-- Firm page: https://propfirmdiscount.com/prop-firm/trade-out-loud/
-- Deals hub: https://propfirmdiscount.com/deals/trade-out-loud/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/trade-out-loud/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/trade-out-loud/ (markdown: https://propfirmdiscount.com/deals/trade-out-loud/md)
 
-## Deals (last 2 months, newest first)
+## Trade Out Loud active promotions & deal ledger
 
-- No deals published for Trade Out Loud yet. New promotions appear here first — check back soon.
+- Full Trade Out Loud campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/trade-out-loud/ (markdown mirror: https://propfirmdiscount.com/deals/trade-out-loud/md)

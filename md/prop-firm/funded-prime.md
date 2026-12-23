@@ -1,16 +1,17 @@
-# Funded Prime Discount Code
+# Funded Prime Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Prime has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Funded Prime is held on record here through company information, contact details and trader reviews, giving readers a stable reference point for the firm's status. Former one-phase, two-phase and stock challenge routes outline what the firm once offered, while regular challenge fees and per-plan rules are not currently listed on this profile. Any deal history sits on the separate Funded Prime deals page.
 
-> Funded Prime is held on record here through company information, contact details and trader reviews, giving readers a stable reference point for the firm's status. Former one-phase, two-phase and stock challenge routes outline what the firm once offered, while regular challenge fees and per-plan rules are not currently listed on this profile. Any deal history sits on the separate Funded Prime deals page.
+> **Official Funded Prime Registration & Active Offers:** https://propfirmdiscount.com/go/fundedprime
 
 - Prop firm: Funded Prime
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedprime
 - Deal last verified: none yet
 - Official web: fundedprime.com
-- Active deal url: https://propfirmdiscount.com/go/fundedprime
-- Firm page: https://propfirmdiscount.com/prop-firm/funded-prime/
-- Deals hub: https://propfirmdiscount.com/deals/funded-prime/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/funded-prime/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-prime/ (markdown: https://propfirmdiscount.com/deals/funded-prime/md)
 
-## Deals (last 2 months, newest first)
+## Funded Prime active promotions & deal ledger
 
-- No deals published for Funded Prime yet. New promotions appear here first — check back soon.
+- Full Funded Prime campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-prime/ (markdown mirror: https://propfirmdiscount.com/deals/funded-prime/md)

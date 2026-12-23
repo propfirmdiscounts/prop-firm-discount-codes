@@ -1,29 +1,45 @@
-# Orbix Firm Discount Code
+# Orbix Firm Profile, Challenge Rules, Fees & Trader Reviews
 
-Orbix Firm has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Orbix Firm applies a two-phase evaluation to sports prediction markets across football, basketball, baseball, hockey, tennis and MMA, and this profile sets out its Starter, Standard and Pro tiers. Company information and trader reviews sit beside regular fees by account size, paid as a one-time crypto fee, with per-plan target, drawdown and payout rules for each tier. Check the separate Orbix Firm deals page for whether anything is currently tracked.
 
-> Orbix Firm applies a two-phase evaluation to sports prediction markets across football, basketball, baseball, hockey, tennis and MMA, and this profile sets out its Starter, Standard and Pro tiers. Company information and trader reviews sit beside regular fees by account size, paid as a one-time crypto fee, with per-plan target, drawdown and payout rules for each tier. Check the separate Orbix Firm deals page for whether anything is currently tracked.
+> **Official Orbix Firm Registration & Active Offers:** https://propfirmdiscount.com/go/orbix-firm
 
 - Prop firm: Orbix Firm
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/orbix-firm
 - Deal last verified: none yet
 - Official web: orbixfirm.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/orbix-firm
-- Firm page: https://propfirmdiscount.com/prop-firm/orbix-firm/
-- Deals hub: https://propfirmdiscount.com/deals/orbix-firm/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/orbix-firm/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/orbix-firm/ (markdown: https://propfirmdiscount.com/deals/orbix-firm/md)
 
-## Orbix Firm challenge account pricing
+## Orbix Firm challenge pricing & trading rules
 
-Compare every Orbix Firm challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Orbix Firm challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/orbix-firm.
 
 The pricing table covers 3 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Starter | $10K | $74 | - | - | No code required — discount via link |
-| Standard | $25K | $124 | - | - | No code required — discount via link |
-| Pro | $50K | $224 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Starter | $10K | $74 | - | - | No code required — discount via link | Sports prediction markets. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Standard | $25K | $124 | - | - | No code required — discount via link | Sports prediction markets. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Pro | $50K | $224 | - | - | No code required — discount via link | Sports prediction markets. One-Time Payment. No Activation Fee. · No Activation Fee |
 
-## Deals (last 2 months, newest first)
+### Orbix Firm evaluation rules by program
 
-- No deals published for Orbix Firm yet. New promotions appear here first — check back soon.
+- **Starter (e.g. $10K)**
+  - Phase 1: Profit Target: 10% ($1,000) · Max Drawdown: 5% ($500) static · Min Trading Days: 5 · Consistency: 40%
+  - Phase 2: Profit Target: 5% ($500) · Max Drawdown: 5% ($500) static · Min Trading Days: 5 · Consistency: 40%
+  - Performance Rules: Profit Split: 90% · First Payout: 14-day cycle
+- **Standard (e.g. $25K)**
+  - Phase 1: Profit Target: 10% ($2,500) · Max Drawdown: 4% ($1,000) static · Min Trading Days: 5 · Consistency: 40%
+  - Phase 2: Profit Target: 5% ($1,250) · Max Drawdown: 4% ($1,000) static · Min Trading Days: 5 · Consistency: 40%
+  - Performance Rules: Profit Split: 90% · First Payout: 14-day cycle
+- **Pro (e.g. $50K)**
+  - Phase 1: Profit Target: 8% ($4,000) · Max Drawdown: 4% ($2,000) static · Min Trading Days: 5 · Consistency: 40%
+  - Phase 2: Profit Target: 5% ($2,500) · Max Drawdown: 4% ($2,000) static · Min Trading Days: 5 · Consistency: 40%
+  - Performance Rules: Profit Split: 90% · First Payout: 14-day cycle
+
+## Orbix Firm active promotions & deal ledger
+
+- Full Orbix Firm campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/orbix-firm/ (markdown mirror: https://propfirmdiscount.com/deals/orbix-firm/md)

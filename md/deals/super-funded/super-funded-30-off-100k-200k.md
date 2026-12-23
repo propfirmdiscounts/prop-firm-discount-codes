@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Super Funded
 - Firm page: https://propfirmdiscount.com/prop-firm/super-funded/
+- Deals hub: https://propfirmdiscount.com/deals/super-funded/
 - Summary: Get a 30% cost reduction on 100K and 200K evaluation accounts during the 2nd Anniversary Relaunch Sale. Valid until July 10 at 24:00, this lowers the upfront fee without changing rules.
 - Discount: 30% Off
 - Applied to: 100K challenge, 200K challenge, upfront fee
+- Claim discount url: https://propfirmdiscount.com/go/superfunded
 - Deal url: https://propfirmdiscount.com/deals/super-funded/super-funded-30-off-100k-200k/
 
-Apply code CHUN at checkout for 30% off any Super Funded challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **CHUN** (30% off eligible Super Funded challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/superfunded.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

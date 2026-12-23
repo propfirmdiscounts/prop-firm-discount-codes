@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Trade The Pool
 - Firm page: https://propfirmdiscount.com/prop-firm/trade-the-pool/
+- Deals hub: https://propfirmdiscount.com/deals/trade-the-pool/
 - Summary: Trade The Pool upgrades $50K accounts to $60K buying power and $100K to $120K this Christmas at the same price and max loss, verified 14 Dec 2026, while exclusive code WWS4GW (10% Off) stays available separately.
 - Discount: Same Price
 - Applied to: $50K and $100K accounts
+- Claim discount url: https://propfirmdiscount.com/go/tradethepool
 - Deal url: https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/
 
-Apply code WWS4GW at checkout for 10% off any Trade The Pool challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **WWS4GW** (10% off eligible Trade The Pool challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/tradethepool.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Klein Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/klein-funding/
+- Deals hub: https://propfirmdiscount.com/deals/klein-funding/
 - Summary: Klein Funding's Black Friday offer gives a free half-size challenge with any evaluation purchase, unlocked instantly. One purchase returns two accounts: the evaluation bought and a challenge at half its size.
 - Discount: Free Half-Size
 - Applied to: All Evaluations
+- Claim discount url: https://propfirmdiscount.com/go/kleinfunding
 - Deal url: https://propfirmdiscount.com/deals/klein-funding/klein-funding-black-friday-free-half-size-challenge/
 
-Apply code PFD at checkout for 15% off any Klein Funding challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (15% off eligible Klein Funding challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/kleinfunding.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

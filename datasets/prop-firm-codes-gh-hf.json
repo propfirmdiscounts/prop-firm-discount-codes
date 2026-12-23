@@ -369,21 +369,21 @@
         "market_type": "Forex/CFD, Futures, Perps, Predictions",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13989,
-            "title": "New Year Evaluations 50% Off",
-            "offer_type": "coupon",
-            "discount_value": "50%",
+            "deal_id": 14165,
+            "title": "Wrapped All 4 Accounts for $49",
+            "offer_type": "deal",
+            "discount_value": "All 4 Accounts $49",
             "scope": [
-                "1-Step Accounts, 2-Step Accounts, New Year, Fixed-Price Plans Excluded"
+                "Trader, Perps, Predictions And Futures Routes, One Purchase Per Trader"
             ],
-            "date_published": "2026-12-21",
+            "date_published": "2026-12-23",
             "date_exp": "Limited time",
-            "event": "New Year's Eve",
-            "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/"
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/"
         },
         "deal_count": {
-            "total": 61,
-            "this_year": 41,
+            "total": 62,
+            "this_year": 42,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/goatfunded",
@@ -405,21 +405,21 @@
         "market_type": "Forex/CFD, Crypto",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13782,
-            "title": "FXIFY: 30% Off Programs This Christmas",
-            "offer_type": "coupon",
-            "discount_value": "30%",
+            "deal_id": 14164,
+            "title": "Pass Now, Pay Later From $5",
+            "offer_type": "deal",
+            "discount_value": "From $5 Start",
             "scope": [
-                "All Programs - Instant Funding Lite Excluded"
+                "1-Step Route Up To $200K, 5% Target, No Consistency Rule, Terms Apply"
             ],
-            "date_published": "2026-12-10",
-            "date_exp": "2026-12-27",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/"
+            "date_published": "2026-12-18",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/"
         },
         "deal_count": {
-            "total": 44,
-            "this_year": 28,
+            "total": 45,
+            "this_year": 29,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fxify",
@@ -1421,7 +1421,7 @@
                 "One-Time Payment Accounts And Evaluations"
             ],
             "date_published": "2026-12-11",
-            "date_exp": "2026-12-23 17:00",
+            "date_exp": "2026-12-23 17:00 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/"
         },

@@ -1,130 +1,113 @@
-# Atlas Funded Discount Code
+# Atlas Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Browse 49 tracked Atlas Funded promotions with promo codes — including discount code PFD for 50% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+Spanning Forex/CFD and futures, Atlas Funded is profiled here with company information, contact details and trader reviews, then official regular fees by market, account type and size. Instant, Access, one-step and two-step evaluations cover the CFD side, while Atlas Standard, Apex, Daily and Direct routes serve futures traders, each with profit target, drawdown, consistency and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Atlas Funded deals page.
 
-> Spanning Forex/CFD and futures, Atlas Funded is profiled here with company information, contact details and trader reviews, then official regular fees by market, account type and size. Instant, Access, one-step and two-step evaluations cover the CFD side, while Atlas Standard, Apex, Daily and Direct routes serve futures traders, each with profit target, drawdown, consistency and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Atlas Funded deals page.
+> **Verified Atlas Funded Discount Code:** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/atlasfunded.
 
-- Discount code: PFD
-- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Atlas Funded
+- Status: Active Prop Firm
+- Standing discount code: PFD
+- Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/atlasfunded
 - Deal last verified: 2026-12-15
 - Trustpilot score: 3.8/5 (2559 reviews)
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
 - Address: Building A1, Dubai Business Park, Dubai, United Arab Emirates, U.A.E.
 - Market type: Forex/CFD, Futures
-- Active deal url: https://propfirmdiscount.com/go/atlasfunded
-- Firm page: https://propfirmdiscount.com/prop-firm/atlas-funded/
-- Deals hub: https://propfirmdiscount.com/deals/atlas-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/atlas-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/atlas-funded/ (markdown: https://propfirmdiscount.com/deals/atlas-funded/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Atlas Funded challenge account pricing
+## Atlas Funded challenge pricing & trading rules
 
-The Atlas Funded discount code PFD offers 50% off eligible accounts. Select your account type and size below to view the discounted price.
+The Atlas Funded discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/atlasfunded.
 
 The pricing table covers 48 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $5K | $61 | $30.50 | 50% off | PFD |
-| Forex/CFD | Instant | $10K | $97 | $48.50 | 50% off | PFD |
-| Forex/CFD | Instant | $25K | $186 | $93 | 50% off | PFD |
-| Forex/CFD | Instant | $50K | $381 | $190.50 | 50% off | PFD |
-| Forex/CFD | Instant | $100K | $635 | $317.50 | 50% off | PFD |
-| Forex/CFD | Instant | $200K | $969 | $484.50 | 50% off | PFD |
-| Forex/CFD | Instant | $300K | $1,379 | $689.50 | 50% off | PFD |
-| Forex/CFD | Instant | $400K | $1,826 | $913 | 50% off | PFD |
-| Forex/CFD | Access | $5K | $57 | $28.50 | 50% off | PFD |
-| Forex/CFD | Access | $10K | $93 | $46.50 | 50% off | PFD |
-| Forex/CFD | Access | $25K | $181 | $90.50 | 50% off | PFD |
-| Forex/CFD | Access | $50K | $268 | $134 | 50% off | PFD |
-| Forex/CFD | Access | $100K | $497 | $248.50 | 50% off | PFD |
-| Forex/CFD | Access | $200K | $950 | $475 | 50% off | PFD |
-| Forex/CFD | Access | $300K | $1,452 | $726 | 50% off | PFD |
-| Forex/CFD | Access | $400K | $1,744 | $872 | 50% off | PFD |
-| Forex/CFD | 1-Step | $5K | $61 | $30.50 | 50% off | PFD |
-| Forex/CFD | 1-Step | $10K | $97 | $48.50 | 50% off | PFD |
-| Forex/CFD | 1-Step | $25K | $186 | $93 | 50% off | PFD |
-| Forex/CFD | 1-Step | $50K | $284 | $142 | 50% off | PFD |
-| Forex/CFD | 1-Step | $100K | $478 | $239 | 50% off | PFD |
-| Forex/CFD | 1-Step | $200K | $867 | $433.50 | 50% off | PFD |
-| Forex/CFD | 2-Step | $5K | $43 | $21.50 | 50% off | PFD |
-| Forex/CFD | 2-Step | $10K | $79 | $39.50 | 50% off | PFD |
-| Forex/CFD | 2-Step | $25K | $160 | $80 | 50% off | PFD |
-| Forex/CFD | 2-Step | $50K | $240 | $120 | 50% off | PFD |
-| Forex/CFD | 2-Step | $100K | $443 | $221.50 | 50% off | PFD |
-| Forex/CFD | 2-Step | $200K | $816 | $408 | 50% off | PFD |
-| Futures | Atlas Standard | $25K | $105 | $52.50 | 50% off | PFD |
-| Futures | Atlas Standard | $50K | $169 | $84.50 | 50% off | PFD |
-| Futures | Atlas Standard | $100K | $269 | $134.50 | 50% off | PFD |
-| Futures | Atlas Standard | $150K | $359 | $179.50 | 50% off | PFD |
-| Futures | Atlas Apex | $25K | $89 | $44.50 | 50% off | PFD |
-| Futures | Atlas Apex | $50K | $155 | $77.50 | 50% off | PFD |
-| Futures | Atlas Apex | $100K | $239 | $119.50 | 50% off | PFD |
-| Futures | Atlas Apex | $150K | $339 | $169.50 | 50% off | PFD |
-| Futures | Atlas Daily | $25K | $85 | $42.50 | 50% off | PFD |
-| Futures | Atlas Daily | $50K | $129 | $64.50 | 50% off | PFD |
-| Futures | Atlas Daily | $100K | $199 | $99.50 | 50% off | PFD |
-| Futures | Atlas Daily | $150K | $279 | $139.50 | 50% off | PFD |
-| Futures | Atlas Direct | $25K | $349 | $174.50 | 50% off | PFD |
-| Futures | Atlas Direct | $50K | $499 | $249.50 | 50% off | PFD |
-| Futures | Atlas Direct | $100K | $649 | $324.50 | 50% off | PFD |
-| Futures | Atlas Direct | $150K | $799 | $399.50 | 50% off | PFD |
-| Futures | Atlas Access Futures | $25K | $174 | $87 | 50% off | PFD |
-| Futures | Atlas Access Futures | $50K | $254 | $127 | 50% off | PFD |
-| Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD |
-| Futures | Atlas Access Futures | $150K | $484 | $242 | 50% off | PFD |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Forex/CFD | Instant | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Instant | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Instant | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Instant | $50K | $381 | $190.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Instant | $100K | $635 | $317.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Instant | $200K | $969 | $484.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Instant | $300K | $1,379 | $689.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Instant | $400K | $1,826 | $913 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | Access | $5K | $57 | $28.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Access | $10K | $93 | $46.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Access | $25K | $181 | $90.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Access | $50K | $268 | $134 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Access | $100K | $497 | $248.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Access | $200K | $950 | $475 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Access | $300K | $1,452 | $726 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Access | $400K | $1,744 | $872 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | 1-Step | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 1-Step | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 1-Step | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 1-Step | $50K | $284 | $142 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 1-Step | $100K | $478 | $239 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 1-Step | $200K | $867 | $433.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 2-Step | $5K | $43 | $21.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 2-Step | $10K | $79 | $39.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 2-Step | $25K | $160 | $80 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 2-Step | $50K | $240 | $120 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 2-Step | $100K | $443 | $221.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Forex/CFD | 2-Step | $200K | $816 | $408 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
+| Futures | Atlas Standard | $25K | $105 | $52.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
+| Futures | Atlas Standard | $50K | $169 | $84.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
+| Futures | Atlas Standard | $100K | $269 | $134.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
+| Futures | Atlas Standard | $150K | $359 | $179.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
+| Futures | Atlas Apex | $25K | $89 | $44.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
+| Futures | Atlas Apex | $50K | $155 | $77.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
+| Futures | Atlas Apex | $100K | $239 | $119.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
+| Futures | Atlas Apex | $150K | $339 | $169.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
+| Futures | Atlas Daily | $25K | $85 | $42.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
+| Futures | Atlas Daily | $50K | $129 | $64.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
+| Futures | Atlas Daily | $100K | $199 | $99.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
+| Futures | Atlas Daily | $150K | $279 | $139.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
+| Futures | Atlas Direct | $25K | $349 | $174.50 | 50% off | PFD | One-Time Payment |
+| Futures | Atlas Direct | $50K | $499 | $249.50 | 50% off | PFD | One-Time Payment |
+| Futures | Atlas Direct | $100K | $649 | $324.50 | 50% off | PFD | One-Time Payment |
+| Futures | Atlas Direct | $150K | $799 | $399.50 | 50% off | PFD | One-Time Payment |
+| Futures | Atlas Access Futures | $25K | $174 | $87 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Futures | Atlas Access Futures | $50K | $254 | $127 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Futures | Atlas Access Futures | $150K | $484 | $242 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
 
-## Current deal: Atlas Funded Advent Gift 40% Off Evaluations
+### Atlas Funded evaluation rules by program
 
-- Deal last verified: 2026-12-15
-- Deal ends: 2026-12-24
-- Discount: 40% Off
-- Discount code: GIFTME
-- Applied to: Every evaluation
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/
+- **Forex/CFD — Instant (e.g. $5K)**
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% trailing · Min Trading Days: 5 · Consistency Rule: 20% · Profit Split: 90% · First Payout: 14 days · Leverage: Up to 1:100
+- **Forex/CFD — Access (e.g. $5K)**
+  - Challenge Rules: Profit Target: 3% · Daily Drawdown: 5% · Max Drawdown: 10% trailing · Min Trading Days: None · Consistency Rule: None · Leverage: Up to 1:100
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 5 · Consistency Rule: 20% · Profit Split: 90% · First Payout: 28 days · Leverage: Up to 1:100 (1:50 on MT5 funded)
+- **Forex/CFD — 1-Step (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 7% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: Up to 1:100
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 7% static · Min Trading Days: 5 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days · Leverage: Up to 1:100
+- **Forex/CFD — 2-Step (e.g. $5K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: Up to 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: Up to 1:100
+  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 5 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days · Leverage: Up to 1:100
+- **Futures — Atlas Standard (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 2 · Consistency Rule: 50%
+  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: 40% · Profit Split: 90% · First Payout: Any time · Payout Cap: $1,000
+- **Futures — Atlas Apex (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 3 · Consistency Rule: 40%
+  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 5 winning days · Consistency Rule: None · Profit Split: 90% · First Payout: Any time · Payout Cap: 50% of profit, up to $1,000
+- **Futures — Atlas Daily (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 3 · Consistency Rule: 40%
+  - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: None · Profit Split: 90% · First Payout: Once a day · Payout Cap: $600
+- **Futures — Atlas Direct (e.g. $25K)**
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: 20% · Profit Split: 90% · First Payout: Any time · Payout Cap: $1,000
+- **Futures — Atlas Access Futures (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: None · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: None
+  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 5 winning days · Consistency Rule: 25% · Profit Split: 90% · First Payout: Any time · Payout Cap: $750
 
-## Atlas Funded deal FAQ
+## Atlas Funded active promotions & deal ledger
 
-**What does the Advent Gift cover?**
-
-Every evaluation at 40% Off, running 13 to 24 December 2026 until Christmas Eve.
-
-**What sits beside the reduction?**
-
-A 125% fee refund, kept distinct from the entry-price percentage under its own terms.
-
-**When does the window close?**
-
-It ends 24 December 2026, on Christmas Eve.
-
-**Who can take part?**
-
-Traders aged 18 or over, with simulated trading only and terms and conditions applying.
-
-**How does this compare with recent offers?**
-
-December already saw 40% Off evaluations and Cyber Week reached 45% Off; this window adds the fee-refund component.
-
-**What should be checked before paying?**
-
-The evaluation size, the reduced total and the fee-refund terms before completing payment.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-12-15 | Atlas Funded Advent Gift 40% Off Evaluations | 40% Off | 2026-12-24 | Christmas | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/ |
-| 2026-12-06 | Atlas Funded Deal: 40% Off Evaluations in December | 40% Off | 2026-12-12 (ended) | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/ |
-| 2026-11-30 | Atlas Funded Cyber Week: 45% Off Evaluations | 45% Off | 2026-12-04 (ended) | Cyber Monday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/ |
-| 2026-11-29 | Atlas Funded Black Friday: 45% Off Evaluations | 45% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/ |
-| 2026-11-27 | Atlas Funded Black Friday: 55% Off Evaluations | 55% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/ |
-| 2026-11-24 | Atlas Funded Black Friday Week: 45% Off, 125% Back | 45% Off | 2026-11-26 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-week-45-off-evaluations/ |
-| 2026-11-22 | Atlas Funded Black Week: 40% Off Challenges | 40% Off | 2026-11-23 18:59 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-week-40-off-challenges/ |
-| 2026-11-20 | Atlas Funded Black Friday: 45% Off Evaluations + 125% Back | 45% Off | 2026-11-23 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations-fee-back/ |
-| 2026-11-10 | Atlas Funded: 40% Off Evaluations From $25.80 | 40% Off | Ended | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-november-promo-40-off-evaluations/ |
-| 2026-11-02 | Atlas Funded 40% Off Futures Evaluations | 40% Off | 2026-11-09 (ended) | - | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-futures-evaluations-november/ |
+- Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/atlasfunded
+- Latest live campaign: [Atlas Funded Advent Gift 40% Off Evaluations](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/) — 40% Off (ends: 2026-12-24)
+- Full Atlas Funded campaign history (49 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atlas-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atlas-funded/md)

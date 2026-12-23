@@ -1,16 +1,17 @@
-# Levels Funding Discount Code
+# Levels Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Levels Funding has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+This Levels Funding profile collects company information, contact details and trader reviews for a firm whose routes have included CFD evaluations and instant funding. No regular fee table or per-plan trading rules are currently listed here, so traders should confirm account sizes, entry fees, drawdown, profit split and payout terms through official channels before committing. Any deal history sits on the separate Levels Funding deals page.
 
-> This Levels Funding profile collects company information, contact details and trader reviews for a firm whose routes have included CFD evaluations and instant funding. No regular fee table or per-plan trading rules are currently listed here, so traders should confirm account sizes, entry fees, drawdown, profit split and payout terms through official channels before committing. Any deal history sits on the separate Levels Funding deals page.
+> **Official Levels Funding Registration & Active Offers:** https://propfirmdiscount.com/go/levelsfunding
 
 - Prop firm: Levels Funding
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/levelsfunding
 - Deal last verified: none yet
 - Official web: levels-funding.com
-- Active deal url: https://propfirmdiscount.com/go/levelsfunding
-- Firm page: https://propfirmdiscount.com/prop-firm/levels-funding/
-- Deals hub: https://propfirmdiscount.com/deals/levels-funding/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/levels-funding/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/levels-funding/ (markdown: https://propfirmdiscount.com/deals/levels-funding/md)
 
-## Deals (last 2 months, newest first)
+## Levels Funding active promotions & deal ledger
 
-- No deals published for Levels Funding yet. New promotions appear here first — check back soon.
+- Full Levels Funding campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/levels-funding/ (markdown mirror: https://propfirmdiscount.com/deals/levels-funding/md)

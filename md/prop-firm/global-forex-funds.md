@@ -1,45 +1,60 @@
-# Global Forex Funds Discount Code
+# Global Forex Funds Profile, Challenge Rules, Fees & Trader Reviews
 
-Global Forex Funds has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Global Forex Funds is profiled here with company information, contact details and trader reviews across its Forex/CFD account range. Regular fees by account type and size cover Standard, GFF+, Instant and HFT+ accounts, and comparing the standard evaluation with instant and high-frequency routes works best beside each plan's drawdown, consistency and payout rules. Any deal history sits on the separate Global Forex Funds deals page.
 
-> Global Forex Funds is profiled here with company information, contact details and trader reviews across its Forex/CFD account range. Regular fees by account type and size cover Standard, GFF+, Instant and HFT+ accounts, and comparing the standard evaluation with instant and high-frequency routes works best beside each plan's drawdown, consistency and payout rules. Any deal history sits on the separate Global Forex Funds deals page.
+> **Official Global Forex Funds Registration & Active Offers:** https://propfirmdiscount.com/go/globalforexfunds
 
 - Prop firm: Global Forex Funds
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/globalforexfunds
 - Deal last verified: none yet
 - Official web: globalforexfunds.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/globalforexfunds
-- Firm page: https://propfirmdiscount.com/prop-firm/global-forex-funds/
-- Deals hub: https://propfirmdiscount.com/deals/global-forex-funds/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/global-forex-funds/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/global-forex-funds/ (markdown: https://propfirmdiscount.com/deals/global-forex-funds/md)
 
-## Global Forex Funds challenge account pricing
+## Global Forex Funds challenge pricing & trading rules
 
-Compare every Global Forex Funds challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Global Forex Funds challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/globalforexfunds.
 
 The pricing table covers 19 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Standard | $10K | $79 | - | - | No code required — discount via link |
-| Standard | $25K | $159 | - | - | No code required — discount via link |
-| Standard | $50K | $279 | - | - | No code required — discount via link |
-| Standard | $100K | $449 | - | - | No code required — discount via link |
-| Standard | $200K | $879 | - | - | No code required — discount via link |
-| GFF+ | $10K | $119 | - | - | No code required — discount via link |
-| GFF+ | $25K | $249 | - | - | No code required — discount via link |
-| GFF+ | $50K | $399 | - | - | No code required — discount via link |
-| GFF+ | $100K | $649 | - | - | No code required — discount via link |
-| GFF+ | $200K | $1,199 | - | - | No code required — discount via link |
-| GFF+ | $400K | $2,199 | - | - | No code required — discount via link |
-| Instant | $5K | $89 | - | - | No code required — discount via link |
-| Instant | $10K | $149 | - | - | No code required — discount via link |
-| Instant | $25K | $299 | - | - | No code required — discount via link |
-| Instant | $50K | $449 | - | - | No code required — discount via link |
-| Instant | $100K | $749 | - | - | No code required — discount via link |
-| HFT+ | $25K | $249 | - | - | No code required — discount via link |
-| HFT+ | $100K | $899 | - | - | No code required — discount via link |
-| HFT+ | $200K | $1,799 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Standard | $10K | $79 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $25K | $159 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $50K | $279 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $100K | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $200K | $879 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $10K | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $25K | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $50K | $399 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $100K | $649 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $200K | $1,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $400K | $2,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $5K | $89 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $10K | $149 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $25K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $50K | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $100K | $749 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| HFT+ | $25K | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| HFT+ | $100K | $899 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| HFT+ | $200K | $1,799 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
 
-## Deals (last 2 months, newest first)
+### Global Forex Funds evaluation rules by program
 
-- No deals published for Global Forex Funds yet. New promotions appear here first — check back soon.
+- **Standard (e.g. $10K)**
+  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 7% (trailing, high-water mark) · Min Trading Days: 5 days · Consistency: None · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 7% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: 25% · Profit Split: 80% · First Payout: After 14 trading days · Leverage: 1:100
+- **GFF+ (e.g. $10K)**
+  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown: 6% (trailing, high-water mark) · Min Trading Days: 5 days · Consistency: 25% · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: 25% · Profit Split: 90% · First Payout: After 14 trading days · Leverage: 1:100
+- **Instant (e.g. $5K)**
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: 20% · Profit Split: 90% · First Payout: After 14 trading days · Leverage: 1:50 forex, 1:10 indices & metals, 1:2 crypto
+- **HFT+ (e.g. $25K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 12% (trailing, high-water mark) · Min Trading Days: None · Consistency: None · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 12% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: None · Profit Split: 90% · First Payout: After 14 trading days · Leverage: 1:100
+
+## Global Forex Funds active promotions & deal ledger
+
+- Full Global Forex Funds campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/global-forex-funds/ (markdown mirror: https://propfirmdiscount.com/deals/global-forex-funds/md)

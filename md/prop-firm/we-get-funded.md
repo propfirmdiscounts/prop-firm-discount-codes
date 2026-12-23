@@ -1,77 +1,53 @@
-# We Get Funded Discount Code
+# We Get Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-We Get Funded currently lists 25 deals with discount code. Compare available promotions below to find the latest savings on We Get Funded challenge accounts, checked December 2026 by the PropFirmDiscount team.
+French firm We Get Funded is set out here through its company information, contact details, trader reviews and regular Forex/CFD challenge fees by account type and size. The 1 Step, 2 Step and Instant Funded routes differ in assessment length and the activation step due on funding, so per-plan profit target, drawdown, consistency, profit split and payout rules matter alongside entry fee. Current deals and discount codes are listed on the separate We Get Funded deals page.
 
-> French firm We Get Funded is set out here through its company information, contact details, trader reviews and regular Forex/CFD challenge fees by account type and size. The 1 Step, 2 Step and Instant Funded routes differ in assessment length and the activation step due on funding, so per-plan profit target, drawdown, consistency, profit split and payout rules matter alongside entry fee. Current deals and discount codes are listed on the separate We Get Funded deals page.
+> **Official We Get Funded Registration & Active Offers:** https://propfirmdiscount.com/go/wegetfunded
 
 - Prop firm: We Get Funded
+- Status: Active Prop Firm
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/wegetfunded
 - Deal last verified: 2026-12-22
 - Trustpilot score: 4.4/5 (1281 reviews)
 - Official web: wegetfunded.com
 - Email: support@wegetfunded.com
 - Address: IFZA Business Park, DDP - 24522, Dubai, 0000, U.A.E.
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/wegetfunded
-- Firm page: https://propfirmdiscount.com/prop-firm/we-get-funded/
-- Deals hub: https://propfirmdiscount.com/deals/we-get-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/we-get-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/we-get-funded/ (markdown: https://propfirmdiscount.com/deals/we-get-funded/md)
 
-## We Get Funded challenge account pricing
+## We Get Funded challenge pricing & trading rules
 
-Compare every We Get Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every We Get Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/wegetfunded.
 
 The pricing table covers 10 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 1 Step | $50K | $337 | $269.60 | 20% off | No code required — discount via link |
-| 1 Step | $100K | $477 | $381.60 | 20% off | No code required — discount via link |
-| 1 Step | $200K | $697 | $557.60 | 20% off | No code required — discount via link |
-| 2 Step | $25K | $417 | $333.60 | 20% off | No code required — discount via link |
-| 2 Step | $50K | $557 | $445.60 | 20% off | No code required — discount via link |
-| 2 Step | $100K | $697 | $557.60 | 20% off | No code required — discount via link |
-| 2 Step | $200K | $1,177 | $941.60 | 20% off | No code required — discount via link |
-| Instant Funded | $15K | $598 | $478.40 | 20% off | No code required — discount via link |
-| Instant Funded | $30K | $798 | $638.40 | 20% off | No code required — discount via link |
-| Instant Funded | $60K | $1,398 | $1,118.40 | 20% off | No code required — discount via link |
-
-## Current deal: We Get Funded Christmas Buy 1 Get 3 Free Challenges
-
-- Deal last verified: 2026-12-22
-- Deal ends: 2026-12-25
-- Discount: Buy 1 Get 3 Free
-- Discount code: NOEL4
-- Applied to: Same size, 1-step or 2-step challenges; excludes Instant Funded and competitions
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/
-
-## We Get Funded deal FAQ
-
-**What does the We Get Funded Christmas offer cover?**
-
-Buy 1 challenge and get 3 identical challenges free, at the same size and step choice.
-
-**When does it end?**
-
-25 December 2026 at 23:59 Paris time.
-
-**What is excluded?**
-
-Instant Funded accounts and competitions are excluded and the offer cannot be combined with other promotions.
-
-**How does this compare with recent bundle pricing?**
-
-Recent activity already put 4 challenges behind 1 purchase, while this window states identical terms and a Christmas close.
-
-**What is the Trustpilot rating?**
-
-4.4/5 from 1,281 reviews as of December 2026.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | We Get Funded Christmas Buy 1 Get 3 Free Challenges | Buy 1 Get 3 Free | 2026-12-25 | Christmas | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/ |
-| 2026-12-08 | We Get Funded: 4 Challenges for the Price of 1 | Buy 1 Get 3 | 2026-12-09 17:59 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-buy-1-get-3-free-challenges/ |
-| 2026-11-14 | We Get Funded Black Friday: 4 Challenges, One Purchase | 20% Off | 2026-11-30 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-black-friday-buy-1-get-3-free/ |
+| 1 Step | $50K | $337 | $269.60 | 20% off | No code required — discount via link | Evaluation variant (official default); prices in EUR; total if passed includes €199 activation fee payable on funding · €138 challenge fee + €199 activation fee on funding (EUR) |
+| 1 Step | $100K | $477 | $381.60 | 20% off | No code required — discount via link | Evaluation variant (official default); prices in EUR; total if passed includes €199 activation fee payable on funding · €278 challenge fee + €199 activation fee on funding (EUR) |
+| 1 Step | $200K | $697 | $557.60 | 20% off | No code required — discount via link | Evaluation variant (official default); prices in EUR; total if passed includes €199 activation fee payable on funding · €498 challenge fee + €199 activation fee on funding (EUR) |
+| 2 Step | $25K | $417 | $333.60 | 20% off | No code required — discount via link | Evaluation variant (official default); prices in EUR; total if passed includes €199 activation fee payable on funding · €218 challenge fee + €199 activation fee on funding (EUR) |
+| 2 Step | $50K | $557 | $445.60 | 20% off | No code required — discount via link | Evaluation variant (official default); prices in EUR; total if passed includes €199 activation fee payable on funding · €358 challenge fee + €199 activation fee on funding (EUR) |
+| 2 Step | $100K | $697 | $557.60 | 20% off | No code required — discount via link | Evaluation variant (official default); prices in EUR; total if passed includes €199 activation fee payable on funding · €498 challenge fee + €199 activation fee on funding (EUR) |
+| 2 Step | $200K | $1,177 | $941.60 | 20% off | No code required — discount via link | Evaluation variant (official default); prices in EUR; total if passed includes €199 activation fee payable on funding · €978 challenge fee + €199 activation fee on funding (EUR) |
+| Instant Funded | $15K | $598 | $478.40 | 20% off | No code required — discount via link | Prices in EUR; One-Time Payment, No Activation Fee |
+| Instant Funded | $30K | $798 | $638.40 | 20% off | No code required — discount via link | Prices in EUR; One-Time Payment, No Activation Fee |
+| Instant Funded | $60K | $1,398 | $1,118.40 | 20% off | No code required — discount via link | Prices in EUR; One-Time Payment, No Activation Fee |
+
+### We Get Funded evaluation rules by program
+
+- **1 Step (e.g. $50K)**
+  - Challenge Rules: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: $2,000 (4%, EOD trailing) · Min Trading Days: 2 days · Consistency: 50% · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $2,000 (4%, EOD trailing) · Min Trading Days: 5 days · Consistency: 30% · Profit Split: 80% · First Payout: After 5 positive trading days; requests 16th to month-end · Payout Cap: Up to 50% of cumulative P&L; $1,800 (1st), $2,000 (2nd), $2,250 (3rd+) · Leverage: 1:100
+- **2 Step (e.g. $25K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: $1,250 (5%) · Max Drawdown: $2,500 (10%, static) · Min Trading Days: 5 days · Consistency: 40% · Leverage: 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: $1,250 (5%) · Max Drawdown: $2,500 (10%, static) · Min Trading Days: 5 days · Consistency: 40% · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: $1,250 (5%) · Max Drawdown: $2,500 (10%, static) · Min Trading Days: 5 days · Consistency: 30% · Profit Split: 80% · First Payout: After 5 positive trading days; requests 16th to month-end · Payout Cap: Up to 50% of cumulative P&L; $1,000 (1st), $1,250 (2nd), $1,500 (3rd+) · Leverage: 1:100
+- **Instant Funded (e.g. $15K)**
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% · Min Trading Days: 5 days · Consistency: 20% · Profit Split: 70% · First Payout: After 5 positive trading days; requests 16th to month-end · Payout Cap: Up to 50% of cumulative P&L; $850 per reward · Leverage: 1:100
+
+## We Get Funded active promotions & deal ledger
+
+- Latest live campaign: [We Get Funded Christmas Buy 1 Get 3 Free Challenges](https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/) — Buy 1 Get 3 Free (ends: 2026-12-25)
+- Full We Get Funded campaign history (25 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/we-get-funded/ (markdown mirror: https://propfirmdiscount.com/deals/we-get-funded/md)

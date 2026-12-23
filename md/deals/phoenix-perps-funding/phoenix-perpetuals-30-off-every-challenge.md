@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Phoenix Perpetuals
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/
+- Deals hub: https://propfirmdiscount.com/deals/phoenix-perps-funding/
 - Summary: Phoenix Perpetuals cuts 30% off every Sharp, Steady and Forge challenge with code PFD at checkout, verified on 5 Dec 2026, with one-time fees and a 90% profit split on every account.
 - Discount: 30% Off
 - Applied to: Every challenge (Sharp, Steady and Forge)
+- Claim discount url: https://propfirmdiscount.com/go/phoenixperpsfunding
 - Deal url: https://propfirmdiscount.com/deals/phoenix-perps-funding/phoenix-perpetuals-30-off-every-challenge/
 
-Apply code PFD at checkout for 30% off any Phoenix Perpetuals challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (30% off eligible Phoenix Perpetuals challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/phoenixperpsfunding.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

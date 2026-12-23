@@ -1,42 +1,53 @@
-# T4TCapitalFM Discount Code
+# T4TCapitalFM Profile, Challenge Rules, Fees & Trader Reviews
 
-T4TCapitalFM has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+T4TCapitalFM has rebranded to Traders4Traders, and this profile keeps its company information and trader reviews together under the former name for reader reference. Regular fees by account type and size cover its 1-Step and 2-Step challenges, with per-plan target, drawdown, consistency and payout rules across forex, indices, cryptocurrencies, energies and commodities for Forex/CFD traders. Any deal history sits on the separate T4TCapitalFM deals page.
 
-> T4TCapitalFM has rebranded to Traders4Traders, and this profile keeps its company information and trader reviews together under the former name for reader reference. Regular fees by account type and size cover its 1-Step and 2-Step challenges, with per-plan target, drawdown, consistency and payout rules across forex, indices, cryptocurrencies, energies and commodities for Forex/CFD traders. Any deal history sits on the separate T4TCapitalFM deals page.
+> **Official T4TCapitalFM Registration & Active Offers:** https://propfirmdiscount.com/go/t4tcapitalfm
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > T4TCapitalFM has rebranded to Traders4Traders.
 
 - Prop firm: T4TCapitalFM
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/t4tcapitalfm
 - Deal last verified: none yet
 - Official web: t4tcapitalfm.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/t4tcapitalfm
-- Firm page: https://propfirmdiscount.com/prop-firm/t4tcapitalfm/
-- Deals hub: https://propfirmdiscount.com/deals/t4tcapitalfm/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/t4tcapitalfm/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/t4tcapitalfm/ (markdown: https://propfirmdiscount.com/deals/t4tcapitalfm/md)
 
-## T4TCapitalFM challenge account pricing
+## T4TCapitalFM challenge pricing & trading rules
 
-Compare every T4TCapitalFM challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every T4TCapitalFM challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/t4tcapitalfm.
 
 The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 2-Step | $10K | $36 | - | - | No code required — discount via link |
-| 2-Step | $25K | $85 | - | - | No code required — discount via link |
-| 2-Step | $50K | $170 | - | - | No code required — discount via link |
-| 2-Step | $100K | $320 | - | - | No code required — discount via link |
-| 2-Step | $250K | $866.25 | - | - | No code required — discount via link |
-| 2-Step | $1M | $3,465 | - | - | No code required — discount via link |
-| 1-Step | $10K | $43.20 | - | - | No code required — discount via link |
-| 1-Step | $25K | $102 | - | - | No code required — discount via link |
-| 1-Step | $50K | $204 | - | - | No code required — discount via link |
-| 1-Step | $100K | $384 | - | - | No code required — discount via link |
-| 1-Step | $250K | $1,039.50 | - | - | No code required — discount via link |
-| 1-Step | $1M | $4,158 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 2-Step | $10K | $36 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $25K | $85 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $50K | $170 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $100K | $320 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $250K | $866.25 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $1M | $3,465 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $10K | $43.20 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $25K | $102 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $50K | $204 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $100K | $384 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $250K | $1,039.50 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $1M | $4,158 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
 
-## Deals (last 2 months, newest first)
+### T4TCapitalFM evaluation rules by program
 
-- No deals published for T4TCapitalFM yet. New promotions appear here first — check back soon.
+- **2-Step (e.g. $10K)**
+  - Phase 1: Profit Target: 10% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Min Trading Days: 5 · Consistency: 50%
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Min Trading Days: 5 · Consistency: 50%
+  - Performance: Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Consistency: 50% · Profit Split: 80% → 90% · First Payout: Weekly · Payout Cap: No Cap
+- **1-Step (e.g. $10K)**
+  - Challenge: Profit Target: 10% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Min Trading Days: 5 · Consistency: 50%
+  - Performance: Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Consistency: 50% · Profit Split: 80% → 90% · First Payout: Weekly · Payout Cap: No Cap
+
+## T4TCapitalFM active promotions & deal ledger
+
+- Full T4TCapitalFM campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/t4tcapitalfm/ (markdown mirror: https://propfirmdiscount.com/deals/t4tcapitalfm/md)

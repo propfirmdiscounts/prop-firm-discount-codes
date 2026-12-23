@@ -1,119 +1,116 @@
-# Equity Edge Discount Code
+# Equity Edge Profile, Challenge Rules, Fees & Trader Reviews
 
-Browse 47 tracked Equity Edge promotions (42 with promo codes) — including discount code PFD for 20% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Equity Edge runs several evaluation families side by side, and this profile keeps them distinct with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. Legacy, Swift and Flagship one-step and two-step challenges plus the Instant account cover forex, metals, indices, energies and crypto CFDs, with profit target, drawdown, leverage and payout rules per plan. Current deals and discount codes are listed on the separate Equity Edge deals page.
 
-> Equity Edge runs several evaluation families side by side, and this profile keeps them distinct with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. Legacy, Swift and Flagship one-step and two-step challenges plus the Instant account cover forex, metals, indices, energies and crypto CFDs, with profit target, drawdown, leverage and payout rules per plan. Current deals and discount codes are listed on the separate Equity Edge deals page.
+> **Verified Equity Edge Discount Code:** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/equityedge.
 
-- Discount code: PFD
-- Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Equity Edge
+- Status: Active Prop Firm
+- Standing discount code: PFD
+- Discount: 20% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/equityedge
 - Deal last verified: 2026-12-23
 - Trustpilot score: 4.2/5 (2999 reviews)
 - Official web: equityedge.io
 - Email: support@equityedge.io
 - Address: Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, LC01 401, St. Lucia
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/equityedge
-- Firm page: https://propfirmdiscount.com/prop-firm/equity-edge/
-- Deals hub: https://propfirmdiscount.com/deals/equity-edge/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/equity-edge/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/equity-edge/ (markdown: https://propfirmdiscount.com/deals/equity-edge/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Equity Edge challenge account pricing
+## Equity Edge challenge pricing & trading rules
 
-The Equity Edge discount code PFD offers 20% off eligible accounts. Select your account type and size below to view the discounted price.
+The Equity Edge discount code PFD offers 20% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/equityedge.
 
-The pricing table covers 46 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
+The pricing table covers 52 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Legacy 1 Step | $2.5K | $24 | $19.20 | 20% off | PFD |
-| Legacy 1 Step | $5K | $29 | $23.20 | 20% off | PFD |
-| Legacy 1 Step | $10K | $54 | $43.20 | 20% off | PFD |
-| Legacy 1 Step | $25K | $128 | $102.40 | 20% off | PFD |
-| Legacy 1 Step | $50K | $278 | $222.40 | 20% off | PFD |
-| Legacy 1 Step | $100K | $526 | $420.80 | 20% off | PFD |
-| Legacy 2 Step | $2.5K | $25 | $20 | 20% off | PFD |
-| Legacy 2 Step | $5K | $32 | $25.60 | 20% off | PFD |
-| Legacy 2 Step | $10K | $59 | $47.20 | 20% off | PFD |
-| Legacy 2 Step | $25K | $153 | $122.40 | 20% off | PFD |
-| Legacy 2 Step | $50K | $296 | $236.80 | 20% off | PFD |
-| Legacy 2 Step | $100K | $549 | $439.20 | 20% off | PFD |
-| Swift 1 Step | $2.5K | $15 | $12 | 20% off | PFD |
-| Swift 1 Step | $5K | $19 | $15.20 | 20% off | PFD |
-| Swift 1 Step | $10K | $42 | $33.60 | 20% off | PFD |
-| Swift 1 Step | $25K | $117 | $93.60 | 20% off | PFD |
-| Swift 1 Step | $50K | $257 | $205.60 | 20% off | PFD |
-| Swift 1 Step | $100K | $407 | $325.60 | 20% off | PFD |
-| Swift 2 Step | $2.5K | $18 | $14.40 | 20% off | PFD |
-| Swift 2 Step | $5K | $22 | $17.60 | 20% off | PFD |
-| Swift 2 Step | $10K | $46 | $36.80 | 20% off | PFD |
-| Swift 2 Step | $25K | $142 | $113.60 | 20% off | PFD |
-| Swift 2 Step | $50K | $274 | $219.20 | 20% off | PFD |
-| Swift 2 Step | $100K | $472 | $377.60 | 20% off | PFD |
-| Instant | $2.5K | $24 | $19.20 | 20% off | PFD |
-| Instant | $5K | $50 | $40 | 20% off | PFD |
-| Instant | $10K | $75 | $60 | 20% off | PFD |
-| Instant | $25K | $151 | $120.80 | 20% off | PFD |
-| Instant | $50K | $175 | $140 | 20% off | PFD |
-| Instant | $100K | $305 | $244 | 20% off | PFD |
-| Instant | $200K | $605 | $484 | 20% off | PFD |
-| Instant | $300K | $899 | $719.20 | 20% off | PFD |
-| Flagship 1 Step | $2.5K | $35 | $28 | 20% off | PFD |
-| Flagship 1 Step | $5K | $55 | $44 | 20% off | PFD |
-| Flagship 1 Step | $10K | $98 | $78.40 | 20% off | PFD |
-| Flagship 1 Step | $25K | $198 | $158.40 | 20% off | PFD |
-| Flagship 1 Step | $50K | $315 | $252 | 20% off | PFD |
-| Flagship 1 Step | $100K | $550 | $440 | 20% off | PFD |
-| Flagship 1 Step | $200K | $1,099 | $879.20 | 20% off | PFD |
-| Flagship 2 Step | $2.5K | $40 | $32 | 20% off | PFD |
-| Flagship 2 Step | $5K | $60 | $48 | 20% off | PFD |
-| Flagship 2 Step | $10K | $105 | $84 | 20% off | PFD |
-| Flagship 2 Step | $25K | $205 | $164 | 20% off | PFD |
-| Flagship 2 Step | $50K | $325 | $260 | 20% off | PFD |
-| Flagship 2 Step | $100K | $565 | $452 | 20% off | PFD |
-| Flagship 2 Step | $200K | $1,125 | $900 | 20% off | PFD |
-
-## Current deal: Equity Edge Day 11 Giveaway 15 x $100,000 Accounts
-
-- Deal last verified: 2026-12-23
-- Deal ends: 2026-12-23
-- Discount: 15 x $100,000 Accounts
-- Applied to: Christmas giveaway entry by like, repost and tagging 3 traders
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/
-
-## Equity Edge deal FAQ
-
-**What does the Equity Edge Day 11 giveaway offer?**
-
-15 x $100,000 accounts, $1.5 million in accounts in total, with prizes conditional.
-
-**How do traders enter?**
-
-Like and repost the status and tag 3 traders. No discount code to enter is stated for the giveaway.
-
-**When are winners announced?**
-
-On Discord on 24 December 2026.
-
-**Is a prize guaranteed?**
-
-No. Fifteen accounts are available across entrants and winners depend on the announcement.
-
-**What is the Trustpilot rating?**
-
-4.2/5 from 2,999 reviews as of December 2026.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | Equity Edge Day 11 Giveaway 15 x $100,000 Accounts | 15 x $100,000 Accounts | 2026-12-23 | Christmas | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/ |
-| 2026-12-21 | Equity Edge Christmas 150K Instant Bundle $109 | Only $109 | Limited time | Christmas | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/ |
-| 2026-12-02 | Equity Edge: 50% Off All Plans, Instant From $40 | 50% Off | Ended | - | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/ |
-| 2026-12-01 | Equity Edge 200K Instant Funded Account For $199 | $199 | Ended | - | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/ |
-| 2026-12-01 | Equity Edge 300K Instant Funded Account For $379 | $379 | Ended | - | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-funded-379/ |
-| 2026-11-27 | Equity Edge Black Friday: Flat Prices From $69 To $299 | $69-$299 | 2026-11-30 23:59 (ended) | Black Friday | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-black-friday-flat-prices-instant-legacy/ |
+| Legacy 1 Step | $2.5K | $24 | $19.20 | 20% off | PFD | - |
+| Legacy 1 Step | $5K | $29 | $23.20 | 20% off | PFD | - |
+| Legacy 1 Step | $10K | $54 | $43.20 | 20% off | PFD | - |
+| Legacy 1 Step | $25K | $128 | $102.40 | 20% off | PFD | - |
+| Legacy 1 Step | $50K | $278 | $222.40 | 20% off | PFD | - |
+| Legacy 1 Step | $100K | $526 | $420.80 | 20% off | PFD | - |
+| Legacy 2 Step | $2.5K | $25 | $20 | 20% off | PFD | - |
+| Legacy 2 Step | $5K | $32 | $25.60 | 20% off | PFD | - |
+| Legacy 2 Step | $10K | $59 | $47.20 | 20% off | PFD | - |
+| Legacy 2 Step | $25K | $153 | $122.40 | 20% off | PFD | - |
+| Legacy 2 Step | $50K | $296 | $236.80 | 20% off | PFD | - |
+| Legacy 2 Step | $100K | $549 | $439.20 | 20% off | PFD | - |
+| Swift 1 Step | $2.5K | $15 | $12 | 20% off | PFD | - |
+| Swift 1 Step | $5K | $19 | $15.20 | 20% off | PFD | - |
+| Swift 1 Step | $10K | $42 | $33.60 | 20% off | PFD | - |
+| Swift 1 Step | $25K | $117 | $93.60 | 20% off | PFD | - |
+| Swift 1 Step | $50K | $257 | $205.60 | 20% off | PFD | - |
+| Swift 1 Step | $100K | $407 | $325.60 | 20% off | PFD | - |
+| Swift 2 Step | $2.5K | $18 | $14.40 | 20% off | PFD | - |
+| Swift 2 Step | $5K | $22 | $17.60 | 20% off | PFD | - |
+| Swift 2 Step | $10K | $46 | $36.80 | 20% off | PFD | - |
+| Swift 2 Step | $25K | $142 | $113.60 | 20% off | PFD | - |
+| Swift 2 Step | $50K | $274 | $219.20 | 20% off | PFD | - |
+| Swift 2 Step | $100K | $472 | $377.60 | 20% off | PFD | - |
+| Instant | $2.5K | $24 | $19.20 | 20% off | PFD | - |
+| Instant | $5K | $50 | $40 | 20% off | PFD | - |
+| Instant | $10K | $75 | $60 | 20% off | PFD | - |
+| Instant | $25K | $151 | $120.80 | 20% off | PFD | - |
+| Instant | $50K | $175 | $140 | 20% off | PFD | - |
+| Instant | $100K | $305 | $244 | 20% off | PFD | - |
+| Instant | $200K | $605 | $484 | 20% off | PFD | - |
+| Instant | $300K | $899 | $719.20 | 20% off | PFD | - |
+| Flagship 1 Step | $2.5K | $35 | $28 | 20% off | PFD | - |
+| Flagship 1 Step | $5K | $55 | $44 | 20% off | PFD | - |
+| Flagship 1 Step | $10K | $98 | $78.40 | 20% off | PFD | - |
+| Flagship 1 Step | $25K | $198 | $158.40 | 20% off | PFD | - |
+| Flagship 1 Step | $50K | $315 | $252 | 20% off | PFD | - |
+| Flagship 1 Step | $100K | $550 | $440 | 20% off | PFD | - |
+| Flagship 1 Step | $200K | $1,099 | $879.20 | 20% off | PFD | - |
+| Flagship 2 Step | $2.5K | $40 | $32 | 20% off | PFD | - |
+| Flagship 2 Step | $5K | $60 | $48 | 20% off | PFD | - |
+| Flagship 2 Step | $10K | $105 | $84 | 20% off | PFD | - |
+| Flagship 2 Step | $25K | $205 | $164 | 20% off | PFD | - |
+| Flagship 2 Step | $50K | $325 | $260 | 20% off | PFD | - |
+| Flagship 2 Step | $100K | $565 | $452 | 20% off | PFD | - |
+| Flagship 2 Step | $200K | $1,125 | $900 | 20% off | PFD | - |
+| Instant 2.0 (Labs) | $2.5K | $25 | $20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $5K | $49 | $39.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $10K | $75 | $60 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $25K | $149 | $119.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $50K | $169 | $135.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $100K | $299 | $239.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
+
+### Equity Edge evaluation rules by program
+
+- **Legacy 1 Step (e.g. $2.5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: 2 · Leverage: Up to 1:40
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: 1 · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Leverage: Up to 1:40
+- **Legacy 2 Step (e.g. $2.5K)**
+  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 2 · Leverage: Up to 1:40
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 2 · Leverage: Up to 1:40
+  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 1 · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Leverage: Up to 1:40
+- **Swift 1 Step (e.g. $2.5K)**
+  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Min Trading Days: 2 · Leverage: Up to 1:30
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Min Trading Days: 1 · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Leverage: Up to 1:30
+- **Swift 2 Step (e.g. $2.5K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 2 · Leverage: Up to 1:30
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 2 · Leverage: Up to 1:30
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 1 · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Leverage: Up to 1:30
+- **Instant (e.g. $2.5K)**
+  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Min Trading Days: 7 · Consistency: 15% · Profit Split: 90% · First Payout: After 14 days · Leverage: Up to 1:30
+- **Flagship 1 Step (e.g. $2.5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: 2 · Leverage: Up to 1:50
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: 1 · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Leverage: Up to 1:50
+- **Flagship 2 Step (e.g. $2.5K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 3 · Leverage: Up to 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 3 · Leverage: Up to 1:100
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 1 · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Leverage: Up to 1:100
+- **Instant 2.0 (Labs) (e.g. $2.5K)**
+  - Funded: Profit Split: 90% · Daily Drawdown: 3% · Max Drawdown: 5% trailing · Best-Day Rule: 20% (best day ≤20% of total profit) · Payout Cap: $5,000 per payout · Min Trading Days: 5 profitable days at 0.5% · News Trading: Allowed · Availability: Limited-time Labs drop · Instant funded (no evaluation)
+
+## Equity Edge active promotions & deal ledger
+
+- Evergreen standing code: **PFD** (20% off) — claim at https://propfirmdiscount.com/go/equityedge
+- Latest live campaign: [Equity Edge Day 11 Giveaway 15 x $100,000 Accounts](https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/) — 15 x $100,000 Accounts (ends: 2026-12-23)
+- Full Equity Edge campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/equity-edge/ (markdown mirror: https://propfirmdiscount.com/deals/equity-edge/md)

@@ -1,36 +1,48 @@
-# Bungee Discount Code
+# Bungee Profile, Challenge Rules, Fees & Trader Reviews
 
-Bungee has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Bungee is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Bungee Registration & Active Offers:** https://propfirmdiscount.com/go/bungee
 
 - Prop firm: Bungee
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/bungee
 - Deal last verified: none yet
 - Official web: bungee.exchange
 - Market type: Perps
-- Active deal url: https://propfirmdiscount.com/go/bungee
-- Firm page: https://propfirmdiscount.com/prop-firm/bungee/
-- Deals hub: https://propfirmdiscount.com/deals/bungee/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/bungee/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/bungee/ (markdown: https://propfirmdiscount.com/deals/bungee/md)
 
-## Bungee challenge account pricing
+## Bungee challenge pricing & trading rules
 
-Compare every Bungee challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Bungee challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/bungee.
 
 The pricing table covers 12 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Classic Challenge | $10K | $90 | - | - | No code required — discount via link |
-| Classic Challenge | $25K | $240 | - | - | No code required — discount via link |
-| Classic Challenge | $50K | $450 | - | - | No code required — discount via link |
-| Classic Challenge | $100K | $900 | - | - | No code required — discount via link |
-| Pro Challenge | $10K | $70 | - | - | No code required — discount via link |
-| Pro Challenge | $25K | $165 | - | - | No code required — discount via link |
-| Pro Challenge | $50K | $300 | - | - | No code required — discount via link |
-| Pro Challenge | $100K | $600 | - | - | No code required — discount via link |
-| Turbo Challenge | $10K | $45 | - | - | No code required — discount via link |
-| Turbo Challenge | $25K | $100 | - | - | No code required — discount via link |
-| Turbo Challenge | $50K | $190 | - | - | No code required — discount via link |
-| Turbo Challenge | $100K | $360 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Classic Challenge | $10K | $90 | - | - | No code required — discount via link | Standard Classic Challenge with daily loss limit · No-daily-loss option configurable · Standard Classic Challenge with daily loss limit · No-daily-loss option configurable |
+| Classic Challenge | $25K | $240 | - | - | No code required — discount via link | Standard Classic Challenge with daily loss limit · No-daily-loss option configurable · Standard Classic Challenge with daily loss limit · No-daily-loss option configurable |
+| Classic Challenge | $50K | $450 | - | - | No code required — discount via link | Standard Classic Challenge with daily loss limit · No-daily-loss option configurable · Standard Classic Challenge with daily loss limit · No-daily-loss option configurable |
+| Classic Challenge | $100K | $900 | - | - | No code required — discount via link | Standard Classic Challenge with daily loss limit · No-daily-loss option configurable · Standard Classic Challenge with daily loss limit · No-daily-loss option configurable |
+| Pro Challenge | $10K | $70 | - | - | No code required — discount via link | Standard Pro Challenge with daily loss limit · No-daily-loss option configurable · Standard Pro Challenge with daily loss limit · No-daily-loss option configurable |
+| Pro Challenge | $25K | $165 | - | - | No code required — discount via link | Standard Pro Challenge with daily loss limit · No-daily-loss option configurable · Standard Pro Challenge with daily loss limit · No-daily-loss option configurable |
+| Pro Challenge | $50K | $300 | - | - | No code required — discount via link | Standard Pro Challenge with daily loss limit · No-daily-loss option configurable · Standard Pro Challenge with daily loss limit · No-daily-loss option configurable |
+| Pro Challenge | $100K | $600 | - | - | No code required — discount via link | Standard Pro Challenge with daily loss limit · No-daily-loss option configurable · Standard Pro Challenge with daily loss limit · No-daily-loss option configurable |
+| Turbo Challenge | $10K | $45 | - | - | No code required — discount via link | Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable · Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable |
+| Turbo Challenge | $25K | $100 | - | - | No code required — discount via link | Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable · Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable |
+| Turbo Challenge | $50K | $190 | - | - | No code required — discount via link | Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable · Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable |
+| Turbo Challenge | $100K | $360 | - | - | No code required — discount via link | Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable · Standard Turbo Challenge with daily loss limit · No-daily-loss option configurable |
 
-## Deals (last 2 months, newest first)
+### Bungee evaluation rules by program
 
-- No deals published for Bungee yet. New promotions appear here first — check back soon.
+- **Classic Challenge (e.g. $10K)**
+  - Challenge Rules: Consistency: None · Profit Target: 10% · Daily Drawdown: 3% Static · Max Drawdown: 6% Static · Min Trading Days: None · Profit Split: 80% · First Payout: On request · 24-hour payout wait · Leverage: Up to 5x per market · Payout Cap: Not published on official site
+- **Pro Challenge (e.g. $10K)**
+  - Challenge Rules: Consistency: None · Profit Target: 12% · Daily Drawdown: 3% Static · Max Drawdown: 5% Static · Min Trading Days: None · Profit Split: 80% · First Payout: On request · 24-hour payout wait · Leverage: Up to 5x per market · Payout Cap: Not published on official site
+- **Turbo Challenge (e.g. $10K)**
+  - Challenge Rules: Consistency: None · Profit Target: 9% · Daily Drawdown: 3% Static · Max Drawdown: 3% Static · Min Trading Days: None · Profit Split: 80% · First Payout: On request · 24-hour payout wait · Leverage: Up to 5x per market · Payout Cap: Not published on official site
+
+## Bungee active promotions & deal ledger
+
+- Full Bungee campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bungee/ (markdown mirror: https://propfirmdiscount.com/deals/bungee/md)

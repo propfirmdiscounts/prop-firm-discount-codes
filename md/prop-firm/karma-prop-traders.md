@@ -1,20 +1,21 @@
-# Karma Prop Traders Discount Code
+# Karma Prop Traders Profile, Challenge Rules, Fees & Trader Reviews
 
-Karma Prop Traders has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Karma Prop Traders was acquired by Sway Funded, which took over its accounts and payouts, so this profile works as a record of the brand and its transition. Company information, contact details and trader reviews are gathered here, with no regular challenge fees or per-plan rules currently listed, helping former traders follow where their accounts now sit. Any deal history sits on the separate Karma Prop Traders deals page.
 
-> Karma Prop Traders was acquired by Sway Funded, which took over its accounts and payouts, so this profile works as a record of the brand and its transition. Company information, contact details and trader reviews are gathered here, with no regular challenge fees or per-plan rules currently listed, helping former traders follow where their accounts now sit. Any deal history sits on the separate Karma Prop Traders deals page.
+> **Official Karma Prop Traders Registration & Active Offers:** https://propfirmdiscount.com/go/karmaproptraders
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > Karma Prop Traders was acquired by [Sway Funded](https://propfirmdiscount.com/prop-firm/sway-funded/) in August 2024, which took over its accounts and payouts; the Karma brand continues under Sway Funded.
 
 - Prop firm: Karma Prop Traders
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/karmaproptraders
 - Deal last verified: none yet
 - Official web: karmaproptraders.com
-- Active deal url: https://propfirmdiscount.com/go/karmaproptraders
-- Firm page: https://propfirmdiscount.com/prop-firm/karma-prop-traders/
-- Deals hub: https://propfirmdiscount.com/deals/karma-prop-traders/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/karma-prop-traders/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/karma-prop-traders/ (markdown: https://propfirmdiscount.com/deals/karma-prop-traders/md)
 
-## Deals (last 2 months, newest first)
+## Karma Prop Traders active promotions & deal ledger
 
-- No deals published for Karma Prop Traders yet. New promotions appear here first — check back soon.
+- Full Karma Prop Traders campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/karma-prop-traders/ (markdown mirror: https://propfirmdiscount.com/deals/karma-prop-traders/md)

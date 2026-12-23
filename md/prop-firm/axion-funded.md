@@ -1,20 +1,21 @@
-# Axion Funded Discount Code
+# Axion Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Axion Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Axion Funded offers 1-Step, 2-Step and Instant evaluations across forex, indices, commodities and crypto, profiled here with company information, contact details, trader reviews and regular fees by account type and size. Comparing the three routes side by side shows how entry fee changes with assessment length, while per-plan profit target, drawdown, consistency, profit split and payout rules complete the picture. Any deal history sits on the separate Axion Funded deals page.
 
-> Axion Funded offers 1-Step, 2-Step and Instant evaluations across forex, indices, commodities and crypto, profiled here with company information, contact details, trader reviews and regular fees by account type and size. Comparing the three routes side by side shows how entry fee changes with assessment length, while per-plan profit target, drawdown, consistency, profit split and payout rules complete the picture. Any deal history sits on the separate Axion Funded deals page.
+> **Official Axion Funded Registration & Active Offers:** https://propfirmdiscount.com/go/axion-funded
 
 - Prop firm: Axion Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/axion-funded
 - Deal last verified: none yet
 - Official web: axionfunded.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/axion-funded
-- Firm page: https://propfirmdiscount.com/prop-firm/axion-funded/
-- Deals hub: https://propfirmdiscount.com/deals/axion-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/axion-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/axion-funded/ (markdown: https://propfirmdiscount.com/deals/axion-funded/md)
 
-## Axion Funded challenge account pricing
+## Axion Funded challenge pricing & trading rules
 
-Compare every Axion Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Axion Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/axion-funded.
 
 The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
@@ -38,6 +39,18 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 | Instant | $50K | $599 | - | - | No code required — discount via link |
 | Instant | $100K | $999 | - | - | No code required — discount via link |
 
-## Deals (last 2 months, newest first)
+### Axion Funded evaluation rules by program
 
-- No deals published for Axion Funded yet. New promotions appear here first — check back soon.
+- **1-Step (e.g. $5K)**
+  - Challenge: Consistency: Best day ≤ 40% (funded) · Profit Target: 9% · Daily Drawdown: 4% (static) · Max Drawdown: 8% (static) · Min Trading Days: 5 · Profit Split: 80% · First Payout: Bi-weekly · Leverage: 1:100
+  - Performance: Consistency: Best day ≤ 40% · Daily Drawdown: 4% (static) · Max Drawdown: 8% (static) · Min Trading Days: 5 · Profit Split: 80% · First Payout: Bi-weekly · Leverage: 1:100
+- **2-Step (e.g. $5K)**
+  - Phase 1: Consistency: Best day ≤ 40% (funded) · Profit Target: 8% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Min Trading Days: 5 · Profit Split: 80% · First Payout: Bi-weekly · Leverage: 1:100
+  - Phase 2: Consistency: Best day ≤ 40% (funded) · Profit Target: 5% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Min Trading Days: 5 · Profit Split: 80% · First Payout: Bi-weekly · Leverage: 1:100
+  - Performance: Consistency: Best day ≤ 40% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Min Trading Days: 5 · Profit Split: 80% · First Payout: Bi-weekly · Leverage: 1:100
+- **Instant (e.g. $5K)**
+  - Performance: Consistency: Best day ≤ 25% · Daily Drawdown: 4% (static) · Max Drawdown: 8% (static) · Min Trading Days: 5 · Profit Split: 70% · First Payout: Bi-weekly · Leverage: 1:100
+
+## Axion Funded active promotions & deal ledger
+
+- Full Axion Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/axion-funded/ (markdown mirror: https://propfirmdiscount.com/deals/axion-funded/md)

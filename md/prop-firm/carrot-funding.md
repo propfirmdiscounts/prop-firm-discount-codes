@@ -1,33 +1,45 @@
-# Carrot Funding Discount Code
+# Carrot Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Carrot Funding has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Carrot Funding is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Carrot Funding Registration & Active Offers:** https://propfirmdiscount.com/go/carrot-funding
 
 - Prop firm: Carrot Funding
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/carrot-funding
 - Deal last verified: none yet
 - Official web: carrotfunding.io
 - Market type: Perps
-- Active deal url: https://propfirmdiscount.com/go/carrot-funding
-- Firm page: https://propfirmdiscount.com/prop-firm/carrot-funding/
-- Deals hub: https://propfirmdiscount.com/deals/carrot-funding/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/carrot-funding/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/carrot-funding/ (markdown: https://propfirmdiscount.com/deals/carrot-funding/md)
 
-## Carrot Funding challenge account pricing
+## Carrot Funding challenge pricing & trading rules
 
-Compare every Carrot Funding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Carrot Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/carrot-funding.
 
 The pricing table covers 9 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Start Challenge | $5K | $11 | - | - | No code required — discount via link |
-| Start Challenge | $10K | $14 | - | - | No code required — discount via link |
-| Start Challenge | $20K | $26 | - | - | No code required — discount via link |
-| Standard Challenge | $10K | $25 | - | - | No code required — discount via link |
-| Standard Challenge | $50K | $149 | - | - | No code required — discount via link |
-| Standard Challenge | $100K | $309 | - | - | No code required — discount via link |
-| 1-Phase Challenge | $10K | $79 | - | - | No code required — discount via link |
-| 1-Phase Challenge | $50K | $339 | - | - | No code required — discount via link |
-| 1-Phase Challenge | $100K | $549 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Start Challenge | $5K | $11 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
+| Start Challenge | $10K | $14 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
+| Start Challenge | $20K | $26 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
+| Standard Challenge | $10K | $25 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
+| Standard Challenge | $50K | $149 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
+| Standard Challenge | $100K | $309 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
+| 1-Phase Challenge | $10K | $79 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
+| 1-Phase Challenge | $50K | $339 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
+| 1-Phase Challenge | $100K | $549 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
 
-## Deals (last 2 months, newest first)
+### Carrot Funding evaluation rules by program
 
-- No deals published for Carrot Funding yet. New promotions appear here first — check back soon.
+- **Start Challenge (e.g. $5K)**
+  - Challenge Rules: Consistency: None · Profit Target: 5% · 10% · Daily Drawdown: 3% rolling 24-hour · Max Drawdown: 3% Static · Min Trading Days: Not published on official site · Profit Split: 60% · First Payout: On demand · minimum payout before split · Leverage: Up to 5x per position · Payout Cap: 10% of account size lifetime
+- **Standard Challenge (e.g. $10K)**
+  - Challenge Rules: Consistency: None · Profit Target: 5% · 10% · Daily Drawdown: 3% rolling 24-hour · Max Drawdown: 6% Static · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On demand · minimum payout before split · Leverage: Up to 5x per position · Payout Cap: None
+- **1-Phase Challenge (e.g. $10K)**
+  - Challenge Rules: Consistency: None · Profit Target: 10% · Daily Drawdown: 3% rolling 24-hour · Max Drawdown: 3% Static · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On demand · minimum payout before split · Leverage: Up to 5x per position · Payout Cap: None
+
+## Carrot Funding active promotions & deal ledger
+
+- Full Carrot Funding campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/carrot-funding/ (markdown mirror: https://propfirmdiscount.com/deals/carrot-funding/md)

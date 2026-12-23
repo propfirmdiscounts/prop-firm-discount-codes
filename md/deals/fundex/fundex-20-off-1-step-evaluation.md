@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Fundex
 - Firm page: https://propfirmdiscount.com/prop-firm/fundex/
+- Deals hub: https://propfirmdiscount.com/deals/fundex/
 - Summary: This promotion provides a 20% discount on the entry fee for the 1-Step evaluation model. Standard trading parameters, including the profit target and static drawdown limits, remain completely unchanged.
 - Discount: 20% Off
 - Applied to: 1-Step Evaluation, 100K Account, Coupon
+- Claim discount url: https://propfirmdiscount.com/go/fundex
 - Deal url: https://propfirmdiscount.com/deals/fundex/fundex-20-off-1-step-evaluation/
 
-Apply code PFD at checkout for 10% off any Fundex challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (10% off eligible Fundex challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundex.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

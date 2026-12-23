@@ -1,40 +1,54 @@
-# Vega Funded Discount Code
+# Vega Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Vega Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Vega Funded keeps its Forex/CFD range to three MT5 routes — Two Step, One Step Fast and One Step Elite — and this profile compares them through company information, contact details, trader reviews and regular one-time fees by account type and size. Profit target, drawdown, consistency, profit split and payout rules are shown per plan, so traders can weigh evaluation pace against entry fee. Check the separate Vega Funded deals page for whether anything is currently tracked.
 
-> Vega Funded keeps its Forex/CFD range to three MT5 routes — Two Step, One Step Fast and One Step Elite — and this profile compares them through company information, contact details, trader reviews and regular one-time fees by account type and size. Profit target, drawdown, consistency, profit split and payout rules are shown per plan, so traders can weigh evaluation pace against entry fee. Check the separate Vega Funded deals page for whether anything is currently tracked.
+> **Official Vega Funded Registration & Active Offers:** https://propfirmdiscount.com/go/vega-funded
 
 - Prop firm: Vega Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/vega-funded
 - Deal last verified: none yet
 - Official web: vegafunded.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/vega-funded
-- Firm page: https://propfirmdiscount.com/prop-firm/vega-funded/
-- Deals hub: https://propfirmdiscount.com/deals/vega-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/vega-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/vega-funded/ (markdown: https://propfirmdiscount.com/deals/vega-funded/md)
 
-## Vega Funded challenge account pricing
+## Vega Funded challenge pricing & trading rules
 
-Compare every Vega Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Vega Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/vega-funded.
 
 The pricing table covers 14 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Two Step | $10K | $99 | - | - | No code required — discount via link |
-| Two Step | $25K | $179 | - | - | No code required — discount via link |
-| Two Step | $50K | $319 | - | - | No code required — discount via link |
-| Two Step | $100K | $509 | - | - | No code required — discount via link |
-| Two Step | $200K | $929 | - | - | No code required — discount via link |
-| One Step Fast | $50K | $369 | - | - | No code required — discount via link |
-| One Step Fast | $100K | $724 | - | - | No code required — discount via link |
-| One Step Fast | $200K | $1,298 | - | - | No code required — discount via link |
-| One Step Fast | $500K | $3,699 | - | - | No code required — discount via link |
-| One Step Elite | $100K | $749 | - | - | No code required — discount via link |
-| One Step Elite | $200K | $1,429 | - | - | No code required — discount via link |
-| One Step Elite | $500K | $3,699 | - | - | No code required — discount via link |
-| One Step Elite | $1M | $7,029 | - | - | No code required — discount via link |
-| One Step Elite | $2M | $13,320 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Two Step | $10K | $99 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $25K | $179 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $50K | $319 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $100K | $509 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $200K | $929 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $50K | $369 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $100K | $724 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $200K | $1,298 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $500K | $3,699 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $100K | $749 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $200K | $1,429 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $500K | $3,699 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $1M | $7,029 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $2M | $13,320 | - | - | No code required — discount via link | One-Time Payment |
 
-## Deals (last 2 months, newest first)
+### Vega Funded evaluation rules by program
 
-- No deals published for Vega Funded yet. New promotions appear here first — check back soon.
+- **Two Step (e.g. $10K)**
+  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% Trailing · Min Trading Days: 3
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% Trailing · Min Trading Days: 3
+  - Performance: Daily Drawdown: 5% · Max Drawdown: 10% Trailing · Min Trading Days: 7 · Consistency: ≤50% · Profit Split: 80% · First Payout: 7 trading days · Leverage: 1:20
+- **One Step Fast (e.g. $50K)**
+  - Challenge: Profit Target: 12% · Daily Drawdown: None · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30%
+  - Performance: Daily Drawdown: None · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30% · Profit Split: 80% · First Payout: 7 trading days · Payout Cap: 5% · Leverage: 1:30
+- **One Step Elite (e.g. $100K)**
+  - Challenge: Profit Target: 10% · Daily Drawdown: 3% Trailing · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30%
+  - Performance: Daily Drawdown: 3% Trailing · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30% · Profit Split: 50% · First Payout: 14 trading days · Payout Cap: 2% · Leverage: 1:30
+
+## Vega Funded active promotions & deal ledger
+
+- Full Vega Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/vega-funded/ (markdown mirror: https://propfirmdiscount.com/deals/vega-funded/md)

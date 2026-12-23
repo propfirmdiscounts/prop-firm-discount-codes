@@ -1,38 +1,51 @@
-# UProfit Trader Discount Code
+# UProfit Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-UProfit Trader has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Futures traders weighing a subscription model can use this UProfit Trader profile to compare Day Soft, Day Flex and the Legacy Program, with company information, contact details, trader reviews and regular monthly fees by account type and size. Per-plan drawdown, consistency, profit split and payout rules, including the daily-lockout structure, show what each subscription tier demands before a funded account is reached. Check the separate UProfit Trader deals page for whether anything is currently tracked.
 
-> Futures traders weighing a subscription model can use this UProfit Trader profile to compare Day Soft, Day Flex and the Legacy Program, with company information, contact details, trader reviews and regular monthly fees by account type and size. Per-plan drawdown, consistency, profit split and payout rules, including the daily-lockout structure, show what each subscription tier demands before a funded account is reached. Check the separate UProfit Trader deals page for whether anything is currently tracked.
+> **Official UProfit Trader Registration & Active Offers:** https://propfirmdiscount.com/go/uprofit-trader
 
 - Prop firm: UProfit Trader
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/uprofit-trader
 - Deal last verified: none yet
 - Official web: uprofit.com
 - Market type: Futures
-- Active deal url: https://propfirmdiscount.com/go/uprofit-trader
-- Firm page: https://propfirmdiscount.com/prop-firm/uprofit-trader/
-- Deals hub: https://propfirmdiscount.com/deals/uprofit-trader/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/uprofit-trader/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/uprofit-trader/ (markdown: https://propfirmdiscount.com/deals/uprofit-trader/md)
 
-## UProfit Trader challenge account pricing
+## UProfit Trader challenge pricing & trading rules
 
-Compare every UProfit Trader challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every UProfit Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/uprofit-trader.
 
 The pricing table covers 12 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Day Soft | $10K | $49 | - | - | No code required — discount via link |
-| Day Soft | $50K | $130 | - | - | No code required — discount via link |
-| Day Soft | $100K | $193 | - | - | No code required — discount via link |
-| Day Soft | $150K | $327 | - | - | No code required — discount via link |
-| Day Flex | $10K | $65 | - | - | No code required — discount via link |
-| Day Flex | $50K | $147 | - | - | No code required — discount via link |
-| Day Flex | $100K | $227 | - | - | No code required — discount via link |
-| Day Flex | $150K | $377 | - | - | No code required — discount via link |
-| Legacy Program | $9K | $89 | - | - | No code required — discount via link |
-| Legacy Program | $50K | $160 | - | - | No code required — discount via link |
-| Legacy Program | $100K | $315 | - | - | No code required — discount via link |
-| Legacy Program | $200K | $580 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Day Soft | $10K | $49 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Soft | $50K | $130 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Soft | $100K | $193 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Soft | $150K | $327 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $10K | $65 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $50K | $147 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $100K | $227 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $150K | $377 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Legacy Program | $9K | $89 | - | - | No code required — discount via link | Monthly subscription. |
+| Legacy Program | $50K | $160 | - | - | No code required — discount via link | Monthly subscription. |
+| Legacy Program | $100K | $315 | - | - | No code required — discount via link | Monthly subscription. |
+| Legacy Program | $200K | $580 | - | - | No code required — discount via link | Monthly subscription. |
 
-## Deals (last 2 months, newest first)
+### UProfit Trader evaluation rules by program
 
-- No deals published for UProfit Trader yet. New promotions appear here first — check back soon.
+- **Day Soft (e.g. $10K)**
+  - Challenge Rules: Consistency: 50% · Profit Target: $800 · Daily Drawdown: $220 · Max Drawdown: $400 (EOD Trailing) · Profit Split: 90% · Leverage: 5 micro contracts
+  - Performance Rules: Consistency: 40% · Profit Target: None · Daily Drawdown: $220 · Max Drawdown: $400 (EOD Trailing) · Min Trading Days: 3 profit days per payout · Profit Split: 90% · First Payout: After 3 profit days (processed within 24 business hours) · Leverage: 5 micro contracts (scaling plan) · Payout Cap: $300 per payout
+- **Day Flex (e.g. $10K)**
+  - Challenge Rules: Consistency: 50% · Profit Target: $800 · Daily Drawdown: None · Max Drawdown: $400 (EOD Trailing) · Profit Split: 90% · Leverage: 5 micro contracts
+  - Performance Rules: Consistency: 40% · Profit Target: None · Daily Drawdown: None · Max Drawdown: $400 (EOD Trailing) · Min Trading Days: 3 profit days per payout · Profit Split: 90% · First Payout: After 3 profit days (processed within 24 business hours) · Leverage: 5 micro contracts (scaling plan) · Payout Cap: $300 per payout
+- **Legacy Program (e.g. $9K)**
+  - Challenge Rules: Profit Target: $900 · Daily Drawdown: $350 · Max Drawdown: $800 (EOD Trailing) · Min Trading Days: 5 days · Leverage: 5 contracts
+  - Performance Rules: Profit Target: None · Daily Drawdown: $350 · Max Drawdown: $800 (EOD Trailing) · Min Trading Days: 5 days · Leverage: 5 contracts
+
+## UProfit Trader active promotions & deal ledger
+
+- Full UProfit Trader campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/uprofit-trader/ (markdown mirror: https://propfirmdiscount.com/deals/uprofit-trader/md)

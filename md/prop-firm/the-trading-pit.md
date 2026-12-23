@@ -1,88 +1,64 @@
-# The Trading Pit Discount Code
+# The Trading Pit Profile, Challenge Rules, Fees & Trader Reviews
 
-The Trading Pit currently lists 39 deals (37 with discount codes). Compare available promotions below to find the latest savings on The Trading Pit challenge accounts, checked December 2026 by the PropFirmDiscount team.
+Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks, and this profile brings its routes together with company information, contact details, trader reviews and regular fees by market, account type and size. Prime and Instant accounts cover the core markets while a dedicated Stock Challenge serves equity traders, each plan showing drawdown, consistency, profit split, scaling and payout rules beside the entry fee. Current deals and discount codes are listed on the separate The Trading Pit deals page.
 
-> Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks, and this profile brings its routes together with company information, contact details, trader reviews and regular fees by market, account type and size. Prime and Instant accounts cover the core markets while a dedicated Stock Challenge serves equity traders, each plan showing drawdown, consistency, profit split, scaling and payout rules beside the entry fee. Current deals and discount codes are listed on the separate The Trading Pit deals page.
+> **Official The Trading Pit Registration & Active Offers:** https://propfirmdiscount.com/go/thetradingpit
 
 - Prop firm: The Trading Pit
+- Status: Active Prop Firm
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/thetradingpit
 - Deal last verified: 2026-12-05
 - Trustpilot score: 3.5/5 (1100 reviews)
 - Official web: thetradingpit.com
 - Email: support@thetradingpit.com
 - Address: Heiligkreuz 6, Vaduz, 9490 , Liechtenstein
 - Market type: Forex/CFD, Futures, Stocks
-- Active deal url: https://propfirmdiscount.com/go/thetradingpit
-- Firm page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
-- Deals hub: https://propfirmdiscount.com/deals/the-trading-pit/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/the-trading-pit/ (markdown: https://propfirmdiscount.com/deals/the-trading-pit/md)
 
-## The Trading Pit challenge account pricing
+## The Trading Pit challenge pricing & trading rules
 
-Compare every The Trading Pit challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every The Trading Pit challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/thetradingpit.
 
 The pricing table covers 18 account options across Forex/CFD, Futures and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | Prime | $5K | $32 | $20.80 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $10K | $75 | $48.75 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $25K | $189 | $122.85 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $50K | $303 | $196.95 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $100K | $474 | $308.10 | 35% off | No code required — discount via link |
-| Forex/CFD | Prime | $200K | $949 | $616.85 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $5K | $112 | $72.80 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $10K | $224 | $145.60 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $20K | $440 | $286 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $50K | $800 | $520 | 35% off | No code required — discount via link |
-| Forex/CFD | Instant | $100K | $1,440 | $936 | 35% off | No code required — discount via link |
-| Futures | Prime | $50K | $99 | $64.35 | 35% off | No code required — discount via link |
-| Futures | Prime | $100K | $189 | $122.85 | 35% off | No code required — discount via link |
-| Futures | Prime | $150K | $289 | $187.85 | 35% off | No code required — discount via link |
-| Futures | Instant | $50K | $499 | $324.35 | 35% off | No code required — discount via link |
-| Futures | Instant | $100K | $699 | $454.35 | 35% off | No code required — discount via link |
-| Stocks | Stock Challenge | $25K | $95 | $61.75 | 35% off | No code required — discount via link |
-| Stocks | Stock Challenge | $50K | $225 | $146.25 | 35% off | No code required — discount via link |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Forex/CFD | Prime | $5K | $32 | $20.80 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Prime | $10K | $75 | $48.75 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Prime | $25K | $189 | $122.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Prime | $50K | $303 | $196.95 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Prime | $100K | $474 | $308.10 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Prime | $200K | $949 | $616.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Instant | $5K | $112 | $72.80 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Instant | $10K | $224 | $145.60 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Instant | $20K | $440 | $286 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Instant | $50K | $800 | $520 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
+| Forex/CFD | Instant | $100K | $1,440 | $936 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
+| Futures | Prime | $50K | $99 | $64.35 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
+| Futures | Prime | $100K | $189 | $122.85 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
+| Futures | Prime | $150K | $289 | $187.85 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
+| Futures | Instant | $50K | $499 | $324.35 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
+| Futures | Instant | $100K | $699 | $454.35 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
+| Stocks | Stock Challenge | $25K | $95 | $61.75 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
+| Stocks | Stock Challenge | $50K | $225 | $146.25 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
 
-## Most recent deal (ended): The Trading Pit: Up to 35% Off Instant Accounts
+### The Trading Pit evaluation rules by program
 
-- Deal last verified: 2026-12-05
-- Deal ends: 2026-12-18 (ended)
-- Discount: 35% Off
-- Applied to: Instant Accounts, Stocks Challenges, Swing, Intraday and Futures Prime Challenges
-- Deal url: https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/
+- **Forex/CFD — Prime (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (Balance Based) · Max Drawdown: 6% (Static) · Min Trading Days: 3 profitable days
+  - Performance Rules: Daily Drawdown: 3% (Balance Based) · Max Drawdown: 6% (Static) · Min Trading Days: 3 profitable days · Profit Split: 80% · First Payout: Every 14 days · Leverage: Up to 1:100
+- **Forex/CFD — Instant (e.g. $5K)**
+  - Performance Rules: Max Drawdown: 6% (Trailing) · Consistency Rule: 30% · Profit Split: 80% · First Payout: Every 14 days · Payout Cap: $2,500 (max 50% of profit) · Leverage: Up to 1:100
+- **Futures — Prime (e.g. $50K)**
+  - Challenge Rules: Profit Target: $3,000 · Daily Drawdown: $1,000 (Daily Pause) · Max Drawdown: $2,000 (Trailing, EOD) · Min Trading Days: 3 days · Consistency Rule: 40%
+  - Performance Rules: Max Drawdown: $2,000 (Trailing, EOD) · Min Trading Days: 5 profitable days · Profit Split: 80% · First Payout: Every 7 days · Payout Cap: $2,000 (max 50% of profit)
+- **Futures — Instant (e.g. $50K)**
+  - Performance Rules: Profit Target: $3,000 · Daily Drawdown: $1,200 (Daily Pause, Dynamic) · Max Drawdown: $2,000 (Trailing EOD to Static) · Min Trading Days: 5 trading days · Consistency Rule: 20% · Profit Split: 90% · First Payout: After 5 trading days · Payout Cap: $2,000-$3,000 (by reward #)
+- **Stocks — Stock Challenge (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $500 (Daily Pause) · Max Drawdown: $1,000 (Trailing, EOD) · Min Trading Days: 3 days · Consistency Rule: 40%
+  - Performance Rules: Max Drawdown: $1,000 (Trailing, EOD) · Min Trading Days: 3 profitable days · Profit Split: 70% · First Payout: After 3 profitable days
 
-## The Trading Pit deal FAQ
+## The Trading Pit active promotions & deal ledger
 
-**What discount does The Trading Pit offer in the Holidays promotion?**
-
-Up to 35% off with the deal code at checkout. Instant Accounts and Stocks Challenges carry 35% off, while Swing, Intraday and Futures Prime Challenges carry 15% off.
-
-**Does the offer include anything besides the discount?**
-
-Yes. A free $5K Instant Account follows the buyer's first reward and buying 3 or more accounts using the deal code earns a giveaway entry. The offer names no giveaway prize.
-
-**When does The Trading Pit Holidays offer end?**
-
-The window runs from 4 December 2026 to 18 December 2026. The tiers and the extra components apply to purchases inside that window.
-
-**Is the free $5K Instant Account a second discount?**
-
-No. It is an entitlement tied to reaching a first reward, not a percentage and it is not added on top of the 35% or 15% tiers.
-
-**Does the discount change how a Trading Pit account works?**
-
-No. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
-
-**Which accounts carry the deeper tier at The Trading Pit?**
-
-Instant Accounts and Stocks Challenges carry 35% off. Swing, Intraday and Futures Prime Challenges carry the shallower 15% tier, because the discount varies by product.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-12-05 | The Trading Pit: Up to 35% Off Instant Accounts | 35% Off | 2026-12-18 (ended) | - | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-up-to-35-off-instant-accounts/ |
-| 2026-11-27 | The Trading Pit Black Friday: 40% Off Futures Prime | 40% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-futures-prime/ |
-| 2026-11-27 | The Trading Pit Black Friday: 50% Off Instant Accounts | 50% Off | 2026-11-28 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-50-off-instant-swing/ |
-| 2026-11-09 | The Trading Pit Black Friday: 40% Off Prime + Instant | 40% Off | 2026-11-29 (ended) | Black Friday | - | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-black-friday-40-off-prime-instant/ |
+- Full The Trading Pit campaign history (39 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-trading-pit/ (markdown mirror: https://propfirmdiscount.com/deals/the-trading-pit/md)

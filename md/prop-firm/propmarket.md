@@ -1,32 +1,41 @@
-# PropMarket Discount Code
+# PropMarket Profile, Challenge Rules, Fees & Trader Reviews
 
-PropMarket has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Prediction-market traders can review PropMarket here through company information, trader reviews and regular fees by account size for The Evaluation. The one-step simulated challenge leads toward funded trading on event contracts, and its per-plan target, drawdown and payout rules sit beside the one-time entry fee so the route can be judged on structure as well as cost. Any deal history sits on the separate PropMarket deals page.
 
-> Prediction-market traders can review PropMarket here through company information, trader reviews and regular fees by account size for The Evaluation. The one-step simulated challenge leads toward funded trading on event contracts, and its per-plan target, drawdown and payout rules sit beside the one-time entry fee so the route can be judged on structure as well as cost. Any deal history sits on the separate PropMarket deals page.
+> **Official PropMarket Registration & Active Offers:** https://propfirmdiscount.com/go/propmarket
 
 - Prop firm: PropMarket
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/propmarket
 - Deal last verified: none yet
 - Official web: prop.market
 - Market type: Predictions
-- Active deal url: https://propfirmdiscount.com/go/propmarket
-- Firm page: https://propfirmdiscount.com/prop-firm/propmarket/
-- Deals hub: https://propfirmdiscount.com/deals/propmarket/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/propmarket/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/propmarket/ (markdown: https://propfirmdiscount.com/deals/propmarket/md)
 
-## PropMarket challenge account pricing
+## PropMarket challenge pricing & trading rules
 
-Compare every PropMarket challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every PropMarket challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/propmarket.
 
 The pricing table covers 6 account options across the Predictions market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| The Evaluation (1-Step) | $5K | $59 | - | - | No code required — discount via link |
-| The Evaluation (1-Step) | $10K | $119 | - | - | No code required — discount via link |
-| The Evaluation (1-Step) | $25K | $279 | - | - | No code required — discount via link |
-| The Evaluation (1-Step) | $50K | $549 | - | - | No code required — discount via link |
-| The Evaluation (1-Step) | $100K | $1,099 | - | - | No code required — discount via link |
-| Flash | $2K | $24 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| The Evaluation (1-Step) | $5K | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
+| The Evaluation (1-Step) | $10K | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
+| The Evaluation (1-Step) | $25K | $279 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
+| The Evaluation (1-Step) | $50K | $549 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
+| The Evaluation (1-Step) | $100K | $1,099 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
+| Flash | $2K | $24 | - | - | No code required — discount via link | Same rules as Standard. First 3 payouts capped at $200, $300 and $400. No add-ons or discount codes. · One-Time Payment. No Activation Fee. Prediction Markets. No add-ons or discount codes. |
 
-## Deals (last 2 months, newest first)
+### PropMarket evaluation rules by program
 
-- No deals published for PropMarket yet. New promotions appear here first — check back soon.
+- **The Evaluation (1-Step) (e.g. $5K)**
+  - Challenge Rules: Profit Target: 20% · Daily Drawdown: None · Max Drawdown: 10% trailing · Consistency: None
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: 10% trailing · Consistency: 20% · Profit Split: 80% · First Payout: On demand · Payout Cap: None
+- **Flash (e.g. $2K)**
+  - Challenge Rules: Profit Target: 20% · Daily Drawdown: None · Max Drawdown: 10% trailing · Consistency: None · Profit Split: 70-90% · First Payout: On demand · Payout Cap: $200 / $300 / $400 (first 3 payouts)
+
+## PropMarket active promotions & deal ledger
+
+- Full PropMarket campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/propmarket/ (markdown mirror: https://propfirmdiscount.com/deals/propmarket/md)

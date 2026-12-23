@@ -1,6 +1,6 @@
 # Doji Funding: Up to 70% Off 1-Step Challenges (code PFD)
 
-Doji Funding was offering 70% off.
+Doji Funding was offering 70% off — discount code **PFD**.
 
 > Doji Funding Cyber Monday, verified on 30 Nov 2026: up to 70% Off 1-Step challenges with discount code PFD, today only to 11:59 PM ET.
 
@@ -10,10 +10,15 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-11-30 23:59 (ended)
 - Prop firm: Doji Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/doji-funding/
+- Deals hub: https://propfirmdiscount.com/deals/doji-funding/
 - Summary: Verified on 30 Nov 2026, Doji Funding takes up to 70% Off 1-Step challenge prices with discount code PFD today only; the cut lowers entry cost while every configured rule stays unchanged.
 - Discount: 70% Off
+- Discount code: PFD
 - Applied to: 1-Step challenges, $5K to $200K, default rules (free $5K 1-Step with challenges from $30K)
+- Claim discount url: https://propfirmdiscount.com/go/dojifunding
 - Deal url: https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/
+
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (50% off eligible Doji Funding challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/dojifunding.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

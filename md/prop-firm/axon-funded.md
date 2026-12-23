@@ -1,34 +1,42 @@
-# Axon Funded Discount Code
+# Axon Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Axon Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Axon Funded runs one Forex/CFD route, the 2-Step Evaluation, across named tiers from Starter to Founder's Club on MT4 or MT5. This profile brings together company information, contact details, trader reviews and regular fees by account size, with phase profit targets, drawdown limits, consistency, profit split and funded payout terms for its daily-payout model. Any deal history sits on the separate Axon Funded deals page.
 
-> Axon Funded runs one Forex/CFD route, the 2-Step Evaluation, across named tiers from Starter to Founder's Club on MT4 or MT5. This profile brings together company information, contact details, trader reviews and regular fees by account size, with phase profit targets, drawdown limits, consistency, profit split and funded payout terms for its daily-payout model. Any deal history sits on the separate Axon Funded deals page.
+> **Official Axon Funded Registration & Active Offers:** https://propfirmdiscount.com/go/axon-funded
 
 - Prop firm: Axon Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/axon-funded
 - Deal last verified: none yet
 - Official web: axonfunded.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/axon-funded
-- Firm page: https://propfirmdiscount.com/prop-firm/axon-funded/
-- Deals hub: https://propfirmdiscount.com/deals/axon-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/axon-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/axon-funded/ (markdown: https://propfirmdiscount.com/deals/axon-funded/md)
 
-## Axon Funded challenge account pricing
+## Axon Funded challenge pricing & trading rules
 
-Compare every Axon Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Axon Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/axon-funded.
 
 The pricing table covers 8 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 2-Step Evaluation | $5K | $59 | - | - | No code required — discount via link |
-| 2-Step Evaluation | $10K | $115 | - | - | No code required — discount via link |
-| 2-Step Evaluation | $25K | $219 | - | - | No code required — discount via link |
-| 2-Step Evaluation | $50K | $329 | - | - | No code required — discount via link |
-| 2-Step Evaluation | $100K | $589 | - | - | No code required — discount via link |
-| 2-Step Evaluation | $200K | $1,149 | - | - | No code required — discount via link |
-| 2-Step Evaluation | $500K | $2,499 | - | - | No code required — discount via link |
-| 2-Step Evaluation | $1M | $4,500 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 2-Step Evaluation | $5K | $59 | - | - | No code required — discount via link | One-Time Payment · Starter |
+| 2-Step Evaluation | $10K | $115 | - | - | No code required — discount via link | One-Time Payment · Professional |
+| 2-Step Evaluation | $25K | $219 | - | - | No code required — discount via link | One-Time Payment · Elite |
+| 2-Step Evaluation | $50K | $329 | - | - | No code required — discount via link | One-Time Payment · Master |
+| 2-Step Evaluation | $100K | $589 | - | - | No code required — discount via link | One-Time Payment · Legendary |
+| 2-Step Evaluation | $200K | $1,149 | - | - | No code required — discount via link | One-Time Payment · Whale |
+| 2-Step Evaluation | $500K | $2,499 | - | - | No code required — discount via link | One-Time Payment · Institutional |
+| 2-Step Evaluation | $1M | $4,500 | - | - | No code required — discount via link | One-Time Payment · Founder's Club |
 
-## Deals (last 2 months, newest first)
+### Axon Funded evaluation rules by program
 
-- No deals published for Axon Funded yet. New promotions appear here first — check back soon.
+- **2-Step Evaluation (e.g. $5K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (balance-based) · Max Drawdown: 12% (static) · Min Trading Days: 5 · Leverage: 1:100
+  - Phase 2: Profit Target: 4% · Daily Drawdown: 5% (balance-based) · Max Drawdown: 12% (static) · Min Trading Days: 5 · Leverage: 1:100
+  - Performance: Profit Split: 90% · Daily Drawdown: 5% (balance-based) · Max Drawdown: 12% (static) · First Payout: After 10 trading days, then daily (min. 1% profit) · Leverage: 1:100
+
+## Axon Funded active promotions & deal ledger
+
+- Full Axon Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/axon-funded/ (markdown mirror: https://propfirmdiscount.com/deals/axon-funded/md)

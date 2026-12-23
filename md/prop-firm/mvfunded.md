@@ -1,38 +1,49 @@
-# MVFunded Discount Code
+# MVFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-MVFunded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+MVFunded is the MarketsVox-backed, MT5-based firm behind matching 1 Step and 2 Step Challenges, priced here by account size beside company information, contact details and trader reviews. Its one-time payment structure with no activation fee keeps entry cost clear, while per-plan profit target, drawdown, consistency, profit split and payout rules define each Forex/CFD route. Any deal history sits on the separate MVFunded deals page.
 
-> MVFunded is the MarketsVox-backed, MT5-based firm behind matching 1 Step and 2 Step Challenges, priced here by account size beside company information, contact details and trader reviews. Its one-time payment structure with no activation fee keeps entry cost clear, while per-plan profit target, drawdown, consistency, profit split and payout rules define each Forex/CFD route. Any deal history sits on the separate MVFunded deals page.
+> **Official MVFunded Registration & Active Offers:** https://propfirmdiscount.com/go/mvfunded
 
 - Prop firm: MVFunded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/mvfunded
 - Deal last verified: none yet
 - Official web: mvfunded.marketsvox.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/mvfunded
-- Firm page: https://propfirmdiscount.com/prop-firm/mvfunded/
-- Deals hub: https://propfirmdiscount.com/deals/mvfunded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/mvfunded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/mvfunded/ (markdown: https://propfirmdiscount.com/deals/mvfunded/md)
 
-## MVFunded challenge account pricing
+## MVFunded challenge pricing & trading rules
 
-Compare every MVFunded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every MVFunded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/mvfunded.
 
 The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 2 Step Challenge | $5K | $49 | - | - | No code required — discount via link |
-| 2 Step Challenge | $10K | $99 | - | - | No code required — discount via link |
-| 2 Step Challenge | $25K | $199 | - | - | No code required — discount via link |
-| 2 Step Challenge | $50K | $299 | - | - | No code required — discount via link |
-| 2 Step Challenge | $100K | $499 | - | - | No code required — discount via link |
-| 2 Step Challenge | $200K | $999 | - | - | No code required — discount via link |
-| 1 Step Challenge | $5K | $49 | - | - | No code required — discount via link |
-| 1 Step Challenge | $10K | $99 | - | - | No code required — discount via link |
-| 1 Step Challenge | $25K | $199 | - | - | No code required — discount via link |
-| 1 Step Challenge | $50K | $299 | - | - | No code required — discount via link |
-| 1 Step Challenge | $100K | $499 | - | - | No code required — discount via link |
-| 1 Step Challenge | $200K | $999 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 2 Step Challenge | $5K | $49 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $25K | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $200K | $999 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $5K | $49 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $25K | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $200K | $999 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
-## Deals (last 2 months, newest first)
+### MVFunded evaluation rules by program
 
-- No deals published for MVFunded yet. New promotions appear here first — check back soon.
+- **2 Step Challenge (e.g. $5K)**
+  - Phase 1 Rules: Profit Target: 10% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Leverage: 1:100
+  - Phase 2 Rules: Profit Target: 5% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Profit Split: Up to 90% · First Payout: 15 days · Leverage: 1:100
+- **1 Step Challenge (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (static) · Max Drawdown: 6% (static) · Min Trading Days: 2 · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 3% (static) · Max Drawdown: 6% (static) · Profit Split: Up to 90% · First Payout: 15 days · Leverage: 1:100
+
+## MVFunded active promotions & deal ledger
+
+- Full MVFunded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/mvfunded/ (markdown mirror: https://propfirmdiscount.com/deals/mvfunded/md)

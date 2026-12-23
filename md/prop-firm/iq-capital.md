@@ -1,126 +1,145 @@
-# IQ Capital Discount Code
+# IQ Capital Profile, Challenge Rules, Fees & Trader Reviews
 
-Browse 7 tracked IQ Capital promotions (4 with promo codes) — including discount code PFD1 for 80% off (checked in December 2026). Compare active campaigns and calculate final fees below.
+Three markets come together in this IQ Capital profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Core, Rapid, Flex and Instant Funding routes span Forex/CFD, futures and crypto, and per-plan rules cover profit target, drawdown, consistency, profit split, payout terms and any activation-fee basis before checkout. Current deals and discount codes are listed on the separate IQ Capital deals page.
 
-> Three markets come together in this IQ Capital profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Core, Rapid, Flex and Instant Funding routes span Forex/CFD, futures and crypto, and per-plan rules cover profit target, drawdown, consistency, profit split, payout terms and any activation-fee basis before checkout. Current deals and discount codes are listed on the separate IQ Capital deals page.
+> **Verified IQ Capital Discount Code:** Enter standing code **PFD1** at checkout for **80% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/iq-capital.
 
-- Discount code: PFD1
-- Discount: 80% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: IQ Capital
+- Status: Active Prop Firm
+- Standing discount code: PFD1
+- Discount: 80% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/iq-capital
 - Deal last verified: 2026-12-23
 - Trustpilot score: 4.6/5 (767 reviews)
 - Official web: iqcapital.io
 - Address: U.A.E.
 - Market type: Forex/CFD, Futures, Crypto
-- Active deal url: https://propfirmdiscount.com/go/iq-capital
-- Firm page: https://propfirmdiscount.com/prop-firm/iq-capital/
-- Deals hub: https://propfirmdiscount.com/deals/iq-capital/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/iq-capital/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/iq-capital/ (markdown: https://propfirmdiscount.com/deals/iq-capital/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## IQ Capital challenge account pricing
+## IQ Capital challenge pricing & trading rules
 
-The IQ Capital discount code PFD1 offers 80% off eligible accounts. Select your account type and size below to view the discounted price.
+The IQ Capital discount code PFD1 offers 80% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/iq-capital.
 
 The pricing table covers 54 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the discount applied using code PFD1. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Forex/CFD | Core | $50K | $195 | $39 | 80% off | PFD1 |
-| Forex/CFD | Core | $100K | $499 | $99.80 | 80% off | PFD1 |
-| Forex/CFD | Core | $200K | $999 | $199.80 | 80% off | PFD1 |
-| Forex/CFD | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
-| Forex/CFD | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
-| Forex/CFD | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
-| Forex/CFD | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
-| Forex/CFD | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 |
-| Forex/CFD | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 |
-| Forex/CFD | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 |
-| Forex/CFD | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 |
-| Forex/CFD | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 |
-| Forex/CFD | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 |
-| Forex/CFD | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 |
-| Forex/CFD | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 |
-| Forex/CFD | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 |
-| Forex/CFD | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 |
-| Forex/CFD | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 |
-| Forex/CFD | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 |
-| Forex/CFD | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 |
-| Forex/CFD | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 |
-| Forex/CFD | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 |
-| Futures | Core | $50K | $675 | $135 | 80% off | PFD1 |
-| Futures | Core | $100K | $1,125 | $225 | 80% off | PFD1 |
-| Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 |
-| Futures | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
-| Futures | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
-| Futures | Flex | $25K | $475 | $95 | 80% off | PFD1 |
-| Futures | Flex | $50K | $695 | $139 | 80% off | PFD1 |
-| Futures | Flex | $100K | $1,125 | $225 | 80% off | PFD1 |
-| Futures | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
-| Futures | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
-| Crypto | Core | $50K | $195 | $39 | 80% off | PFD1 |
-| Crypto | Core | $100K | $499 | $99.80 | 80% off | PFD1 |
-| Crypto | Core | $200K | $999 | $199.80 | 80% off | PFD1 |
-| Crypto | Rapid | $50K | $675 | $135 | 80% off | PFD1 |
-| Crypto | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 |
-| Crypto | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 |
-| Crypto | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 |
-| Crypto | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 |
-| Crypto | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 |
-| Crypto | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 |
-| Crypto | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 |
-| Crypto | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 |
-| Crypto | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 |
-| Crypto | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 |
-| Crypto | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 |
-| Crypto | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 |
-| Crypto | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 |
-| Crypto | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 |
-| Crypto | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 |
-| Crypto | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 |
-| Crypto | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 |
-| Crypto | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Forex/CFD | Core | $50K | $195 | $39 | 80% off | PFD1 | Activation fee after passing. |
+| Forex/CFD | Core | $100K | $499 | $99.80 | 80% off | PFD1 | Activation fee after passing. |
+| Forex/CFD | Core | $200K | $999 | $199.80 | 80% off | PFD1 | Activation fee after passing. |
+| Forex/CFD | Rapid | $50K | $675 | $135 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Forex/CFD | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
+| Forex/CFD | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
+| Forex/CFD | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
+| Forex/CFD | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
+| Forex/CFD | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
+| Forex/CFD | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
+| Futures | Core | $50K | $675 | $135 | 80% off | PFD1 | Prices shown for the no-activation-fee variant. One-Time Payment. No Activation Fee. |
+| Futures | Core | $100K | $1,125 | $225 | 80% off | PFD1 | Prices shown for the no-activation-fee variant. One-Time Payment. No Activation Fee. |
+| Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Futures | Rapid | $50K | $675 | $135 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Futures | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Futures | Flex | $25K | $475 | $95 | 80% off | PFD1 | Prices shown with the Daily Loss Limit option (not Off) and the 50% consistency option. One-Time Payment. No Activation Fee. |
+| Futures | Flex | $50K | $695 | $139 | 80% off | PFD1 | Prices shown with the Daily Loss Limit option (not Off) and the 50% consistency option. One-Time Payment. No Activation Fee. |
+| Futures | Flex | $100K | $1,125 | $225 | 80% off | PFD1 | Prices shown with the Daily Loss Limit option (not Off) and the 50% consistency option. One-Time Payment. No Activation Fee. |
+| Futures | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Futures | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Crypto | Core | $50K | $195 | $39 | 80% off | PFD1 | Activation fee after passing. |
+| Crypto | Core | $100K | $499 | $99.80 | 80% off | PFD1 | Activation fee after passing. |
+| Crypto | Core | $200K | $999 | $199.80 | 80% off | PFD1 | Activation fee after passing. |
+| Crypto | Rapid | $50K | $675 | $135 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Crypto | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Crypto | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Crypto | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
+| Crypto | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
+| Crypto | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
+| Crypto | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
+| Crypto | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
+| Crypto | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
+| Crypto | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
+| Crypto | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
 
-## Current deal: IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off
+### IQ Capital evaluation rules by program
 
-- Deal last verified: 2026-12-23
-- Deal ends: 2026-12-23
-- Discount: 80% Off
-- Applied to: All accounts, Advent Dec 23 ticket
-- Event: Christmas
-- Deal url: https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/
+- **Forex/CFD — Core (e.g. $50K)**
+  - Phase 1: Profit Target: $4,000 · Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: None
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days · Payout Cap: $1,500 (1st), $2,500 (5th+)
+- **Forex/CFD — Rapid (e.g. $50K)**
+  - Phase 1: Profit Target: $3,000 · Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 40%
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 40% · Profit Split: 80/20 · First Payout: Daily · Payout Cap: $1,000 (1st-5th), $2,500 (6th+)
+- **Forex/CFD — Instant Funding (e.g. $50K)**
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days
+- **Forex/CFD — Classic Pro (e.g. $10K)**
+  - Phase 1: Consistency: 50% · Profit Target: 10% ($1,000) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
+  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
+  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 5% ($500) · Max Drawdown: 10% Balance-based trailing ($1,000) · Buffer: 5% ($500) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 0.5% ($50)
+- **Forex/CFD — Classic Lite (e.g. $10K)**
+  - Phase 1: Consistency: 50% · Profit Target: 8% ($800) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
+  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
+  - Funded: Consistency: None · Payout Cap: 3% · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Balance-based trailing ($500) · Buffer: 3% ($300) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 1% ($100)
+- **Forex/CFD — Unlimit Challenge (e.g. $25K)**
+  - Challenge Rules: Consistency: 50% (Without Consistency: $750) · Profit Target: 10% ($2,500) · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · Payout Cap: None
+  - Funded: Consistency: 50% / None (variant chosen) · Payout Cap: None · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
+- **Forex/CFD — Unlimit Instant (e.g. $25K)**
+  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 10% ($2,500) · Max Drawdown: 10% Static ($2,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
+- **Futures — Core (e.g. $50K)**
+  - Phase 1: Profit Target: $3,000 · Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: None
+  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: None · Profit Split: 90/10 · First Payout: Every 5 days (min. profit day $200) · Payout Cap: $1,500 (1st-5th)
+- **Futures — Rapid (e.g. $25K)**
+  - Phase 1: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 40% · Leverage: 1 mini / 10 micros max contracts
+  - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,000 EOD Trailing · Consistency Rule: 40% · Profit Split: 80/20 · First Payout: Daily · Leverage: 1 mini / 10 micros max contracts
+- **Futures — Flex (e.g. $25K)**
+  - Phase 1: Profit Target: $1,500 · Daily Drawdown: $650 · Max Drawdown: $1,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 50%
+  - Performance Rules: Daily Drawdown: $650 · Max Drawdown: $1,000 EOD Trailing · Consistency Rule: None · Profit Split: 90/10 · First Payout: Every 5 days (min. profit day $150) · Payout Cap: $1,000 (1st-5th)
+- **Futures — Instant Funding (e.g. $50K)**
+  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days
+- **Crypto — Core (e.g. $50K)**
+  - Phase 1: Profit Target: $4,000 · Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: None
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days · Payout Cap: $1,500 (1st), $2,500 (5th+)
+- **Crypto — Rapid (e.g. $50K)**
+  - Phase 1: Profit Target: $3,000 · Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 40%
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 40% · Profit Split: 80/20 · First Payout: Daily · Payout Cap: $1,000 (1st-5th), $2,500 (6th+)
+- **Crypto — Instant Funding (e.g. $50K)**
+  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days
+- **Crypto — Classic Pro (e.g. $10K)**
+  - Phase 1: Consistency: 50% · Profit Target: 10% ($1,000) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
+  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
+  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 5% ($500) · Max Drawdown: 10% Balance-based trailing ($1,000) · Buffer: 5% ($500) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 0.5% ($50)
+- **Crypto — Classic Lite (e.g. $10K)**
+  - Phase 1: Consistency: 50% · Profit Target: 8% ($800) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
+  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
+  - Funded: Consistency: None · Payout Cap: 3% · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Balance-based trailing ($500) · Buffer: 3% ($300) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 1% ($100)
+- **Crypto — Unlimit Challenge (e.g. $25K)**
+  - Challenge Rules: Consistency: 50% (Without Consistency: $750) · Profit Target: 10% ($2,500) · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · Payout Cap: None
+  - Funded: Consistency: 50% / None (variant chosen) · Payout Cap: None · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
+- **Crypto — Unlimit Instant (e.g. $25K)**
+  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 10% ($2,500) · Max Drawdown: 10% Static ($2,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
 
-## IQ Capital deal FAQ
+## IQ Capital active promotions & deal ledger
 
-**What does the IQ Capital Advent Dec 23 offer cover?**
-
-80% Off everything all December, with buy 3 accounts and the 4th free today only.
-
-**When does the Dec 23 ticket end?**
-
-Today only on 23 December 2026, while the 80% Off figure runs all December.
-
-**What is the giveaway?**
-
-10 Instant Funding 50K accounts, with every purchase today entered automatically and winners conditional.
-
-**How does this compare with Dec 22?**
-
-Dec 22 also carried 80% Off, while Dec 23 shifts value toward a free fourth account.
-
-**What is the Trustpilot rating?**
-
-4.6/5 from 767 reviews as of December 2026. The promotion affects purchase pricing only and does not modify trading rules, drawdown limits, or risk parameters.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
-|---|---|---|---|---|---|---|
-| 2026-12-23 | IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off | 80% Off | 2026-12-23 | Christmas | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/ |
-| 2026-12-22 | IQ Capital Christmas 80% Off Instant Advent Deal | 80% Off | 2026-12-22 (ended) | Christmas | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/ |
-| 2026-12-22 | IQ Capital Giveaway 3 x $100,000 Accounts | 3 x $100,000 Accounts | 2026-12-28 | Christmas | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-giveaway-3-100k-accounts/ |
-| 2026-12-01 | IQ Capital: 80% Off Everything in December (code PFD1) | 80% Off | 2026-12-02 17:59 (ended) | Flash Sale | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/ |
-| 2026-11-16 | IQ Capital: 85% Off Flex in Black Week (code PFD1) | 85% Off | 2026-11-20 17:59 (ended) | Black Friday | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-black-week-extended/ |
-| 2026-11-09 | IQ Capital 85% Off Flex and Challenges (code PFD1) | 85% Off | 2026-11-13 17:59 (ended) | Black Friday | PFD1 | https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-challenges-black-week/ |
+- Evergreen standing code: **PFD1** (80% off) — claim at https://propfirmdiscount.com/go/iq-capital
+- Latest live campaign: [IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/) — 80% Off (ends: 2026-12-23)
+- Full IQ Capital campaign history (7 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/iq-capital/ (markdown mirror: https://propfirmdiscount.com/deals/iq-capital/md)

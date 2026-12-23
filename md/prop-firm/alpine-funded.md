@@ -1,39 +1,50 @@
-# Alpine Funded Discount Code
+# Alpine Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Alpine Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Swiss firm Alpine Funded prices its Forex/CFD range on a monthly subscription basis in euros, set out here with company information, contact details, trader reviews and regular fees by account type and size. Alpine Pass, Base Camp instant funding and the 2-Step Challenge serve different evaluation preferences, each with profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Alpine Funded deals page.
 
-> Swiss firm Alpine Funded prices its Forex/CFD range on a monthly subscription basis in euros, set out here with company information, contact details, trader reviews and regular fees by account type and size. Alpine Pass, Base Camp instant funding and the 2-Step Challenge serve different evaluation preferences, each with profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Alpine Funded deals page.
+> **Official Alpine Funded Registration & Active Offers:** https://propfirmdiscount.com/go/alpinefunded
 
 - Prop firm: Alpine Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/alpinefunded
 - Deal last verified: none yet
 - Official web: alpinefunded.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/alpinefunded
-- Firm page: https://propfirmdiscount.com/prop-firm/alpine-funded/
-- Deals hub: https://propfirmdiscount.com/deals/alpine-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/alpine-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/alpine-funded/ (markdown: https://propfirmdiscount.com/deals/alpine-funded/md)
 
-## Alpine Funded challenge account pricing
+## Alpine Funded challenge pricing & trading rules
 
-Compare every Alpine Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Alpine Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/alpinefunded.
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Alpine Pass | $10K | $129 | - | - | No code required — discount via link |
-| Alpine Pass | $25K | $229 | - | - | No code required — discount via link |
-| Alpine Pass | $50K | $429 | - | - | No code required — discount via link |
-| Base Camp | $10K | $149 | - | - | No code required — discount via link |
-| Base Camp | $25K | $249 | - | - | No code required — discount via link |
-| Base Camp | $50K | $349 | - | - | No code required — discount via link |
-| Base Camp | $100K | $599 | - | - | No code required — discount via link |
-| Base Camp | $200K | $1,099 | - | - | No code required — discount via link |
-| 2-Step Challenge | $10K | $75 | - | - | No code required — discount via link |
-| 2-Step Challenge | $25K | $189 | - | - | No code required — discount via link |
-| 2-Step Challenge | $50K | $299 | - | - | No code required — discount via link |
-| 2-Step Challenge | $100K | $429 | - | - | No code required — discount via link |
-| 2-Step Challenge | $200K | $949 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Alpine Pass | $10K | $129 | - | - | No code required — discount via link | Monthly subscription in EUR. No Activation Fee. |
+| Alpine Pass | $25K | $229 | - | - | No code required — discount via link | Monthly subscription in EUR. No Activation Fee. |
+| Alpine Pass | $50K | $429 | - | - | No code required — discount via link | Monthly subscription in EUR. No Activation Fee. |
+| Base Camp | $10K | $149 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| Base Camp | $25K | $249 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| Base Camp | $50K | $349 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| Base Camp | $100K | $599 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| Base Camp | $200K | $1,099 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| 2-Step Challenge | $10K | $75 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| 2-Step Challenge | $25K | $189 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| 2-Step Challenge | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| 2-Step Challenge | $100K | $429 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| 2-Step Challenge | $200K | $949 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
 
-## Deals (last 2 months, newest first)
+### Alpine Funded evaluation rules by program
 
-- No deals published for Alpine Funded yet. New promotions appear here first — check back soon.
+- **Alpine Pass (e.g. $10K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (soft, from day's starting balance) · Max Drawdown: None · Min Trading Days: 10 profitable days (0.5%+ each) · Consistency: 30% (best day max. share of profit) · Profit Split: 80%, up to 100% · First Payout: Each further +10% (max. 1 reward / 30 days) · Payout Cap: $800 per +10% · Leverage: Up to 1:100
+- **Base Camp (e.g. $10K)**
+  - Performance Rules: Profit Target: 5% per payout level · Daily Drawdown: 3% (from day's starting balance) · Max Drawdown: 5% (static, from starting balance) · Min Trading Days: 3 trading days · Profit Split: 80%, up to 100% · First Payout: On demand at +5% level · Payout Cap: 5% profit per level · Leverage: Up to 1:100
+- **2-Step Challenge (e.g. $10K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (from day's starting balance) · Max Drawdown: 10% (static, from starting balance) · Min Trading Days: 4 days · Consistency: None
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (from day's starting balance) · Max Drawdown: 10% (static, from starting balance) · Min Trading Days: 4 days · Consistency: None · Profit Split: 80% · First Payout: Every 14 days · Leverage: Up to 1:100
+
+## Alpine Funded active promotions & deal ledger
+
+- Full Alpine Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpine-funded/ (markdown mirror: https://propfirmdiscount.com/deals/alpine-funded/md)

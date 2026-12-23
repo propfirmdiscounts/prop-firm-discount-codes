@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-17 (ended)
 - Prop firm: Crypto Fund Trader
 - Firm page: https://propfirmdiscount.com/prop-firm/crypto-fund-trader/
+- Deals hub: https://propfirmdiscount.com/deals/crypto-fund-trader/
 - Summary: Crypto Fund Trader Christmas Roulette gives 20% Off all accounts today plus a free spin tomorrow per account, verified 17 Dec 2026, beside the exclusive code platinum5 (5% Off) on record.
 - Discount: 20% Off
 - Applied to: All accounts, Christmas Roulette, spin tomorrow per account
+- Claim discount url: https://propfirmdiscount.com/go/cryptofundtrader
 - Deal url: https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/
 
-Apply code platinum5 at checkout for 5% off any Crypto Fund Trader challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **platinum5** (5% off eligible Crypto Fund Trader challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/cryptofundtrader.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

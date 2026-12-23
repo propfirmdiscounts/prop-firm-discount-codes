@@ -1,30 +1,37 @@
-# TenX Circle Discount Code
+# TenX Circle Profile, Challenge Rules, Fees & Trader Reviews
 
-TenX Circle has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+TenX Circle replaces a conventional profit split with a fixed reward, and this profile explains that structure beside company information, trader reviews and regular Evaluation entry fees by account size. Per-plan rules cover the simulated assessment across perpetuals, FX and CFDs, on a one-time entry fee with no activation fee. Check the separate TenX Circle deals page for whether anything is currently tracked.
 
-> TenX Circle replaces a conventional profit split with a fixed reward, and this profile explains that structure beside company information, trader reviews and regular Evaluation entry fees by account size. Per-plan rules cover the simulated assessment across perpetuals, FX and CFDs, on a one-time entry fee with no activation fee. Check the separate TenX Circle deals page for whether anything is currently tracked.
+> **Official TenX Circle Registration & Active Offers:** https://propfirmdiscount.com/go/tenx-circle
 
 - Prop firm: TenX Circle
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/tenx-circle
 - Deal last verified: none yet
 - Official web: tenxcircle.com
 - Market type: Perps
-- Active deal url: https://propfirmdiscount.com/go/tenx-circle
-- Firm page: https://propfirmdiscount.com/prop-firm/tenx-circle/
-- Deals hub: https://propfirmdiscount.com/deals/tenx-circle/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/tenx-circle/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/tenx-circle/ (markdown: https://propfirmdiscount.com/deals/tenx-circle/md)
 
-## TenX Circle challenge account pricing
+## TenX Circle challenge pricing & trading rules
 
-Compare every TenX Circle challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every TenX Circle challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tenx-circle.
 
 The pricing table covers 4 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Evaluation | $5K | $20 | - | - | No code required — discount via link |
-| Evaluation | $10K | $100 | - | - | No code required — discount via link |
-| Evaluation | $25K | $250 | - | - | No code required — discount via link |
-| Evaluation | $50K | $500 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Evaluation | $5K | $20 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Multi-asset account: Perps, FX & CFDs. |
+| Evaluation | $10K | $100 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Multi-asset account: Perps, FX & CFDs. |
+| Evaluation | $25K | $250 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Multi-asset account: Perps, FX & CFDs. |
+| Evaluation | $50K | $500 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Multi-asset account: Perps, FX & CFDs. |
 
-## Deals (last 2 months, newest first)
+### TenX Circle evaluation rules by program
 
-- No deals published for TenX Circle yet. New promotions appear here first — check back soon.
+- **Evaluation (e.g. $5K)**
+  - Challenge Rules: Profit Target: 7 qualifying days · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: 7 qualifying days · Consistency: +2.50% closed P&L per qualifying day · Leverage: 5x (500% max gross exposure)
+  - Performance Rules: Profit Split: Fixed reward (no profit split) · First Payout: On pass · Payout Cap: $200 fixed reward
+
+## TenX Circle active promotions & deal ledger
+
+- Full TenX Circle campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/tenx-circle/ (markdown mirror: https://propfirmdiscount.com/deals/tenx-circle/md)

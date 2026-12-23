@@ -1,31 +1,24 @@
-# OANDA Prop Trader Discount Code
+# OANDA Prop Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-OANDA Prop Trader currently lists 2 deals with discount code. Compare available promotions below to find the latest savings on OANDA Prop Trader challenge accounts, checked December 2025 by the PropFirmDiscount team.
+This OANDA Prop Trader profile records the firm after its programme ended following FTMO's acquisition of OANDA, with clients migrated to FTMO. Company information, contact details and trader reviews remain gathered here for reference, while no challenge pricing table or per-plan rules are currently listed. Readers who held accounts can use the profile to trace the migration and confirm successor arrangements through official channels. Any deal history sits on the separate OANDA Prop Trader deals page.
 
-> This OANDA Prop Trader profile records the firm after its programme ended following FTMO's acquisition of OANDA, with clients migrated to FTMO. Company information, contact details and trader reviews remain gathered here for reference, while no challenge pricing table or per-plan rules are currently listed. Readers who held accounts can use the profile to trace the migration and confirm successor arrangements through official channels. Any deal history sits on the separate OANDA Prop Trader deals page.
+> **Official OANDA Prop Trader Registration & Active Offers:** https://propfirmdiscount.com/go/oanda
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > OANDA Prop Trader ended on 31 March 2026 after FTMO acquired OANDA, and its clients were migrated to [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/).
 
 - Prop firm: OANDA Prop Trader
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/oanda
 - Deal last verified: 2025-12-02
 - Trustpilot score: 3.5/5 (481 reviews)
 - Official web: oanda.com
 - Email: support-proptrader@oanda.com
 - Address: 171 Old Bakery Street, Valletta, VLT 1455 , Malta
-- Active deal url: https://propfirmdiscount.com/go/oanda
-- Firm page: https://propfirmdiscount.com/prop-firm/oanda-prop-trader/
-- Deals hub: https://propfirmdiscount.com/deals/oanda-prop-trader/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/oanda-prop-trader/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/oanda-prop-trader/ (markdown: https://propfirmdiscount.com/deals/oanda-prop-trader/md)
 
-## Most recent deal (ended): OANDA Prop Trader 15% OFF for Existing Users (Excludes 500k)
+## OANDA Prop Trader active promotions & deal ledger
 
-- Deal last verified: 2025-12-02
-- Deal ends: Ended
-- Discount: 15% Off
-- Applied to: All challenges (excluding the 500k account).
-- Deal url: https://propfirmdiscount.com/deals/oanda-prop-trader/oanda-prop-trader-15-off-existing-users/
-
-## Deals (last 2 months, newest first)
-
-- No deal published in the last 2 months. Check back soon for new promotions.
+- Full OANDA Prop Trader campaign history (2 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/oanda-prop-trader/ (markdown mirror: https://propfirmdiscount.com/deals/oanda-prop-trader/md)

@@ -1,38 +1,51 @@
-# Strix Options Discount Code
+# Strix Options Profile, Challenge Rules, Fees & Trader Reviews
 
-Strix Options has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Options traders get a focused reference in this Strix Options profile: company information, trader reviews and regular fees by account type and size for Strix, Express and Strix Pro evaluations. The routes trade listed United States equity, ETF and index options, with per-plan drawdown, target and payout rules covering how buy-only plans differ from Pro spreads and defined-risk selling. Check the separate Strix Options deals page for whether anything is currently tracked.
 
-> Options traders get a focused reference in this Strix Options profile: company information, trader reviews and regular fees by account type and size for Strix, Express and Strix Pro evaluations. The routes trade listed United States equity, ETF and index options, with per-plan drawdown, target and payout rules covering how buy-only plans differ from Pro spreads and defined-risk selling. Check the separate Strix Options deals page for whether anything is currently tracked.
+> **Official Strix Options Registration & Active Offers:** https://propfirmdiscount.com/go/strix-options
 
 - Prop firm: Strix Options
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/strix-options
 - Deal last verified: none yet
 - Official web: strixoptionsfunding.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/strix-options
-- Firm page: https://propfirmdiscount.com/prop-firm/strix-options/
-- Deals hub: https://propfirmdiscount.com/deals/strix-options/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/strix-options/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/strix-options/ (markdown: https://propfirmdiscount.com/deals/strix-options/md)
 
-## Strix Options challenge account pricing
+## Strix Options challenge pricing & trading rules
 
-Compare every Strix Options challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Strix Options challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/strix-options.
 
 The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Strix | $10K | $248 | - | - | No code required — discount via link |
-| Strix | $25K | $388 | - | - | No code required — discount via link |
-| Strix | $50K | $538 | - | - | No code required — discount via link |
-| Strix | $100K | $718 | - | - | No code required — discount via link |
-| Express | $10K | $188 | - | - | No code required — discount via link |
-| Express | $25K | $268 | - | - | No code required — discount via link |
-| Express | $50K | $348 | - | - | No code required — discount via link |
-| Express | $100K | $488 | - | - | No code required — discount via link |
-| Strix Pro | $10K | $198 | - | - | No code required — discount via link |
-| Strix Pro | $25K | $398 | - | - | No code required — discount via link |
-| Strix Pro | $50K | $798 | - | - | No code required — discount via link |
-| Strix Pro | $100K | $1,598 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Strix | $10K | $248 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix | $25K | $388 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix | $50K | $538 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix | $100K | $718 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $10K | $188 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $25K | $268 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $50K | $348 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $100K | $488 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $10K | $198 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $25K | $398 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $50K | $798 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $100K | $1,598 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
 
-## Deals (last 2 months, newest first)
+### Strix Options evaluation rules by program
 
-- No deals published for Strix Options yet. New promotions appear here first — check back soon.
+- **Strix (e.g. $10K)**
+  - Challenge Rules: Profit Target: 12% · Max Drawdown: 6% trailing (end of day) · Consistency: None
+  - Performance Rules: Max Drawdown: 6% trailing (end of day) · Consistency: None · Profit Split: 80% · First Payout: After 8 winning days ($50+ each) · Payout Cap: #1 $500; #2 $750; #3 $1,000; #4 $1,500
+- **Express (e.g. $10K)**
+  - Challenge Rules: Profit Target: 8% · Max Drawdown: 4% trailing (intraday) · Consistency: None
+  - Performance Rules: Max Drawdown: 4% trailing (intraday) · Consistency: None · Profit Split: 80% · First Payout: After 8 winning days ($50+ each) · Payout Cap: #1 $1,000; #2 $1,000; #3 $1,000; #4 $1,500
+- **Strix Pro (e.g. $10K)**
+  - Challenge Rules: Profit Target: 8% · Max Drawdown: 4% trailing (end of day) · Consistency: None
+  - Performance Rules: Max Drawdown: 4% trailing (end of day) · Consistency: None · Profit Split: 80% · First Payout: After 8 winning days ($100+ each) · Payout Cap: #1 $1,000; #2 $1,000; #3 $1,500; #4 $2,000
+
+## Strix Options active promotions & deal ledger
+
+- Full Strix Options campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/strix-options/ (markdown mirror: https://propfirmdiscount.com/deals/strix-options/md)

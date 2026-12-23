@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-23
 - Prop firm: Equity Edge
 - Firm page: https://propfirmdiscount.com/prop-firm/equity-edge/
+- Deals hub: https://propfirmdiscount.com/deals/equity-edge/
 - Summary: Equity Edge Day 11 giveaway offers 15 x $100,000 accounts, verified 23 Dec 2026, while exclusive code PFD (20% Off) stays separate.
 - Discount: 15 x $100,000 Accounts
 - Applied to: Christmas giveaway entry by like, repost and tagging 3 traders
+- Claim discount url: https://propfirmdiscount.com/go/equityedge
 - Deal url: https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/
 
-Apply code PFD at checkout for 20% off any Equity Edge challenge account — verified to work any time with no expiration date.
+Apply standing code **PFD** at checkout for 20% off any Equity Edge challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/equityedge.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Forex Funds Flow
 - Firm page: https://propfirmdiscount.com/prop-firm/forex-funds-flow/
+- Deals hub: https://propfirmdiscount.com/deals/forex-funds-flow/
 - Summary: Reduce your challenge fee by 15% across all programs with this World Cup offer, valid until July 19. Evaluation rules and risk limits remain unchanged.
 - Discount: 15% Off
 - Applied to: All programs
+- Claim discount url: https://propfirmdiscount.com/go/forexfundsflow
 - Deal url: https://propfirmdiscount.com/deals/forex-funds-flow/forex-funds-flow-15-off-world-cup/
 
-Apply code PFD at checkout for 10% off any Forex Funds Flow challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (10% off eligible Forex Funds Flow challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/forexfundsflow.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

@@ -1,6 +1,6 @@
 # Bulenox 91% Off Option 1 Qualification Accounts (25K-150K) (code PFD)
 
-Bulenox was offering 91% off.
+Bulenox was offering 91% off — discount code **PFD**.
 
 > This active promotion reduces the upfront entry fee by 91% on Bulenox 25K through 150K Option 1 Qualification Accounts. It lowers the purchase cost strictly without altering any trailing drawdown limits or trading rules.
 
@@ -10,10 +10,15 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Bulenox
 - Firm page: https://propfirmdiscount.com/prop-firm/bulenox/
+- Deals hub: https://propfirmdiscount.com/deals/bulenox/
 - Summary: This active promotion reduces the upfront entry fee by 91% on Bulenox 25K through 150K Option 1 Qualification Accounts. It lowers the purchase cost without changing any evaluation rules or drawdown limits.
 - Discount: 91% Off
+- Discount code: PFD
 - Applied to: Option 1 Accounts, 25K to 150K
+- Claim discount url: https://propfirmdiscount.com/go/bulenox
 - Deal url: https://propfirmdiscount.com/deals/bulenox/bulenox-91-off-option-1-qualification/
+
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (89% off eligible Bulenox challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/bulenox.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

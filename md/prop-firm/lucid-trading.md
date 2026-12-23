@@ -1,80 +1,56 @@
-# Lucid Trading Discount Code
+# Lucid Trading Profile, Challenge Rules, Fees & Trader Reviews
 
-Lucid Trading currently lists 25 deals (24 with discount codes). Compare available promotions below to find the latest savings on Lucid Trading challenge accounts, checked November 2026 by the PropFirmDiscount team.
+Futures traders get a clean Lucid Trading reference on this page: company information, contact details and trader reviews, then regular challenge fees by account type and size. LucidPro, LucidFlex and LucidDaily evaluations sit alongside the straight-to-funded LucidDirect route, with profit target, drawdown, consistency, profit split and payout rules set out per plan on a one-time payment basis. Check the separate Lucid Trading deals page for whether anything is currently tracked.
 
-> Futures traders get a clean Lucid Trading reference on this page: company information, contact details and trader reviews, then regular challenge fees by account type and size. LucidPro, LucidFlex and LucidDaily evaluations sit alongside the straight-to-funded LucidDirect route, with profit target, drawdown, consistency, profit split and payout rules set out per plan on a one-time payment basis. Check the separate Lucid Trading deals page for whether anything is currently tracked.
+> **Official Lucid Trading Registration & Active Offers:** https://propfirmdiscount.com/go/lucidtrading
 
 - Prop firm: Lucid Trading
+- Status: Active Prop Firm
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/lucidtrading
 - Deal last verified: 2026-11-06
 - Trustpilot score: 4.5/5 (9398 reviews)
 - Official web: lucidtrading.com
 - Address: United States
 - Market type: Futures
-- Active deal url: https://propfirmdiscount.com/go/lucidtrading
-- Firm page: https://propfirmdiscount.com/prop-firm/lucid-trading/
-- Deals hub: https://propfirmdiscount.com/deals/lucid-trading/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/lucid-trading/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/lucid-trading/ (markdown: https://propfirmdiscount.com/deals/lucid-trading/md)
 
-## Lucid Trading challenge account pricing
+## Lucid Trading challenge pricing & trading rules
 
-Compare every Lucid Trading challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Lucid Trading challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/lucidtrading.
 
 The pricing table covers 16 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| LucidPro | $25K | $116 | $75.40 | 35% off | No code required — discount via link |
-| LucidPro | $50K | $180 | $117 | 35% off | No code required — discount via link |
-| LucidPro | $100K | $272 | $176.80 | 35% off | No code required — discount via link |
-| LucidPro | $150K | $365 | $237.25 | 35% off | No code required — discount via link |
-| LucidFlex | $25K | $76 | $49.40 | 35% off | No code required — discount via link |
-| LucidFlex | $50K | $127 | $82.55 | 35% off | No code required — discount via link |
-| LucidFlex | $100K | $215 | $139.75 | 35% off | No code required — discount via link |
-| LucidFlex | $150K | $323 | $209.95 | 35% off | No code required — discount via link |
-| LucidDaily | $25K | $86 | $55.90 | 35% off | No code required — discount via link |
-| LucidDaily | $50K | $122 | $79.30 | 35% off | No code required — discount via link |
-| LucidDaily | $100K | $200 | $130 | 35% off | No code required — discount via link |
-| LucidDaily | $150K | $286 | $185.90 | 35% off | No code required — discount via link |
-| LucidDirect | $25K | $329 | $213.85 | 35% off | No code required — discount via link |
-| LucidDirect | $50K | $515 | $334.75 | 35% off | No code required — discount via link |
-| LucidDirect | $100K | $700 | $455 | 35% off | No code required — discount via link |
-| LucidDirect | $150K | $836 | $543.40 | 35% off | No code required — discount via link |
-
-## Most recent deal (ended): Lucid Trading 35% Off All Plans – Concrete Day Sale
-
-- Deal last verified: 2026-11-06
-- Deal ends: 2026-11-06 17:00 (ended)
-- Discount: 35% Off
-- Applied to: All plans; bundle of 5 accounts at 40% off
-- Event: Flash Sale
-- Deal url: https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/
-
-## Lucid Trading deal FAQ
-
-**What does the Lucid Trading National Concrete Day sale include?**
-
-It includes 35% off all plans through Friday at 5pm EST. Bundling 5 accounts saves an extra 5%, taking the total reduction on the bundle to 40% off.
-
-**When does the Lucid Trading flash sale end?**
-
-It runs through Friday 6 November at 5pm EST. Purchases after that cut-off are not covered by the 35% or 40% rates in this sale.
-
-**How does the Lucid Trading bundle rate work?**
-
-The extra 5% applies when 5 accounts are bundled in one purchase. A single plan purchase is covered by the base rate of 35% off.
-
-**Does the Lucid Trading discount change plan rules?**
-
-No. The promotion lowers the purchase price only. Plan rules and drawdown limits stay as set and trading risk is not reduced.
-
-**Who may this Lucid Trading sale suit?**
-
-It may suit a buyer who had already chosen a plan and was comparing entry prices inside the window. The bundle tier suits a buyer who had already planned to hold 5 accounts.
-
-## Deals (last 2 months, newest first)
-
-How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
-
-| Deal last verified | Deal | Discount | Deal ends | Event | Discount code | Deal url |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 2026-11-06 | Lucid Trading 35% Off All Plans – Concrete Day Sale | 35% Off | 2026-11-06 17:00 (ended) | Flash Sale | - | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/ |
-| 2026-11-03 | Lucid Trading 30% Off All LucidDaily Plans – Price Cut | 30% Off | Ended | - | - | https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/ |
+| LucidPro | $25K | $116 | $75.40 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $50K | $180 | $117 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $100K | $272 | $176.80 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $150K | $365 | $237.25 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidFlex | $25K | $76 | $49.40 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidFlex | $50K | $127 | $82.55 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidFlex | $100K | $215 | $139.75 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidFlex | $150K | $323 | $209.95 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidDaily | $25K | $86 | $55.90 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidDaily | $50K | $122 | $79.30 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidDaily | $100K | $200 | $130 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidDaily | $150K | $286 | $185.90 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
+| LucidDirect | $25K | $329 | $213.85 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on · DLL none; On Demand Payouts off |
+| LucidDirect | $50K | $515 | $334.75 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on |
+| LucidDirect | $100K | $700 | $455 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on |
+| LucidDirect | $150K | $836 | $543.40 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on |
+
+### Lucid Trading evaluation rules by program
+
+- **LucidPro (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 1 day · Consistency: 40% (funded; none in evaluation) · Profit Split: 90% · First Payout: On demand after meeting payout criteria · Payout Cap: $1,000 first, then $1,500 · Leverage: Max 2 minis / 20 micros
+- **LucidFlex (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 3 days · Consistency: 40% (evaluation; none in funded) · Profit Split: 90% · First Payout: After 5 profitable days · Payout Cap: 50% of profit, up to $1,000 · Leverage: Max 2 minis / 20 micros
+- **LucidDaily (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing in evaluation; intraday in funded) · Min Trading Days: 3 days · Consistency: 40% (evaluation; none in funded) · Profit Split: 90% · First Payout: On demand after meeting payout criteria · Payout Cap: None · Leverage: Max 2 minis / 20 micros
+- **LucidDirect (e.g. $25K)**
+  - Performance Rules: Profit Target: $1,500 (first payout goal) · Daily Drawdown: None (below initial trail) · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 5 days · Consistency: 20% · Profit Split: 90% · First Payout: After 5 days; any day after meeting payout criteria · Payout Cap: $1,000 (payouts 1-5) · Leverage: Max 2 minis / 20 micros
+
+## Lucid Trading active promotions & deal ledger
+
+- Full Lucid Trading campaign history (25 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/lucid-trading/ (markdown mirror: https://propfirmdiscount.com/deals/lucid-trading/md)

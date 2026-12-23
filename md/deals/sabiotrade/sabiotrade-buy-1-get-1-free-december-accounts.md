@@ -10,12 +10,14 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-18 (ended)
 - Prop firm: SabioTrade
 - Firm page: https://propfirmdiscount.com/prop-firm/sabiotrade/
+- Deals hub: https://propfirmdiscount.com/deals/sabiotrade/
 - Summary: SabioTrade buy one get one free pricing, verified 17 Dec 2026, covers any account on 17-18 December, while exclusive code PFD (30% Off) stays available separately for later entry.
 - Discount: Buy 1 Get 1
 - Applied to: Any account, second account free under checkout terms
+- Claim discount url: https://propfirmdiscount.com/go/sabiotrade
 - Deal url: https://propfirmdiscount.com/deals/sabiotrade/sabiotrade-buy-1-get-1-free-december-accounts/
 
-Apply code PFD at checkout for 30% off any SabioTrade challenge account — verified to work any time with no expiration date.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (30% off eligible SabioTrade challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/sabiotrade.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

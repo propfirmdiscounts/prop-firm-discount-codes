@@ -1,6 +1,6 @@
 # Earn2Trade Access 40% Off Introductory Entry (code PFD)
 
-Earn2Trade was offering 40% off.
+Earn2Trade was offering 40% off — discount code **PFD**.
 
 > Earn2Trade Access entry, verified 2 Dec 2026 with discount code PFD, is 40% Off all sizes for a limited time, with 60 days to pass.
 
@@ -10,10 +10,15 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: Ended
 - Prop firm: Earn2Trade
 - Firm page: https://propfirmdiscount.com/prop-firm/earn2trade/
+- Deals hub: https://propfirmdiscount.com/deals/earn2trade/
 - Summary: Earn2Trade Access pricing, checked 2 Dec 2026, gives 40% Off with discount code PFD for a limited time, covering access all account sizes $25k, $50k, $100k and $150k while programme rules stay unchanged for futures traders.
 - Discount: 40% Off
+- Discount code: PFD
 - Applied to: Access all account sizes $25K, $50K, $100K and $150K
+- Claim discount url: https://propfirmdiscount.com/go/earn2trade
 - Deal url: https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/
+
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (50% off eligible Earn2Trade challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/earn2trade.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

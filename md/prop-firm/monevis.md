@@ -1,24 +1,25 @@
-# Monevis Discount Code
+# Monevis Profile, Challenge Rules, Fees & Trader Reviews
 
-Monevis has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Monevis has rebranded to Zentro Funding, and this profile keeps the original range on record: Beginner One Step, Advanced Three Step and Professional Instant Forex/CFD accounts priced by account type and size. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency and payout rules, helping readers match experience level to evaluation structure. Any deal history sits on the separate Monevis deals page.
 
-> Monevis has rebranded to Zentro Funding, and this profile keeps the original range on record: Beginner One Step, Advanced Three Step and Professional Instant Forex/CFD accounts priced by account type and size. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency and payout rules, helping readers match experience level to evaluation structure. Any deal history sits on the separate Monevis deals page.
+> **Official Monevis Registration & Active Offers:** https://propfirmdiscount.com/go/monevis
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
 > Monevis has rebranded to Zentro Funding.
 
 - Prop firm: Monevis
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/monevis
 - Deal last verified: none yet
 - Official web: monevis.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/monevis
-- Firm page: https://propfirmdiscount.com/prop-firm/monevis/
-- Deals hub: https://propfirmdiscount.com/deals/monevis/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/monevis/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/monevis/ (markdown: https://propfirmdiscount.com/deals/monevis/md)
 
-## Monevis challenge account pricing
+## Monevis challenge pricing & trading rules
 
-Compare every Monevis challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Monevis challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/monevis.
 
 The pricing table covers 16 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
@@ -41,6 +42,19 @@ The pricing table covers 16 account options across the Forex/CFD market. Prices 
 | Advanced Three Step | $50K | $245 | - | - | No code required — discount via link |
 | Advanced Three Step | $100K | $385 | - | - | No code required — discount via link |
 
-## Deals (last 2 months, newest first)
+### Monevis evaluation rules by program
 
-- No deals published for Monevis yet. New promotions appear here first — check back soon.
+- **Professional Instant (e.g. $3K)**
+  - Performance Rules: Profit Target: 6% · Daily Drawdown: 2% (Static) · Max Drawdown: 8% (Static) · Consistency: None · Profit Split: 50% · First Payout: 7 or 14 days · Leverage: 1:6
+- **Beginner One Step (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Min Trading Days: 2 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+  - Performance Rules: Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+- **Advanced Three Step (e.g. $5K)**
+  - Phase 1: Profit Target: 4% · Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Min Trading Days: 3 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+  - Phase 2: Profit Target: 4% · Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Min Trading Days: 3 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+  - Phase 3: Profit Target: 4% · Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Min Trading Days: 3 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+  - Performance Rules: Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+
+## Monevis active promotions & deal ledger
+
+- Full Monevis campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/monevis/ (markdown mirror: https://propfirmdiscount.com/deals/monevis/md)

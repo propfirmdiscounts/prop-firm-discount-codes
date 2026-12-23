@@ -1,48 +1,64 @@
-# NEOM Funded Discount Code
+# NEOM Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-NEOM Funded has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+NEOM Funded offers four distinct phase and activation structures — NEO NOVA, NEO DUO, NEO EXPRESS and NEO ACCESS — priced here by account type and size for its MT5 forex and metals challenges. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency, profit split and payout rules. Check the separate NEOM Funded deals page for whether anything is currently tracked.
 
-> NEOM Funded offers four distinct phase and activation structures — NEO NOVA, NEO DUO, NEO EXPRESS and NEO ACCESS — priced here by account type and size for its MT5 forex and metals challenges. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency, profit split and payout rules. Check the separate NEOM Funded deals page for whether anything is currently tracked.
+> **Official NEOM Funded Registration & Active Offers:** https://propfirmdiscount.com/go/neom-funded
 
 - Prop firm: NEOM Funded
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/neom-funded
 - Deal last verified: none yet
 - Official web: neomfunded.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/neom-funded
-- Firm page: https://propfirmdiscount.com/prop-firm/neom-funded/
-- Deals hub: https://propfirmdiscount.com/deals/neom-funded/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/neom-funded/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/neom-funded/ (markdown: https://propfirmdiscount.com/deals/neom-funded/md)
 
-## NEOM Funded challenge account pricing
+## NEOM Funded challenge pricing & trading rules
 
-Compare every NEOM Funded challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every NEOM Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/neom-funded.
 
 The pricing table covers 22 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| NEO NOVA | $10K | $60 | - | - | No code required — discount via link |
-| NEO NOVA | $25K | $80 | - | - | No code required — discount via link |
-| NEO NOVA | $50K | $120 | - | - | No code required — discount via link |
-| NEO NOVA | $100K | $240 | - | - | No code required — discount via link |
-| NEO NOVA | $150K | $360 | - | - | No code required — discount via link |
-| NEO DUO | $5K | $73 | - | - | No code required — discount via link |
-| NEO DUO | $10K | $138 | - | - | No code required — discount via link |
-| NEO DUO | $25K | $273 | - | - | No code required — discount via link |
-| NEO DUO | $50K | $410 | - | - | No code required — discount via link |
-| NEO DUO | $100K | $810 | - | - | No code required — discount via link |
-| NEO EXPRESS | $1.5K | $49 | - | - | No code required — discount via link |
-| NEO EXPRESS | $2.5K | $86 | - | - | No code required — discount via link |
-| NEO EXPRESS | $5K | $124 | - | - | No code required — discount via link |
-| NEO EXPRESS | $10K | $249 | - | - | No code required — discount via link |
-| NEO EXPRESS | $25K | $499 | - | - | No code required — discount via link |
-| NEO EXPRESS | $50K | $624 | - | - | No code required — discount via link |
-| NEO EXPRESS | $100K | $1,249 | - | - | No code required — discount via link |
-| NEO ACCESS | $5K | $69 | - | - | No code required — discount via link |
-| NEO ACCESS | $10K | $109 | - | - | No code required — discount via link |
-| NEO ACCESS | $25K | $219 | - | - | No code required — discount via link |
-| NEO ACCESS | $50K | $389 | - | - | No code required — discount via link |
-| NEO ACCESS | $100K | $659 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| NEO NOVA | $10K | $60 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO NOVA | $25K | $80 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO NOVA | $50K | $120 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO NOVA | $100K | $240 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO NOVA | $150K | $360 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO DUO | $5K | $73 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO DUO | $10K | $138 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO DUO | $25K | $273 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO DUO | $50K | $410 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO DUO | $100K | $810 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO EXPRESS | $1.5K | $49 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO EXPRESS | $2.5K | $86 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO EXPRESS | $5K | $124 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO EXPRESS | $10K | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO EXPRESS | $25K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO EXPRESS | $50K | $624 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO EXPRESS | $100K | $1,249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| NEO ACCESS | $5K | $69 | - | - | No code required — discount via link | One-Time Payment. Activation fee after passing; price shown is total if passed. · $10 evaluation fee + $59 activation fee after passing. |
+| NEO ACCESS | $10K | $109 | - | - | No code required — discount via link | One-Time Payment. Activation fee after passing; price shown is total if passed. · $10 evaluation fee + $99 activation fee after passing. |
+| NEO ACCESS | $25K | $219 | - | - | No code required — discount via link | One-Time Payment. Activation fee after passing; price shown is total if passed. · $10 evaluation fee + $209 activation fee after passing. |
+| NEO ACCESS | $50K | $389 | - | - | No code required — discount via link | One-Time Payment. Activation fee after passing; price shown is total if passed. · $10 evaluation fee + $379 activation fee after passing. |
+| NEO ACCESS | $100K | $659 | - | - | No code required — discount via link | One-Time Payment. Activation fee after passing; price shown is total if passed. · $10 evaluation fee + $649 activation fee after passing. |
 
-## Deals (last 2 months, newest first)
+### NEOM Funded evaluation rules by program
 
-- No deals published for NEOM Funded yet. New promotions appear here first — check back soon.
+- **NEO NOVA (e.g. $10K)**
+  - Challenge Rules: Profit Target: 6% · Daily Drawdown: 4% (static) · Max Drawdown: 4% (trailing) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50
+  - Performance Rules: Daily Drawdown: 4% (static) · Max Drawdown: 4% (trailing) · Consistency: 40% best day · Profit Split: 80% · First Payout: 14 days · Payout Cap: $300 (before split; $400 buffer) · Leverage: 1:50
+- **NEO DUO (e.g. $5K)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (static) · Max Drawdown: 8% (static) · Min Trading Days: 4 · Consistency: None · Leverage: 1:50
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (static) · Max Drawdown: 8% (static) · Min Trading Days: 4 · Consistency: None · Leverage: 1:50
+  - Performance Rules: Daily Drawdown: 5% (static) · Max Drawdown: 8% (static) · Consistency: None · Profit Split: 80% · First Payout: 14 days · Leverage: 1:50
+- **NEO EXPRESS (e.g. $1.5K)**
+  - Performance Rules: Daily Drawdown: 3% (static) · Max Drawdown: 4% (static) · Min Trading Days: 5 · Consistency: 20% best day · Profit Split: 70% · First Payout: 14 days · Leverage: 1:50
+- **NEO ACCESS (e.g. $5K)**
+  - Challenge Rules: Profit Target: 3% · Daily Drawdown: 5% (static) · Max Drawdown: 7% (static) · Min Trading Days: 1 · Consistency: None · Leverage: 1:50
+  - Performance Rules: Daily Drawdown: 5% (static) · Max Drawdown: 7% (static) · Consistency: 25% best day · Profit Split: 70% · First Payout: 14 days · Payout Cap: $200 (before split) · Leverage: 1:50
+
+## NEOM Funded active promotions & deal ledger
+
+- Full NEOM Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/neom-funded/ (markdown mirror: https://propfirmdiscount.com/deals/neom-funded/md)

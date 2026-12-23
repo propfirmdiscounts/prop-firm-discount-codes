@@ -1,39 +1,52 @@
-# Eightcap Challenges Discount Code
+# Eightcap Challenges Profile, Challenge Rules, Fees & Trader Reviews
 
-Eightcap Challenges has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+The Eightcap Challenges profile gathers company information, contact details and trader reviews in one reference for its simulated Forex/CFD evaluations. Regular fees by account type and size cover the 1 Phase Challenge, 2 Phase Challenge and the shorter Day Trader Challenge, with profit target, drawdown, consistency, profit split and payout rules shown for each route. Any deal history sits on the separate Eightcap Challenges deals page.
 
-> The Eightcap Challenges profile gathers company information, contact details and trader reviews in one reference for its simulated Forex/CFD evaluations. Regular fees by account type and size cover the 1 Phase Challenge, 2 Phase Challenge and the shorter Day Trader Challenge, with profit target, drawdown, consistency, profit split and payout rules shown for each route. Any deal history sits on the separate Eightcap Challenges deals page.
+> **Official Eightcap Challenges Registration & Active Offers:** https://propfirmdiscount.com/go/eightcap-challenges
 
 - Prop firm: Eightcap Challenges
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/eightcap-challenges
 - Deal last verified: none yet
 - Official web: eightcap.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/eightcap-challenges
-- Firm page: https://propfirmdiscount.com/prop-firm/eightcap-challenges/
-- Deals hub: https://propfirmdiscount.com/deals/eightcap-challenges/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/eightcap-challenges/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/eightcap-challenges/ (markdown: https://propfirmdiscount.com/deals/eightcap-challenges/md)
 
-## Eightcap Challenges challenge account pricing
+## Eightcap Challenges challenge pricing & trading rules
 
-Compare every Eightcap Challenges challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Eightcap Challenges challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/eightcap-challenges.
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 1 Phase Challenge | $5K | $69 | - | - | No code required — discount via link |
-| 1 Phase Challenge | $10K | $119 | - | - | No code required — discount via link |
-| 1 Phase Challenge | $25K | $259 | - | - | No code required — discount via link |
-| 1 Phase Challenge | $50K | $429 | - | - | No code required — discount via link |
-| 1 Phase Challenge | $100K | $659 | - | - | No code required — discount via link |
-| 1 Phase Challenge | $200K | $1,299 | - | - | No code required — discount via link |
-| 2 Phase Challenge | $5K | $59 | - | - | No code required — discount via link |
-| 2 Phase Challenge | $10K | $99 | - | - | No code required — discount via link |
-| 2 Phase Challenge | $25K | $219 | - | - | No code required — discount via link |
-| 2 Phase Challenge | $50K | $389 | - | - | No code required — discount via link |
-| 2 Phase Challenge | $100K | $599 | - | - | No code required — discount via link |
-| 2 Phase Challenge | $200K | $1,199 | - | - | No code required — discount via link |
-| Day Trader Challenge (DT-1) | $10K | $190 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 1 Phase Challenge | $5K | $69 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Phase Challenge | $10K | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Phase Challenge | $25K | $259 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Phase Challenge | $50K | $429 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Phase Challenge | $100K | $659 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Phase Challenge | $200K | $1,299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Phase Challenge | $5K | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Phase Challenge | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Phase Challenge | $25K | $219 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Phase Challenge | $50K | $389 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Phase Challenge | $100K | $599 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Phase Challenge | $200K | $1,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Day Trader Challenge (DT-1) | $10K | $190 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default: DT-1 (1-hour), $190 stake (stake selectable $5-$500), 2x multiplier. |
 
-## Deals (last 2 months, newest first)
+### Eightcap Challenges evaluation rules by program
 
-- No deals published for Eightcap Challenges yet. New promotions appear here first — check back soon.
+- **1 Phase Challenge (e.g. $5K)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: 5 days · Consistency: 30% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 5% of initial balance · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: None · Consistency: 30% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 5% of initial balance · Leverage: 1:100
+- **2 Phase Challenge (e.g. $5K)**
+  - Phase 1: Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Consistency: 50% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 10% of initial balance · Leverage: 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Consistency: 50% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 10% of initial balance · Leverage: 1:100
+  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: None · Consistency: 50% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 10% of initial balance · Leverage: 1:100
+- **Day Trader Challenge (DT-1) (e.g. $10K)**
+  - Challenge Rules: Profit Target: $56 · Max Drawdown: $28 · Min Trading Days: 1 hour session · Consistency: 40% symbol / 60% asset allocation · Profit Split: 100% · First Payout: Instant · Payout Cap: $380 (2x stake)
+
+## Eightcap Challenges active promotions & deal ledger
+
+- Full Eightcap Challenges campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/eightcap-challenges/ (markdown mirror: https://propfirmdiscount.com/deals/eightcap-challenges/md)

@@ -1,27 +1,20 @@
-# FundedTop Discount Code
+# FundedTop Profile, Challenge Rules, Fees & Trader Reviews
 
-FundedTop currently lists 1 deal with a discount code. Compare available promotions below to find the latest savings on FundedTop challenge accounts, checked September 2025 by the PropFirmDiscount team.
+FundedTop is recorded here through company information, contact details and trader reviews, with its evaluation platform for beginner and professional traders noted as background. Older records name Quick Hike, Steady Climb and Toppers challenges on a proprietary platform, while current challenge pricing and per-plan rules are not listed, so availability needs official confirmation. Any deal history sits on the separate FundedTop deals page.
 
-> FundedTop is recorded here through company information, contact details and trader reviews, with its evaluation platform for beginner and professional traders noted as background. Older records name Quick Hike, Steady Climb and Toppers challenges on a proprietary platform, while current challenge pricing and per-plan rules are not listed, so availability needs official confirmation. Any deal history sits on the separate FundedTop deals page.
+> **Official FundedTop Registration & Active Offers:** https://propfirmdiscount.com/go/fundedtop
 
 - Prop firm: FundedTop
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedtop
 - Deal last verified: 2025-09-12
 - Trustpilot score: 3.1/5 (98 reviews)
 - Official web: fundedtop.com
 - Email: support@fundedtop.com
 - Address: 20 Wenlock Road,, London, N1 7GU, United Kingdom
-- Active deal url: https://propfirmdiscount.com/go/fundedtop
-- Firm page: https://propfirmdiscount.com/prop-firm/fundedtop/
-- Deals hub: https://propfirmdiscount.com/deals/fundedtop/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/fundedtop/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedtop/ (markdown: https://propfirmdiscount.com/deals/fundedtop/md)
 
-## Most recent deal (ended): FundedTop Promo: 40% OFF All Challenges (48 Hours Only)
+## FundedTop active promotions & deal ledger
 
-- Deal last verified: 2025-09-12
-- Deal ends: Ended
-- Discount: 40% Off
-- Applied to: all challenges
-- Deal url: https://propfirmdiscount.com/deals/fundedtop/fundedtop-promo-40-off-all-challenges-48-hours-only/
-
-## Deals (last 2 months, newest first)
-
-- No deal published in the last 2 months. Check back soon for new promotions.
+- Full FundedTop campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundedtop/ (markdown mirror: https://propfirmdiscount.com/deals/fundedtop/md)

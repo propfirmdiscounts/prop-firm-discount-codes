@@ -10,13 +10,27 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deal ends: 2026-12-23
 - Prop firm: Funded Elite
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-elite/
+- Deals hub: https://propfirmdiscount.com/deals/funded-elite/
 - Summary: Funded Elite Christmas pricing cuts Free Retry accounts by 35% Off, verified 23 Dec 2026, beside exclusive code AFF1864062 (10% Off).
 - Discount: 35% Off
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Free Retry 1-Step and 2-Step accounts
+- Claim discount url: https://propfirmdiscount.com/go/fundedelite
 - Deal url: https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/
 
-Apply code AFF1864062 at checkout for 10% off any Funded Elite challenge account — verified to work any time with no expiration date.
+## Estimated checkout fees with this 35% off deal (Forex/CFD — Elite Atom 2-Step)
+
+| Account Size | Regular Fee | Est. Deal Price (-35%) | Code |
+|---|---|---|---|
+| $7K | $19 | **$12.35** | Show Code on Deal Page |
+| $25K | $59 | **$38.35** | Show Code on Deal Page |
+| $50K | $114 | **$74.10** | Show Code on Deal Page |
+| $100K | $215 | **$139.75** | Show Code on Deal Page |
+| $200K | $409 | **$265.85** | Show Code on Deal Page |
+
+*Sample regular vs. discounted fees for Funded Elite; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/fundedelite.*
+
+Apply standing code **AFF1864062** at checkout for 10% off any Funded Elite challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundedelite.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

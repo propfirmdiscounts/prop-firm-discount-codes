@@ -1,45 +1,61 @@
-# Investabl Discount Code
+# Investabl Profile, Challenge Rules, Fees & Trader Reviews
 
-Investabl has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Investabl is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Investabl Registration & Active Offers:** https://propfirmdiscount.com/go/investabl
 
 - Prop firm: Investabl
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/investabl
 - Deal last verified: none yet
 - Official web: investabl.ai
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/investabl
-- Firm page: https://propfirmdiscount.com/prop-firm/investabl/
-- Deals hub: https://propfirmdiscount.com/deals/investabl/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/investabl/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/investabl/ (markdown: https://propfirmdiscount.com/deals/investabl/md)
 
-## Investabl challenge account pricing
+## Investabl challenge pricing & trading rules
 
-Compare every Investabl challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Investabl challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/investabl.
 
 The pricing table covers 21 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant Lite | $1K | $39 | - | - | No code required — discount via link |
-| Instant Lite | $3K | $69 | - | - | No code required — discount via link |
-| Instant Lite | $5K | $109 | - | - | No code required — discount via link |
-| Instant Lite | $8K | $189 | - | - | No code required — discount via link |
-| Instant Flow | $1K | $39 | - | - | No code required — discount via link |
-| Instant Flow | $3K | $109 | - | - | No code required — discount via link |
-| Instant Flow | $5K | $229 | - | - | No code required — discount via link |
-| Instant Flow | $8K | $319 | - | - | No code required — discount via link |
-| 1-Step Ultra | $3K | $39 | - | - | No code required — discount via link |
-| 1-Step Ultra | $5K | $79 | - | - | No code required — discount via link |
-| 1-Step Ultra | $10K | $139 | - | - | No code required — discount via link |
-| 1-Step Ultra | $25K | $259 | - | - | No code required — discount via link |
-| 1-Step Ultra | $50K | $559 | - | - | No code required — discount via link |
-| 1-Step Pro | $3K | $39 | - | - | No code required — discount via link |
-| 1-Step Pro | $5K | $79 | - | - | No code required — discount via link |
-| 1-Step Pro | $10K | $129 | - | - | No code required — discount via link |
-| 1-Step Pro | $25K | $249 | - | - | No code required — discount via link |
-| 1-Step Pro | $50K | $549 | - | - | No code required — discount via link |
-| 2-Step | $5K | $49 | - | - | No code required — discount via link |
-| 2-Step | $10K | $99 | - | - | No code required — discount via link |
-| 2-Step | $25K | $219 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Instant Lite | $1K | $39 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Lite | $3K | $69 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Lite | $5K | $109 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Lite | $8K | $189 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Flow | $1K | $39 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| Instant Flow | $3K | $109 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| Instant Flow | $5K | $229 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| Instant Flow | $8K | $319 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| 1-Step Ultra | $3K | $39 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $5K | $79 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $10K | $139 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $25K | $259 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $50K | $559 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Pro | $3K | $39 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $5K | $79 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $10K | $129 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $25K | $249 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $50K | $549 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 2-Step | $5K | $49 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
+| 2-Step | $10K | $99 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
+| 2-Step | $25K | $219 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
 
-## Deals (last 2 months, newest first)
+### Investabl evaluation rules by program
 
-- No deals published for Investabl yet. New promotions appear here first — check back soon.
+- **Instant Lite (e.g. $1K)**
+  - Challenge Rules: Consistency: 20% best-day rule · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: Not published on official site · Profit Split: 70% · First Payout: After 1 day · Leverage: Not published on official site · Payout Cap: None
+- **Instant Flow (e.g. $1K)**
+  - Challenge Rules: Consistency: None · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% Trailing · Min Trading Days: Not published on official site · Profit Split: 70% · First Payout: After 1 day · Leverage: Not published on official site · Payout Cap: 3% per request
+- **1-Step Ultra (e.g. $3K)**
+  - Challenge Rules: Consistency: None · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 3 days · Profit Split: 80% · First Payout: After 3 profitable days · Leverage: Not published on official site · Payout Cap: Uncapped
+- **1-Step Pro (e.g. $3K)**
+  - Challenge Rules: Consistency: 40% best-day rule · Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% · Min Trading Days: 3 days · Profit Split: 80% · First Payout: After 3 profitable days · Leverage: Not published on official site · Payout Cap: Uncapped
+- **2-Step (e.g. $5K)**
+  - Challenge Rules: Consistency: Not published on official site · Profit Target: 8% · 5% · Daily Drawdown: 4% · Max Drawdown: 10% · Min Trading Days: 3 days per phase · Profit Split: 80% · First Payout: After 5 profitable days · Leverage: Not published on official site · Payout Cap: Uncapped
+
+## Investabl active promotions & deal ledger
+
+- Full Investabl campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/investabl/ (markdown mirror: https://propfirmdiscount.com/deals/investabl/md)

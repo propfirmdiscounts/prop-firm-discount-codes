@@ -1,45 +1,47 @@
-# TradoVault Discount Code
+# TradoVault Profile, Challenge Rules, Fees & Trader Reviews
 
-Track verified TradoVault promotions — including discount code PFD for 40% off (verified by PropFirmDiscount in December 2026). Use the Challenge Discount Calculator below to compare eligible account tiers.
+Perpetuals and futures traders can compare TradoVault here through company information, contact details, trader reviews and regular challenge fees by market, account type and size for its 1-Step, 2-Step and Futures evaluations, with profit target, drawdown, profit split and payout rules per plan. TradoVault is a perpetual-futures prop firm with 1-Step, 2-Step and Futures-Style challenges, static drawdown, no consistency rule, and USDT payouts. Check the separate TradoVault deals page for whether anything is currently tracked.
 
-> Perpetuals and futures traders can compare TradoVault here through company information, contact details, trader reviews and regular challenge fees by market, account type and size for its 1-Step, 2-Step and Futures evaluations, with profit target, drawdown, profit split and payout rules per plan. TradoVault is a perpetual-futures prop firm with 1-Step, 2-Step and Futures-Style challenges, static drawdown, no consistency rule, and USDT payouts. Check the separate TradoVault deals page for whether anything is currently tracked.
+> **Verified TradoVault Discount Code:** Enter standing code **PFD** at checkout for **40% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/tradovault.
 
-- Discount code: PFD
-- Discount: 40% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: TradoVault
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Standing discount code: PFD
+- Discount: 40% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/tradovault
 - Deal last verified: none yet
 - Official web: tradovault.com
 - Market type: Perps, Futures
-- Active deal url: https://propfirmdiscount.com/go/tradovault
-- Firm page: https://propfirmdiscount.com/prop-firm/tradovault/
-- Deals hub: https://propfirmdiscount.com/deals/tradovault/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/tradovault/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/tradovault/ (markdown: https://propfirmdiscount.com/deals/tradovault/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## TradoVault challenge account pricing
+## TradoVault challenge pricing & trading rules
 
-The TradoVault discount code PFD offers 40% off eligible accounts. Select your account type and size below to view the discounted price.
+The TradoVault discount code PFD offers 40% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/tradovault.
 
 The pricing table covers 15 account options across Perps and Futures markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|---|
-| Perps | 2-Step Evaluation | $2.5K | $20 | $12 | 40% off | PFD |
-| Perps | 2-Step Evaluation | $5K | $33 | $19.80 | 40% off | PFD |
-| Perps | 2-Step Evaluation | $10K | $57 | $34.20 | 40% off | PFD |
-| Perps | 2-Step Evaluation | $25K | $142 | $85.20 | 40% off | PFD |
-| Perps | 2-Step Evaluation | $50K | $283 | $169.80 | 40% off | PFD |
-| Perps | 2-Step Evaluation | $100K | $522 | $313.20 | 40% off | PFD |
-| Perps | 1-Step Evaluation | $2.5K | $23 | $13.80 | 40% off | PFD |
-| Perps | 1-Step Evaluation | $5K | $43 | $25.80 | 40% off | PFD |
-| Perps | 1-Step Evaluation | $10K | $63 | $37.80 | 40% off | PFD |
-| Perps | 1-Step Evaluation | $25K | $170 | $102 | 40% off | PFD |
-| Perps | 1-Step Evaluation | $50K | $342 | $205.20 | 40% off | PFD |
-| Perps | 1-Step Evaluation | $100K | $627 | $376.20 | 40% off | PFD |
-| Futures | Futures Evaluation | $25K | $99 | $59.40 | 40% off | PFD |
-| Futures | Futures Evaluation | $50K | $149 | $89.40 | 40% off | PFD |
-| Futures | Futures Evaluation | $100K | $229 | $137.40 | 40% off | PFD |
+| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Perps | 2-Step Evaluation | $2.5K | $20 | $12 | 40% off | PFD | Perpetuals 2-Step evaluation. Default variant only: 8% profit target / 5% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 2-Step Evaluation | $5K | $33 | $19.80 | 40% off | PFD | Perpetuals 2-Step evaluation. Default variant only: 8% profit target / 5% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 2-Step Evaluation | $10K | $57 | $34.20 | 40% off | PFD | Perpetuals 2-Step evaluation. Default variant only: 8% profit target / 5% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 2-Step Evaluation | $25K | $142 | $85.20 | 40% off | PFD | Perpetuals 2-Step evaluation. Default variant only: 8% profit target / 5% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 2-Step Evaluation | $50K | $283 | $169.80 | 40% off | PFD | Perpetuals 2-Step evaluation. Default variant only: 8% profit target / 5% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 2-Step Evaluation | $100K | $522 | $313.20 | 40% off | PFD | Perpetuals 2-Step evaluation. Default variant only: 8% profit target / 5% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 1-Step Evaluation | $2.5K | $23 | $13.80 | 40% off | PFD | Perpetuals 1-Step evaluation. Default variant only: 10% profit target / 3% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 1-Step Evaluation | $5K | $43 | $25.80 | 40% off | PFD | Perpetuals 1-Step evaluation. Default variant only: 10% profit target / 3% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 1-Step Evaluation | $10K | $63 | $37.80 | 40% off | PFD | Perpetuals 1-Step evaluation. Default variant only: 10% profit target / 3% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 1-Step Evaluation | $25K | $170 | $102 | 40% off | PFD | Perpetuals 1-Step evaluation. Default variant only: 10% profit target / 3% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 1-Step Evaluation | $50K | $342 | $205.20 | 40% off | PFD | Perpetuals 1-Step evaluation. Default variant only: 10% profit target / 3% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Perps | 1-Step Evaluation | $100K | $627 | $376.20 | 40% off | PFD | Perpetuals 1-Step evaluation. Default variant only: 10% profit target / 3% daily loss limit (defaults shown). One-Time Payment - official site states "One-time fee", no subscription. Up to 90% profit split stated. · Original price; default variant |
+| Futures | Futures Evaluation | $25K | $99 | $59.40 | 40% off | PFD | Futures-style evaluation, fixed rules, no daily loss limit. Default variant only (fixed rules shown). One-Time Payment - official site states "One-time fee", no subscription. Minimum size $25K shown. Up to 90% profit split stated. · Original price; fixed rules |
+| Futures | Futures Evaluation | $50K | $149 | $89.40 | 40% off | PFD | Futures-style evaluation, fixed rules, no daily loss limit. Default variant only (fixed rules shown). One-Time Payment - official site states "One-time fee", no subscription. Minimum size $25K shown. Up to 90% profit split stated. · Original price; fixed rules |
+| Futures | Futures Evaluation | $100K | $229 | $137.40 | 40% off | PFD | Futures-style evaluation, fixed rules, no daily loss limit. Default variant only (fixed rules shown). One-Time Payment - official site states "One-time fee", no subscription. Minimum size $25K shown. Up to 90% profit split stated. · Original price; fixed rules |
 
-## Deals (last 2 months, newest first)
+## TradoVault active promotions & deal ledger
 
-- No deals published for TradoVault yet. New promotions appear here first — check back soon.
+- Evergreen standing code: **PFD** (40% off) — claim at https://propfirmdiscount.com/go/tradovault
+- Full TradoVault campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/tradovault/ (markdown mirror: https://propfirmdiscount.com/deals/tradovault/md)

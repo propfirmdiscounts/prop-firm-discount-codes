@@ -1,39 +1,55 @@
-# Iceberg Discount Code
+# Iceberg Profile, Challenge Rules, Fees & Trader Reviews
 
-Iceberg has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Iceberg is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+
+> **Official Iceberg Registration & Active Offers:** https://propfirmdiscount.com/go/iceberg
 
 - Prop firm: Iceberg
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/iceberg
 - Deal last verified: none yet
 - Official web: iceberg.cash
 - Market type: Perps
-- Active deal url: https://propfirmdiscount.com/go/iceberg
-- Firm page: https://propfirmdiscount.com/prop-firm/iceberg/
-- Deals hub: https://propfirmdiscount.com/deals/iceberg/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/iceberg/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/iceberg/ (markdown: https://propfirmdiscount.com/deals/iceberg/md)
 
-## Iceberg challenge account pricing
+## Iceberg challenge pricing & trading rules
 
-Compare every Iceberg challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Iceberg challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/iceberg.
 
 The pricing table covers 15 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant Funding | $5K | $167 | - | - | No code required — discount via link |
-| Instant Funding | $10K | $337 | - | - | No code required — discount via link |
-| Instant Funding | $25K | $767 | - | - | No code required — discount via link |
-| 1 Step Unlimited | $5K | $47 | - | - | No code required — discount via link |
-| 1 Step Unlimited | $10K | $92 | - | - | No code required — discount via link |
-| 1 Step Unlimited | $25K | $237 | - | - | No code required — discount via link |
-| 1 Step Pro | $5K | $35 | - | - | No code required — discount via link |
-| 1 Step Pro | $10K | $69 | - | - | No code required — discount via link |
-| 1 Step Pro | $25K | $157 | - | - | No code required — discount via link |
-| 1 Step Turbo | $5K | $19 | - | - | No code required — discount via link |
-| 1 Step Turbo | $10K | $49 | - | - | No code required — discount via link |
-| 1 Step Turbo | $25K | $119 | - | - | No code required — discount via link |
-| 1-Step RWA | $5K | $39 | - | - | No code required — discount via link |
-| 1-Step RWA | $10K | $79 | - | - | No code required — discount via link |
-| 1-Step RWA | $25K | $179 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Instant Funding | $5K | $167 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
+| Instant Funding | $10K | $337 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
+| Instant Funding | $25K | $767 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
+| 1 Step Unlimited | $5K | $47 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
+| 1 Step Unlimited | $10K | $92 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
+| 1 Step Unlimited | $25K | $237 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
+| 1 Step Pro | $5K | $35 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
+| 1 Step Pro | $10K | $69 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
+| 1 Step Pro | $25K | $157 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
+| 1 Step Turbo | $5K | $19 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
+| 1 Step Turbo | $10K | $49 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
+| 1 Step Turbo | $25K | $119 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
+| 1-Step RWA | $5K | $39 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
+| 1-Step RWA | $10K | $79 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
+| 1-Step RWA | $25K | $179 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
 
-## Deals (last 2 months, newest first)
+### Iceberg evaluation rules by program
 
-- No deals published for Iceberg yet. New promotions appear here first — check back soon.
+- **Instant Funding (e.g. $5K)**
+  - Challenge Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% · type Not published on official site · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On demand (1%–5% of initial balance) · Leverage: Not published on official site · Consistency: Not published on official site · Payout Cap: 5% per request
+- **1 Step Unlimited (e.g. $5K)**
+  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% · type Not published on official site · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On demand (1%–5% of initial balance) · Leverage: Not published on official site · Consistency: Not published on official site · Payout Cap: 5% per request
+- **1 Step Pro (e.g. $5K)**
+  - Challenge Rules: Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% · type Not published on official site · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On demand (1%–5% of initial balance) · Leverage: Not published on official site · Consistency: Not published on official site · Payout Cap: 5% per request
+- **1 Step Turbo (e.g. $5K)**
+  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown: 8% · type Not published on official site · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On demand (1%–5% of initial balance) · Leverage: Not published on official site · Consistency: Not published on official site · Payout Cap: 5% per request
+- **1-Step RWA (e.g. $5K)**
+  - Challenge Rules: Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 5% · type Not published on official site · Min Trading Days: Not published on official site · Profit Split: 80% · First Payout: On demand · Leverage: Up to 20x gross exposure · Consistency: Not published on official site · Payout Cap: Not published on official site
+
+## Iceberg active promotions & deal ledger
+
+- Full Iceberg campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/iceberg/ (markdown mirror: https://propfirmdiscount.com/deals/iceberg/md)

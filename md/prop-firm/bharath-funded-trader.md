@@ -1,45 +1,58 @@
-# Bharath Funded Trader Discount Code
+# Bharath Funded Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Bharath Funded Trader has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Bharath Funded Trader is built for Indian index-options traders, with simulated Instant, 1-Step and 2-Step accounts denominated in rupees for NIFTY, BANKNIFTY and SENSEX. This profile sets out company information, contact details, trader reviews and regular fees by account type and size, alongside per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Bharath Funded Trader deals page.
 
-> Bharath Funded Trader is built for Indian index-options traders, with simulated Instant, 1-Step and 2-Step accounts denominated in rupees for NIFTY, BANKNIFTY and SENSEX. This profile sets out company information, contact details, trader reviews and regular fees by account type and size, alongside per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Bharath Funded Trader deals page.
+> **Official Bharath Funded Trader Registration & Active Offers:** https://propfirmdiscount.com/go/bharath-funded-trader
 
 - Prop firm: Bharath Funded Trader
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/bharath-funded-trader
 - Deal last verified: none yet
 - Official web: bharathfundedtrader.com
 - Market type: Futures
-- Active deal url: https://propfirmdiscount.com/go/bharath-funded-trader
-- Firm page: https://propfirmdiscount.com/prop-firm/bharath-funded-trader/
-- Deals hub: https://propfirmdiscount.com/deals/bharath-funded-trader/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/bharath-funded-trader/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/bharath-funded-trader/ (markdown: https://propfirmdiscount.com/deals/bharath-funded-trader/md)
 
-## Bharath Funded Trader challenge account pricing
+## Bharath Funded Trader challenge pricing & trading rules
 
-Compare every Bharath Funded Trader challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Bharath Funded Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/bharath-funded-trader.
 
 The pricing table covers 19 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant | ₹1L | $6,000 | - | - | No code required — discount via link |
-| Instant | ₹2L | $10,000 | - | - | No code required — discount via link |
-| Instant | ₹5L | $17,999 | - | - | No code required — discount via link |
-| Instant | ₹10L | $29,000 | - | - | No code required — discount via link |
-| Instant | ₹25L | $50,000 | - | - | No code required — discount via link |
-| Instant | ₹50L | $95,000 | - | - | No code required — discount via link |
-| 1-Step | ₹1L | $4,600 | - | - | No code required — discount via link |
-| 1-Step | ₹2L | $7,600 | - | - | No code required — discount via link |
-| 1-Step | ₹5L | $12,600 | - | - | No code required — discount via link |
-| 1-Step | ₹10L | $19,600 | - | - | No code required — discount via link |
-| 1-Step | ₹25L | $35,000 | - | - | No code required — discount via link |
-| 1-Step | ₹50L | $64,999 | - | - | No code required — discount via link |
-| 2-Step | ₹1L | $3,000 | - | - | No code required — discount via link |
-| 2-Step | ₹2L | $5,000 | - | - | No code required — discount via link |
-| 2-Step | ₹5L | $8,000 | - | - | No code required — discount via link |
-| 2-Step | ₹10L | $13,000 | - | - | No code required — discount via link |
-| 2-Step | ₹25L | $22,000 | - | - | No code required — discount via link |
-| 2-Step | ₹50L | $35,999 | - | - | No code required — discount via link |
-| 2-Step | ₹100L | $69,999 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Instant | ₹1L | $6,000 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| Instant | ₹2L | $10,000 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| Instant | ₹5L | $17,999 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| Instant | ₹10L | $29,000 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| Instant | ₹25L | $50,000 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| Instant | ₹50L | $95,000 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| 1-Step | ₹1L | $4,600 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| 1-Step | ₹2L | $7,600 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| 1-Step | ₹5L | $12,600 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| 1-Step | ₹10L | $19,600 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| 1-Step | ₹25L | $35,000 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| 1-Step | ₹50L | $64,999 | - | - | No code required — discount via link | Prices in INR (₹). One-Time Payment. No Activation Fee |
+| 2-Step | ₹1L | $3,000 | - | - | No code required — discount via link | Prices in INR (₹). ₹100L = ₹1Cr. One-Time Payment. No Activation Fee |
+| 2-Step | ₹2L | $5,000 | - | - | No code required — discount via link | Prices in INR (₹). ₹100L = ₹1Cr. One-Time Payment. No Activation Fee |
+| 2-Step | ₹5L | $8,000 | - | - | No code required — discount via link | Prices in INR (₹). ₹100L = ₹1Cr. One-Time Payment. No Activation Fee |
+| 2-Step | ₹10L | $13,000 | - | - | No code required — discount via link | Prices in INR (₹). ₹100L = ₹1Cr. One-Time Payment. No Activation Fee |
+| 2-Step | ₹25L | $22,000 | - | - | No code required — discount via link | Prices in INR (₹). ₹100L = ₹1Cr. One-Time Payment. No Activation Fee |
+| 2-Step | ₹50L | $35,999 | - | - | No code required — discount via link | Prices in INR (₹). ₹100L = ₹1Cr. One-Time Payment. No Activation Fee |
+| 2-Step | ₹100L | $69,999 | - | - | No code required — discount via link | Prices in INR (₹). ₹100L = ₹1Cr. One-Time Payment. No Activation Fee |
 
-## Deals (last 2 months, newest first)
+### Bharath Funded Trader evaluation rules by program
 
-- No deals published for Bharath Funded Trader yet. New promotions appear here first — check back soon.
+- **Instant (e.g. ₹1L)**
+  - Performance Rules: Profit Target: 5% · Daily Drawdown: 3% (resets daily) · Max Drawdown: 6% trailing (from peak) · Min Trading Days: 5 days · Consistency: Best Day ≤30% of total profits · Profit Split: 80% · First Payout: Every 14 days · Payout Cap: 10% of account size
+- **1-Step (e.g. ₹1L)**
+  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 10% trailing (from peak) · Min Trading Days: 5 days
+  - Performance Rules: Profit Target: None · Daily Drawdown: 4% (resets daily) · Max Drawdown: 10% trailing (from peak) · Consistency: None · Profit Split: 80% · First Payout: Every 14 days · Payout Cap: 10% of account size
+- **2-Step (e.g. ₹1L)**
+  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 10% trailing (from peak) · Min Trading Days: 5 days
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 10% trailing (from peak) · Min Trading Days: 5 days
+  - Performance Rules: Profit Target: None · Daily Drawdown: 4% (resets daily) · Max Drawdown: 10% trailing (from peak) · Consistency: None · Profit Split: 80% · First Payout: Every 14 days · Payout Cap: 10% of account size
+
+## Bharath Funded Trader active promotions & deal ledger
+
+- Full Bharath Funded Trader campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bharath-funded-trader/ (markdown mirror: https://propfirmdiscount.com/deals/bharath-funded-trader/md)

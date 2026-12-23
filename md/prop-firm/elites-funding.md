@@ -1,39 +1,52 @@
-# Elites Funding Discount Code
+# Elites Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Elites Funding has no discount code or deal listed right now — we track the firm and publish its first promotion as soon as one goes live.
+Elites Funding is profiled here with company information, contact details, trader reviews and official regular fees across its Forex/CFD account range. Standard 2-Step and Express 1-Step evaluations sit beside the Instant Skip Eval route, letting traders compare entry fee by account size against profit target, drawdown, consistency and payout rules for the structure they prefer. Any deal history sits on the separate Elites Funding deals page.
 
-> Elites Funding is profiled here with company information, contact details, trader reviews and official regular fees across its Forex/CFD account range. Standard 2-Step and Express 1-Step evaluations sit beside the Instant Skip Eval route, letting traders compare entry fee by account size against profit target, drawdown, consistency and payout rules for the structure they prefer. Any deal history sits on the separate Elites Funding deals page.
+> **Official Elites Funding Registration & Active Offers:** https://propfirmdiscount.com/go/elitesfunding
 
 - Prop firm: Elites Funding
+- Status: Inactive Prop Firm (6+ months without new promos)
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/elitesfunding
 - Deal last verified: none yet
 - Official web: elitesfunding.com
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/elitesfunding
-- Firm page: https://propfirmdiscount.com/prop-firm/elites-funding/
-- Deals hub: https://propfirmdiscount.com/deals/elites-funding/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/elites-funding/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/elites-funding/ (markdown: https://propfirmdiscount.com/deals/elites-funding/md)
 
-## Elites Funding challenge account pricing
+## Elites Funding challenge pricing & trading rules
 
-Compare every Elites Funding challenge side by side — match the account size to your capital and strategy, then start trading in minutes.
+Compare every Elites Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/elitesfunding.
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Standard 2-Step | $10K | $95 | - | - | No code required — discount via link |
-| Standard 2-Step | $25K | $209 | - | - | No code required — discount via link |
-| Standard 2-Step | $50K | $299 | - | - | No code required — discount via link |
-| Standard 2-Step | $100K | $499 | - | - | No code required — discount via link |
-| Standard 2-Step | $200K | $949 | - | - | No code required — discount via link |
-| Express 1-Step | $10K | $105 | - | - | No code required — discount via link |
-| Express 1-Step | $25K | $239 | - | - | No code required — discount via link |
-| Express 1-Step | $50K | $349 | - | - | No code required — discount via link |
-| Express 1-Step | $100K | $569 | - | - | No code required — discount via link |
-| Express 1-Step | $200K | $1,090 | - | - | No code required — discount via link |
-| Instant Skip Eval | $10K | $157 | - | - | No code required — discount via link |
-| Instant Skip Eval | $25K | $359 | - | - | No code required — discount via link |
-| Instant Skip Eval | $50K | $525 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| Standard 2-Step | $10K | $95 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $25K | $209 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $200K | $949 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $10K | $105 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $25K | $239 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $50K | $349 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $100K | $569 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $200K | $1,090 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant Skip Eval | $10K | $157 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant Skip Eval | $25K | $359 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant Skip Eval | $50K | $525 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
-## Deals (last 2 months, newest first)
+### Elites Funding evaluation rules by program
 
-- No deals published for Elites Funding yet. New promotions appear here first — check back soon.
+- **Standard 2-Step (e.g. $10K)**
+  - Phase 1: Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 5 days · Leverage: 1:100
+  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 5 days · Leverage: 1:100
+  - Performance: Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 10 days · Consistency: 30% · Profit Split: 80% (up to 95%) · First Payout: On-demand after 10 trading days · Leverage: 1:100
+- **Express 1-Step (e.g. $10K)**
+  - Phase 1: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 5 days · Leverage: 1:100
+  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 10 days · Consistency: 30% · Profit Split: 80% (up to 95%) · First Payout: On-demand after 10 trading days · Leverage: 1:100
+- **Instant Skip Eval (e.g. $10K)**
+  - Performance: Daily Drawdown: 3% (trailing) · Max Drawdown: 5% (trailing) · Min Trading Days: 10 days · Consistency: 30% · Profit Split: 80% (up to 95%) · First Payout: On-demand after 10 trading days · Leverage: 1:50
+
+## Elites Funding active promotions & deal ledger
+
+- Full Elites Funding campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/elites-funding/ (markdown mirror: https://propfirmdiscount.com/deals/elites-funding/md)

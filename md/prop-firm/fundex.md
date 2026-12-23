@@ -1,67 +1,46 @@
-# Fundex Discount Code
+# Fundex Profile, Challenge Rules, Fees & Trader Reviews
 
-Browse 4 tracked Fundex promotions with promo codes — including discount code PFD for 10% off (checked in December 2026). Compare eligible deals and calculate estimated savings below.
+A single evaluation route keeps this Fundex profile focused: company information, contact details and trader reviews, plus regular fees by account size for the 2-Step Classic challenge. Forex/CFD traders can weigh the entry fee directly against profit target, drawdown, consistency, profit split and payout rules, with the firm's live-market, on-chain verification positioning explained in the profile. Current deals and discount codes are listed on the separate Fundex deals page.
 
-> A single evaluation route keeps this Fundex profile focused: company information, contact details and trader reviews, plus regular fees by account size for the 2-Step Classic challenge. Forex/CFD traders can weigh the entry fee directly against profit target, drawdown, consistency, profit split and payout rules, with the firm's live-market, on-chain verification positioning explained in the profile. Current deals and discount codes are listed on the separate Fundex deals page.
+> **Verified Fundex Discount Code:** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundex.
 
-- Discount code: PFD
-- Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Code validity: standing code — no start date and no end date. It is not a limited-time campaign.
 - Prop firm: Fundex
+- Status: Active Prop Firm
+- Standing discount code: PFD
+- Discount: 10% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
+- Claim discount / official checkout url: https://propfirmdiscount.com/go/fundex
 - Deal last verified: 2026-10-09
 - Trustpilot score: 2.9/5 (41 reviews)
 - Official web: fundex.gg
 - Address: United States
 - Market type: Forex/CFD
-- Active deal url: https://propfirmdiscount.com/go/fundex
-- Firm page: https://propfirmdiscount.com/prop-firm/fundex/
-- Deals hub: https://propfirmdiscount.com/deals/fundex/
+- Firm overview page: https://propfirmdiscount.com/prop-firm/fundex/
+- Deals & promo codes hub: https://propfirmdiscount.com/deals/fundex/ (markdown: https://propfirmdiscount.com/deals/fundex/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Fundex challenge account pricing
+## Fundex challenge pricing & trading rules
 
-The Fundex discount code PFD offers 10% off eligible accounts. Select your account type and size below to view the discounted price.
+The Fundex discount code PFD offers 10% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundex.
 
 The pricing table covers 5 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 2-Step Classic | $10K | $89 | $80.10 | 10% off | PFD |
-| 2-Step Classic | $25K | $259 | $233.10 | 10% off | PFD |
-| 2-Step Classic | $50K | $359 | $323.10 | 10% off | PFD |
-| 2-Step Classic | $100K | $529 | $476.10 | 10% off | PFD |
-| 2-Step Classic | $200K | $1,139 | $1,025.10 | 10% off | PFD |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 2-Step Classic | $10K | $89 | $80.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $25K | $259 | $233.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $50K | $359 | $323.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $100K | $529 | $476.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $200K | $1,139 | $1,025.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
 
-## Most recent deal (ended): Fundex 20% Off 1-Step Evaluation Accounts
+### Fundex evaluation rules by program
 
-- Deal last verified: 2026-10-09
-- Deal ends: Ended
-- Discount: 20% Off
-- Applied to: 1-Step Evaluation, 100K Account, Coupon
-- Deal url: https://propfirmdiscount.com/deals/fundex/fundex-20-off-1-step-evaluation/
+- **2-Step Classic (e.g. $100K)**
+  - Phase 1 Rules: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 5 · Consistency: None · Profit Split: 70% · First Payout: Instant on-demand · Payout Cap: None · Leverage: FX 1:16 \| Metals 1:4 \| BTC/ETH 1:4 \| Other Crypto 1:2
+  - Phase 2 Rules: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 5 · Consistency: None · Profit Split: 70% · First Payout: Instant on-demand · Payout Cap: None · Leverage: FX 1:16 \| Metals 1:4 \| BTC/ETH 1:4 \| Other Crypto 1:2
+  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 70% · First Payout: Instant on-demand · Payout Cap: None · Leverage: FX 1:16 \| Metals 1:4 \| BTC/ETH 1:4 \| Other Crypto 1:2
 
-## Fundex deal FAQ
+## Fundex active promotions & deal ledger
 
-**What discount does Fundex offer in this promotion?**
-
-The current campaign provides a 20% reduction on the upfront cost of 1-Step evaluation accounts. It does not modify any trading rules.
-
-**Which account types are eligible for the fee reduction?**
-
-The offer specifically targets the 1-Step evaluation models, including the $100K account size highlighted in the promotional materials.
-
-**Are the daily or maximum drawdown limits changed?**
-
-No, the parameters remain exactly the same. The daily loss limit stays at 3% and the maximum static drawdown remains firmly at 6%.
-
-**Does the profit target decrease with this promotion?**
-
-The profit target does not change. Traders must still reach the standard 10% profit target to successfully pass the 1-Step evaluation.
-
-**Is this a permanent price drop or a temporary deal?**
-
-This is an active promotion applied at checkout to reduce the initial purchase price, while the firm's standard base pricing structure remains the same.
-
-## Deals (last 2 months, newest first)
-
-- No deal published in the last 2 months. Check back soon for new promotions.
+- Evergreen standing code: **PFD** (10% off) — claim at https://propfirmdiscount.com/go/fundex
+- Full Fundex campaign history (4 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundex/ (markdown mirror: https://propfirmdiscount.com/deals/fundex/md)
