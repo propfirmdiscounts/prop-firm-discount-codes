@@ -64,4 +64,4 @@ The pricing table covers 14 account options across the Futures market. Prices sh
 
 ## Elite Trader Funding active promotions & deal ledger
 
-- Full Elite Trader Funding campaign history (72 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/elite-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/elite-trader-funding/md)
+- Full Elite Trader Funding campaign history (73 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/elite-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/elite-trader-funding/md)

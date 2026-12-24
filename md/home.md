@@ -17,9 +17,9 @@ As of 2026-12-23, the biggest prop firm offers this month: 70% OFF with code PFD
 | 5 | Finotive Futures | Christmas | - | 70% | Ends Jan 1, 2027 | Futures | https://propfirmdiscount.com/go/finotivefutures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
 | 6 | Finotive Funding | - | PFDC | 65% | Ends Dec 23, 2026 | Forex/CFD | https://propfirmdiscount.com/go/finotivefunding | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | 7 | FundedSquad | Christmas | - | 65% | Ends Dec 31, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/go/fundedsquad | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
-| 8 | FTUK | - | - | 60% | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/go/ftuk | https://propfirmdiscount.com/prop-firm/ftuk/ |
-| 9 | WSFunded | Christmas | - | 60% | Ends Dec 24, 2026 | Forex/CFD, Futures | https://propfirmdiscount.com/go/wsfunded | https://propfirmdiscount.com/prop-firm/wsfunded/ |
-| 10 | OFP Funding | Christmas | - | 60% | Ends Jan 4, 2027 | Forex/CFD | https://propfirmdiscount.com/go/ofpfunding | https://propfirmdiscount.com/prop-firm/ofp-funding/ |
+| 8 | Sure Leverage Funding | Christmas | - | 62% | Limited time | Forex/CFD, Perps | https://propfirmdiscount.com/go/sureleverage | https://propfirmdiscount.com/prop-firm/sure-leverage-funding/ |
+| 9 | FTUK | - | - | 60% | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/go/ftuk | https://propfirmdiscount.com/prop-firm/ftuk/ |
+| 10 | WSFunded | Christmas | - | 60% | Ends Dec 24, 2026 | Forex/CFD, Futures | https://propfirmdiscount.com/go/wsfunded | https://propfirmdiscount.com/prop-firm/wsfunded/ |
 
 ## Best Active & Exclusive Prop Firm Discount Code
 
@@ -63,6 +63,7 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-23 | PipFarm | PipFarm Rank Free Upgrades and 30-Day Pause | Free Rank Upgrades | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/ |
 | 2026-12-23 | PipFarm | PipFarm $20K Instant Account for $25 Christmas | $20K Instant for $25 | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/ |
 | 2026-12-23 | Sure Leverage Funding | Sure Leverage Funding 62% Off Instant Zero Day 10 | 62% Off | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-day-10-62-off-instant-zero/ |
 | 2026-12-23 | Goat Funded Trader | Goat Funded Trader Wrapped All 4 Accounts $49 | All 4 Accounts $49 | No Code Required | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/ |
@@ -87,9 +88,8 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-23 | FundedNext | FundedNext Christmas 20% Off CFD Challenges | 20% Off | PFDC | https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/ |
 | 2026-12-23 | AquaFunded | AquaFunded Perps Launch 40% Off Founding Entry | 40% Off | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/ |
 | 2026-12-22 | Funded Elite | Funded Elite Christmas 35% Off Free Retry Accounts | 35% Off | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/ |
+| 2026-12-22 | Upcomers | Upcomers Christmas 92% Off $50K to $2M Accounts | 92% Off | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-92-off-50k-200k-2m/ |
 | 2026-12-22 | We Get Funded | We Get Funded Christmas Buy 1 Get 3 Free Challenges | Buy 1 Get 3 Free | - | https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/ |
 | 2026-12-22 | Upcomers | Upcomers Christmas CFD Up to 10% Cheaper on Trust | 10% Off | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-cfd-up-to-10-cheaper-trust/ |
 | 2026-12-22 | WSFunded | WSFunded Christmas Booster 60% Off 2.5K to 25K | 60% Off | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-christmas-booster-60-off-25k/ |
 | 2026-12-22 | BluSky Trading | BluSky Trading Christmas Launch From $39, Propel $100 | Launch From $39 | - | https://propfirmdiscount.com/deals/blusky-trading/blusky-trading-christmas-launch-39-propel-100/ |
-| 2026-12-22 | Dominion Funding | Dominion Funding Christmas 25% Off Instant and Steps | 25% Off | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/ |
-| 2026-12-22 | BrightFunded | BrightFunded Christmas 35% Off CFD Challenges | 35% Off | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-35-off-cfd-challenges/ |

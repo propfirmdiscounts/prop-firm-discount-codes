@@ -45,13 +45,13 @@ The pricing table covers 14 account options across the Forex/CFD market. Prices 
 ### SabioTrade evaluation rules by program
 
 - **Single Accounts (e.g. $50K)**
-  - Challenge: Profit Target: $5,000 · Daily Drawdown: $2,500 · Max Drawdown: $3,000 (Trailing) · Min Trading Days: None · Consistency: 55%
+  - Challenge: Profit Target: $5,000 · Daily Drawdown: $2,500 · Max Drawdown: $3,000 (Trailing) · Min Trading Days: None · Consistency: 55% of profit target
   - Performance: Daily Drawdown: $2,500 · Max Drawdown: $3,000 (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On request · Leverage: 1:30
 - **Day Trading (e.g. $35K)**
-  - Challenge: Profit Target: $4,200 · Daily Drawdown: $1,400 · Max Drawdown: $1,750 (Trailing) · Min Trading Days: None · Consistency: 55%
+  - Challenge: Profit Target: $4,200 · Daily Drawdown: $1,400 · Max Drawdown: $1,750 (Trailing) · Min Trading Days: None · Consistency: 55% of profit target
   - Performance: Daily Drawdown: $1,400 · Max Drawdown: $1,750 (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 90% · First Payout: On request · Leverage: 1:100
 - **PRO (e.g. $20K (pro 3))**
-  - Challenge: Profit Target: $2,000 · Daily Drawdown: $1,000 · Max Drawdown: $1,200 (Trailing) · Min Trading Days: None · Consistency: 55%
+  - Challenge: Profit Target: $2,000 · Daily Drawdown: $1,000 · Max Drawdown: $1,200 (Trailing) · Min Trading Days: None · Consistency: 55% of profit target
   - Performance: Daily Drawdown: $1,000 · Max Drawdown: $1,200 (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On request · Leverage: 1:30
 
 ## SabioTrade active promotions & deal ledger

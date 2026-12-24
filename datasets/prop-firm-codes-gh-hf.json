@@ -742,8 +742,8 @@
             "post_url": "https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/"
         },
         "deal_count": {
-            "total": 3,
-            "this_year": 1,
+            "total": 4,
+            "this_year": 2,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/the5ers",
@@ -1593,21 +1593,21 @@
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13865,
-            "title": "Every Evaluation At 40% Off",
-            "offer_type": "coupon",
-            "discount_value": "40%",
+            "deal_id": 14173,
+            "title": "Access Evaluation for $5",
+            "offer_type": "deal",
+            "discount_value": "Only $5",
             "scope": [
-                "Every Evaluation"
+                "Atlas Access Evaluation, No Consistency Rule In The Evaluation"
             ],
-            "date_published": "2026-12-15",
-            "date_exp": "2026-12-24",
+            "date_published": "2026-12-17",
+            "date_exp": "Limited time",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/"
+            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/"
         },
         "deal_count": {
-            "total": 49,
-            "this_year": 24,
+            "total": 50,
+            "this_year": 25,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/atlasfunded",

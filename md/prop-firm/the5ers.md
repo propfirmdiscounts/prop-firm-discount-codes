@@ -91,4 +91,4 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 - Evergreen standing code: **NKY03MTJGM** (5% off) — claim at https://propfirmdiscount.com/go/the5ers
 - Latest live campaign: [The5ers $50K Winter Plan 20% Off Christmas Sale](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/) — 20% Off (ends: Limited time)
-- Full The5ers campaign history (3 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the5ers/ (markdown mirror: https://propfirmdiscount.com/deals/the5ers/md)
+- Full The5ers campaign history (4 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the5ers/ (markdown mirror: https://propfirmdiscount.com/deals/the5ers/md)

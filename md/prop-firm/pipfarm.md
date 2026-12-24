@@ -76,5 +76,5 @@ The pricing table covers 30 account options across Forex/CFD and Perps markets. 
 
 ## PipFarm active promotions & deal ledger
 
-- Latest live campaign: [PipFarm $20K Instant Account for $25 Christmas](https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/) — $20K Instant for $25 (ends: Limited time)
-- Full PipFarm campaign history (80 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pipfarm/ (markdown mirror: https://propfirmdiscount.com/deals/pipfarm/md)
+- Latest live campaign: [PipFarm Rank Free Upgrades and 30-Day Pause](https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/) — Free Rank Upgrades (ends: Limited time)
+- Full PipFarm campaign history (81 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pipfarm/ (markdown mirror: https://propfirmdiscount.com/deals/pipfarm/md)

@@ -81,9 +81,9 @@ The pricing table covers 100 account options across Forex/CFD, Futures, Perps an
 | Futures | GOAT Daily | $50K | $198 | $89.10 | 55% off | CSV | One-Time Payment. No Activation Fee. |
 | Futures | GOAT Daily | $100K | $318 | $143.10 | 55% off | CSV | One-Time Payment. No Activation Fee. |
 | Futures | GOAT Daily | $150K | $458 | $206.10 | 55% off | CSV | One-Time Payment. No Activation Fee. |
-| Futures | Flex | $50K | $178 | $80.10 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None). One-Time Payment. No Activation Fee. |
-| Futures | Flex | $100K | $316 | $142.20 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None). One-Time Payment. No Activation Fee. |
-| Futures | Flex | $150K | $464 | $208.80 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None). One-Time Payment. No Activation Fee. |
+| Futures | Flex | $50K | $178 | $80.10 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) · 40% consistency (default) · 50% consistency optional at checkout (+$8 / +$15 / +$24 for $50K / $100K / $150K). One-Time Payment. No Activation Fee. |
+| Futures | Flex | $100K | $316 | $142.20 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) · 40% consistency (default) · 50% consistency optional at checkout (+$8 / +$15 / +$24 for $50K / $100K / $150K). One-Time Payment. No Activation Fee. |
+| Futures | Flex | $150K | $464 | $208.80 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) · 40% consistency (default) · 50% consistency optional at checkout (+$8 / +$15 / +$24 for $50K / $100K / $150K). One-Time Payment. No Activation Fee. |
 | Futures | EOD | $50K | $155 | $69.75 | 55% off | CSV | Prices shown for the 50% consistency option. One-Time Payment. No Activation Fee. |
 | Futures | EOD | $100K | $297 | $133.65 | 55% off | CSV | Prices shown for the 50% consistency option. One-Time Payment. No Activation Fee. |
 | Futures | EOD | $150K | $416 | $187.20 | 55% off | CSV | Prices shown for the 50% consistency option. One-Time Payment. No Activation Fee. |
@@ -158,7 +158,7 @@ The pricing table covers 100 account options across Forex/CFD, Futures, Perps an
   - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $500 · Max Drawdown: $1,000 EOD Trailing · Min Trading Days: No minimum · Consistency Rule: 40%
   - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,000 Trailing (Intraday) · Min Trading Days: None · Consistency Rule: No · Profit Split: 80% · First Payout: Daily (every 24 hours) · Payout Cap: $650
 - **Futures — Flex (e.g. $50K)**
-  - Challenge Rules: Profit Target: $3,000 · Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 50%
+  - Challenge Rules: Profit Target: $3,000 · Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 40%
   - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 5 winning days (min $250 profit/day) · Consistency Rule: No · Profit Split: 80% · First Payout: Payout window (5th-8th & 20th-23rd) · Payout Cap: $2,000
 - **Futures — EOD (e.g. $50K)**
   - Challenge Rules: Profit Target: $3,000 · Daily Drawdown: $1,250 · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: No minimum · Consistency Rule: 50%

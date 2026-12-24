@@ -10,7 +10,7 @@ Spanning Forex/CFD and futures, Atlas Funded is profiled here with company infor
 - Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/atlasfunded
-- Deal last verified: 2026-12-15
+- Deal last verified: 2026-12-17
 - Trustpilot score: 3.8/5 (2559 reviews)
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
@@ -109,5 +109,5 @@ The pricing table covers 48 account options across Forex/CFD and Futures markets
 ## Atlas Funded active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/atlasfunded
-- Latest live campaign: [Atlas Funded Advent Gift 40% Off Evaluations](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-advent-gift-40-off-evaluations/) — 40% Off (ends: 2026-12-24)
-- Full Atlas Funded campaign history (49 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atlas-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atlas-funded/md)
+- Latest live campaign: [Atlas Funded Access Evaluation for $5](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/) — Only $5 (ends: Limited time)
+- Full Atlas Funded campaign history (50 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atlas-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atlas-funded/md)

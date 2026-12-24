@@ -1,13 +1,14 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 310 listings from 85 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 316 listings from 86 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
-As of 2026-12-23, the biggest offers this month: 80% OFF at Hola Prime, 80% OFF at IQ Capital, and 80% OFF at IQ Capital.
+As of 2026-12-23, the biggest offers this month: 92% OFF at Upcomers, 80% OFF at Hola Prime, and 80% OFF at IQ Capital.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | PipFarm | PipFarm Rank Free Upgrades and 30-Day Pause | Free Rank Upgrades | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/ |
 | 2026-12-23 | PipFarm | PipFarm $20K Instant Account for $25 Christmas | $20K Instant for $25 | Limited time | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/ |
 | 2026-12-23 | Sure Leverage Funding | Sure Leverage Funding 62% Off Instant Zero Day 10 | 62% OFF | Limited time | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-day-10-62-off-instant-zero/ |
 | 2026-12-23 | Goat Funded Trader | Goat Funded Trader Wrapped All 4 Accounts $49 | All 4 Accounts $49 | Limited time | No Code Required | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/ |
@@ -21,6 +22,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-23 | Hola Prime | Hola Prime 1-Step Fly Up to 80% Profit Split | 80% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-1-step-fly-up-to-80-profit-split/ |
 | 2026-12-23 | IQ Capital | IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off | 80% OFF | 2026-12-23 | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/ |
 | 2026-12-23 | AquaFunded | AquaFunded Perps Launch 40% Off Founding Entry | 40% OFF | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/ |
+| 2026-12-22 | Upcomers | Upcomers Christmas 92% Off $50K to $2M Accounts | 92% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-92-off-50k-200k-2m/ |
 | 2026-12-22 | WSFunded | WSFunded Giveaway 10 x $10K Accounts | 10 x $10K Giveaway | Limited time | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-giveaway-10-x-10k-accounts/ |
 | 2026-12-22 | IQ Capital | IQ Capital Christmas 80% Off Instant Advent Deal | 80% OFF | 2026-12-22 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/ |
 | 2026-12-22 | Tradeify | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 (ended) | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
@@ -35,9 +37,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-19 | Blueberry Funded | Blueberry Funded Christmas Scratch Card Up to 50% Off | 50% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-christmas-scratch-card-up-to-50-off/ |
 | 2026-12-19 | Lark Funding | Lark Funding Beta $100K Account $329 One-Time | Only $329 | Limited time | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-beta-100k-account-329-one-time/ |
 | 2026-12-19 | TenTrade | TenTrade Christmas 25% Off All Funded Accounts | 25% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/tentrade/tentrade-christmas-25-off-funded-accounts/ |
-| 2026-12-18 | FXIFY | FXIFY Pass Now, Pay Later From $5 | From $5 Start | Limited time | No Code Required | https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/ |
-| 2026-12-18 | Alpha Futures | Alpha Futures Static OPS 003 From $35 | From $35 | Limited time | No Code Required | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-static-ops-003-from-35/ |
-| 2026-12-17 | Take Profit Trader | Take Profit Trader Advent Free PRO Account Door 1 | Free PRO Account | 2026-12-24 | No Code Required | https://propfirmdiscount.com/deals/take-profit-trader/take-profit-trader-advent-free-pro-account-door-1/ |
+| 2026-12-18 | Upcomers | Upcomers Horizon Futures $100K for $119.90 | Only $119.90 | Limited time | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-horizon-futures-100k-119-90-5-target/ |
 
 ## About this archive
 
