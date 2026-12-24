@@ -1,14 +1,14 @@
 # OFP Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Instant funding is the whole model at OFP Funding, and this page sets out the company profile, contact details and trader reviews before the regular fee table by account type and size. Lite, Classic and Plus accounts cover a broad spread of Forex and CFD account sizes, with drawdown limits, consistency requirements, profit split and payout terms listed per plan so the cost of skipping an evaluation is clear. Current deals and discount codes are listed on the separate OFP Funding deals page.
-
 > **Official OFP Funding Registration & Active Offers:** https://propfirmdiscount.com/go/ofpfunding
+
+Instant funding is the whole model at OFP Funding, and this page sets out the company profile, contact details and trader reviews before the regular fee table by account type and size. Lite, Classic and Plus accounts cover a broad spread of Forex and CFD account sizes, with drawdown limits, consistency requirements, profit split and payout terms listed per plan so the cost of skipping an evaluation is clear. Current deals and discount codes are listed on the separate OFP Funding deals page.
 
 - Prop firm: OFP Funding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ofpfunding
 - Deal last verified: 2026-12-21
-- Trustpilot score: 2.2/5 (4479 reviews)
+- Trustpilot score: 2.2/5 (4483 reviews)
 - Official web: ofpfunding.com
 - Email: support@ofpfunding.com
 - Address: United Kingdom

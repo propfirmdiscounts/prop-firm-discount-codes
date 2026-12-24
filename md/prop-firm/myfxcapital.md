@@ -1,8 +1,8 @@
 # MyFxCapital Profile, Challenge Rules, Fees & Trader Reviews
 
-MyFxCapital built its name on a two-step evaluation system with Direct Funding accounts for experienced traders, and this profile gathers its company information, contact details and trader reviews. No regular fee table or per-plan rules are currently listed here, so Forex/CFD traders should confirm entry fee, drawdown, profit split and payout terms on the official site. Check the separate MyFxCapital deals page for whether anything is currently tracked.
-
 > **Official MyFxCapital Registration & Active Offers:** https://propfirmdiscount.com/go/myfxcapital
+
+MyFxCapital built its name on a two-step evaluation system with Direct Funding accounts for experienced traders, and this profile gathers its company information, contact details and trader reviews. No regular fee table or per-plan rules are currently listed here, so Forex/CFD traders should confirm entry fee, drawdown, profit split and payout terms on the official site. Check the separate MyFxCapital deals page for whether anything is currently tracked.
 
 - Prop firm: MyFxCapital
 - Status: Inactive Prop Firm (6+ months without new promos)

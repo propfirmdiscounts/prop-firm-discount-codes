@@ -1,8 +1,8 @@
 # Starfunded Profile, Challenge Rules, Fees & Trader Reviews
 
-Starfunded's 1-Step and 2-Step challenges sit beside a broad Instant Funding range on this profile, with regular fees listed by account type and size. Company information and trader reviews frame the pricing, while per-plan profit target, drawdown, profit split and payout rules help weigh evaluation against instant access across forex, indices, crypto, commodities and metals. Any deal history sits on the separate Starfunded deals page.
-
 > **Official Starfunded Registration & Active Offers:** https://propfirmdiscount.com/go/starfunded
+
+Starfunded's 1-Step and 2-Step challenges sit beside a broad Instant Funding range on this profile, with regular fees listed by account type and size. Company information and trader reviews frame the pricing, while per-plan profit target, drawdown, profit split and payout rules help weigh evaluation against instant access across forex, indices, crypto, commodities and metals. Any deal history sits on the separate Starfunded deals page.
 
 - Prop firm: Starfunded
 - Status: Inactive Prop Firm (6+ months without new promos)

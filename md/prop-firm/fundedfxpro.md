@@ -1,8 +1,8 @@
 # FundedFXPro Profile, Challenge Rules, Fees & Trader Reviews
 
-FundedFXPro is aimed at manual Forex/CFD traders, and this profile sets out company information, contact details and trader reviews around its core evaluation. Regular fees by account size cover the standard 2-Step Challenge, whose no-time-limit structure is paired with profit target, drawdown, consistency and payout rules beside the pricing for each tier. Any deal history sits on the separate FundedFXPro deals page.
-
 > **Official FundedFXPro Registration & Active Offers:** https://propfirmdiscount.com/go/fundedfxpro
+
+FundedFXPro is aimed at manual Forex/CFD traders, and this profile sets out company information, contact details and trader reviews around its core evaluation. Regular fees by account size cover the standard 2-Step Challenge, whose no-time-limit structure is paired with profit target, drawdown, consistency and payout rules beside the pricing for each tier. Any deal history sits on the separate FundedFXPro deals page.
 
 - Prop firm: FundedFXPro
 - Status: Inactive Prop Firm (6+ months without new promos)

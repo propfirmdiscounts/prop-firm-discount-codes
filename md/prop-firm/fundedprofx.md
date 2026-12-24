@@ -1,14 +1,14 @@
 # FundedProFX Profile, Challenge Rules, Fees & Trader Reviews
 
-FundedProFX's profile here combines company information, contact details and trader reviews with regular fees by account type and size across its Forex/CFD range. One Step and Two Step evaluations sit alongside FPFX PRO and FPFX INSTANT accounts, and the rules for each plan cover profit target, drawdown, consistency, profit split and payout terms, helping traders match account structure to trading style. Check the separate FundedProFX deals page for whether anything is currently tracked.
-
 > **Official FundedProFX Registration & Active Offers:** https://propfirmdiscount.com/go/fundedprofx
+
+FundedProFX's profile here combines company information, contact details and trader reviews with regular fees by account type and size across its Forex/CFD range. One Step and Two Step evaluations sit alongside FPFX PRO and FPFX INSTANT accounts, and the rules for each plan cover profit target, drawdown, consistency, profit split and payout terms, helping traders match account structure to trading style. Check the separate FundedProFX deals page for whether anything is currently tracked.
 
 - Prop firm: FundedProFX
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedprofx
 - Deal last verified: 2026-08-10
-- Trustpilot score: 3.2/5 (113 reviews)
+- Trustpilot score: 3.1/5 (110 reviews)
 - Official web: fundedprofx.com
 - Address: 63 Market Street, #22-00 Singapore 048942, Singapore, Singapore, 048942, Singapore
 - Market type: Forex/CFD

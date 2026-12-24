@@ -1,8 +1,8 @@
 # FundedTop Profile, Challenge Rules, Fees & Trader Reviews
 
-FundedTop is recorded here through company information, contact details and trader reviews, with its evaluation platform for beginner and professional traders noted as background. Older records name Quick Hike, Steady Climb and Toppers challenges on a proprietary platform, while current challenge pricing and per-plan rules are not listed, so availability needs official confirmation. Any deal history sits on the separate FundedTop deals page.
-
 > **Official FundedTop Registration & Active Offers:** https://propfirmdiscount.com/go/fundedtop
+
+FundedTop is recorded here through company information, contact details and trader reviews, with its evaluation platform for beginner and professional traders noted as background. Older records name Quick Hike, Steady Climb and Toppers challenges on a proprietary platform, while current challenge pricing and per-plan rules are not listed, so availability needs official confirmation. Any deal history sits on the separate FundedTop deals page.
 
 - Prop firm: FundedTop
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # PolyFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-Crypto and prediction-market traders can compare PolyFunded here through company information, trader reviews and regular fees by market, account type and size. Standard Crypto and Flex challenges cover crypto pairs, while the dedicated Prediction Markets route is built around event contracts, each with per-plan profit target, drawdown and payout rules to weigh before entering. Any deal history sits on the separate PolyFunded deals page.
-
 > **Official PolyFunded Registration & Active Offers:** https://propfirmdiscount.com/go/polyfunded
+
+Crypto and prediction-market traders can compare PolyFunded here through company information, trader reviews and regular fees by market, account type and size. Standard Crypto and Flex challenges cover crypto pairs, while the dedicated Prediction Markets route is built around event contracts, each with per-plan profit target, drawdown and payout rules to weigh before entering. Any deal history sits on the separate PolyFunded deals page.
 
 - Prop firm: PolyFunded
 - Status: Inactive Prop Firm (6+ months without new promos)

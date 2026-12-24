@@ -1,14 +1,14 @@
 # Plutus Trade Base Profile, Challenge Rules, Fees & Trader Reviews
 
-Plutus Trade Base, also known as PTB Funding, is profiled here with company information, contact details and trader reviews ahead of its regular fee table by account type and size. Freedom and Lightning one-step plans, a two-step challenge, Adventure and Instant accounts span forex, crypto and indices, and the per-plan profit target, drawdown and payout rules help traders separate evaluation routes from instant access. Current deals and discount codes are listed on the separate Plutus Trade Base deals page.
-
 > **Official Plutus Trade Base Registration & Active Offers:** https://propfirmdiscount.com/go/plutustradebase
+
+Plutus Trade Base, also known as PTB Funding, is profiled here with company information, contact details and trader reviews ahead of its regular fee table by account type and size. Freedom and Lightning one-step plans, a two-step challenge, Adventure and Instant accounts span forex, crypto and indices, and the per-plan profit target, drawdown and payout rules help traders separate evaluation routes from instant access. Current deals and discount codes are listed on the separate Plutus Trade Base deals page.
 
 - Prop firm: Plutus Trade Base
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/plutustradebase
 - Deal last verified: 2026-12-21
-- Trustpilot score: 3.4/5 (1197 reviews)
+- Trustpilot score: 3.4/5 (1200 reviews)
 - Official web: plutustradebase.com
 - Email: support@plutustradebase.com
 - Address: Cyprus

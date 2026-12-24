@@ -1,8 +1,8 @@
 # Boxcar Trading Profile, Challenge Rules, Fees & Trader Reviews
 
-Boxcar Trading covers futures through BoxcarPrime, BoxcarFlex and BoxcarPayout evaluations plus the straight-to-funded BoxcarFunded route, all on a one-time fee basis with end-of-day drawdown. Company information, contact details and trader reviews sit beside regular fees by account type and size, with profit target, consistency, profit split and payout rules for each route. Any deal history sits on the separate Boxcar Trading deals page.
-
 > **Official Boxcar Trading Registration & Active Offers:** https://propfirmdiscount.com/go/boxcar-trading
+
+Boxcar Trading covers futures through BoxcarPrime, BoxcarFlex and BoxcarPayout evaluations plus the straight-to-funded BoxcarFunded route, all on a one-time fee basis with end-of-day drawdown. Company information, contact details and trader reviews sit beside regular fees by account type and size, with profit target, consistency, profit split and payout rules for each route. Any deal history sits on the separate Boxcar Trading deals page.
 
 - Prop firm: Boxcar Trading
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # Tradexprop Profile, Challenge Rules, Fees & Trader Reviews
 
-Malaysia-based Tradexprop is profiled here with company information, contact details and trader reviews beside regular challenge fees by market, account type and size. X-1 Step and X-2 Step evaluations run across Forex/CFD and crypto, while Instant Funded X gives funded access without an assessment phase, and each plan sets out profit target, drawdown, consistency, profit split and payout terms. Current deals and discount codes are listed on the separate Tradexprop deals page.
-
 > **Official Tradexprop Registration & Active Offers:** https://propfirmdiscount.com/go/tradexprop
+
+Malaysia-based Tradexprop is profiled here with company information, contact details and trader reviews beside regular challenge fees by market, account type and size. X-1 Step and X-2 Step evaluations run across Forex/CFD and crypto, while Instant Funded X gives funded access without an assessment phase, and each plan sets out profit target, drawdown, consistency, profit split and payout terms. Current deals and discount codes are listed on the separate Tradexprop deals page.
 
 - Prop firm: Tradexprop
 - Status: Active Prop Firm

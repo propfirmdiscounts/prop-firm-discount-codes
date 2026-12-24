@@ -1,14 +1,14 @@
 # Lark Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Route structure leads this Lark Funding profile, where company information, contact details and trader reviews accompany regular fees by account type and size. Forex/CFD traders can compare 1-Step, 1-Step Max, 3-Step, Beta and Instant accounts on entry fee, profit target, drawdown, consistency, profit split and payout rules before choosing between an evaluation and instant funding. Check the separate Lark Funding deals page for whether anything is currently tracked.
-
 > **Official Lark Funding Registration & Active Offers:** https://propfirmdiscount.com/go/larkfunding
+
+Route structure leads this Lark Funding profile, where company information, contact details and trader reviews accompany regular fees by account type and size. Forex/CFD traders can compare 1-Step, 1-Step Max, 3-Step, Beta and Instant accounts on entry fee, profit target, drawdown, consistency, profit split and payout rules before choosing between an evaluation and instant funding. Check the separate Lark Funding deals page for whether anything is currently tracked.
 
 - Prop firm: Lark Funding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/larkfunding
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.2/5 (518 reviews)
+- Trustpilot score: 4.3/5 (522 reviews)
 - Official web: larkfunding.com
 - Email: support@larkfunding.com
 - Address: Canada

@@ -1,8 +1,8 @@
 # Dolvero Profile, Challenge Rules, Fees & Trader Reviews
 
-Dolvero is a proprietary trading firm offering funded trader evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Dolvero Registration & Active Offers:** https://propfirmdiscount.com/go/dolvero
+
+Dolvero is a proprietary trading firm offering funded trader evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Dolvero
 - Status: Inactive Prop Firm (6+ months without new promos)

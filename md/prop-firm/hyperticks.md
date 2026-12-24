@@ -1,8 +1,8 @@
 # HyperTicks Profile, Challenge Rules, Fees & Trader Reviews
 
-HyperTicks covers Forex/CFD, futures and perpetuals under one roof, so this profile organises company information, contact details, trader reviews and regular challenge fees by market, account type and size. One-step, two-step, Beginner and instant routes including Hyper Instant and Instant Plus each carry per-plan profit target, drawdown, consistency and payout rules to compare. Check the separate HyperTicks deals page for whether anything is currently tracked.
-
 > **Official HyperTicks Registration & Active Offers:** https://propfirmdiscount.com/go/hyperticks
+
+HyperTicks covers Forex/CFD, futures and perpetuals under one roof, so this profile organises company information, contact details, trader reviews and regular challenge fees by market, account type and size. One-step, two-step, Beginner and instant routes including Hyper Instant and Instant Plus each carry per-plan profit target, drawdown, consistency and payout rules to compare. Check the separate HyperTicks deals page for whether anything is currently tracked.
 
 - Prop firm: HyperTicks
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # Clarity Traders Profile, Challenge Rules, Fees & Trader Reviews
 
-Clarity Traders runs Instant, One Step and Two Step Forex/CFD accounts covering indices, commodities and crypto on MT5 or TradeLocker, with USDT payouts. This profile brings together company information, contact details, trader reviews and regular fees by account type and size, so entry fee can be weighed against per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Clarity Traders deals page.
-
 > **Official Clarity Traders Registration & Active Offers:** https://propfirmdiscount.com/go/claritytraders
+
+Clarity Traders runs Instant, One Step and Two Step Forex/CFD accounts covering indices, commodities and crypto on MT5 or TradeLocker, with USDT payouts. This profile brings together company information, contact details, trader reviews and regular fees by account type and size, so entry fee can be weighed against per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Clarity Traders deals page.
 
 - Prop firm: Clarity Traders
 - Status: Inactive Prop Firm (6+ months without new promos)

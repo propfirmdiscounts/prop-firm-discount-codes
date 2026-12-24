@@ -1,8 +1,8 @@
 # The Forex Funder Profile, Challenge Rules, Fees & Trader Reviews
 
-This profile keeps The Forex Funder on record with company information, contact details and trader reviews for readers checking the firm's status. The firm is no longer operating and its website is offline, so no challenge pricing table or per-plan rules are currently listed here; its former one-step and two-step forex evaluations, including the Rapid and Royal routes, remain useful context when recognising older listings. Any deal history sits on the separate The Forex Funder deals page.
-
 > **Official The Forex Funder Registration & Active Offers:** https://propfirmdiscount.com/go/theforexfunder
+
+This profile keeps The Forex Funder on record with company information, contact details and trader reviews for readers checking the firm's status. The firm is no longer operating and its website is offline, so no challenge pricing table or per-plan rules are currently listed here; its former one-step and two-step forex evaluations, including the Rapid and Royal routes, remain useful context when recognising older listings. Any deal history sits on the separate The Forex Funder deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

@@ -1,8 +1,8 @@
 # Falcon Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Falcon Funded is presented here through company information, contact details, trader reviews and official regular challenge fees by account type and size. Its 1 Step and 2 Step Forex/CFD evaluations, including Regular and Swing variants, can be compared on entry fee alongside profit target, drawdown limits, consistency and payout terms before a trader commits to a route. Any deal history sits on the separate Falcon Funded deals page.
-
 > **Official Falcon Funded Registration & Active Offers:** https://propfirmdiscount.com/go/falcon-funded
+
+Falcon Funded is presented here through company information, contact details, trader reviews and official regular challenge fees by account type and size. Its 1 Step and 2 Step Forex/CFD evaluations, including Regular and Swing variants, can be compared on entry fee alongside profit target, drawdown limits, consistency and payout terms before a trader commits to a route. Any deal history sits on the separate Falcon Funded deals page.
 
 - Prop firm: Falcon Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

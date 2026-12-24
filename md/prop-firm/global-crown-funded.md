@@ -1,8 +1,8 @@
 # Global Crown Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Global Crown Funded is a proprietary trading firm offering Forex/CFD, Crypto, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Global Crown Funded Registration & Active Offers:** https://propfirmdiscount.com/go/global-crown-funded
+
+Global Crown Funded is a proprietary trading firm offering Forex/CFD, Crypto, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Global Crown Funded
 - Status: Active Prop Firm

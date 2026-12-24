@@ -1,8 +1,8 @@
 # Capital Mint Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-Capital Mint Markets is a proprietary trading firm offering Forex/CFD, Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Capital Mint Markets Registration & Active Offers:** https://propfirmdiscount.com/go/capital-mint-markets
+
+Capital Mint Markets is a proprietary trading firm offering Forex/CFD, Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Capital Mint Markets
 - Status: Inactive Prop Firm (6+ months without new promos)

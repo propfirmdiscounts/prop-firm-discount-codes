@@ -1,8 +1,8 @@
 # Bharath Funded Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Bharath Funded Trader is built for Indian index-options traders, with simulated Instant, 1-Step and 2-Step accounts denominated in rupees for NIFTY, BANKNIFTY and SENSEX. This profile sets out company information, contact details, trader reviews and regular fees by account type and size, alongside per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Bharath Funded Trader deals page.
-
 > **Official Bharath Funded Trader Registration & Active Offers:** https://propfirmdiscount.com/go/bharath-funded-trader
+
+Bharath Funded Trader is built for Indian index-options traders, with simulated Instant, 1-Step and 2-Step accounts denominated in rupees for NIFTY, BANKNIFTY and SENSEX. This profile sets out company information, contact details, trader reviews and regular fees by account type and size, alongside per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Bharath Funded Trader deals page.
 
 - Prop firm: Bharath Funded Trader
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -24,12 +24,12 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from NYS Markets
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [NYS Markets: 65% Off All Accounts](https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/) | - | 65% Off | 2026-12-12 (ended) |
-| [NYS Markets Final 24 Hours: 70% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-final-24-hours-70-off-accounts/) | Flash Sale | 70% Off | 2026-12-08 (ended) |
-| [NYS Markets Cyber Monday: 75% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-cyber-monday-75-off-all-accounts/) | Cyber Monday | 75% Off | 2026-12-10 (ended) |
-| [NYS Markets Black Friday: 70% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/) | Black Friday | 70% Off | Ended |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [NYS Markets: 65% Off All Accounts](https://propfirmdiscount.com/deals/nys-markets/nys-markets-65-off-all-accounts/) | - | 65% Off | PFD | 2026-12-12 (ended) |
+| [NYS Markets Final 24 Hours: 70% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-final-24-hours-70-off-accounts/) | Flash Sale | 70% Off | PFD | 2026-12-08 (ended) |
+| [NYS Markets Cyber Monday: 75% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-cyber-monday-75-off-all-accounts/) | Cyber Monday | 75% Off | PFD | 2026-12-10 (ended) |
+| [NYS Markets Black Friday: 70% Off](https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/) | Black Friday | 70% Off | PFD | Ended |
 
 ## Frequently Asked Questions
 

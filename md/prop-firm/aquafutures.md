@@ -1,8 +1,8 @@
 # AquaFutures Profile, Challenge Rules, Fees & Trader Reviews
 
-AquaFutures has merged into AquaFunded and now operates as AquaFunded Futures, so this profile preserves its company information, contact details and trader reviews alongside the futures fee table by account type and size. Flex, Instant, Bolt and Daily CME routes were listed on a one-time fee basis, with profit target, drawdown, consistency, profit split and payout rules for reference. Any deal history sits on the separate AquaFutures deals page.
-
 > **Official AquaFutures Registration & Active Offers:** https://propfirmdiscount.com/go/aquafutures
+
+AquaFutures has merged into AquaFunded and now operates as AquaFunded Futures, so this profile preserves its company information, contact details and trader reviews alongside the futures fee table by account type and size. Flex, Instant, Bolt and Daily CME routes were listed on a one-time fee basis, with profit target, drawdown, consistency, profit split and payout rules for reference. Any deal history sits on the separate AquaFutures deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

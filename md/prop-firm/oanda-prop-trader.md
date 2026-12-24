@@ -1,8 +1,8 @@
 # OANDA Prop Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-This OANDA Prop Trader profile records the firm after its programme ended following FTMO's acquisition of OANDA, with clients migrated to FTMO. Company information, contact details and trader reviews remain gathered here for reference, while no challenge pricing table or per-plan rules are currently listed. Readers who held accounts can use the profile to trace the migration and confirm successor arrangements through official channels. Any deal history sits on the separate OANDA Prop Trader deals page.
-
 > **Official OANDA Prop Trader Registration & Active Offers:** https://propfirmdiscount.com/go/oanda
+
+This OANDA Prop Trader profile records the firm after its programme ended following FTMO's acquisition of OANDA, with clients migrated to FTMO. Company information, contact details and trader reviews remain gathered here for reference, while no challenge pricing table or per-plan rules are currently listed. Readers who held accounts can use the profile to trace the migration and confirm successor arrangements through official channels. Any deal history sits on the separate OANDA Prop Trader deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

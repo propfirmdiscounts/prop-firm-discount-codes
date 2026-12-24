@@ -1,8 +1,8 @@
 # Oz Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-This Oz Funded profile places company information and trader reviews beside regular Standard and Instant Funded fees by account size for Forex/CFD traders. The Standard route is a one-step evaluation with an activation step after passing, while Instant Funded skips the challenge phase, and per-plan drawdown, consistency and payout rules show how the two structures differ. Any deal history sits on the separate Oz Funded deals page.
-
 > **Official Oz Funded Registration & Active Offers:** https://propfirmdiscount.com/go/oz-funded
+
+This Oz Funded profile places company information and trader reviews beside regular Standard and Instant Funded fees by account size for Forex/CFD traders. The Standard route is a one-step evaluation with an activation step after passing, while Instant Funded skips the challenge phase, and per-plan drawdown, consistency and payout rules show how the two structures differ. Any deal history sits on the separate Oz Funded deals page.
 
 - Prop firm: Oz Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # FundYourFX Profile, Challenge Rules, Fees & Trader Reviews
 
-Side-by-side route comparison shapes this FundYourFX profile, which brings together company information, contact details, trader reviews and regular challenge fees by account type and size. The Classic range covers 1-Step, 2-Step and Instant Funding accounts for Forex/CFD traders, with per-plan profit target, drawdown, consistency, profit split and payout rules shown beside each entry fee and account size. Current deals and discount codes are listed on the separate FundYourFX deals page.
-
 > **Official FundYourFX Registration & Active Offers:** https://propfirmdiscount.com/go/fundyourfx
+
+Side-by-side route comparison shapes this FundYourFX profile, which brings together company information, contact details, trader reviews and regular challenge fees by account type and size. The Classic range covers 1-Step, 2-Step and Instant Funding accounts for Forex/CFD traders, with per-plan profit target, drawdown, consistency, profit split and payout rules shown beside each entry fee and account size. Current deals and discount codes are listed on the separate FundYourFX deals page.
 
 - Prop firm: FundYourFX
 - Status: Active Prop Firm

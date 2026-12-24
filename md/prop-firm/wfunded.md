@@ -1,8 +1,8 @@
 # WFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-WFunded separates its SkillCheck evaluations into Standard and Expedited models, each in one-phase and two-phase form, with Direct Funding alongside. This profile sets out company information, contact details, trader reviews and regular one-time fees by account type and size for Forex/CFD traders, with profit target, drawdown, consistency, profit split and payout rules shown for every route. Check the separate WFunded deals page for whether anything is currently tracked.
-
 > **Official WFunded Registration & Active Offers:** https://propfirmdiscount.com/go/wfunded
+
+WFunded separates its SkillCheck evaluations into Standard and Expedited models, each in one-phase and two-phase form, with Direct Funding alongside. This profile sets out company information, contact details, trader reviews and regular one-time fees by account type and size for Forex/CFD traders, with profit target, drawdown, consistency, profit split and payout rules shown for every route. Check the separate WFunded deals page for whether anything is currently tracked.
 
 - Prop firm: WFunded
 - Status: Inactive Prop Firm (6+ months without new promos)

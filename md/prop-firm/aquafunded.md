@@ -1,8 +1,8 @@
 # AquaFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-AquaFunded's Forex/CFD range is laid out here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Instant Standard, Pro and Flex accounts sit beside One Step Standard, Flex and Turbo and Two Step Standard, Pro and Elite evaluations, letting traders compare entry fee against profit target, drawdown, consistency, profit split and payout timing for each route. Current deals and discount codes are listed on the separate AquaFunded deals page.
+> **Verified AquaFunded Discount Code (checked 2026-12-23):** Enter standing code **PFD** at checkout for **35% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/aquafunded.
 
-> **Verified AquaFunded Discount Code:** Enter standing code **PFD** at checkout for **35% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/aquafunded.
+AquaFunded's Forex/CFD range is laid out here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Instant Standard, Pro and Flex accounts sit beside One Step Standard, Flex and Turbo and Two Step Standard, Pro and Elite evaluations, letting traders compare entry fee against profit target, drawdown, consistency, profit split and payout timing for each route. Current deals and discount codes are listed on the separate AquaFunded deals page.
 
 - Prop firm: AquaFunded
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ AquaFunded's Forex/CFD range is laid out here through company information, conta
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/aquafunded
 - Deal last verified: 2026-12-23
-- Trustpilot score: 1.8/5 (1204 reviews)
+- Trustpilot score: 1.8/5 (1215 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
 - Address: Dubai silicon Oasis, DDP, Building A2, Dubai , Dubai , U.A.E.

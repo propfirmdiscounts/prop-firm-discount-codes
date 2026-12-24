@@ -1,8 +1,8 @@
 # Pipzen Profile, Challenge Rules, Fees & Trader Reviews
 
-Pipzen's X-1 Step and X-2 Step challenges run across both Forex/CFD and crypto, with Instant Funded accounts alongside, and this profile lists regular fees by market, account type and size. Company information and trader reviews frame the pricing, while per-plan profit target, drawdown, consistency and payout rules help compare evaluation pacing against instant access. Check the separate Pipzen deals page for whether anything is currently tracked.
-
 > **Official Pipzen Registration & Active Offers:** https://propfirmdiscount.com/go/pipzen
+
+Pipzen's X-1 Step and X-2 Step challenges run across both Forex/CFD and crypto, with Instant Funded accounts alongside, and this profile lists regular fees by market, account type and size. Company information and trader reviews frame the pricing, while per-plan profit target, drawdown, consistency and payout rules help compare evaluation pacing against instant access. Check the separate Pipzen deals page for whether anything is currently tracked.
 
 - Prop firm: Pipzen
 - Status: Inactive Prop Firm (6+ months without new promos)

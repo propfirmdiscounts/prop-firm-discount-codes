@@ -1,8 +1,8 @@
 # Kraken Prop Profile, Challenge Rules, Fees & Trader Reviews
 
-Kraken Prop is a proprietary trading firm offering Crypto funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Kraken Prop Registration & Active Offers:** https://propfirmdiscount.com/go/kraken-prop
+
+Kraken Prop is a proprietary trading firm offering Crypto funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Kraken Prop
 - Status: Inactive Prop Firm (6+ months without new promos)

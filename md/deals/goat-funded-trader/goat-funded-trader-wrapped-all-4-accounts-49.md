@@ -23,13 +23,13 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from Goat Funded Trader
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [Goat Funded Trader New Year 50% Off Evaluations](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) | New Year's Eve | 50% Off | Limited time |
-| [Goat Funded Trader New Year 55% Off Instant](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/) | New Year's Eve | 55% Off | Limited time |
-| [Goat Funded Trader 55% Off Instant Accounts Christmas](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/) | Christmas | 55% Off | 2026-12-27 |
-| [Goat Funded Trader Christmas 50% Off 1-Step and 2-Step](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/) | Christmas | 50% Off | 2026-12-27 |
-| [Goat Funded Trader: 50% Off Every Instant Account](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/) | - | 50% Off | Ended |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [Goat Funded Trader New Year 50% Off Evaluations](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) | New Year's Eve | 50% Off | CSV | Limited time |
+| [Goat Funded Trader New Year 55% Off Instant](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/) | New Year's Eve | 55% Off | CSV | Limited time |
+| [Goat Funded Trader 55% Off Instant Accounts Christmas](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/) | Christmas | 55% Off | CSV | 2026-12-27 |
+| [Goat Funded Trader Christmas 50% Off 1-Step and 2-Step](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/) | Christmas | 50% Off | CSV | 2026-12-27 |
+| [Goat Funded Trader: 50% Off Every Instant Account](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-instant-accounts/) | - | 50% Off | CSV | Ended |
 
 ## Frequently Asked Questions
 

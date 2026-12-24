@@ -1,8 +1,8 @@
 # Eightcap Profile, Challenge Rules, Fees & Trader Reviews
 
-Eightcap traders can review the broker-backed evaluation range here alongside company information, contact details and trader reviews. Official regular fees are set out by account type and size for the One Phase and Two Phase Forex/CFD challenges, and each plan's profit target, drawdown, consistency and payout rules help frame the entry fee before an evaluation is chosen. Any deal history sits on the separate Eightcap deals page.
-
 > **Official Eightcap Registration & Active Offers:** https://propfirmdiscount.com/go/eightcap
+
+Eightcap traders can review the broker-backed evaluation range here alongside company information, contact details and trader reviews. Official regular fees are set out by account type and size for the One Phase and Two Phase Forex/CFD challenges, and each plan's profit target, drawdown, consistency and payout rules help frame the entry fee before an evaluation is chosen. Any deal history sits on the separate Eightcap deals page.
 
 - Prop firm: Eightcap
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,14 +1,14 @@
 # FundingPips Profile, Challenge Rules, Fees & Trader Reviews
 
-Route-by-route comparison suits FundingPips, so this profile sets company information, contact details and trader reviews above regular challenge fees by account type and size. Zero instant funding sits alongside 1 Step Flex, Infinity and Labs routes and 2 Step Standard, Pro and Flex evaluations, giving Forex/CFD traders target, drawdown, consistency and payout rules for each model. Check the separate FundingPips deals page for whether anything is currently tracked.
-
 > **Official FundingPips Registration & Active Offers:** https://propfirmdiscount.com/go/fundingpips
+
+Route-by-route comparison suits FundingPips, so this profile sets company information, contact details and trader reviews above regular challenge fees by account type and size. Zero instant funding sits alongside 1 Step Flex, Infinity and Labs routes and 2 Step Standard, Pro and Flex evaluations, giving Forex/CFD traders target, drawdown, consistency and payout rules for each model. Check the separate FundingPips deals page for whether anything is currently tracked.
 
 - Prop firm: FundingPips
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingpips
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.5/5 (78833 reviews)
+- Trustpilot score: 4.5/5 (79377 reviews)
 - Official web: fundingpips.com
 - Email: support@fundingpips.com
 - Address: Premises NO. 19948-001, IFZA Business Park, DDP, Dubai, , U.A.E.

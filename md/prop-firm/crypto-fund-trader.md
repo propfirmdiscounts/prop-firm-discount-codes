@@ -1,8 +1,8 @@
 # Crypto Fund Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Crypto Fund Trader is profiled here with company information, contact details and trader reviews, followed by official regular fees for its simulated evaluations by account type and size. The 1 Phase and 2 Phases challenges span crypto pairs alongside forex, indices, commodities and stocks through routes such as Bybit, MetaTrader 5 and Match-Trader, with profit target, drawdown, consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Crypto Fund Trader deals page.
+> **Verified Crypto Fund Trader Discount Code (checked 2026-12-17):** Enter standing code **platinum5** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/cryptofundtrader.
 
-> **Verified Crypto Fund Trader Discount Code:** Enter standing code **platinum5** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/cryptofundtrader.
+Crypto Fund Trader is profiled here with company information, contact details and trader reviews, followed by official regular fees for its simulated evaluations by account type and size. The 1 Phase and 2 Phases challenges span crypto pairs alongside forex, indices, commodities and stocks through routes such as Bybit, MetaTrader 5 and Match-Trader, with profit target, drawdown, consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Crypto Fund Trader deals page.
 
 - Prop firm: Crypto Fund Trader
 - Status: Active Prop Firm

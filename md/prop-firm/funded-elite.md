@@ -1,8 +1,8 @@
 # Funded Elite Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Elite runs a broad multi-market range, and this profile keeps it readable: company information, contact details and trader reviews, followed by regular fees by market, account type and size. Forex/CFD evaluations include 1-Step, 2-Step, Instant, Flash Activation, Catalyst and Elite Atom routes, while Elite, Nitro and Prime cover futures and perpetuals, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Elite deals page.
+> **Verified Funded Elite Discount Code (checked 2026-12-22):** Enter standing code **AFF1864062** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedelite.
 
-> **Verified Funded Elite Discount Code:** Enter standing code **AFF1864062** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedelite.
+Funded Elite runs a broad multi-market range, and this profile keeps it readable: company information, contact details and trader reviews, followed by regular fees by market, account type and size. Forex/CFD evaluations include 1-Step, 2-Step, Instant, Flash Activation, Catalyst and Elite Atom routes, while Elite, Nitro and Prime cover futures and perpetuals, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Elite deals page.
 
 - Prop firm: Funded Elite
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Funded Elite runs a broad multi-market range, and this profile keeps it readable
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedelite
 - Deal last verified: 2026-12-22
-- Trustpilot score: 4.0/5 (748 reviews)
+- Trustpilot score: 4.0/5 (752 reviews)
 - Official web: fundedelite.com
 - Email: support@fundedelite.com
 - Address: Italy
@@ -124,5 +124,4 @@ The pricing table covers 52 account options across Forex/CFD, Futures and Perps 
 ## Funded Elite active promotions & deal ledger
 
 - Evergreen standing code: **AFF1864062** (10% off) — claim at https://propfirmdiscount.com/go/fundedelite
-- Latest live campaign: [Funded Elite Christmas 35% Off Free Retry Accounts](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/) — 35% Off (ends: 2026-12-23)
 - Full Funded Elite campaign history (45 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-elite/ (markdown mirror: https://propfirmdiscount.com/deals/funded-elite/md)

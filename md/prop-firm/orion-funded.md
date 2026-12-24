@@ -1,8 +1,8 @@
 # Orion Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Orion Funded is a proprietary trading firm offering Forex/CFD, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Orion Funded Registration & Active Offers:** https://propfirmdiscount.com/go/orion-funded
+
+Orion Funded is a proprietary trading firm offering Forex/CFD, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Orion Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

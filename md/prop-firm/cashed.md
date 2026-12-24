@@ -1,8 +1,8 @@
 # Cashed Profile, Challenge Rules, Fees & Trader Reviews
 
-Cashed is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Cashed Registration & Active Offers:** https://propfirmdiscount.com/go/cashed
+
+Cashed is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Cashed
 - Status: Inactive Prop Firm (6+ months without new promos)

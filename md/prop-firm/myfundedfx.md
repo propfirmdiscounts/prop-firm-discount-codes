@@ -1,8 +1,8 @@
 # MyFundedFX Profile, Challenge Rules, Fees & Trader Reviews
 
-MyFundedFX rebranded to Seacrest Funded, whose prop trading division has since shut down, so this profile serves as a record of the brand. Company information, contact details and trader reviews sit alongside context on its one-step, two-step Normal and Pro, and three-step challenges, with no regular fees or per-plan rules currently listed. Any deal history sits on the separate MyFundedFX deals page.
-
 > **Official MyFundedFX Registration & Active Offers:** https://propfirmdiscount.com/go/myfundedfx
+
+MyFundedFX rebranded to Seacrest Funded, whose prop trading division has since shut down, so this profile serves as a record of the brand. Company information, contact details and trader reviews sit alongside context on its one-step, two-step Normal and Pro, and three-step challenges, with no regular fees or per-plan rules currently listed. Any deal history sits on the separate MyFundedFX deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

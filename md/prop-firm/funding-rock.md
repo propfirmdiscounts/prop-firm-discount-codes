@@ -1,8 +1,8 @@
 # Funding Rock Profile, Challenge Rules, Fees & Trader Reviews
 
-Funding Rock's payment structures set it apart, and this profile explains them alongside company information, contact details and trader reviews. Regular fees by account type and size cover Pay After You Pass, Instant, 1-Step and 2-Step Challenges and the Kokuyō route, with drawdown, consistency and payout rules framing the total commitment. Any deal history sits on the separate Funding Rock deals page.
-
 > **Official Funding Rock Registration & Active Offers:** https://propfirmdiscount.com/go/fundingrock
+
+Funding Rock's payment structures set it apart, and this profile explains them alongside company information, contact details and trader reviews. Regular fees by account type and size cover Pay After You Pass, Instant, 1-Step and 2-Step Challenges and the Kokuyō route, with drawdown, consistency and payout rules framing the total commitment. Any deal history sits on the separate Funding Rock deals page.
 
 - Prop firm: Funding Rock
 - Status: Inactive Prop Firm (6+ months without new promos)

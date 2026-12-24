@@ -1,8 +1,8 @@
 # Funded Peaks Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Peaks remains listed here for reference following its shutdown, bringing together company information, contact details and trader reviews. The former Standard, Rapid and Pro Forex/CFD challenges help readers place older material in context, while current pricing and per-plan rules are not listed on this profile for readers checking its status today. Any deal history sits on the separate Funded Peaks deals page.
-
 > **Official Funded Peaks Registration & Active Offers:** https://propfirmdiscount.com/go/fundedpeaks
+
+Funded Peaks remains listed here for reference following its shutdown, bringing together company information, contact details and trader reviews. The former Standard, Rapid and Pro Forex/CFD challenges help readers place older material in context, while current pricing and per-plan rules are not listed on this profile for readers checking its status today. Any deal history sits on the separate Funded Peaks deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

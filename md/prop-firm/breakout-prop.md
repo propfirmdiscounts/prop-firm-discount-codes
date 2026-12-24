@@ -1,8 +1,8 @@
 # Breakout Prop Profile, Challenge Rules, Fees & Trader Reviews
 
-Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. Its one-step Classic, Pro and Turbo challenges trade entry fee against drawdown room and trading costs in different ways, so profit target, consistency, profit split and payout rules deserve a side-by-side read before entering. Current deals and discount codes are listed on the separate Breakout Prop deals page.
+> **Verified Breakout Prop Discount Code (checked 2026-12-19):** Enter standing code **3GVKFT** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/breakoutprop.
 
-> **Verified Breakout Prop Discount Code:** Enter standing code **3GVKFT** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/breakoutprop.
+Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. Its one-step Classic, Pro and Turbo challenges trade entry fee against drawdown room and trading costs in different ways, so profit target, consistency, profit split and payout rules deserve a side-by-side read before entering. Current deals and discount codes are listed on the separate Breakout Prop deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -14,8 +14,8 @@ Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profi
 - Discount: 5% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/breakoutprop
-- Deal last verified: 2026-11-27
-- Trustpilot score: 4.6/5 (1423 reviews)
+- Deal last verified: 2026-12-19
+- Trustpilot score: 4.6/5 (1428 reviews)
 - Official web: breakoutprop.com
 - Address: United States
 - Market type: Crypto
@@ -64,4 +64,5 @@ The pricing table covers 17 account options across the Crypto market. Prices sho
 ## Breakout Prop active promotions & deal ledger
 
 - Evergreen standing code: **3GVKFT** (5% off) — claim at https://propfirmdiscount.com/go/breakoutprop
-- Full Breakout Prop campaign history (7 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/breakout-prop/ (markdown mirror: https://propfirmdiscount.com/deals/breakout-prop/md)
+- Latest live campaign: [Breakout Prop $50K Turbo Evaluation at $180](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-50k-turbo-evaluation-180/) — $50K Turbo $180 (ends: Limited time)
+- Full Breakout Prop campaign history (8 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/breakout-prop/ (markdown mirror: https://propfirmdiscount.com/deals/breakout-prop/md)

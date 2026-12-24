@@ -1,14 +1,14 @@
 # Blueberry Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Broker-backed Blueberry Funded is set out here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Flex and standard one-step evaluations, Prime two-step accounts, Instant Lite and Elite funding and the Synthetic family cover a wide range of structures, with profit target, drawdown, leverage, consistency and payout rules listed for every plan. Current deals and discount codes are listed on the separate Blueberry Funded deals page.
-
 > **Official Blueberry Funded Registration & Active Offers:** https://propfirmdiscount.com/go/blueberryfunded
+
+Broker-backed Blueberry Funded is set out here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Flex and standard one-step evaluations, Prime two-step accounts, Instant Lite and Elite funding and the Synthetic family cover a wide range of structures, with profit target, drawdown, leverage, consistency and payout rules listed for every plan. Current deals and discount codes are listed on the separate Blueberry Funded deals page.
 
 - Prop firm: Blueberry Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/blueberryfunded
 - Deal last verified: 2026-12-19
-- Trustpilot score: 3.5/5 (1829 reviews)
+- Trustpilot score: 3.4/5 (1835 reviews)
 - Official web: blueberryfunded.com
 - Address: Australia
 - Market type: Forex/CFD

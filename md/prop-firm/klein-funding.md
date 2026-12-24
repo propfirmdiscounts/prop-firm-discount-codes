@@ -1,8 +1,8 @@
 # Klein Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Crypto traders can use this page as their Klein Funding reference: company information, contact details and trader reviews, plus regular challenge fees by account type and size. Cleo One Step and Cleo Flex routes sit alongside Bybit One Step, Bybit Two Step and Bybit Instant Pro accounts, with profit target, drawdown, consistency, profit split and payout rules shown for each plan. Current deals and discount codes are listed on the separate Klein Funding deals page.
+> **Verified Klein Funding Discount Code (checked 2026-11-16):** Enter standing code **PFD** at checkout for **15% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/kleinfunding.
 
-> **Verified Klein Funding Discount Code:** Enter standing code **PFD** at checkout for **15% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/kleinfunding.
+Crypto traders can use this page as their Klein Funding reference: company information, contact details and trader reviews, plus regular challenge fees by account type and size. Cleo One Step and Cleo Flex routes sit alongside Bybit One Step, Bybit Two Step and Bybit Instant Pro accounts, with profit target, drawdown, consistency, profit split and payout rules shown for each plan. Current deals and discount codes are listed on the separate Klein Funding deals page.
 
 - Prop firm: Klein Funding
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Crypto traders can use this page as their Klein Funding reference: company infor
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/kleinfunding
 - Deal last verified: 2026-11-16
-- Trustpilot score: 4.8/5 (453 reviews)
+- Trustpilot score: 4.8/5 (456 reviews)
 - Official web: kleinfunding.com
 - Email: support@kleinfunding.com
 - Address: 71-75 Shelton Street Covent Garden London, London, WC2H 9JQ, United Kingdom

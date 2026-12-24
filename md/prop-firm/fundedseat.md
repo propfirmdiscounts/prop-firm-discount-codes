@@ -1,8 +1,8 @@
 # FundedSeat Profile, Challenge Rules, Fees & Trader Reviews
 
-Account structure takes centre stage in this FundedSeat profile: company information, contact details and trader reviews, then regular challenge fees by account type and size. Forex/CFD routes include 1 Step Daily, Daily Ultra and Sprint evaluations plus Instant Funding Direct and Bolt accounts, with profit target, drawdown, consistency, profit split and payout timing shown for every plan. Check the separate FundedSeat deals page for whether anything is currently tracked.
-
 > **Official FundedSeat Registration & Active Offers:** https://propfirmdiscount.com/go/fundedseat
+
+Account structure takes centre stage in this FundedSeat profile: company information, contact details and trader reviews, then regular challenge fees by account type and size. Forex/CFD routes include 1 Step Daily, Daily Ultra and Sprint evaluations plus Instant Funding Direct and Bolt accounts, with profit target, drawdown, consistency, profit split and payout timing shown for every plan. Check the separate FundedSeat deals page for whether anything is currently tracked.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

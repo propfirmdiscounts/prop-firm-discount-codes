@@ -1,8 +1,8 @@
 # Dominion Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Dominion Funding is presented here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its 1-Step Lite, Standard and Swing models, 2-Step Standard and Swing evaluations and Instant accounts span forex, metals, indices, commodities and crypto, with profit target, drawdown, leverage, consistency and payout rules listed for each plan before traders commit an entry fee. Current deals and discount codes are listed on the separate Dominion Funding deals page.
+> **Verified Dominion Funding Discount Code (checked 2026-12-22):** Enter standing code **PFD5PC** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/dominionfunding.
 
-> **Verified Dominion Funding Discount Code:** Enter standing code **PFD5PC** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/dominionfunding.
+Dominion Funding is presented here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its 1-Step Lite, Standard and Swing models, 2-Step Standard and Swing evaluations and Instant accounts span forex, metals, indices, commodities and crypto, with profit target, drawdown, leverage, consistency and payout rules listed for each plan before traders commit an entry fee. Current deals and discount codes are listed on the separate Dominion Funding deals page.
 
 - Prop firm: Dominion Funding
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Dominion Funding is presented here with company information, contact details and
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/dominionfunding
 - Deal last verified: 2026-12-22
-- Trustpilot score: 2.8/5 (296 reviews)
+- Trustpilot score: 2.8/5 (297 reviews)
 - Official web: dominionfunding.trade
 - Email: info@dominionfunding.trade
 - Address: IFZA Business Park, Dubai, 00000, U.A.E.
@@ -85,4 +85,4 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 
 - Evergreen standing code: **PFD5PC** (5% off) — claim at https://propfirmdiscount.com/go/dominionfunding
 - Latest live campaign: [Dominion Funding Christmas 25% Off Instant and Steps](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/) — 25% Off (ends: Limited time)
-- Full Dominion Funding campaign history (25 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/dominion-funding/ (markdown mirror: https://propfirmdiscount.com/deals/dominion-funding/md)
+- Full Dominion Funding campaign history (26 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/dominion-funding/ (markdown mirror: https://propfirmdiscount.com/deals/dominion-funding/md)

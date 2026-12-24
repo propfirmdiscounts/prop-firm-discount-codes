@@ -1,8 +1,8 @@
 # Alpine Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Swiss firm Alpine Funded prices its Forex/CFD range on a monthly subscription basis in euros, set out here with company information, contact details, trader reviews and regular fees by account type and size. Alpine Pass, Base Camp instant funding and the 2-Step Challenge serve different evaluation preferences, each with profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Alpine Funded deals page.
-
 > **Official Alpine Funded Registration & Active Offers:** https://propfirmdiscount.com/go/alpinefunded
+
+Swiss firm Alpine Funded prices its Forex/CFD range on a monthly subscription basis in euros, set out here with company information, contact details, trader reviews and regular fees by account type and size. Alpine Pass, Base Camp instant funding and the 2-Step Challenge serve different evaluation preferences, each with profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Alpine Funded deals page.
 
 - Prop firm: Alpine Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # T4TCapitalFM Profile, Challenge Rules, Fees & Trader Reviews
 
-T4TCapitalFM has rebranded to Traders4Traders, and this profile keeps its company information and trader reviews together under the former name for reader reference. Regular fees by account type and size cover its 1-Step and 2-Step challenges, with per-plan target, drawdown, consistency and payout rules across forex, indices, cryptocurrencies, energies and commodities for Forex/CFD traders. Any deal history sits on the separate T4TCapitalFM deals page.
-
 > **Official T4TCapitalFM Registration & Active Offers:** https://propfirmdiscount.com/go/t4tcapitalfm
+
+T4TCapitalFM has rebranded to Traders4Traders, and this profile keeps its company information and trader reviews together under the former name for reader reference. Regular fees by account type and size cover its 1-Step and 2-Step challenges, with per-plan target, drawdown, consistency and payout rules across forex, indices, cryptocurrencies, energies and commodities for Forex/CFD traders. Any deal history sits on the separate T4TCapitalFM deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

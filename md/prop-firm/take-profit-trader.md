@@ -1,14 +1,14 @@
 # Take Profit Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Take Profit Trader funds futures traders through its Test evaluation, and this page sets out company information, contact details and trader reviews before regular fees by plan and account size. Intraday, Classic and EOD plans lead toward the PRO funded stage and live PRO+ accounts, with the monthly Test subscription, later activation step, drawdown, consistency and payout rules explained per plan for comparison. Current deals and discount codes are listed on the separate Take Profit Trader deals page.
-
 > **Official Take Profit Trader Registration & Active Offers:** https://propfirmdiscount.com/go/takeprofittrader
+
+Take Profit Trader funds futures traders through its Test evaluation, and this page sets out company information, contact details and trader reviews before regular fees by plan and account size. Intraday, Classic and EOD plans lead toward the PRO funded stage and live PRO+ accounts, with the monthly Test subscription, later activation step, drawdown, consistency and payout rules explained per plan for comparison. Current deals and discount codes are listed on the separate Take Profit Trader deals page.
 
 - Prop firm: Take Profit Trader
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/takeprofittrader
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.4/5 (11626 reviews)
+- Trustpilot score: 4.4/5 (11648 reviews)
 - Official web: takeprofittrader.com
 - Email: support@takeprofittrader.com
 - Address: 1317 Edgewater Drive #3797, Orlando, 32804, United States

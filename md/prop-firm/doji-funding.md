@@ -1,17 +1,20 @@
-# Doji Funding Profile, Challenge Rules, Fees & Trader Reviews
+# Doji Perps Profile, Challenge Rules, Fees & Trader Reviews
 
-Configurable evaluations define Doji Funding, and this profile shows how they are built: company information, contact details, trader reviews and official regular fees by account type and size. The 1-Step Fast Track and 2-Step Classic routes let traders adjust profit target, drawdown limits, profit split and payout frequency across forex, indices, metals, energies, stocks and crypto, making the per-plan rules essential reading. Current deals and discount codes are listed on the separate Doji Funding deals page.
+> **Verified Doji Perps Discount Code (checked 2026-11-30):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/dojifunding.
 
-> **Verified Doji Funding Discount Code:** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/dojifunding.
+Doji Perps, formerly Doji Funding, now runs configurable perpetual futures evaluations on Hyperliquid, and this profile brings together company information, contact details and trader reviews with regular one-time fees by account type and size. The 1-Step Fast Track and 2-Step Classic routes let traders adjust profit target, drawdown limits, profit split and payout frequency in the firm's own terminal, so the per-plan rules deserve reading beside the entry fee. Current deals and discount codes are listed on the separate Doji Perps deals page.
 
-- Prop firm: Doji Funding
+> **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
+>
+> Doji Perps is the rebranded perpetual-futures prop trading platform from Doji Funding (operated by Volatys Dynamics LTD in Gibraltar)
+
+- Prop firm: Doji Perps
 - Status: Active Prop Firm
 - Standing discount code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/dojifunding
 - Deal last verified: 2026-11-30
-- Trustpilot score: 3.7/5 (1 reviews)
 - Official web: dojifunding.com
 - Address: United States
 - Market type: Perps
@@ -19,9 +22,9 @@ Configurable evaluations define Doji Funding, and this profile shows how they ar
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/doji-funding/ (markdown: https://propfirmdiscount.com/deals/doji-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
-## Doji Funding challenge pricing & trading rules
+## Doji Perps challenge pricing & trading rules
 
-The Doji Funding discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/dojifunding.
+The Doji Perps discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/dojifunding.
 
 The pricing table covers 30 account options across the Perps market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
@@ -58,7 +61,7 @@ The pricing table covers 30 account options across the Perps market. Prices show
 | 2-Step Classic | $90K | $247 | $123.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
 | 2-Step Classic | $100K | $250 | $125 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
 
-### Doji Funding evaluation rules by program
+### Doji Perps evaluation rules by program
 
 - **1-Step Fast Track (e.g. $5K)**
   - Challenge Rules (Phase 1): Profit Target: 10% · Daily Drawdown: 5% Intraday trailing · Max Drawdown: 10% Intraday trailing · Min Trading Days: 5 · Consistency Rule: None · Leverage: Up to 10x
@@ -68,7 +71,7 @@ The pricing table covers 30 account options across the Perps market. Prices show
   - Challenge Rules (Phase 2): Profit Target: 5% · Daily Drawdown: 5% Intraday trailing · Max Drawdown: 10% Intraday trailing · Min Trading Days: 10 · Consistency Rule: None · Leverage: Up to 10x
   - Performance Rules: Daily Drawdown: 5% Intraday trailing · Max Drawdown: 10% Intraday trailing · Min Trading Days: None · Consistency Rule: None · Profit Split: 80% · First Payout: Daily · Leverage: Up to 10x
 
-## Doji Funding active promotions & deal ledger
+## Doji Perps active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/dojifunding
-- Full Doji Funding campaign history (6 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/doji-funding/ (markdown mirror: https://propfirmdiscount.com/deals/doji-funding/md)
+- Full Doji Perps campaign history (6 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/doji-funding/ (markdown mirror: https://propfirmdiscount.com/deals/doji-funding/md)

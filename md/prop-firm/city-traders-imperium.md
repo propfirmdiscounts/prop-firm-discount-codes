@@ -1,14 +1,14 @@
 # City Traders Imperium (CTI) Profile, Challenge Rules, Fees & Trader Reviews
 
-City Traders Imperium (CTI) is profiled here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its one-step and two-step challenges can be compared with Instant Funding and Direct Funding routes, all structured around one-time entry fees, while profit target, drawdown, consistency, scaling, profit split and payout terms are set out for each plan. Current deals and discount codes are listed on the separate CTI deals page.
-
 > **Official City Traders Imperium (CTI) Registration & Active Offers:** https://propfirmdiscount.com/go/citytradersimperium
+
+City Traders Imperium (CTI) is profiled here with company information, contact details and trader reviews, followed by official regular Forex/CFD fees by account type and size. Its one-step and two-step challenges can be compared with Instant Funding and Direct Funding routes, all structured around one-time entry fees, while profit target, drawdown, consistency, scaling, profit split and payout terms are set out for each plan. Current deals and discount codes are listed on the separate CTI deals page.
 
 - Prop firm: City Traders Imperium (CTI)
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/citytradersimperium
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.3/5 (1641 reviews)
+- Trustpilot score: 4.3/5 (1645 reviews)
 - Official web: citytradersimperium.com
 - Email: support@citytradersimperium.com
 - Address: Dubai Silicon Oasis, DDP, Building A1, Dubai, U.A.E.

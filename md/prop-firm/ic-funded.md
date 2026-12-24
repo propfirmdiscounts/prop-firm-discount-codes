@@ -1,14 +1,14 @@
 # IC Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-IC Funded's profile here sets company information, contact details and trader reviews beside regular fees by account type and size. Professional, Accelerated, Instant and Swing routes serve Forex/CFD traders, including overnight and weekend holding on the Swing account, and each plan shows profit target, drawdown, consistency, profit split and payout rules for checking before entering an evaluation. Check the separate IC Funded deals page for whether anything is currently tracked.
-
 > **Official IC Funded Registration & Active Offers:** https://propfirmdiscount.com/go/icfunded
+
+IC Funded's profile here sets company information, contact details and trader reviews beside regular fees by account type and size. Professional, Accelerated, Instant and Swing routes serve Forex/CFD traders, including overnight and weekend holding on the Swing account, and each plan shows profit target, drawdown, consistency, profit split and payout rules for checking before entering an evaluation. Check the separate IC Funded deals page for whether anything is currently tracked.
 
 - Prop firm: IC Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/icfunded
 - Deal last verified: 2026-11-04
-- Trustpilot score: 3.4/5 (223 reviews)
+- Trustpilot score: 3.3/5 (226 reviews)
 - Official web: icfunded.com
 - Email: support@icfunded.com
 - Address: Unit 1, La Place Creole, Rodney Bay Village, Gros-Islet, St. Lucia

@@ -1,8 +1,8 @@
 # Darwinex Zero Profile, Challenge Rules, Fees & Trader Reviews
 
-Darwinex Zero works as a monthly Standard Membership virtual account across Forex/CFD, futures and crypto, building a DARWIN track record toward DarwinIA allocations, investor visibility and performance fees. This profile sets out company information, contact details and trader reviews beside membership fees by market, with the allocation, drawdown and payout terms that shape the model. Any deal history sits on the separate Darwinex Zero deals page.
-
 > **Official Darwinex Zero Registration & Active Offers:** https://propfirmdiscount.com/go/darwinexzero
+
+Darwinex Zero works as a monthly Standard Membership virtual account across Forex/CFD, futures and crypto, building a DARWIN track record toward DarwinIA allocations, investor visibility and performance fees. This profile sets out company information, contact details and trader reviews beside membership fees by market, with the allocation, drawdown and payout terms that shape the model. Any deal history sits on the separate Darwinex Zero deals page.
 
 - Prop firm: Darwinex Zero
 - Status: Inactive Prop Firm (6+ months without new promos)

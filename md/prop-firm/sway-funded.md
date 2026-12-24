@@ -1,8 +1,8 @@
 # Sway Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Sway Funded's Rapid one-step, Regular two-step and Instant accounts are compared on this profile through company information, trader reviews and regular fees by account type and size. Per-plan profit target, drawdown, consistency and payout rules sit beside the one-time entry fees, helping Forex/CFD traders decide whether an evaluation or the instant route fits their simulated trading. Check the separate Sway Funded deals page for whether anything is currently tracked.
-
 > **Official Sway Funded Registration & Active Offers:** https://propfirmdiscount.com/go/swayfunded
+
+Sway Funded's Rapid one-step, Regular two-step and Instant accounts are compared on this profile through company information, trader reviews and regular fees by account type and size. Per-plan profit target, drawdown, consistency and payout rules sit beside the one-time entry fees, helping Forex/CFD traders decide whether an evaluation or the instant route fits their simulated trading. Check the separate Sway Funded deals page for whether anything is currently tracked.
 
 - Prop firm: Sway Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

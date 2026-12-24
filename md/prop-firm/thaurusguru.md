@@ -1,8 +1,8 @@
 # ThaurusGuru Profile, Challenge Rules, Fees & Trader Reviews
 
-Forex/CFD and crypto traders comparing ThaurusGuru routes can start with the company information, contact details and trader reviews gathered on this profile, then work through regular challenge fees by account type and size. Instant Funded, Instant Pro, One Step, One Step Static, Two Step and Two Step Pro accounts each carry their own target, drawdown, best-day and profit split rules, so entry fee can be weighed against how the funded account actually behaves. Check the separate ThaurusGuru deals page for whether anything is currently tracked.
-
 > **Official ThaurusGuru Registration & Active Offers:** https://propfirmdiscount.com/go/thaurusguru
+
+Forex/CFD and crypto traders comparing ThaurusGuru routes can start with the company information, contact details and trader reviews gathered on this profile, then work through regular challenge fees by account type and size. Instant Funded, Instant Pro, One Step, One Step Static, Two Step and Two Step Pro accounts each carry their own target, drawdown, best-day and profit split rules, so entry fee can be weighed against how the funded account actually behaves. Check the separate ThaurusGuru deals page for whether anything is currently tracked.
 
 - Prop firm: ThaurusGuru
 - Status: Inactive Prop Firm (6+ months without new promos)

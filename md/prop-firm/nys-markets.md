@@ -1,8 +1,8 @@
 # NYS Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profile keeps that breadth readable with company information, contact details, trader reviews and regular fees by market, account type and size. One Rule, Turbo, Flex, Instant and Instant Daily routes sit alongside The Bee and Thunder accounts, each with profit target, drawdown, consistency and payout rules to check against your trading style. Current deals and discount codes are listed on the separate NYS Markets deals page.
+> **Verified NYS Markets Discount Code (checked 2026-12-12):** Enter standing code **PFD** at checkout for **75% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/nys-markets.
 
-> **Verified NYS Markets Discount Code:** Enter standing code **PFD** at checkout for **75% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/nys-markets.
+NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profile keeps that breadth readable with company information, contact details, trader reviews and regular fees by market, account type and size. One Rule, Turbo, Flex, Instant and Instant Daily routes sit alongside The Bee and Thunder accounts, each with profit target, drawdown, consistency and payout rules to check against your trading style. Current deals and discount codes are listed on the separate NYS Markets deals page.
 
 - Prop firm: NYS Markets
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profil
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/nys-markets
 - Deal last verified: 2026-12-12
-- Trustpilot score: 3.7/5 (3627 reviews)
+- Trustpilot score: 3.7/5 (3675 reviews)
 - Official web: nysmarkets.com
 - Email: help@nysmarkets.com
 - Address: St. Lucia

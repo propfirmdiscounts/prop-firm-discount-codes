@@ -1,8 +1,8 @@
 # Toptier Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Toptier Trader now trades as TX3 Funding, and this profile preserves the former name with company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro routes cover Forex/CFD, while Instant, Core and Prestige accounts cover futures, each with target, drawdown and payout rules for reference. Any deal history sits on the separate Toptier Trader deals page.
-
 > **Official Toptier Trader Registration & Active Offers:** https://propfirmdiscount.com/go/toptiertrader
+
+Toptier Trader now trades as TX3 Funding, and this profile preserves the former name with company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro routes cover Forex/CFD, while Instant, Core and Prestige accounts cover futures, each with target, drawdown and payout rules for reference. Any deal history sits on the separate Toptier Trader deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

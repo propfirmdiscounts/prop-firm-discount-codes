@@ -1,8 +1,8 @@
 # TenX Circle Profile, Challenge Rules, Fees & Trader Reviews
 
-TenX Circle replaces a conventional profit split with a fixed reward, and this profile explains that structure beside company information, trader reviews and regular Evaluation entry fees by account size. Per-plan rules cover the simulated assessment across perpetuals, FX and CFDs, on a one-time entry fee with no activation fee. Check the separate TenX Circle deals page for whether anything is currently tracked.
-
 > **Official TenX Circle Registration & Active Offers:** https://propfirmdiscount.com/go/tenx-circle
+
+TenX Circle replaces a conventional profit split with a fixed reward, and this profile explains that structure beside company information, trader reviews and regular Evaluation entry fees by account size. Per-plan rules cover the simulated assessment across perpetuals, FX and CFDs, on a one-time entry fee with no activation fee. Check the separate TenX Circle deals page for whether anything is currently tracked.
 
 - Prop firm: TenX Circle
 - Status: Inactive Prop Firm (6+ months without new promos)

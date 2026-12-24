@@ -1,14 +1,14 @@
 # FTMO Profile, Challenge Rules, Fees & Trader Reviews
 
-FTMO's profile here gathers company information, contact details and trader reviews alongside regular challenge fees by market, account type and size. The 1-Step Challenge, 2-Step Challenge and Instant Account serve Forex/CFD traders, while Growth and Pro extend the range into futures, and every route shows profit target, drawdown, profit split and payout rules for comparing evaluation against instant funding. Check the separate FTMO deals page for whether anything is currently tracked.
-
 > **Official FTMO Registration & Active Offers:** https://propfirmdiscount.com/go/ftmo
+
+FTMO's profile here gathers company information, contact details and trader reviews alongside regular challenge fees by market, account type and size. The 1-Step Challenge, 2-Step Challenge and Instant Account serve Forex/CFD traders, while Growth and Pro extend the range into futures, and every route shows profit target, drawdown, profit split and payout rules for comparing evaluation against instant funding. Check the separate FTMO deals page for whether anything is currently tracked.
 
 - Prop firm: FTMO
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ftmo
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.8/5 (60373 reviews)
+- Trustpilot score: 4.8/5 (60700 reviews)
 - Official web: ftmo.com
 - Email: support@ftmo.com
 - Address: Purkynova 2121/3, Prague, 11000, Czech Republic

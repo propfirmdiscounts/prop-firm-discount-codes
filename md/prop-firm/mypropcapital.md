@@ -1,8 +1,8 @@
 # MyPropCapital Profile, Challenge Rules, Fees & Trader Reviews
 
-On-chain simulated evaluations define MyPropCapital, and this profile prices its perpetuals range by account type and size: Prestige 1-Step, Prestige Instant and build-your-own routes beside Premium Classic and Turbo. Company information, contact details and trader reviews accompany per-plan profit target, drawdown, consistency, profit split and payout rules for traders comparing structures. Any deal history sits on the separate MyPropCapital deals page.
-
 > **Official MyPropCapital Registration & Active Offers:** https://propfirmdiscount.com/go/mypropcapital
+
+On-chain simulated evaluations define MyPropCapital, and this profile prices its perpetuals range by account type and size: Prestige 1-Step, Prestige Instant and build-your-own routes beside Premium Classic and Turbo. Company information, contact details and trader reviews accompany per-plan profit target, drawdown, consistency, profit split and payout rules for traders comparing structures. Any deal history sits on the separate MyPropCapital deals page.
 
 - Prop firm: MyPropCapital
 - Status: Inactive Prop Firm (6+ months without new promos)

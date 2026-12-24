@@ -1,14 +1,17 @@
 # Propr Profile, Challenge Rules, Fees & Trader Reviews
 
-Propr's perpetuals evaluations are laid out on this profile by account type and size, covering Max, Turbo, Classic and Pro one-step routes plus a Classic two-step. Company information and trader reviews accompany regular one-time entry fees across crypto, stocks, commodities and forex, with per-plan drawdown, consistency and payout rules for its simulated accounts. Check the separate Propr deals page for whether anything is currently tracked.
-
 > **Official Propr Registration & Active Offers:** https://propfirmdiscount.com/go/propr
+
+Propr's perpetuals evaluations are laid out on this profile by account type and size, covering Max, Turbo, Classic and Pro one-step routes plus a Classic two-step. Company information and trader reviews accompany regular one-time entry fees across crypto, stocks, commodities and forex, with per-plan drawdown, consistency and payout rules for its simulated accounts. Check the separate Propr deals page for whether anything is currently tracked.
 
 - Prop firm: Propr
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/propr
 - Deal last verified: 2026-12-19
+- Trustpilot score: 4.2/5 (72 reviews)
 - Official web: propr.xyz
+- Email: contact@propr.xyz
+- Address: Trinity Chambers PO Box 4301, Tortola, VG1110, British Virgin Islands
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propr/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propr/ (markdown: https://propfirmdiscount.com/deals/propr/md)
@@ -71,5 +74,4 @@ The pricing table covers 28 account options across the Perps market. Prices show
 
 ## Propr active promotions & deal ledger
 
-- Latest live campaign: [Propr Christmas 20% Off All Challenges](https://propfirmdiscount.com/deals/propr/propr-christmas-20-off-all-challenges/) — 20% Off (ends: 2026-12-23)
 - Full Propr campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/propr/ (markdown mirror: https://propfirmdiscount.com/deals/propr/md)

@@ -1,8 +1,8 @@
 # MVFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-MVFunded is the MarketsVox-backed, MT5-based firm behind matching 1 Step and 2 Step Challenges, priced here by account size beside company information, contact details and trader reviews. Its one-time payment structure with no activation fee keeps entry cost clear, while per-plan profit target, drawdown, consistency, profit split and payout rules define each Forex/CFD route. Any deal history sits on the separate MVFunded deals page.
-
 > **Official MVFunded Registration & Active Offers:** https://propfirmdiscount.com/go/mvfunded
+
+MVFunded is the MarketsVox-backed, MT5-based firm behind matching 1 Step and 2 Step Challenges, priced here by account size beside company information, contact details and trader reviews. Its one-time payment structure with no activation fee keeps entry cost clear, while per-plan profit target, drawdown, consistency, profit split and payout rules define each Forex/CFD route. Any deal history sits on the separate MVFunded deals page.
 
 - Prop firm: MVFunded
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # FundedNext Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-This page gives futures traders their own FundedNext Futures reference: company information, contact details and trader reviews, with regular fees by account type and size for the futures range. Flex, Rapid Pro and Rapid Daily evaluations sit alongside the Futures Direct route, and per-plan profit target, drawdown, consistency, profit split and payout rules make evaluation and direct funding easy to compare. Current deals and discount codes are listed on the separate FundedNext Futures deals page.
+> **Verified FundedNext Futures Discount Code (checked 2026-10-22):** Enter standing code **PFDC** at checkout for **up to 50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundednextfutures.
 
-> **Verified FundedNext Futures Discount Code:** Enter standing code **PFDC** at checkout for **up to 50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundednextfutures.
+This page gives futures traders their own FundedNext Futures reference: company information, contact details and trader reviews, with regular fees by account type and size for the futures range. Flex, Rapid Pro and Rapid Daily evaluations sit alongside the Futures Direct route, and per-plan profit target, drawdown, consistency, profit split and payout rules make evaluation and direct funding easy to compare. Current deals and discount codes are listed on the separate FundedNext Futures deals page.
 
 - Prop firm: FundedNext Futures
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ This page gives futures traders their own FundedNext Futures reference: company 
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundednextfutures
 - Deal last verified: 2026-10-22
-- Trustpilot score: 4.5/5 (87001 reviews)
+- Trustpilot score: 4.5/5 (87306 reviews)
 - Official web: fundednext.com/futures
 - Email: support@fundednext.com
 - Address: Office no. 7, AI Robotics HUB, C1 Building, AFZ,, Ajman, U.A.E.

@@ -1,8 +1,8 @@
 # Trade The Pool Profile, Challenge Rules, Fees & Trader Reviews
 
-Stock traders get a dedicated profile here for Trade The Pool, from the team behind The5ers, with company information, contact details, trader reviews and regular fees by account type and size. Beginner FLEX and Advanced Edge day-trade evaluations differ in timing and structure from the Swing FLEX route, and each plan lists drawdown, consistency, profit split and payout rules for equity-focused comparison before entry. Current deals and discount codes are listed on the separate Trade The Pool deals page.
+> **Verified Trade The Pool Discount Code (checked 2026-12-14):** Enter standing code **WWS4GW** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/tradethepool.
 
-> **Verified Trade The Pool Discount Code:** Enter standing code **WWS4GW** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/tradethepool.
+Stock traders get a dedicated profile here for Trade The Pool, from the team behind The5ers, with company information, contact details, trader reviews and regular fees by account type and size. Beginner FLEX and Advanced Edge day-trade evaluations differ in timing and structure from the Swing FLEX route, and each plan lists drawdown, consistency, profit split and payout rules for equity-focused comparison before entry. Current deals and discount codes are listed on the separate Trade The Pool deals page.
 
 - Prop firm: Trade The Pool
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Stock traders get a dedicated profile here for Trade The Pool, from the team beh
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tradethepool
 - Deal last verified: 2026-12-14
-- Trustpilot score: 4.5/5 (1097 reviews)
+- Trustpilot score: 4.4/5 (1105 reviews)
 - Official web: tradethepool.com
 - Email: help@tradethepool.com
 - Address: Ha'tidhar 2, Raanana, 456100, Israel

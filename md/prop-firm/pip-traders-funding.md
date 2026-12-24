@@ -1,8 +1,8 @@
 # Pip Traders Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Readers researching Pip Traders Funding will find company information, contact details and trader reviews gathered on this profile, covering its one-step and two-step evaluation background across forex, indices, commodities and crypto. No challenge pricing table or per-plan rules are currently listed here, so entry fees, drawdown limits and payout terms should be confirmed through official channels before entering. Any deal history sits on the separate Pip Traders Funding deals page.
-
 > **Official Pip Traders Funding Registration & Active Offers:** https://propfirmdiscount.com/go/piptradersfunding
+
+Readers researching Pip Traders Funding will find company information, contact details and trader reviews gathered on this profile, covering its one-step and two-step evaluation background across forex, indices, commodities and crypto. No challenge pricing table or per-plan rules are currently listed here, so entry fees, drawdown limits and payout terms should be confirmed through official channels before entering. Any deal history sits on the separate Pip Traders Funding deals page.
 
 - Prop firm: Pip Traders Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

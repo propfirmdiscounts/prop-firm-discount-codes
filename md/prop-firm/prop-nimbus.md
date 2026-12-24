@@ -1,8 +1,8 @@
 # Prop Nimbus Profile, Challenge Rules, Fees & Trader Reviews
 
-Prop Nimbus is profiled here around its Two Phase Challenge, with company information and trader reviews beside regular fees by account size for Forex/CFD traders. Per-plan profit target, drawdown and profit split rules sit with the pricing so readers can judge the two-step evaluation structure, while instant-funded routes across forex, indices, crypto and metals add context. Any deal history sits on the separate Prop Nimbus deals page.
-
 > **Official Prop Nimbus Registration & Active Offers:** https://propfirmdiscount.com/go/propnimbus
+
+Prop Nimbus is profiled here around its Two Phase Challenge, with company information and trader reviews beside regular fees by account size for Forex/CFD traders. Per-plan profit target, drawdown and profit split rules sit with the pricing so readers can judge the two-step evaluation structure, while instant-funded routes across forex, indices, crypto and metals add context. Any deal history sits on the separate Prop Nimbus deals page.
 
 - Prop firm: Prop Nimbus
 - Status: Inactive Prop Firm (6+ months without new promos)

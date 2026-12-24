@@ -1,8 +1,8 @@
 # Strix Options Profile, Challenge Rules, Fees & Trader Reviews
 
-Options traders get a focused reference in this Strix Options profile: company information, trader reviews and regular fees by account type and size for Strix, Express and Strix Pro evaluations. The routes trade listed United States equity, ETF and index options, with per-plan drawdown, target and payout rules covering how buy-only plans differ from Pro spreads and defined-risk selling. Check the separate Strix Options deals page for whether anything is currently tracked.
-
 > **Official Strix Options Registration & Active Offers:** https://propfirmdiscount.com/go/strix-options
+
+Options traders get a focused reference in this Strix Options profile: company information, trader reviews and regular fees by account type and size for Strix, Express and Strix Pro evaluations. The routes trade listed United States equity, ETF and index options, with per-plan drawdown, target and payout rules covering how buy-only plans differ from Pro spreads and defined-risk selling. Check the separate Strix Options deals page for whether anything is currently tracked.
 
 - Prop firm: Strix Options
 - Status: Inactive Prop Firm (6+ months without new promos)

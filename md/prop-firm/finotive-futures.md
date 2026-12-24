@@ -1,8 +1,8 @@
 # Finotive Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Within the wider Finotive ecosystem, Finotive Futures is the futures arm, profiled here with company information, contact details, trader reviews and official regular fees by account type and size. One Step Evaluation, One Step Funded, Instant and Flex Challenge accounts across CME-group futures can be compared on drawdown, consistency, profit split and payout rules before choosing between evaluation and direct-funded routes. Current deals and discount codes are listed on the separate Finotive Futures deals page.
+> **Verified Finotive Futures Discount Code (checked 2026-12-16):** Enter standing code **PFDC1** at checkout for **25% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/finotivefutures.
 
-> **Verified Finotive Futures Discount Code:** Enter standing code **PFDC1** at checkout for **25% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/finotivefutures.
+Within the wider Finotive ecosystem, Finotive Futures is the futures arm, profiled here with company information, contact details, trader reviews and official regular fees by account type and size. One Step Evaluation, One Step Funded, Instant and Flex Challenge accounts across CME-group futures can be compared on drawdown, consistency, profit split and payout rules before choosing between evaluation and direct-funded routes. Current deals and discount codes are listed on the separate Finotive Futures deals page.
 
 - Prop firm: Finotive Futures
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Within the wider Finotive ecosystem, Finotive Futures is the futures arm, profil
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/finotivefutures
 - Deal last verified: 2026-12-16
-- Trustpilot score: 4.0/5 (18 reviews)
+- Trustpilot score: 4.1/5 (18 reviews)
 - Official web: finotivefutures.com
 - Email: support@finotivefutures.com
 - Address: Innovation One Building, Level 2, DIFC, Dubai, U.A.E.

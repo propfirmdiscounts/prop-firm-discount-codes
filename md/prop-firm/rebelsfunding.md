@@ -1,14 +1,14 @@
 # RebelsFunding Profile, Challenge Rules, Fees & Trader Reviews
 
-Slovakia-based RebelsFunding builds its Forex and CFD range around phased programmes, set out here with company information, contact details, trader reviews and regular fees by programme and account size. Copper, Bronze and Silver step down through four, three and two phases, Gold runs a single phase and Diamond is semi-instant, with unlimited time to complete the rules and drawdown and payout terms shown per plan. Current deals and discount codes are listed on the separate RebelsFunding deals page.
-
 > **Official RebelsFunding Registration & Active Offers:** https://propfirmdiscount.com/go/rebelsfunding
+
+Slovakia-based RebelsFunding builds its Forex and CFD range around phased programmes, set out here with company information, contact details, trader reviews and regular fees by programme and account size. Copper, Bronze and Silver step down through four, three and two phases, Gold runs a single phase and Diamond is semi-instant, with unlimited time to complete the rules and drawdown and payout terms shown per plan. Current deals and discount codes are listed on the separate RebelsFunding deals page.
 
 - Prop firm: RebelsFunding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/rebelsfunding
 - Deal last verified: 2026-12-22
-- Trustpilot score: 4.3/5 (3037 reviews)
+- Trustpilot score: 4.3/5 (3046 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
 - Address: Landererova 8, Bratislava, 811 09, Slovakia

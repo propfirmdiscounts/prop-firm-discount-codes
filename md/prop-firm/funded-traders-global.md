@@ -1,8 +1,8 @@
 # Funded Traders Global Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Traders Global spans three evaluation lengths, and this profile lays them out with company information, contact details and trader reviews. Regular fees by account size cover 1-Step, 2-Step and 3-Step Forex/CFD challenges, whose no-time-limit structure and expert advisor allowance can be weighed against profit target, drawdown and payout rules. Any deal history sits on the separate Funded Traders Global deals page.
-
 > **Official Funded Traders Global Registration & Active Offers:** https://propfirmdiscount.com/go/fundedtradersglobal
+
+Funded Traders Global spans three evaluation lengths, and this profile lays them out with company information, contact details and trader reviews. Regular fees by account size cover 1-Step, 2-Step and 3-Step Forex/CFD challenges, whose no-time-limit structure and expert advisor allowance can be weighed against profit target, drawdown and payout rules. Any deal history sits on the separate Funded Traders Global deals page.
 
 - Prop firm: Funded Traders Global
 - Status: Inactive Prop Firm (6+ months without new promos)

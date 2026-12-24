@@ -1,8 +1,8 @@
 # Fundex Profile, Challenge Rules, Fees & Trader Reviews
 
-A single evaluation route keeps this Fundex profile focused: company information, contact details and trader reviews, plus regular fees by account size for the 2-Step Classic challenge. Forex/CFD traders can weigh the entry fee directly against profit target, drawdown, consistency, profit split and payout rules, with the firm's live-market, on-chain verification positioning explained in the profile. Current deals and discount codes are listed on the separate Fundex deals page.
+> **Verified Fundex Discount Code (checked 2026-10-09):** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundex.
 
-> **Verified Fundex Discount Code:** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundex.
+A single evaluation route keeps this Fundex profile focused: company information, contact details and trader reviews, plus regular fees by account size for the 2-Step Classic challenge. Forex/CFD traders can weigh the entry fee directly against profit target, drawdown, consistency, profit split and payout rules, with the firm's live-market, on-chain verification positioning explained in the profile. Current deals and discount codes are listed on the separate Fundex deals page.
 
 - Prop firm: Fundex
 - Status: Active Prop Firm

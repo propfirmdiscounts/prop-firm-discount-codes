@@ -1,8 +1,8 @@
 # Funding Your Trades Profile, Challenge Rules, Fees & Trader Reviews
 
-The Prime range defines Funding Your Trades, and this profile introduces the firm before its pricing: company information, contact details and trader reviews sit with regular challenge fees by account type and size. Prime 1-Step, 2-Step and Instant routes serve Forex/CFD traders, each showing profit target, drawdown, consistency, profit split and payout rules beside the entry fee for every account size. Current deals and discount codes are listed on the separate Funding Your Trades deals page.
+> **Verified Funding Your Trades Discount Code (checked 2026-12-14):** Enter standing code **PFD** at checkout for **2% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundingyourtrades.
 
-> **Verified Funding Your Trades Discount Code:** Enter standing code **PFD** at checkout for **2% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundingyourtrades.
+The Prime range defines Funding Your Trades, and this profile introduces the firm before its pricing: company information, contact details and trader reviews sit with regular challenge fees by account type and size. Prime 1-Step, 2-Step and Instant routes serve Forex/CFD traders, each showing profit target, drawdown, consistency, profit split and payout rules beside the entry fee for every account size. Current deals and discount codes are listed on the separate Funding Your Trades deals page.
 
 - Prop firm: Funding Your Trades
 - Status: Active Prop Firm

@@ -1,8 +1,8 @@
 # Earn2Trade Profile, Challenge Rules, Fees & Trader Reviews
 
-Earn2Trade's futures programmes are compared here through company information, contact details, trader reviews and official regular monthly subscription fees by account type and size. Trader Career Path, The Gauntlet Mini and Access differ in pacing, drawdown structure and progression to a funded account, so consistency, contract limits, profit split and payout terms deserve as much attention as the subscription itself. Current deals and discount codes are listed on the separate Earn2Trade deals page.
+> **Verified Earn2Trade Discount Code (checked 2026-12-02):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/earn2trade.
 
-> **Verified Earn2Trade Discount Code:** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/earn2trade.
+Earn2Trade's futures programmes are compared here through company information, contact details, trader reviews and official regular monthly subscription fees by account type and size. Trader Career Path, The Gauntlet Mini and Access differ in pacing, drawdown structure and progression to a funded account, so consistency, contract limits, profit split and payout terms deserve as much attention as the subscription itself. Current deals and discount codes are listed on the separate Earn2Trade deals page.
 
 - Prop firm: Earn2Trade
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Earn2Trade's futures programmes are compared here through company information, c
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/earn2trade
 - Deal last verified: 2026-12-02
-- Trustpilot score: 4.5/5 (5173 reviews)
+- Trustpilot score: 4.5/5 (5180 reviews)
 - Official web: earn2trade.com
 - Email: support@earn2trade.com
 - Address: North Gould Street 30, Sheridan, 82801, United States

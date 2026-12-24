@@ -1,8 +1,8 @@
 # FX2 Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-FX2 Funding spans Forex/CFD and futures, and this profile keeps both sides readable with company information, contact details and trader reviews. Regular fees by market, account type and size cover 1-Step, 1-Step Pro and 2-Step Challenges plus Instant Funding, with Starter and Expert futures plans alongside and per-plan payout rules throughout. Any deal history sits on the separate FX2 Funding deals page.
-
 > **Official FX2 Funding Registration & Active Offers:** https://propfirmdiscount.com/go/fx2funding
+
+FX2 Funding spans Forex/CFD and futures, and this profile keeps both sides readable with company information, contact details and trader reviews. Regular fees by market, account type and size cover 1-Step, 1-Step Pro and 2-Step Challenges plus Instant Funding, with Starter and Expert futures plans alongside and per-plan payout rules throughout. Any deal history sits on the separate FX2 Funding deals page.
 
 - Prop firm: FX2 Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

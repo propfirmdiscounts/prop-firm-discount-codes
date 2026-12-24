@@ -1,8 +1,8 @@
 # TradoVault Profile, Challenge Rules, Fees & Trader Reviews
 
-Perpetuals and futures traders can compare TradoVault here through company information, contact details, trader reviews and regular challenge fees by market, account type and size for its 1-Step, 2-Step and Futures evaluations, with profit target, drawdown, profit split and payout rules per plan. TradoVault is a perpetual-futures prop firm with 1-Step, 2-Step and Futures-Style challenges, static drawdown, no consistency rule, and USDT payouts. Check the separate TradoVault deals page for whether anything is currently tracked.
-
 > **Verified TradoVault Discount Code:** Enter standing code **PFD** at checkout for **40% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/tradovault.
+
+Perpetuals and futures traders can compare TradoVault here through company information, contact details, trader reviews and regular challenge fees by market, account type and size for its 1-Step, 2-Step and Futures evaluations, with profit target, drawdown, profit split and payout rules per plan. TradoVault is a perpetual-futures prop firm with 1-Step, 2-Step and Futures-Style challenges, static drawdown, no consistency rule, and USDT payouts. Check the separate TradoVault deals page for whether anything is currently tracked.
 
 - Prop firm: TradoVault
 - Status: Inactive Prop Firm (6+ months without new promos)

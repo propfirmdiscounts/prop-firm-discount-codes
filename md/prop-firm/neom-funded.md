@@ -1,8 +1,8 @@
 # NEOM Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-NEOM Funded offers four distinct phase and activation structures — NEO NOVA, NEO DUO, NEO EXPRESS and NEO ACCESS — priced here by account type and size for its MT5 forex and metals challenges. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency, profit split and payout rules. Check the separate NEOM Funded deals page for whether anything is currently tracked.
-
 > **Official NEOM Funded Registration & Active Offers:** https://propfirmdiscount.com/go/neom-funded
+
+NEOM Funded offers four distinct phase and activation structures — NEO NOVA, NEO DUO, NEO EXPRESS and NEO ACCESS — priced here by account type and size for its MT5 forex and metals challenges. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency, profit split and payout rules. Check the separate NEOM Funded deals page for whether anything is currently tracked.
 
 - Prop firm: NEOM Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

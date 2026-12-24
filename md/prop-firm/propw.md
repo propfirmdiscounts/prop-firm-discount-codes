@@ -1,8 +1,8 @@
 # PropW Profile, Challenge Rules, Fees & Trader Reviews
 
-Crypto perpetuals traders can compare PropW here through company information, trader reviews and regular fees by account type and size. The range runs from the timed HourTrader format through 1-Step and 2-Step challenges to Instant Funding on its own trading terminal, with per-plan drawdown, consistency and payout rules beside each one-time entry fee. Check the separate PropW deals page for whether anything is currently tracked.
-
 > **Official PropW Registration & Active Offers:** https://propfirmdiscount.com/go/propw
+
+Crypto perpetuals traders can compare PropW here through company information, trader reviews and regular fees by account type and size. The range runs from the timed HourTrader format through 1-Step and 2-Step challenges to Instant Funding on its own trading terminal, with per-plan drawdown, consistency and payout rules beside each one-time entry fee. Check the separate PropW deals page for whether anything is currently tracked.
 
 - Prop firm: PropW
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # Nordic Funder Profile, Challenge Rules, Fees & Trader Reviews
 
-Nordic Funder runs one of the broader ranges here, spanning Forex/CFD, crypto and equities evaluations in one-step, two-step and three-step formats, Lite variants and Instant Funding Lite. This profile prices every route by market, account type and size beside company information, contact details, trader reviews and per-plan drawdown, consistency and payout rules. Any deal history sits on the separate Nordic Funder deals page.
-
 > **Official Nordic Funder Registration & Active Offers:** https://propfirmdiscount.com/go/nordicfunder
+
+Nordic Funder runs one of the broader ranges here, spanning Forex/CFD, crypto and equities evaluations in one-step, two-step and three-step formats, Lite variants and Instant Funding Lite. This profile prices every route by market, account type and size beside company information, contact details, trader reviews and per-plan drawdown, consistency and payout rules. Any deal history sits on the separate Nordic Funder deals page.
 
 - Prop firm: Nordic Funder
 - Status: Inactive Prop Firm (6+ months without new promos)

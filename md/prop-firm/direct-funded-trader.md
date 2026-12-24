@@ -1,8 +1,8 @@
 # Direct Funded Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Direct Funded Trader's Forex/CFD range is organised here through company information, contact details and trader reviews, with official regular fees listed by account type and size. The standard Evaluation sits beside Turbo, Fast Funding Standard and Instant Funding accounts covering forex, indices and commodities, and each route sets out profit target, drawdown, consistency, profit split and payout rules so traders can compare structure before entering. Current deals and discount codes are listed on the separate Direct Funded Trader deals page.
+> **Verified Direct Funded Trader Discount Code (checked 2026-11-24):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/directfundedtrader.
 
-> **Verified Direct Funded Trader Discount Code:** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/directfundedtrader.
+Direct Funded Trader's Forex/CFD range is organised here through company information, contact details and trader reviews, with official regular fees listed by account type and size. The standard Evaluation sits beside Turbo, Fast Funding Standard and Instant Funding accounts covering forex, indices and commodities, and each route sets out profit target, drawdown, consistency, profit split and payout rules so traders can compare structure before entering. Current deals and discount codes are listed on the separate Direct Funded Trader deals page.
 
 - Prop firm: Direct Funded Trader
 - Status: Active Prop Firm

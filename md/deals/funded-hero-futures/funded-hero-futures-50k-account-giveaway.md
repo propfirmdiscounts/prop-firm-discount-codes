@@ -23,13 +23,13 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from Funded Hero Futures
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [Funded Hero Futures 70% Off Hero X Christmas](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/) | Christmas | 70% Off | Limited time |
-| [Funded Hero Futures: 70% Off Futures Accounts](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/) | - | 70% Off | Ended |
-| [Funded Hero Futures: 55% Off Entry Fees Plus Buy One Get One Free](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-55-off-bogo/) | - | 55% Off | Ended |
-| [Funded Hero Futures 70% Off 10k to 100k Instant Accounts Upfront Purchase Cost](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-10k-100k-instant-accounts/) | - | 70% Off | Ended |
-| [Funded Hero Futures: 55% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-55-off-all-accounts/) | - | 55% Off | Ended |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [Funded Hero Futures 70% Off Hero X Christmas](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/) | Christmas | 70% Off | PFD | Limited time |
+| [Funded Hero Futures: 70% Off Futures Accounts](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/) | - | 70% Off | PFD | Ended |
+| [Funded Hero Futures: 55% Off Entry Fees Plus Buy One Get One Free](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-55-off-bogo/) | - | 55% Off | PFD | Ended |
+| [Funded Hero Futures 70% Off 10k to 100k Instant Accounts Upfront Purchase Cost](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-10k-100k-instant-accounts/) | - | 70% Off | PFD | Ended |
+| [Funded Hero Futures: 55% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-55-off-all-accounts/) | - | 55% Off | PFD | Ended |
 
 ## Frequently Asked Questions
 

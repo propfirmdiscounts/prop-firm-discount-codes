@@ -1,8 +1,8 @@
 # Axora Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Axora Funded spans Forex/CFD and futures on its own platform, and this profile organises company information, contact details, trader reviews and regular fees by market, account type and size. Classic, 1-Step, Ascent, Spark, Pass and Bolt routes sit alongside Elite and Futures accounts, each with profit target, drawdown, consistency, profit split and payout rules to weigh before entering. Any deal history sits on the separate Axora Funded deals page.
-
 > **Official Axora Funded Registration & Active Offers:** https://propfirmdiscount.com/go/axora-funded
+
+Axora Funded spans Forex/CFD and futures on its own platform, and this profile organises company information, contact details, trader reviews and regular fees by market, account type and size. Classic, 1-Step, Ascent, Spark, Pass and Bolt routes sit alongside Elite and Futures accounts, each with profit target, drawdown, consistency, profit split and payout rules to weigh before entering. Any deal history sits on the separate Axora Funded deals page.
 
 - Prop firm: Axora Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

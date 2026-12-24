@@ -1,8 +1,8 @@
 # Top One Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders can compare Top One Futures account routes here, starting with company information and trader reviews, then regular fees by account type and size. Elite Daily and Elite Access evaluations sit beside INSTANT Sim Funded, IGNITE Instant Funding and X-Zero accounts, each carrying drawdown, consistency, contract limits and payout terms, including caps and timing, so the cost of each path to funding is clear. Current deals and discount codes are listed on the separate Top One Futures deals page.
+> **Verified Top One Futures Discount Code (checked 2026-12-21):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/toponefutures.
 
-> **Verified Top One Futures Discount Code:** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/toponefutures.
+Futures traders can compare Top One Futures account routes here, starting with company information and trader reviews, then regular fees by account type and size. Elite Daily and Elite Access evaluations sit beside INSTANT Sim Funded, IGNITE Instant Funding and X-Zero accounts, each carrying drawdown, consistency, contract limits and payout terms, including caps and timing, so the cost of each path to funding is clear. Current deals and discount codes are listed on the separate Top One Futures deals page.
 
 - Prop firm: Top One Futures
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Futures traders can compare Top One Futures account routes here, starting with c
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/toponefutures
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.8/5 (5956 reviews)
+- Trustpilot score: 4.8/5 (6007 reviews)
 - Official web: toponefutures.com
 - Address: United States
 - Market type: Futures

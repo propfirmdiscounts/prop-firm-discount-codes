@@ -1,14 +1,14 @@
 # Elite Trader Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-CME futures traders can work through this Elite Trader Funding profile in order: company information, contact details, trader reviews, then official regular fees by account type and size. The 1 Step evaluation, billed monthly with activation after passing, sits beside End of Day, Static, Diamond Hands, Fast Track and Direct to Funded routes, each with drawdown, consistency and payout rules to compare. Current deals and discount codes are listed on the separate Elite Trader Funding deals page.
-
 > **Official Elite Trader Funding Registration & Active Offers:** https://propfirmdiscount.com/go/elitetraderfunding
+
+CME futures traders can work through this Elite Trader Funding profile in order: company information, contact details, trader reviews, then official regular fees by account type and size. The 1 Step evaluation, billed monthly with activation after passing, sits beside End of Day, Static, Diamond Hands, Fast Track and Direct to Funded routes, each with drawdown, consistency and payout rules to compare. Current deals and discount codes are listed on the separate Elite Trader Funding deals page.
 
 - Prop firm: Elite Trader Funding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/elitetraderfunding
 - Deal last verified: 2026-12-19
-- Trustpilot score: 3.7/5 (1191 reviews)
+- Trustpilot score: 3.6/5 (1192 reviews)
 - Official web: elitetraderfunding.app
 - Email: support@elitetraderfunding.com
 - Address: 2810 N Church St, PMB 53832, Wilmington, 19802, United States

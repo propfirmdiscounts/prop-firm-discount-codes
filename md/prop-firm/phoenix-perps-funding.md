@@ -1,8 +1,8 @@
 # Phoenix Perpetuals Profile, Challenge Rules, Fees & Trader Reviews
 
-Perpetuals traders can use this Phoenix Perpetuals profile to compare its three challenge lines before paying a one-time entry fee, with company information, trader reviews and regular fees by account type and size. Sharp and Steady differ mainly in target and static drawdown room, while Forge lets traders shape the limits themselves, and consistency, profit split and on-demand payout rules are shown per plan. Current deals and discount codes are listed on the separate Phoenix Perpetuals deals page.
+> **Verified Phoenix Perpetuals Discount Code (checked 2026-12-05):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phoenixperpsfunding.
 
-> **Verified Phoenix Perpetuals Discount Code:** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phoenixperpsfunding.
+Perpetuals traders can use this Phoenix Perpetuals profile to compare its three challenge lines before paying a one-time entry fee, with company information, trader reviews and regular fees by account type and size. Sharp and Steady differ mainly in target and static drawdown room, while Forge lets traders shape the limits themselves, and consistency, profit split and on-demand payout rules are shown per plan. Current deals and discount codes are listed on the separate Phoenix Perpetuals deals page.
 
 - Prop firm: Phoenix Perpetuals
 - Status: Active Prop Firm

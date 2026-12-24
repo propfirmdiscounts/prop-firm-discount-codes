@@ -1,8 +1,8 @@
 # Phidias Propfirm Profile, Challenge Rules, Fees & Trader Reviews
 
-Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with company information, trader reviews and regular challenge fees by account type and size. Express to Live, Fundamental and Premium evaluations each carry their own profit target, drawdown, holding and payout terms, and the Advent Edition challenge sits in the same table, helping futures traders compare entry fee against the rules governing each route. Current deals and discount codes are listed on the separate Phidias Propfirm deals page.
+> **Verified Phidias Propfirm Discount Code (checked 2026-12-11):** Enter standing code **PFD** at checkout for **up to 80% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phidiaspropfirm.
 
-> **Verified Phidias Propfirm Discount Code:** Enter standing code **PFD** at checkout for **up to 80% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phidiaspropfirm.
+Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with company information, trader reviews and regular challenge fees by account type and size. Express to Live, Fundamental and Premium evaluations each carry their own profit target, drawdown, holding and payout terms, and the Advent Edition challenge sits in the same table, helping futures traders compare entry fee against the rules governing each route. Current deals and discount codes are listed on the separate Phidias Propfirm deals page.
 
 - Prop firm: Phidias Propfirm
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with comp
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/phidiaspropfirm
 - Deal last verified: 2026-12-11
-- Trustpilot score: 2.9/5 (349 reviews)
+- Trustpilot score: 2.9/5 (348 reviews)
 - Official web: phidiaspropfirm.com
 - Address: Gibraltar
 - Market type: Futures

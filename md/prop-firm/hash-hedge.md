@@ -1,8 +1,8 @@
 # Hash Hedge Profile, Challenge Rules, Fees & Trader Reviews
 
-Hash Hedge is a proprietary trading firm offering Perps, Stocks funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Hash Hedge Registration & Active Offers:** https://propfirmdiscount.com/go/hash-hedge
+
+Hash Hedge is a proprietary trading firm offering Perps, Stocks funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Hash Hedge
 - Status: Inactive Prop Firm (6+ months without new promos)

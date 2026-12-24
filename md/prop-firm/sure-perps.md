@@ -1,14 +1,16 @@
 # Sure Perps Profile, Challenge Rules, Fees & Trader Reviews
 
-Sure Perps is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Sure Perps Registration & Active Offers:** https://propfirmdiscount.com/go/sure-perps
+
+Sure Perps is a perpetuals prop firm built for traders who want simple rules and fast rewards. Trade perps on coins, stocks, indices, gold, forex and commodities, with live prices from Hyperliquid. Choose a 1 Step challenge or Instant Funding, and customize your challenge: account size, profit target, max loss and reward split. Get a funded account of up to $50,000 and keep up to 100% of the profit you make as rewards, reviewed in 2 hours on average. Over $5,000,000 paid out across our brands.
 
 - Prop firm: Sure Perps
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/sure-perps
 - Deal last verified: 2026-12-20
 - Official web: sureperps.com
+- Email: support@sureperps.com
+- Address: United Kingdom
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/sure-perps/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/sure-perps/ (markdown: https://propfirmdiscount.com/deals/sure-perps/md)

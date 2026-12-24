@@ -1,14 +1,14 @@
 # Hantec Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Evaluation styles are separated clearly in this Hantec Trader profile: company information, contact details and trader reviews, followed by regular fees by account type and size. Express one-step, Enhanced and EnhancedX two-step and Endurance three-step routes sit with Instant Funding, Instant Lite and Instant24 accounts, plus prediction-market challenges, each showing profit target, drawdown and payout rules. Check the separate Hantec Trader deals page for whether anything is currently tracked.
-
 > **Official Hantec Trader Registration & Active Offers:** https://propfirmdiscount.com/go/hantectrader
+
+Evaluation styles are separated clearly in this Hantec Trader profile: company information, contact details and trader reviews, followed by regular fees by account type and size. Express one-step, Enhanced and EnhancedX two-step and Endurance three-step routes sit with Instant Funding, Instant Lite and Instant24 accounts, plus prediction-market challenges, each showing profit target, drawdown and payout rules. Check the separate Hantec Trader deals page for whether anything is currently tracked.
 
 - Prop firm: Hantec Trader
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/hantectrader
 - Deal last verified: 2026-10-14
-- Trustpilot score: 4.3/5 (942 reviews)
+- Trustpilot score: 4.4/5 (956 reviews)
 - Official web: hmarkets.com
 - Address: Mauritius
 - Market type: Forex/CFD, Predictions

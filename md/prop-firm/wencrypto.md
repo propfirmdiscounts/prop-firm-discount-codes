@@ -1,8 +1,8 @@
 # WenCrypto Profile, Challenge Rules, Fees & Trader Reviews
 
-WenCrypto is built for crypto traders, with Single Pass, Double Pass and Buy Now Pay Later challenges traded in its own terminal. This profile brings company information, contact details and trader reviews together with regular one-time fees by account type and size, and per-plan profit target, drawdown, consistency, profit split and payout rules, so the simulated routes can be compared before entry. Check the separate WenCrypto deals page for whether anything is currently tracked.
-
 > **Official WenCrypto Registration & Active Offers:** https://propfirmdiscount.com/go/wencrypto
+
+WenCrypto is built for crypto traders, with Single Pass, Double Pass and Buy Now Pay Later challenges traded in its own terminal. This profile brings company information, contact details and trader reviews together with regular one-time fees by account type and size, and per-plan profit target, drawdown, consistency, profit split and payout rules, so the simulated routes can be compared before entry. Check the separate WenCrypto deals page for whether anything is currently tracked.
 
 - Prop firm: WenCrypto
 - Status: Inactive Prop Firm (6+ months without new promos)

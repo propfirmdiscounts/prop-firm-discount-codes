@@ -1,8 +1,8 @@
 # Funded Hero Profile, Challenge Rules, Fees & Trader Reviews
 
-Hero and Villain account families anchor this Funded Hero profile, which pairs company information, contact details and trader reviews with regular challenge fees by account type and size. One-step, two-step and three-step evaluations in both families, plus Instant Hero, Instant Villain and Instant Elite routes, let Forex/CFD traders compare entry fee against profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate Funded Hero deals page.
+> **Verified Funded Hero Discount Code (checked 2026-12-23):** Enter standing code **PFD** at checkout for **65% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedhero.
 
-> **Verified Funded Hero Discount Code:** Enter standing code **PFD** at checkout for **65% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedhero.
+Hero and Villain account families anchor this Funded Hero profile, which pairs company information, contact details and trader reviews with regular challenge fees by account type and size. One-step, two-step and three-step evaluations in both families, plus Instant Hero, Instant Villain and Instant Elite routes, let Forex/CFD traders compare entry fee against profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate Funded Hero deals page.
 
 - Prop firm: Funded Hero
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Hero and Villain account families anchor this Funded Hero profile, which pairs c
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedhero
 - Deal last verified: 2026-12-23
-- Trustpilot score: 3.8/5 (465 reviews)
+- Trustpilot score: 3.8/5 (466 reviews)
 - Official web: fundedhero.com
 - Address: United States
 - Market type: Forex/CFD

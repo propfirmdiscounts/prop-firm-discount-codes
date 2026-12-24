@@ -1,8 +1,8 @@
 # The5ers Profile, Challenge Rules, Fees & Trader Reviews
 
-The5ers profile brings company information, contact details and trader reviews together with regular challenge fees across Forex/CFD and futures, listed by account type and size. Growth, High Stakes and Bootcamp evaluations sit beside Futures Daytrade and Futures Swing routes, and each plan sets out profit target, drawdown, leverage, profit split and payout timing, giving traders a clear basis for comparing how the routes scale. Check the separate The5ers deals page for whether anything is currently tracked.
+> **Verified The5ers Discount Code (checked 2026-12-20):** Enter standing code **NKY03MTJGM** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/the5ers.
 
-> **Verified The5ers Discount Code:** Enter standing code **NKY03MTJGM** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/the5ers.
+The5ers profile brings company information, contact details and trader reviews together with regular challenge fees across Forex/CFD and futures, listed by account type and size. Growth, High Stakes and Bootcamp evaluations sit beside Futures Daytrade and Futures Swing routes, and each plan sets out profit target, drawdown, leverage, profit split and payout timing, giving traders a clear basis for comparing how the routes scale. Check the separate The5ers deals page for whether anything is currently tracked.
 
 - Prop firm: The5ers
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ The5ers profile brings company information, contact details and trader reviews t
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/the5ers
 - Deal last verified: 2026-12-20
-- Trustpilot score: 4.7/5 (48222 reviews)
+- Trustpilot score: 4.7/5 (48472 reviews)
 - Official web: the5ers.com
 - Email: help@the5ers.com
 - Address: Hatidhar 2, Raanana, Israel

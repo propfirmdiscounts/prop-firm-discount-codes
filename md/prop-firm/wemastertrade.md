@@ -1,8 +1,8 @@
 # WeMasterTrade Profile, Challenge Rules, Fees & Trader Reviews
 
-WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here with company information, contact details, trader reviews and regular fees by account size. The 1-Phase Challenge assesses traders before funding, while Instant Funding skips that stage, and both routes list profit target, drawdown, consistency, profit split and payout conditions for direct comparison. Current deals and discount codes are listed on the separate WeMasterTrade deals page.
+> **Verified WeMasterTrade Discount Code (checked 2026-11-28):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/wemastertrade.
 
-> **Verified WeMasterTrade Discount Code:** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/wemastertrade.
+WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here with company information, contact details, trader reviews and regular fees by account size. The 1-Phase Challenge assesses traders before funding, while Instant Funding skips that stage, and both routes list profit target, drawdown, consistency, profit split and payout conditions for direct comparison. Current deals and discount codes are listed on the separate WeMasterTrade deals page.
 
 - Prop firm: WeMasterTrade
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here wit
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/wemastertrade
 - Deal last verified: 2026-11-28
-- Trustpilot score: 3.8/5 (2360 reviews)
+- Trustpilot score: 3.8/5 (2361 reviews)
 - Official web: wemastertrade.com
 - Email: support.wmt@wecopytrade.com
 - Address: 1100-1200 West 73rd Avenue, Vancouver, BC, V6P 6G5, Canada

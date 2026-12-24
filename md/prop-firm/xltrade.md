@@ -1,8 +1,8 @@
 # XLTRADE Profile, Challenge Rules, Fees & Trader Reviews
 
-XLTRADE lists LITE, PRO, INSTANT, INSTANT PRIME and XL ALPHA accounts for Forex/CFD traders, and this profile compares those evaluation and instant routes through company information, contact details, trader reviews and regular one-time fees by account type and size. Per-plan profit target, drawdown, consistency, profit split and payout rules sit beside the pricing, with official site and final terms worth confirming carefully. Check the separate XLTRADE deals page for whether anything is currently tracked.
-
 > **Official XLTRADE Registration & Active Offers:** https://propfirmdiscount.com/go/xltrade
+
+XLTRADE lists LITE, PRO, INSTANT, INSTANT PRIME and XL ALPHA accounts for Forex/CFD traders, and this profile compares those evaluation and instant routes through company information, contact details, trader reviews and regular one-time fees by account type and size. Per-plan profit target, drawdown, consistency, profit split and payout rules sit beside the pricing, with official site and final terms worth confirming carefully. Check the separate XLTRADE deals page for whether anything is currently tracked.
 
 - Prop firm: XLTRADE
 - Status: Inactive Prop Firm (6+ months without new promos)

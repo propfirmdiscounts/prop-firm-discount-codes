@@ -1,8 +1,8 @@
 # FORFX Profile, Challenge Rules, Fees & Trader Reviews
 
-FORFX remains on record here as a closed firm, with company information, contact details and trader reviews preserved for readers checking its history. Former Black, Peak, Flash and Legend plans give context for older listings, while challenge pricing and per-plan rules are not currently listed on this profile, kept for future reference. Any deal history sits on the separate FORFX deals page.
-
 > **Official FORFX Registration & Active Offers:** https://propfirmdiscount.com/go/forfx
+
+FORFX remains on record here as a closed firm, with company information, contact details and trader reviews preserved for readers checking its history. Former Black, Peak, Flash and Legend plans give context for older listings, while challenge pricing and per-plan rules are not currently listed on this profile, kept for future reference. Any deal history sits on the separate FORFX deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

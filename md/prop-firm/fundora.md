@@ -1,8 +1,8 @@
 # Fundora Profile, Challenge Rules, Fees & Trader Reviews
 
-Fundora, a Japan-first Forex/CFD firm operated by Quantum Fund Traders, is profiled here with company information, contact details and trader reviews. Regular fees by account size cover its 2-Step Evaluation tiers from Entry to Master, allowing a like-for-like comparison of entry fee against profit target, drawdown, consistency and payout rules. Any deal history sits on the separate Fundora deals page.
-
 > **Official Fundora Registration & Active Offers:** https://propfirmdiscount.com/go/fundora
+
+Fundora, a Japan-first Forex/CFD firm operated by Quantum Fund Traders, is profiled here with company information, contact details and trader reviews. Regular fees by account size cover its 2-Step Evaluation tiers from Entry to Master, allowing a like-for-like comparison of entry fee against profit target, drawdown, consistency and payout rules. Any deal history sits on the separate Fundora deals page.
 
 - Prop firm: Fundora
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -2,7 +2,7 @@
 
 Cyber Monday prop firm codes: the online-only half of the holiday weekend, when firms extend or replace their Black Friday promo with a shorter flash offer. 82 deals from 53 firms, each listed with the exact terms the code applies to.
 
-As of 2026-12-07, the biggest offers this month: 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code CYBER at CK PropFirm, and 70% OFF with code PFD at Doji Funding.
+As of 2026-12-07, the biggest offers this month: 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code CYBER at CK PropFirm, and 70% OFF with code PFD at Doji Perps.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
@@ -15,7 +15,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-11-30 | WSFunded | WSFunded 55% Off All Challenges – Cyber Week Pack | 55% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-55-off-all-challenges-cyber-week/ |
 | 2026-11-30 | FTUK | FTUK 50% Off All Instant Plans – Cyber Monday | 50% OFF | 2026-11-30 18:59 (ended) | - | https://propfirmdiscount.com/deals/ftuk/ftuk-50-off-all-instant-plans-cyber-monday/ |
 | 2026-11-30 | Phidias Propfirm | Phidias Propfirm: Up to 90% Off Every Account (code PFD) | 90% OFF | 2026-11-30 17:00 (ended) | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/ |
-| 2026-11-30 | Doji Funding | Doji Funding: Up to 70% Off 1-Step Challenges (code PFD) | 70% OFF | 2026-11-30 23:59 (ended) | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/ |
+| 2026-11-30 | Doji Perps | Doji Funding: Up to 70% Off 1-Step Challenges (code PFD) | 70% OFF | 2026-11-30 23:59 (ended) | PFD | https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/ |
 | 2026-11-30 | Funded Trading Plus | Funded Trading Plus: 40% Off Instant Funding, Cyber Monday | 40% OFF | 2026-12-01 (ended) | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/ |
 | 2026-11-30 | FTMO | FTMO Cyber Monday: Up to 30% Off Challenges and Instant | 30% OFF | 2026-12-02 (ended) | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-cyber-monday-up-to-30-off-challenges/ |
 | 2026-11-30 | Atlas Funded | Atlas Funded Cyber Week: 45% Off Evaluations | 45% OFF | 2026-12-04 (ended) | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/ |

@@ -1,8 +1,8 @@
 # Upscale Trade Profile, Challenge Rules, Fees & Trader Reviews
 
-Upscale Trade spans Forex/CFD and perpetuals with Classic, All markets and Crypto families, each offered with one evaluation phase, two evaluation phases or instant capital. This profile sets out company information, contact details and trader reviews beside regular fees by market, account type and size, with profit target, drawdown, consistency, profit split and payout rules for every route, so structures can be compared before entry. Check the separate Upscale Trade deals page for whether anything is currently tracked.
-
 > **Official Upscale Trade Registration & Active Offers:** https://propfirmdiscount.com/go/upscale-trade
+
+Upscale Trade spans Forex/CFD and perpetuals with Classic, All markets and Crypto families, each offered with one evaluation phase, two evaluation phases or instant capital. This profile sets out company information, contact details and trader reviews beside regular fees by market, account type and size, with profit target, drawdown, consistency, profit split and payout rules for every route, so structures can be compared before entry. Check the separate Upscale Trade deals page for whether anything is currently tracked.
 
 - Prop firm: Upscale Trade
 - Status: Inactive Prop Firm (6+ months without new promos)

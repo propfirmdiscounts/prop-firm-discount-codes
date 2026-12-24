@@ -1,8 +1,8 @@
 # Forex Funds Flow Profile, Challenge Rules, Fees & Trader Reviews
 
-Forex Funds Flow brings four distinct Forex/CFD routes into one profile, with company information, contact details and trader reviews beside the fee table. Instant Boost and Instant Static accounts sit alongside 1 Step and 2 Step Challenges, and regular fees by account size can be read against drawdown, consistency, profit split and payout rules for each structure. Any deal history sits on the separate Forex Funds Flow deals page.
+> **Verified Forex Funds Flow Discount Code (checked 2026-06-12):** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/forexfundsflow.
 
-> **Verified Forex Funds Flow Discount Code:** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/forexfundsflow.
+Forex Funds Flow brings four distinct Forex/CFD routes into one profile, with company information, contact details and trader reviews beside the fee table. Instant Boost and Instant Static accounts sit alongside 1 Step and 2 Step Challenges, and regular fees by account size can be read against drawdown, consistency, profit split and payout rules for each structure. Any deal history sits on the separate Forex Funds Flow deals page.
 
 - Prop firm: Forex Funds Flow
 - Status: Inactive Prop Firm (6+ months without new promos)

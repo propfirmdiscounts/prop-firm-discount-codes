@@ -1,8 +1,8 @@
 # FXIFY Profile, Challenge Rules, Fees & Trader Reviews
 
-FXIFY offers more routes than most firms, and this profile holds them in one reference: company information, contact details and trader reviews, plus regular fees by market, account type and size. One Phase, Two Phase and Three Phase evaluations sit with Lightning, Instant Funding, Crypto routes and Pass Now, Pay Later, each carrying profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate FXIFY deals page.
+> **Verified FXIFY Discount Code (checked 2026-12-21):** Enter standing code **FXIFY2WRIVW** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fxify.
 
-> **Verified FXIFY Discount Code:** Enter standing code **FXIFY2WRIVW** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fxify.
+FXIFY offers more routes than most firms, and this profile holds them in one reference: company information, contact details and trader reviews, plus regular fees by market, account type and size. One Phase, Two Phase and Three Phase evaluations sit with Lightning, Instant Funding, Crypto routes and Pass Now, Pay Later, each carrying profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate FXIFY deals page.
 
 - Prop firm: FXIFY
 - Status: Active Prop Firm
@@ -10,8 +10,8 @@ FXIFY offers more routes than most firms, and this profile holds them in one ref
 - Discount: 10% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fxify
-- Deal last verified: 2026-12-18
-- Trustpilot score: 4.3/5 (6886 reviews)
+- Deal last verified: 2026-12-21
+- Trustpilot score: 4.3/5 (6899 reviews)
 - Official web: fxify.com
 - Email: team@fxify.com
 - Address: 142 Central Street, Clerkenwell, London, EC1V 8AR, United Kingdom
@@ -109,5 +109,5 @@ The pricing table covers 49 account options across Forex/CFD and Crypto markets.
 ## FXIFY active promotions & deal ledger
 
 - Evergreen standing code: **FXIFY2WRIVW** (10% off) — claim at https://propfirmdiscount.com/go/fxify
-- Latest live campaign: [FXIFY Pass Now, Pay Later From $5](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) — From $5 Start (ends: Limited time)
-- Full FXIFY campaign history (45 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fxify/ (markdown mirror: https://propfirmdiscount.com/deals/fxify/md)
+- Latest live campaign: [FXIFY Giveaway: 3 Winners Get $25K Accounts](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) — 3 x $25K (ends: 2026-12-24)
+- Full FXIFY campaign history (46 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fxify/ (markdown mirror: https://propfirmdiscount.com/deals/fxify/md)

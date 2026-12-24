@@ -1,8 +1,8 @@
 # FundedBull Profile, Challenge Rules, Fees & Trader Reviews
 
-FundedBull gives Forex/CFD traders a choice of evaluation pace, profiled here with company information, contact details and trader reviews. Regular fees by account size cover 1-Step, 2-Step and 3-Step Challenges traded without a time limit, and comparing entry fee with drawdown allowance, consistency requirements and payout terms clarifies which route fits a given style. Any deal history sits on the separate FundedBull deals page.
-
 > **Official FundedBull Registration & Active Offers:** https://propfirmdiscount.com/go/fundedbull
+
+FundedBull gives Forex/CFD traders a choice of evaluation pace, profiled here with company information, contact details and trader reviews. Regular fees by account size cover 1-Step, 2-Step and 3-Step Challenges traded without a time limit, and comparing entry fee with drawdown allowance, consistency requirements and payout terms clarifies which route fits a given style. Any deal history sits on the separate FundedBull deals page.
 
 - Prop firm: FundedBull
 - Status: Inactive Prop Firm (6+ months without new promos)

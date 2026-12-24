@@ -1,8 +1,8 @@
 # NeomAAA Funds Profile, Challenge Rules, Fees & Trader Reviews
 
-NeomAAA Funds sits alongside a Forex and CFD brokerage, so this profile helps readers identify the funded programme itself through company information, contact details and trader reviews. Instant, one-step and two-step evaluation routes are part of its background, but no regular fees or per-plan rules are currently listed here, making official confirmation essential. Check the separate NeomAAA Funds deals page for whether anything is currently tracked.
-
 > **Official NeomAAA Funds Registration & Active Offers:** https://propfirmdiscount.com/go/neomaaa
+
+NeomAAA Funds sits alongside a Forex and CFD brokerage, so this profile helps readers identify the funded programme itself through company information, contact details and trader reviews. Instant, one-step and two-step evaluation routes are part of its background, but no regular fees or per-plan rules are currently listed here, making official confirmation essential. Check the separate NeomAAA Funds deals page for whether anything is currently tracked.
 
 - Prop firm: NeomAAA Funds
 - Status: Inactive Prop Firm (6+ months without new promos)

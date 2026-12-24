@@ -1,8 +1,8 @@
 # thePropTrade Profile, Challenge Rules, Fees & Trader Reviews
 
-Dubai-based thePropTrade is profiled here with company information, contact details and trader reviews, then regular fees by account type and size across its Forex and CFD assessments. Instant Zero funded accounts sit beside one-step and two-step Classic evaluations and the PayFlex Edge route, with scaling potential, drawdown, consistency, profit split and payout terms set out per plan so traders can compare instant access against evaluation. Current deals and discount codes are listed on the separate thePropTrade deals page.
+> **Verified thePropTrade Discount Code (checked 2026-12-11):** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/theproptrade.
 
-> **Verified thePropTrade Discount Code:** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/theproptrade.
+Dubai-based thePropTrade is profiled here with company information, contact details and trader reviews, then regular fees by account type and size across its Forex and CFD assessments. Instant Zero funded accounts sit beside one-step and two-step Classic evaluations and the PayFlex Edge route, with scaling potential, drawdown, consistency, profit split and payout terms set out per plan so traders can compare instant access against evaluation. Current deals and discount codes are listed on the separate thePropTrade deals page.
 
 - Prop firm: thePropTrade
 - Status: Active Prop Firm

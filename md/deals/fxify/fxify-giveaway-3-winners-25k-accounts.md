@@ -1,21 +1,21 @@
-# FXIFY Pass Now, Pay Later From $5
+# FXIFY Giveaway: 3 Winners Get $25K Accounts
 
-FXIFY is offering From $5 Start.
+FXIFY is offering 3 x $25K.
 
-> FXIFY Pass Now, Pay Later starts at $5, verified 18 Dec 2026, with a 5% 1-Step target, no consistency rule and activation only if you pass. Terms apply.
+> FXIFY giveaway offers 3 winners a $25K challenge account each, verified 21 Dec 2026, with Instagram entry and winners announced 24 December.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
-- Deal last verified: 2026-12-18
-- Deal ends: Limited time
+- Deal last verified: 2026-12-21
+- Deal ends: 2026-12-24
 - Prop firm: FXIFY
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
 - Deals hub: https://propfirmdiscount.com/deals/fxify/
-- Summary: FXIFY Pass Now, Pay Later starts at $5 toward up to $200K, verified 18 Dec 2026, beside exclusive discount code FXIFY2WRIVW (10% Off) for eligible entry fees.
-- Discount: From $5 Start
-- Applied to: 1-Step route up to $200K, 5% target, no consistency rule, terms apply
+- Summary: FXIFY giveaway, verified 21 Dec 2026, gives 3 winners a $25K challenge account each through Instagram entry, beside exclusive discount code FXIFY2WRIVW (10% Off).
+- Discount: 3 x $25K
+- Applied to: Instagram exclusive entry, winners announced 24 December 2026 at 9:00 AM GMT
 - Claim discount url: https://propfirmdiscount.com/go/fxify
-- Deal url: https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/
+- Deal url: https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/
 
 Apply standing code **FXIFY2WRIVW** at checkout for 10% off any FXIFY challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fxify.
 
@@ -25,31 +25,31 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
+| [FXIFY Pass Now, Pay Later From $5](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) | - | From $5 Start | Limited time |
 | [FXIFY Christmas: 30% Off All Programs](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) | Christmas | 30% Off | 2026-12-27 |
 | [FXIFY: 35% Off All Programs, One Step Static Included](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/) | - | 35% Off | 2026-12-09 (ended) |
 | [FXIFY Black Friday: 35% Off All Programs](https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/) | Black Friday | 35% Off | 2026-12-09 23:59 (ended) |
 | [FXIFY 25% Off Plus Two Free Add-Ons](https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/) | - | 25% Off | Ended |
-| [FXIFY 35% Off All Other Programs – Halloween Deal](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-other-programs-halloween/) | Halloween | 35% Off | 2026-11-02 00:00 (ended) |
 
 ## Frequently Asked Questions
 
-**What does FXIFY Pass Now, Pay Later cost to start?**
+**What does the FXIFY giveaway offer?**
 
-Entry starts at $5, toward account sizes up to $200K.
+1 $25K challenge account for each of 3 winners, $75,000 in total.
 
-**What target applies?**
+**How do traders enter?**
 
-A 5% 1-Step target, with no consistency rule stated.
+Through the FXIFY Instagram post, following the entry steps stated there.
 
-**When is the activation fee paid?**
+**Is a discount code needed to enter?**
 
-Only if you pass. Traders who do not pass pay $0 more.
+Entry needs no discount code to enter. Confirm the Instagram entry steps first.
 
-**Is a discount code needed for this route?**
+**When are winners announced?**
 
-No discount code to enter is stated for Pass Now, Pay Later itself.
+24 December 2026 at 9:00 AM GMT, in the Announcements Channel and Instagram Stories.
 
-**When does it end?**
+**Is the prize guaranteed?**
 
-No end date is stated, so live terms decide availability.
+No. Only 3 winners receive an account and awarded account rules still apply.
 

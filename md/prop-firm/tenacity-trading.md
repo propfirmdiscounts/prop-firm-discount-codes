@@ -1,8 +1,8 @@
 # Tenacity Trading Profile, Challenge Rules, Fees & Trader Reviews
 
-Tenacity Trading runs a weekly futures competition, and this profile explains that format through company information, trader reviews and regular entry fees by account size. Per-plan rules cover drawdown, eligibility and tiered payout terms for direct sim-funded competition entry on Nasdaq futures, helping readers judge the Monday-to-Friday contest structure before entering. Check the separate Tenacity Trading deals page for whether anything is currently tracked.
-
 > **Official Tenacity Trading Registration & Active Offers:** https://propfirmdiscount.com/go/tenacity-trading
+
+Tenacity Trading runs a weekly futures competition, and this profile explains that format through company information, trader reviews and regular entry fees by account size. Per-plan rules cover drawdown, eligibility and tiered payout terms for direct sim-funded competition entry on Nasdaq futures, helping readers judge the Monday-to-Friday contest structure before entering. Check the separate Tenacity Trading deals page for whether anything is currently tracked.
 
 - Prop firm: Tenacity Trading
 - Status: Inactive Prop Firm (6+ months without new promos)

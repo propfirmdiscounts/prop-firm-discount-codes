@@ -1,14 +1,14 @@
 # FTUK Profile, Challenge Rules, Fees & Trader Reviews
 
-Route comparison drives this FTUK profile: company information and contact details, trader reviews, and regular fees by market, account type and size across Forex/CFD and futures. Flex, Instant and Instant Pro accounts sit with Green Light on the futures side, and per-plan profit target, drawdown, consistency, profit split and payout terms help traders judge which structure fits their trading style. Current deals and discount codes are listed on the separate FTUK deals page.
-
 > **Official FTUK Registration & Active Offers:** https://propfirmdiscount.com/go/ftuk
+
+Route comparison drives this FTUK profile: company information and contact details, trader reviews, and regular fees by market, account type and size across Forex/CFD and futures. Flex, Instant and Instant Pro accounts sit with Green Light on the futures side, and per-plan profit target, drawdown, consistency, profit split and payout terms help traders judge which structure fits their trading style. Current deals and discount codes are listed on the separate FTUK deals page.
 
 - Prop firm: FTUK
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ftuk
-- Deal last verified: 2026-12-23
-- Trustpilot score: 3.9/5 (815 reviews)
+- Deal last verified: 2026-12-24
+- Trustpilot score: 3.9/5 (814 reviews)
 - Official web: ftuk.com
 - Email: support@ftuk.com
 - Address: Casper, United States
@@ -75,5 +75,5 @@ The pricing table covers 30 account options across Forex/CFD and Futures markets
 
 ## FTUK active promotions & deal ledger
 
-- Latest live campaign: [FTUK Instant 60% Off Auto-Applied Pricing](https://propfirmdiscount.com/deals/ftuk/ftuk-instant-60-off-auto-applied/) — 60% Off (ends: Limited time)
-- Full FTUK campaign history (89 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ftuk/ (markdown mirror: https://propfirmdiscount.com/deals/ftuk/md)
+- Latest live campaign: [FTUK Christmas Giveaway: $175K Instant Funding](https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-giveaway-175k-instant-funding/) — $175K Instant Funding (ends: 2026-12-28)
+- Full FTUK campaign history (90 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ftuk/ (markdown mirror: https://propfirmdiscount.com/deals/ftuk/md)

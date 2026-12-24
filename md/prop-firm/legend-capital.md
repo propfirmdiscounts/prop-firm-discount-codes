@@ -1,8 +1,8 @@
 # Legend Capital Profile, Challenge Rules, Fees & Trader Reviews
 
-Legend Capital is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Legend Capital Registration & Active Offers:** https://propfirmdiscount.com/go/legend-capital
+
+Legend Capital is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Legend Capital
 - Status: Inactive Prop Firm (6+ months without new promos)

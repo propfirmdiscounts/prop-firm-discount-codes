@@ -1,8 +1,8 @@
 # Coinhub Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Coinhub Funded is the crypto-native prop arm of the Coinhub brand, offering 2-Step Professional, 1-Step Accelerated and Instant Funding routes across forex, metals, indices, commodities and crypto. This profile sets out company information, contact details, trader reviews and regular fees by account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Coinhub Funded deals page.
-
 > **Official Coinhub Funded Registration & Active Offers:** https://propfirmdiscount.com/go/coinhub-funded
+
+Coinhub Funded is the crypto-native prop arm of the Coinhub brand, offering 2-Step Professional, 1-Step Accelerated and Instant Funding routes across forex, metals, indices, commodities and crypto. This profile sets out company information, contact details, trader reviews and regular fees by account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules. Any deal history sits on the separate Coinhub Funded deals page.
 
 - Prop firm: Coinhub Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

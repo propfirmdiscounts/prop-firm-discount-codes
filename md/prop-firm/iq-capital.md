@@ -1,8 +1,8 @@
 # IQ Capital Profile, Challenge Rules, Fees & Trader Reviews
 
-Three markets come together in this IQ Capital profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Core, Rapid, Flex and Instant Funding routes span Forex/CFD, futures and crypto, and per-plan rules cover profit target, drawdown, consistency, profit split, payout terms and any activation-fee basis before checkout. Current deals and discount codes are listed on the separate IQ Capital deals page.
+> **Verified IQ Capital Discount Code (checked 2026-12-24):** Enter standing code **PFD1** at checkout for **80% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/iq-capital.
 
-> **Verified IQ Capital Discount Code:** Enter standing code **PFD1** at checkout for **80% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/iq-capital.
+Three markets come together in this IQ Capital profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Core, Rapid, Flex and Instant Funding routes span Forex/CFD, futures and crypto, and per-plan rules cover profit target, drawdown, consistency, profit split, payout terms and any activation-fee basis before checkout. Current deals and discount codes are listed on the separate IQ Capital deals page.
 
 - Prop firm: IQ Capital
 - Status: Active Prop Firm
@@ -10,8 +10,8 @@ Three markets come together in this IQ Capital profile: company information, con
 - Discount: 80% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/iq-capital
-- Deal last verified: 2026-12-23
-- Trustpilot score: 4.6/5 (767 reviews)
+- Deal last verified: 2026-12-24
+- Trustpilot score: 4.6/5 (776 reviews)
 - Official web: iqcapital.io
 - Address: U.A.E.
 - Market type: Forex/CFD, Futures, Crypto
@@ -141,5 +141,5 @@ The pricing table covers 54 account options across Forex/CFD, Futures and Crypto
 ## IQ Capital active promotions & deal ledger
 
 - Evergreen standing code: **PFD1** (80% off) — claim at https://propfirmdiscount.com/go/iq-capital
-- Latest live campaign: [IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/) — 80% Off (ends: 2026-12-23)
-- Full IQ Capital campaign history (7 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/iq-capital/ (markdown mirror: https://propfirmdiscount.com/deals/iq-capital/md)
+- Latest live campaign: [IQ Capital Advent Dec 24: 80% Off, 4th Free](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/) — 80% Off (ends: 2026-12-24)
+- Full IQ Capital campaign history (8 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/iq-capital/ (markdown mirror: https://propfirmdiscount.com/deals/iq-capital/md)

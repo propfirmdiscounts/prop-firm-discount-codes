@@ -1,8 +1,8 @@
 # Bullwaves Prime Profile, Challenge Rules, Fees & Trader Reviews
 
-Choosing between a one-phase and two-phase evaluation is the central question at Bullwaves Prime, and this profile lays out company information, contact details, trader reviews and official regular one-time Forex/CFD fees by account type and size. Both the 1 Step and 2 Step challenges also cover indices, commodities and crypto, with profit target, drawdown, minimum trading days, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Bullwaves Prime deals page.
+> **Verified Bullwaves Prime Discount Code (checked 2026-12-22):** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bullwaves.
 
-> **Verified Bullwaves Prime Discount Code:** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bullwaves.
+Choosing between a one-phase and two-phase evaluation is the central question at Bullwaves Prime, and this profile lays out company information, contact details, trader reviews and official regular one-time Forex/CFD fees by account type and size. Both the 1 Step and 2 Step challenges also cover indices, commodities and crypto, with profit target, drawdown, minimum trading days, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Bullwaves Prime deals page.
 
 - Prop firm: Bullwaves Prime
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Choosing between a one-phase and two-phase evaluation is the central question at
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bullwaves
 - Deal last verified: 2026-12-22
-- Trustpilot score: 3.4/5 (649 reviews)
+- Trustpilot score: 3.5/5 (646 reviews)
 - Official web: bullwaves.com
 - Email: support@bullwaves.com
 - Address: CT House, Mahe, Providence, Seychelles

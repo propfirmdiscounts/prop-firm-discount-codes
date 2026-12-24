@@ -1,13 +1,13 @@
 # Ment Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-A single-step evaluation across three markets is the core of Ment Funding, presented here through company information, contact details, trader reviews and regular fees by market, account type and size. The same 1-Step structure covers Forex and CFD plus futures accounts, while stock traders get a trailing variant, so profit target, drawdown, consistency and payout rules can be weighed market by market before committing. Current deals and discount codes are listed on the separate Ment Funding deals page.
-
 > **Official Ment Funding Registration & Active Offers:** https://propfirmdiscount.com/go/mentfunding
+
+A single-step evaluation across three markets is the core of Ment Funding, presented here through company information, contact details, trader reviews and regular fees by market, account type and size. The same 1-Step structure covers Forex and CFD plus futures accounts, while stock traders get a trailing variant, so profit target, drawdown, consistency and payout rules can be weighed market by market before committing. Current deals and discount codes are listed on the separate Ment Funding deals page.
 
 - Prop firm: Ment Funding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/mentfunding
-- Deal last verified: 2026-12-16
+- Deal last verified: 2026-12-18
 - Trustpilot score: 4.7/5 (244 reviews)
 - Official web: mentfunding.com
 - Email: support@mentfunding.com
@@ -56,5 +56,5 @@ The pricing table covers 17 account options across Forex/CFD, Futures and Stocks
 
 ## Ment Funding active promotions & deal ledger
 
-- Latest live campaign: [Ment Funding 35% Off Any Evaluation to 31 Dec](https://propfirmdiscount.com/deals/ment-funding/ment-funding-35-off-any-evaluation-wallet/) — 35% Off (ends: 2026-12-31)
-- Full Ment Funding campaign history (34 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ment-funding/ (markdown mirror: https://propfirmdiscount.com/deals/ment-funding/md)
+- Latest live campaign: [Ment Funding $27 MentWallet Evaluation Credit](https://propfirmdiscount.com/deals/ment-funding/ment-funding-27-mentwallet-evaluation-credit/) — $27 Credit (ends: 2027-01-13)
+- Full Ment Funding campaign history (35 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ment-funding/ (markdown mirror: https://propfirmdiscount.com/deals/ment-funding/md)

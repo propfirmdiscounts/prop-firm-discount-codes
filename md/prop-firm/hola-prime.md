@@ -1,14 +1,14 @@
 # Hola Prime Profile, Challenge Rules, Fees & Trader Reviews
 
-Forex/CFD and futures routes share this Hola Prime profile, which pairs company information, contact details and trader reviews with regular challenge fees by market, account type and size. Prime and Fly routes cover one-step and two-step evaluations, with 2-Step Lite, Direct Account and Direct Fly options alongside, and per-plan rules set out target, drawdown, consistency, profit split and payout terms. Current deals and discount codes are listed on the separate Hola Prime deals page.
-
 > **Official Hola Prime Registration & Active Offers:** https://propfirmdiscount.com/go/holaprime
+
+Forex/CFD and futures routes share this Hola Prime profile, which pairs company information, contact details and trader reviews with regular challenge fees by market, account type and size. Prime and Fly routes cover one-step and two-step evaluations, with 2-Step Lite, Direct Account and Direct Fly options alongside, and per-plan rules set out target, drawdown, consistency, profit split and payout terms. Current deals and discount codes are listed on the separate Hola Prime deals page.
 
 - Prop firm: Hola Prime
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/holaprime
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.6/5 (4661 reviews)
+- Trustpilot score: 4.6/5 (4705 reviews)
 - Official web: holaprime.com
 - Email: contactus@holaprime.com
 - Address: L1, Shaw House, 201 Wan Po Road, Tseung Kwan O, Hong Kong

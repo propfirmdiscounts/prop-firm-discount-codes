@@ -1,14 +1,14 @@
 # We Get Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-French firm We Get Funded is set out here through its company information, contact details, trader reviews and regular Forex/CFD challenge fees by account type and size. The 1 Step, 2 Step and Instant Funded routes differ in assessment length and the activation step due on funding, so per-plan profit target, drawdown, consistency, profit split and payout rules matter alongside entry fee. Current deals and discount codes are listed on the separate We Get Funded deals page.
-
 > **Official We Get Funded Registration & Active Offers:** https://propfirmdiscount.com/go/wegetfunded
+
+French firm We Get Funded is set out here through its company information, contact details, trader reviews and regular Forex/CFD challenge fees by account type and size. The 1 Step, 2 Step and Instant Funded routes differ in assessment length and the activation step due on funding, so per-plan profit target, drawdown, consistency, profit split and payout rules matter alongside entry fee. Current deals and discount codes are listed on the separate We Get Funded deals page.
 
 - Prop firm: We Get Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/wegetfunded
 - Deal last verified: 2026-12-22
-- Trustpilot score: 4.4/5 (1281 reviews)
+- Trustpilot score: 4.4/5 (1284 reviews)
 - Official web: wegetfunded.com
 - Email: support@wegetfunded.com
 - Address: IFZA Business Park, DDP - 24522, Dubai, 0000, U.A.E.

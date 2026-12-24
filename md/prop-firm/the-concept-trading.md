@@ -1,14 +1,14 @@
 # The Concept Trading Profile, Challenge Rules, Fees & Trader Reviews
 
-Australia-based The Concept Trading offers a wide Forex and CFD range, organised here with company information, contact details, trader reviews and regular fees by account type and size. Premier, Traditional, Empire, Xtreme and Foundation evaluations run alongside a large set of Instant Funded tiers at different career-style levels, each carrying profit target, drawdown and payout terms that reward careful comparison before choosing a route. Current deals and discount codes are listed on the separate The Concept Trading deals page.
-
 > **Official The Concept Trading Registration & Active Offers:** https://propfirmdiscount.com/go/theconcepttrading
+
+Australia-based The Concept Trading offers a wide Forex and CFD range, organised here with company information, contact details, trader reviews and regular fees by account type and size. Premier, Traditional, Empire, Xtreme and Foundation evaluations run alongside a large set of Instant Funded tiers at different career-style levels, each carrying profit target, drawdown and payout terms that reward careful comparison before choosing a route. Current deals and discount codes are listed on the separate The Concept Trading deals page.
 
 - Prop firm: The Concept Trading
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/theconcepttrading
 - Deal last verified: 2026-12-14
-- Trustpilot score: 4.5/5 (470 reviews)
+- Trustpilot score: 4.6/5 (468 reviews)
 - Official web: theconcepttrading.com
 - Email: admin@theconcepttrading.com
 - Address: Australia

@@ -1,8 +1,8 @@
 # TX3 Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-TX3 Funding spans Forex/CFD and futures, and this profile organises its company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro evaluations sit alongside futures Instant, Core and Prestige accounts, with per-plan profit target, drawdown, consistency, profit split and payout rules to compare before entering. Current deals and discount codes are listed on the separate TX3 Funding deals page.
+> **Verified TX3 Funding Discount Code (checked 2026-12-14):** Enter standing code **PFD1** at checkout for **25% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/tx3funding.
 
-> **Verified TX3 Funding Discount Code:** Enter standing code **PFD1** at checkout for **25% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/tx3funding.
+TX3 Funding spans Forex/CFD and futures, and this profile organises its company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro evaluations sit alongside futures Instant, Core and Prestige accounts, with per-plan profit target, drawdown, consistency, profit split and payout rules to compare before entering. Current deals and discount codes are listed on the separate TX3 Funding deals page.
 
 - Prop firm: TX3 Funding
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ TX3 Funding spans Forex/CFD and futures, and this profile organises its company 
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tx3funding
 - Deal last verified: 2026-12-14
-- Trustpilot score: 3.0/5 (4295 reviews)
+- Trustpilot score: 2.9/5 (4295 reviews)
 - Official web: tx3funding.com
 - Email: support@tx3funding.com
 - Address: U.A.E.

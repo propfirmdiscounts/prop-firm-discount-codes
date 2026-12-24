@@ -1,8 +1,8 @@
 # Zenit Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Zenit Funding offers futures traders a choice of drawdown style: Classic with trailing drawdown or Expert with end-of-day drawdown. This profile sets out company information, contact details, trader reviews and regular monthly subscription fees by account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules and an activation step due on passing. Check the separate Zenit Funding deals page for whether anything is currently tracked.
-
 > **Official Zenit Funding Registration & Active Offers:** https://propfirmdiscount.com/go/zenit-funding
+
+Zenit Funding offers futures traders a choice of drawdown style: Classic with trailing drawdown or Expert with end-of-day drawdown. This profile sets out company information, contact details, trader reviews and regular monthly subscription fees by account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules and an activation step due on passing. Check the separate Zenit Funding deals page for whether anything is currently tracked.
 
 - Prop firm: Zenit Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

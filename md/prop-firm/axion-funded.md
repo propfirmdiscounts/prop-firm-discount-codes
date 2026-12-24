@@ -1,8 +1,8 @@
 # Axion Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Axion Funded offers 1-Step, 2-Step and Instant evaluations across forex, indices, commodities and crypto, profiled here with company information, contact details, trader reviews and regular fees by account type and size. Comparing the three routes side by side shows how entry fee changes with assessment length, while per-plan profit target, drawdown, consistency, profit split and payout rules complete the picture. Any deal history sits on the separate Axion Funded deals page.
-
 > **Official Axion Funded Registration & Active Offers:** https://propfirmdiscount.com/go/axion-funded
+
+Axion Funded offers 1-Step, 2-Step and Instant evaluations across forex, indices, commodities and crypto, profiled here with company information, contact details, trader reviews and regular fees by account type and size. Comparing the three routes side by side shows how entry fee changes with assessment length, while per-plan profit target, drawdown, consistency, profit split and payout rules complete the picture. Any deal history sits on the separate Axion Funded deals page.
 
 - Prop firm: Axion Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

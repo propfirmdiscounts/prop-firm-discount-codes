@@ -1,8 +1,8 @@
 # CK PropFirm Profile, Challenge Rules, Fees & Trader Reviews
 
-CK PropFirm, the rebranded CK Capital, is set out here with company information, contact details and trader reviews above official regular one-time Forex/CFD fees by account type and size. The 2 Step Plus and Flex evaluations, 1 Step Plus challenge and Instant Funding accounts trade across forex, crypto and commodities on MT5 or TradeLocker, with profit target, drawdown, consistency and payout rules per plan. Current deals and discount codes are listed on the separate CK PropFirm deals page.
-
 > **Official CK PropFirm Registration & Active Offers:** https://propfirmdiscount.com/go/ckcapital
+
+CK PropFirm, the rebranded CK Capital, is set out here with company information, contact details and trader reviews above official regular one-time Forex/CFD fees by account type and size. The 2 Step Plus and Flex evaluations, 1 Step Plus challenge and Instant Funding accounts trade across forex, crypto and commodities on MT5 or TradeLocker, with profit target, drawdown, consistency and payout rules per plan. Current deals and discount codes are listed on the separate CK PropFirm deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -12,7 +12,7 @@ CK PropFirm, the rebranded CK Capital, is set out here with company information,
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ckcapital
 - Deal last verified: 2026-12-21
-- Trustpilot score: 2.6/5 (412 reviews)
+- Trustpilot score: 2.6/5 (411 reviews)
 - Official web: ckpropfirm.com
 - Email: service@ckcapital.co.uk
 - Address: 1 Allied Business Centre, Harpenden, AL5 4UT, United Kingdom

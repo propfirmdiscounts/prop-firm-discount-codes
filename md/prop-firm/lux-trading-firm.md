@@ -1,14 +1,14 @@
 # Lux Trading Firm Profile, Challenge Rules, Fees & Trader Reviews
 
-London-based Lux Trading Firm is profiled here with company information, contact details and trader reviews, followed by regular challenge fees by account type and size. Forex and CFD traders can compare the Classic 1-Step evaluation against Instant Funding, while a dedicated Prediction Markets line covers event contracts, with profit target, drawdown, consistency, profit split and payout rules shown for each route before entry. Check the separate Lux Trading Firm deals page for whether anything is currently tracked.
-
 > **Official Lux Trading Firm Registration & Active Offers:** https://propfirmdiscount.com/go/luxtradingfirm
+
+London-based Lux Trading Firm is profiled here with company information, contact details and trader reviews, followed by regular challenge fees by account type and size. Forex and CFD traders can compare the Classic 1-Step evaluation against Instant Funding, while a dedicated Prediction Markets line covers event contracts, with profit target, drawdown, consistency, profit split and payout rules shown for each route before entry. Check the separate Lux Trading Firm deals page for whether anything is currently tracked.
 
 - Prop firm: Lux Trading Firm
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/luxtradingfirm
 - Deal last verified: 2026-11-19
-- Trustpilot score: 3.7/5 (607 reviews)
+- Trustpilot score: 3.8/5 (608 reviews)
 - Official web: luxtradingfirm.com
 - Email: info@luxtradingfirm.com
 - Address: 128 City Road,, London, EC1V 2NX, United Kingdom

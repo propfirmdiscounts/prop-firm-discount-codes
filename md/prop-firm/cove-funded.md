@@ -1,8 +1,8 @@
 # Cove Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Cove Funded formerly offered One Step, Two Step and Swing Forex/CFD evaluations, and this page keeps its company profile, contact details and trader reviews on record for readers checking the firm. Challenge pricing and per-plan rules are not currently listed, and its old domain no longer presents that prop offer, so operating status should be confirmed officially. Any deal history sits on the separate Cove Funded deals page.
-
 > **Official Cove Funded Registration & Active Offers:** https://propfirmdiscount.com/go/covefunded
+
+Cove Funded formerly offered One Step, Two Step and Swing Forex/CFD evaluations, and this page keeps its company profile, contact details and trader reviews on record for readers checking the firm. Challenge pricing and per-plan rules are not currently listed, and its old domain no longer presents that prop offer, so operating status should be confirmed officially. Any deal history sits on the separate Cove Funded deals page.
 
 - Prop firm: Cove Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

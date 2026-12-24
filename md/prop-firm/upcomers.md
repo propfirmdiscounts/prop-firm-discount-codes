@@ -1,14 +1,14 @@
 # Upcomers Profile, Challenge Rules, Fees & Trader Reviews
 
-Upcomers covers Forex/CFD, futures and perpetuals from one profile page holding company information, contact details, trader reviews and regular fees by market, account type and size. Instant, Labs Instant, Labs 1 Step, 1 Step, 2 Step and 24/7 variants give traders several evaluation paces, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Upcomers deals page.
-
 > **Official Upcomers Registration & Active Offers:** https://propfirmdiscount.com/go/upcomers
+
+Upcomers covers Forex/CFD, futures and perpetuals from one profile page holding company information, contact details, trader reviews and regular fees by market, account type and size. Instant, Labs Instant, Labs 1 Step, 1 Step, 2 Step and 24/7 variants give traders several evaluation paces, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Upcomers deals page.
 
 - Prop firm: Upcomers
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/upcomers
 - Deal last verified: 2026-12-22
-- Trustpilot score: 2.6/5 (614 reviews)
+- Trustpilot score: 2.6/5 (620 reviews)
 - Official web: upcomers.com
 - Email: support@upcomers.com
 - Address: U.A.E.

@@ -1,8 +1,8 @@
 # Velotrade Profile, Challenge Rules, Fees & Trader Reviews
 
-Perpetuals traders can compare Velotrade's Classic 1-Step, Classic 2-Step and Pro 1-Step challenges on this profile, which combines company information, contact details and trader reviews with regular one-time fees by account type and size. The multi-asset range spans crypto perpetuals, forex, stocks, indices and commodities, and per-plan profit target, drawdown, consistency, profit split and payout rules frame each route. Check the separate Velotrade deals page for whether anything is currently tracked.
-
 > **Official Velotrade Registration & Active Offers:** https://propfirmdiscount.com/go/velotrade
+
+Perpetuals traders can compare Velotrade's Classic 1-Step, Classic 2-Step and Pro 1-Step challenges on this profile, which combines company information, contact details and trader reviews with regular one-time fees by account type and size. The multi-asset range spans crypto perpetuals, forex, stocks, indices and commodities, and per-plan profit target, drawdown, consistency, profit split and payout rules frame each route. Check the separate Velotrade deals page for whether anything is currently tracked.
 
 - Prop firm: Velotrade
 - Status: Inactive Prop Firm (6+ months without new promos)

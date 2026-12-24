@@ -1,8 +1,8 @@
 # AIFO Profile, Challenge Rules, Fees & Trader Reviews
 
-AIFO builds its Forex/CFD evaluations around AI coaching and account analysis, and this profile pairs company information and contact details with trader reviews and regular fees by account type and size. Instant, 1-Step, 2-Step and Sprint routes cover different assessment lengths, each listing profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Any deal history sits on the separate AIFO deals page.
-
 > **Official AIFO Registration & Active Offers:** https://propfirmdiscount.com/go/aifo
+
+AIFO builds its Forex/CFD evaluations around AI coaching and account analysis, and this profile pairs company information and contact details with trader reviews and regular fees by account type and size. Instant, 1-Step, 2-Step and Sprint routes cover different assessment lengths, each listing profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Any deal history sits on the separate AIFO deals page.
 
 - Prop firm: AIFO
 - Status: Inactive Prop Firm (6+ months without new promos)

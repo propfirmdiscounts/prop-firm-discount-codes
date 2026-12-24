@@ -1,14 +1,14 @@
 # PropShopTrader Profile, Challenge Rules, Fees & Trader Reviews
 
-PropShopTrader covers futures, stocks, Forex/CFD and prediction markets, and this profile organises regular fees by market, account type and size across that range. Futures Pro, Flex and Direct routes sit beside an equities assessment, CFD one-step, two-step and instant accounts, and a prediction-markets evaluation, each with per-plan target, drawdown and payout rules plus company information and trader reviews. Any deal history sits on the separate PropShopTrader deals page.
-
 > **Official PropShopTrader Registration & Active Offers:** https://propfirmdiscount.com/go/propshoptrader
+
+PropShopTrader covers futures, stocks, Forex/CFD and prediction markets, and this profile organises regular fees by market, account type and size across that range. Futures Pro, Flex and Direct routes sit beside an equities assessment, CFD one-step, two-step and instant accounts, and a prediction-markets evaluation, each with per-plan target, drawdown and payout rules plus company information and trader reviews. Any deal history sits on the separate PropShopTrader deals page.
 
 - Prop firm: PropShopTrader
 - Status: Inactive Prop Firm (6+ months without new promos)
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/propshoptrader
 - Deal last verified: 2026-04-28
-- Trustpilot score: 3.5/5 (547 reviews)
+- Trustpilot score: 3.5/5 (548 reviews)
 - Official web: propshoptrader.com
 - Email: support@propshoptrader.com
 - Address: Estonia

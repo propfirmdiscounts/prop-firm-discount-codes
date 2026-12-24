@@ -1,8 +1,8 @@
 # BEM Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-BEM Funding lists its Forex/CFD evaluations on a one-time fee basis across MT5 and cTrader, profiled here with company information, contact details, trader reviews and regular fees by account type and size. BEM One, BEM One Only, BEM Classic and BEM Classic Swing differ in assessment structure and holding rules, with per-plan profit target, drawdown, consistency, profit split and payout timing. Any deal history sits on the separate BEM Funding deals page.
-
 > **Official BEM Funding Registration & Active Offers:** https://propfirmdiscount.com/go/bemfunding
+
+BEM Funding lists its Forex/CFD evaluations on a one-time fee basis across MT5 and cTrader, profiled here with company information, contact details, trader reviews and regular fees by account type and size. BEM One, BEM One Only, BEM Classic and BEM Classic Swing differ in assessment structure and holding rules, with per-plan profit target, drawdown, consistency, profit split and payout timing. Any deal history sits on the separate BEM Funding deals page.
 
 - Prop firm: BEM Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # Mubite Profile, Challenge Rules, Fees & Trader Reviews
 
-Perpetuals traders can compare Mubite's full ladder on this profile, from One-Step Lite and Pro and Two-Step Pro to Nitro and Instant Lite and Pro, with regular fees by account type and size. Company information, contact details and trader reviews accompany per-plan drawdown, consistency, profit split and payout rules on its core one-time-payment routes. Check the separate Mubite deals page for whether anything is currently tracked.
-
 > **Official Mubite Registration & Active Offers:** https://propfirmdiscount.com/go/mubite
+
+Perpetuals traders can compare Mubite's full ladder on this profile, from One-Step Lite and Pro and Two-Step Pro to Nitro and Instant Lite and Pro, with regular fees by account type and size. Company information, contact details and trader reviews accompany per-plan drawdown, consistency, profit split and payout rules on its core one-time-payment routes. Check the separate Mubite deals page for whether anything is currently tracked.
 
 - Prop firm: Mubite
 - Status: Inactive Prop Firm (6+ months without new promos)

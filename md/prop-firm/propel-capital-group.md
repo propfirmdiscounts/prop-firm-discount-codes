@@ -1,8 +1,8 @@
 # Propel Capital Group Profile, Challenge Rules, Fees & Trader Reviews
 
-This Propel Capital Group profile is a record of a closed firm: company information and trader reviews remain available for reference, covering its former Propel Pro and Propel Reversal two-step evaluations on cTrader and TradeLocker. No fee table or per-plan rules are currently listed, and the firm is no longer operating. Any deal history sits on the separate Propel Capital Group deals page.
-
 > **Official Propel Capital Group Registration & Active Offers:** https://propfirmdiscount.com/go/propelcapitalgroup
+
+This Propel Capital Group profile is a record of a closed firm: company information and trader reviews remain available for reference, covering its former Propel Pro and Propel Reversal two-step evaluations on cTrader and TradeLocker. No fee table or per-plan rules are currently listed, and the firm is no longer operating. Any deal history sits on the separate Propel Capital Group deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

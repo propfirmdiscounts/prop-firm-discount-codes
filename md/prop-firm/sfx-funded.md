@@ -1,8 +1,8 @@
 # SFX Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Dubai-based SFX Funded is profiled here with company information, contact details and trader reviews, followed by regular fees by account type and size for its Forex and CFD range. A two-step Challenge, one-step Pro evaluation and Instant accounts cover forex, commodities, indices and crypto, and the per-plan profit target, drawdown, consistency and payout rules show how evaluation routes compare with funded access from day one. Current deals and discount codes are listed on the separate SFX Funded deals page.
-
 > **Official SFX Funded Registration & Active Offers:** https://propfirmdiscount.com/go/sfxfunded
+
+Dubai-based SFX Funded is profiled here with company information, contact details and trader reviews, followed by regular fees by account type and size for its Forex and CFD range. A two-step Challenge, one-step Pro evaluation and Instant accounts cover forex, commodities, indices and crypto, and the per-plan profit target, drawdown, consistency and payout rules show how evaluation routes compare with funded access from day one. Current deals and discount codes are listed on the separate SFX Funded deals page.
 
 - Prop firm: SFX Funded
 - Status: Active Prop Firm

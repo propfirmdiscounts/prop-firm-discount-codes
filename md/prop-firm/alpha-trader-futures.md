@@ -1,8 +1,8 @@
 # Alpha Trader Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Alpha Trader Futures is recorded here as a company profile with contact details and trader reviews, covering a futures firm whose past routes have included one-step, two-step, Flex, instant funding and Pay Later accounts. Challenge pricing and per-plan rules are not currently listed on this page, so account availability, entry fees, drawdown terms and payout conditions should be confirmed through official channels before committing. Any deal history sits on the separate Alpha Trader Futures deals page.
-
 > **Official Alpha Trader Futures Registration & Active Offers:** https://propfirmdiscount.com/go/alphatraderfutures
+
+Alpha Trader Futures is recorded here as a company profile with contact details and trader reviews, covering a futures firm whose past routes have included one-step, two-step, Flex, instant funding and Pay Later accounts. Challenge pricing and per-plan rules are not currently listed on this page, so account availability, entry fees, drawdown terms and payout conditions should be confirmed through official channels before committing. Any deal history sits on the separate Alpha Trader Futures deals page.
 
 - Prop firm: Alpha Trader Futures
 - Status: Active Prop Firm

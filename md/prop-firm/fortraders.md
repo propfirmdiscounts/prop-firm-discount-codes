@@ -1,8 +1,8 @@
 # For Traders Profile, Challenge Rules, Fees & Trader Reviews
 
-Choosing between evaluation and instant access is easier with this For Traders profile in hand: company information, contact details and trader reviews sit above regular challenge fees by market, account type and size. Classic, Fast, Instant, Instant Pro and Pay After Pass routes cover Forex/CFD and perpetuals, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate For Traders deals page.
+> **Verified For Traders Discount Code (checked 2026-12-21):** Enter standing code **NR14VUWO42** at checkout for **15% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fortraders.
 
-> **Verified For Traders Discount Code:** Enter standing code **NR14VUWO42** at checkout for **15% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fortraders.
+Choosing between evaluation and instant access is easier with this For Traders profile in hand: company information, contact details and trader reviews sit above regular challenge fees by market, account type and size. Classic, Fast, Instant, Instant Pro and Pay After Pass routes cover Forex/CFD and perpetuals, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate For Traders deals page.
 
 - Prop firm: For Traders
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Choosing between evaluation and instant access is easier with this For Traders p
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fortraders
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.2/5 (1913 reviews)
+- Trustpilot score: 4.2/5 (1925 reviews)
 - Official web: fortraders.com
 - Email: support@fortraders.com
 - Address: Goldcrest Executive Building, Dubai, 000, U.A.E.

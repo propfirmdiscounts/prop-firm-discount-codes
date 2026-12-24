@@ -1,8 +1,8 @@
 # Leveraged Profile, Challenge Rules, Fees & Trader Reviews
 
-Leveraged spans Forex/CFD and crypto, with Turbo Trade adding a pay-after-pass structure to understand before entering. This profile sets out company information, contact details, trader reviews and regular fees by market, account type and size for Leveraged ONE, Sprint, Instant, Nitro, Executive and the Crypto Program, each with per-plan drawdown, consistency and payout rules. Any deal history sits on the separate Leveraged deals page.
-
 > **Official Leveraged Registration & Active Offers:** https://propfirmdiscount.com/go/leveraged
+
+Leveraged spans Forex/CFD and crypto, with Turbo Trade adding a pay-after-pass structure to understand before entering. This profile sets out company information, contact details, trader reviews and regular fees by market, account type and size for Leveraged ONE, Sprint, Instant, Nitro, Executive and the Crypto Program, each with per-plan drawdown, consistency and payout rules. Any deal history sits on the separate Leveraged deals page.
 
 - Prop firm: Leveraged
 - Status: Inactive Prop Firm (6+ months without new promos)

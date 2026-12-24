@@ -1,8 +1,8 @@
 # DP Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-DP Funded is the prop trading arm of D Prime, offering 1-Stage and 2-Stage Evaluations across currency pairs, precious metals, crude oil and spot indices. This profile brings together company information, contact details, trader reviews and regular fees by account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules to confirm before entering. Any deal history sits on the separate DP Funded deals page.
-
 > **Official DP Funded Registration & Active Offers:** https://propfirmdiscount.com/go/dp-funded
+
+DP Funded is the prop trading arm of D Prime, offering 1-Stage and 2-Stage Evaluations across currency pairs, precious metals, crude oil and spot indices. This profile brings together company information, contact details, trader reviews and regular fees by account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules to confirm before entering. Any deal history sits on the separate DP Funded deals page.
 
 - Prop firm: DP Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # Vest Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-Vest Markets runs its Vest Capital funded programme on its own perpetuals exchange, offering Instant Accounts alongside Evaluation Accounts. This profile explains that structure with company information, contact details, trader reviews and regular one-time fees by account type and size, plus per-plan drawdown, consistency, profit split and payout rules across crypto, stocks, indices, commodities and forex markets. Check the separate Vest Markets deals page for whether anything is currently tracked.
-
 > **Official Vest Markets Registration & Active Offers:** https://propfirmdiscount.com/go/vest-markets
+
+Vest Markets runs its Vest Capital funded programme on its own perpetuals exchange, offering Instant Accounts alongside Evaluation Accounts. This profile explains that structure with company information, contact details, trader reviews and regular one-time fees by account type and size, plus per-plan drawdown, consistency, profit split and payout rules across crypto, stocks, indices, commodities and forex markets. Check the separate Vest Markets deals page for whether anything is currently tracked.
 
 - Prop firm: Vest Markets
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # Traddoo Profile, Challenge Rules, Fees & Trader Reviews
 
-Traddoo has closed and is no longer accepting new traders, so this profile serves as a company record with contact details and trader reviews kept visible for reference. No regular challenge fees or per-plan trading rules are currently listed, and the former official domain now presents as a domain-for-sale page, which helps readers distinguish old Forex/CFD listings from any similarly named service operating today. Any deal history sits on the separate Traddoo deals page.
-
 > **Official Traddoo Registration & Active Offers:** https://propfirmdiscount.com/go/traddoo
+
+Traddoo has closed and is no longer accepting new traders, so this profile serves as a company record with contact details and trader reviews kept visible for reference. No regular challenge fees or per-plan trading rules are currently listed, and the former official domain now presents as a domain-for-sale page, which helps readers distinguish old Forex/CFD listings from any similarly named service operating today. Any deal history sits on the separate Traddoo deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

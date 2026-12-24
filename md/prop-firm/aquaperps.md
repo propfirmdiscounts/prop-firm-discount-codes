@@ -1,8 +1,8 @@
 # AquaPerps Profile, Challenge Rules, Fees & Trader Reviews
 
-AquaPerps is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official AquaPerps Registration & Active Offers:** https://propfirmdiscount.com/go/aquaperps
+
+AquaPerps is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: AquaPerps
 - Status: Inactive Prop Firm (6+ months without new promos)

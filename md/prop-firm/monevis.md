@@ -1,8 +1,8 @@
 # Monevis Profile, Challenge Rules, Fees & Trader Reviews
 
-Monevis has rebranded to Zentro Funding, and this profile keeps the original range on record: Beginner One Step, Advanced Three Step and Professional Instant Forex/CFD accounts priced by account type and size. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency and payout rules, helping readers match experience level to evaluation structure. Any deal history sits on the separate Monevis deals page.
-
 > **Official Monevis Registration & Active Offers:** https://propfirmdiscount.com/go/monevis
+
+Monevis has rebranded to Zentro Funding, and this profile keeps the original range on record: Beginner One Step, Advanced Three Step and Professional Instant Forex/CFD accounts priced by account type and size. Company information, contact details and trader reviews sit with per-plan profit target, drawdown, consistency and payout rules, helping readers match experience level to evaluation structure. Any deal history sits on the separate Monevis deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

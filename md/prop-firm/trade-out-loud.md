@@ -1,8 +1,8 @@
 # Trade Out Loud Profile, Challenge Rules, Fees & Trader Reviews
 
-Trade Out Loud centres on trading education and a live futures room, and this profile explains that model through company information, contact details and trader reviews. Funded assessments sit with an affiliated provider, so no challenge pricing table or per-plan rules are currently listed here; readers can use the page to separate course and room costs from any assessment entry fee before enrolling. Check the separate Trade Out Loud deals page for whether anything is currently tracked.
-
 > **Official Trade Out Loud Registration & Active Offers:** https://propfirmdiscount.com/go/tradeoutloud
+
+Trade Out Loud centres on trading education and a live futures room, and this profile explains that model through company information, contact details and trader reviews. Funded assessments sit with an affiliated provider, so no challenge pricing table or per-plan rules are currently listed here; readers can use the page to separate course and room costs from any assessment entry fee before enrolling. Check the separate Trade Out Loud deals page for whether anything is currently tracked.
 
 - Prop firm: Trade Out Loud
 - Status: Inactive Prop Firm (6+ months without new promos)

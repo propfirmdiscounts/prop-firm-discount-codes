@@ -1,8 +1,8 @@
 # Taurus Arena Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders can review Taurus Arena here through company information, trader reviews and regular fees by account type and size. PRIME, PRIME ZERO and FREES SAFETY evaluations sit beside the DIRECT PRIME route that skips evaluation, with per-plan drawdown, consistency, activation and payout rules across monthly-subscription and one-time direct-funded payment models. Check the separate Taurus Arena deals page for whether anything is currently tracked.
-
 > **Official Taurus Arena Registration & Active Offers:** https://propfirmdiscount.com/go/taurus-arena
+
+Futures traders can review Taurus Arena here through company information, trader reviews and regular fees by account type and size. PRIME, PRIME ZERO and FREES SAFETY evaluations sit beside the DIRECT PRIME route that skips evaluation, with per-plan drawdown, consistency, activation and payout rules across monthly-subscription and one-time direct-funded payment models. Check the separate Taurus Arena deals page for whether anything is currently tracked.
 
 - Prop firm: Taurus Arena
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # FunderBlu Profile, Challenge Rules, Fees & Trader Reviews
 
-FunderBlu is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official FunderBlu Registration & Active Offers:** https://propfirmdiscount.com/go/funderblu
+
+FunderBlu is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: FunderBlu
 - Status: Inactive Prop Firm (6+ months without new promos)

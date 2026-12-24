@@ -1,8 +1,8 @@
 # FundedNext Profile, Challenge Rules, Fees & Trader Reviews
 
-Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
+> **Verified FundedNext Discount Code (checked 2026-12-24):** Enter standing code **PFDC** at checkout for **up to 20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundednext.
 
-> **Verified FundedNext Discount Code:** Enter standing code **PFDC** at checkout for **up to 20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundednext.
+Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 
 - Prop firm: FundedNext
 - Status: Active Prop Firm
@@ -10,8 +10,8 @@ Model choice is the organising idea of this FundedNext profile: company informat
 - Discount: up to 20% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundednext
-- Deal last verified: 2026-12-23
-- Trustpilot score: 4.5/5 (87001 reviews)
+- Deal last verified: 2026-12-24
+- Trustpilot score: 4.5/5 (87306 reviews)
 - Official web: fundednext.com
 - Email: support@fundednext.com
 - Address: Office no. 7, AI Robotics HUB, C1 Building, AFZ,, Ajman, U.A.E.
@@ -93,5 +93,5 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 ## FundedNext active promotions & deal ledger
 
 - Evergreen standing code: **PFDC** (up to 20% off) — claim at https://propfirmdiscount.com/go/fundednext
-- Latest live campaign: [FundedNext Christmas 20% Off CFD Challenges](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/) — 20% Off (ends: 2026-12-24)
-- Full FundedNext campaign history (43 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundednext/ (markdown mirror: https://propfirmdiscount.com/deals/fundednext/md)
+- Latest live campaign: [FundedNext Miracle 6: 20% Off New, 15% Off Existing](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/) — 20% Off (ends: 2026-12-25)
+- Full FundedNext campaign history (44 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundednext/ (markdown mirror: https://propfirmdiscount.com/deals/fundednext/md)

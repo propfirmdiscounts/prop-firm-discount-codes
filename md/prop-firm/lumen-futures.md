@@ -1,8 +1,8 @@
 # Lumen Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Lumen Futures is a proprietary trading firm offering Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Lumen Futures Registration & Active Offers:** https://propfirmdiscount.com/go/lumen-futures
+
+Lumen Futures is a proprietary trading firm offering Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Lumen Futures
 - Status: Inactive Prop Firm (6+ months without new promos)

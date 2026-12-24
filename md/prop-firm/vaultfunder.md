@@ -1,8 +1,8 @@
 # VaultFunder Profile, Challenge Rules, Fees & Trader Reviews
 
-VaultFunder has ceased operations and is permanently closed, so this profile preserves company information, contact details and trader reviews as a record for readers checking old listings. No challenge pricing table or per-plan rules are currently listed, and its former one-step and two-step Forex/CFD evaluations belong to that closed operation; outstanding account or payment questions belong with official closure and payment-provider channels. Any deal history sits on the separate VaultFunder deals page.
-
 > **Official VaultFunder Registration & Active Offers:** https://propfirmdiscount.com/go/vaultfunder
+
+VaultFunder has ceased operations and is permanently closed, so this profile preserves company information, contact details and trader reviews as a record for readers checking old listings. No challenge pricing table or per-plan rules are currently listed, and its former one-step and two-step Forex/CFD evaluations belong to that closed operation; outstanding account or payment questions belong with official closure and payment-provider channels. Any deal history sits on the separate VaultFunder deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

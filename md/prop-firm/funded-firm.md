@@ -1,8 +1,8 @@
 # Funded Firm Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Firm offers four ways into a Forex/CFD account, all set out here with company information, contact details and trader reviews. Regular fees by account type and size cover 1-Step, 2-Step, Instant and Instant Daily routes on MT5, and per-plan profit target, drawdown, consistency and payout rules sit beside the pricing for a fuller comparison. Any deal history sits on the separate Funded Firm deals page.
-
 > **Official Funded Firm Registration & Active Offers:** https://propfirmdiscount.com/go/fundedfirm
+
+Funded Firm offers four ways into a Forex/CFD account, all set out here with company information, contact details and trader reviews. Regular fees by account type and size cover 1-Step, 2-Step, Instant and Instant Daily routes on MT5, and per-plan profit target, drawdown, consistency and payout rules sit beside the pricing for a fuller comparison. Any deal history sits on the separate Funded Firm deals page.
 
 - Prop firm: Funded Firm
 - Status: Inactive Prop Firm (6+ months without new promos)

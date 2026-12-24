@@ -1,14 +1,14 @@
 # WSFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-Wall Street Funded trades as WSFunded across Forex/CFD and futures, with company information, contact details, trader reviews and regular fees by market, account type and size gathered on this profile. Flash, Instant, Power, 1 Step and 2 Step accounts cover the CFD side, Flex and Sprint cover futures, and every plan shows profit target, drawdown, consistency, profit split and payout rules. Current deals and discount codes are listed on the separate WSFunded deals page.
-
 > **Official WSFunded Registration & Active Offers:** https://propfirmdiscount.com/go/wsfunded
+
+Wall Street Funded trades as WSFunded across Forex/CFD and futures, with company information, contact details, trader reviews and regular fees by market, account type and size gathered on this profile. Flash, Instant, Power, 1 Step and 2 Step accounts cover the CFD side, Flex and Sprint cover futures, and every plan shows profit target, drawdown, consistency, profit split and payout rules. Current deals and discount codes are listed on the separate WSFunded deals page.
 
 - Prop firm: WSFunded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/wsfunded
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.2/5 (5427 reviews)
+- Trustpilot score: 4.2/5 (5460 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
 - Address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates, Dubai, AD500, U.A.E.

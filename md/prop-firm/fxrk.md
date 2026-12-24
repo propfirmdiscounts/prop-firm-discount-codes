@@ -1,8 +1,8 @@
 # FXRK Profile, Challenge Rules, Fees & Trader Reviews
 
-FXRK's profile brings together company information, contact details and trader reviews so readers can check the firm's monitored position in one place. A regular fee table, per-plan rules and programme details are not currently listed here, which makes official confirmation the sensible step before trusting recycled account claims or any payment is made. Any deal history sits on the separate FXRK deals page.
-
 > **Official FXRK Registration & Active Offers:** https://propfirmdiscount.com/go/fxrk
+
+FXRK's profile brings together company information, contact details and trader reviews so readers can check the firm's monitored position in one place. A regular fee table, per-plan rules and programme details are not currently listed here, which makes official confirmation the sensible step before trusting recycled account claims or any payment is made. Any deal history sits on the separate FXRK deals page.
 
 - Prop firm: FXRK
 - Status: Inactive Prop Firm (6+ months without new promos)

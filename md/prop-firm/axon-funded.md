@@ -1,8 +1,8 @@
 # Axon Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Axon Funded runs one Forex/CFD route, the 2-Step Evaluation, across named tiers from Starter to Founder's Club on MT4 or MT5. This profile brings together company information, contact details, trader reviews and regular fees by account size, with phase profit targets, drawdown limits, consistency, profit split and funded payout terms for its daily-payout model. Any deal history sits on the separate Axon Funded deals page.
-
 > **Official Axon Funded Registration & Active Offers:** https://propfirmdiscount.com/go/axon-funded
+
+Axon Funded runs one Forex/CFD route, the 2-Step Evaluation, across named tiers from Starter to Founder's Club on MT4 or MT5. This profile brings together company information, contact details, trader reviews and regular fees by account size, with phase profit targets, drawdown limits, consistency, profit split and funded payout terms for its daily-payout model. Any deal history sits on the separate Axon Funded deals page.
 
 - Prop firm: Axon Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

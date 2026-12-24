@@ -1,8 +1,8 @@
 # Karma Prop Traders Profile, Challenge Rules, Fees & Trader Reviews
 
-Karma Prop Traders was acquired by Sway Funded, which took over its accounts and payouts, so this profile works as a record of the brand and its transition. Company information, contact details and trader reviews are gathered here, with no regular challenge fees or per-plan rules currently listed, helping former traders follow where their accounts now sit. Any deal history sits on the separate Karma Prop Traders deals page.
-
 > **Official Karma Prop Traders Registration & Active Offers:** https://propfirmdiscount.com/go/karmaproptraders
+
+Karma Prop Traders was acquired by Sway Funded, which took over its accounts and payouts, so this profile works as a record of the brand and its transition. Company information, contact details and trader reviews are gathered here, with no regular challenge fees or per-plan rules currently listed, helping former traders follow where their accounts now sit. Any deal history sits on the separate Karma Prop Traders deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

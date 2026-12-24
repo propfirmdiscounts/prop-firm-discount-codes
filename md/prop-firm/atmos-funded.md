@@ -1,14 +1,14 @@
 # Atmos Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Atmos Funded is presented here with company information, contact details and trader reviews, followed by official regular fees for its Forex/CFD accounts by type and size. The 1-Step Nova route, standard 2-Step evaluation and Instant Funding accounts give traders three different paths to a funded account, and the per-plan profit target, drawdown, consistency, profit split and payout rules show what each entry fee actually requires. Current deals and discount codes are listed on the separate Atmos Funded deals page.
-
 > **Official Atmos Funded Registration & Active Offers:** https://propfirmdiscount.com/go/atmosfunded
+
+Atmos Funded is presented here with company information, contact details and trader reviews, followed by official regular fees for its Forex/CFD accounts by type and size. The 1-Step Nova route, standard 2-Step evaluation and Instant Funding accounts give traders three different paths to a funded account, and the per-plan profit target, drawdown, consistency, profit split and payout rules show what each entry fee actually requires. Current deals and discount codes are listed on the separate Atmos Funded deals page.
 
 - Prop firm: Atmos Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/atmosfunded
 - Deal last verified: 2026-07-28
-- Trustpilot score: 2.8/5 (372 reviews)
+- Trustpilot score: 2.8/5 (373 reviews)
 - Official web: atmosfunded.com
 - Email: support@atmosfunded.com
 - Address: Cyprus

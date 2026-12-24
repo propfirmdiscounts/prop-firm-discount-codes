@@ -1,8 +1,8 @@
 # Blue Guardian Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-The futures arm of Blue Guardian gets its own profile here, with company information, contact details and trader reviews above official regular fees by account type and size. Elite, Reserve and Zero evaluations differ in drawdown measurement, Direct moves straight to a funded-style account, and Labs Instant Reserve and The Gauntlet add experimental formats, each with consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Blue Guardian Futures deals page.
+> **Verified Blue Guardian Futures Discount Code (checked 2026-06-22):** Enter standing code **PFD** at checkout for **40% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/blueguardianfutures.
 
-> **Verified Blue Guardian Futures Discount Code:** Enter standing code **PFD** at checkout for **40% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/blueguardianfutures.
+The futures arm of Blue Guardian gets its own profile here, with company information, contact details and trader reviews above official regular fees by account type and size. Elite, Reserve and Zero evaluations differ in drawdown measurement, Direct moves straight to a funded-style account, and Labs Instant Reserve and The Gauntlet add experimental formats, each with consistency, profit split and payout rules to compare. Current deals and discount codes are listed on the separate Blue Guardian Futures deals page.
 
 - Prop firm: Blue Guardian Futures
 - Status: Inactive Prop Firm (6+ months without new promos)

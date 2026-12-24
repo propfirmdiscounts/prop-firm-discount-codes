@@ -1,8 +1,8 @@
 # Day One Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Day One Funded is a proprietary trading firm offering Forex/CFD, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Day One Funded Registration & Active Offers:** https://propfirmdiscount.com/go/day-one-funded
+
+Day One Funded is a proprietary trading firm offering Forex/CFD, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Day One Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

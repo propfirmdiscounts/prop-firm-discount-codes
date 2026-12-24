@@ -1,8 +1,8 @@
 # Empire Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Empire Funding's profile combines company information and contact details with trader reviews and a regular fee table organised by account type and size. The 1 Step evaluation and Instant accounts, traded on TradeLocker, can be weighed on entry fee together with drawdown, consistency, profit split and payout rules, giving Forex/CFD traders a practical view of each route. Any deal history sits on the separate Empire Funding deals page.
-
 > **Official Empire Funding Registration & Active Offers:** https://propfirmdiscount.com/go/empire-funding
+
+Empire Funding's profile combines company information and contact details with trader reviews and a regular fee table organised by account type and size. The 1 Step evaluation and Instant accounts, traded on TradeLocker, can be weighed on entry fee together with drawdown, consistency, profit split and payout rules, giving Forex/CFD traders a practical view of each route. Any deal history sits on the separate Empire Funding deals page.
 
 - Prop firm: Empire Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

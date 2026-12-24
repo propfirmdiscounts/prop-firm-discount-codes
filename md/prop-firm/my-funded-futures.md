@@ -1,14 +1,14 @@
 # My Funded Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders researching My Funded Futures can start with the company profile, contact details and trader reviews on this page, then compare regular entry fees across its plan range by account size. Signature, Builder, Rapid, Rapid EOD and Pro plans differ in drawdown style, consistency requirements and payout timing, and the per-plan rules beside the pricing show how each route behaves after funding. Current deals and discount codes are listed on the separate My Funded Futures deals page.
-
 > **Official My Funded Futures Registration & Active Offers:** https://propfirmdiscount.com/go/myfundedfutures
+
+Futures traders researching My Funded Futures can start with the company profile, contact details and trader reviews on this page, then compare regular entry fees across its plan range by account size. Signature, Builder, Rapid, Rapid EOD and Pro plans differ in drawdown style, consistency requirements and payout timing, and the per-plan rules beside the pricing show how each route behaves after funding. Current deals and discount codes are listed on the separate My Funded Futures deals page.
 
 - Prop firm: My Funded Futures
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/myfundedfutures
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.9/5 (23777 reviews)
+- Trustpilot score: 4.9/5 (23849 reviews)
 - Official web: myfundedfutures.com
 - Email: support@myfundedfutures.com
 - Address: United States

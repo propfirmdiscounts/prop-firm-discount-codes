@@ -1,8 +1,8 @@
 # Iceberg Profile, Challenge Rules, Fees & Trader Reviews
 
-Iceberg is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Iceberg Registration & Active Offers:** https://propfirmdiscount.com/go/iceberg
+
+Iceberg is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Iceberg
 - Status: Inactive Prop Firm (6+ months without new promos)

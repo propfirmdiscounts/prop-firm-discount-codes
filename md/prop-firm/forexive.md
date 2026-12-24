@@ -1,8 +1,8 @@
 # Forexive Profile, Challenge Rules, Fees & Trader Reviews
 
-This Forexive page sets out the firm behind the accounts first, with company information, contact details and trader reviews, then regular fees for Access 1-Step, 1-Step, 2-Step and Instant routes by account size. Forex/CFD traders can weigh a staged evaluation against instant funding, noting where the Access cost falls due after passing, and check drawdown, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Forexive deals page.
+> **Verified Forexive Discount Code (checked 2026-12-12):** Enter standing code **WHCTXQHRIG** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/forexive.
 
-> **Verified Forexive Discount Code:** Enter standing code **WHCTXQHRIG** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/forexive.
+This Forexive page sets out the firm behind the accounts first, with company information, contact details and trader reviews, then regular fees for Access 1-Step, 1-Step, 2-Step and Instant routes by account size. Forex/CFD traders can weigh a staged evaluation against instant funding, noting where the Access cost falls due after passing, and check drawdown, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Forexive deals page.
 
 - Prop firm: Forexive
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ This Forexive page sets out the firm behind the accounts first, with company inf
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/forexive
 - Deal last verified: 2026-12-12
-- Trustpilot score: 3.9/5 (125 reviews)
+- Trustpilot score: 3.8/5 (122 reviews)
 - Official web: forexive.com
 - Email: support@forexive.com
 - Address: 86-90 Paul Street, London, EC2A 4NE, United Kingdom

@@ -1,8 +1,8 @@
 # The Funded Trader Program (TFT) Profile, Challenge Rules, Fees & Trader Reviews
 
-Readers researching The Funded Trader Program (TFT) will find company information, contact details and trader reviews collected here as a status record. Operations halted and the firm remains shut down, so challenge pricing and per-plan rules are not currently listed; the Knight, Royal, Dragon and Classic challenges it once sold across one-step and two-step formats help explain references traders may still encounter elsewhere. Any deal history sits on the separate TFT deals page.
-
 > **Official The Funded Trader Program (TFT) Registration & Active Offers:** https://propfirmdiscount.com/go/thefundedtraderprogram
+
+Readers researching The Funded Trader Program (TFT) will find company information, contact details and trader reviews collected here as a status record. Operations halted and the firm remains shut down, so challenge pricing and per-plan rules are not currently listed; the Knight, Royal, Dragon and Classic challenges it once sold across one-step and two-step formats help explain references traders may still encounter elsewhere. Any deal history sits on the separate TFT deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

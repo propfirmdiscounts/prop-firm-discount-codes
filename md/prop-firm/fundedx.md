@@ -1,8 +1,8 @@
 # FundedX Profile, Challenge Rules, Fees & Trader Reviews
 
-FundedX covers both phased evaluations and instant access, profiled here with company information, contact details and trader reviews. Regular fees by account type and size span Turbo, 1 Phase, 2 Phase and Instant Forex/CFD routes, letting traders compare how entry fee changes between structures before checking drawdown, consistency and payout rules. Any deal history sits on the separate FundedX deals page.
-
 > **Official FundedX Registration & Active Offers:** https://propfirmdiscount.com/go/fundedx
+
+FundedX covers both phased evaluations and instant access, profiled here with company information, contact details and trader reviews. Regular fees by account type and size span Turbo, 1 Phase, 2 Phase and Instant Forex/CFD routes, letting traders compare how entry fee changes between structures before checking drawdown, consistency and payout rules. Any deal history sits on the separate FundedX deals page.
 
 - Prop firm: FundedX
 - Status: Inactive Prop Firm (6+ months without new promos)

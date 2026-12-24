@@ -1,8 +1,8 @@
 # BullRush Prop Profile, Challenge Rules, Fees & Trader Reviews
 
-BullRush Prop spans Forex/CFD, crypto, stocks and futures, and this profile organises that range with company information, contact details, trader reviews and official regular fees by market, account type and size. Two-step and three-step assessments, one-step crypto Classic, Pro and Turbo challenges, an equities route and futures evaluations each carry profit target, drawdown, consistency and payout rules for comparison. Current deals and discount codes are listed on the separate BullRush Prop deals page.
+> **Verified BullRush Prop Discount Code (checked 2026-12-22):** Enter standing code **7XTG8N** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bullrush.
 
-> **Verified BullRush Prop Discount Code:** Enter standing code **7XTG8N** at checkout for **5% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bullrush.
+BullRush Prop spans Forex/CFD, crypto, stocks and futures, and this profile organises that range with company information, contact details, trader reviews and official regular fees by market, account type and size. Two-step and three-step assessments, one-step crypto Classic, Pro and Turbo challenges, an equities route and futures evaluations each carry profit target, drawdown, consistency and payout rules for comparison. Current deals and discount codes are listed on the separate BullRush Prop deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

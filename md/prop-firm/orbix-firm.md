@@ -1,8 +1,8 @@
 # Orbix Firm Profile, Challenge Rules, Fees & Trader Reviews
 
-Orbix Firm applies a two-phase evaluation to sports prediction markets across football, basketball, baseball, hockey, tennis and MMA, and this profile sets out its Starter, Standard and Pro tiers. Company information and trader reviews sit beside regular fees by account size, paid as a one-time crypto fee, with per-plan target, drawdown and payout rules for each tier. Check the separate Orbix Firm deals page for whether anything is currently tracked.
-
 > **Official Orbix Firm Registration & Active Offers:** https://propfirmdiscount.com/go/orbix-firm
+
+Orbix Firm applies a two-phase evaluation to sports prediction markets across football, basketball, baseball, hockey, tennis and MMA, and this profile sets out its Starter, Standard and Pro tiers. Company information and trader reviews sit beside regular fees by account size, paid as a one-time crypto fee, with per-plan target, drawdown and payout rules for each tier. Check the separate Orbix Firm deals page for whether anything is currently tracked.
 
 - Prop firm: Orbix Firm
 - Status: Inactive Prop Firm (6+ months without new promos)

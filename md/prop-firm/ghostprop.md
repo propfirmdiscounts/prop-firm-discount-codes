@@ -1,8 +1,8 @@
 # GhostProp Profile, Challenge Rules, Fees & Trader Reviews
 
-GhostProp is a proprietary trading firm offering Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official GhostProp Registration & Active Offers:** https://propfirmdiscount.com/go/ghostprop
+
+GhostProp is a proprietary trading firm offering Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: GhostProp
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # BloomFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-BloomFunded is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official BloomFunded Registration & Active Offers:** https://propfirmdiscount.com/go/bloomfunded
+
+BloomFunded is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: BloomFunded
 - Status: Inactive Prop Firm (6+ months without new promos)

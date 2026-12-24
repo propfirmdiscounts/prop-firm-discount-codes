@@ -1,14 +1,14 @@
 # Funded Trader Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-This Funded Trader Markets profile covers Forex/CFD and perpetuals together: company information, contact details and trader reviews, then regular challenge fees by market, account type and size. The 1-Step Nitro, 1-Step Infinity and 2-Step Plus evaluations sit with Instant Standard, Instant Plus and Instant Pro accounts, while One-Step Infinity routes serve perpetuals traders, each showing target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Trader Markets deals page.
-
 > **Official Funded Trader Markets Registration & Active Offers:** https://propfirmdiscount.com/go/fundedtradermarkets
+
+This Funded Trader Markets profile covers Forex/CFD and perpetuals together: company information, contact details and trader reviews, then regular challenge fees by market, account type and size. The 1-Step Nitro, 1-Step Infinity and 2-Step Plus evaluations sit with Instant Standard, Instant Plus and Instant Pro accounts, while One-Step Infinity routes serve perpetuals traders, each showing target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Trader Markets deals page.
 
 - Prop firm: Funded Trader Markets
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedtradermarkets
 - Deal last verified: 2026-12-01
-- Trustpilot score: 2.5/5 (504 reviews)
+- Trustpilot score: 2.5/5 (508 reviews)
 - Official web: fundedtradermarkets.com
 - Email: support@fundedtradermarkets.com
 - Address: Dubai, U.A.E.

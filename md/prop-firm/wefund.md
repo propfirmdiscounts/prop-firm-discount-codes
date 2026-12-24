@@ -1,8 +1,8 @@
 # WeFund Profile, Challenge Rules, Fees & Trader Reviews
 
-WeFund went offline and is no longer operating, so this profile keeps company information, contact details and trader reviews on record for readers checking the firm's status. No regular challenge fees or per-plan trading rules are currently listed for the 1-Step Pro, Algo, 2-Step and scaling-focused routes attributed to it, and older listings should be read against that closed status. Any deal history sits on the separate WeFund deals page.
-
 > **Official WeFund Registration & Active Offers:** https://propfirmdiscount.com/go/wefund
+
+WeFund went offline and is no longer operating, so this profile keeps company information, contact details and trader reviews on record for readers checking the firm's status. No regular challenge fees or per-plan trading rules are currently listed for the 1-Step Pro, Algo, 2-Step and scaling-focused routes attributed to it, and older listings should be read against that closed status. Any deal history sits on the separate WeFund deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

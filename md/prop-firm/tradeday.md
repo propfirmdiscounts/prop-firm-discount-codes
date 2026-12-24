@@ -1,14 +1,14 @@
 # TradeDay Profile, Challenge Rules, Fees & Trader Reviews
 
-Chicago-based TradeDay evaluates futures day traders with coaching and research support, profiled here through company information, contact details, trader reviews and regular fees by account type and size. Quick Pay and Fast Pass evaluations run on a one-payment model, with profit target, drawdown, consistency and payout rules per plan, including day-one payout terms on Quick Pay that traders should weigh against the entry fee. Current deals and discount codes are listed on the separate TradeDay deals page.
-
 > **Official TradeDay Registration & Active Offers:** https://propfirmdiscount.com/go/tradeday
+
+Chicago-based TradeDay evaluates futures day traders with coaching and research support, profiled here through company information, contact details, trader reviews and regular fees by account type and size. Quick Pay and Fast Pass evaluations run on a one-payment model, with profit target, drawdown, consistency and payout rules per plan, including day-one payout terms on Quick Pay that traders should weigh against the entry fee. Current deals and discount codes are listed on the separate TradeDay deals page.
 
 - Prop firm: TradeDay
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tradeday
 - Deal last verified: 2026-11-12
-- Trustpilot score: 4.5/5 (1474 reviews)
+- Trustpilot score: 4.5/5 (1476 reviews)
 - Official web: tradeday.com
 - Email: support@tradeday.com
 - Address: 412 S.Wells,, Chicago, 60607, United States

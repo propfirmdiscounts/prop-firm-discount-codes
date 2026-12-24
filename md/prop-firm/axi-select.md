@@ -1,8 +1,8 @@
 # Axi Select Profile, Challenge Rules, Fees & Trader Reviews
 
-Axi Select is a broker-backed, staged programme on a live Axi Forex/CFD account, progressing from Seed toward Pro M as an Edge Score grows. This profile sets out company information, contact details and trader reviews beside the stage-by-stage account sizes and regular fees, with the progression, drawdown and payout terms for each stage explained for comparison. Check the separate Axi Select deals page for whether anything is currently tracked.
-
 > **Official Axi Select Registration & Active Offers:** https://propfirmdiscount.com/go/axiselect
+
+Axi Select is a broker-backed, staged programme on a live Axi Forex/CFD account, progressing from Seed toward Pro M as an Edge Score grows. This profile sets out company information, contact details and trader reviews beside the stage-by-stage account sizes and regular fees, with the progression, drawdown and payout terms for each stage explained for comparison. Check the separate Axi Select deals page for whether anything is currently tracked.
 
 - Prop firm: Axi Select
 - Status: Inactive Prop Firm (6+ months without new promos)

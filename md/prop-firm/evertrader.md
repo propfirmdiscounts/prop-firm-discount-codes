@@ -1,8 +1,8 @@
 # EverTrader Profile, Challenge Rules, Fees & Trader Reviews
 
-EverTrader's Transparent account family is the focus of this profile, supported by company information, contact details and trader reviews. Regular fees by account size cover Transparent 2-Step, Transparent 1-Step and Transparent Instant routes on a one-time-fee basis, while per-plan profit target, drawdown and profit split rules show how each evaluation is structured. Any deal history sits on the separate EverTrader deals page.
-
 > **Official EverTrader Registration & Active Offers:** https://propfirmdiscount.com/go/evertrader
+
+EverTrader's Transparent account family is the focus of this profile, supported by company information, contact details and trader reviews. Regular fees by account size cover Transparent 2-Step, Transparent 1-Step and Transparent Instant routes on a one-time-fee basis, while per-plan profit target, drawdown and profit split rules show how each evaluation is structured. Any deal history sits on the separate EverTrader deals page.
 
 - Prop firm: EverTrader
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # PropFunding Profile, Challenge Rules, Fees & Trader Reviews
 
-PropFunding's free-entry one-step evaluation and Express route are set out on this profile with company information, trader reviews and regular fees by account type and size. An activation fee falls due only after passing, so per-plan profit target, drawdown and payout rules for forex, gold and index trading matter when judging the total commitment. Check the separate PropFunding deals page for whether anything is currently tracked.
-
 > **Official PropFunding Registration & Active Offers:** https://propfirmdiscount.com/go/propfunding
+
+PropFunding's free-entry one-step evaluation and Express route are set out on this profile with company information, trader reviews and regular fees by account type and size. An activation fee falls due only after passing, so per-plan profit target, drawdown and payout rules for forex, gold and index trading matter when judging the total commitment. Check the separate PropFunding deals page for whether anything is currently tracked.
 
 - Prop firm: PropFunding
 - Status: Inactive Prop Firm (6+ months without new promos)

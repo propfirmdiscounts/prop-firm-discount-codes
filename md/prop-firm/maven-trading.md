@@ -1,14 +1,14 @@
 # Maven Trading Profile, Challenge Rules, Fees & Trader Reviews
 
-Maven Trading gives Forex and CFD traders an unusually wide ladder of entry routes, and this profile organises them by regular fee, account type and size alongside company information and trader reviews. Standard evaluations run from one step through three steps, with Static, Omo, Instant and Instant Minis variants beside an Essential line for prediction markets, each carrying its own target, drawdown and payout terms. Current deals and discount codes are listed on the separate Maven Trading deals page.
-
 > **Official Maven Trading Registration & Active Offers:** https://propfirmdiscount.com/go/maventrading
+
+Maven Trading gives Forex and CFD traders an unusually wide ladder of entry routes, and this profile organises them by regular fee, account type and size alongside company information and trader reviews. Standard evaluations run from one step through three steps, with Static, Omo, Instant and Instant Minis variants beside an Essential line for prediction markets, each carrying its own target, drawdown and payout terms. Current deals and discount codes are listed on the separate Maven Trading deals page.
 
 - Prop firm: Maven Trading
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/maventrading
 - Deal last verified: 2026-12-22
-- Trustpilot score: 3.6/5 (5250 reviews)
+- Trustpilot score: 3.7/5 (5253 reviews)
 - Official web: maventrading.com
 - Email: support@maventrading.com
 - Address: St. Lucia

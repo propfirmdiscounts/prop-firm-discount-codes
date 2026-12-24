@@ -1,8 +1,8 @@
 # Blue Whale Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-Blue Whale Markets is a brokerage whose funded programme sits within a wider account range including Standard, Prime and ECN trading accounts. This page records its company profile, contact details and trader reviews for identification, while challenge pricing and per-plan evaluation rules are not currently listed, so programme terms should be confirmed through official channels. Check the separate Blue Whale Markets deals page for whether anything is currently tracked.
-
 > **Official Blue Whale Markets Registration & Active Offers:** https://propfirmdiscount.com/go/bluewhalemarkets
+
+Blue Whale Markets is a brokerage whose funded programme sits within a wider account range including Standard, Prime and ECN trading accounts. This page records its company profile, contact details and trader reviews for identification, while challenge pricing and per-plan evaluation rules are not currently listed, so programme terms should be confirmed through official channels. Check the separate Blue Whale Markets deals page for whether anything is currently tracked.
 
 - Prop firm: Blue Whale Markets
 - Status: Inactive Prop Firm (6+ months without new promos)

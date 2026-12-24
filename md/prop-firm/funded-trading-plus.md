@@ -1,8 +1,8 @@
 # Funded Trading Plus Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Trading Plus is profiled here through its account structures: company information, contact details and trader reviews accompany regular fees by account type and size for Forex/CFD traders. The 1-Step Express, 2-Step Classic, Instant Funding and Activation Accounts can be compared on entry fee, profit target, drawdown, consistency, profit split and payout rules, including swap-free and news-trading positioning where it applies. Current deals and discount codes are listed on the separate Funded Trading Plus deals page.
+> **Verified Funded Trading Plus Discount Code (checked 2026-12-17):** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedtradingplus.
 
-> **Verified Funded Trading Plus Discount Code:** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedtradingplus.
+Funded Trading Plus is profiled here through its account structures: company information, contact details and trader reviews accompany regular fees by account type and size for Forex/CFD traders. The 1-Step Express, 2-Step Classic, Instant Funding and Activation Accounts can be compared on entry fee, profit target, drawdown, consistency, profit split and payout rules, including swap-free and news-trading positioning where it applies. Current deals and discount codes are listed on the separate Funded Trading Plus deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -15,7 +15,7 @@ Funded Trading Plus is profiled here through its account structures: company inf
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedtradingplus
 - Deal last verified: 2026-12-17
-- Trustpilot score: 3.8/5 (2682 reviews)
+- Trustpilot score: 3.8/5 (2683 reviews)
 - Official web: fundedtradingplus.com
 - Email: info@fundedtradingplus.com
 - Address: FTP London, 7 Bell Yard, London, WC2A 2JR, United Kingdom

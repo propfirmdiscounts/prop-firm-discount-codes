@@ -1,8 +1,8 @@
 # Futureify Profile, Challenge Rules, Fees & Trader Reviews
 
-Futureify, the futures firm formerly known as FXIFY Futures, is profiled here with company information, contact details and trader reviews. Regular fees by account size cover the Flex Evaluation and Direct Instant Funded routes, both one-time-fee options in mini and micro contracts, with drawdown, consistency and payout rules clarifying each path. Any deal history sits on the separate Futureify deals page.
-
 > **Official Futureify Registration & Active Offers:** https://propfirmdiscount.com/go/futureify
+
+Futureify, the futures firm formerly known as FXIFY Futures, is profiled here with company information, contact details and trader reviews. Regular fees by account size cover the Flex Evaluation and Direct Instant Funded routes, both one-time-fee options in mini and micro contracts, with drawdown, consistency and payout rules clarifying each path. Any deal history sits on the separate Futureify deals page.
 
 - Prop firm: Futureify
 - Status: Inactive Prop Firm (6+ months without new promos)

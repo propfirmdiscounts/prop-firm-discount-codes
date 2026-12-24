@@ -1,17 +1,17 @@
 # Blue Guardian Profile, Challenge Rules, Fees & Trader Reviews
 
-Blue Guardian runs Forex/CFD and futures accounts under one brand, and this profile keeps both in view: company information, contact details, trader reviews and official regular fees by market, account type and size. Instant, one-step and two-step Standard and Nano evaluations sit alongside futures Elite, Reserve, Zero, Direct and Labs routes, each with profit target, drawdown, consistency and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Blue Guardian deals page.
+> **Verified Blue Guardian Discount Code (checked 2026-12-24):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/blueguardian.
 
-> **Verified Blue Guardian Discount Code:** Enter standing code **PFD** at checkout for **40% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/blueguardian.
+Blue Guardian runs Forex/CFD and futures accounts under one brand, and this profile keeps both in view: company information, contact details, trader reviews and official regular fees by market, account type and size. Instant, one-step and two-step Standard and Nano evaluations sit alongside futures Elite, Reserve, Zero, Direct and Labs routes, each with profit target, drawdown, consistency and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Blue Guardian deals page.
 
 - Prop firm: Blue Guardian
 - Status: Active Prop Firm
 - Standing discount code: PFD
-- Discount: 40% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/blueguardian
-- Deal last verified: 2026-12-23
-- Trustpilot score: 2.7/5 (2177 reviews)
+- Deal last verified: 2026-12-24
+- Trustpilot score: 2.7/5 (2183 reviews)
 - Official web: blueguardian.com
 - Email: support@blueguardianfutures.com
 - Address: U.A.E.
@@ -22,7 +22,7 @@ Blue Guardian runs Forex/CFD and futures accounts under one brand, and this prof
 
 ## Blue Guardian challenge pricing & trading rules
 
-The Blue Guardian discount code PFD offers 40% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/blueguardian.
+The Blue Guardian discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/blueguardian.
 
 The pricing table covers 46 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
@@ -73,7 +73,7 @@ The pricing table covers 46 account options across Forex/CFD and Futures markets
 | Futures | Direct | $50K | $581.67 | $407.17 | 30% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
 | Futures | Direct | $100K | $748.33 | $523.83 | 30% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
 | Futures | Direct | $150K | $915 | $640.50 | 30% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Futures | Labs Instant Reserve | $50K | $350 | $210 | 40% off | PFD | Funded from day one. Available for a limited time. One-Time Payment. No Activation Fee. |
+| Futures | Labs Instant Reserve | $50K | $350 | $175 | 50% off | PFD | Funded from day one. Available for a limited time. One-Time Payment. No Activation Fee. |
 
 ### Blue Guardian evaluation rules by program
 
@@ -109,6 +109,6 @@ The pricing table covers 46 account options across Forex/CFD and Futures markets
 
 ## Blue Guardian active promotions & deal ledger
 
-- Evergreen standing code: **PFD** (40% off) — claim at https://propfirmdiscount.com/go/blueguardian
-- Latest live campaign: [Blue Guardian Bundle 2 Elite 50K Free Christmas (code PFD)](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-bundle-2-elite-50k-free/) — 2 Elite 50K Free (ends: 2026-12-23)
-- Full Blue Guardian campaign history (46 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/blue-guardian/ (markdown mirror: https://propfirmdiscount.com/deals/blue-guardian/md)
+- Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/blueguardian
+- Latest live campaign: [Blue Guardian Day 11 Elite 25K 50% Off $82.50 (code PFD)](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-11-elite-25k-50-off/) — 50% Off (ends: 2026-12-24)
+- Full Blue Guardian campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/blue-guardian/ (markdown mirror: https://propfirmdiscount.com/deals/blue-guardian/md)

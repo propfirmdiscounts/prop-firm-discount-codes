@@ -1,8 +1,8 @@
 # Arctic Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Arctic Funding has ceased operations and its website is no longer available, so this page serves as a company record with contact details, trader reviews and its former fee table across Forex/CFD, futures and crypto. One-step, two-step, Mini and Instant routes are retained for reference with their drawdown, consistency and payout rules, helping readers recognise old listings. Any deal history sits on the separate Arctic Funding deals page.
-
 > **Official Arctic Funding Registration & Active Offers:** https://propfirmdiscount.com/go/arcticfunding
+
+Arctic Funding has ceased operations and its website is no longer available, so this page serves as a company record with contact details, trader reviews and its former fee table across Forex/CFD, futures and crypto. One-step, two-step, Mini and Instant routes are retained for reference with their drawdown, consistency and payout rules, helping readers recognise old listings. Any deal history sits on the separate Arctic Funding deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

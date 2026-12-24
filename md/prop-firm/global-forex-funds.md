@@ -1,8 +1,8 @@
 # Global Forex Funds Profile, Challenge Rules, Fees & Trader Reviews
 
-Global Forex Funds is profiled here with company information, contact details and trader reviews across its Forex/CFD account range. Regular fees by account type and size cover Standard, GFF+, Instant and HFT+ accounts, and comparing the standard evaluation with instant and high-frequency routes works best beside each plan's drawdown, consistency and payout rules. Any deal history sits on the separate Global Forex Funds deals page.
-
 > **Official Global Forex Funds Registration & Active Offers:** https://propfirmdiscount.com/go/globalforexfunds
+
+Global Forex Funds is profiled here with company information, contact details and trader reviews across its Forex/CFD account range. Regular fees by account type and size cover Standard, GFF+, Instant and HFT+ accounts, and comparing the standard evaluation with instant and high-frequency routes works best beside each plan's drawdown, consistency and payout rules. Any deal history sits on the separate Global Forex Funds deals page.
 
 - Prop firm: Global Forex Funds
 - Status: Inactive Prop Firm (6+ months without new promos)

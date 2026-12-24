@@ -23,13 +23,13 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from Funded Hero
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [Funded Hero 60% Off $100K Instant Elite – Now $799.60](https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/) | - | 60% Off | Ended |
-| [Funded Hero 70% Off $100K 3-Step Villain Halloween](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) | Halloween | 70% Off | 2026-10-31 (ended) |
-| [Funded Hero 62% Off All Accounts Plus BOGO Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-62-off-all-accounts-bogo/) | - | 62% Off | Ended |
-| [Funded Hero 70% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-all-accounts/) | - | 70% Off | Ended |
-| [Funded Hero 65% Off Evaluation Accounts](https://propfirmdiscount.com/deals/funded-hero/funded-hero-65-off-promotion/) | - | 65% Off | Ended |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [Funded Hero 60% Off $100K Instant Elite – Now $799.60](https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/) | - | 60% Off | PFD | Ended |
+| [Funded Hero 70% Off $100K 3-Step Villain Halloween](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) | Halloween | 70% Off | PFD | 2026-10-31 (ended) |
+| [Funded Hero 62% Off All Accounts Plus BOGO Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-62-off-all-accounts-bogo/) | - | 62% Off | PFD | Ended |
+| [Funded Hero 70% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-all-accounts/) | - | 70% Off | PFD | Ended |
+| [Funded Hero 65% Off Evaluation Accounts](https://propfirmdiscount.com/deals/funded-hero/funded-hero-65-off-promotion/) | - | 65% Off | PFD | Ended |
 
 ## Frequently Asked Questions
 

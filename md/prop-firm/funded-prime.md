@@ -1,8 +1,8 @@
 # Funded Prime Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Prime is held on record here through company information, contact details and trader reviews, giving readers a stable reference point for the firm's status. Former one-phase, two-phase and stock challenge routes outline what the firm once offered, while regular challenge fees and per-plan rules are not currently listed on this profile. Any deal history sits on the separate Funded Prime deals page.
-
 > **Official Funded Prime Registration & Active Offers:** https://propfirmdiscount.com/go/fundedprime
+
+Funded Prime is held on record here through company information, contact details and trader reviews, giving readers a stable reference point for the firm's status. Former one-phase, two-phase and stock challenge routes outline what the firm once offered, while regular challenge fees and per-plan rules are not currently listed on this profile. Any deal history sits on the separate Funded Prime deals page.
 
 - Prop firm: Funded Prime
 - Status: Inactive Prop Firm (6+ months without new promos)

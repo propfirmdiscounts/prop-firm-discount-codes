@@ -1,14 +1,14 @@
 # FundedSquad Profile, Challenge Rules, Fees & Trader Reviews
 
-Step evaluations and instant funding sit side by side in this FundedSquad profile, which pairs company information, contact details and trader reviews with regular fees by market, account type and size. One-step Core and Sprint routes, a two-step evaluation and Instant accounts span Forex/CFD and perpetuals, each carrying profit target, drawdown, consistency, profit split and payout rules for comparison. Current deals and discount codes are listed on the separate FundedSquad deals page.
-
 > **Official FundedSquad Registration & Active Offers:** https://propfirmdiscount.com/go/fundedsquad
+
+Step evaluations and instant funding sit side by side in this FundedSquad profile, which pairs company information, contact details and trader reviews with regular fees by market, account type and size. One-step Core and Sprint routes, a two-step evaluation and Instant accounts span Forex/CFD and perpetuals, each carrying profit target, drawdown, consistency, profit split and payout rules for comparison. Current deals and discount codes are listed on the separate FundedSquad deals page.
 
 - Prop firm: FundedSquad
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedsquad
 - Deal last verified: 2026-12-21
-- Trustpilot score: 1.8/5 (470 reviews)
+- Trustpilot score: 1.8/5 (471 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
 - Address: DDO IFZA Business Park-Dubai Silicon Oasis, Dubai , PO BOX- 342001, U.A.E.

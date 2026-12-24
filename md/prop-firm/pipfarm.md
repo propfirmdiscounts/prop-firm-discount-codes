@@ -1,14 +1,14 @@
 # PipFarm Profile, Challenge Rules, Fees & Trader Reviews
 
-Singapore-based PipFarm is presented here through company information, contact details and trader reviews, with regular fees listed by market, account type and size across Forex, CFD and perpetuals. Instant, One-Stage and Two-Stage evaluations sit beside the Pay With Profits route, and a perpetuals One-Stage option extends the range, each plan showing profit target, drawdown, consistency and payout rules for side-by-side comparison. Current deals and discount codes are listed on the separate PipFarm deals page.
-
 > **Official PipFarm Registration & Active Offers:** https://propfirmdiscount.com/go/pipfarm
+
+Singapore-based PipFarm is presented here through company information, contact details and trader reviews, with regular fees listed by market, account type and size across Forex, CFD and perpetuals. Instant, One-Stage and Two-Stage evaluations sit beside the Pay With Profits route, and a perpetuals One-Stage option extends the range, each plan showing profit target, drawdown, consistency and payout rules for side-by-side comparison. Current deals and discount codes are listed on the separate PipFarm deals page.
 
 - Prop firm: PipFarm
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/pipfarm
 - Deal last verified: 2026-12-23
-- Trustpilot score: 3.5/5 (338 reviews)
+- Trustpilot score: 3.5/5 (339 reviews)
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
 - Address: 68 Circular Road #02-01, Singapore, 049422, Singapore

@@ -1,8 +1,8 @@
 # Funded Knight Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Knight is preserved here as an archive profile, with company information, contact details and trader reviews kept visible after the firm ceased operations. Its former one-step Pro and Consistency challenges provide background for readers tracing old listings, while current challenge pricing and per-plan rules are not listed on this page. Any deal history sits on the separate Funded Knight deals page.
-
 > **Official Funded Knight Registration & Active Offers:** https://propfirmdiscount.com/go/fundedknight
+
+Funded Knight is preserved here as an archive profile, with company information, contact details and trader reviews kept visible after the firm ceased operations. Its former one-step Pro and Consistency challenges provide background for readers tracing old listings, while current challenge pricing and per-plan rules are not listed on this page. Any deal history sits on the separate Funded Knight deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

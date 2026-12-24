@@ -1,8 +1,8 @@
 # Funding Frontier Profile, Challenge Rules, Fees & Trader Reviews
 
-Funding Frontier is kept on record here through company information, contact details and trader reviews while its current availability remains uncertain. Recorded formats spanned instant funding, multi-step evaluations and a Flex Pass, giving readers useful background, while challenge pricing and per-plan rules are not currently listed on this profile. Any deal history sits on the separate Funding Frontier deals page.
-
 > **Official Funding Frontier Registration & Active Offers:** https://propfirmdiscount.com/go/fundingfrontier
+
+Funding Frontier is kept on record here through company information, contact details and trader reviews while its current availability remains uncertain. Recorded formats spanned instant funding, multi-step evaluations and a Flex Pass, giving readers useful background, while challenge pricing and per-plan rules are not currently listed on this profile. Any deal history sits on the separate Funding Frontier deals page.
 
 - Prop firm: Funding Frontier
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,14 +1,17 @@
 # MyFundedPerps Profile, Challenge Rules, Fees & Trader Reviews
 
-MyFundedPerps structures its perpetuals range into Select, Elite and Direct tiers, priced on this profile by account type and size beside company information, contact details and trader reviews. Per-plan profit target, drawdown, consistency, profit split and payout rules help perps traders from the My Funded Futures group compare evaluation routes against going direct. Any deal history sits on the separate MyFundedPerps deals page.
-
 > **Official MyFundedPerps Registration & Active Offers:** https://propfirmdiscount.com/go/myfundedperps
+
+MyFundedPerps structures its perpetuals range into Select, Elite and Direct tiers, priced on this profile by account type and size beside company information, contact details and trader reviews. Per-plan profit target, drawdown, consistency, profit split and payout rules help perps traders from the My Funded Futures group compare evaluation routes against going direct. Any deal history sits on the separate MyFundedPerps deals page.
 
 - Prop firm: MyFundedPerps
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/myfundedperps
 - Deal last verified: 2026-12-21
+- Trustpilot score: 4.6/5 (414 reviews)
 - Official web: myfundedperpetuals.com
+- Email: support@myfundedperpetuals.com
+- Address: 108 Lakeland Avenue, Dover, 19901, United States
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/myfundedperps/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/myfundedperps/ (markdown: https://propfirmdiscount.com/deals/myfundedperps/md)

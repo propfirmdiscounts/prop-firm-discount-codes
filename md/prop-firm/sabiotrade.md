@@ -1,8 +1,8 @@
 # SabioTrade Profile, Challenge Rules, Fees & Trader Reviews
 
-SabioTrade runs its own trading platform for Forex and CFD accounts, and this profile combines company information and trader reviews with regular fees by account type and size. Single Accounts, Day Trading accounts and PRO bundles span forex, indices, commodities, stocks, ETFs and crypto CFDs, each with consistency, drawdown, profit split and payout rules, plus built-in indicators and training resources worth weighing alongside the entry fee. Current deals and discount codes are listed on the separate SabioTrade deals page.
+> **Verified SabioTrade Discount Code (checked 2026-12-17):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/sabiotrade.
 
-> **Verified SabioTrade Discount Code:** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/sabiotrade.
+SabioTrade runs its own trading platform for Forex and CFD accounts, and this profile combines company information and trader reviews with regular fees by account type and size. Single Accounts, Day Trading accounts and PRO bundles span forex, indices, commodities, stocks, ETFs and crypto CFDs, each with consistency, drawdown, profit split and payout rules, plus built-in indicators and training resources worth weighing alongside the entry fee. Current deals and discount codes are listed on the separate SabioTrade deals page.
 
 - Prop firm: SabioTrade
 - Status: Active Prop Firm

@@ -1,8 +1,8 @@
 # Investiqa Profile, Challenge Rules, Fees & Trader Reviews
 
-Investiqa splits its range between Forex/CFD and dedicated crypto evaluations, and this profile mirrors that structure with company information, contact details, trader reviews and regular fees by market, account type and size. One Step, Two Step and Instant Funding sit beside One Step Crypto and Two Step Crypto, each with per-plan profit target, drawdown, consistency and payout rules. Any deal history sits on the separate Investiqa deals page.
-
 > **Official Investiqa Registration & Active Offers:** https://propfirmdiscount.com/go/investiqa
+
+Investiqa splits its range between Forex/CFD and dedicated crypto evaluations, and this profile mirrors that structure with company information, contact details, trader reviews and regular fees by market, account type and size. One Step, Two Step and Instant Funding sit beside One Step Crypto and Two Step Crypto, each with per-plan profit target, drawdown, consistency and payout rules. Any deal history sits on the separate Investiqa deals page.
 
 - Prop firm: Investiqa
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # Elites Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Elites Funding is profiled here with company information, contact details, trader reviews and official regular fees across its Forex/CFD account range. Standard 2-Step and Express 1-Step evaluations sit beside the Instant Skip Eval route, letting traders compare entry fee by account size against profit target, drawdown, consistency and payout rules for the structure they prefer. Any deal history sits on the separate Elites Funding deals page.
-
 > **Official Elites Funding Registration & Active Offers:** https://propfirmdiscount.com/go/elitesfunding
+
+Elites Funding is profiled here with company information, contact details, trader reviews and official regular fees across its Forex/CFD account range. Standard 2-Step and Express 1-Step evaluations sit beside the Instant Skip Eval route, letting traders compare entry fee by account size against profit target, drawdown, consistency and payout rules for the structure they prefer. Any deal history sits on the separate Elites Funding deals page.
 
 - Prop firm: Elites Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

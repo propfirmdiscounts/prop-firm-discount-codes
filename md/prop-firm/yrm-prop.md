@@ -1,8 +1,8 @@
 # YRM Prop Profile, Challenge Rules, Fees & Trader Reviews
 
-New York futures firm YRM Prop is covered here as a company profile with contact details and trader reviews, describing its structured path from evaluation toward simulated Prime funding built around end-of-day drawdown and consistency. Challenge pricing and per-plan rules are not currently listed on this page, so account sizes, entry fees and payout terms should be confirmed through official channels. Check the separate YRM Prop deals page for whether anything is currently tracked.
-
 > **Official YRM Prop Registration & Active Offers:** https://propfirmdiscount.com/go/yrmprop
+
+New York futures firm YRM Prop is covered here as a company profile with contact details and trader reviews, describing its structured path from evaluation toward simulated Prime funding built around end-of-day drawdown and consistency. Challenge pricing and per-plan rules are not currently listed on this page, so account sizes, entry fees and payout terms should be confirmed through official channels. Check the separate YRM Prop deals page for whether anything is currently tracked.
 
 - Prop firm: YRM Prop
 - Status: Active Prop Firm

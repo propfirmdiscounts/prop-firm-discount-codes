@@ -24,13 +24,13 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from Phidias Propfirm
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [Phidias Propfirm Up to 80% Off One-Time Payment](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/) | - | 80% Off | 2026-12-10 17:00 (ended) |
-| [Phidias Propfirm: Up to 90% Off Every Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/) | Flash Sale | 90% Off | 2026-11-30 17:00 (ended) |
-| [Phidias Propfirm: Up to 90% Off Every Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/) | Black Friday | 90% Off | 2026-11-27 17:00 (ended) |
-| [Phidias Propfirm: 85% Off Every 150K Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-85-off-150k-veterans-day/) | Veterans Day | 85% Off | 2026-11-24 (ended) |
-| [Phidias Propfirm Up to 80% Off Every Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-every-account/) | - | 80% Off | 2026-11-10 (ended) |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [Phidias Propfirm Up to 80% Off One-Time Payment](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/) | - | 80% Off | PFD | 2026-12-10 17:00 (ended) |
+| [Phidias Propfirm: Up to 90% Off Every Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/) | Flash Sale | 90% Off | PFD | 2026-11-30 17:00 (ended) |
+| [Phidias Propfirm: Up to 90% Off Every Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/) | Black Friday | 90% Off | PFD | 2026-11-27 17:00 (ended) |
+| [Phidias Propfirm: 85% Off Every 150K Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-85-off-150k-veterans-day/) | Veterans Day | 85% Off | PFD | 2026-11-24 (ended) |
+| [Phidias Propfirm Up to 80% Off Every Account](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-every-account/) | - | 80% Off | PFD | 2026-11-10 (ended) |
 
 ## Frequently Asked Questions
 

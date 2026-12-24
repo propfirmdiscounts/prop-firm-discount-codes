@@ -1,8 +1,8 @@
 # Hoorah Profile, Challenge Rules, Fees & Trader Reviews
 
-Hoorah runs its Forex/CFD accounts on cTrader, and this profile sets out company information, contact details and trader reviews beside regular fees by account type and size. Subscription and One-Time 3-Step Challenge routes come in Classic and Competitive forms alongside Instant Funding, so weekly billing can be weighed against per-plan drawdown, consistency and payout rules. Check the separate Hoorah deals page for whether anything is currently tracked.
-
 > **Official Hoorah Registration & Active Offers:** https://propfirmdiscount.com/go/hoorah
+
+Hoorah runs its Forex/CFD accounts on cTrader, and this profile sets out company information, contact details and trader reviews beside regular fees by account type and size. Subscription and One-Time 3-Step Challenge routes come in Classic and Competitive forms alongside Instant Funding, so weekly billing can be weighed against per-plan drawdown, consistency and payout rules. Check the separate Hoorah deals page for whether anything is currently tracked.
 
 - Prop firm: Hoorah
 - Status: Inactive Prop Firm (6+ months without new promos)

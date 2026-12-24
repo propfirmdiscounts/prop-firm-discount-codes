@@ -1,8 +1,8 @@
 # Phoenix Trader Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Paris-based Phoenix Trader Funding focuses on futures, and this page brings together its company information, contact details and trader reviews with regular fees by account type and size. Classic, Daily, Spark and Merit evaluations lead toward pre-funded and scaled accounts across equity, FX, metals and energy futures, with consistency, drawdown and payout terms set out for each route so traders can judge the path to funding. Current deals and discount codes are listed on the separate Phoenix Trader Funding deals page.
+> **Verified Phoenix Trader Funding Discount Code (checked 2026-12-15):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phoenixtraderfunding.
 
-> **Verified Phoenix Trader Funding Discount Code:** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phoenixtraderfunding.
+Paris-based Phoenix Trader Funding focuses on futures, and this page brings together its company information, contact details and trader reviews with regular fees by account type and size. Classic, Daily, Spark and Merit evaluations lead toward pre-funded and scaled accounts across equity, FX, metals and energy futures, with consistency, drawdown and payout terms set out for each route so traders can judge the path to funding. Current deals and discount codes are listed on the separate Phoenix Trader Funding deals page.
 
 - Prop firm: Phoenix Trader Funding
 - Status: Active Prop Firm

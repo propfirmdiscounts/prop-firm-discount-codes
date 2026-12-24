@@ -1,14 +1,14 @@
 # Fintokei Profile, Challenge Rules, Fees & Trader Reviews
 
-Fintokei's one-phase and two-phase routes are set out here with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. StartTrader and SwiftTrader sit beside ProTrader, ProTrader Swing and ProTrader Scalp across forex, gold, silver and index markets, each with profit target, drawdown, consistency, profit split and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Fintokei deals page.
-
 > **Official Fintokei Registration & Active Offers:** https://propfirmdiscount.com/go/fintokei
+
+Fintokei's one-phase and two-phase routes are set out here with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. StartTrader and SwiftTrader sit beside ProTrader, ProTrader Swing and ProTrader Scalp across forex, gold, silver and index markets, each with profit target, drawdown, consistency, profit split and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Fintokei deals page.
 
 - Prop firm: Fintokei
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fintokei
 - Deal last verified: 2026-11-12
-- Trustpilot score: 4.4/5 (1531 reviews)
+- Trustpilot score: 4.4/5 (1535 reviews)
 - Official web: fintokei.com
 - Email: support@fintokei.com
 - Address: Masarykova 409/26, Brno, 60200, Czech Republic

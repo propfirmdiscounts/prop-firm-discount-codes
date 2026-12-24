@@ -1,8 +1,8 @@
 # Funded Futures Family Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Futures Family, now operating as Funded Family One, is profiled here with company information, contact details and trader reviews across futures and perpetuals. Regular fees by account type and size span Velocity, Prime, Premier+, RAW, Choice, Sniper and straight-to-funded routes, plus a perps Evaluation, with drawdown, consistency and payout rules for each. Any deal history sits on the separate Funded Futures Family deals page.
-
 > **Official Funded Futures Family Registration & Active Offers:** https://propfirmdiscount.com/go/fundedfuturesfamily
+
+Funded Futures Family, now operating as Funded Family One, is profiled here with company information, contact details and trader reviews across futures and perpetuals. Regular fees by account type and size span Velocity, Prime, Premier+, RAW, Choice, Sniper and straight-to-funded routes, plus a perps Evaluation, with drawdown, consistency and payout rules for each. Any deal history sits on the separate Funded Futures Family deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

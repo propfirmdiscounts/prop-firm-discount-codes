@@ -1,8 +1,8 @@
 # Funded Challenge Profile, Challenge Rules, Fees & Trader Reviews
 
-Funded Challenge keeps its range deliberately simple, and this profile reflects that with company information, contact details, trader reviews and regular fees by account size. The 2-Step Challenge tiers from Starter to Premier can be compared on entry fee, profit target, drawdown and payout rules, with the firm's fee-refund positioning noted for Forex/CFD traders. Any deal history sits on the separate Funded Challenge deals page.
-
 > **Official Funded Challenge Registration & Active Offers:** https://propfirmdiscount.com/go/fundedchallenge
+
+Funded Challenge keeps its range deliberately simple, and this profile reflects that with company information, contact details, trader reviews and regular fees by account size. The 2-Step Challenge tiers from Starter to Premier can be compared on entry fee, profit target, drawdown and payout rules, with the firm's fee-refund positioning noted for Forex/CFD traders. Any deal history sits on the separate Funded Challenge deals page.
 
 - Prop firm: Funded Challenge
 - Status: Inactive Prop Firm (6+ months without new promos)

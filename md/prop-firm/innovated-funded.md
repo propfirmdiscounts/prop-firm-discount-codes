@@ -1,8 +1,8 @@
 # Innovated Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Readers checking Innovated Funded will find company information, contact details and trader reviews collected on this profile, covering its Evaluation, Innovated Lite and Innovated Pro routes. No regular fee table or per-plan trading rules are currently listed here, so entry fee, drawdown, profit split and payout terms need confirming on the official site before paying. Check the separate Innovated Funded deals page for whether anything is currently tracked.
-
 > **Official Innovated Funded Registration & Active Offers:** https://propfirmdiscount.com/go/innovatedfunded
+
+Readers checking Innovated Funded will find company information, contact details and trader reviews collected on this profile, covering its Evaluation, Innovated Lite and Innovated Pro routes. No regular fee table or per-plan trading rules are currently listed here, so entry fee, drawdown, profit split and payout terms need confirming on the official site before paying. Check the separate Innovated Funded deals page for whether anything is currently tracked.
 
 - Prop firm: Innovated Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

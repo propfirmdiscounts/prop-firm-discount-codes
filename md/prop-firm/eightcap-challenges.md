@@ -1,8 +1,8 @@
 # Eightcap Challenges Profile, Challenge Rules, Fees & Trader Reviews
 
-The Eightcap Challenges profile gathers company information, contact details and trader reviews in one reference for its simulated Forex/CFD evaluations. Regular fees by account type and size cover the 1 Phase Challenge, 2 Phase Challenge and the shorter Day Trader Challenge, with profit target, drawdown, consistency, profit split and payout rules shown for each route. Any deal history sits on the separate Eightcap Challenges deals page.
-
 > **Official Eightcap Challenges Registration & Active Offers:** https://propfirmdiscount.com/go/eightcap-challenges
+
+The Eightcap Challenges profile gathers company information, contact details and trader reviews in one reference for its simulated Forex/CFD evaluations. Regular fees by account type and size cover the 1 Phase Challenge, 2 Phase Challenge and the shorter Day Trader Challenge, with profit target, drawdown, consistency, profit split and payout rules shown for each route. Any deal history sits on the separate Eightcap Challenges deals page.
 
 - Prop firm: Eightcap Challenges
 - Status: Inactive Prop Firm (6+ months without new promos)

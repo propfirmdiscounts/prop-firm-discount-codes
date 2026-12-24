@@ -1,8 +1,8 @@
 # We Fund You Trade Profile, Challenge Rules, Fees & Trader Reviews
 
-We Fund You Trade offers a single 2-Step Challenge, and this profile sets it out plainly with company information, contact details, trader reviews and regular one-time fees by account size. Per-plan profit target, drawdown, consistency, profit split and payout rules cover trading on a proprietary platform across forex, indices and commodities, giving traders the full evaluation picture before an entry fee is committed. Check the separate We Fund You Trade deals page for whether anything is currently tracked.
-
 > **Official We Fund You Trade Registration & Active Offers:** https://propfirmdiscount.com/go/wefundyoutrade
+
+We Fund You Trade offers a single 2-Step Challenge, and this profile sets it out plainly with company information, contact details, trader reviews and regular one-time fees by account size. Per-plan profit target, drawdown, consistency, profit split and payout rules cover trading on a proprietary platform across forex, indices and commodities, giving traders the full evaluation picture before an entry fee is committed. Check the separate We Fund You Trade deals page for whether anything is currently tracked.
 
 - Prop firm: We Fund You Trade
 - Status: Inactive Prop Firm (6+ months without new promos)

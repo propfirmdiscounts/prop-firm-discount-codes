@@ -1,14 +1,14 @@
 # Top One Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Top One Trader offers a broad Forex and CFD range, set out here with company information, contact details, trader reviews and regular fees by account type and size. One-step FLASH and two-step PRO challenges sit beside Instant Prime, Instant Funding, Nova Challenge, X-DAILY and Magnum accounts, each showing profit target, drawdown, consistency and payout rules so traders can separate evaluation routes from instant access before entering. Current deals and discount codes are listed on the separate Top One Trader deals page.
-
 > **Official Top One Trader Registration & Active Offers:** https://propfirmdiscount.com/go/toponetrader
+
+Top One Trader offers a broad Forex and CFD range, set out here with company information, contact details, trader reviews and regular fees by account type and size. One-step FLASH and two-step PRO challenges sit beside Instant Prime, Instant Funding, Nova Challenge, X-DAILY and Magnum accounts, each showing profit target, drawdown, consistency and payout rules so traders can separate evaluation routes from instant access before entering. Current deals and discount codes are listed on the separate Top One Trader deals page.
 
 - Prop firm: Top One Trader
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/toponetrader
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.3/5 (3511 reviews)
+- Trustpilot score: 4.3/5 (3512 reviews)
 - Official web: toponetrader.com
 - Email: Admin@toponetrader.com
 - Address: 30 North Gould Street Ste R, Sheridan, 82801, United States
@@ -87,5 +87,4 @@ The pricing table covers 38 account options across the Forex/CFD market. Prices 
 
 ## Top One Trader active promotions & deal ledger
 
-- Latest live campaign: [Top One Trader Christmas All Add-Ons Free Instant](https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-christmas-all-add-ons-free-instant/) — All Add-Ons Free (ends: 2026-12-23)
 - Full Top One Trader campaign history (25 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/top-one-trader/ (markdown mirror: https://propfirmdiscount.com/deals/top-one-trader/md)

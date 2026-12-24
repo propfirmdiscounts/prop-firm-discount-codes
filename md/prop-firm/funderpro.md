@@ -1,14 +1,14 @@
 # FunderPro Profile, Challenge Rules, Fees & Trader Reviews
 
-FunderPro's tiered range is laid out on this page with company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Beginner, Classic, Mid-Level, Professional and Pro accounts sit with One Phase and Instant Program routes across Forex/CFD and futures, and per-plan rules cover profit target, drawdown, consistency, profit split and payout terms. Check the separate FunderPro deals page for whether anything is currently tracked.
-
 > **Official FunderPro Registration & Active Offers:** https://propfirmdiscount.com/go/funderpro
+
+FunderPro's tiered range is laid out on this page with company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Beginner, Classic, Mid-Level, Professional and Pro accounts sit with One Phase and Instant Program routes across Forex/CFD and futures, and per-plan rules cover profit target, drawdown, consistency, profit split and payout terms. Check the separate FunderPro deals page for whether anything is currently tracked.
 
 - Prop firm: FunderPro
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/funderpro
 - Deal last verified: 2026-11-28
-- Trustpilot score: 2.6/5 (1587 reviews)
+- Trustpilot score: 2.6/5 (1590 reviews)
 - Official web: funderpro.com
 - Email: info@funderpro.com
 - Address: 30/1, Kenilworth Court, Sir Augustus Bartolo Street, Ta’Xbiex , Malta., Ta’Xbiex, XBX1093, Malta

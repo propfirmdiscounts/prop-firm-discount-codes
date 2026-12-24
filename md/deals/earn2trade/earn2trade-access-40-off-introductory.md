@@ -24,13 +24,13 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from Earn2Trade
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [Earn2Trade Black Week: Up to 70% Off](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) | Black Friday | 70% Off | 2026-11-29 (ended) |
-| [Earn2Trade: 50% Off All Evaluations, Ladder Removed](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/) | - | 50% Off | Ended |
-| [Earn2Trade: 50% Off Evaluations and Resets Plus $165 Anniversary Bundle](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-165-bundle/) | - | 50% Off | 2026-10-18 (ended) |
-| [Earn2Trade Memorial Day Sale: 60% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/earn2trade/earn2trade-memorial-day-sale-60-off/) | Memorial Day | 60% Off | Ended |
-| [Earn2Trade: 60% Off All Subscriptions and Updated Reset Pricing](https://propfirmdiscount.com/deals/earn2trade/earn2trade-60-off-subscriptions-deal/) | - | 60% Off | Ended |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [Earn2Trade Black Week: Up to 70% Off](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) | Black Friday | 70% Off | PFD | 2026-11-29 (ended) |
+| [Earn2Trade: 50% Off All Evaluations, Ladder Removed](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/) | - | 50% Off | PFD | Ended |
+| [Earn2Trade: 50% Off Evaluations and Resets Plus $165 Anniversary Bundle](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-165-bundle/) | - | 50% Off | PFD | 2026-10-18 (ended) |
+| [Earn2Trade Memorial Day Sale: 60% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/earn2trade/earn2trade-memorial-day-sale-60-off/) | Memorial Day | 60% Off | PFD | Ended |
+| [Earn2Trade: 60% Off All Subscriptions and Updated Reset Pricing](https://propfirmdiscount.com/deals/earn2trade/earn2trade-60-off-subscriptions-deal/) | - | 60% Off | PFD | Ended |
 
 ## Frequently Asked Questions
 

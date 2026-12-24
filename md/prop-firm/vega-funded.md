@@ -1,8 +1,8 @@
 # Vega Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Vega Funded keeps its Forex/CFD range to three MT5 routes — Two Step, One Step Fast and One Step Elite — and this profile compares them through company information, contact details, trader reviews and regular one-time fees by account type and size. Profit target, drawdown, consistency, profit split and payout rules are shown per plan, so traders can weigh evaluation pace against entry fee. Check the separate Vega Funded deals page for whether anything is currently tracked.
-
 > **Official Vega Funded Registration & Active Offers:** https://propfirmdiscount.com/go/vega-funded
+
+Vega Funded keeps its Forex/CFD range to three MT5 routes — Two Step, One Step Fast and One Step Elite — and this profile compares them through company information, contact details, trader reviews and regular one-time fees by account type and size. Profit target, drawdown, consistency, profit split and payout rules are shown per plan, so traders can weigh evaluation pace against entry fee. Check the separate Vega Funded deals page for whether anything is currently tracked.
 
 - Prop firm: Vega Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

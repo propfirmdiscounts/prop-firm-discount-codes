@@ -1,8 +1,8 @@
 # Fx Expert Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Fx Expert Funded runs a wide Forex/CFD range, organised here with company information, contact details and trader reviews beside the fee table. Regular fees by account type and size cover Alpha Instant, 2 Step Challenge Standard, Prime and FEF PRO daily-payout accounts and the Low Risk instant-funded route, each with drawdown and payout rules. Any deal history sits on the separate Fx Expert Funded deals page.
-
 > **Official Fx Expert Funded Registration & Active Offers:** https://propfirmdiscount.com/go/fxexpertfunded
+
+Fx Expert Funded runs a wide Forex/CFD range, organised here with company information, contact details and trader reviews beside the fee table. Regular fees by account type and size cover Alpha Instant, 2 Step Challenge Standard, Prime and FEF PRO daily-payout accounts and the Low Risk instant-funded route, each with drawdown and payout rules. Any deal history sits on the separate Fx Expert Funded deals page.
 
 - Prop firm: Fx Expert Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

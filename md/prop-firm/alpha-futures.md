@@ -1,8 +1,8 @@
 # Alpha Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-This Alpha Futures profile gathers company information, contact details and trader reviews above official regular fees for its futures accounts by type and size. Zero, Standard and Advanced evaluations differ in drawdown structure and pacing, Direct skips the evaluation stage, and Alpha Daily and OPS 003 Static add shorter-cycle and static-drawdown choices, with consistency, contract limit, profit split and payout rules shown per plan. Current deals and discount codes are listed on the separate Alpha Futures deals page.
-
 > **Official Alpha Futures Registration & Active Offers:** https://propfirmdiscount.com/go/alphafutures
+
+This Alpha Futures profile gathers company information, contact details and trader reviews above official regular fees for its futures accounts by type and size. Zero, Standard and Advanced evaluations differ in drawdown structure and pacing, Direct skips the evaluation stage, and Alpha Daily and OPS 003 Static add shorter-cycle and static-drawdown choices, with consistency, contract limit, profit split and payout rules shown per plan. Current deals and discount codes are listed on the separate Alpha Futures deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
@@ -11,8 +11,8 @@ This Alpha Futures profile gathers company information, contact details and trad
 - Prop firm: Alpha Futures
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/alphafutures
-- Deal last verified: 2026-12-19
-- Trustpilot score: 4.3/5 (6390 reviews)
+- Deal last verified: 2026-12-24
+- Trustpilot score: 4.3/5 (6411 reviews)
 - Official web: alpha-futures.com
 - Address: United States
 - Market type: Futures
@@ -62,4 +62,5 @@ The pricing table covers 17 account options across the Futures market. Prices sh
 
 ## Alpha Futures active promotions & deal ledger
 
-- Full Alpha Futures campaign history (44 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-futures/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-futures/md)
+- Latest live campaign: [Alpha Futures Christmas BOGO 25K Direct Free Second](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-direct/) — Buy 1 Get 1 Free (ends: 2026-12-26)
+- Full Alpha Futures campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-futures/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-futures/md)

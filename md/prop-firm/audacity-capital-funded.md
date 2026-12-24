@@ -1,14 +1,14 @@
 # AudaCity Capital Profile, Challenge Rules, Fees & Trader Reviews
 
-AudaCity Capital's profile brings together company information, contact details and trader reviews, with official regular Forex/CFD fees listed by account type and size. The two-step Ability Challenge, one-step Ability One and FTP instant funding route cover different evaluation lengths and holding styles, and each plan sets out profit target, drawdown, consistency, profit split and payout terms so traders can judge fit before paying an entry fee. Current deals and discount codes are listed on the separate AudaCity Capital deals page.
-
 > **Official AudaCity Capital Registration & Active Offers:** https://propfirmdiscount.com/go/audacitycapital
+
+AudaCity Capital's profile brings together company information, contact details and trader reviews, with official regular Forex/CFD fees listed by account type and size. The two-step Ability Challenge, one-step Ability One and FTP instant funding route cover different evaluation lengths and holding styles, and each plan sets out profit target, drawdown, consistency, profit split and payout terms so traders can judge fit before paying an entry fee. Current deals and discount codes are listed on the separate AudaCity Capital deals page.
 
 - Prop firm: AudaCity Capital
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/audacitycapital
 - Deal last verified: 2026-12-22
-- Trustpilot score: 3.3/5 (301 reviews)
+- Trustpilot score: 3.3/5 (304 reviews)
 - Official web: audacity.capital
 - Email: support@audacity.capital
 - Address: Dubai Silicon Oasis,, Dubai, Dubai Silicon Oasis,, U.A.E.

@@ -1,8 +1,8 @@
 # Stampede Profile, Challenge Rules, Fees & Trader Reviews
 
-Stampede's Classic, Sprint and Sprint Turbo simulated challenges are compared on this profile with company information, trader reviews and regular fees by account type and size. The routes cover forex, metals, indices, energy and crypto, and per-plan profit target, drawdown, consistency and payout rules help judge each format against its one-time entry fee. Check the separate Stampede deals page for whether anything is currently tracked.
-
 > **Official Stampede Registration & Active Offers:** https://propfirmdiscount.com/go/stampede
+
+Stampede's Classic, Sprint and Sprint Turbo simulated challenges are compared on this profile with company information, trader reviews and regular fees by account type and size. The routes cover forex, metals, indices, energy and crypto, and per-plan profit target, drawdown, consistency and payout rules help judge each format against its one-time entry fee. Check the separate Stampede deals page for whether anything is currently tracked.
 
 - Prop firm: Stampede
 - Status: Inactive Prop Firm (6+ months without new promos)

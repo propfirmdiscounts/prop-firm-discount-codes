@@ -1,12 +1,12 @@
 # QT Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-QT Funded covers Forex, CFD and perpetuals, and this profile pairs company information and contact details with trader reviews and regular fees by market, account type and size. QT ONE, QT TWO, QT INSTANT and QT POWER evaluations form the core range, while QT One Perps adds simulated crypto perpetuals trading, each route listing profit target, drawdown, consistency and payout rules beside its entry fee. Current deals and discount codes are listed on the separate QT Funded deals page.
+> **Verified QT Funded Discount Code (checked 2026-12-17):** Enter standing code **PFDDEAL** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/qtfunded.
 
-> **Verified QT Funded Discount Code:** Enter standing code **PFDDEAL** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/qtfunded.
+QT Funded covers Forex, CFD and perpetuals, and this profile pairs company information and contact details with trader reviews and regular fees by market, account type and size. QT ONE, QT TWO, QT INSTANT and QT POWER evaluations form the core range, while QT One Perps adds simulated crypto perpetuals trading, each route listing profit target, drawdown, consistency and payout rules beside its entry fee. Current deals and discount codes are listed on the separate QT Funded deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >
-> QT Funded discount code has changed from PFD to {{CODEBARE}}. Use {{CODEBARE}} at checkout to get {{DISCOUNT}} OFF in {{YEAR}}.
+> QT Funded discount code has changed from PFD to PFDDEAL. Use PFDDEAL at checkout to get 50% OFF in 2026.
 
 - Prop firm: QT Funded
 - Status: Active Prop Firm

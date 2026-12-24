@@ -1,14 +1,14 @@
 # Blueberry Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Blueberry Futures offers Ascent and Accelerated futures evaluations that differ mainly in how drawdown is measured, with end-of-day or trailing options on a monthly basis. This profile pairs company information, contact details and trader reviews with regular fees by account type and size, plus per-plan profit target, consistency, profit split and payout rules for each drawdown style. Any deal history sits on the separate Blueberry Futures deals page.
-
 > **Official Blueberry Futures Registration & Active Offers:** https://propfirmdiscount.com/go/blueberryfutures
+
+Blueberry Futures offers Ascent and Accelerated futures evaluations that differ mainly in how drawdown is measured, with end-of-day or trailing options on a monthly basis. This profile pairs company information, contact details and trader reviews with regular fees by account type and size, plus per-plan profit target, consistency, profit split and payout rules for each drawdown style. Any deal history sits on the separate Blueberry Futures deals page.
 
 - Prop firm: Blueberry Futures
 - Status: Inactive Prop Firm (6+ months without new promos)
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/blueberryfutures
 - Deal last verified: 2026-04-27
-- Trustpilot score: 4.4/5 (3299 reviews)
+- Trustpilot score: 4.4/5 (3300 reviews)
 - Official web: blueberryfutures.com
 - Email: support@blueberrymarkets.com
 - Address: Suite 701, Level 7/107 Mount Street, North Sydney, 2060, Australia

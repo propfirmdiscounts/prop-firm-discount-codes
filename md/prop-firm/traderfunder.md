@@ -1,8 +1,8 @@
 # TraderFunder Profile, Challenge Rules, Fees & Trader Reviews
 
-TraderFunder runs matching one-step and two-step challenges across Forex/CFD and crypto, and this profile lays the range out with company information, contact details, trader reviews and regular fees by account type and size. Dedicated crypto variants sit beside the standard routes, with profit target, drawdown, consistency, profit split and payout rules for each plan, helping traders judge evaluation difficulty alongside entry fee. Check the separate TraderFunder deals page for whether anything is currently tracked.
-
 > **Official TraderFunder Registration & Active Offers:** https://propfirmdiscount.com/go/traderfunder
+
+TraderFunder runs matching one-step and two-step challenges across Forex/CFD and crypto, and this profile lays the range out with company information, contact details, trader reviews and regular fees by account type and size. Dedicated crypto variants sit beside the standard routes, with profit target, drawdown, consistency, profit split and payout rules for each plan, helping traders judge evaluation difficulty alongside entry fee. Check the separate TraderFunder deals page for whether anything is currently tracked.
 
 - Prop firm: TraderFunder
 - Status: Inactive Prop Firm (6+ months without new promos)

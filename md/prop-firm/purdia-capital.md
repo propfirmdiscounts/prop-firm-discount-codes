@@ -1,8 +1,8 @@
 # Purdia Capital Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders weighing instant access against an evaluation can compare Purdia Capital here, starting with company information, contact details and trader reviews, then regular fees by account type and size. Instant Funded, Pioneer and Static Instant accounts run beside Pro and end-of-day evaluations, with drawdown, consistency and payout terms shown per plan, including the payout timing notes traders should read carefully before entering. Current deals and discount codes are listed on the separate Purdia Capital deals page.
-
 > **Official Purdia Capital Registration & Active Offers:** https://propfirmdiscount.com/go/purdia
+
+Futures traders weighing instant access against an evaluation can compare Purdia Capital here, starting with company information, contact details and trader reviews, then regular fees by account type and size. Instant Funded, Pioneer and Static Instant accounts run beside Pro and end-of-day evaluations, with drawdown, consistency and payout terms shown per plan, including the payout timing notes traders should read carefully before entering. Current deals and discount codes are listed on the separate Purdia Capital deals page.
 
 - Prop firm: Purdia Capital
 - Status: Active Prop Firm

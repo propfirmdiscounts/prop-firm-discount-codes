@@ -1,8 +1,8 @@
 # Hypernova Profile, Challenge Rules, Fees & Trader Reviews
 
-Hypernova is a proprietary trading firm offering funded trader evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Hypernova Registration & Active Offers:** https://propfirmdiscount.com/go/hypernova
+
+Hypernova is a proprietary trading firm offering funded trader evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Hypernova
 - Status: Inactive Prop Firm (6+ months without new promos)

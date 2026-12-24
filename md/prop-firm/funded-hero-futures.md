@@ -1,8 +1,8 @@
 # Funded Hero Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders can work through the Funded Hero Futures range on this page, starting with company information, contact details and trader reviews before the regular fee table by account type and size. Hero ZERO and Hero ONE evaluations in one-step and two-step forms sit alongside Hero X and Hero Live, with drawdown, consistency, profit split and payout rules set out for each plan. Current deals and discount codes are listed on the separate Funded Hero Futures deals page.
+> **Verified Funded Hero Futures Discount Code (checked 2026-12-23):** Enter standing code **PFD** at checkout for **70% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedherofutures.
 
-> **Verified Funded Hero Futures Discount Code:** Enter standing code **PFD** at checkout for **70% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundedherofutures.
+Futures traders can work through the Funded Hero Futures range on this page, starting with company information, contact details and trader reviews before the regular fee table by account type and size. Hero ZERO and Hero ONE evaluations in one-step and two-step forms sit alongside Hero X and Hero Live, with drawdown, consistency, profit split and payout rules set out for each plan. Current deals and discount codes are listed on the separate Funded Hero Futures deals page.
 
 - Prop firm: Funded Hero Futures
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Futures traders can work through the Funded Hero Futures range on this page, sta
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedherofutures
 - Deal last verified: 2026-12-23
-- Trustpilot score: 3.8/5 (49 reviews)
+- Trustpilot score: 3.9/5 (53 reviews)
 - Official web: fundedherofutures.com
 - Email: trade@fundedhero.com
 - Address: United States

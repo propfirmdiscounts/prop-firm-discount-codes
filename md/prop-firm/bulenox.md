@@ -1,8 +1,8 @@
 # Bulenox Profile, Challenge Rules, Fees & Trader Reviews
 
-Routes to a Bulenox Master Account are explained through this profile, which pairs company information, contact details and trader reviews with official regular futures fees by account type and size. Qualification, Fast Track and Momentum differ in drawdown style, pacing and activation structure, so trailing drawdown, contract limits, consistency and payout conditions should be read alongside the entry fee for each account. Current deals and discount codes are listed on the separate Bulenox deals page.
+> **Verified Bulenox Discount Code (checked 2026-10-07):** Enter standing code **PFD** at checkout for **89% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bulenox.
 
-> **Verified Bulenox Discount Code:** Enter standing code **PFD** at checkout for **89% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bulenox.
+Routes to a Bulenox Master Account are explained through this profile, which pairs company information, contact details and trader reviews with official regular futures fees by account type and size. Qualification, Fast Track and Momentum differ in drawdown style, pacing and activation structure, so trailing drawdown, contract limits, consistency and payout conditions should be read alongside the entry fee for each account. Current deals and discount codes are listed on the separate Bulenox deals page.
 
 - Prop firm: Bulenox
 - Status: Active Prop Firm

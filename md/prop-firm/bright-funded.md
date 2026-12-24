@@ -1,14 +1,14 @@
 # BrightFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-BrightFunded covers Forex/CFD and futures from one profile: company information, contact details, trader reviews and official regular one-time fees by market, account type and size. The 1-Step Daily, 2-Step Bright and Instant accounts serve CFD traders, while BrightPlus and BrightCore are the futures evaluations, each with profit target, drawdown, consistency, profit split and payout rules set out per plan. Current deals and discount codes are listed on the separate BrightFunded deals page.
-
 > **Official BrightFunded Registration & Active Offers:** https://propfirmdiscount.com/go/brightfunded
+
+BrightFunded covers Forex/CFD and futures from one profile: company information, contact details, trader reviews and official regular one-time fees by market, account type and size. The 1-Step Daily, 2-Step Bright and Instant accounts serve CFD traders, while BrightPlus and BrightCore are the futures evaluations, each with profit target, drawdown, consistency, profit split and payout rules set out per plan. Current deals and discount codes are listed on the separate BrightFunded deals page.
 
 - Prop firm: BrightFunded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/brightfunded
 - Deal last verified: 2026-12-22
-- Trustpilot score: 2.9/5 (594 reviews)
+- Trustpilot score: 2.9/5 (595 reviews)
 - Official web: brightfunded.com
 - Email: support@brightfunded.com
 - Address: IFZA Business Park, DDP, Dubai, 00000, U.A.E.

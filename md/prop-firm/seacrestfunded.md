@@ -1,8 +1,8 @@
 # Seacrest Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Seacrest Funded shut down its prop trading division, and this profile keeps its company information and trader reviews available as a reference record. Its former one-step, two-step and three-step forex and CFD evaluations are noted for context, with no pricing table or per-plan rules currently listed for readers checking its former account structure. Any deal history sits on the separate Seacrest Funded deals page.
-
 > **Official Seacrest Funded Registration & Active Offers:** https://propfirmdiscount.com/go/seacrestfunded
+
+Seacrest Funded shut down its prop trading division, and this profile keeps its company information and trader reviews available as a reference record. Its former one-step, two-step and three-step forex and CFD evaluations are noted for context, with no pricing table or per-plan rules currently listed for readers checking its former account structure. Any deal history sits on the separate Seacrest Funded deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

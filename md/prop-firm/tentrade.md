@@ -1,14 +1,17 @@
 # TenTrade Profile, Challenge Rules, Fees & Trader Reviews
 
-TenTrade's TenEdge and TenExpress families are organised on this profile by account type and size, each offered as instant funding or a one-step Challenge. Company information and trader reviews accompany regular fees and per-plan drawdown, consistency and payout rules for forex, metals, indices, energies, shares and crypto CFDs for traders comparing both families. Any deal history sits on the separate TenTrade deals page.
-
 > **Official TenTrade Registration & Active Offers:** https://propfirmdiscount.com/go/tentrade
+
+TenTrade's TenEdge and TenExpress families are organised on this profile by account type and size, each offered as instant funding or a one-step Challenge. Company information and trader reviews accompany regular fees and per-plan drawdown, consistency and payout rules for forex, metals, indices, energies, shares and crypto CFDs for traders comparing both families. Any deal history sits on the separate TenTrade deals page.
 
 - Prop firm: TenTrade
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tentrade
 - Deal last verified: 2026-12-19
+- Trustpilot score: 2.2/5 (1508 reviews)
 - Official web: tentrade.com
+- Email: support@tentrade.com
+- Address: CT House, Office 5B, Providence, Seychelles
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tentrade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tentrade/ (markdown: https://propfirmdiscount.com/deals/tentrade/md)

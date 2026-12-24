@@ -1,8 +1,8 @@
 # ThinkCapital Profile, Challenge Rules, Fees & Trader Reviews
 
-TradingView-based trading is the hook at ThinkCapital, and this profile pairs company information, contact details and trader reviews with regular fees by account type and size. LIGHTNING, DUAL STEP, NEXUS, BOLT and BOLT FLEX evaluations cover the Forex and CFD range, each with profit target, drawdown, consistency and payout rules, while the built-in backtesting and training tools add context beyond the entry fee. Current deals and discount codes are listed on the separate ThinkCapital deals page.
+> **Verified ThinkCapital Discount Code (checked 2026-12-17):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/thinkcapital.
 
-> **Verified ThinkCapital Discount Code:** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/thinkcapital.
+TradingView-based trading is the hook at ThinkCapital, and this profile pairs company information, contact details and trader reviews with regular fees by account type and size. LIGHTNING, DUAL STEP, NEXUS, BOLT and BOLT FLEX evaluations cover the Forex and CFD range, each with profit target, drawdown, consistency and payout rules, while the built-in backtesting and training tools add context beyond the entry fee. Current deals and discount codes are listed on the separate ThinkCapital deals page.
 
 - Prop firm: ThinkCapital
 - Status: Active Prop Firm
@@ -10,7 +10,7 @@ TradingView-based trading is the hook at ThinkCapital, and this profile pairs co
 - Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/thinkcapital
-- Deal last verified: 2026-12-14
+- Deal last verified: 2026-12-17
 - Trustpilot score: 4.0/5 (599 reviews)
 - Official web: thinkcapital.com
 - Email: support@thinkcapital.com
@@ -76,5 +76,5 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 ## ThinkCapital active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/thinkcapital
-- Latest live campaign: [ThinkCapital Christmas: 30% Off Plus Free Repeat Account (code PFD)](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/) — 30% Off (ends: 2026-12-30)
-- Full ThinkCapital campaign history (33 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/thinkcapital/ (markdown mirror: https://propfirmdiscount.com/deals/thinkcapital/md)
+- Latest live campaign: [ThinkCapital 12 Days Giveaway $225K in Prizes](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) — $225K in Prizes (ends: 2026-12-25)
+- Full ThinkCapital campaign history (34 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/thinkcapital/ (markdown mirror: https://propfirmdiscount.com/deals/thinkcapital/md)

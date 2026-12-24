@@ -23,13 +23,13 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from E8 Markets
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [E8 Markets Christmas Up to 53% Off Perpetuals](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/) | Christmas | 53% Off | 2026-12-31 |
-| [E8 Markets Black Friday Sale Extended: 53% Off](https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-sale-extended-challenges/) | - | 53% Off | 2026-12-10 (ended) |
-| [E8 Markets Black Friday Sale: 50% Off Accounts](https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-50-off-perpetual-futures/) | Black Friday | 50% Off | 2026-12-02 (ended) |
-| [E8 Markets Classic v2 Launch: 10% Off](https://propfirmdiscount.com/deals/e8-markets/e8-markets-classic-v2-launch-10-off/) | - | 10% Off | Ended |
-| [E8 Markets Winter ARC: Up to 50% Off Accounts](https://propfirmdiscount.com/deals/e8-markets/e8-markets-winter-arc-promo-up-to-50-off/) | - | 50% Off | 2026-11-25 (ended) |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [E8 Markets Christmas Up to 53% Off Perpetuals](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/) | Christmas | 53% Off | PFDC | 2026-12-31 |
+| [E8 Markets Black Friday Sale Extended: 53% Off](https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-sale-extended-challenges/) | - | 53% Off | PFDC | 2026-12-10 (ended) |
+| [E8 Markets Black Friday Sale: 50% Off Accounts](https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-50-off-perpetual-futures/) | Black Friday | 50% Off | PFDC | 2026-12-02 (ended) |
+| [E8 Markets Classic v2 Launch: 10% Off](https://propfirmdiscount.com/deals/e8-markets/e8-markets-classic-v2-launch-10-off/) | - | 10% Off | PFDC | Ended |
+| [E8 Markets Winter ARC: Up to 50% Off Accounts](https://propfirmdiscount.com/deals/e8-markets/e8-markets-winter-arc-promo-up-to-50-off/) | - | 50% Off | PFDC | 2026-11-25 (ended) |
 
 ## Frequently Asked Questions
 

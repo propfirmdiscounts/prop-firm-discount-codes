@@ -1,8 +1,8 @@
 # Instant Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Instant accounts are only part of the story at Instant Funding, so this profile maps the full range: company information, contact details and trader reviews, plus regular fees by account type and size. Instant Funding Lite and Pro, IF Micro Lite and Pro, One-Phase Lite and Pro, Evolve and Activation routes serve Forex/CFD traders, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Instant Funding deals page.
+> **Verified Instant Funding Discount Code (checked 2026-12-21):** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/instantfunding.
 
-> **Verified Instant Funding Discount Code:** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/instantfunding.
+Instant accounts are only part of the story at Instant Funding, so this profile maps the full range: company information, contact details and trader reviews, plus regular fees by account type and size. Instant Funding Lite and Pro, IF Micro Lite and Pro, One-Phase Lite and Pro, Evolve and Activation routes serve Forex/CFD traders, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Instant Funding deals page.
 
 - Prop firm: Instant Funding
 - Status: Active Prop Firm

@@ -1,8 +1,8 @@
 # FundingTicks Profile, Challenge Rules, Fees & Trader Reviews
 
-FundingTicks is retained here as a historical futures profile after the firm began winding down, with company information, contact details and trader reviews still visible. Its former Pro+ evaluation and Zero direct-funded route help readers recognise older listings, while current challenge pricing and per-plan rules are not listed on this page. Any deal history sits on the separate FundingTicks deals page.
-
 > **Official FundingTicks Registration & Active Offers:** https://propfirmdiscount.com/go/fundingticks
+
+FundingTicks is retained here as a historical futures profile after the firm began winding down, with company information, contact details and trader reviews still visible. Its former Pro+ evaluation and Zero direct-funded route help readers recognise older listings, while current challenge pricing and per-plan rules are not listed on this page. Any deal history sits on the separate FundingTicks deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

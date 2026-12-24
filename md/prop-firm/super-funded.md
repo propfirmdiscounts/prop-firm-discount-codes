@@ -1,8 +1,8 @@
 # Super Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Super Funded now sits under the Eightcap Challenges brand for new challenges, a status detail this profile keeps visible alongside company information, contact details and trader reviews. Regular fees by account type and size cover One Phase, Two Phase and Day Trader Forex and CFD challenges, with drawdown and payout terms per plan, so readers can confirm the current route before entering any evaluation. Any deal history sits on the separate Super Funded deals page.
+> **Verified Super Funded Discount Code (checked 2026-06-26):** Enter standing code **CHUN** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/superfunded.
 
-> **Verified Super Funded Discount Code:** Enter standing code **CHUN** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/superfunded.
+Super Funded now sits under the Eightcap Challenges brand for new challenges, a status detail this profile keeps visible alongside company information, contact details and trader reviews. Regular fees by account type and size cover One Phase, Two Phase and Day Trader Forex and CFD challenges, with drawdown and payout terms per plan, so readers can confirm the current route before entering any evaluation. Any deal history sits on the separate Super Funded deals page.
 
 - Prop firm: Super Funded
 - Status: Active Prop Firm

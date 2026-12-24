@@ -1,14 +1,14 @@
 # Apex Trader Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders can use this Apex Trader Funding profile to compare its one-step evaluation family before entering: company information, contact details and trader reviews sit above official regular fees by account type and size. Intraday Trail and EOD Trail differ in how trailing drawdown is measured, Legacy keeps the older structure, and Instant Sim Funded skips evaluation, with activation, consistency and payout rules set out per plan. Current deals and discount codes are listed on the separate Apex Trader Funding deals page.
-
 > **Official Apex Trader Funding Registration & Active Offers:** https://propfirmdiscount.com/go/apextrader
+
+Futures traders can use this Apex Trader Funding profile to compare its one-step evaluation family before entering: company information, contact details and trader reviews sit above official regular fees by account type and size. Intraday Trail and EOD Trail differ in how trailing drawdown is measured, Legacy keeps the older structure, and Instant Sim Funded skips evaluation, with activation, consistency and payout rules set out per plan. Current deals and discount codes are listed on the separate Apex Trader Funding deals page.
 
 - Prop firm: Apex Trader Funding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/apextrader
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.2/5 (22330 reviews)
+- Trustpilot score: 4.2/5 (22379 reviews)
 - Official web: apextraderfunding.com
 - Address: United States
 - Market type: Futures

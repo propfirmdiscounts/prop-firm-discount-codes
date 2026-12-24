@@ -1,8 +1,8 @@
 # Trading Funds Profile, Challenge Rules, Fees & Trader Reviews
 
-Trading Funds merged into FTUK, and this profile keeps the firm's record together with company information, contact details, trader reviews and regular fees by market, account type and size. Flex, Instant and Instant Pro routes cover Forex/CFD, with Green Light, Flex Futures and Instant Sim plans on the futures side, each showing target, drawdown and payout rules; new enrolment is checked under FTUK. Any deal history sits on the separate Trading Funds deals page.
-
 > **Official Trading Funds Registration & Active Offers:** https://propfirmdiscount.com/go/tradingfunds
+
+Trading Funds merged into FTUK, and this profile keeps the firm's record together with company information, contact details, trader reviews and regular fees by market, account type and size. Flex, Instant and Instant Pro routes cover Forex/CFD, with Green Light, Flex Futures and Instant Sim plans on the futures side, each showing target, drawdown and payout rules; new enrolment is checked under FTUK. Any deal history sits on the separate Trading Funds deals page.
 
 - Prop firm: Trading Funds
 - Status: Inactive Prop Firm (6+ months without new promos)

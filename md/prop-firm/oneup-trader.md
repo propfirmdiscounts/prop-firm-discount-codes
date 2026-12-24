@@ -1,14 +1,14 @@
 # OneUp Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders comparing OneUp Trader routes can check company information, contact details and trader reviews alongside regular Evaluation and Pro Evaluation fees by account size on this profile. Its one-step CME evaluation runs on a monthly subscription basis, so the per-plan profit target, drawdown, consistency and payout rules help weigh the full cost of reaching a funded account. Any deal history sits on the separate OneUp Trader deals page.
-
 > **Official OneUp Trader Registration & Active Offers:** https://propfirmdiscount.com/go/oneuptrader
+
+Futures traders comparing OneUp Trader routes can check company information, contact details and trader reviews alongside regular Evaluation and Pro Evaluation fees by account size on this profile. Its one-step CME evaluation runs on a monthly subscription basis, so the per-plan profit target, drawdown, consistency and payout rules help weigh the full cost of reaching a funded account. Any deal history sits on the separate OneUp Trader deals page.
 
 - Prop firm: OneUp Trader
 - Status: Inactive Prop Firm (6+ months without new promos)
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/oneuptrader
 - Deal last verified: 2025-11-28
-- Trustpilot score: 4.7/5 (2864 reviews)
+- Trustpilot score: 4.7/5 (2868 reviews)
 - Official web: oneuptrader.com
 - Email: support@oneuptrader.com
 - Address: North Orange Street 1007, Wilmington, 19801, United States

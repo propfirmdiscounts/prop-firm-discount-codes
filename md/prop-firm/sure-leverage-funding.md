@@ -1,8 +1,8 @@
 # Sure Leverage Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Instant funding with static drawdown is the specialism at Sure Leverage Funding, presented here through company information, contact details, trader reviews and regular fees by account type and size. Instant Funding Zero and Static accounts sit beside one-step and two-step evaluations and an EA Challenge for automated strategies, each with drawdown, consistency and payout terms that vary by tier across the Forex and CFD range. Current deals and discount codes are listed on the separate Sure Leverage Funding deals page.
-
 > **Official Sure Leverage Funding Registration & Active Offers:** https://propfirmdiscount.com/go/sureleverage
+
+Instant funding with static drawdown is the specialism at Sure Leverage Funding, presented here through company information, contact details, trader reviews and regular fees by account type and size. Instant Funding Zero and Static accounts sit beside one-step and two-step evaluations and an EA Challenge for automated strategies, each with drawdown, consistency and payout terms that vary by tier across the Forex and CFD range. Current deals and discount codes are listed on the separate Sure Leverage Funding deals page.
 
 - Prop firm: Sure Leverage Funding
 - Status: Active Prop Firm

@@ -1,8 +1,8 @@
 # Papaya Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Papaya Funding spans Forex/CFD and futures, and this profile organises its Papaya One, Papaya Two, Papaya Signature and Papaya Instant routes by market, account type and size. Regular one-time entry fees sit with company information and trader reviews, while per-plan profit target, drawdown, consistency and payout rules help match an evaluation or instant route to your market. Check the separate Papaya Funding deals page for whether anything is currently tracked.
-
 > **Official Papaya Funding Registration & Active Offers:** https://propfirmdiscount.com/go/papaya-funding
+
+Papaya Funding spans Forex/CFD and futures, and this profile organises its Papaya One, Papaya Two, Papaya Signature and Papaya Instant routes by market, account type and size. Regular one-time entry fees sit with company information and trader reviews, while per-plan profit target, drawdown, consistency and payout rules help match an evaluation or instant route to your market. Check the separate Papaya Funding deals page for whether anything is currently tracked.
 
 - Prop firm: Papaya Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

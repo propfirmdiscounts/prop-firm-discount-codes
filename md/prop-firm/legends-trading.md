@@ -1,8 +1,8 @@
 # Legends Trading Profile, Challenge Rules, Fees & Trader Reviews
 
-Legends Trading offers Apprentice and Elite futures evaluations, priced on this profile by account type and size alongside company information, contact details and trader reviews. The monthly-plus-activation payment structure makes total commitment part of the comparison, and per-plan profit target, drawdown, consistency, profit split and payout rules show what each route demands. Check the separate Legends Trading deals page for whether anything is currently tracked.
-
 > **Official Legends Trading Registration & Active Offers:** https://propfirmdiscount.com/go/legends-trading
+
+Legends Trading offers Apprentice and Elite futures evaluations, priced on this profile by account type and size alongside company information, contact details and trader reviews. The monthly-plus-activation payment structure makes total commitment part of the comparison, and per-plan profit target, drawdown, consistency, profit split and payout rules show what each route demands. Check the separate Legends Trading deals page for whether anything is currently tracked.
 
 - Prop firm: Legends Trading
 - Status: Inactive Prop Firm (6+ months without new promos)

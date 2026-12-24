@@ -1,8 +1,8 @@
 # Titan Capital Profile, Challenge Rules, Fees & Trader Reviews
 
-Titan Capital Markets runs one-step, two-step and three-step evaluations, presented here with company information, trader reviews and regular fees by account type and size. Each route moves through Challenge and Verification phases toward a funded account, with Instant Funding sitting alongside the evaluation ladder, and profit target, drawdown and payout terms shown per plan across the Forex and CFD range for comparison before entering. Check the separate Titan Capital deals page for whether anything is currently tracked.
-
 > **Official Titan Capital Registration & Active Offers:** https://propfirmdiscount.com/go/titancapital
+
+Titan Capital Markets runs one-step, two-step and three-step evaluations, presented here with company information, trader reviews and regular fees by account type and size. Each route moves through Challenge and Verification phases toward a funded account, with Instant Funding sitting alongside the evaluation ladder, and profit target, drawdown and payout terms shown per plan across the Forex and CFD range for comparison before entering. Check the separate Titan Capital deals page for whether anything is currently tracked.
 
 - Prop firm: Titan Capital
 - Status: Active Prop Firm

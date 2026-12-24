@@ -1,8 +1,8 @@
 # Moneta Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Moneta Funded leans heavily on instant access, and this profile prices Instant Funding, Instant Funding Pro and Phoenix Instant beside 1-Step Daily, 2-Step and Sprint evaluations by account type and size. Company information, contact details and trader reviews accompany per-plan profit target, drawdown, consistency, profit split and payout rules for Forex/CFD traders comparing routes. Any deal history sits on the separate Moneta Funded deals page.
-
 > **Official Moneta Funded Registration & Active Offers:** https://propfirmdiscount.com/go/monetafunded
+
+Moneta Funded leans heavily on instant access, and this profile prices Instant Funding, Instant Funding Pro and Phoenix Instant beside 1-Step Daily, 2-Step and Sprint evaluations by account type and size. Company information, contact details and trader reviews accompany per-plan profit target, drawdown, consistency, profit split and payout rules for Forex/CFD traders comparing routes. Any deal history sits on the separate Moneta Funded deals page.
 
 - Prop firm: Moneta Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

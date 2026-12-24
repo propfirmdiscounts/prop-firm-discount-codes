@@ -1,8 +1,8 @@
 # Ifunds Profile, Challenge Rules, Fees & Trader Reviews
 
-Ifunds is built around instant funding for Forex/CFD traders, and this profile brings together company information, contact details, trader reviews and regular Instant Funding fees by account size. With no evaluation phase to pass, the per-plan drawdown, consistency, profit split and payout rules beside each tier are what shape the funded account, so they are worth reading closely. Any deal history sits on the separate Ifunds deals page.
-
 > **Official Ifunds Registration & Active Offers:** https://propfirmdiscount.com/go/ifunds
+
+Ifunds is built around instant funding for Forex/CFD traders, and this profile brings together company information, contact details, trader reviews and regular Instant Funding fees by account size. With no evaluation phase to pass, the per-plan drawdown, consistency, profit split and payout rules beside each tier are what shape the funded account, so they are worth reading closely. Any deal history sits on the separate Ifunds deals page.
 
 - Prop firm: Ifunds
 - Status: Inactive Prop Firm (6+ months without new promos)

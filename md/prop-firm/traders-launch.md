@@ -1,8 +1,8 @@
 # Traders Launch Profile, Challenge Rules, Fees & Trader Reviews
 
-Traders Launch runs one-step evaluations for futures and crypto, presented here with company information, trader reviews and regular fees by market, account type and size. Futures Evaluation accounts and a separate crypto route are sold on a one-time-fee basis, with Premium and Static drawdown models, consistency requirements and payout terms to check per plan before choosing which market and account size fits your trading. Current deals and discount codes are listed on the separate Traders Launch deals page.
-
 > **Official Traders Launch Registration & Active Offers:** https://propfirmdiscount.com/go/traderslaunch
+
+Traders Launch runs one-step evaluations for futures and crypto, presented here with company information, trader reviews and regular fees by market, account type and size. Futures Evaluation accounts and a separate crypto route are sold on a one-time-fee basis, with Premium and Static drawdown models, consistency requirements and payout terms to check per plan before choosing which market and account size fits your trading. Current deals and discount codes are listed on the separate Traders Launch deals page.
 
 - Prop firm: Traders Launch
 - Status: Active Prop Firm

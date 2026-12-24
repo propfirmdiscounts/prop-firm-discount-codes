@@ -1,8 +1,8 @@
 # Finotive Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Finotive Funding's full Forex/CFD range is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. One-stage and two-stage Challenge accounts, Instant Funding Standard and Lite, Finotive Pro routes and the 2 Step Solo FX evaluation each carry static drawdown, profit target, consistency, profit split and payout rules worth comparing before paying an entry fee. Current deals and discount codes are listed on the separate Finotive Funding deals page.
+> **Verified Finotive Funding Discount Code (checked 2026-12-24):** Enter standing code **PFDC** at checkout for **65% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/finotivefunding.
 
-> **Verified Finotive Funding Discount Code:** Enter standing code **PFDC** at checkout for **65% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/finotivefunding.
+Finotive Funding's full Forex/CFD range is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. One-stage and two-stage Challenge accounts, Instant Funding Standard and Lite, Finotive Pro routes and the 2 Step Solo FX evaluation each carry static drawdown, profit target, consistency, profit split and payout rules worth comparing before paying an entry fee. Current deals and discount codes are listed on the separate Finotive Funding deals page.
 
 - Prop firm: Finotive Funding
 - Status: Active Prop Firm
@@ -10,8 +10,8 @@ Finotive Funding's full Forex/CFD range is profiled here with company informatio
 - Discount: 65% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/finotivefunding
-- Deal last verified: 2026-12-14
-- Trustpilot score: 3.3/5 (1120 reviews)
+- Deal last verified: 2026-12-24
+- Trustpilot score: 3.3/5 (1126 reviews)
 - Official web: finotivefunding.com
 - Email: support@finotivefunding.com
 - Address: Innovation One Building, Level 2, DIFC, Dubai, UAE, Dubai, U.A.E.
@@ -93,5 +93,5 @@ The pricing table covers 39 account options across the Forex/CFD market. Prices 
 ## Finotive Funding active promotions & deal ledger
 
 - Evergreen standing code: **PFDC** (65% off) — claim at https://propfirmdiscount.com/go/finotivefunding
-- Latest live campaign: [Finotive Funding Holiday Sale: 65% Off Every Account](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/) — 65% Off (ends: 2026-12-23 23:59)
-- Full Finotive Funding campaign history (64 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/finotive-funding/ (markdown mirror: https://propfirmdiscount.com/deals/finotive-funding/md)
+- Latest live campaign: [Finotive Funding Christmas 65% Off Every Account](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/) — 65% Off (ends: 2027-01-01)
+- Full Finotive Funding campaign history (65 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/finotive-funding/ (markdown mirror: https://propfirmdiscount.com/deals/finotive-funding/md)

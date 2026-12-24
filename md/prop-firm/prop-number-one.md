@@ -1,8 +1,8 @@
 # Prop Number One Profile, Challenge Rules, Fees & Trader Reviews
 
-Company information, contact details and trader reviews for Prop Number One are kept together on this profile, covering its background in one-step, two-step, Pro and instant funding routes for Forex/CFD traders. No current pricing table or per-plan rules panel is listed here, so present availability, entry fees and payout terms should be confirmed officially. Any deal history sits on the separate Prop Number One deals page.
-
 > **Official Prop Number One Registration & Active Offers:** https://propfirmdiscount.com/go/propnumberone
+
+Company information, contact details and trader reviews for Prop Number One are kept together on this profile, covering its background in one-step, two-step, Pro and instant funding routes for Forex/CFD traders. No current pricing table or per-plan rules panel is listed here, so present availability, entry fees and payout terms should be confirmed officially. Any deal history sits on the separate Prop Number One deals page.
 
 - Prop firm: Prop Number One
 - Status: Inactive Prop Firm (6+ months without new promos)

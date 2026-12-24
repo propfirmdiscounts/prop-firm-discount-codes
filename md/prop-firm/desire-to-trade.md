@@ -1,8 +1,8 @@
 # Desire to Trade Profile, Challenge Rules, Fees & Trader Reviews
 
-Rooted in forex education and coaching, Desire to Trade lists a 1 Step Evaluation, Instant Funding, Futures Trading and Crypto One Step and Two Step accounts. Company information, contact details and trader reviews sit beside regular fees by market, account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules to verify through official channels. Any deal history sits on the separate Desire to Trade deals page.
-
 > **Official Desire to Trade Registration & Active Offers:** https://propfirmdiscount.com/go/desiretotrade
+
+Rooted in forex education and coaching, Desire to Trade lists a 1 Step Evaluation, Instant Funding, Futures Trading and Crypto One Step and Two Step accounts. Company information, contact details and trader reviews sit beside regular fees by market, account type and size, with per-plan profit target, drawdown, consistency, profit split and payout rules to verify through official channels. Any deal history sits on the separate Desire to Trade deals page.
 
 - Prop firm: Desire to Trade
 - Status: Inactive Prop Firm (6+ months without new promos)

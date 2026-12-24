@@ -1,14 +1,14 @@
 # The Trading Pit Profile, Challenge Rules, Fees & Trader Reviews
 
-Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks, and this profile brings its routes together with company information, contact details, trader reviews and regular fees by market, account type and size. Prime and Instant accounts cover the core markets while a dedicated Stock Challenge serves equity traders, each plan showing drawdown, consistency, profit split, scaling and payout rules beside the entry fee. Current deals and discount codes are listed on the separate The Trading Pit deals page.
-
 > **Official The Trading Pit Registration & Active Offers:** https://propfirmdiscount.com/go/thetradingpit
+
+Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks, and this profile brings its routes together with company information, contact details, trader reviews and regular fees by market, account type and size. Prime and Instant accounts cover the core markets while a dedicated Stock Challenge serves equity traders, each plan showing drawdown, consistency, profit split, scaling and payout rules beside the entry fee. Current deals and discount codes are listed on the separate The Trading Pit deals page.
 
 - Prop firm: The Trading Pit
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/thetradingpit
 - Deal last verified: 2026-12-05
-- Trustpilot score: 3.5/5 (1100 reviews)
+- Trustpilot score: 3.5/5 (1102 reviews)
 - Official web: thetradingpit.com
 - Email: support@thetradingpit.com
 - Address: Heiligkreuz 6, Vaduz, 9490 , Liechtenstein

@@ -1,8 +1,8 @@
 # Hydra Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Instant-funded accounts define Hydra Funding across Forex/CFD, crypto and futures, and this profile prices the Instant Lite, Instant Prime and Instant Pro tiers by market, account type and size. Company information, contact details and trader reviews sit with per-plan buffer, drawdown, consistency, profit split and payout rules, giving traders the full picture of how each funded account operates. Any deal history sits on the separate Hydra Funding deals page.
-
 > **Official Hydra Funding Registration & Active Offers:** https://propfirmdiscount.com/go/hydrafunding
+
+Instant-funded accounts define Hydra Funding across Forex/CFD, crypto and futures, and this profile prices the Instant Lite, Instant Prime and Instant Pro tiers by market, account type and size. Company information, contact details and trader reviews sit with per-plan buffer, drawdown, consistency, profit split and payout rules, giving traders the full picture of how each funded account operates. Any deal history sits on the separate Hydra Funding deals page.
 
 - Prop firm: Hydra Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

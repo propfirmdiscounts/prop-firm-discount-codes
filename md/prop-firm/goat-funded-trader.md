@@ -1,8 +1,8 @@
 # Goat Funded Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Four markets meet in this Goat Funded Trader profile: company information, contact details and trader reviews accompany regular challenge fees by market, account type and size. GOAT one-step and two-step evaluations, a Premium two-step route and Instant Daily, Instant GOAT and Instant Hero accounts serve Forex/CFD traders, with futures, perpetuals and predictions routes also listed, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Goat Funded Trader deals page.
+> **Verified Goat Funded Trader Discount Code (checked 2026-12-23):** Enter standing code **CSV** at checkout for **55% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/goatfunded.
 
-> **Verified Goat Funded Trader Discount Code:** Enter standing code **CSV** at checkout for **55% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/goatfunded.
+Four markets meet in this Goat Funded Trader profile: company information, contact details and trader reviews accompany regular challenge fees by market, account type and size. GOAT one-step and two-step evaluations, a Premium two-step route and Instant Daily, Instant GOAT and Instant Hero accounts serve Forex/CFD traders, with futures, perpetuals and predictions routes also listed, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Goat Funded Trader deals page.
 
 - Prop firm: Goat Funded Trader
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Four markets meet in this Goat Funded Trader profile: company information, conta
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/goatfunded
 - Deal last verified: 2026-12-23
-- Trustpilot score: 2.0/5 (4423 reviews)
+- Trustpilot score: 2.0/5 (4427 reviews)
 - Official web: goatfundedtrader.com
 - Email: support@goatfundedtrader.com
 - Address: Hong Kong

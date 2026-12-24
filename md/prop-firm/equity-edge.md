@@ -1,8 +1,8 @@
 # Equity Edge Profile, Challenge Rules, Fees & Trader Reviews
 
-Equity Edge runs several evaluation families side by side, and this profile keeps them distinct with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. Legacy, Swift and Flagship one-step and two-step challenges plus the Instant account cover forex, metals, indices, energies and crypto CFDs, with profit target, drawdown, leverage and payout rules per plan. Current deals and discount codes are listed on the separate Equity Edge deals page.
+> **Verified Equity Edge Discount Code (checked 2026-12-23):** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/equityedge.
 
-> **Verified Equity Edge Discount Code:** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/equityedge.
+Equity Edge runs several evaluation families side by side, and this profile keeps them distinct with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. Legacy, Swift and Flagship one-step and two-step challenges plus the Instant account cover forex, metals, indices, energies and crypto CFDs, with profit target, drawdown, leverage and payout rules per plan. Current deals and discount codes are listed on the separate Equity Edge deals page.
 
 - Prop firm: Equity Edge
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ Equity Edge runs several evaluation families side by side, and this profile keep
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/equityedge
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.2/5 (2999 reviews)
+- Trustpilot score: 4.2/5 (3039 reviews)
 - Official web: equityedge.io
 - Email: support@equityedge.io
 - Address: Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, LC01 401, St. Lucia
@@ -112,5 +112,4 @@ The pricing table covers 52 account options across the Forex/CFD market. Prices 
 ## Equity Edge active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (20% off) — claim at https://propfirmdiscount.com/go/equityedge
-- Latest live campaign: [Equity Edge Day 11 Giveaway 15 x $100,000 Accounts](https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/) — 15 x $100,000 Accounts (ends: 2026-12-23)
 - Full Equity Edge campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/equity-edge/ (markdown mirror: https://propfirmdiscount.com/deals/equity-edge/md)

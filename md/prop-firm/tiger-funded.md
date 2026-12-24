@@ -1,8 +1,8 @@
 # Tiger Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Tiger Funded keeps its range focused on an Elite family, and this profile sets that structure out with company information, contact details, trader reviews and regular fees by account type and size. Instant Elite, 1 Step Elite and 2 Step Elite accounts let Forex/CFD traders compare immediate funded access against evaluation, with profit target, drawdown, consistency and payout rules shown for each route before an entry fee is committed. Check the separate Tiger Funded deals page for whether anything is currently tracked.
-
 > **Official Tiger Funded Registration & Active Offers:** https://propfirmdiscount.com/go/tigerfunded
+
+Tiger Funded keeps its range focused on an Elite family, and this profile sets that structure out with company information, contact details, trader reviews and regular fees by account type and size. Instant Elite, 1 Step Elite and 2 Step Elite accounts let Forex/CFD traders compare immediate funded access against evaluation, with profit target, drawdown, consistency and payout rules shown for each route before an entry fee is committed. Check the separate Tiger Funded deals page for whether anything is currently tracked.
 
 - Prop firm: Tiger Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

@@ -1,8 +1,8 @@
 # TEFS Profile, Challenge Rules, Fees & Trader Reviews
 
-TEFS combines education with simulated trading, and this profile separates its one-step Challenge from Instant Funding with regular fees by account type and size. Company information and trader reviews accompany per-plan profit target, drawdown and payout rules across forex, indices, commodities, crypto and United States stocks and ETFs for traders comparing both routes. Any deal history sits on the separate TEFS deals page.
-
 > **Official TEFS Registration & Active Offers:** https://propfirmdiscount.com/go/tefs
+
+TEFS combines education with simulated trading, and this profile separates its one-step Challenge from Instant Funding with regular fees by account type and size. Company information and trader reviews accompany per-plan profit target, drawdown and payout rules across forex, indices, commodities, crypto and United States stocks and ETFs for traders comparing both routes. Any deal history sits on the separate TEFS deals page.
 
 - Prop firm: TEFS
 - Status: Inactive Prop Firm (6+ months without new promos)

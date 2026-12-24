@@ -1,8 +1,8 @@
 # UProfit Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders weighing a subscription model can use this UProfit Trader profile to compare Day Soft, Day Flex and the Legacy Program, with company information, contact details, trader reviews and regular monthly fees by account type and size. Per-plan drawdown, consistency, profit split and payout rules, including the daily-lockout structure, show what each subscription tier demands before a funded account is reached. Check the separate UProfit Trader deals page for whether anything is currently tracked.
-
 > **Official UProfit Trader Registration & Active Offers:** https://propfirmdiscount.com/go/uprofit-trader
+
+Futures traders weighing a subscription model can use this UProfit Trader profile to compare Day Soft, Day Flex and the Legacy Program, with company information, contact details, trader reviews and regular monthly fees by account type and size. Per-plan drawdown, consistency, profit split and payout rules, including the daily-lockout structure, show what each subscription tier demands before a funded account is reached. Check the separate UProfit Trader deals page for whether anything is currently tracked.
 
 - Prop firm: UProfit Trader
 - Status: Inactive Prop Firm (6+ months without new promos)

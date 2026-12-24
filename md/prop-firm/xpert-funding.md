@@ -1,8 +1,8 @@
 # Xpert Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Xpert Funding is reported closed, and this profile keeps company information, contact details and trader reviews available as a historical record. No challenge pricing table or per-plan rules are currently listed, and its former one-step, two-step, swing and instant-funded challenges belong to that earlier operation, so outstanding accounts or payouts are pursued through closure and payment channels. Any deal history sits on the separate Xpert Funding deals page.
-
 > **Official Xpert Funding Registration & Active Offers:** https://propfirmdiscount.com/go/xpertfunding
+
+Xpert Funding is reported closed, and this profile keeps company information, contact details and trader reviews available as a historical record. No challenge pricing table or per-plan rules are currently listed, and its former one-step, two-step, swing and instant-funded challenges belong to that earlier operation, so outstanding accounts or payouts are pursued through closure and payment channels. Any deal history sits on the separate Xpert Funding deals page.
 
 - Prop firm: Xpert Funding
 - Status: Inactive Prop Firm (6+ months without new promos)

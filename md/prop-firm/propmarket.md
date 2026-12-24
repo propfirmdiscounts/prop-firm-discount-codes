@@ -1,8 +1,8 @@
 # PropMarket Profile, Challenge Rules, Fees & Trader Reviews
 
-Prediction-market traders can review PropMarket here through company information, trader reviews and regular fees by account size for The Evaluation. The one-step simulated challenge leads toward funded trading on event contracts, and its per-plan target, drawdown and payout rules sit beside the one-time entry fee so the route can be judged on structure as well as cost. Any deal history sits on the separate PropMarket deals page.
-
 > **Official PropMarket Registration & Active Offers:** https://propfirmdiscount.com/go/propmarket
+
+Prediction-market traders can review PropMarket here through company information, trader reviews and regular fees by account size for The Evaluation. The one-step simulated challenge leads toward funded trading on event contracts, and its per-plan target, drawdown and payout rules sit beside the one-time entry fee so the route can be judged on structure as well as cost. Any deal history sits on the separate PropMarket deals page.
 
 - Prop firm: PropMarket
 - Status: Inactive Prop Firm (6+ months without new promos)

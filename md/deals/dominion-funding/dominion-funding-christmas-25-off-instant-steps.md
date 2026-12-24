@@ -39,10 +39,10 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | Title | Event | Discount | Expires |
 |---|---|---|---|
 | [Dominion Funding 25% Off Plus Free Second Account](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/) | New Year's Eve | 25% Off | Limited time |
+| [Dominion Funding Sunday Draw: 6 Free Evaluations](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-sunday-draw-6-free-evaluations/) | - | 6 Free Evaluations | Limited time |
 | [Dominion Funding Black Friday 40% Off Every Evaluation](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/) | Black Friday | 40% Off | Ended |
 | [Dominion Funding: 20% Off All Account Models](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-20-off-all-accounts/) | - | 20% Off | Ended |
 | [Dominion Funding: 30% Off All Accounts For TradeHawk Launch](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-30-off-all-accounts-launch/) | - | 30% Off | Ended |
-| [Dominion Funding 30% Off All Evaluations](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-30-off-evaluations/) | - | 30% Off | Ended |
 
 ## Frequently Asked Questions
 

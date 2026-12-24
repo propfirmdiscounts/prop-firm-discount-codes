@@ -23,13 +23,13 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from Top One Futures
 
-| Title | Event | Discount | Expires |
-|---|---|---|---|
-| [Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD)](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) | Flash Sale | 50% Off | 2026-12-11 (ended) |
-| [Top One Futures December Deals: 50% Off Ignite](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/) | - | 50% Off | Ended |
-| [Top One Futures: Up to 70% Off Ignite Bundles](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/) | Black Friday | 70% Off | 2026-12-01 00:59 (ended) |
-| [Top One Futures Final Week: Elite Access $39](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/) | Black Friday | 70% Off | 2026-11-30 (ended) |
-| [Top One Futures Black November Up to 65% Off](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-65-percent-off/) | Black Friday | 65% Off | Ended |
+| Title | Event | Discount | Discount code | Expires |
+|---|---|---|---|---|
+| [Top One Futures: Buy 5 Ignite, Get 1 Free (code PFD)](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) | Flash Sale | 50% Off | PFD | 2026-12-11 (ended) |
+| [Top One Futures December Deals: 50% Off Ignite](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/) | - | 50% Off | PFD | Ended |
+| [Top One Futures: Up to 70% Off Ignite Bundles](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/) | Black Friday | 70% Off | PFD | 2026-12-01 00:59 (ended) |
+| [Top One Futures Final Week: Elite Access $39](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/) | Black Friday | 70% Off | PFD | 2026-11-30 (ended) |
+| [Top One Futures Black November Up to 65% Off](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-65-percent-off/) | Black Friday | 65% Off | PFD | Ended |
 
 ## Frequently Asked Questions
 

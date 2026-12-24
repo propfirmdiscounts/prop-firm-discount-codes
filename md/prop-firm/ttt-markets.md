@@ -1,8 +1,8 @@
 # TTT Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-TTT Markets gives Forex/CFD traders four ways in — 1-Step, 2-Step, Instant and Subscription — and this profile prices each route with regular fees by account type and size beside company information, contact details and trader reviews. Per-plan profit target, drawdown, consistency, profit split and payout rules make the payment models comparable, from one-time entry fee through to subscription and instant funded access. Check the separate TTT Markets deals page for whether anything is currently tracked.
-
 > **Official TTT Markets Registration & Active Offers:** https://propfirmdiscount.com/go/tttmarkets
+
+TTT Markets gives Forex/CFD traders four ways in — 1-Step, 2-Step, Instant and Subscription — and this profile prices each route with regular fees by account type and size beside company information, contact details and trader reviews. Per-plan profit target, drawdown, consistency, profit split and payout rules make the payment models comparable, from one-time entry fee through to subscription and instant funded access. Check the separate TTT Markets deals page for whether anything is currently tracked.
 
 - Prop firm: TTT Markets
 - Status: Inactive Prop Firm (6+ months without new promos)

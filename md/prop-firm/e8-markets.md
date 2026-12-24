@@ -1,8 +1,8 @@
 # E8 Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-This E8 Markets profile brings together company information and contact details, trader reviews, and official regular challenge fees across Forex/CFD, perpetuals and futures. E8 One, Pro and Classic evaluations sit alongside Signature and Zero futures routes, with per-plan profit target, drawdown, consistency, profit split and payout rules beside each account size, so traders can compare entry fee against the rules that govern the account. Current deals and discount codes are listed on the separate E8 Markets deals page.
+> **Verified E8 Markets Discount Code (checked 2026-12-22):** Enter standing code **PFDC** at checkout for **up to 53% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/e8funding.
 
-> **Verified E8 Markets Discount Code:** Enter standing code **PFDC** at checkout for **up to 53% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/e8funding.
+This E8 Markets profile brings together company information and contact details, trader reviews, and official regular challenge fees across Forex/CFD, perpetuals and futures. E8 One, Pro and Classic evaluations sit alongside Signature and Zero futures routes, with per-plan profit target, drawdown, consistency, profit split and payout rules beside each account size, so traders can compare entry fee against the rules that govern the account. Current deals and discount codes are listed on the separate E8 Markets deals page.
 
 - Prop firm: E8 Markets
 - Status: Active Prop Firm
@@ -11,7 +11,7 @@ This E8 Markets profile brings together company information and contact details,
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/e8funding
 - Deal last verified: 2026-12-22
-- Trustpilot score: 3.9/5 (3309 reviews)
+- Trustpilot score: 3.9/5 (3311 reviews)
 - Official web: e8markets.com
 - Email: support@E8markets.com
 - Address: 4101 McEwen rd, Suite 205, Dallas, 75244, United States

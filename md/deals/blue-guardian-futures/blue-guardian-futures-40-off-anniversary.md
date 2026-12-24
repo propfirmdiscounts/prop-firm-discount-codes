@@ -24,11 +24,11 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Recent deal from Blue Guardian Futures
 
-| Title | Discount | Expires |
-|---|---|---|
-| [Blue Guardian Futures 40% Off All Futures Accounts](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-40-off-all-accounts/) | 40% Off | Ended |
-| [Blue Guardian Futures 35% Off All Futures Plans](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-35-off-plans/) | 35% Off | Ended |
-| [Blue Guardian Futures 35% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-35-off-all-plans/) | 35% Off | Ended |
-| [Blue Guardian Futures Launch Sale: Up to 45% Off Forex and 35% Off Futures Challenge Pricing](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-launch-discount/) | 45% Off | Ended |
-| [Blue Guardian Futures 60% Discount on Evaluation Accounts](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-60-discount/) | 60% Off | Ended |
+| Title | Discount | Discount code | Expires |
+|---|---|---|---|
+| [Blue Guardian Futures 40% Off All Futures Accounts](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-40-off-all-accounts/) | 40% Off | PFD | Ended |
+| [Blue Guardian Futures 35% Off All Futures Plans](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-35-off-plans/) | 35% Off | PFD | Ended |
+| [Blue Guardian Futures 35% Off All Evaluation Accounts](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-35-off-all-plans/) | 35% Off | PFD | Ended |
+| [Blue Guardian Futures Launch Sale: Up to 45% Off Forex and 35% Off Futures Challenge Pricing](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-launch-discount/) | 45% Off | PFD | Ended |
+| [Blue Guardian Futures 60% Discount on Evaluation Accounts](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-60-discount/) | 60% Off | PFD | Ended |
 

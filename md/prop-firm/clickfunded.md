@@ -1,8 +1,8 @@
 # Clickfunded Profile, Challenge Rules, Fees & Trader Reviews
 
-Clickfunded is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
-
 > **Official Clickfunded Registration & Active Offers:** https://propfirmdiscount.com/go/clickfunded
+
+Clickfunded is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Clickfunded
 - Status: Inactive Prop Firm (6+ months without new promos)

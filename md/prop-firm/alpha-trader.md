@@ -1,8 +1,8 @@
 # Alpha Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-Traders comparing Alpha Funded models can work through this profile in order: company information and contact details, trader reviews, then official regular fees across Forex/CFD and futures by account type and size. One-step and two-step evaluations, instant funding tiers, daily and flex variants and the invite-only Pay Later route each carry profit target, drawdown, consistency and payout rules, so entry fee can be weighed against funded-stage conditions. Current deals and discount codes are listed on the separate Alpha Funded deals page.
-
 > **Official Alpha Funded Registration & Active Offers:** https://propfirmdiscount.com/go/alphatrader
+
+Traders comparing Alpha Funded models can work through this profile in order: company information and contact details, trader reviews, then official regular fees across Forex/CFD and futures by account type and size. One-step and two-step evaluations, instant funding tiers, daily and flex variants and the invite-only Pay Later route each carry profit target, drawdown, consistency and payout rules, so entry fee can be weighed against funded-stage conditions. Current deals and discount codes are listed on the separate Alpha Funded deals page.
 
 - Prop firm: Alpha Funded
 - Status: Active Prop Firm

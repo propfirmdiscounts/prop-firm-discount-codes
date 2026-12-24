@@ -1,14 +1,14 @@
 # Alpha Capital Group Profile, Challenge Rules, Fees & Trader Reviews
 
-London-based Alpha Capital Group is set out here with company information, contact details and trader reviews, followed by official regular fees for its Forex/CFD evaluations by account type and size. Alpha One and Alpha Pro cover the staged routes, Alpha Direct and Swing serve different holding styles, and Ops 001 adds a further structure, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Alpha Capital Group deals page.
-
 > **Official Alpha Capital Group Registration & Active Offers:** https://propfirmdiscount.com/go/alphacapitalgroup
+
+London-based Alpha Capital Group is set out here with company information, contact details and trader reviews, followed by official regular fees for its Forex/CFD evaluations by account type and size. Alpha One and Alpha Pro cover the staged routes, Alpha Direct and Swing serve different holding styles, and Ops 001 adds a further structure, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Alpha Capital Group deals page.
 
 - Prop firm: Alpha Capital Group
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/alphacapitalgroup
-- Deal last verified: 2026-12-23
-- Trustpilot score: 4.4/5 (22457 reviews)
+- Deal last verified: 2026-12-24
+- Trustpilot score: 4.4/5 (22482 reviews)
 - Official web: alphacapitalgroup.uk
 - Email: support@alphacapitalgroup.uk
 - Address: 10 Lower Thames Street, London, EC3R 6AF, United Kingdom
@@ -24,32 +24,32 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Alpha Direct | $2.5K | $30 | $21 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $5K | $67 | $46.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $10K | $97 | $67.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $25K | $197 | $137.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $50K | $257 | $179.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $100K | $457 | $319.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $200K | $897 | $627.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha One | $5K | $37 | $25.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $10K | $67 | $46.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $25K | $157 | $109.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $50K | $237 | $165.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $100K | $397 | $277.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $200K | $647 | $452.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha Pro | $5K | $37 | $25.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $10K | $57 | $39.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $25K | $177 | $123.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $50K | $297 | $207.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $100K | $527 | $368.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $200K | $997 | $697.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Swing | $5K | $70 | $49 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $10K | $147 | $102.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $25K | $247 | $172.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $50K | $357 | $249.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $100K | $577 | $403.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $200K | $1,097 | $767.90 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Ops 001 | $100K | $99 | $69.30 | 30% off | No code required — discount via link | Limited release. MT5 only. One-Time Payment |
+| Alpha Direct | $2.5K | $30 | $15 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Alpha Direct | $5K | $67 | $33.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Alpha Direct | $10K | $97 | $48.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Alpha Direct | $25K | $197 | $98.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Alpha Direct | $50K | $257 | $128.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Alpha Direct | $100K | $457 | $228.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Alpha Direct | $200K | $897 | $448.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Alpha One | $5K | $37 | $18.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
+| Alpha One | $10K | $67 | $33.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
+| Alpha One | $25K | $157 | $78.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
+| Alpha One | $50K | $237 | $118.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
+| Alpha One | $100K | $397 | $198.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
+| Alpha One | $200K | $647 | $323.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
+| Alpha Pro | $5K | $37 | $18.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
+| Alpha Pro | $10K | $57 | $28.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
+| Alpha Pro | $25K | $177 | $88.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
+| Alpha Pro | $50K | $297 | $148.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
+| Alpha Pro | $100K | $527 | $263.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
+| Alpha Pro | $200K | $997 | $498.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
+| Swing | $5K | $70 | $35 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Swing | $10K | $147 | $73.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Swing | $25K | $247 | $123.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Swing | $50K | $357 | $178.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Swing | $100K | $577 | $288.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Swing | $200K | $1,097 | $548.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Ops 001 | $100K | $99 | $49.50 | 50% off | No code required — discount via link | Limited release. MT5 only. One-Time Payment |
 
 ### Alpha Capital Group evaluation rules by program
 
@@ -72,5 +72,5 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 ## Alpha Capital Group active promotions & deal ledger
 
-- Latest live campaign: [Alpha Capital Group Door 23 Free $5K Direct Account](https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-23-free-5k-direct/) — Free $5K Direct Account (ends: 2026-12-23)
-- Full Alpha Capital Group campaign history (57 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-capital-group/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-capital-group/md)
+- Latest live campaign: [Alpha Capital Group Door 24: 50% Off All Plans](https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-24-50-off-all-plans/) — 50% Off (ends: 2026-12-26)
+- Full Alpha Capital Group campaign history (59 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-capital-group/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-capital-group/md)

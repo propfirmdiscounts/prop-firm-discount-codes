@@ -1,8 +1,8 @@
 # Nostro Markets Profile, Challenge Rules, Fees & Trader Reviews
 
-Nostro Markets has closed and its trader accounts were moved to FunderPro, so this profile records the firm through its company information, contact details and trader reviews. Its customizable forex and CFD one-step, two-step and three-step evaluation models are part of that record, with no regular fees or per-plan rules currently listed. Any deal history sits on the separate Nostro Markets deals page.
-
 > **Official Nostro Markets Registration & Active Offers:** https://propfirmdiscount.com/go/nostromarkets
+
+Nostro Markets has closed and its trader accounts were moved to FunderPro, so this profile records the firm through its company information, contact details and trader reviews. Its customizable forex and CFD one-step, two-step and three-step evaluation models are part of that record, with no regular fees or per-plan rules currently listed. Any deal history sits on the separate Nostro Markets deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

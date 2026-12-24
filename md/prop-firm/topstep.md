@@ -1,14 +1,14 @@
 # Topstep Profile, Challenge Rules, Fees & Trader Reviews
 
-Chicago-based Topstep is centred on the Trading Combine, and this profile presents company information and trader reviews alongside regular fees by account size. The Combine leads toward Express Funded and live accounts on a monthly subscription basis, with profit target, drawdown, consistency and payout rules set out for each size so futures traders can judge the full path, including activation, before subscribing to an evaluation. Current deals and discount codes are listed on the separate Topstep deals page.
-
 > **Official Topstep Registration & Active Offers:** https://propfirmdiscount.com/go/topstep
+
+Chicago-based Topstep is centred on the Trading Combine, and this profile presents company information and trader reviews alongside regular fees by account size. The Combine leads toward Express Funded and live accounts on a monthly subscription basis, with profit target, drawdown, consistency and payout rules set out for each size so futures traders can judge the full path, including activation, before subscribing to an evaluation. Current deals and discount codes are listed on the separate Topstep deals page.
 
 - Prop firm: Topstep
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/topstep
-- Deal last verified: 2026-12-14
-- Trustpilot score: 3.5/5 (15491 reviews)
+- Deal last verified: 2026-12-22
+- Trustpilot score: 3.5/5 (15521 reviews)
 - Official web: topstep.com
 - Address: Chicago, United States
 - Market type: Futures
@@ -35,4 +35,5 @@ The pricing table covers 3 account options across the Futures market. Prices sho
 
 ## Topstep active promotions & deal ledger
 
-- Full Topstep campaign history (10 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/topstep/ (markdown mirror: https://propfirmdiscount.com/deals/topstep/md)
+- Latest live campaign: [Topstep SantaDOM $500 Challenges for 50 Winners](https://propfirmdiscount.com/deals/topstep/topstep-santadom-500-challenges-50-predictions/) — $500 Challenges x 50 (ends: Limited time)
+- Full Topstep campaign history (11 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/topstep/ (markdown mirror: https://propfirmdiscount.com/deals/topstep/md)

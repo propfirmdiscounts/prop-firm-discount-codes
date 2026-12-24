@@ -1,14 +1,14 @@
 # Tradeify Profile, Challenge Rules, Fees & Trader Reviews
 
-Tradeify spans futures, perpetuals and Forex and CFD markets, and this profile organises that range with company information, contact details, trader reviews and regular fees by market, account type and size. Growth, Select, Lightning and Forge Lightning futures accounts sit beside perpetuals evaluations and one-step, two-step and Direct Forex routes, each with drawdown, consistency and payout rules shown per plan for comparison. Current deals and discount codes are listed on the separate Tradeify deals page.
-
 > **Official Tradeify Registration & Active Offers:** https://propfirmdiscount.com/go/tradeify
+
+Tradeify spans futures, perpetuals and Forex and CFD markets, and this profile organises that range with company information, contact details, trader reviews and regular fees by market, account type and size. Growth, Select, Lightning and Forge Lightning futures accounts sit beside perpetuals evaluations and one-step, two-step and Direct Forex routes, each with drawdown, consistency and payout rules shown per plan for comparison. Current deals and discount codes are listed on the separate Tradeify deals page.
 
 - Prop firm: Tradeify
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tradeify
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.6/5 (8441 reviews)
+- Trustpilot score: 4.6/5 (8542 reviews)
 - Official web: tradeify.co
 - Email: hey@tradeify.co
 - Address: United States

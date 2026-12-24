@@ -1,8 +1,8 @@
 # CMC Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-CMC Funded is the broker-backed evaluation programme from CMC Markets, running simulated Classic 2-Step and Direct 1-Step Forex/CFD challenges for a one-off fee through Match-Trader. Company information, contact details and trader reviews accompany regular fees by account type and size across forex, indices, commodities, shares and crypto, with per-plan target, drawdown and payout rules. Any deal history sits on the separate CMC Funded deals page.
-
 > **Official CMC Funded Registration & Active Offers:** https://propfirmdiscount.com/go/cmc-funded
+
+CMC Funded is the broker-backed evaluation programme from CMC Markets, running simulated Classic 2-Step and Direct 1-Step Forex/CFD challenges for a one-off fee through Match-Trader. Company information, contact details and trader reviews accompany regular fees by account type and size across forex, indices, commodities, shares and crypto, with per-plan target, drawdown and payout rules. Any deal history sits on the separate CMC Funded deals page.
 
 - Prop firm: CMC Funded
 - Status: Inactive Prop Firm (6+ months without new promos)

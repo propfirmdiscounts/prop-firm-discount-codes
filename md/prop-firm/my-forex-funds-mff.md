@@ -1,8 +1,8 @@
 # My Forex Funds (MFF) Profile, Challenge Rules, Fees & Trader Reviews
 
-My Forex Funds was shut down following regulatory action and is recorded here through its company information, contact details and trader reviews. No regular challenge fees or per-plan rules are currently listed, and its former Evolution evaluation and Accelerated account routes belong to the firm's earlier chapter, so any relaunch terms need confirming through official announcements. Check the separate My Forex Funds deals page for whether anything is currently tracked.
-
 > **Official My Forex Funds (MFF) Registration & Active Offers:** https://propfirmdiscount.com/go/myforexfunds
+
+My Forex Funds was shut down following regulatory action and is recorded here through its company information, contact details and trader reviews. No regular challenge fees or per-plan rules are currently listed, and its former Evolution evaluation and Accelerated account routes belong to the firm's earlier chapter, so any relaunch terms need confirming through official announcements. Check the separate My Forex Funds deals page for whether anything is currently tracked.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

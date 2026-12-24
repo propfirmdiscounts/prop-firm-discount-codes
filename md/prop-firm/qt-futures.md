@@ -1,8 +1,8 @@
 # QT Futures Profile, Challenge Rules, Fees & Trader Reviews
 
-This QT Futures profile records a closed futures programme that is no longer accepting new traders, keeping company information, contact details and trader reviews together for reference. No challenge pricing table or per-plan rules are currently listed, so former evaluation and activation-fee arrangements should be treated as background when checking the wider QT Funded offering. Any deal history sits on the separate QT Futures deals page.
+> **Verified QT Futures Discount Code (checked 2026-01-19):** Enter standing code **PFDDEAL** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/qtfunded.
 
-> **Verified QT Futures Discount Code:** Enter standing code **PFDDEAL** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/qtfunded.
+This QT Futures profile records a closed futures programme that is no longer accepting new traders, keeping company information, contact details and trader reviews together for reference. No challenge pricing table or per-plan rules are currently listed, so former evaluation and activation-fee arrangements should be treated as background when checking the wider QT Funded offering. Any deal history sits on the separate QT Futures deals page.
 
 > **Important notice (firm-specific)** — these notes represent important firm-specific notices; they qualify every deal and code listed for this firm.
 >

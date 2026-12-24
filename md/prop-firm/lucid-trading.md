@@ -1,14 +1,14 @@
 # Lucid Trading Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders get a clean Lucid Trading reference on this page: company information, contact details and trader reviews, then regular challenge fees by account type and size. LucidPro, LucidFlex and LucidDaily evaluations sit alongside the straight-to-funded LucidDirect route, with profit target, drawdown, consistency, profit split and payout rules set out per plan on a one-time payment basis. Check the separate Lucid Trading deals page for whether anything is currently tracked.
-
 > **Official Lucid Trading Registration & Active Offers:** https://propfirmdiscount.com/go/lucidtrading
+
+Futures traders get a clean Lucid Trading reference on this page: company information, contact details and trader reviews, then regular challenge fees by account type and size. LucidPro, LucidFlex and LucidDaily evaluations sit alongside the straight-to-funded LucidDirect route, with profit target, drawdown, consistency, profit split and payout rules set out per plan on a one-time payment basis. Check the separate Lucid Trading deals page for whether anything is currently tracked.
 
 - Prop firm: Lucid Trading
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/lucidtrading
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.5/5 (9398 reviews)
+- Trustpilot score: 4.5/5 (9410 reviews)
 - Official web: lucidtrading.com
 - Address: United States
 - Market type: Futures

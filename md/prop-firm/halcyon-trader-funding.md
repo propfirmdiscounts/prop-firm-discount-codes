@@ -1,8 +1,8 @@
 # Halcyon Trader Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-Futures traders comparing Halcyon Trader Funding can start with the company information, contact details and trader reviews gathered on this profile, then move to regular challenge fees by account type and size. Halcyon Dynamic, Lite and Prime evaluations are priced side by side, with per-plan profit target, drawdown, consistency, profit split and payout rules showing how each route behaves before an entry fee is paid. Any deal history sits on the separate Halcyon Trader Funding deals page.
-
 > **Official Halcyon Trader Funding Registration & Active Offers:** https://propfirmdiscount.com/go/halcyon-trader-funding
+
+Futures traders comparing Halcyon Trader Funding can start with the company information, contact details and trader reviews gathered on this profile, then move to regular challenge fees by account type and size. Halcyon Dynamic, Lite and Prime evaluations are priced side by side, with per-plan profit target, drawdown, consistency, profit split and payout rules showing how each route behaves before an entry fee is paid. Any deal history sits on the separate Halcyon Trader Funding deals page.
 
 - Prop firm: Halcyon Trader Funding
 - Status: Inactive Prop Firm (6+ months without new promos)
