@@ -40,9 +40,9 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 | Gold (1-phase) | $20K | $184 | $75.44 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
 | Gold (1-phase) | $40K | $319 | $130.79 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
 | Gold (1-phase) | $80K | $609 | $249.69 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Diamond (Semi-instant) | $5K | $192 | $78.72 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Diamond (Semi-instant) | $10K | $360 | $147.60 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Diamond (Semi-instant) | $20K | $690 | $282.90 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Diamond (Semi-instant) | $5K | $192 | $78.72 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
+| Diamond (Semi-instant) | $10K | $360 | $147.60 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
+| Diamond (Semi-instant) | $20K | $690 | $282.90 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
 
 ### RebelsFunding evaluation rules by program
 
@@ -62,8 +62,8 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
   - Challenge Rules: Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: None (min. 8 real trades) · Leverage: 1:50 (major FX)
   - Performance Rules: Max Drawdown: 6% (static) · Daily Drawdown: 4% (equity snapshot) · Consistency: None · Profit Split: 75-90% · First Payout: 14 calendar days after first RCF trade · Leverage: 1:50 (major FX)
 - **Diamond (Semi-instant) (e.g. $5K)**
-  - Challenge Rules (Level 0): Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: None (min. 5 real trades on Level 0) · Leverage: 1:50 (major FX)
-  - Performance Rules (RCF Levels 1-8): Profit Target: 10% per level · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Profit Split: 75% · First Payout: 14 calendar days after first trade on that level · Leverage: 1:50 (major FX)
+  - Challenge Rules (Level 0): Profit Target: 3% · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: None (min. 5 real trades on Level 0) · Leverage: 1:50 (major FX)
+  - Performance Rules (RCF Levels 1-8): Profit Target: 10% per level · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Profit Split: 75% · First Payout: No waiting period · as soon as the 10% target is reached on that RCF level, positions are closed and conditions are met (review/payment times still apply) · Leverage: 1:50 (major FX)
 
 ## RebelsFunding active promotions & deal ledger
 

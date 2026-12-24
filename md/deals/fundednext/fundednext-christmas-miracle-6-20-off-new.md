@@ -1,22 +1,22 @@
-# FundedNext Christmas 20% Off CFD Challenges
+# FundedNext Miracle 6: 20% Off New, 15% Off Existing
 
 FundedNext is offering 20% off.
 
-> FundedNext Christmas cuts CFD Challenge entry by 20% Off for 24 hours, verified 23 Dec 2026, with the discount code window closing on 24 December 2026.
+> FundedNext Christmas Miracle 6 gives 20% Off new and 15% Off existing customers on all plans, verified 24 Dec 2026, for 24 hours only.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
-- Deal last verified: 2026-12-23
-- Deal ends: 2026-12-24
+- Deal last verified: 2026-12-24
+- Deal ends: 2026-12-25
 - Prop firm: FundedNext
 - Firm page: https://propfirmdiscount.com/prop-firm/fundednext/
 - Deals hub: https://propfirmdiscount.com/deals/fundednext/
-- Summary: FundedNext Christmas cuts CFD Challenge entry by 20% Off for 24 hours, verified 23 Dec 2026, while exclusive code PFDC (up to 20% Off) stays separate.
+- Summary: FundedNext Christmas Miracle 6, verified 24 Dec 2026, is 20% Off new and 15% Off existing with discount code PFDC (up to 20% Off) separate.
 - Discount: 20% Off
 - Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
-- Applied to: CFD Challenges
+- Applied to: All plans including US, maximum allocation applies, US prices may vary
 - Claim discount url: https://propfirmdiscount.com/go/fundednext
-- Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/
+- Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/
 
 ## Estimated checkout fees with this 20% off deal (Forex/CFD — Stellar 2-Step)
 
@@ -37,7 +37,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [FundedNext Miracle 6: 20% Off New, 15% Off Existing](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/) | Flash Sale | 20% Off | 2026-12-25 |
+| [FundedNext Christmas 20% Off CFD Challenges](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/) | Flash Sale | 20% Off | 2026-12-24 |
 | [FundedNext Christmas 200% Passing Reward CFD](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) | Flash Sale | 200% reward | 2026-12-23 (ended) |
 | [FundedNext Miracle 3 Buy 1 Stellar Get 1 Free](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) | Flash Sale | Buy 1 Get 1 | 2026-12-22 (ended) |
 | [FundedNext 15% Off Challenge Christmas Miracle 2](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) | Flash Sale | 15% Off | 2026-12-21 (ended) |
@@ -45,23 +45,23 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 ## Frequently Asked Questions
 
-**What does the FundedNext Christmas offer cover?**
+**What does FundedNext Christmas Miracle 6 offer?**
 
-20% Off CFD Challenge entry for 24 hours from 23 December 2026.
+20% Off for new customers and 15% Off for existing customers on all plans including US.
 
-**When does the window close?**
+**How do traders enter?**
 
-On 24 December 2026, after the stated 24-hour Christmas window.
+Choose a plan, enter the campaign discount code at checkout and confirm the rate that applies.
 
-**How is the saving claimed?**
+**How long does it run?**
 
-Enter the deal discount code at checkout and confirm the reduced total before paying.
+24 hours only, closing 25 December 2026.
 
-**Does pricing change account rules?**
+**What should US traders confirm?**
 
-No. The cut lowers entry cost only; targets, drawdown and payout terms stay as stated.
+US prices may vary and maximum allocation applies, so checkout terms decide the final total.
 
-**What is the Trustpilot rating?**
+**Does the promotion change trading rules?**
 
-4.5/5 from 87,001 reviews as of December 2026.
+No. Pricing changes only; profit target, drawdown and payout rules still apply.
 

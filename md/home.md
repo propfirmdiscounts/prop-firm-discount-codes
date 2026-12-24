@@ -1,6 +1,6 @@
 # Prop Firm Discount Code
 
-The top prop firm offer this month is **PFD** from FundingTraders — 75% off (standing exclusive code, ends Dec 25, 2026).
+The top prop firm offer this month is **PFD** from FundingTraders — 75% off (standing exclusive code, lifetime).
 
 > The fact blocks of the PropFirmDiscount homepage as plain tables. Sponsored cards shown on the homepage are not listed here. Full dataset: https://propfirmdiscount.com/api/prop-firm-codes/
 
@@ -10,7 +10,7 @@ As of 2026-12-24, the biggest prop firm offers this month: 75% OFF with code PFD
 
 | # | Prop firm | Event | Discount code | Discount | Offer ends | Market type | Claim url | Firm page |
 |---|---|---|---|---|---|---|---|---|
-| 1 | FundingTraders | Christmas | PFD | 75% | Ends Dec 25, 2026 | Forex/CFD | https://propfirmdiscount.com/go/fundingtraders | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
+| 1 | FundingTraders | Christmas | PFD | 75% | Limited time | Forex/CFD | https://propfirmdiscount.com/go/fundingtraders | https://propfirmdiscount.com/prop-firm/fundingtraders/ |
 | 2 | Funded Hero Futures | Christmas | PFD | 70% | Limited time | Futures | https://propfirmdiscount.com/go/fundedherofutures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
 | 3 | BullRush Prop | Christmas | - | 70% | Ends Jan 1, 2027 | Forex/CFD, Crypto, Stocks, Futures | https://propfirmdiscount.com/go/bullrush | https://propfirmdiscount.com/prop-firm/bullrush/ |
 | 4 | Alpha Funded | Christmas | - | 70% | Ends Dec 28, 2026 | Forex/CFD, Futures | https://propfirmdiscount.com/go/alphatrader | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
