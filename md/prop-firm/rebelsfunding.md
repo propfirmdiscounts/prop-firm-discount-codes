@@ -67,5 +67,4 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 
 ## RebelsFunding active promotions & deal ledger
 
-- Latest live campaign: [RebelsFunding Christmas $5,000 Account €12, 69% Off](https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-christmas-5000-account-12-euros-69-off/) — Only €12 (ends: 2026-12-24)
 - Full RebelsFunding campaign history (49 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/rebelsfunding/ (markdown mirror: https://propfirmdiscount.com/deals/rebelsfunding/md)

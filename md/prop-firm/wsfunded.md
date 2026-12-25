@@ -7,7 +7,7 @@ Wall Street Funded trades as WSFunded across Forex/CFD and futures, with company
 - Prop firm: WSFunded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/wsfunded
-- Deal last verified: 2026-12-23
+- Deal last verified: 2026-12-24
 - Trustpilot score: 4.2/5 (5460 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
@@ -24,41 +24,41 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Flash | $10K | $99 | $39.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Flash | $25K | $199 | $79.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Flash | $50K | $299 | $119.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Flash | $100K | $499 | $199.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant | $2.5K | $49 | $19.60 | 60% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
-| Forex/CFD | Instant | $5K | $79 | $31.60 | 60% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
-| Forex/CFD | Instant | $10K | $102 | $40.80 | 60% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
-| Forex/CFD | Instant | $25K | $199 | $79.60 | 60% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
-| Forex/CFD | Instant | $50K | $299 | $119.60 | 60% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
-| Forex/CFD | Instant | $100K | $499 | $199.60 | 60% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
-| Forex/CFD | Power | $5K | $57.99 | $23.20 | 60% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $48 after passing |
-| Forex/CFD | Power | $10K | $85.99 | $34.40 | 60% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $76 after passing |
-| Forex/CFD | Power | $25K | $189.99 | $76 | 60% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $180 after passing |
-| Forex/CFD | Power | $50K | $349.99 | $140 | 60% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $340 after passing |
-| Forex/CFD | Power | $100K | $549.99 | $220 | 60% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $540 after passing |
-| Forex/CFD | 2 Step | $2.5K | $27 | $10.80 | 60% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
-| Forex/CFD | 2 Step | $5K | $55 | $22 | 60% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
-| Forex/CFD | 2 Step | $10K | $87 | $34.80 | 60% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
-| Forex/CFD | 2 Step | $25K | $193 | $77.20 | 60% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
-| Forex/CFD | 2 Step | $50K | $319 | $127.60 | 60% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
-| Forex/CFD | 2 Step | $100K | $563 | $225.20 | 60% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
-| Forex/CFD | 1 Step | $2.5K | $25 | $10 | 60% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
-| Forex/CFD | 1 Step | $5K | $57 | $22.80 | 60% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
-| Forex/CFD | 1 Step | $10K | $95 | $38 | 60% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
-| Forex/CFD | 1 Step | $25K | $199 | $79.60 | 60% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
-| Forex/CFD | 1 Step | $50K | $299 | $119.60 | 60% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
-| Forex/CFD | 1 Step | $100K | $529 | $211.60 | 60% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
-| Futures | Flex | $25K | $69 | $27.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Futures | Flex | $50K | $115 | $46 | 60% off | No code required — discount via link | One-Time Payment |
-| Futures | Flex | $100K | $179 | $71.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Futures | Flex | $150K | $249 | $99.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Futures | Sprint | $25K | $79 | $31.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Futures | Sprint | $50K | $129 | $51.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Futures | Sprint | $100K | $199 | $79.60 | 60% off | No code required — discount via link | One-Time Payment |
-| Futures | Sprint | $150K | $279 | $111.60 | 60% off | No code required — discount via link | One-Time Payment |
+| Forex/CFD | Flash | $10K | $99 | $44.55 | 55% off | No code required — discount via link | One-Time Payment |
+| Forex/CFD | Flash | $25K | $199 | $89.55 | 55% off | No code required — discount via link | One-Time Payment |
+| Forex/CFD | Flash | $50K | $299 | $134.55 | 55% off | No code required — discount via link | One-Time Payment |
+| Forex/CFD | Flash | $100K | $499 | $224.55 | 55% off | No code required — discount via link | One-Time Payment |
+| Forex/CFD | Instant | $2.5K | $49 | $22.05 | 55% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
+| Forex/CFD | Instant | $5K | $79 | $35.55 | 55% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
+| Forex/CFD | Instant | $10K | $102 | $45.90 | 55% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
+| Forex/CFD | Instant | $25K | $199 | $89.55 | 55% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
+| Forex/CFD | Instant | $50K | $299 | $134.55 | 55% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
+| Forex/CFD | Instant | $100K | $499 | $224.55 | 55% off | No code required — discount via link | PRO variant (official default) · One-Time Payment |
+| Forex/CFD | Power | $5K | $57.99 | $26.10 | 55% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $48 after passing |
+| Forex/CFD | Power | $10K | $85.99 | $38.70 | 55% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $76 after passing |
+| Forex/CFD | Power | $25K | $189.99 | $85.50 | 55% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $180 after passing |
+| Forex/CFD | Power | $50K | $349.99 | $157.50 | 55% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $340 after passing |
+| Forex/CFD | Power | $100K | $549.99 | $247.50 | 55% off | No code required — discount via link | PRO variant (official default) · Pay $9.99 now + remainder after passing (total if passed) · Pay $9.99 now + $540 after passing |
+| Forex/CFD | 2 Step | $2.5K | $27 | $12.15 | 55% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
+| Forex/CFD | 2 Step | $5K | $55 | $24.75 | 55% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
+| Forex/CFD | 2 Step | $10K | $87 | $39.15 | 55% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
+| Forex/CFD | 2 Step | $25K | $193 | $86.85 | 55% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
+| Forex/CFD | 2 Step | $50K | $319 | $143.55 | 55% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
+| Forex/CFD | 2 Step | $100K | $563 | $253.35 | 55% off | No code required — discount via link | CLASSIC variant (official default) · One-Time Payment |
+| Forex/CFD | 1 Step | $2.5K | $25 | $11.25 | 55% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
+| Forex/CFD | 1 Step | $5K | $57 | $25.65 | 55% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
+| Forex/CFD | 1 Step | $10K | $95 | $42.75 | 55% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
+| Forex/CFD | 1 Step | $25K | $199 | $89.55 | 55% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
+| Forex/CFD | 1 Step | $50K | $299 | $134.55 | 55% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
+| Forex/CFD | 1 Step | $100K | $529 | $238.05 | 55% off | No code required — discount via link | RAPID variant (official default) · One-Time Payment |
+| Futures | Flex | $25K | $69 | $31.05 | 55% off | No code required — discount via link | One-Time Payment |
+| Futures | Flex | $50K | $115 | $51.75 | 55% off | No code required — discount via link | One-Time Payment |
+| Futures | Flex | $100K | $179 | $80.55 | 55% off | No code required — discount via link | One-Time Payment |
+| Futures | Flex | $150K | $249 | $112.05 | 55% off | No code required — discount via link | One-Time Payment |
+| Futures | Sprint | $25K | $79 | $35.55 | 55% off | No code required — discount via link | One-Time Payment |
+| Futures | Sprint | $50K | $129 | $58.05 | 55% off | No code required — discount via link | One-Time Payment |
+| Futures | Sprint | $100K | $199 | $89.55 | 55% off | No code required — discount via link | One-Time Payment |
+| Futures | Sprint | $150K | $279 | $125.55 | 55% off | No code required — discount via link | One-Time Payment |
 
 ### WSFunded evaluation rules by program
 
@@ -86,5 +86,5 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 
 ## WSFunded active promotions & deal ledger
 
-- Latest live campaign: [WSFunded 50% Off InstantPro Instant Payout](https://propfirmdiscount.com/deals/wsfunded/wsfunded-50-off-instantpro-instant-payout/) — 50% Off (ends: Limited time)
-- Full WSFunded campaign history (76 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/wsfunded/ (markdown mirror: https://propfirmdiscount.com/deals/wsfunded/md)
+- Latest live campaign: [WSFunded PRIME 100K Challenge for $110 at Christmas](https://propfirmdiscount.com/deals/wsfunded/wsfunded-prime-100k-challenge-110-instant-payout/) — Only $75 (ends: Limited time)
+- Full WSFunded campaign history (77 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/wsfunded/ (markdown mirror: https://propfirmdiscount.com/deals/wsfunded/md)

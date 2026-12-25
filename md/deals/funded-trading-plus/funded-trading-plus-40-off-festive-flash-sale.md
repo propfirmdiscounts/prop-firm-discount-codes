@@ -1,36 +1,23 @@
 # Funded Trading Plus 40% Off Festive Flash Sale
 
-Funded Trading Plus is offering 40% off.
+Funded Trading Plus was offering 40% off.
 
 > Funded Trading Plus Festive Flash Sale gives 40% Off all accounts except Pass Now, Pay Later, checked 17 Dec 2026, for a limited time this Christmas.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-17
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: Funded Trading Plus
 - Firm page: https://propfirmdiscount.com/prop-firm/funded-trading-plus/
 - Deals hub: https://propfirmdiscount.com/deals/funded-trading-plus/
 - Summary: Funded Trading Plus gives 40% Off all accounts except Pass Now, Pay Later in its Festive Flash Sale, verified 17 Dec 2026, beside the exclusive code PFD (20% Off) on record.
 - Discount: 40% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: All accounts except Pass Now, Pay Later, Instant Funding and Challenge programmes
 - Claim discount url: https://propfirmdiscount.com/go/fundedtradingplus
 - Deal url: https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/
 
-## Estimated checkout fees with this 40% off deal (Instant Funding)
-
-| Account Size | Regular Fee | Est. Deal Price (-40%) | Code |
-|---|---|---|---|
-| $5K | $249 | **$149.40** | Show Code on Deal Page |
-| $10K | $429 | **$257.40** | Show Code on Deal Page |
-| $25K | $1,099 | **$659.40** | Show Code on Deal Page |
-| $50K | $2,199 | **$1,319.40** | Show Code on Deal Page |
-| $100K | $4,499 | **$2,699.40** | Show Code on Deal Page |
-
-*Sample regular vs. discounted fees for Funded Trading Plus; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/fundedtradingplus.*
-
-Apply standing code **PFD** at checkout for 20% off any Funded Trading Plus challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundedtradingplus.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (20% off eligible Funded Trading Plus challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundedtradingplus.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

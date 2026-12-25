@@ -7,7 +7,7 @@ Step evaluations and instant funding sit side by side in this FundedSquad profil
 - Prop firm: FundedSquad
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedsquad
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-24
 - Trustpilot score: 1.8/5 (471 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
@@ -72,5 +72,5 @@ The pricing table covers 27 account options across Forex/CFD and Perps markets. 
 
 ## FundedSquad active promotions & deal ledger
 
-- Latest live campaign: [FundedSquad Christmas Up to 65% Off Accounts](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-up-to-65-off-second-free/) — 65% Off (ends: 2026-12-31)
-- Full FundedSquad campaign history (46 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundedsquad/ (markdown mirror: https://propfirmdiscount.com/deals/fundedsquad/md)
+- Latest live campaign: [FundedSquad Discount Code 65% Off Christmas BOGO Deal](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-65-off-every-model-bogo/) — 65% Off (ends: 2026-12-26)
+- Full FundedSquad campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundedsquad/ (markdown mirror: https://propfirmdiscount.com/deals/fundedsquad/md)

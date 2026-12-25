@@ -141,5 +141,4 @@ The pricing table covers 54 account options across Forex/CFD, Futures and Crypto
 ## IQ Capital active promotions & deal ledger
 
 - Evergreen standing code: **PFD1** (80% off) — claim at https://propfirmdiscount.com/go/iq-capital
-- Latest live campaign: [IQ Capital Advent Dec 24: 80% Off, 4th Free](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/) — 80% Off (ends: 2026-12-24)
 - Full IQ Capital campaign history (8 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/iq-capital/ (markdown mirror: https://propfirmdiscount.com/deals/iq-capital/md)

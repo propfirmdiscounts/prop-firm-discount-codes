@@ -1,6 +1,6 @@
 # Equity Edge Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Equity Edge Discount Code (checked 2026-12-23):** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/equityedge.
+> **Verified Equity Edge Discount Code (checked 2026-12-24):** Enter standing code **PFD** at checkout for **20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/equityedge.
 
 Equity Edge runs several evaluation families side by side, and this profile keeps them distinct with company information, contact details, trader reviews and official regular Forex/CFD fees by account type and size. Legacy, Swift and Flagship one-step and two-step challenges plus the Instant account cover forex, metals, indices, energies and crypto CFDs, with profit target, drawdown, leverage and payout rules per plan. Current deals and discount codes are listed on the separate Equity Edge deals page.
 
@@ -10,7 +10,7 @@ Equity Edge runs several evaluation families side by side, and this profile keep
 - Discount: 20% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/equityedge
-- Deal last verified: 2026-12-23
+- Deal last verified: 2026-12-24
 - Trustpilot score: 4.2/5 (3039 reviews)
 - Official web: equityedge.io
 - Email: support@equityedge.io
@@ -112,4 +112,5 @@ The pricing table covers 52 account options across the Forex/CFD market. Prices 
 ## Equity Edge active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (20% off) — claim at https://propfirmdiscount.com/go/equityedge
-- Full Equity Edge campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/equity-edge/ (markdown mirror: https://propfirmdiscount.com/deals/equity-edge/md)
+- Latest live campaign: [Equity Edge $300K Instant Account $299 Christmas](https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/) — Only $299 (ends: 2026-12-25 18:59)
+- Full Equity Edge campaign history (51 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/equity-edge/ (markdown mirror: https://propfirmdiscount.com/deals/equity-edge/md)

@@ -1,6 +1,6 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 326 listings from 87 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 329 listings from 89 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
 As of 2026-12-24, the biggest offers this month: 92% OFF at Upcomers, 80% OFF at IQ Capital, and 80% OFF at Hola Prime.
 
@@ -8,9 +8,12 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | WSFunded | WSFunded PRIME 100K Challenge for $110 at Christmas | Only $75 | Limited time | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-prime-100k-challenge-110-instant-payout/ |
 | 2026-12-24 | Bitfunded | Bitfunded Christmas Drop: 65% Off, BOGO, Free Instant | 65% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-christmas-drop-65-off-bogo-free-instant/ |
 | 2026-12-24 | FTUK | FTUK Christmas Giveaway: $175K Instant Funding | $175K Instant Funding | 2026-12-28 | No Code Required | https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-giveaway-175k-instant-funding/ |
-| 2026-12-24 | IQ Capital | IQ Capital Advent Dec 24: 80% Off, 4th Free | 80% OFF | 2026-12-24 | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/ |
+| 2026-12-24 | IQ Capital | IQ Capital Advent Dec 24: 80% Off, 4th Free | 80% OFF | 2026-12-24 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/ |
+| 2026-12-24 | Bungee | Bungee Turbo $100K for $385, Turbo Lite $266 | Only $266 | Limited time | No Code Required | https://propfirmdiscount.com/deals/bungee/bungee-turbo-100k-385-turbo-lite-266-deal/ |
+| 2026-12-24 | Mubite | Mubite Nitro 50% Off Christmas Flash Sale $9.99 Start | 50% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/mubite/mubite-nitro-christmas-flash-sale-50-off-999-start/ |
 | 2026-12-23 | PipFarm | PipFarm Rank Free Upgrades and 30-Day Pause | Free Rank Upgrades | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/ |
 | 2026-12-23 | PipFarm | PipFarm $20K Instant Account for $25 Christmas | $20K Instant for $25 | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/ |
 | 2026-12-23 | Sure Leverage Funding | Sure Leverage Funding 62% Off Instant Zero Day 10 | 62% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-day-10-62-off-instant-zero/ |
@@ -32,12 +35,9 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-22 | IQ Capital | IQ Capital Giveaway 3 x $100,000 Accounts | 3 x $100,000 Accounts | 2026-12-28 | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-giveaway-3-100k-accounts/ |
 | 2026-12-22 | Bitfunded | Bitfunded Giveaway iPhone and 5 x $100,000 Accounts | iPhone + 5 x $100,000 Accounts | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-christmas-giveaway-iphone-5-100k-accounts/ |
 | 2026-12-22 | Topstep | Topstep SantaDOM $500 Challenges for 50 Winners | $500 Challenges x 50 | Limited time | No Code Required | https://propfirmdiscount.com/deals/topstep/topstep-santadom-500-challenges-50-predictions/ |
-| 2026-12-21 | FXIFY | FXIFY Giveaway: 3 Winners Get $25K Accounts | 3 x $25K | 2026-12-24 | No Code Required | https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/ |
+| 2026-12-21 | FXIFY | FXIFY Giveaway: 3 Winners Get $25K Accounts | 3 x $25K | 2026-12-24 (ended) | No Code Required | https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/ |
 | 2026-12-21 | FTMO | FTMO Referral 20% Off Friend and Referrer | 20% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/ftmo/ftmo-referral-20-off-friend-referrer/ |
 | 2026-12-21 | CK PropFirm | CK PropFirm Christmas Free Reset and Giveaway Entry | Free Reset | Limited time | No Code Required | https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-christmas-free-reset-giveaway-entry/ |
-| 2026-12-21 | Global Crown Funded | Global Crown Christmas 40% Off Plus 10% Cashback | 40% OFF | 2027-01-02 | No Code Required | https://propfirmdiscount.com/deals/global-crown-funded/global-crown-christmas-40-off-cashback/ |
-| 2026-12-21 | For Traders | For Traders FT Labs 001 No Rules Instant From $90 | From $90 | Limited time | No Code Required | https://propfirmdiscount.com/deals/fortraders/for-traders-ft-labs-001-no-rules-instant-90/ |
-| 2026-12-21 | Top One Futures | Top One Futures Christmas Unlimited Resets From $39 | Only $39 | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/ |
 
 ## About this archive
 

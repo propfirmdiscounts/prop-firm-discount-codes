@@ -7,7 +7,7 @@ Top One Trader offers a broad Forex and CFD range, set out here with company inf
 - Prop firm: Top One Trader
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/toponetrader
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-24
 - Trustpilot score: 4.3/5 (3512 reviews)
 - Official web: toponetrader.com
 - Email: Admin@toponetrader.com
@@ -87,4 +87,5 @@ The pricing table covers 38 account options across the Forex/CFD market. Prices 
 
 ## Top One Trader active promotions & deal ledger
 
-- Full Top One Trader campaign history (25 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/top-one-trader/ (markdown mirror: https://propfirmdiscount.com/deals/top-one-trader/md)
+- Latest live campaign: [Top One Trader $12 Christmas Store Credit Discount Code](https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-12-dollar-christmas-store-credit/) — $12 Off (ends: 2026-12-31)
+- Full Top One Trader campaign history (26 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/top-one-trader/ (markdown mirror: https://propfirmdiscount.com/deals/top-one-trader/md)

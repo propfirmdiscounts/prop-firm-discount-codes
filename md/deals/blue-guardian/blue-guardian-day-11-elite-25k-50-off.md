@@ -1,13 +1,13 @@
 # Blue Guardian Day 11 Elite 25K 50% Off $82.50 (code PFD)
 
-Blue Guardian is offering 50% off — discount code **PFD**.
+Blue Guardian was offering 50% off — discount code **PFD**.
 
 > Blue Guardian Day 11 cuts Elite 25K by 50% Off to $82.50 with discount code PFD, verified 24 Dec 2026, beside a 10-account giveaway.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-24
-- Deal ends: 2026-12-24
+- Deal ends: 2026-12-24 (ended)
 - Prop firm: Blue Guardian
 - Firm page: https://propfirmdiscount.com/prop-firm/blue-guardian/
 - Deals hub: https://propfirmdiscount.com/deals/blue-guardian/
@@ -18,16 +18,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/blueguardian
 - Deal url: https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-11-elite-25k-50-off/
 
-## Estimated checkout fees with this 50% off deal (Futures — Elite)
-
-| Account Size | Regular Fee | Est. Deal Price (-50%) | Code |
-|---|---|---|---|
-| $25K | $165 | **$82.50** | PFD |
-| $50K | $231.67 | **$115.84** | PFD |
-| $100K | $365 | **$182.50** | PFD |
-| $150K | $498.33 | **$249.17** | PFD |
-
-*Sample regular vs. discounted fees for Blue Guardian; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/blueguardian.*
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (40% off eligible Blue Guardian challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/blueguardian.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

@@ -1,13 +1,13 @@
 # FXIFY Giveaway: 3 Winners Get $25K Accounts
 
-FXIFY is offering 3 x $25K.
+FXIFY was offering 3 x $25K.
 
 > FXIFY giveaway offers 3 winners a $25K challenge account each, verified 21 Dec 2026, with Instagram entry and winners announced 24 December.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-21
-- Deal ends: 2026-12-24
+- Deal ends: 2026-12-24 (ended)
 - Prop firm: FXIFY
 - Firm page: https://propfirmdiscount.com/prop-firm/fxify/
 - Deals hub: https://propfirmdiscount.com/deals/fxify/
@@ -17,7 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/fxify
 - Deal url: https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/
 
-Apply standing code **FXIFY2WRIVW** at checkout for 10% off any FXIFY challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fxify.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **FXIFY2WRIVW** (10% off eligible FXIFY challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fxify.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

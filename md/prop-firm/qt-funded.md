@@ -81,5 +81,4 @@ The pricing table covers 27 account options across Forex/CFD and Perps markets. 
 ## QT Funded active promotions & deal ledger
 
 - Evergreen standing code: **PFDDEAL** (50% off) — claim at https://propfirmdiscount.com/go/qtfunded
-- Latest live campaign: [QT Funded December 60% Off Plus Free Second Account](https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/) — 60% Off (ends: Limited time)
 - Full QT Funded campaign history (70 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/qt-funded/ (markdown mirror: https://propfirmdiscount.com/deals/qt-funded/md)

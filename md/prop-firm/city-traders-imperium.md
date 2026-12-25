@@ -7,7 +7,7 @@ City Traders Imperium (CTI) is profiled here with company information, contact d
 - Prop firm: City Traders Imperium (CTI)
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/citytradersimperium
-- Deal last verified: 2026-12-23
+- Deal last verified: 2026-12-24
 - Trustpilot score: 4.3/5 (1645 reviews)
 - Official web: citytradersimperium.com
 - Email: support@citytradersimperium.com
@@ -24,29 +24,29 @@ The pricing table covers 23 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 1-Step Challenge | $2.5K | $29 | $20.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $5K | $49 | $34.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $10K | $79 | $55.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $25K | $159 | $111.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $50K | $299 | $209.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $100K | $449 | $314.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $2.5K | $39 | $27.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $5K | $59 | $41.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $10K | $99 | $69.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $25K | $199 | $139.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $50K | $329 | $230.30 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $100K | $549 | $384.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant Funding | $2.5K | $79 | $55.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant Funding | $5K | $139 | $97.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant Funding | $10K | $259 | $181.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant Funding | $20K | $449 | $314.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant Funding | $40K | $849 | $594.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant Funding | $80K | $1,599 | $1,119.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Direct Funding | $5K | $229 | $160.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Direct Funding | $10K | $399 | $279.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Direct Funding | $20K | $999 | $699.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Direct Funding | $40K | $1,999 | $1,399.30 | 30% off | No code required — discount via link | One-Time Payment |
-| Direct Funding | $80K | $3,999 | $2,799.30 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $2.5K | $29 | $14.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $5K | $49 | $24.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $10K | $79 | $39.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $25K | $159 | $79.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $50K | $299 | $149.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $100K | $449 | $224.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $2.5K | $39 | $19.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $5K | $59 | $29.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $10K | $99 | $49.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $25K | $199 | $99.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $50K | $329 | $164.50 | 50% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $100K | $549 | $274.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding | $2.5K | $79 | $39.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding | $5K | $139 | $69.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding | $10K | $259 | $129.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding | $20K | $449 | $224.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding | $40K | $849 | $424.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding | $80K | $1,599 | $799.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Direct Funding | $5K | $229 | $114.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Direct Funding | $10K | $399 | $199.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Direct Funding | $20K | $999 | $499.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Direct Funding | $40K | $1,999 | $999.50 | 50% off | No code required — discount via link | One-Time Payment |
+| Direct Funding | $80K | $3,999 | $1,999.50 | 50% off | No code required — discount via link | One-Time Payment |
 
 ### City Traders Imperium (CTI) evaluation rules by program
 
@@ -64,5 +64,5 @@ The pricing table covers 23 account options across the Forex/CFD market. Prices 
 
 ## City Traders Imperium (CTI) active promotions & deal ledger
 
-- Latest live campaign: [City Traders Imperium Day 23 30% Off 1-Step $100K](https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-23-30-off-1-step-100k/) — 30% Off (ends: 2026-12-24)
-- Full City Traders Imperium (CTI) campaign history (72 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/city-traders-imperium/ (markdown mirror: https://propfirmdiscount.com/deals/city-traders-imperium/md)
+- Latest live campaign: [City Traders Imperium 50% Off 1-Step $2.5K Christmas](https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-24-50-off-1-step-2-5k/) — 50% Off (ends: 2026-12-25 09:00)
+- Full City Traders Imperium (CTI) campaign history (73 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/city-traders-imperium/ (markdown mirror: https://propfirmdiscount.com/deals/city-traders-imperium/md)

@@ -2,13 +2,15 @@
 
 > **Official Bungee Registration & Active Offers:** https://propfirmdiscount.com/go/bungee
 
-Bungee is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+Bungee is a proprietary trading firm offering Perps funded evaluation programs (based in United States). Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Bungee
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bungee
-- Deal last verified: none yet
+- Deal last verified: 2026-12-24
+- Trustpilot score: 3.2/5 (1 reviews)
 - Official web: bungee.exchange
+- Address: United States
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/bungee/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/bungee/ (markdown: https://propfirmdiscount.com/deals/bungee/md)
@@ -45,4 +47,5 @@ The pricing table covers 12 account options across the Perps market. Prices show
 
 ## Bungee active promotions & deal ledger
 
-- Full Bungee campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bungee/ (markdown mirror: https://propfirmdiscount.com/deals/bungee/md)
+- Latest live campaign: [Bungee Turbo $100K for $385, Turbo Lite $266](https://propfirmdiscount.com/deals/bungee/bungee-turbo-100k-385-turbo-lite-266-deal/) — Only $266 (ends: Limited time)
+- Full Bungee campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bungee/ (markdown mirror: https://propfirmdiscount.com/deals/bungee/md)

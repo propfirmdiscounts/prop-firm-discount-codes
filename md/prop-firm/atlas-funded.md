@@ -109,5 +109,4 @@ The pricing table covers 48 account options across Forex/CFD and Futures markets
 ## Atlas Funded active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/atlasfunded
-- Latest live campaign: [Atlas Funded Access Evaluation for $5](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/) — Only $5 (ends: Limited time)
 - Full Atlas Funded campaign history (50 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atlas-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atlas-funded/md)

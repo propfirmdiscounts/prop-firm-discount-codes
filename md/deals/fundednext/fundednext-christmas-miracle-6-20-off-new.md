@@ -37,7 +37,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [FundedNext Christmas 20% Off CFD Challenges](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/) | Flash Sale | 20% Off | 2026-12-24 |
+| [FundedNext Christmas 20% Off CFD Challenges](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/) | Flash Sale | 20% Off | 2026-12-24 (ended) |
 | [FundedNext Christmas 200% Passing Reward CFD](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) | Flash Sale | 200% reward | 2026-12-23 (ended) |
 | [FundedNext Miracle 3 Buy 1 Stellar Get 1 Free](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) | Flash Sale | Buy 1 Get 1 | 2026-12-22 (ended) |
 | [FundedNext 15% Off Challenge Christmas Miracle 2](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) | Flash Sale | 15% Off | 2026-12-21 (ended) |

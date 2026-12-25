@@ -2,13 +2,16 @@
 
 > **Official CoinProp Registration & Active Offers:** https://propfirmdiscount.com/go/coinprop
 
-CoinProp is a proprietary trading firm offering Perps funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+CoinProp is a modern prop firm built for crypto traders. Trade in realistic simulated markets with no personal risk, industry-leading data and charts, and fair evaluations. Pass the program and earn up to $400K funded accounts with 95% profit splits and fast payouts every 5 days.
 
 - Prop firm: CoinProp
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/coinprop
-- Deal last verified: none yet
+- Deal last verified: 2026-12-24
+- Trustpilot score: 4.1/5 (28 reviews)
 - Official web: coinprop.io
+- Email: support@coinprop.io
+- Address: Castries, St. Lucia
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/coinprop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/coinprop/ (markdown: https://propfirmdiscount.com/deals/coinprop/md)
@@ -21,20 +24,20 @@ The pricing table covers 14 account options across the Perps market. Prices show
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Signature | $5K | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $10K | $98 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $25K | $245 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $50K | $490 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $100K | $980 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $5K | $22 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $10K | $44 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $25K | $110 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $50K | $220 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $100K | $440 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Instant | $2.5K | $70 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $5K | $140 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $10K | $280 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $25K | $700 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Signature | $5K | $49 | $36.75 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Signature | $10K | $98 | $73.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Signature | $25K | $245 | $183.75 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Signature | $50K | $490 | $367.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Signature | $100K | $980 | $735 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Booster | $5K | $22 | $16.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Booster | $10K | $44 | $33 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Booster | $25K | $110 | $82.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Booster | $50K | $220 | $165 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Booster | $100K | $440 | $330 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Instant | $2.5K | $70 | $52.50 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
+| Instant | $5K | $140 | $105 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
+| Instant | $10K | $280 | $210 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
+| Instant | $25K | $700 | $525 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
 
 ### CoinProp evaluation rules by program
 
@@ -47,4 +50,5 @@ The pricing table covers 14 account options across the Perps market. Prices show
 
 ## CoinProp active promotions & deal ledger
 
-- Full CoinProp campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/coinprop/ (markdown mirror: https://propfirmdiscount.com/deals/coinprop/md)
+- Latest live campaign: [CoinProp Up to 25% Off Signature and Booster in December](https://propfirmdiscount.com/deals/coinprop/coinprop-december-25-off-signature-booster/) — 25% Off (ends: 2026-12-31)
+- Full CoinProp campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/coinprop/ (markdown mirror: https://propfirmdiscount.com/deals/coinprop/md)

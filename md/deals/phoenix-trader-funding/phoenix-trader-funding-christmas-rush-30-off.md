@@ -1,13 +1,13 @@
 # Phoenix Trader Funding Christmas Rush 30% Off (code PFD)
 
-Phoenix Trader Funding is offering 30% off — discount code **PFD**.
+Phoenix Trader Funding was offering 30% off — discount code **PFD**.
 
 > Phoenix Trader Funding discount code PFD, verified 15 Dec 2026, takes 30% Off new Classic, Daily and Spark challenges with Christmas Rush entry.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-15
-- Deal ends: 2026-12-24
+- Deal ends: 2026-12-24 (ended)
 - Prop firm: Phoenix Trader Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/
 - Deals hub: https://propfirmdiscount.com/deals/phoenix-trader-funding/
@@ -18,15 +18,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/phoenixtraderfunding
 - Deal url: https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/
 
-## Estimated checkout fees with this 30% off deal (Classic)
-
-| Account Size | Regular Fee | Est. Deal Price (-30%) | Code |
-|---|---|---|---|
-| $25K | $89 | **$62.30** | PFD |
-| $50K | $128 | **$89.60** | PFD |
-| $100K | $269 | **$188.30** | PFD |
-
-*Sample regular vs. discounted fees for Phoenix Trader Funding; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/phoenixtraderfunding.*
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (30% off eligible Phoenix Trader Funding challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/phoenixtraderfunding.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

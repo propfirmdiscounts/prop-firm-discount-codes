@@ -54,5 +54,4 @@ The pricing table covers 15 account options across the Forex/CFD market. Prices 
 
 ## AudaCity Capital active promotions & deal ledger
 
-- Latest live campaign: [AudaCity Capital Christmas 20% Off Free Account](https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-christmas-20-off-free-second-account/) — 20% Off (ends: 2026-12-24)
 - Full AudaCity Capital campaign history (42 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/audacity-capital-funded/ (markdown mirror: https://propfirmdiscount.com/deals/audacity-capital-funded/md)

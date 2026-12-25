@@ -68,5 +68,4 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 ## Funded Trading Plus active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (20% off) — claim at https://propfirmdiscount.com/go/fundedtradingplus
-- Latest live campaign: [Funded Trading Plus 40% Off Festive Flash Sale](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/) — 40% Off (ends: Limited time)
 - Full Funded Trading Plus campaign history (71 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-trading-plus/ (markdown mirror: https://propfirmdiscount.com/deals/funded-trading-plus/md)

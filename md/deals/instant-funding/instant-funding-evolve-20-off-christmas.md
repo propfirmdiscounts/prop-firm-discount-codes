@@ -38,8 +38,8 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [Instant Funding 40% Off Festive Final Ticket](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/) | Christmas | 40% Off | 2026-12-24 |
-| [Instant Funding 20% Off PNPL Step 2 Activation](https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/) | Christmas | 20% Off | 2026-12-24 |
+| [Instant Funding 40% Off Festive Final Ticket](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/) | Christmas | 40% Off | 2026-12-24 (ended) |
+| [Instant Funding 20% Off PNPL Step 2 Activation](https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/) | Christmas | 20% Off | 2026-12-24 (ended) |
 | [Instant Funding Micro Pro and Lite 40% Off](https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/) | - | 40% Off | Ended |
 | [Instant Funding Festive: Double PlusPoints Every Order](https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/) | Flash Sale | doubles PlusPoints | 2026-12-15 04:00 (ended) |
 | [Instant Funding Festive: 35% Off One-Phase Pro](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) | Flash Sale | 35% Off | 2026-12-13 (ended) |

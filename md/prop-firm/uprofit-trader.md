@@ -5,9 +5,9 @@
 Futures traders weighing a subscription model can use this UProfit Trader profile to compare Day Soft, Day Flex and the Legacy Program, with company information, contact details, trader reviews and regular monthly fees by account type and size. Per-plan drawdown, consistency, profit split and payout rules, including the daily-lockout structure, show what each subscription tier demands before a funded account is reached. Check the separate UProfit Trader deals page for whether anything is currently tracked.
 
 - Prop firm: UProfit Trader
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/uprofit-trader
-- Deal last verified: none yet
+- Deal last verified: 2026-12-25
 - Official web: uprofit.com
 - Market type: Futures
 - Firm overview page: https://propfirmdiscount.com/prop-firm/uprofit-trader/
@@ -21,18 +21,18 @@ The pricing table covers 12 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Day Soft | $10K | $49 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Day Soft | $50K | $130 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Day Soft | $100K | $193 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Day Soft | $150K | $327 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Day Flex | $10K | $65 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Day Flex | $50K | $147 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Day Flex | $100K | $227 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Day Flex | $150K | $377 | - | - | No code required — discount via link | Monthly subscription. No Activation Fee. |
-| Legacy Program | $9K | $89 | - | - | No code required — discount via link | Monthly subscription. |
-| Legacy Program | $50K | $160 | - | - | No code required — discount via link | Monthly subscription. |
-| Legacy Program | $100K | $315 | - | - | No code required — discount via link | Monthly subscription. |
-| Legacy Program | $200K | $580 | - | - | No code required — discount via link | Monthly subscription. |
+| Day Soft | $10K | $49 | $19.60 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Soft | $50K | $130 | $52 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Soft | $100K | $193 | $77.20 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Soft | $150K | $327 | $130.80 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $10K | $65 | $26 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $50K | $147 | $58.80 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $100K | $227 | $90.80 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Day Flex | $150K | $377 | $150.80 | 60% off | No code required — discount via link | Monthly subscription. No Activation Fee. |
+| Legacy Program | $9K | $89 | $35.60 | 60% off | No code required — discount via link | Monthly subscription. |
+| Legacy Program | $50K | $160 | $64 | 60% off | No code required — discount via link | Monthly subscription. |
+| Legacy Program | $100K | $315 | $126 | 60% off | No code required — discount via link | Monthly subscription. |
+| Legacy Program | $200K | $580 | $232 | 60% off | No code required — discount via link | Monthly subscription. |
 
 ### UProfit Trader evaluation rules by program
 
@@ -48,4 +48,5 @@ The pricing table covers 12 account options across the Futures market. Prices sh
 
 ## UProfit Trader active promotions & deal ledger
 
-- Full UProfit Trader campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/uprofit-trader/ (markdown mirror: https://propfirmdiscount.com/deals/uprofit-trader/md)
+- Latest live campaign: [UProfit Trader Christmas 60% Off First Month DAY 2.0](https://propfirmdiscount.com/deals/uprofit-trader/uprofit-trader-christmas-60-off-first-month-day-2/) — 60% Off (ends: Limited time)
+- Full UProfit Trader campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/uprofit-trader/ (markdown mirror: https://propfirmdiscount.com/deals/uprofit-trader/md)

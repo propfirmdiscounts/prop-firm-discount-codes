@@ -1,6 +1,6 @@
 # Phidias Propfirm Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Phidias Propfirm Discount Code (checked 2026-12-11):** Enter standing code **PFD** at checkout for **up to 80% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phidiaspropfirm.
+> **Verified Phidias Propfirm Discount Code (checked 2026-12-24):** Enter standing code **PFD** at checkout for **up to 80% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phidiaspropfirm.
 
 Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with company information, trader reviews and regular challenge fees by account type and size. Express to Live, Fundamental and Premium evaluations each carry their own profit target, drawdown, holding and payout terms, and the Advent Edition challenge sits in the same table, helping futures traders compare entry fee against the rules governing each route. Current deals and discount codes are listed on the separate Phidias Propfirm deals page.
 
@@ -10,7 +10,7 @@ Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with comp
 - Discount: up to 80% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/phidiaspropfirm
-- Deal last verified: 2026-12-11
+- Deal last verified: 2026-12-24
 - Trustpilot score: 2.9/5 (348 reviews)
 - Official web: phidiaspropfirm.com
 - Address: Gibraltar
@@ -56,4 +56,5 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 ## Phidias Propfirm active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (up to 80% off) — claim at https://propfirmdiscount.com/go/phidiaspropfirm
-- Full Phidias Propfirm campaign history (45 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/phidias-propfirm/ (markdown mirror: https://propfirmdiscount.com/deals/phidias-propfirm/md)
+- Latest live campaign: [Phidias Propfirm Christmas Up to 80% Off 25K for $69 (code PFD)](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/) — 80% Off (ends: 2026-12-31)
+- Full Phidias Propfirm campaign history (46 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/phidias-propfirm/ (markdown mirror: https://propfirmdiscount.com/deals/phidias-propfirm/md)

@@ -109,5 +109,4 @@ The pricing table covers 49 account options across Forex/CFD and Crypto markets.
 ## FXIFY active promotions & deal ledger
 
 - Evergreen standing code: **FXIFY2WRIVW** (10% off) — claim at https://propfirmdiscount.com/go/fxify
-- Latest live campaign: [FXIFY Giveaway: 3 Winners Get $25K Accounts](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) — 3 x $25K (ends: 2026-12-24)
 - Full FXIFY campaign history (46 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fxify/ (markdown mirror: https://propfirmdiscount.com/deals/fxify/md)
