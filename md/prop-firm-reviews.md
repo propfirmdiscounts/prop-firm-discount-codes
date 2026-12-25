@@ -58,7 +58,7 @@
 | 52 | Propr | 4.2 | 72 | - | - | https://propfirmdiscount.com/go/propr | https://propfirmdiscount.com/prop-firm/propr/ |
 | 53 | FX2 Funding | 4.1 | 427 | - | - | https://propfirmdiscount.com/go/fx2funding | https://propfirmdiscount.com/prop-firm/fx2-funding/ |
 | 54 | HyroTrader | 4.1 | 289 | - | - | - | https://propfirmdiscount.com/prop-firm/hyrotrader/ |
-| 55 | CoinProp | 4.1 | 28 | - | - | https://propfirmdiscount.com/go/coinprop | https://propfirmdiscount.com/prop-firm/coinprop/ |
+| 55 | CoinProp | 4.1 | 28 | PFD | 15% | https://propfirmdiscount.com/go/coinprop | https://propfirmdiscount.com/prop-firm/coinprop/ |
 | 56 | Finotive Futures | 4.1 | 18 | PFDC1 | 25% | https://propfirmdiscount.com/go/finotivefutures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
 | 57 | Funded Elite | 4 | 752 | AFF1864062 | 10% | https://propfirmdiscount.com/go/fundedelite | https://propfirmdiscount.com/prop-firm/funded-elite/ |
 | 58 | ThinkCapital | 4 | 599 | PFD | 50% | https://propfirmdiscount.com/go/thinkcapital | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
@@ -115,7 +115,7 @@
 | 109 | Instant Funding | 2.8 | 4380 | PFD | 20% | https://propfirmdiscount.com/go/instantfunding | https://propfirmdiscount.com/prop-firm/instant-funding/ |
 | 110 | Atmos Funded | 2.8 | 373 | - | - | https://propfirmdiscount.com/go/atmosfunded | https://propfirmdiscount.com/prop-firm/atmos-funded/ |
 | 111 | Dominion Funding | 2.8 | 297 | PFD5PC | 5% | https://propfirmdiscount.com/go/dominionfunding | https://propfirmdiscount.com/prop-firm/dominion-funding/ |
-| 112 | Blue Guardian | 2.7 | 2183 | PFD | 40% | https://propfirmdiscount.com/go/blueguardian | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
+| 112 | Blue Guardian | 2.7 | 2183 | PFD | 50% | https://propfirmdiscount.com/go/blueguardian | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
 | 113 | FunderPro | 2.6 | 1590 | - | - | https://propfirmdiscount.com/go/funderpro | https://propfirmdiscount.com/prop-firm/funderpro/ |
 | 114 | Upcomers | 2.6 | 620 | - | - | https://propfirmdiscount.com/go/upcomers | https://propfirmdiscount.com/prop-firm/upcomers/ |
 | 115 | CK PropFirm | 2.6 | 411 | - | - | https://propfirmdiscount.com/go/ckcapital | https://propfirmdiscount.com/prop-firm/ckcapital/ |

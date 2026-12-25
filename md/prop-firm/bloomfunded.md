@@ -5,9 +5,9 @@
 BloomFunded is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: BloomFunded
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bloomfunded
-- Deal last verified: none yet
+- Deal last verified: 2026-12-24
 - Official web: bloomfunded.com
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/bloomfunded/
@@ -21,14 +21,14 @@ The pricing table covers 8 account options across the Forex/CFD market. Prices s
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 1-Step | $5K | $75 | - | - | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 1-Step | $10K | $150 | - | - | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 1-Step | $25K | $220 | - | - | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
-| 2-Step | $5K | $59 | - | - | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 2-Step | $10K | $95 | - | - | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 2-Step | $25K | $169 | - | - | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
-| Instant | $5K | $125 | - | - | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
-| Instant | $10K | $200 | - | - | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
+| 1-Step | $5K | $75 | $56.25 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 1-Step | $10K | $150 | $112.50 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 1-Step | $25K | $220 | $165 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
+| 2-Step | $5K | $59 | $44.25 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 2-Step | $10K | $95 | $71.25 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 2-Step | $25K | $169 | $126.75 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
+| Instant | $5K | $125 | $93.75 | 25% off | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
+| Instant | $10K | $200 | $150 | 25% off | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
 
 ### BloomFunded evaluation rules by program
 
@@ -41,4 +41,5 @@ The pricing table covers 8 account options across the Forex/CFD market. Prices s
 
 ## BloomFunded active promotions & deal ledger
 
-- Full BloomFunded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bloomfunded/ (markdown mirror: https://propfirmdiscount.com/deals/bloomfunded/md)
+- Latest live campaign: [BloomFunded Christmas Flash Sale 25% Off Challenges](https://propfirmdiscount.com/deals/bloomfunded/bloomfunded-christmas-flash-sale-25-off-1-step-2-step/) — 25% Off (ends: 2026-12-27)
+- Full BloomFunded campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bloomfunded/ (markdown mirror: https://propfirmdiscount.com/deals/bloomfunded/md)

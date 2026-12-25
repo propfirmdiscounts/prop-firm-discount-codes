@@ -5,9 +5,9 @@
 First Fund Club is a proprietary trading firm offering Forex/CFD, Stocks, Crypto, Predictions funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: First Fund Club
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/first-fund-club
-- Deal last verified: none yet
+- Deal last verified: 2026-12-25
 - Official web: 1fundclub.com
 - Market type: Forex/CFD, Stocks, Crypto, Predictions
 - Firm overview page: https://propfirmdiscount.com/prop-firm/first-fund-club/
@@ -21,35 +21,35 @@ The pricing table covers 29 account options across Forex/CFD, Stocks, Crypto and
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | FX One Step | $10K | $129 | - | - | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
-| Forex/CFD | FX One Step | $25K | $299 | - | - | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
-| Forex/CFD | FX One Step | $50K | $599 | - | - | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
-| Forex/CFD | FX One Step | $100K | $1,299 | - | - | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
-| Forex/CFD | FX One Step | $200K | $2,499 | - | - | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
-| Forex/CFD | FX Two Step | $10K | $149 | - | - | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
-| Forex/CFD | FX Two Step | $25K | $329 | - | - | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
-| Forex/CFD | FX Two Step | $50K | $449 | - | - | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
-| Forex/CFD | FX Two Step | $100K | $769 | - | - | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
-| Forex/CFD | FX Two Step | $200K | $1,449 | - | - | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
-| Stocks | Equities-S2 | $10K | $89 | - | - | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
-| Stocks | Equities-S2 | $25K | $199 | - | - | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
-| Stocks | Equities-S2 | $50K | $399 | - | - | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
-| Stocks | Equities-S2 | $100K | $899 | - | - | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
-| Stocks | Equities-S2 | $200K | $1,999 | - | - | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
-| Crypto | Crypto One Step | $10K | $129 | - | - | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
-| Crypto | Crypto One Step | $25K | $339 | - | - | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
-| Crypto | Crypto One Step | $50K | $699 | - | - | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
-| Crypto | Crypto One Step | $100K | $1,519 | - | - | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
-| Crypto | Crypto One Step | $200K | $3,119 | - | - | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
-| Crypto | Crypto Two Step | $10K | $109 | - | - | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
-| Crypto | Crypto Two Step | $25K | $279 | - | - | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
-| Crypto | Crypto Two Step | $50K | $559 | - | - | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
-| Crypto | Crypto Two Step | $100K | $1,299 | - | - | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
-| Crypto | Crypto Two Step | $200K | $2,899 | - | - | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
-| Predictions | Prediction | $10K | $130 | - | - | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
-| Predictions | Prediction | $25K | $349 | - | - | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
-| Predictions | Prediction | $50K | $699 | - | - | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
-| Predictions | Prediction | $100K | $1,399 | - | - | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
+| Forex/CFD | FX One Step | $10K | $129 | $77.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
+| Forex/CFD | FX One Step | $25K | $299 | $179.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
+| Forex/CFD | FX One Step | $50K | $599 | $359.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
+| Forex/CFD | FX One Step | $100K | $1,299 | $779.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
+| Forex/CFD | FX One Step | $200K | $2,499 | $1,499.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard FX One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX One Step, no add-ons |
+| Forex/CFD | FX Two Step | $10K | $149 | $89.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
+| Forex/CFD | FX Two Step | $25K | $329 | $197.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
+| Forex/CFD | FX Two Step | $50K | $449 | $269.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
+| Forex/CFD | FX Two Step | $100K | $769 | $461.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
+| Forex/CFD | FX Two Step | $200K | $1,449 | $869.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard FX Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard FX Two Step, no add-ons |
+| Stocks | Equities-S2 | $10K | $89 | $53.40 | 40% off | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
+| Stocks | Equities-S2 | $25K | $199 | $119.40 | 40% off | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
+| Stocks | Equities-S2 | $50K | $399 | $239.40 | 40% off | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
+| Stocks | Equities-S2 | $100K | $899 | $539.40 | 40% off | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
+| Stocks | Equities-S2 | $200K | $1,999 | $1,199.40 | 40% off | No code required — discount via link | 1-Stage · Default variant: standard Equities-S2, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Equities-S2, no add-ons |
+| Crypto | Crypto One Step | $10K | $129 | $77.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
+| Crypto | Crypto One Step | $25K | $339 | $203.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
+| Crypto | Crypto One Step | $50K | $699 | $419.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
+| Crypto | Crypto One Step | $100K | $1,519 | $911.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
+| Crypto | Crypto One Step | $200K | $3,119 | $1,871.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Crypto One Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto One Step, no add-ons |
+| Crypto | Crypto Two Step | $10K | $109 | $65.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
+| Crypto | Crypto Two Step | $25K | $279 | $167.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
+| Crypto | Crypto Two Step | $50K | $559 | $335.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
+| Crypto | Crypto Two Step | $100K | $1,299 | $779.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
+| Crypto | Crypto Two Step | $200K | $2,899 | $1,739.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Crypto Two Step, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Crypto Two Step, no add-ons |
+| Predictions | Prediction | $10K | $130 | $78 | 40% off | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
+| Predictions | Prediction | $25K | $349 | $209.40 | 40% off | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
+| Predictions | Prediction | $50K | $699 | $419.40 | 40% off | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
+| Predictions | Prediction | $100K | $1,399 | $839.40 | 40% off | No code required — discount via link | Prediction markets · Default variant: standard Prediction, no add-ons · Optional add-ons configurable at checkout · Default variant: standard Prediction, no add-ons |
 
 ### First Fund Club evaluation rules by program
 
@@ -68,4 +68,5 @@ The pricing table covers 29 account options across Forex/CFD, Stocks, Crypto and
 
 ## First Fund Club active promotions & deal ledger
 
-- Full First Fund Club campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/first-fund-club/ (markdown mirror: https://propfirmdiscount.com/deals/first-fund-club/md)
+- Latest live campaign: [First Fund Club 40% Off Christmas Challenge Discount Code](https://propfirmdiscount.com/deals/first-fund-club/first-fund-club-40-off-christmas-challenges/) — 40% Off (ends: 2026-12-31)
+- Full First Fund Club campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/first-fund-club/ (markdown mirror: https://propfirmdiscount.com/deals/first-fund-club/md)

@@ -441,21 +441,21 @@
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14192,
-            "title": "Miracle 6, 20% Off New Customers",
+            "deal_id": 14235,
+            "title": "Miracle 7, Second CFD Account Free",
             "offer_type": "coupon",
-            "discount_value": "20%",
+            "discount_value": "Buy One Get One Free",
             "scope": [
-                "All Plans Including Us, Maximum Allocation Applies, Us Prices May Vary"
+                "Cfd Accounts, Stellar 2-Step, 1-Step, Lite And Instant, All Users Globally Including Us"
             ],
-            "date_published": "2026-12-24",
-            "date_exp": "2026-12-25",
+            "date_published": "2026-12-25",
+            "date_exp": "2026-12-26",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/"
+            "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/"
         },
         "deal_count": {
-            "total": 44,
-            "this_year": 32,
+            "total": 45,
+            "this_year": 33,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundednext",
@@ -557,7 +557,7 @@
                 "$25K To $400K Challenges, Free Retry, 90% Profit Split, 20 Spots, Maximum 3 Per Trader, Christmas"
             ],
             "date_published": "2026-12-24",
-            "date_exp": "2026-12-25 08:59",
+            "date_exp": "2026-12-25 08:59 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/"
         },
@@ -801,21 +801,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13843,
-            "title": "Pro Prime Trio At Christmas Pricing",
+            "deal_id": 14236,
+            "title": "Christmas Flash, 60% Off Plus 3 Accounts",
             "offer_type": "coupon",
-            "discount_value": "50%",
+            "discount_value": "60%",
             "scope": [
-                "$200K 2-Step Pro Prime Three-Account Bundle"
+                "Instant, 1-Step And 2-Step Accounts From 5K To 200K"
             ],
-            "date_published": "2026-12-14",
-            "date_exp": "Ended",
+            "date_published": "2026-12-25",
+            "date_exp": "2026-12-26",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/"
+            "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/"
         },
         "deal_count": {
-            "total": 46,
-            "this_year": 33,
+            "total": 47,
+            "this_year": 34,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundingyourtrades",
@@ -831,27 +831,27 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "40%",
+        "discount": "50%",
         "discount_up_to": 0,
         "is_global": 1,
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14187,
-            "title": "Day 11 Elite 25K, 50% Off",
+            "deal_id": 14234,
+            "title": "Day 12 Finale, 50% Off Bundle",
             "offer_type": "coupon",
             "discount_value": "50%",
             "scope": [
-                "Elite 25K Account Day 11; Giveaway 5 X $25K Futures Zero And 5 X $10K Cfd 2 Step"
+                "Elite 50K 5 For $463.34, Reserve 50K 5 For $413.34, Plus Day 12 Giveaway"
             ],
-            "date_published": "2026-12-24",
-            "date_exp": "2026-12-24 (ended)",
+            "date_published": "2026-12-25",
+            "date_exp": "2026-12-25",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-11-elite-25k-50-off/"
+            "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/"
         },
         "deal_count": {
-            "total": 47,
-            "this_year": 37,
+            "total": 48,
+            "this_year": 38,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/blueguardian",
@@ -1341,21 +1341,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13515,
-            "title": "30% Off Every Account This Black Friday",
+            "deal_id": 14238,
+            "title": "Santa's Secret, 33% Off Accounts",
             "offer_type": "coupon",
-            "discount_value": "30%",
+            "discount_value": "33%",
             "scope": [
                 "All Accounts"
             ],
-            "date_published": "2026-11-28",
-            "date_exp": "2026-11-30 (ended)",
-            "event": "Black Friday",
-            "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/"
+            "date_published": "2026-12-25",
+            "date_exp": "2026-12-25",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/"
         },
         "deal_count": {
-            "total": 31,
-            "this_year": 31,
+            "total": 32,
+            "this_year": 32,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/wemastertrade",
@@ -1780,5 +1780,41 @@
         "deals_url": "https://propfirmdiscount.com/deals/tradovault/",
         "description": "Perpetuals and futures traders can compare TradoVault here through company information, contact details, trader reviews and regular challenge fees by market, account type and size for its 1-Step, 2-Step and Futures evaluations, with profit target, drawdown, profit split and payout rules per plan. TradoVault is a perpetual-futures prop firm with 1-Step, 2-Step and Futures-Style challenges, static drawdown, no consistency rule, and USDT payouts. Check the separate TradoVault deals page for whether anything is currently tracked.",
         "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/12/tradovault-logo.jpg"
+    },
+    {
+        "prop_firm": "CoinProp",
+        "slug": "coinprop",
+        "code": "PFD",
+        "discount": "15%",
+        "discount_up_to": 0,
+        "is_global": 0,
+        "market_type": "Perps",
+        "validity": "standing",
+        "last_deal": {
+            "deal_id": 14237,
+            "title": "Christmas, 35% Off Signature",
+            "offer_type": "coupon",
+            "discount_value": "35%",
+            "scope": [
+                "Signature And Booster Evaluations"
+            ],
+            "date_published": "2026-12-25",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/coinprop/coinprop-christmas-35-off-signature-20-off-booster/"
+        },
+        "deal_count": {
+            "total": 2,
+            "this_year": 2,
+            "year": 2026
+        },
+        "activation_link": "https://propfirmdiscount.com/go/coinprop",
+        "archive_url": "https://propfirmdiscount.com/prop-firm/coinprop/",
+        "deals_url": "https://propfirmdiscount.com/deals/coinprop/",
+        "trustpilot_score": 4.1,
+        "trustpilot_reviews": 28,
+        "trustpilot_url": "https://www.trustpilot.com/review/coinprop.io",
+        "description": "CoinProp is a modern prop firm built for crypto traders. Trade in realistic simulated markets with no personal risk, industry-leading data and charts, and fair evaluations. Pass the program and earn up to $400K funded accounts with 95% profit splits and fast payouts every 5 days.",
+        "logo": "https://propfirmdiscount.com/wp-content/uploads/2026/12/CoinProp-logo-2.jpg"
     }
 ]

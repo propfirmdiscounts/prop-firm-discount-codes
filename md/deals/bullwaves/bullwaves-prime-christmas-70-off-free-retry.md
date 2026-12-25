@@ -1,36 +1,23 @@
 # Bullwaves Prime Christmas 70% Off $25K-$400K Challenges
 
-Bullwaves Prime is offering 70% off.
+Bullwaves Prime was offering 70% off.
 
 > Bullwaves Prime Christmas offer cuts $25K to $400K challenges by 70% Off with a free retry and 90% split, checked on 24 Dec 2026, ending 25 December 2026.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-24
-- Deal ends: 2026-12-25 08:59
+- Deal ends: 2026-12-25 08:59 (ended)
 - Prop firm: Bullwaves Prime
 - Firm page: https://propfirmdiscount.com/prop-firm/bullwaves/
 - Deals hub: https://propfirmdiscount.com/deals/bullwaves/
 - Summary: Bullwaves Prime Christmas pricing cuts $25K to $400K challenge fees by 70% Off with a free retry, checked on 24 Dec 2026, ending 25 December 2026, with exclusive code PFD (10% Off) separate.
 - Discount: 70% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: $25K to $400K challenges, free retry, 90% profit split, 20 spots, maximum 3 per trader, Christmas
 - Claim discount url: https://propfirmdiscount.com/go/bullwaves
 - Deal url: https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/
 
-## Estimated checkout fees with this 70% off deal (1 Step)
-
-| Account Size | Regular Fee | Est. Deal Price (-70%) | Code |
-|---|---|---|---|
-| $10K | $149 | **$44.70** | Show Code on Deal Page |
-| $25K | $329 | **$98.70** | Show Code on Deal Page |
-| $50K | $449 | **$134.70** | Show Code on Deal Page |
-| $100K | $649 | **$194.70** | Show Code on Deal Page |
-| $200K | $1,199 | **$359.70** | Show Code on Deal Page |
-
-*Sample regular vs. discounted fees for Bullwaves Prime; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/bullwaves.*
-
-Apply standing code **PFD** at checkout for 10% off any Bullwaves Prime challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/bullwaves.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (10% off eligible Bullwaves Prime challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/bullwaves.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

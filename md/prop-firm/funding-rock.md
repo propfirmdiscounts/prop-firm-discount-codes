@@ -5,9 +5,9 @@
 Funding Rock's payment structures set it apart, and this profile explains them alongside company information, contact details and trader reviews. Regular fees by account type and size cover Pay After You Pass, Instant, 1-Step and 2-Step Challenges and the Kokuyō route, with drawdown, consistency and payout rules framing the total commitment. Any deal history sits on the separate Funding Rock deals page.
 
 - Prop firm: Funding Rock
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingrock
-- Deal last verified: none yet
+- Deal last verified: 2026-12-25
 - Official web: fundingrock.com
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funding-rock/
@@ -21,28 +21,28 @@ The pricing table covers 22 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Pay After You Pass | $10K | $105 | - | - | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $100 after you pass |
-| Pay After You Pass | $25K | $185 | - | - | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $180 after you pass |
-| Pay After You Pass | $50K | $305 | - | - | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $300 after you pass |
-| Pay After You Pass | $100K | $505 | - | - | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $500 after you pass |
-| Pay After You Pass | $200K | $1,004 | - | - | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $999 after you pass |
-| Instant | $5K | $70 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $10K | $120 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $25K | $200 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $50K | $350 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $100K | $600 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $200K | $1,100 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $5K | $50 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $10K | $80 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $25K | $155 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $50K | $270 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $100K | $450 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $5K | $40 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $10K | $60 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $25K | $120 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $50K | $210 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $100K | $350 | - | - | No code required — discount via link | One-Time Payment |
-| Kokuyō | $200K | $200 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Pay After You Pass | $10K | $105 | $73.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $100 after you pass |
+| Pay After You Pass | $25K | $185 | $129.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $180 after you pass |
+| Pay After You Pass | $50K | $305 | $213.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $300 after you pass |
+| Pay After You Pass | $100K | $505 | $353.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $500 after you pass |
+| Pay After You Pass | $200K | $1,004 | $702.80 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $999 after you pass |
+| Instant | $5K | $70 | $49 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $10K | $120 | $84 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $25K | $200 | $140 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $50K | $350 | $245 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $100K | $600 | $420 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $200K | $1,100 | $770 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $5K | $50 | $35 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $10K | $80 | $56 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $25K | $155 | $108.50 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $50K | $270 | $189 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $100K | $450 | $315 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $5K | $40 | $28 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $10K | $60 | $42 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $25K | $120 | $84 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $50K | $210 | $147 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $100K | $350 | $245 | 30% off | No code required — discount via link | One-Time Payment |
+| Kokuyō | $200K | $200 | $140 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
 
 ### Funding Rock evaluation rules by program
 
@@ -63,4 +63,5 @@ The pricing table covers 22 account options across the Forex/CFD market. Prices 
 
 ## Funding Rock active promotions & deal ledger
 
-- Full Funding Rock campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funding-rock/ (markdown mirror: https://propfirmdiscount.com/deals/funding-rock/md)
+- Latest live campaign: [Funding Rock 30% Off Prime Challenge Christmas Deal](https://propfirmdiscount.com/deals/funding-rock/funding-rock-30-off-prime-christmas-challenge/) — 30% Off (ends: Limited time)
+- Full Funding Rock campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funding-rock/ (markdown mirror: https://propfirmdiscount.com/deals/funding-rock/md)

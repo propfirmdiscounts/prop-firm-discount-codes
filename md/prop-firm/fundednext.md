@@ -1,6 +1,6 @@
 # FundedNext Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified FundedNext Discount Code (checked 2026-12-24):** Enter standing code **PFDC** at checkout for **up to 20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundednext.
+> **Verified FundedNext Discount Code (checked 2026-12-25):** Enter standing code **PFDC** at checkout for **up to 20% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundednext.
 
 Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 
@@ -10,7 +10,7 @@ Model choice is the organising idea of this FundedNext profile: company informat
 - Discount: up to 20% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundednext
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-25
 - Trustpilot score: 4.5/5 (87306 reviews)
 - Official web: fundednext.com
 - Email: support@fundednext.com
@@ -93,5 +93,5 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 ## FundedNext active promotions & deal ledger
 
 - Evergreen standing code: **PFDC** (up to 20% off) — claim at https://propfirmdiscount.com/go/fundednext
-- Latest live campaign: [FundedNext Miracle 6: 20% Off New, 15% Off Existing](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/) — 20% Off (ends: 2026-12-25)
-- Full FundedNext campaign history (44 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundednext/ (markdown mirror: https://propfirmdiscount.com/deals/fundednext/md)
+- Latest live campaign: [FundedNext Miracle 7 CFD BOGO, Second Account Free](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/) — Buy One Get One Free (ends: 2026-12-26)
+- Full FundedNext campaign history (45 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundednext/ (markdown mirror: https://propfirmdiscount.com/deals/fundednext/md)

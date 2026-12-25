@@ -1,6 +1,6 @@
 # WeMasterTrade Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified WeMasterTrade Discount Code (checked 2026-11-28):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/wemastertrade.
+> **Verified WeMasterTrade Discount Code (checked 2026-12-25):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/wemastertrade.
 
 WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here with company information, contact details, trader reviews and regular fees by account size. The 1-Phase Challenge assesses traders before funding, while Instant Funding skips that stage, and both routes list profit target, drawdown, consistency, profit split and payout conditions for direct comparison. Current deals and discount codes are listed on the separate WeMasterTrade deals page.
 
@@ -10,7 +10,7 @@ WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here wit
 - Discount: 30% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/wemastertrade
-- Deal last verified: 2026-11-28
+- Deal last verified: 2026-12-25
 - Trustpilot score: 3.8/5 (2361 reviews)
 - Official web: wemastertrade.com
 - Email: support.wmt@wecopytrade.com
@@ -48,4 +48,5 @@ The pricing table covers 9 account options across the Forex/CFD market. Prices s
 ## WeMasterTrade active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (30% off) — claim at https://propfirmdiscount.com/go/wemastertrade
-- Full WeMasterTrade campaign history (31 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/wemastertrade/ (markdown mirror: https://propfirmdiscount.com/deals/wemastertrade/md)
+- Latest live campaign: [WeMasterTrade Christmas 33% Off All Accounts](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/) — 33% Off (ends: 2026-12-25)
+- Full WeMasterTrade campaign history (32 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/wemastertrade/ (markdown mirror: https://propfirmdiscount.com/deals/wemastertrade/md)

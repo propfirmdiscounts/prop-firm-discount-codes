@@ -2,12 +2,17 @@
 
 Find the latest **prop firm flash sales and active limited-time deals** in one place. Browse exclusive discounts on Forex, Futures, and Instant Funding challenges from leading proprietary trading firms. Discover special promotions, short-term price cuts, and time-sensitive offers before they expire. Check the latest deals below and find an offer that matches your trading needs.
 
-As of 2026-12-25, the biggest offers this month: 80% OFF at IQ Capital, 80% OFF at IQ Capital, and 75% OFF with code SANTA at PipFarm.
+As of 2026-12-25, the biggest offers this month: 80% OFF at IQ Capital, 75% OFF with code SANTA at PipFarm, and 65% OFF with code XMAS65 at FundedSquad.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | WeMasterTrade | WeMasterTrade Christmas 33% Off All Accounts | 33% OFF | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/ |
+| 2026-12-25 | Funding Your Trades | Funding Your Trades Christmas 60% Off Buy 1 Get 3 | 60% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/ |
+| 2026-12-25 | FundedNext | FundedNext Miracle 7 CFD BOGO, Second Account Free | Buy One Get One Free | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/ |
+| 2026-12-25 | Blue Guardian | Blue Guardian Day 12: 50% Off, 5th Account Free | 50% OFF | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/ |
+| 2026-12-25 | Ylos Trading | Ylos Trading Funded Reset From $99 Christmas Deal | From $99 | 2026-12-25 07:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/ylos-trading/ylos-trading-funded-reset-from-99-christmas/ |
 | 2026-12-25 | UProfit Trader | UProfit Trader Christmas 60% Off First Month DAY 2.0 | 60% OFF | Limited time | - | https://propfirmdiscount.com/deals/uprofit-trader/uprofit-trader-christmas-60-off-first-month-day-2/ |
 | 2026-12-24 | FundedSquad | FundedSquad Discount Code 65% Off Christmas BOGO Deal | 65% OFF | 2026-12-26 | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-65-off-every-model-bogo/ |
 | 2026-12-24 | PipFarm | PipFarm Discount Code: 75% Off Everything Christmas | 75% OFF | 2026-12-26 07:00 | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/ |
@@ -17,6 +22,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Zero Free Second | Buy 1 Get 1 Free | 2026-12-26 | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero-2/ |
 | 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Zero Free Second | Buy 1 Get 1 Free | 2026-12-26 | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero/ |
 | 2026-12-24 | IQ Capital | IQ Capital Advent Dec 24: 80% Off, 4th Free | 80% OFF | 2026-12-24 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/ |
+| 2026-12-24 | BloomFunded | BloomFunded Christmas Flash Sale 25% Off Challenges | 25% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/bloomfunded/bloomfunded-christmas-flash-sale-25-off-1-step-2-step/ |
 | 2026-12-24 | Mubite | Mubite Nitro 50% Off Christmas Flash Sale $9.99 Start | 50% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/mubite/mubite-nitro-christmas-flash-sale-50-off-999-start/ |
 | 2026-12-23 | Lark Funding | Lark Funding Competition Entry $7 and $5K Pool | $7 Competition Entry | Limited time | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-competition-entry-7-5k-pool/ |
 | 2026-12-23 | City Traders Imperium (CTI) | City Traders Imperium Day 23 30% Off 1-Step $100K | 30% OFF | 2026-12-24 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-23-30-off-1-step-100k/ |
@@ -32,12 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-22 | IQ Capital | IQ Capital Christmas 80% Off Instant Advent Deal | 80% OFF | 2026-12-22 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/ |
 | 2026-12-22 | Bullwaves Prime | Bullwaves Prime Christmas 40% Off Free Account | 40% OFF | 2026-12-23 08:59 (ended) | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/ |
 | 2026-12-22 | Tradeify | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 (ended) | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
-| 2026-12-22 | Alpha Capital Group | Alpha Capital Group Door 22 Christmas 30% Off Direct | 30% OFF | 2026-12-23 (ended) | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-22-christmas-30-off-direct/ |
-| 2026-12-22 | PipFarm | PipFarm $10K Instant $13 Christmas 89% Off | Only $13 | 2026-12-24 (ended) | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/ |
-| 2026-12-22 | Topstep | Topstep SantaDOM $500 Challenges for 50 Winners | $500 Challenges x 50 | Limited time | No Code Required | https://propfirmdiscount.com/deals/topstep/topstep-santadom-500-challenges-50-predictions/ |
-| 2026-12-21 | FundedNext | FundedNext Christmas 200% Passing Reward CFD | 200% OFF | 2026-12-23 (ended) | - | https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/ |
-| 2026-12-21 | FundedNext | FundedNext Miracle 3 Buy 1 Stellar Get 1 Free | Buy 1 Get 1 | 2026-12-22 (ended) | - | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/ |
-| 2026-12-21 | Blue Guardian | Blue Guardian Day 8 Christmas Resets 50% Off (code PFD) | 50% OFF | 2026-12-21 (ended) | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-8-christmas-resets-50-off/ |
 
 ## About this archive
 

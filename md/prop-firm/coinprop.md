@@ -1,13 +1,16 @@
 # CoinProp Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Official CoinProp Registration & Active Offers:** https://propfirmdiscount.com/go/coinprop
+> **Verified CoinProp Discount Code (checked 2026-12-25):** Enter standing code **PFD** at checkout for **15% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/coinprop.
 
 CoinProp is a modern prop firm built for crypto traders. Trade in realistic simulated markets with no personal risk, industry-leading data and charts, and fair evaluations. Pass the program and earn up to $400K funded accounts with 95% profit splits and fast payouts every 5 days.
 
 - Prop firm: CoinProp
 - Status: Active Prop Firm
+- Standing discount code: PFD
+- Discount: 15% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/coinprop
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-25
 - Trustpilot score: 4.1/5 (28 reviews)
 - Official web: coinprop.io
 - Email: support@coinprop.io
@@ -15,29 +18,30 @@ CoinProp is a modern prop firm built for crypto traders. Trade in realistic simu
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/coinprop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/coinprop/ (markdown: https://propfirmdiscount.com/deals/coinprop/md)
+- JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
 ## CoinProp challenge pricing & trading rules
 
-Compare every CoinProp challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/coinprop.
+The CoinProp discount code PFD offers 15% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/coinprop.
 
-The pricing table covers 14 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 14 account options across the Perps market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Signature | $5K | $49 | $36.75 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $10K | $98 | $73.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $25K | $245 | $183.75 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $50K | $490 | $367.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Signature | $100K | $980 | $735 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $5K | $22 | $16.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $10K | $44 | $33 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $25K | $110 | $82.50 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $50K | $220 | $165 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Booster | $100K | $440 | $330 | 25% off | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Instant | $2.5K | $70 | $52.50 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $5K | $140 | $105 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $10K | $280 | $210 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $25K | $700 | $525 | 25% off | No code required — discount via link | Instant Funded · One-Time Payment |
+| Signature | $5K | $49 | $41.65 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $10K | $98 | $83.30 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $25K | $245 | $208.25 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $50K | $490 | $416.50 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $100K | $980 | $833 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $5K | $22 | $18.70 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $10K | $44 | $37.40 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $25K | $110 | $93.50 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $50K | $220 | $187 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $100K | $440 | $374 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Instant | $2.5K | $70 | $59.50 | 15% off | PFD | Instant Funded · One-Time Payment |
+| Instant | $5K | $140 | $119 | 15% off | PFD | Instant Funded · One-Time Payment |
+| Instant | $10K | $280 | $238 | 15% off | PFD | Instant Funded · One-Time Payment |
+| Instant | $25K | $700 | $595 | 15% off | PFD | Instant Funded · One-Time Payment |
 
 ### CoinProp evaluation rules by program
 
@@ -50,5 +54,6 @@ The pricing table covers 14 account options across the Perps market. Prices show
 
 ## CoinProp active promotions & deal ledger
 
-- Latest live campaign: [CoinProp Up to 25% Off Signature and Booster in December](https://propfirmdiscount.com/deals/coinprop/coinprop-december-25-off-signature-booster/) — 25% Off (ends: 2026-12-31)
-- Full CoinProp campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/coinprop/ (markdown mirror: https://propfirmdiscount.com/deals/coinprop/md)
+- Evergreen standing code: **PFD** (15% off) — claim at https://propfirmdiscount.com/go/coinprop
+- Latest live campaign: [CoinProp Christmas 35% Off Signature, 20% Booster](https://propfirmdiscount.com/deals/coinprop/coinprop-christmas-35-off-signature-20-off-booster/) — 35% Off (ends: Limited time)
+- Full CoinProp campaign history (2 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/coinprop/ (markdown mirror: https://propfirmdiscount.com/deals/coinprop/md)

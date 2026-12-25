@@ -64,5 +64,4 @@ The pricing table covers 23 account options across the Forex/CFD market. Prices 
 
 ## City Traders Imperium (CTI) active promotions & deal ledger
 
-- Latest live campaign: [City Traders Imperium 50% Off 1-Step $2.5K Christmas](https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-24-50-off-1-step-2-5k/) — 50% Off (ends: 2026-12-25 09:00)
 - Full City Traders Imperium (CTI) campaign history (73 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/city-traders-imperium/ (markdown mirror: https://propfirmdiscount.com/deals/city-traders-imperium/md)

@@ -5,9 +5,9 @@
 Day One Funded is a proprietary trading firm offering Forex/CFD, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Day One Funded
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/day-one-funded
-- Deal last verified: none yet
+- Deal last verified: 2026-12-22
 - Official web: dayonefunded.com
 - Market type: Forex/CFD, Futures
 - Firm overview page: https://propfirmdiscount.com/prop-firm/day-one-funded/
@@ -21,32 +21,32 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Genesis 2 Step | $5K | $25 | - | - | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
-| Forex/CFD | Genesis 2 Step | $10K | $50 | - | - | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
-| Forex/CFD | Genesis 2 Step | $25K | $125 | - | - | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
-| Forex/CFD | Genesis 2 Step | $50K | $225 | - | - | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
-| Forex/CFD | Genesis 2 Step | $100K | $450 | - | - | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
-| Forex/CFD | Genesis 2 Step | $150K | $899 | - | - | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
-| Forex/CFD | Genesis 1 Step | $5K | $35 | - | - | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
-| Forex/CFD | Genesis 1 Step | $10K | $75 | - | - | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
-| Forex/CFD | Genesis 1 Step | $25K | $190 | - | - | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
-| Forex/CFD | Genesis 1 Step | $50K | $375 | - | - | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
-| Forex/CFD | Genesis 1 Step | $100K | $750 | - | - | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
-| Forex/CFD | Genesis 1 Step | $200K | $959 | - | - | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
-| Forex/CFD | Genesis Instant | $5K | $200 | - | - | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
-| Forex/CFD | Genesis Instant | $10K | $400 | - | - | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
-| Forex/CFD | Genesis Instant | $25K | $1,125 | - | - | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
-| Forex/CFD | Genesis Instant | $50K | $2,500 | - | - | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
-| Forex/CFD | Genesis Instant | $100K | $5,000 | - | - | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
-| Futures | Express Account | $25K | $150 | - | - | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
-| Futures | Express Account | $50K | $170 | - | - | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
-| Futures | Express Account | $75K | $245 | - | - | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
-| Futures | Express Account | $100K | $330 | - | - | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
-| Futures | Express Account | $150K | $360 | - | - | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
-| Futures | Straight-to-Funded Account | $25K | $265 | - | - | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
-| Futures | Straight-to-Funded Account | $50K | $525 | - | - | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
-| Futures | Straight-to-Funded Account | $100K | $1,000 | - | - | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
-| Futures | Straight-to-Funded Account | $150K | $1,595 | - | - | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
+| Forex/CFD | Genesis 2 Step | $5K | $25 | $15 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
+| Forex/CFD | Genesis 2 Step | $10K | $50 | $30 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
+| Forex/CFD | Genesis 2 Step | $25K | $125 | $75 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
+| Forex/CFD | Genesis 2 Step | $50K | $225 | $135 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
+| Forex/CFD | Genesis 2 Step | $100K | $450 | $270 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
+| Forex/CFD | Genesis 2 Step | $150K | $899 | $539.40 | 40% off | No code required — discount via link | 2-Step · Default variant: standard Genesis 2 Step (only variant published) · Default variant: standard Genesis 2 Step |
+| Forex/CFD | Genesis 1 Step | $5K | $35 | $21 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
+| Forex/CFD | Genesis 1 Step | $10K | $75 | $45 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
+| Forex/CFD | Genesis 1 Step | $25K | $190 | $114 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
+| Forex/CFD | Genesis 1 Step | $50K | $375 | $225 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
+| Forex/CFD | Genesis 1 Step | $100K | $750 | $450 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
+| Forex/CFD | Genesis 1 Step | $200K | $959 | $575.40 | 40% off | No code required — discount via link | 1-Step · Default variant: standard Genesis 1 Step (only variant published) · Default variant: standard Genesis 1 Step |
+| Forex/CFD | Genesis Instant | $5K | $200 | $120 | 40% off | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
+| Forex/CFD | Genesis Instant | $10K | $400 | $240 | 40% off | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
+| Forex/CFD | Genesis Instant | $25K | $1,125 | $675 | 40% off | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
+| Forex/CFD | Genesis Instant | $50K | $2,500 | $1,500 | 40% off | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
+| Forex/CFD | Genesis Instant | $100K | $5,000 | $3,000 | 40% off | No code required — discount via link | Instant funded · Default variant: standard Genesis Instant (only variant published) · Default variant: standard Genesis Instant |
+| Futures | Express Account | $25K | $150 | $90 | 40% off | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
+| Futures | Express Account | $50K | $170 | $102 | 40% off | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
+| Futures | Express Account | $75K | $245 | $147 | 40% off | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
+| Futures | Express Account | $100K | $330 | $198 | 40% off | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
+| Futures | Express Account | $150K | $360 | $216 | 40% off | No code required — discount via link | Futures evaluation · Monthly fee · Default variant: standard Express Account (only variant published) · Monthly fee · Default variant: standard Express Account |
+| Futures | Straight-to-Funded Account | $25K | $265 | $159 | 40% off | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
+| Futures | Straight-to-Funded Account | $50K | $525 | $315 | 40% off | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
+| Futures | Straight-to-Funded Account | $100K | $1,000 | $600 | 40% off | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
+| Futures | Straight-to-Funded Account | $150K | $1,595 | $957 | 40% off | No code required — discount via link | No assessment · Funded from day one · Default variant: standard Straight-to-Funded Account (only variant published) · Default variant: standard Straight-to-Funded Account |
 
 ### Day One Funded evaluation rules by program
 
@@ -63,4 +63,5 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 ## Day One Funded active promotions & deal ledger
 
-- Full Day One Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/day-one-funded/ (markdown mirror: https://propfirmdiscount.com/deals/day-one-funded/md)
+- Latest live campaign: [Day One Funded Christmas 40% Off Evaluation Accounts](https://propfirmdiscount.com/deals/day-one-funded/day-one-funded-christmas-40-off-evaluation-accounts/) — 40% Off (ends: 2027-01-02)
+- Full Day One Funded campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/day-one-funded/ (markdown mirror: https://propfirmdiscount.com/deals/day-one-funded/md)

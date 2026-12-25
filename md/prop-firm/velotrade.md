@@ -5,9 +5,9 @@
 Perpetuals traders can compare Velotrade's Classic 1-Step, Classic 2-Step and Pro 1-Step challenges on this profile, which combines company information, contact details and trader reviews with regular one-time fees by account type and size. The multi-asset range spans crypto perpetuals, forex, stocks, indices and commodities, and per-plan profit target, drawdown, consistency, profit split and payout rules frame each route. Check the separate Velotrade deals page for whether anything is currently tracked.
 
 - Prop firm: Velotrade
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/velotrade
-- Deal last verified: none yet
+- Deal last verified: 2026-12-25
 - Official web: velotrade.com
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/velotrade/
@@ -21,22 +21,22 @@ The pricing table covers 16 account options across the Perps market. Prices show
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Classic 1-Step Challenge | $5K | $67 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 1-Step Challenge | $10K | $127 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 1-Step Challenge | $25K | $290 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 1-Step Challenge | $50K | $543 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 1-Step Challenge | $100K | $1,075 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 2-Step Challenge | $5K | $54 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 2-Step Challenge | $10K | $100 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 2-Step Challenge | $25K | $225 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 2-Step Challenge | $50K | $419 | - | - | No code required — discount via link | One-Time Payment |
-| Classic 2-Step Challenge | $100K | $769 | - | - | No code required — discount via link | One-Time Payment |
-| Pro 1-Step Challenge | $5K | $40 | - | - | No code required — discount via link | One-Time Payment |
-| Pro 1-Step Challenge | $10K | $74 | - | - | No code required — discount via link | One-Time Payment |
-| Pro 1-Step Challenge | $25K | $165 | - | - | No code required — discount via link | One-Time Payment |
-| Pro 1-Step Challenge | $50K | $305 | - | - | No code required — discount via link | One-Time Payment |
-| Pro 1-Step Challenge | $100K | $558 | - | - | No code required — discount via link | One-Time Payment |
-| Pro 1-Step Challenge | $200K | $1,114 | - | - | No code required — discount via link | One-Time Payment |
+| Classic 1-Step Challenge | $5K | $67 | $40.20 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 1-Step Challenge | $10K | $127 | $76.20 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 1-Step Challenge | $25K | $290 | $174 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 1-Step Challenge | $50K | $543 | $325.80 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 1-Step Challenge | $100K | $1,075 | $645 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 2-Step Challenge | $5K | $54 | $32.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 2-Step Challenge | $10K | $100 | $60 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 2-Step Challenge | $25K | $225 | $135 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 2-Step Challenge | $50K | $419 | $251.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Classic 2-Step Challenge | $100K | $769 | $461.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Pro 1-Step Challenge | $5K | $40 | $24 | 40% off | No code required — discount via link | One-Time Payment |
+| Pro 1-Step Challenge | $10K | $74 | $44.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Pro 1-Step Challenge | $25K | $165 | $99 | 40% off | No code required — discount via link | One-Time Payment |
+| Pro 1-Step Challenge | $50K | $305 | $183 | 40% off | No code required — discount via link | One-Time Payment |
+| Pro 1-Step Challenge | $100K | $558 | $334.80 | 40% off | No code required — discount via link | One-Time Payment |
+| Pro 1-Step Challenge | $200K | $1,114 | $668.40 | 40% off | No code required — discount via link | One-Time Payment |
 
 ### Velotrade evaluation rules by program
 
@@ -53,4 +53,5 @@ The pricing table covers 16 account options across the Perps market. Prices show
 
 ## Velotrade active promotions & deal ledger
 
-- Full Velotrade campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/velotrade/ (markdown mirror: https://propfirmdiscount.com/deals/velotrade/md)
+- Latest live campaign: [Velotrade Christmas Sale: 40% Off Every Evaluation](https://propfirmdiscount.com/deals/velotrade/velotrade-christmas-40-off-every-evaluation/) — 40% Off (ends: Limited time)
+- Full Velotrade campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/velotrade/ (markdown mirror: https://propfirmdiscount.com/deals/velotrade/md)

@@ -5,9 +5,9 @@
 Options traders get a focused reference in this Strix Options profile: company information, trader reviews and regular fees by account type and size for Strix, Express and Strix Pro evaluations. The routes trade listed United States equity, ETF and index options, with per-plan drawdown, target and payout rules covering how buy-only plans differ from Pro spreads and defined-risk selling. Check the separate Strix Options deals page for whether anything is currently tracked.
 
 - Prop firm: Strix Options
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/strix-options
-- Deal last verified: none yet
+- Deal last verified: 2026-12-23
 - Official web: strixoptionsfunding.com
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/strix-options/
@@ -21,18 +21,18 @@ The pricing table covers 12 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Strix | $10K | $248 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
-| Strix | $25K | $388 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
-| Strix | $50K | $538 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
-| Strix | $100K | $718 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
-| Express | $10K | $188 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
-| Express | $25K | $268 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
-| Express | $50K | $348 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
-| Express | $100K | $488 | - | - | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
-| Strix Pro | $10K | $198 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
-| Strix Pro | $25K | $398 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
-| Strix Pro | $50K | $798 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
-| Strix Pro | $100K | $1,598 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
+| Strix | $10K | $248 | $86.80 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix | $25K | $388 | $135.80 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix | $50K | $538 | $188.30 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix | $100K | $718 | $251.30 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $179+$69; $25K: $299+$89; $50K: $419+$119; $100K: $569+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $10K | $188 | $65.80 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $25K | $268 | $93.80 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $50K | $348 | $121.80 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Express | $100K | $488 | $170.80 | 65% off | No code required — discount via link | One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Price is total if passed: evaluation + activation fee after pass ($10K: $119+$69; $25K: $179+$89; $50K: $229+$119; $100K: $339+$149). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $10K | $198 | $69.30 | 65% off | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $25K | $398 | $139.30 | 65% off | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $50K | $798 | $279.30 | 65% off | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
+| Strix Pro | $100K | $1,598 | $559.30 | 65% off | No code required — discount via link | No Activation Fee. One-Time Payment. Options account (listed under Forex/CFD; no Options market type). Standard 80% split variant (90% add-on excluded). |
 
 ### Strix Options evaluation rules by program
 
@@ -48,4 +48,5 @@ The pricing table covers 12 account options across the Forex/CFD market. Prices 
 
 ## Strix Options active promotions & deal ledger
 
-- Full Strix Options campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/strix-options/ (markdown mirror: https://propfirmdiscount.com/deals/strix-options/md)
+- Latest live campaign: [Strix Options 65% Off Options Accounts Up to 100K](https://propfirmdiscount.com/deals/strix-options/strix-options-65-off-accounts-up-to-100k/) — 65% Off (ends: Limited time)
+- Full Strix Options campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/strix-options/ (markdown mirror: https://propfirmdiscount.com/deals/strix-options/md)

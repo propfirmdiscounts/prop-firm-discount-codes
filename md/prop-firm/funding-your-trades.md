@@ -1,6 +1,6 @@
 # Funding Your Trades Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Funding Your Trades Discount Code (checked 2026-12-14):** Enter standing code **PFD** at checkout for **2% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundingyourtrades.
+> **Verified Funding Your Trades Discount Code (checked 2026-12-25):** Enter standing code **PFD** at checkout for **2% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundingyourtrades.
 
 The Prime range defines Funding Your Trades, and this profile introduces the firm before its pricing: company information, contact details and trader reviews sit with regular challenge fees by account type and size. Prime 1-Step, 2-Step and Instant routes serve Forex/CFD traders, each showing profit target, drawdown, consistency, profit split and payout rules beside the entry fee for every account size. Current deals and discount codes are listed on the separate Funding Your Trades deals page.
 
@@ -10,7 +10,7 @@ The Prime range defines Funding Your Trades, and this profile introduces the fir
 - Discount: 2% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingyourtrades
-- Deal last verified: 2026-12-14
+- Deal last verified: 2026-12-25
 - Trustpilot score: 3.2/5 (150 reviews)
 - Official web: fundingyourtrades.com
 - Email: support@fundingyourtrades.com
@@ -61,4 +61,5 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 ## Funding Your Trades active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (2% off) — claim at https://propfirmdiscount.com/go/fundingyourtrades
-- Full Funding Your Trades campaign history (46 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funding-your-trades/ (markdown mirror: https://propfirmdiscount.com/deals/funding-your-trades/md)
+- Latest live campaign: [Funding Your Trades Christmas 60% Off Buy 1 Get 3](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/) — 60% Off (ends: 2026-12-26)
+- Full Funding Your Trades campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funding-your-trades/ (markdown mirror: https://propfirmdiscount.com/deals/funding-your-trades/md)

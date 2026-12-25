@@ -55,5 +55,4 @@ The pricing table covers 13 account options across the Forex/CFD market. Prices 
 ## Bullwaves Prime active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (10% off) — claim at https://propfirmdiscount.com/go/bullwaves
-- Latest live campaign: [Bullwaves Prime Christmas 70% Off $25K-$400K Challenges](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/) — 70% Off (ends: 2026-12-25 08:59)
 - Full Bullwaves Prime campaign history (28 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bullwaves/ (markdown mirror: https://propfirmdiscount.com/deals/bullwaves/md)

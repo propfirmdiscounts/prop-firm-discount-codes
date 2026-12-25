@@ -5,9 +5,9 @@
 Moneta Funded leans heavily on instant access, and this profile prices Instant Funding, Instant Funding Pro and Phoenix Instant beside 1-Step Daily, 2-Step and Sprint evaluations by account type and size. Company information, contact details and trader reviews accompany per-plan profit target, drawdown, consistency, profit split and payout rules for Forex/CFD traders comparing routes. Any deal history sits on the separate Moneta Funded deals page.
 
 - Prop firm: Moneta Funded
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/monetafunded
-- Deal last verified: none yet
+- Deal last verified: 2026-12-25
 - Official web: monetafunded.com
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/moneta-funded/
@@ -21,34 +21,34 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Instant Funding | $5K | $33 | - | - | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
-| Instant Funding | $10K | $73 | - | - | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
-| Instant Funding | $25K | $171 | - | - | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
-| Instant Funding | $50K | $266 | - | - | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
-| Instant Funding | $100K | $454 | - | - | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
-| Instant Funding Pro | $5K | $250 | - | - | No code required — discount via link | - |
-| Instant Funding Pro | $10K | $500 | - | - | No code required — discount via link | - |
-| Instant Funding Pro | $25K | $1,250 | - | - | No code required — discount via link | - |
-| Instant Funding Pro | $50K | $2,400 | - | - | No code required — discount via link | - |
-| Instant Funding Pro | $100K | $5,300 | - | - | No code required — discount via link | - |
-| Phoenix Instant | $2.5K | $155 | - | - | No code required — discount via link | - |
-| Phoenix Instant | $5K | $279 | - | - | No code required — discount via link | - |
-| Phoenix Instant | $10K | $479 | - | - | No code required — discount via link | - |
-| Phoenix Instant | $20K | $919 | - | - | No code required — discount via link | - |
-| Phoenix Instant | $40K | $2,079 | - | - | No code required — discount via link | - |
-| Phoenix Instant | $80K | $4,299 | - | - | No code required — discount via link | - |
-| 1-Step Daily | $50K | $142 | - | - | No code required — discount via link | - |
-| 1-Step Daily | $100K | $284 | - | - | No code required — discount via link | - |
-| 1-Step Daily | $200K | $568 | - | - | No code required — discount via link | - |
-| 2-Step | $5K | $33 | - | - | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
-| 2-Step | $10K | $71 | - | - | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
-| 2-Step | $25K | $169 | - | - | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
-| 2-Step | $50K | $365 | - | - | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
-| 2-Step | $100K | $660 | - | - | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
-| Sprint | $10K | $60 | - | - | No code required — discount via link | Priced at default 8h, 5x multiplier |
-| Sprint | $25K | $150 | - | - | No code required — discount via link | Priced at default 8h, 5x multiplier |
-| Sprint | $50K | $300 | - | - | No code required — discount via link | Priced at default 8h, 5x multiplier |
-| Sprint | $100K | $600 | - | - | No code required — discount via link | Priced at default 8h, 5x multiplier |
+| Instant Funding | $5K | $33 | $16.50 | 50% off | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
+| Instant Funding | $10K | $73 | $36.50 | 50% off | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
+| Instant Funding | $25K | $171 | $85.50 | 50% off | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
+| Instant Funding | $50K | $266 | $133 | 50% off | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
+| Instant Funding | $100K | $454 | $227 | 50% off | No code required — discount via link | Priced at default 15% consistency, 60% profit split |
+| Instant Funding Pro | $5K | $250 | $125 | 50% off | No code required — discount via link | - |
+| Instant Funding Pro | $10K | $500 | $250 | 50% off | No code required — discount via link | - |
+| Instant Funding Pro | $25K | $1,250 | $625 | 50% off | No code required — discount via link | - |
+| Instant Funding Pro | $50K | $2,400 | $1,200 | 50% off | No code required — discount via link | - |
+| Instant Funding Pro | $100K | $5,300 | $2,650 | 50% off | No code required — discount via link | - |
+| Phoenix Instant | $2.5K | $155 | $77.50 | 50% off | No code required — discount via link | - |
+| Phoenix Instant | $5K | $279 | $139.50 | 50% off | No code required — discount via link | - |
+| Phoenix Instant | $10K | $479 | $239.50 | 50% off | No code required — discount via link | - |
+| Phoenix Instant | $20K | $919 | $459.50 | 50% off | No code required — discount via link | - |
+| Phoenix Instant | $40K | $2,079 | $1,039.50 | 50% off | No code required — discount via link | - |
+| Phoenix Instant | $80K | $4,299 | $2,149.50 | 50% off | No code required — discount via link | - |
+| 1-Step Daily | $50K | $142 | $71 | 50% off | No code required — discount via link | - |
+| 1-Step Daily | $100K | $284 | $142 | 50% off | No code required — discount via link | - |
+| 1-Step Daily | $200K | $568 | $284 | 50% off | No code required — discount via link | - |
+| 2-Step | $5K | $33 | $16.50 | 50% off | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
+| 2-Step | $10K | $71 | $35.50 | 50% off | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
+| 2-Step | $25K | $169 | $84.50 | 50% off | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
+| 2-Step | $50K | $365 | $182.50 | 50% off | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
+| 2-Step | $100K | $660 | $330 | 50% off | No code required — discount via link | Priced at default 4% daily / 8% max drawdown |
+| Sprint | $10K | $60 | $30 | 50% off | No code required — discount via link | Priced at default 8h, 5x multiplier |
+| Sprint | $25K | $150 | $75 | 50% off | No code required — discount via link | Priced at default 8h, 5x multiplier |
+| Sprint | $50K | $300 | $150 | 50% off | No code required — discount via link | Priced at default 8h, 5x multiplier |
+| Sprint | $100K | $600 | $300 | 50% off | No code required — discount via link | Priced at default 8h, 5x multiplier |
 
 ### Moneta Funded evaluation rules by program
 
@@ -71,4 +71,5 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 
 ## Moneta Funded active promotions & deal ledger
 
-- Full Moneta Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/moneta-funded/ (markdown mirror: https://propfirmdiscount.com/deals/moneta-funded/md)
+- Latest live campaign: [Moneta Funded Christmas Sale: 50% Off Challenges](https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-christmas-sale-50-off-challenges/) — 50% Off (ends: Limited time)
+- Full Moneta Funded campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/moneta-funded/ (markdown mirror: https://propfirmdiscount.com/deals/moneta-funded/md)
