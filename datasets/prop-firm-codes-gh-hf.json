@@ -975,7 +975,7 @@
         "prop_firm": "Funded Hero Futures",
         "slug": "funded-hero-futures",
         "code": "PFD",
-        "discount": "65%",
+        "discount": "70%",
         "discount_up_to": 0,
         "is_global": 1,
         "market_type": "Futures",
@@ -1593,21 +1593,21 @@
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14173,
-            "title": "Access Evaluation for $5",
-            "offer_type": "deal",
-            "discount_value": "Only $5",
+            "deal_id": 14241,
+            "title": "Boxing Day Evaluations at 45% Off",
+            "offer_type": "coupon",
+            "discount_value": "45%",
             "scope": [
-                "Atlas Access Evaluation, No Consistency Rule In The Evaluation"
+                "Evaluations, Boxing Day, Excluding Atlas Access"
             ],
-            "date_published": "2026-12-17",
-            "date_exp": "Ended",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/"
+            "date_published": "2026-12-25",
+            "date_exp": "2026-12-27",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/"
         },
         "deal_count": {
-            "total": 50,
-            "this_year": 25,
+            "total": 51,
+            "this_year": 26,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/atlasfunded",

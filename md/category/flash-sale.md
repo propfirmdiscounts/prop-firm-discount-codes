@@ -2,12 +2,13 @@
 
 Find the latest **prop firm flash sales and active limited-time deals** in one place. Browse exclusive discounts on Forex, Futures, and Instant Funding challenges from leading proprietary trading firms. Discover special promotions, short-term price cuts, and time-sensitive offers before they expire. Check the latest deals below and find an offer that matches your trading needs.
 
-As of 2026-12-25, the biggest offers this month: 80% OFF at IQ Capital, 75% OFF with code SANTA at PipFarm, and 65% OFF with code XMAS65 at FundedSquad.
+As of 2026-12-25, the biggest offers this month: 80% OFF at IQ Capital, 75% OFF with code SANTA at PipFarm, and 71% OFF with code UNWRAP71 at Alpha Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | Alpha Funded | Alpha Funded Christmas 71% Off Next Challenge | 71% OFF | 2026-12-26 | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-71-off-next-challenge/ |
 | 2026-12-25 | WeMasterTrade | WeMasterTrade Christmas 33% Off All Accounts | 33% OFF | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/ |
 | 2026-12-25 | Funding Your Trades | Funding Your Trades Christmas 60% Off Buy 1 Get 3 | 60% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/ |
 | 2026-12-25 | FundedNext | FundedNext Miracle 7 CFD BOGO, Second Account Free | Buy One Get One Free | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/ |
@@ -37,7 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-22 | City Traders Imperium (CTI) | City Traders Imperium Christmas 25% Off Instant | 25% OFF | 2026-12-23 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-christmas-25-off-instant-day-22/ |
 | 2026-12-22 | IQ Capital | IQ Capital Christmas 80% Off Instant Advent Deal | 80% OFF | 2026-12-22 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/ |
 | 2026-12-22 | Bullwaves Prime | Bullwaves Prime Christmas 40% Off Free Account | 40% OFF | 2026-12-23 08:59 (ended) | - | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/ |
-| 2026-12-22 | Tradeify | Tradeify Christmas Day 22 Free Paper Pack Deal | Free Paper Pack | 2026-12-22 23:59 (ended) | No Code Required | https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-day-22-free-paper-pack/ |
 
 ## About this archive
 

@@ -7,7 +7,7 @@ Traders comparing Alpha Funded models can work through this profile in order: co
 - Prop firm: Alpha Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/alphatrader
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-25
 - Trustpilot score: 4.5/5 (1274 reviews)
 - Official web: alphafunded.com
 - Email: Support@alphafunded.com
@@ -133,5 +133,5 @@ The pricing table covers 67 account options across Forex/CFD and Futures markets
 
 ## Alpha Funded active promotions & deal ledger
 
-- Latest live campaign: [Alpha Funded Black Christmas 70% Off Challenges](https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-black-christmas-70-off-challenges/) — 70% Off (ends: 2026-12-28)
-- Full Alpha Funded campaign history (69 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-trader/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-trader/md)
+- Latest live campaign: [Alpha Funded Christmas 71% Off Next Challenge](https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-71-off-next-challenge/) — 71% Off (ends: 2026-12-26)
+- Full Alpha Funded campaign history (70 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-trader/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-trader/md)

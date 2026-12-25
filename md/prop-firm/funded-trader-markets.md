@@ -7,7 +7,7 @@ This Funded Trader Markets profile covers Forex/CFD and perpetuals together: com
 - Prop firm: Funded Trader Markets
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedtradermarkets
-- Deal last verified: 2026-12-01
+- Deal last verified: 2026-12-25
 - Trustpilot score: 2.5/5 (508 reviews)
 - Official web: fundedtradermarkets.com
 - Email: support@fundedtradermarkets.com
@@ -90,4 +90,5 @@ The pricing table covers 38 account options across Forex/CFD and Perps markets. 
 
 ## Funded Trader Markets active promotions & deal ledger
 
-- Full Funded Trader Markets campaign history (9 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-trader-markets/ (markdown mirror: https://propfirmdiscount.com/deals/funded-trader-markets/md)
+- Latest live campaign: [Funded Trader Markets $25K Instant Funded for $79](https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-25k-instant-funded-79/) — Only $79 (ends: Limited time)
+- Full Funded Trader Markets campaign history (10 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-trader-markets/ (markdown mirror: https://propfirmdiscount.com/deals/funded-trader-markets/md)

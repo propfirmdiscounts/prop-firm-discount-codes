@@ -17,7 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/fundedherofutures
 - Deal url: https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/
 
-Apply standing code **PFD** at checkout for 65% off any Funded Hero Futures challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundedherofutures.
+Apply standing code **PFD** at checkout for 70% off any Funded Hero Futures challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundedherofutures.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

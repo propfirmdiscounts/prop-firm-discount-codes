@@ -1,6 +1,6 @@
 # Atlas Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Atlas Funded Discount Code (checked 2026-12-17):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/atlasfunded.
+> **Verified Atlas Funded Discount Code (checked 2026-12-25):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/atlasfunded.
 
 Spanning Forex/CFD and futures, Atlas Funded is profiled here with company information, contact details and trader reviews, then official regular fees by market, account type and size. Instant, Access, one-step and two-step evaluations cover the CFD side, while Atlas Standard, Apex, Daily and Direct routes serve futures traders, each with profit target, drawdown, consistency and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Atlas Funded deals page.
 
@@ -10,7 +10,7 @@ Spanning Forex/CFD and futures, Atlas Funded is profiled here with company infor
 - Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/atlasfunded
-- Deal last verified: 2026-12-17
+- Deal last verified: 2026-12-25
 - Trustpilot score: 3.8/5 (2576 reviews)
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
@@ -109,4 +109,5 @@ The pricing table covers 48 account options across Forex/CFD and Futures markets
 ## Atlas Funded active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/atlasfunded
-- Full Atlas Funded campaign history (50 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atlas-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atlas-funded/md)
+- Latest live campaign: [Atlas Funded Boxing Day 45% Off Evaluations](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/) — 45% Off (ends: 2026-12-27)
+- Full Atlas Funded campaign history (51 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atlas-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atlas-funded/md)

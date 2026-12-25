@@ -64,7 +64,7 @@
 | 58 | ThinkCapital | 4 | 599 | PFD | 50% | https://propfirmdiscount.com/go/thinkcapital | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
 | 59 | E8 Markets | 3.9 | 3311 | PFDC | Up to 53% | https://propfirmdiscount.com/go/e8funding | https://propfirmdiscount.com/prop-firm/e8-markets/ |
 | 60 | FTUK | 3.9 | 814 | - | - | https://propfirmdiscount.com/go/ftuk | https://propfirmdiscount.com/prop-firm/ftuk/ |
-| 61 | Funded Hero Futures | 3.9 | 53 | PFD | 65% | https://propfirmdiscount.com/go/fundedherofutures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
+| 61 | Funded Hero Futures | 3.9 | 53 | PFD | 70% | https://propfirmdiscount.com/go/fundedherofutures | https://propfirmdiscount.com/prop-firm/funded-hero-futures/ |
 | 62 | Tradexprop | 3.9 | 44 | - | - | https://propfirmdiscount.com/go/tradexprop | https://propfirmdiscount.com/prop-firm/tradexprop/ |
 | 63 | Phoenix Perpetuals | 3.9 | 3 | PFD | 30% | https://propfirmdiscount.com/go/phoenixperpsfunding | https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/ |
 | 64 | Funded Trading Plus | 3.8 | 2683 | PFD | 20% | https://propfirmdiscount.com/go/fundedtradingplus | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
