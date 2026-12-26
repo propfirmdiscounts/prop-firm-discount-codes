@@ -7,7 +7,7 @@ Instant funding with static drawdown is the specialism at Sure Leverage Funding,
 - Prop firm: Sure Leverage Funding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/sureleverage
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-25
 - Trustpilot score: 3.4/5 (1310 reviews)
 - Official web: sureleveragefunding.com
 - Email: support@sureleveragefunding.com
@@ -88,4 +88,5 @@ The pricing table covers 40 account options across Forex/CFD and Perps markets. 
 
 ## Sure Leverage Funding active promotions & deal ledger
 
-- Full Sure Leverage Funding campaign history (60 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/sure-leverage-funding/ (markdown mirror: https://propfirmdiscount.com/deals/sure-leverage-funding/md)
+- Latest live campaign: [Sure Leverage Funding Free $25K IFZ Account Christmas](https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-free-25k-ifz-trailing-christmas/) — Free Account (ends: Limited time)
+- Full Sure Leverage Funding campaign history (61 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/sure-leverage-funding/ (markdown mirror: https://propfirmdiscount.com/deals/sure-leverage-funding/md)
