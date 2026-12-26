@@ -16,6 +16,24 @@ FTMO's profile here gathers company information, contact details and trader revi
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ftmo/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ftmo/ (markdown: https://propfirmdiscount.com/deals/ftmo/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FTMO s.r.o.
+- Founded year: 2015
+- HQ country: Czech Republic
+- Registered / HQ address: Quadrio offices, Purkynova 2121/3, 110 00 Prague, Czech Republic
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, cTrader, DXtrade, TradingView, NinjaTrader, Tradovate
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Wise, Skrill, Visa Direct, Mastercard Send, Revolut
+- Minimum payout: $20 (bank transfer / Visa Direct / Mastercard Send; Futures $20); $50 (Crypto, CFD)
+- Payout processing time (published claim, not independently verified): 1–2 business days to process, then 1–2 business days to receive (CFD) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Anguilla (CFD only), Antarctica (CFD only), Antigua and Barbuda (CFD only), Australia (Futures only), Belarus, Belize (CFD only), Bhutan (CFD only), Bouvet Island (CFD only), Burundi, Cabo Verde (CFD only), Central African Republic, Chad (CFD only), China (Futures only), Comoros (CFD only), Congo (Futures only), Congo Republic (CFD only), Cook Islands (CFD only), Crimea, Cuba, Democratic Republic of the Congo (Futures only), Djibouti (CFD only), Dominica (CFD only), Donetsk, Equatorial Guinea (CFD only), Eritrea, Eswatini (CFD only), Fiji (CFD only), Gabon (CFD only), Gambia (CFD only), Grenada (CFD only), Guinea, Guinea-Bissau, Indonesia (CFD only), Iran, Iraq, Kazakhstan (CFD only), Kherson (Futures only), Kiribati (CFD only), Kosovo (CFD only), Kyrgyzstan (CFD only), Lebanon (Futures only), Lesotho (CFD only), Liberia, Libya (Futures only), Luhansk, Malawi (CFD only), Mali (CFD only), Marshall Islands (CFD only), Mauritania (CFD only), Micronesia (CFD only), Myanmar, Nauru (CFD only), Niger (CFD only), Niue (CFD only), North Korea, Palestine (Futures only), Papua New Guinea, Russia, Saint Barthelemy (CFD only), Saint Kitts and Nevis (CFD only), Saint Lucia (CFD only), Saint Vincent and the Grenadines (CFD only), Samoa (CFD only), San Marino (CFD only), Sao Tome and Principe (CFD only), Seychelles (CFD only), Sierra Leone (CFD only), Solomon Islands (CFD only), Somalia, South Sudan, Sudan, Suriname (CFD only), Syria, Tajikistan (CFD only), Timor-Leste (CFD only), Tokelau (CFD only), Tonga (CFD only), Turkmenistan (CFD only), Tuvalu (CFD only), Ukraine (Futures only), Uzbekistan (CFD only), Vanuatu, Vatican City (CFD only), Venezuela, Vietnam (Futures only), Western Sahara (CFD only), Yemen (Futures only), Zaporizhzhia (Futures only)
+- Official social channels: X: @FTMO_com (https://x.com/FTMO_com) · Discord: https://discord.gg/ftmo (https://discord.gg/ftmo) · Telegram: not found on official site · Instagram: @ftmocom (https://www.instagram.com/ftmocom/)
+- Official website last checked: 2026-12-27
+
 ## FTMO challenge pricing & trading rules
 
 Compare every FTMO challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/ftmo.

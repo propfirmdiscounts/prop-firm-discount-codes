@@ -2,12 +2,15 @@
 
 > Every deal from the last 2 months (since 2026-11-01), newest first, as one table with how each code redeems. Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
-Every prop firm promo code on PropFirmDiscount in one place: 3,686 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
+Every prop firm promo code on PropFirmDiscount in one place: 3,689 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
+| 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | Limited time | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
+| 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% OFF | 2026-12-31 18:59 | No Code Required | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
 | 2026-12-25 | Phoenix Trader Funding | Phoenix Trader Funding Blueprint $25K From $29 | Only $29 | Limited time | No Code Required | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/ |
 | 2026-12-25 | Alpha Funded | Alpha Funded Christmas 71% Off Next Challenge | 71% OFF | 2026-12-26 | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-71-off-next-challenge/ |
 | 2026-12-25 | Funded Trader Markets | Funded Trader Markets $25K Instant Funded for $79 | Only $79 | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-25k-instant-funded-79/ |

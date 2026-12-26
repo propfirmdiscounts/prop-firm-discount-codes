@@ -20,6 +20,24 @@ Within the wider Finotive ecosystem, Finotive Futures is the futures arm, profil
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/finotive-futures/ (markdown: https://propfirmdiscount.com/deals/finotive-futures/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Finotive Futures Technologies Limited
+- Founded year: 2026 (Finotive Futures launch; parent Finotive Funding founded 2021)
+- HQ country: United Arab Emirates
+- Registered / HQ address: Innovation One, Level 2, DIFC, Dubai, UAE
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Quantower, Volumetrica, ATAS, DeepCharts
+- Platform geo-restrictions (firm-stated): Volumetrica unavailable in: United States, Iran, North Korea, Syria, Russia, Belarus, Cuba, Crimea, Donetsk, Luhansk; NinjaTrader unavailable in: Iran, North Korea, Syria, Russia, Belarus, Cuba, Crimea, Donetsk, Luhansk (per Restricted Countries Policy; other platforms stated available globally subject to sanctions/OFAC)
+- Payout methods: Crypto, Bank Wire, Revolut
+- Minimum payout: $500 (1-Step & Instant Funded); $250 (Flex)
+- Payout processing time (published claim, not independently verified): Within 24-48 hours of approval (credited to Finotive Pay) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Angola, Belarus, Bolivia, Bosnia and Herzegovina, Botswana, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Chad, Congo, Crimea, Cuba, Donetsk, Eritrea, Eswatini, Ethiopia, Gambia, Ghana, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Jamaica, Jordan, Kenya, Kosovo, Kyrgyzstan, Laos, Lebanon, Lesotho, Liberia, Libya, Luhansk, Madagascar, Malawi, Mali, Moldova, Monaco, Montenegro, Mozambique, Myanmar, Namibia, Nicaragua, Niger, North Korea, North Macedonia, Pakistan, Palestine, Panama, Philippines, Russia, Rwanda, Senegal, Sierra Leone, Somalia, South Sudan, Sudan, Syria, Tajikistan, Tanzania, Thailand, Togo, Trinidad and Tobago, Tunisia, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United States, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zambia, Zimbabwe
+- Official social channels: X: @FinotiveFutures (https://x.com/FinotiveFutures) · Discord: https://discord.gg/fPD5rnQJqc (https://discord.gg/fPD5rnQJqc) · Telegram: not found on official site · Instagram: @finotive_futures (https://www.instagram.com/finotive_futures/)
+- Official website last checked: 2026-12-27
+
 ## Finotive Futures challenge pricing & trading rules
 
 The Finotive Futures discount code PFDC1 offers 25% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/finotivefutures.

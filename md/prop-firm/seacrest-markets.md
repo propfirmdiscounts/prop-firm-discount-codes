@@ -19,6 +19,14 @@ This Seacrest Markets profile records a firm that is no longer operating, with c
 - Firm overview page: https://propfirmdiscount.com/prop-firm/seacrest-markets/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/seacrest-markets/ (markdown: https://propfirmdiscount.com/deals/seacrest-markets/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`)
+- Risk source type: Official Warning List (`warning_list`)
+- Risk details: • Delisted by Prop Firm Match; still listed as of 2026-12-26. • Prop trading operations closed; official X account silent since March 2026.
+- Primary risk source: https://propfirmmatch.com/unlisted-firms
+- Risk last checked: 2026-12-26
+
 ## Seacrest Markets active promotions & deal ledger
 
 - Full Seacrest Markets campaign history (8 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/seacrest-markets/ (markdown mirror: https://propfirmdiscount.com/deals/seacrest-markets/md)

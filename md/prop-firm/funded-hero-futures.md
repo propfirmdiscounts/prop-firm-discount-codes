@@ -20,6 +20,24 @@ Futures traders can work through the Funded Hero Futures range on this page, sta
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-hero-futures/ (markdown: https://propfirmdiscount.com/deals/funded-hero-futures/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FundedHero
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Volumetrica, HeroTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Straight to Broker (FHX Markets)
+- Minimum payout: $100-$1,000 minimum payout depending on plan and account size (no minimum on 1-Step Hero ONE/Hero ZERO and Hero X)
+- Payout processing time (published claim, not independently verified): Within 2 business days (48-Hour Payout Guarantee; 3-day payout cycle) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @fherofutures (https://x.com/fherofutures) · Discord: https://discord.gg/nxAVgCbJP6 (https://discord.gg/nxAVgCbJP6) · Telegram: @Fundedherofirm (https://t.me/Fundedherofirm) · Instagram: @fundedhero (https://www.instagram.com/fundedhero/)
+- Official website last checked: 2026-12-27
+
 ## Funded Hero Futures challenge pricing & trading rules
 
 The Funded Hero Futures discount code PFD offers 70% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundedherofutures.
@@ -28,36 +46,36 @@ The pricing table covers 30 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Hero ZERO 1 Step | $25K | $209 | $62.70 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 1 Step | $50K | $314 | $94.20 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 1 Step | $75K | $398 | $119.40 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 1 Step | $100K | $524 | $157.20 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 1 Step | $150K | $681 | $204.30 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 2 Step | $50K | $198 | $59.40 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 2 Step | $75K | $230 | $69 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 2 Step | $100K | $282 | $84.60 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 2 Step | $150K | $387 | $116.10 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ZERO 2 Step | $200K | $450 | $135 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero ONE 1 Step | $25K | $93 | $27.90 | 70% off | PFD | One-Time Payment. $149 activation fee after passing. |
-| Hero ONE 1 Step | $50K | $146 | $43.80 | 70% off | PFD | One-Time Payment. $149 activation fee after passing. |
-| Hero ONE 1 Step | $75K | $261 | $78.30 | 70% off | PFD | One-Time Payment. $149 activation fee after passing. |
-| Hero ONE 1 Step | $100K | $314 | $94.20 | 70% off | PFD | One-Time Payment. $149 activation fee after passing. |
-| Hero ONE 1 Step | $150K | $450 | $135 | 70% off | PFD | One-Time Payment. $149 activation fee after passing. |
-| Hero ONE 2 Step | $50K | $93 | $27.90 | 70% off | PFD | One-Time Payment. $99 activation fee after passing. |
-| Hero ONE 2 Step | $75K | $135 | $40.50 | 70% off | PFD | One-Time Payment. $99 activation fee after passing. |
-| Hero ONE 2 Step | $100K | $177 | $53.10 | 70% off | PFD | One-Time Payment. $99 activation fee after passing. |
-| Hero ONE 2 Step | $150K | $282 | $84.60 | 70% off | PFD | One-Time Payment. $99 activation fee after passing. |
-| Hero ONE 2 Step | $200K | $345 | $103.50 | 70% off | PFD | One-Time Payment. $99 activation fee after passing. |
-| Hero Live | $10K | $368 | $110.40 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero Live | $25K | $630 | $189 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero Live | $50K | $891 | $267.30 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero Live | $75K | $1,048 | $314.40 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero Live | $100K | $1,365 | $409.50 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero Live | $150K | $1,679 | $503.70 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero X | $25K | $221 | $66.30 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero X | $50K | $388 | $116.40 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero X | $100K | $743 | $222.90 | 70% off | PFD | One-Time Payment. No Activation Fee. |
-| Hero X | $150K | $1,110 | $333 | 70% off | PFD | One-Time Payment. No Activation Fee. |
+| Hero ZERO 1 Step | $25K | $209 | $62.70 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $50K | $314 | $94.20 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $75K | $398 | $119.40 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $100K | $524 | $157.20 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $150K | $681 | $204.30 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $50K | $198 | $59.40 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $75K | $230 | $69 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $100K | $282 | $84.60 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $150K | $387 | $116.10 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $200K | $450 | $135 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $25K | $93 | $27.90 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $50K | $146 | $43.80 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $75K | $261 | $78.30 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $100K | $314 | $94.20 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $150K | $450 | $135 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $50K | $93 | $27.90 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $75K | $135 | $40.50 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $100K | $177 | $53.10 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $150K | $282 | $84.60 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $200K | $345 | $103.50 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero Live | $10K | $368 | $110.40 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $25K | $630 | $189 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $50K | $891 | $267.30 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $75K | $1,048 | $314.40 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $100K | $1,365 | $409.50 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $150K | $1,679 | $503.70 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero X | $25K | $221 | $66.30 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
+| Hero X | $50K | $388 | $116.40 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
+| Hero X | $100K | $743 | $222.90 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
+| Hero X | $150K | $1,110 | $333 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
 
 ### Funded Hero Futures evaluation rules by program
 

@@ -16,6 +16,14 @@ This profile keeps The Forex Funder on record with company information, contact 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/the-forex-funder/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-forex-funder/ (markdown: https://propfirmdiscount.com/deals/the-forex-funder/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`)
+- Risk source type: Official Warning List (`warning_list`)
+- Risk details: • On the Prop Firm Match Warnings list (warning dated 2025-02-05); still listed as of 2026-12-26. • Warning reason not published in the listing; no newer risk event observed in December 2026.
+- Primary risk source: https://propfirmmatch.com/unlisted-firms
+- Risk last checked: 2026-12-26
+
 ## The Forex Funder active promotions & deal ledger
 
 - Full The Forex Funder campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-forex-funder/ (markdown mirror: https://propfirmdiscount.com/deals/the-forex-funder/md)

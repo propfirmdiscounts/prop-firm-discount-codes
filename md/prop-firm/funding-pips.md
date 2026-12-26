@@ -16,6 +16,24 @@ Route-by-route comparison suits FundingPips, so this profile sets company inform
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funding-pips/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funding-pips/ (markdown: https://propfirmdiscount.com/deals/funding-pips/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FundingPips Corp (Comoros Union); FundingPips Services Ltd (Cyprus, related/non-operational support)
+- Founded year: 2022
+- HQ country: United Arab Emirates
+- Registered / HQ address: Premises NO. 19948-001, IFZA Business Park, DDP Dubai, UAE
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, TradeLocker
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, Card
+- Minimum payout: 1% of initial account balance (minimum reward)
+- Payout processing time (published claim, not independently verified): In minutes (firm claim: rewards processed in minutes) (published claim — not independently verified)
+- Restricted countries: United Arab Emirates, Vietnam
+- Official social channels: X: @fundingpips (https://x.com/fundingpips) · Discord: https://discord.gg/fundingpips (https://discord.gg/fundingpips) · Telegram: not found on official site · Instagram: @fundingpips (https://www.instagram.com/fundingpips/)
+- Official website last checked: 2026-12-27
+
 ## FundingPips challenge pricing & trading rules
 
 Compare every FundingPips challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundingpips.

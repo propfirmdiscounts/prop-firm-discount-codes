@@ -20,6 +20,24 @@ TradingView-based trading is the hook at ThinkCapital, and this profile pairs co
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/thinkcapital/ (markdown: https://propfirmdiscount.com/deals/thinkcapital/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TFG (PAYMENTS) LIMITED
+- Founded year: Not Published
+- HQ country: United Kingdom
+- Registered / HQ address: 85 GREAT PORTLAND STREET, FIRST FLOOR, LONDON, ENGLAND W1W 7LT
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, ThinkMarkets app
+- Platform geo-restrictions (firm-stated): US clients (incl. territories) are limited to the ThinkMarkets app and cannot access any other software platform
+- Payout methods: Rise, Crypto, ThinkMarkets live account transfer
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Within three business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Australia, British Columbia, Burundi, Central African Republic, Cuba, Cyprus, Guinea, Haiti, Iran, Iraq, Kosovo, Lebanon, Libya, Mali, Midway Islands, Myanmar, North Korea, Republic of the Congo, Russia, Samoa, Somalia, Sudan, Syria, Ukraine, Vatican City, Venezuela, Vietnam, West Bank, Western Sahara, Yemen, Zambia
+- Official social channels: X: @thinkcapitalcom (https://x.com/thinkcapitalcom) · Discord: https://discord.gg/GAapJj5yZf (https://discord.gg/GAapJj5yZf) · Telegram: @thinkcapitalcom (https://t.me/thinkcapitalcom) · Instagram: @thinkcapitalfirm (https://www.instagram.com/thinkcapitalfirm/)
+- Official website last checked: 2026-12-27
+
 ## ThinkCapital challenge pricing & trading rules
 
 The ThinkCapital discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/thinkcapital.

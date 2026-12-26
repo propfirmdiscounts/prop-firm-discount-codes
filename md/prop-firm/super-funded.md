@@ -5,7 +5,7 @@
 Super Funded now sits under the Eightcap Challenges brand for new challenges, a status detail this profile keeps visible alongside company information, contact details and trader reviews. Regular fees by account type and size cover One Phase, Two Phase and Day Trader Forex and CFD challenges, with drawdown and payout terms per plan, so readers can confirm the current route before entering any evaluation. Any deal history sits on the separate Super Funded deals page.
 
 - Prop firm: Super Funded
-- Status: Active Prop Firm
+- Status: Inactive Prop Firm (6+ months without new promos)
 - Standing discount code: CHUN
 - Discount: 30% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.

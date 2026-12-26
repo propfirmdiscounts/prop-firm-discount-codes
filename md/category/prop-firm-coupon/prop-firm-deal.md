@@ -1,13 +1,16 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 342 listings from 95 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 345 listings from 95 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
-As of 2026-12-25, the biggest offers this month: 80% OFF at IQ Capital, 65% OFF at Bitfunded, and 62% OFF with code LOWESTPRICE62 at Sure Leverage Funding.
+As of 2026-12-26, the biggest offers this month: 80% OFF at IQ Capital, 65% OFF at Bitfunded, and 60% OFF with code XMAS at Funding Your Trades.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
+| 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | Limited time | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
+| 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% OFF | 2026-12-31 18:59 | No Code Required | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
 | 2026-12-25 | Phoenix Trader Funding | Phoenix Trader Funding Blueprint $25K From $29 | Only $29 | Limited time | No Code Required | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/ |
 | 2026-12-25 | Funded Trader Markets | Funded Trader Markets $25K Instant Funded for $79 | Only $79 | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-25k-instant-funded-79/ |
 | 2026-12-25 | Atlas Funded | Atlas Funded Boxing Day 45% Off Evaluations | 45% OFF | 2026-12-27 | No Code Required | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/ |
@@ -35,9 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-23 | FundingTraders | FundingTraders Day 13 Giveaway for 6 Winners | 6 Winners | Limited time | No Code Required | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/ |
 | 2026-12-23 | Alpha Capital Group | Alpha Capital Group Door 23 Free $5K Direct Account | Free $5K Direct Account | 2026-12-23 (ended) | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-23-free-5k-direct/ |
 | 2026-12-23 | Equity Edge | Equity Edge Day 11 Giveaway 15 x $100,000 Accounts | 15 x $100,000 Accounts | 2026-12-23 (ended) | No Code Required | https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/ |
-| 2026-12-23 | PipFarm | PipFarm Holiday Bonus 50% Off Any Challenge | 50% OFF | 2027-01-02 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/ |
-| 2026-12-23 | Hola Prime | Hola Prime 1-Step Fly Up to 80% Profit Split | 80% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-1-step-fly-up-to-80-profit-split/ |
-| 2026-12-23 | IQ Capital | IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off | 80% OFF | 2026-12-23 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/ |
 
 ## About this archive
 

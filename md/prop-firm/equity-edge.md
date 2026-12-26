@@ -20,6 +20,24 @@ Equity Edge runs several evaluation families side by side, and this profile keep
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/equity-edge/ (markdown: https://propfirmdiscount.com/deals/equity-edge/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Equity Edge Ltd (operating/contracting entity, Saint Lucia); Equity Edge Analytics Ltd (payment processing/administration, United Kingdom)
+- Founded year: Not Published
+- HQ country: Saint Lucia; United Kingdom (payment entity)
+- Registered / HQ address: Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia; 1 Allied Business Centre, Coldharbour Lane, Harpenden, England, AL5 4UT (Equity Edge Analytics Ltd registered office)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader
+- Platform geo-restrictions (firm-stated): MT5 not offered to residents of the restricted jurisdictions listed in firm_restricted_countries/footer disclaimer (firm states it does not offer services, MetaQuotes services, or access to MT5 there)
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $125
+- Payout processing time (published claim, not independently verified): Within 48 hours (2 business days) after approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Chad, Congo, Crimea, Cuba, Eritrea, Ethiopia, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Mauritania, Myanmar, Nicaragua, North Korea, Pakistan, Qatar, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, United States, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @EquityEdgeUK (https://x.com/EquityEdgeUK) · Discord: https://discord.gg/equityedge (https://discord.gg/equityedge) · Telegram: not found on official site · Instagram: @equityedgeuk (https://www.instagram.com/equityedgeuk/)
+- Official website last checked: 2026-12-27
+
 ## Equity Edge challenge pricing & trading rules
 
 The Equity Edge discount code PFD offers 20% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/equityedge.

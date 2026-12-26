@@ -13,6 +13,14 @@ Perpetuals traders get a focused HyroTrader reference here: company information,
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hyrotrader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/hyrotrader/ (markdown: https://propfirmdiscount.com/deals/hyrotrader/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Fake Token / Impersonation Warning (`fake_token`)
+- Risk source type: Firm Official Statement (`firm_official`)
+- Risk details: • Firm warned on 2026-12-25 that a HYRO token is unauthorized and unofficial; the firm has issued no token — do not buy. • Hyro Protocol is a product, not a token; warning still standing as of 2026-12-26.
+- Primary risk source: https://x.com/hyrotrader_com/status/2136497986939031941
+- Risk last checked: 2026-12-26
+
 ## HyroTrader challenge pricing & trading rules
 
 Compare every HyroTrader challenge side by side — regular and discounted checkout fees across all account sizes.

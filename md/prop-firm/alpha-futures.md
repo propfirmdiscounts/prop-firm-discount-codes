@@ -19,6 +19,14 @@ This Alpha Futures profile gathers company information, contact details and trad
 - Firm overview page: https://propfirmdiscount.com/prop-firm/alpha-futures/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/alpha-futures/ (markdown: https://propfirmdiscount.com/deals/alpha-futures/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Delisted (`delisted`)
+- Risk source type: Official Warning List (`warning_list`)
+- Risk details: • Delisted by Prop Firm Match (newest delisting entry, dated 2026-07-12); still listed as of 2026-12-26. • Firm still operating and selling in December 2026; delisting reason not published in the listing.
+- Primary risk source: https://propfirmmatch.com/unlisted-firms
+- Risk last checked: 2026-12-26
+
 ## Alpha Futures challenge pricing & trading rules
 
 Compare every Alpha Futures challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/alphafutures.

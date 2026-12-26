@@ -20,6 +20,24 @@ Four markets meet in this Goat Funded Trader profile: company information, conta
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/goat-funded-trader/ (markdown: https://propfirmdiscount.com/deals/goat-funded-trader/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Wishes Tower International Limited (CFD & Perps); WITI Limited (Futures)
+- Founded year: 2022
+- HQ country: Hong Kong
+- Registered / HQ address: Room 2007, 20/F, Chinachem Leighton Plaza, 29 Leighton Road, Causeway Bay, Hong Kong (CFD & Perps); 12/F, Chinachem Leighton Plaza, 29 Leighton Road, Causeway Bay, Hong Kong (Futures)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader, TradeLocker, TradingView, NinjaTrader, Tradovate, Quantower, Volumetrica, ATAS, TickBlaze, DeepCharts, Tradesea, WealthCharts, GOAT Funded Perps terminal
+- Platform geo-restrictions (firm-stated): MetaTrader 5 and cTrader are not available to traders in the United States
+- Payout methods: Rise, Crypto, Bank Wire, Skrill, USDT, USDC
+- Minimum payout: $100 (CFD; $200 minimum for Rise; Instant Daily has no $100 minimum, 1%-3% daily request); $500 (Futures, $100 on Static); $40 (Perps)
+- Payout processing time (published claim, not independently verified): Within 2 business days (CFD & Futures; $1,000 bonus if not processed in time); Same day (Perps) (published claim — not independently verified)
+- Restricted countries: Afghanistan (CFD & Futures only), Albania (Futures only), Algeria (Futures only), Antarctica (Futures only), Bangladesh (Futures only), Belarus (CFD & Futures only), Bolivia (CFD only), Bosnia (CFD & Futures only), Bulgaria (Futures only), Cambodia (Perps only), Central African Republic (CFD & Futures only), Chad (Futures only), Chile (CFD only), Congo (Futures only), Cuba (CFD & Futures only), Côte d'Ivoire (Futures only), Democratic Republic of the Congo (CFD only), Djibouti (Futures only), Ethiopia (Futures only), Guinea-Bissau (Futures only), Hong Kong, Indonesia (Futures only), Iran (CFD & Futures only), Iraq and the Levant (ISIL) (Futures only), Islamic State in Iraq and the Levant and Al-Qaida (CFD only), Israel (CFD & Futures only), Jordan (CFD & Futures only), Laos (CFD & Futures only), Lebanon (CFD & Futures only), Lesotho (Futures only), Libya (CFD & Futures only), Malawi (Futures only), Malaysia (Futures only), Mali (CFD & Futures only), Morocco (Futures only), Myanmar (CFD & Futures only), North Korea (CFD & Futures only), Pakistan (Futures only), Palestine (Futures only), Panama (Futures only), Papua New Guinea (CFD only), Philippines (Futures only), Romania (Futures only), Russia (CFD & Futures only), Rwanda (Futures only), Senegal (CFD & Futures only), Sierra Leone (Futures only), Singapore (CFD only), Slovenia (Futures only), Somalia (CFD & Futures only), South Korea (CFD only), South Sudan (CFD & Futures only), Sri Lanka (Futures only), Sudan (CFD & Futures only), Syria (CFD & Futures only), Taiwan (Perps only), Tajikistan (Futures only), Timor-Leste (Futures only), Togo (CFD only), Turkey (Futures only), Uganda (Futures only), Ukraine (CFD & Futures only), United Arab Emirates (Perps only), Venezuela (CFD & Futures only), Vietnam (Futures & Perps only), Yemen (CFD & Futures only), Zimbabwe (CFD & Futures only)
+- Official social channels: X: @GoatFunded (https://x.com/GoatFunded) · Discord: https://discord.gg/ZRNesgBrtv (https://discord.gg/ZRNesgBrtv) · Telegram: not found on official site · Instagram: @goatfundedtraderhq (https://www.instagram.com/goatfundedtraderhq/)
+- Official website last checked: 2026-12-27
+
 ## Goat Funded Trader challenge pricing & trading rules
 
 The Goat Funded Trader discount code CSV offers 55% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/goatfunded.
@@ -28,72 +46,72 @@ The pricing table covers 100 account options across Forex/CFD, Futures, Perps an
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step GOAT | $5K | $57 | $25.65 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. One-Time Payment. |
-| Forex/CFD | 1 Step GOAT | $10K | $90 | $40.50 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. One-Time Payment. |
-| Forex/CFD | 1 Step GOAT | $25K | $163 | $73.35 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. One-Time Payment. |
-| Forex/CFD | 1 Step GOAT | $50K | $247 | $111.15 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. One-Time Payment. |
-| Forex/CFD | 1 Step GOAT | $100K | $413 | $185.85 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. One-Time Payment. |
-| Forex/CFD | 1 Step GOAT | $200K | $747 | $336.15 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. One-Time Payment. |
-| Forex/CFD | 2 Step GOAT | $5K | $37 | $16.65 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. One-Time Payment. |
-| Forex/CFD | 2 Step GOAT | $10K | $78 | $35.10 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. One-Time Payment. |
-| Forex/CFD | 2 Step GOAT | $25K | $176 | $79.20 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. One-Time Payment. |
-| Forex/CFD | 2 Step GOAT | $50K | $346 | $155.70 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. One-Time Payment. |
-| Forex/CFD | 2 Step GOAT | $100K | $521 | $234.45 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. One-Time Payment. |
-| Forex/CFD | 2 Step GOAT | $150K | $842 | $378.90 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. One-Time Payment. |
-| Forex/CFD | 2 Step Premium | $5K | $27 | $12.15 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. One-Time Payment. |
-| Forex/CFD | 2 Step Premium | $10K | $50 | $22.50 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. One-Time Payment. |
-| Forex/CFD | 2 Step Premium | $25K | $133 | $59.85 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. One-Time Payment. |
-| Forex/CFD | 2 Step Premium | $50K | $233 | $104.85 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. One-Time Payment. |
-| Forex/CFD | 2 Step Premium | $100K | $450 | $202.50 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. One-Time Payment. |
-| Forex/CFD | 2 Step Premium | $200K | $950 | $427.50 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. One-Time Payment. |
-| Forex/CFD | 100K 2-Step | $100K | $478 | $215.10 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Daily | $1K | $28 | $12.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. One-Time Payment. |
-| Forex/CFD | Instant Daily | $2.5K | $68 | $30.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. One-Time Payment. |
-| Forex/CFD | Instant Daily | $5K | $128 | $57.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. One-Time Payment. |
-| Forex/CFD | Instant Daily | $10K | $228 | $102.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. One-Time Payment. |
-| Forex/CFD | Instant Daily | $25K | $528 | $237.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. One-Time Payment. |
-| Forex/CFD | Instant Daily | $50K | $916 | $412.20 | 55% off | CSV | Prices shown for the Trailing maximum loss option. One-Time Payment. |
-| Forex/CFD | Instant Hero | $5K | $28 | $12.60 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $10K | $107 | $48.15 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $15K | $157 | $70.65 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $25K | $240 | $108 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $50K | $357 | $160.65 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $100K | $657 | $295.65 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $200K | $1,157 | $520.65 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $300K | $1,663 | $748.35 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Hero | $400K | $2,330 | $1,048.50 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $5K | $108 | $48.60 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $10K | $170 | $76.50 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $25K | $343 | $154.35 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $50K | $527 | $237.15 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $100K | $880 | $396 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $200K | $1,796 | $808.20 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $300K | $2,589 | $1,165.05 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant GOAT | $400K | $3,237 | $1,456.65 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Premium | $5K | $148 | $66.60 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Premium | $10K | $330 | $148.50 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Premium | $15K | $480 | $216 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Premium | $25K | $663 | $298.35 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Premium | $50K | $930 | $418.50 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Premium | $100K | $1,480 | $666 | 55% off | CSV | One-Time Payment. |
-| Forex/CFD | Instant Premium | $150K | $2,480 | $1,116 | 55% off | CSV | One-Time Payment. |
-| Futures | GOAT Daily | $25K | $148 | $66.60 | 55% off | CSV | One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | GOAT Daily | $50K | $198 | $89.10 | 55% off | CSV | One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | GOAT Daily | $100K | $318 | $143.10 | 55% off | CSV | One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | GOAT Daily | $150K | $458 | $206.10 | 55% off | CSV | One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | Flex | $50K | $178 | $80.10 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) · 40% consistency (default) · 50% consistency optional at checkout (+$8 / +$15 / +$24 for $50K / $100K / $150K) · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | Flex | $100K | $316 | $142.20 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) · 40% consistency (default) · 50% consistency optional at checkout (+$8 / +$15 / +$24 for $50K / $100K / $150K) · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | Flex | $150K | $464 | $208.80 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) · 40% consistency (default) · 50% consistency optional at checkout (+$8 / +$15 / +$24 for $50K / $100K / $150K) · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | EOD | $50K | $155 | $69.75 | 55% off | CSV | Prices shown for the 50% consistency option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | EOD | $100K | $297 | $133.65 | 55% off | CSV | Prices shown for the 50% consistency option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | EOD | $150K | $416 | $187.20 | 55% off | CSV | Prices shown for the 50% consistency option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | Instant | $25K | $313 | $140.85 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) and the 15% consistency option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | Instant | $50K | $448 | $201.60 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) and the 15% consistency option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | Instant | $100K | $605 | $272.25 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) and the 15% consistency option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | Instant | $150K | $718 | $323.10 | 55% off | CSV | Prices shown with the Daily Drawdown option (not None) and the 15% consistency option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | GOAT Static | $5K | $98 | $44.10 | 55% off | CSV | One-phase evaluation · Static drawdown · Prices shown with the Daily Drawdown option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | GOAT Static | $10K | $150 | $67.50 | 55% off | CSV | One-phase evaluation · Static drawdown · Prices shown with the Daily Drawdown option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
-| Futures | GOAT Static | $25K | $350 | $157.50 | 55% off | CSV | One-phase evaluation · Static drawdown · Prices shown with the Daily Drawdown option · One-Time Payment · No Activation Fee · Path to Live: instead of going live, take 50% of your live drawdown as an instant payout; taking it closes your Funded Accounts and settles everything due on them |
+| Forex/CFD | 1 Step GOAT | $5K | $57 | $25.65 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. |
+| Forex/CFD | 1 Step GOAT | $10K | $90 | $40.50 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. |
+| Forex/CFD | 1 Step GOAT | $25K | $163 | $73.35 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. |
+| Forex/CFD | 1 Step GOAT | $50K | $247 | $111.15 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. |
+| Forex/CFD | 1 Step GOAT | $100K | $413 | $185.85 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. |
+| Forex/CFD | 1 Step GOAT | $200K | $747 | $336.15 | 55% off | CSV | Prices shown for the 2% maximum daily loss option. |
+| Forex/CFD | 2 Step GOAT | $5K | $37 | $16.65 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. |
+| Forex/CFD | 2 Step GOAT | $10K | $78 | $35.10 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. |
+| Forex/CFD | 2 Step GOAT | $25K | $176 | $79.20 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. |
+| Forex/CFD | 2 Step GOAT | $50K | $346 | $155.70 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. |
+| Forex/CFD | 2 Step GOAT | $100K | $521 | $234.45 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. |
+| Forex/CFD | 2 Step GOAT | $150K | $842 | $378.90 | 55% off | CSV | Prices shown for the Floating Loss Limit OFF option. |
+| Forex/CFD | 2 Step Premium | $5K | $27 | $12.15 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. |
+| Forex/CFD | 2 Step Premium | $10K | $50 | $22.50 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. |
+| Forex/CFD | 2 Step Premium | $25K | $133 | $59.85 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. |
+| Forex/CFD | 2 Step Premium | $50K | $233 | $104.85 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. |
+| Forex/CFD | 2 Step Premium | $100K | $450 | $202.50 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. |
+| Forex/CFD | 2 Step Premium | $200K | $950 | $427.50 | 55% off | CSV | Prices shown for the 6% Phase 2 profit target and 3% maximum daily loss options. |
+| Forex/CFD | 100K 2-Step | $100K | $478 | $215.10 | 55% off | CSV | Promotional $100K account. |
+| Forex/CFD | Instant Daily | $1K | $28 | $12.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. 30-day account lifespan. |
+| Forex/CFD | Instant Daily | $2.5K | $68 | $30.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. 30-day account lifespan. |
+| Forex/CFD | Instant Daily | $5K | $128 | $57.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. 30-day account lifespan. |
+| Forex/CFD | Instant Daily | $10K | $228 | $102.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. 30-day account lifespan. |
+| Forex/CFD | Instant Daily | $25K | $528 | $237.60 | 55% off | CSV | Prices shown for the Trailing maximum loss option. 30-day account lifespan. |
+| Forex/CFD | Instant Daily | $50K | $916 | $412.20 | 55% off | CSV | Prices shown for the Trailing maximum loss option. 30-day account lifespan. |
+| Forex/CFD | Instant Hero | $5K | $28 | $12.60 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $10K | $107 | $48.15 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $15K | $157 | $70.65 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $25K | $240 | $108 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $50K | $357 | $160.65 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $100K | $657 | $295.65 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $200K | $1,157 | $520.65 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $300K | $1,663 | $748.35 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Hero | $400K | $2,330 | $1,048.50 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $5K | $108 | $48.60 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $10K | $170 | $76.50 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $25K | $343 | $154.35 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $50K | $527 | $237.15 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $100K | $880 | $396 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $200K | $1,796 | $808.20 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $300K | $2,589 | $1,165.05 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant GOAT | $400K | $3,237 | $1,456.65 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Premium | $5K | $148 | $66.60 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Premium | $10K | $330 | $148.50 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Premium | $15K | $480 | $216 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Premium | $25K | $663 | $298.35 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Premium | $50K | $930 | $418.50 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Premium | $100K | $1,480 | $666 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Forex/CFD | Instant Premium | $150K | $2,480 | $1,116 | 55% off | CSV | Prices shown for the Static maximum loss option. |
+| Futures | GOAT Daily | $25K | $164 | $73.80 | 55% off | CSV | Prices shown for the 40% consistency and EOD trailing drawdown options. Path to Live by invitation. |
+| Futures | GOAT Daily | $50K | $220 | $99 | 55% off | CSV | Prices shown for the 40% consistency and EOD trailing drawdown options. Path to Live by invitation. |
+| Futures | GOAT Daily | $100K | $353 | $158.85 | 55% off | CSV | Prices shown for the 40% consistency and EOD trailing drawdown options. Path to Live by invitation. |
+| Futures | GOAT Daily | $150K | $508 | $228.60 | 55% off | CSV | Prices shown for the 40% consistency and EOD trailing drawdown options. Path to Live by invitation. |
+| Futures | Flex | $50K | $175 | $78.75 | 55% off | CSV | Prices shown with the Daily Drawdown option and 40% consistency. Path to Live by invitation. |
+| Futures | Flex | $100K | $308 | $138.60 | 55% off | CSV | Prices shown with the Daily Drawdown option and 40% consistency. Path to Live by invitation. |
+| Futures | Flex | $150K | $448 | $201.60 | 55% off | CSV | Prices shown with the Daily Drawdown option and 40% consistency. Path to Live by invitation. |
+| Futures | EOD | $50K | $173 | $77.85 | 55% off | CSV | Prices shown for the 50% consistency option. Path to Live by invitation. |
+| Futures | EOD | $100K | $288 | $129.60 | 55% off | CSV | Prices shown for the 50% consistency option. Path to Live by invitation. |
+| Futures | EOD | $150K | $400 | $180 | 55% off | CSV | Prices shown for the 50% consistency option. Path to Live by invitation. |
+| Futures | Instant | $25K | $313 | $140.85 | 55% off | CSV | Prices shown with the Daily Drawdown option and 15% consistency. Path to Live by invitation. |
+| Futures | Instant | $50K | $448 | $201.60 | 55% off | CSV | Prices shown with the Daily Drawdown option and 15% consistency. Path to Live by invitation. |
+| Futures | Instant | $100K | $605 | $272.25 | 55% off | CSV | Prices shown with the Daily Drawdown option and 15% consistency. Path to Live by invitation. |
+| Futures | Instant | $150K | $718 | $323.10 | 55% off | CSV | Prices shown with the Daily Drawdown option and 15% consistency. Path to Live by invitation. |
+| Futures | GOAT Static | $5K | $98 | $44.10 | 55% off | CSV | Prices shown with the Daily Drawdown option. Path to Live by invitation. |
+| Futures | GOAT Static | $10K | $150 | $67.50 | 55% off | CSV | Prices shown with the Daily Drawdown option. Path to Live by invitation. |
+| Futures | GOAT Static | $25K | $350 | $157.50 | 55% off | CSV | Prices shown with the Daily Drawdown option. Path to Live by invitation. |
 | Perps | Standard Classic | $5K | $64.44 | $29 | 55% off | CSV | One-Time Payment. |
 | Perps | Standard Classic | $10K | $131.11 | $59 | 55% off | CSV | One-Time Payment. |
 | Perps | Standard Classic | $25K | $308.89 | $139 | 55% off | CSV | One-Time Payment. |

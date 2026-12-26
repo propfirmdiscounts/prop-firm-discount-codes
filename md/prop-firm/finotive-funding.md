@@ -20,6 +20,37 @@ Finotive Funding's full Forex/CFD range is profiled here with company informatio
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/finotive-funding/ (markdown: https://propfirmdiscount.com/deals/finotive-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Finotive Funding Technologies Limited
+- Founded year: 2021
+- HQ country: United Arab Emirates
+- Registered / HQ address: Innovation One Building, Level 2, DIFC, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, PayPal, Revolut, Finotive Pay
+- Minimum payout: 1% of Initial Account Balance (all account types; no USD cap)
+- Payout processing time (published claim, not independently verified): Withdrawals processed every Friday from Finotive Pay (instant transfer to Finotive Pay wallet) (published claim — not independently verified)
+- Restricted countries: Abkhazia, Crimea, Donetsk People's Republic, Iran, Kherson, Luhansk People's Republic, Nagorno-Karabakh Republic, North Korea, Palestine, Sevastopol, Somaliland, South Ossetia, Transnistrian, Turkish Republic of Northern Cyprus, Zaporizhzhia
+- Official social channels: X: @finotivefunding (https://x.com/finotivefunding) · Discord: https://discord.gg/fPD5rnQJqc (https://discord.gg/fPD5rnQJqc) · Telegram: not found on official site · Instagram: @finotive_funding (https://www.instagram.com/finotive_funding/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-16
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-16 | Finotive Futures Flex programme | — | One-step 50K/100K/150K launched: no daily drawdown, no activation fee, consistency 40% evaluation only, payout on demand 90/10 after 5 profitable days + 1% profit | https://help.finotivefutures.com/en/articles/72-finotive-flex-challenge-1-step-complete-guide |
+| 2026-12-15 | Minimum payout | Capped at $100 | 1% of initial capital, $100 cap removed | https://help.finotivefunding.com/en/articles/982-what-are-the-minimum-reward-payment-request-amounts |
+
 ## Finotive Funding challenge pricing & trading rules
 
 The Finotive Funding discount code PFDC offers 65% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/finotivefunding.
@@ -28,45 +59,45 @@ The pricing table covers 39 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Challenge - Two stages | $2.5K | $30 | $22.50 | 25% off | PFDC | Two-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - Two stages | $5K | $55 | $41.25 | 25% off | PFDC | Two-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - Two stages | $10K | $100 | $75 | 25% off | PFDC | Two-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - Two stages | $25K | $225 | $168.75 | 25% off | PFDC | Two-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - Two stages | $50K | $440 | $330 | 25% off | PFDC | Two-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - Two stages | $100K | $595 | $446.25 | 25% off | PFDC | Two-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - Two stages | $200K | $995 | $746.25 | 25% off | PFDC | Two-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - One stages | $2.5K | $40 | $30 | 25% off | PFDC | One-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - One stages | $5K | $70 | $52.50 | 25% off | PFDC | One-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - One stages | $10K | $110 | $82.50 | 25% off | PFDC | One-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - One stages | $25K | $250 | $187.50 | 25% off | PFDC | One-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - One stages | $50K | $450 | $337.50 | 25% off | PFDC | One-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - One stages | $100K | $650 | $487.50 | 25% off | PFDC | One-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Challenge - One stages | $200K | $1,160 | $870 | 25% off | PFDC | One-stage challenge. Refundable Fee. One Time Fee. Zero activation fees. · Refundable Fee. One Time Fee. Zero activation fees. |
-| Instant Funding - Standard | $2.5K | $150 | $112.50 | 25% off | PFDC | Instant Funding - Standard. One Time Fee. Zero activation fees. · Instant Funding - Standard. One Time Fee. Zero activation fees. |
-| Instant Funding - Standard | $5K | $275 | $206.25 | 25% off | PFDC | Instant Funding - Standard. One Time Fee. Zero activation fees. · Instant Funding - Standard. One Time Fee. Zero activation fees. |
-| Instant Funding - Standard | $10K | $500 | $375 | 25% off | PFDC | Instant Funding - Standard. One Time Fee. Zero activation fees. · Instant Funding - Standard. One Time Fee. Zero activation fees. |
-| Instant Funding - Standard | $25K | $1,100 | $825 | 25% off | PFDC | Instant Funding - Standard. One Time Fee. Zero activation fees. · Instant Funding - Standard. One Time Fee. Zero activation fees. |
-| Instant Funding - Standard | $50K | $1,900 | $1,425 | 25% off | PFDC | Instant Funding - Standard. One Time Fee. Zero activation fees. · Instant Funding - Standard. One Time Fee. Zero activation fees. |
-| Instant Funding - Standard | $100K | $3,275 | $2,456.25 | 25% off | PFDC | Instant Funding - Standard. One Time Fee. Zero activation fees. · Instant Funding - Standard. One Time Fee. Zero activation fees. |
-| Instant Funding - Lite | $2.5K | $75 | $56.25 | 25% off | PFDC | Instant Funding - Lite. One Time Fee. Zero activation fees. · Instant Funding - Lite. One Time Fee. Zero activation fees. |
-| Instant Funding - Lite | $5K | $139 | $104.25 | 25% off | PFDC | Instant Funding - Lite. One Time Fee. Zero activation fees. · Instant Funding - Lite. One Time Fee. Zero activation fees. |
-| Instant Funding - Lite | $10K | $250 | $187.50 | 25% off | PFDC | Instant Funding - Lite. One Time Fee. Zero activation fees. · Instant Funding - Lite. One Time Fee. Zero activation fees. |
-| Instant Funding - Lite | $25K | $550 | $412.50 | 25% off | PFDC | Instant Funding - Lite. One Time Fee. Zero activation fees. · Instant Funding - Lite. One Time Fee. Zero activation fees. |
-| Instant Funding - Lite | $50K | $950 | $712.50 | 25% off | PFDC | Instant Funding - Lite. One Time Fee. Zero activation fees. · Instant Funding - Lite. One Time Fee. Zero activation fees. |
-| Instant Funding - Lite | $100K | $1,639 | $1,229.25 | 25% off | PFDC | Instant Funding - Lite. One Time Fee. Zero activation fees. · Instant Funding - Lite. One Time Fee. Zero activation fees. |
-| Finotive Pro - Two stages | $50K | $469 | $351.75 | 25% off | PFDC | Finotive Pro - Two stages. Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. · Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. |
-| Finotive Pro - Two stages | $100K | $744 | $558 | 25% off | PFDC | Finotive Pro - Two stages. Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. · Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. |
-| Finotive Pro - Two stages | $200K | $1,484 | $1,113 | 25% off | PFDC | Finotive Pro - Two stages. Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. · Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. |
-| Finotive Pro - One stages | $50K | $514 | $385.50 | 25% off | PFDC | Finotive Pro - One stages. Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. · Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. |
-| Finotive Pro - One stages | $100K | $914 | $685.50 | 25% off | PFDC | Finotive Pro - One stages. Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. · Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. |
-| Finotive Pro - One stages | $200K | $1,799 | $1,349.25 | 25% off | PFDC | Finotive Pro - One stages. Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. · Fixed Salary + Refundable Fee. One-Time Payment. No Activation Fee. |
-| 2 Step Solo FX | $2.5K | $12.50 | $4.38 | 65% off | PFDC | 2 Step Solo FX. Forex only on MT5. One Time Fee. Zero activation fees. · Forex only on MT5. One Time Fee. Zero activation fees. |
-| 2 Step Solo FX | $5K | $22.50 | $7.88 | 65% off | PFDC | 2 Step Solo FX. Forex only on MT5. One Time Fee. Zero activation fees. · Forex only on MT5. One Time Fee. Zero activation fees. |
-| 2 Step Solo FX | $10K | $40 | $14 | 65% off | PFDC | 2 Step Solo FX. Forex only on MT5. One Time Fee. Zero activation fees. · Forex only on MT5. One Time Fee. Zero activation fees. |
-| 2 Step Solo FX | $25K | $100 | $35 | 65% off | PFDC | 2 Step Solo FX. Forex only on MT5. One Time Fee. Zero activation fees. · Forex only on MT5. One Time Fee. Zero activation fees. |
-| 2 Step Solo FX | $50K | $175 | $61.25 | 65% off | PFDC | 2 Step Solo FX. Forex only on MT5. One Time Fee. Zero activation fees. · Forex only on MT5. One Time Fee. Zero activation fees. |
-| 2 Step Solo FX | $100K | $325 | $113.75 | 65% off | PFDC | 2 Step Solo FX. Forex only on MT5. One Time Fee. Zero activation fees. · Forex only on MT5. One Time Fee. Zero activation fees. |
-| 2 Step Solo FX | $200K | $600 | $210 | 65% off | PFDC | 2 Step Solo FX. Forex only on MT5. One Time Fee. Zero activation fees. · Forex only on MT5. One Time Fee. Zero activation fees. |
+| Challenge - Two stages | $2.5K | $30 | $10.50 | 65% off | PFDC | Two-stage challenge. |
+| Challenge - Two stages | $5K | $55 | $19.25 | 65% off | PFDC | Two-stage challenge. |
+| Challenge - Two stages | $10K | $100 | $35 | 65% off | PFDC | Two-stage challenge. |
+| Challenge - Two stages | $25K | $225 | $78.75 | 65% off | PFDC | Two-stage challenge. |
+| Challenge - Two stages | $50K | $440 | $154 | 65% off | PFDC | Two-stage challenge. |
+| Challenge - Two stages | $100K | $595 | $208.25 | 65% off | PFDC | Two-stage challenge. |
+| Challenge - Two stages | $200K | $995 | $348.25 | 65% off | PFDC | Two-stage challenge. |
+| Challenge - One stages | $2.5K | $40 | $14 | 65% off | PFDC | One-stage challenge. |
+| Challenge - One stages | $5K | $70 | $24.50 | 65% off | PFDC | One-stage challenge. |
+| Challenge - One stages | $10K | $110 | $38.50 | 65% off | PFDC | One-stage challenge. |
+| Challenge - One stages | $25K | $250 | $87.50 | 65% off | PFDC | One-stage challenge. |
+| Challenge - One stages | $50K | $450 | $157.50 | 65% off | PFDC | One-stage challenge. |
+| Challenge - One stages | $100K | $650 | $227.50 | 65% off | PFDC | One-stage challenge. |
+| Challenge - One stages | $200K | $1,160 | $406 | 65% off | PFDC | One-stage challenge. |
+| Instant Funding - Standard | $2.5K | $150 | $52.50 | 65% off | PFDC | Instant funded account — Standard. |
+| Instant Funding - Standard | $5K | $275 | $96.25 | 65% off | PFDC | Instant funded account — Standard. |
+| Instant Funding - Standard | $10K | $500 | $175 | 65% off | PFDC | Instant funded account — Standard. |
+| Instant Funding - Standard | $25K | $1,100 | $385 | 65% off | PFDC | Instant funded account — Standard. |
+| Instant Funding - Standard | $50K | $1,900 | $665 | 65% off | PFDC | Instant funded account — Standard. |
+| Instant Funding - Standard | $100K | $3,275 | $1,146.25 | 65% off | PFDC | Instant funded account — Standard. |
+| Instant Funding - Lite | $2.5K | $75 | $26.25 | 65% off | PFDC | Instant funded account — Lite. |
+| Instant Funding - Lite | $5K | $139 | $48.65 | 65% off | PFDC | Instant funded account — Lite. |
+| Instant Funding - Lite | $10K | $250 | $87.50 | 65% off | PFDC | Instant funded account — Lite. |
+| Instant Funding - Lite | $25K | $550 | $192.50 | 65% off | PFDC | Instant funded account — Lite. |
+| Instant Funding - Lite | $50K | $950 | $332.50 | 65% off | PFDC | Instant funded account — Lite. |
+| Instant Funding - Lite | $100K | $1,639 | $573.65 | 65% off | PFDC | Instant funded account — Lite. |
+| Finotive Pro - Two stages | $50K | $469 | $164.15 | 65% off | PFDC | Finotive Pro — two-stage. |
+| Finotive Pro - Two stages | $100K | $744 | $260.40 | 65% off | PFDC | Finotive Pro — two-stage. |
+| Finotive Pro - Two stages | $200K | $1,484 | $519.40 | 65% off | PFDC | Finotive Pro — two-stage. |
+| Finotive Pro - One stages | $50K | $514 | $179.90 | 65% off | PFDC | Finotive Pro — one-stage. |
+| Finotive Pro - One stages | $100K | $914 | $319.90 | 65% off | PFDC | Finotive Pro — one-stage. |
+| Finotive Pro - One stages | $200K | $1,799 | $629.65 | 65% off | PFDC | Finotive Pro — one-stage. |
+| 2 Step Solo FX | $2.5K | $12.50 | $4.38 | 65% off | PFDC | 2-Step Solo FX — Forex only on MT5. |
+| 2 Step Solo FX | $5K | $22.50 | $7.88 | 65% off | PFDC | 2-Step Solo FX — Forex only on MT5. |
+| 2 Step Solo FX | $10K | $40 | $14 | 65% off | PFDC | 2-Step Solo FX — Forex only on MT5. |
+| 2 Step Solo FX | $25K | $100 | $35 | 65% off | PFDC | 2-Step Solo FX — Forex only on MT5. |
+| 2 Step Solo FX | $50K | $175 | $61.25 | 65% off | PFDC | 2-Step Solo FX — Forex only on MT5. |
+| 2 Step Solo FX | $100K | $325 | $113.75 | 65% off | PFDC | 2-Step Solo FX — Forex only on MT5. |
+| 2 Step Solo FX | $200K | $600 | $210 | 65% off | PFDC | 2-Step Solo FX — Forex only on MT5. |
 
 ### Finotive Funding evaluation rules by program
 

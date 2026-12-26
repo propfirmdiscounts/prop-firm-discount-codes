@@ -8,7 +8,7 @@ Prop Trading Firms List – All Proprietary Trading Brands
 
 ### Prop Firms Directory – Deals & Promotions Tracked
 
-The complete PropFirmDiscount directory: 290 prop firm brands, 124 of them carrying live deals right now - coupon codes and promotions on challenges, evaluations, resets and funded-account add-ons. Each brand page collects that firm's current offers, every code checked at checkout before listing, alongside its Trustpilot rating and review history.
+The complete PropFirmDiscount directory: 290 prop firm brands, 123 of them carrying live deals right now - coupon codes and promotions on challenges, evaluations, resets and funded-account add-ons. Each brand page collects that firm's current offers, every code checked at checkout before listing, alongside its Trustpilot rating and review history.
 
 [For Prop Firm Owners](#owner)
 
@@ -48,7 +48,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | Bullwaves Prime | PFD | 10% | standing | 2026-12-24 · [deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/) | Christmas | 19 / 28 | https://propfirmdiscount.com/go/bullwaves | https://propfirmdiscount.com/prop-firm/bullwaves/ |
 | CoinProp | PFD | 15% | standing | 2026-12-25 · [deal](https://propfirmdiscount.com/deals/coinprop/coinprop-christmas-35-off-signature-20-off-booster/) | Christmas | 2 / 2 | https://propfirmdiscount.com/go/coinprop | https://propfirmdiscount.com/prop-firm/coinprop/ |
 | Crypto Fund Trader | platinum5 | 5% | standing | 2026-12-17 · [deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/) | Christmas | 9 / 11 | https://propfirmdiscount.com/go/cryptofundtrader | https://propfirmdiscount.com/prop-firm/crypto-fund-trader/ |
-| Direct Funded Trader | PFD | 50% | standing | 2026-11-24 · [deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/) | - | 7 / 12 | https://propfirmdiscount.com/go/directfundedtrader | https://propfirmdiscount.com/prop-firm/direct-funded-trader/ |
+| Direct Funded Trader | PFD | 50% | standing | 2026-12-26 · [deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) | Christmas | 8 / 13 | https://propfirmdiscount.com/go/directfundedtrader | https://propfirmdiscount.com/prop-firm/direct-funded-trader/ |
 | Doji Perps | PFD | 50% | standing | 2026-11-30 · [deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/) | Cyber Monday | 6 / 6 | https://propfirmdiscount.com/go/dojifunding | https://propfirmdiscount.com/prop-firm/doji-funding/ |
 | Dominion Funding | PFD5PC | 5% | standing | 2026-12-22 · [deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/) | Christmas | 18 / 26 | https://propfirmdiscount.com/go/dominionfunding | https://propfirmdiscount.com/prop-firm/dominion-funding/ |
 | E8 Markets | PFDC | Up to 53% | standing | 2026-12-22 · [deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) | Christmas | 19 / 23 | https://propfirmdiscount.com/go/e8funding | https://propfirmdiscount.com/prop-firm/e8-markets/ |
@@ -81,7 +81,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | QT Futures | PFDDEAL | 50% | standing | 2026-01-19 · [deal](https://propfirmdiscount.com/deals/qt-futures/qt-futures-30-off-evaluations-activation/) | - | 1 / 3 | https://propfirmdiscount.com/go/qtfunded | https://propfirmdiscount.com/prop-firm/qt-futures/ |
 | SabioTrade | PFD | 30% | standing | 2026-12-17 · [deal](https://propfirmdiscount.com/deals/sabiotrade/sabiotrade-buy-1-get-1-free-december-accounts/) | Flash Sale | 5 / 7 | https://propfirmdiscount.com/go/sabiotrade | https://propfirmdiscount.com/prop-firm/sabiotrade/ |
 | Super Funded | CHUN | 30% | standing | 2026-06-26 · [deal](https://propfirmdiscount.com/deals/super-funded/super-funded-30-off-100k-200k/) | - | 20 / 29 | https://propfirmdiscount.com/go/superfunded | https://propfirmdiscount.com/prop-firm/super-funded/ |
-| TX3 Funding | PFD1 | 25% | standing | 2026-12-14 · [deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/) | Christmas | 51 / 68 | https://propfirmdiscount.com/go/tx3funding | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
+| TX3 Funding | PFD1 | 25% | standing | 2026-12-26 · [deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/) | New Year's Eve | 52 / 69 | https://propfirmdiscount.com/go/tx3funding | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
 | The5ers | NKY03MTJGM | 5% | standing | 2026-12-20 · [deal](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/) | Christmas | 2 / 4 | https://propfirmdiscount.com/go/the5ers | https://propfirmdiscount.com/prop-firm/the5ers/ |
 | ThinkCapital | PFD | 50% | standing | 2026-12-17 · [deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) | Christmas | 25 / 34 | https://propfirmdiscount.com/go/thinkcapital | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
 | Top One Futures | PFD | 50% | standing | 2026-12-21 · [deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/) | Christmas | 16 / 18 | https://propfirmdiscount.com/go/toponefutures | https://propfirmdiscount.com/prop-firm/top-one-futures/ |
@@ -93,7 +93,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 
 ### How PropFirmDiscount Tracks These Firms
 
-Three separate signals appear on a brand page, and they come from different places. **Deals and codes** (124 brands have one live now) are added and re-checked by our editors against each firm's checkout. **Ratings and review counts** (271 brands are linked to Trustpilot) are pulled from the Trustpilot API twice a week - never typed in by hand - and shown with the date they were last confirmed. **The partner badge** (17 brands) reflects a direct relationship with PropFirmDiscount and is disclosed wherever it appears.
+Three separate signals appear on a brand page, and they come from different places. **Deals and codes** (123 brands have one live now) are added and re-checked by our editors against each firm's checkout. **Ratings and review counts** (271 brands are linked to Trustpilot) are pulled from the Trustpilot API twice a week - never typed in by hand - and shown with the date they were last confirmed. **The partner badge** (17 brands) reflects a direct relationship with PropFirmDiscount and is disclosed wherever it appears.
 
 A firm missing from the tracked list is not excluded for any quality reason - we simply have no verified deal from it today. Spot something out of date on a firm's page? Corrections are welcome through the contact details on that page.
 

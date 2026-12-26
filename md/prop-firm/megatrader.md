@@ -12,6 +12,14 @@ MegaTrader is recorded on this profile through its company information, contact 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/megatrader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/megatrader/ (markdown: https://propfirmdiscount.com/deals/megatrader/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Website offline/domain reported expired as of 2026-12-26; closure not confirmed (unverified).
+- Primary risk source: https://www.trustpilot.com/review/megatrader.io
+- Risk last checked: 2026-12-26
+
 ## MegaTrader active promotions & deal ledger
 
 - Full MegaTrader campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/megatrader/ (markdown mirror: https://propfirmdiscount.com/deals/megatrader/md)

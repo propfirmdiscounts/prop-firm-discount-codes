@@ -2,12 +2,14 @@
 
 Celebrate Christmas with exclusive prop firm discounts, reduced evaluation fees, and limited-time trading deals. Discover special holiday offers from top firms and maximize your savings this festive season.
 
-As of 2026-12-25, the biggest offers this month: 71% OFF with code UNWRAP71 at Alpha Funded, 60% OFF with code XMAS at Funding Your Trades, and 60% OFF with code XMAS at Tiger Funded.
+As of 2026-12-26, the biggest offers this month: 71% OFF with code UNWRAP71 at Alpha Funded, 60% OFF with code XMAS at Funding Your Trades, and 60% OFF with code XMAS at Tiger Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | Limited time | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
+| 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% OFF | 2026-12-31 18:59 | No Code Required | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
 | 2026-12-25 | Alpha Funded | Alpha Funded Christmas 71% Off Next Challenge | 71% OFF | 2026-12-26 | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-71-off-next-challenge/ |
 | 2026-12-25 | Funded Trader Markets | Funded Trader Markets $25K Instant Funded for $79 | Only $79 | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-25k-instant-funded-79/ |
 | 2026-12-25 | ThaurusGuru | ThaurusGuru Christmas Up to 30% Off Two Step $50K | 30% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/thaurusguru/thaurusguru-christmas-up-to-30-off-two-step-50k/ |
@@ -36,5 +38,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | City Traders Imperium (CTI) | City Traders Imperium 50% Off 1-Step $2.5K Christmas | 50% OFF | 2026-12-25 09:00 (ended) | - | https://propfirmdiscount.com/deals/city-traders-imperium/city-traders-imperium-day-24-50-off-1-step-2-5k/ |
 | 2026-12-24 | FundedSquad | FundedSquad Discount Code 65% Off Christmas BOGO Deal | 65% OFF | 2026-12-26 | - | https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-65-off-every-model-bogo/ |
 | 2026-12-24 | Sure Leverage Funding | Sure Leverage Funding 2 Free Add-Ons Christmas Eve | 2 Free Add-Ons | 2026-12-24 (ended) | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-christmas-day-11-free-add-ons/ |
-| 2026-12-24 | PipFarm | PipFarm Discount Code: 75% Off Everything Christmas | 75% OFF | 2026-12-26 07:00 (ended) | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/ |
-| 2026-12-24 | Alpha Capital Group | Alpha Capital Group Door 24: 50% Off All Plans | 50% OFF | 2026-12-26 | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-24-50-off-all-plans/ |

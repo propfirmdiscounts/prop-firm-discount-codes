@@ -15,6 +15,14 @@ Company information, contact details and trader reviews for Prop Number One are 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/prop-number-one/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/prop-number-one/ (markdown: https://propfirmdiscount.com/deals/prop-number-one/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Recorded as closed/offline in December 2026; website returns 404 (third-party tracker, unverified). • No official closure announcement found as of 2026-12-26.
+- Primary risk source: https://propfirmreviews.net/reviews/prop-number-one/
+- Risk last checked: 2026-12-26
+
 ## Prop Number One active promotions & deal ledger
 
 - Full Prop Number One campaign history (11 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/prop-number-one/ (markdown mirror: https://propfirmdiscount.com/deals/prop-number-one/md)

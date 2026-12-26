@@ -19,6 +19,24 @@ SabioTrade runs its own trading platform for Forex and CFD accounts, and this pr
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/sabiotrade/ (markdown: https://propfirmdiscount.com/deals/sabiotrade/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: CODEVIL IT ENGINEERING LIMITED (doing business as SabioTrade)
+- Founded year: 2021
+- HQ country: Ireland
+- Registered / HQ address: 2c, Grangegorman Lower, Smithfield, Dublin, Ireland, D07A433
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: SabioTrade Sim Traderoom (QuadCode proprietary platform)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Afghanistan, Belarus, Canada, Central African Republic, China, Cuba, Democratic Republic of the Congo, Ethiopia, Hong Kong, Iran, Iraq, Japan, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Palestine, Russia, Singapore, Somalia, South Korea, South Sudan, Sudan, Syria, Yemen, Zimbabwe
+- Official social channels: X: @SabioTrade (https://x.com/SabioTrade) · Discord: https://discord.gg/sabiotrade (https://discord.gg/sabiotrade) · Telegram: @sabiotrade (https://t.me/sabiotrade) · Instagram: @sabiotrade (https://www.instagram.com/sabiotrade/)
+- Official website last checked: 2026-12-27
+
 ## SabioTrade challenge pricing & trading rules
 
 The SabioTrade discount code PFD offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/sabiotrade.

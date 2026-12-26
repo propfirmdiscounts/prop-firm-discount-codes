@@ -20,6 +20,24 @@ Earn2Trade's futures programmes are compared here through company information, c
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/earn2trade/ (markdown: https://propfirmdiscount.com/deals/earn2trade/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Earn2Trade LLC (US); Bahia Education Services LLC (MENA franchise partner, UAE)
+- Founded year: Not Published
+- HQ country: United States; United Arab Emirates (MENA franchise partner)
+- Registered / HQ address: 30 N Gould St STE 4000, Sheridan, WY 82801, United States; 2nd Floor, Supreme Court Complex, Umm Hurair 2, Dubai, United Arab Emirates (MENA franchise partner)
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Rithmic, Quantower, Sierra Chart, ATAS, Bookmap, BlackArrow One, DeepCharts, Finamark, R Trader, R Trader Pro, MotiveWave, MultiCharts, Overcharts, Volfix, Jigsaw Daytradr, Tickblaze, Optimus Flow, GoCharting, EdgeProX, Traders Connect, Trade Navigator, Inside Edge Trader, Investor/RT, Photon, QScalp, QST, ScalpTool
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Deel, Bayzat
+- Minimum payout: $100 net (Trader Career Path/Gauntlet Mini); $500 minimum request / $250 minimum gross profit (Earn2Trade Access LiveSim)
+- Payout processing time (published claim, not independently verified): Weekly on Wednesdays (requests emailed by 2:00 PM CT on the preceding Friday) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Belarus, Burma/Myanmar, Central African Republic, China, Cuba, Democratic Republic of the Congo, Egypt, Iran, Iraq, Lebanon, Libya, Mali, Niger, North Korea, Pakistan, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Venezuela, Yemen
+- Official social channels: X: @earn2trade (https://x.com/earn2trade) · Discord: https://discord.gg/earn2trade (https://discord.gg/earn2trade) · Telegram: not found on official site · Instagram: @earn2trade (https://www.instagram.com/earn2trade/)
+- Official website last checked: 2026-12-27
+
 ## Earn2Trade challenge pricing & trading rules
 
 The Earn2Trade discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/earn2trade.
@@ -28,17 +46,17 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Trader Career Path® | $25K | $150 | $75 | 50% off | PFD | Original price is the one-time payment list price. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. · Starting Balance: $25,000. Max Virtual Account Size: $200,000. |
-| Trader Career Path® | $50K | $190 | $95 | 50% off | PFD | Original price is the one-time payment list price. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. · Starting Balance: $50,000. Max Virtual Account Size: $400,000. |
-| Trader Career Path® | $100K | $350 | $175 | 50% off | PFD | Original price is the one-time payment list price. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. · Starting Balance: $100,000. Max Virtual Account Size: $400,000. |
-| The Gauntlet Mini™ | $50K | $170 | $85 | 50% off | PFD | Original price is the one-time payment list price. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. · Starting Balance: $50,000. |
-| The Gauntlet Mini™ | $100K | $315 | $157.50 | 50% off | PFD | Original price is the one-time payment list price. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. · Starting Balance: $100,000. |
-| The Gauntlet Mini™ | $150K | $375 | $187.50 | 50% off | PFD | Original price is the one-time payment list price. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. · Starting Balance: $150,000. |
-| The Gauntlet Mini™ | $200K | $550 | $275 | 50% off | PFD | Original price is the one-time payment list price. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. · Starting Balance: $200,000. |
-| Access | $25K | $109 | $54.50 | 50% off | PFD | 60 days of access with a single payment. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. No Activation Fee. Rise withdrawal fee: Up to $40. |
-| Access | $50K | $165 | $82.50 | 50% off | PFD | 60 days of access with a single payment. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. No Activation Fee. Rise withdrawal fee: Up to $40. |
-| Access | $100K | $265 | $132.50 | 50% off | PFD | 60 days of access with a single payment. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. No Activation Fee. Rise withdrawal fee: Up to $40. |
-| Access | $150K | $369 | $184.50 | 50% off | PFD | 60 days of access with a single payment. One-Time Payment: 60 calendar days to pass, no auto-renewal. Paid reset = price paid minus $5, with a fresh 60 calendar days. No Activation Fee. Rise withdrawal fee: Up to $40. |
+| Trader Career Path® | $25K | $150 | $75 | 50% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $200K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| Trader Career Path® | $50K | $190 | $95 | 50% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $400K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| Trader Career Path® | $100K | $350 | $175 | 50% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $400K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $50K | $170 | $85 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $100K | $315 | $157.50 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $150K | $375 | $187.50 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $200K | $550 | $275 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| Access | $25K | $109 | $54.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
+| Access | $50K | $165 | $82.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
+| Access | $100K | $265 | $132.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
+| Access | $150K | $369 | $184.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
 
 ### Earn2Trade evaluation rules by program
 

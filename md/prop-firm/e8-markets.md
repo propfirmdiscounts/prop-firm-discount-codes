@@ -20,6 +20,36 @@ This E8 Markets profile brings together company information and contact details,
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/e8-markets/ (markdown: https://propfirmdiscount.com/deals/e8-markets/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: E8 Funding LLC (US); E8 Markets Ltd (Non-US, Saint Lucia)
+- Founded year: 2021
+- HQ country: United States
+- Registered / HQ address: 4101 McEwen Rd #205, Dallas, TX 75244, United States
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader, TradeLocker, Tradovate, E8 Terminal
+- Platform geo-restrictions (firm-stated): MT5 and cTrader unavailable for US clients (Classic)
+- Payout methods: Rise, WorkMarket
+- Minimum payout: $100 (E8 Pro: 1% of starting balance)
+- Payout processing time (published claim, not independently verified): Within 24 hours (median); up to 5 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Angola (Futures only), Belarus, Bhutan (Futures only), Burundi, Cameroon (Futures only), Central African Republic, China (Futures only), Congo, Cuba, Democratic Republic of the Congo, Egypt (Futures only), Ethiopia, Ghana (Futures only), Guinea (Futures only), Guinea-Bissau (Futures only), Haiti (Futures only), Iran, Iraq, Kazakhstan (Futures only), Kenya (Futures only), Kosovo, Kyrgyzstan (Futures only), Lebanon, Libya, Mali, Midway Islands, Morocco (Futures only), Myanmar, Nicaragua, Nigeria (Futures only), North Korea, Pakistan, Philippines (Futures only), Russia, Samoa, Somalia, South Africa (Futures only), South Sudan, Sudan, Syria, Tajikistan (Futures only), Turkmenistan (Futures only), Ukraine, United Arab Emirates, Uzbekistan (Futures only), Vatican City, Venezuela, Vietnam (Futures only), West Bank, Western Sahara, Yemen, Zambia, Zimbabwe (Futures only)
+- Official social channels: X: @E8Markets (https://x.com/E8Markets) · Discord: https://discord.gg/e8markets (https://discord.gg/e8markets) · Telegram: not found on official site · Instagram: @e8marketscom (https://www.instagram.com/e8marketscom/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-15
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | E8 Pro FX minimum trading days / daily profit cap | 4 days minimum, daily profit cap applied | Pass in 1 day, no daily profit cap on Challenge | https://x.com/E8Markets/status/2132854723560734723 |
+
 ## E8 Markets challenge pricing & trading rules
 
 The E8 Markets discount code PFDC offers up to 53% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/e8funding.
@@ -28,60 +58,60 @@ The pricing table covers 54 account options across Forex/CFD, Perps and Futures 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | E8 One | $5K | $48 | $33.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 One | $10K | $88 | $61.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 One | $25K | $188 | $131.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 One | $50K | $288 | $201.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 One | $100K | $488 | $341.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 One | $200K | $798 | $558.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 One | $400K | $1,598 | $1,118.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 One | $500K | $1,998 | $1,398.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $5K | $28 | $19.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $10K | $59 | $41.30 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $25K | $138 | $96.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $50K | $218 | $152.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $100K | $468 | $327.60 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $200K | $949 | $664.30 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $400K | $1,999 | $1,399.30 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Pro | $500K | $2,469 | $1,728.30 | 30% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Classic | $2K | $29 | $24.65 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Classic | $5K | $59 | $50.15 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Classic | $10K | $119 | $101.15 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Classic | $25K | $229 | $194.65 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Forex/CFD | E8 Classic | $50K | $449 | $381.65 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $5K | $48 | $24 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $10K | $88 | $44 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $25K | $188 | $94 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $50K | $288 | $144 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $100K | $488 | $244 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $200K | $798 | $399 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $400K | $1,598 | $799 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 One | $500K | $1,998 | $999 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 6% target, 3% daily drawdown, 4% trailing max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $5K | $28 | $14 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $10K | $59 | $29.50 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $25K | $138 | $69 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $50K | $218 | $109 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $100K | $468 | $234 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $200K | $949 | $474.50 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $400K | $1,999 | $999.50 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Pro | $500K | $2,469 | $1,234.50 | 50% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2.5% daily drawdown, 8% static max drawdown, 90% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Classic | $2K | $29 | $24.65 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Classic | $5K | $59 | $50.15 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Classic | $10K | $119 | $101.15 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Classic | $25K | $229 | $194.65 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Perps | E8 Classic | $50K | $449 | $381.65 | 15% off | PFDC | Standardized metrics for the official default preset: single-phase 8% target, 2% daily drawdown, 4% static max drawdown, 80% payout. One-Time Payment. No Activation Fee. Final price may vary with custom settings at checkout. · No Activation Fee |
-| Futures | E8 Signature | $25K | $120 | $90 | 25% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Signature | $50K | $170 | $127.50 | 25% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Signature | $100K | $280 | $210 | 25% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Signature | $150K | $450 | $337.50 | 25% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero MAX | $25K | $228 | $148.20 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero MAX | $50K | $328 | $213.20 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero MAX | $100K | $588 | $382.20 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero MAX | $200K | $1,088 | $707.20 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero Starter | $25K | $128 | $83.20 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero Starter | $50K | $218 | $141.70 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero Starter | $100K | $338 | $219.70 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Futures | E8 Zero Starter | $150K | $438 | $284.70 | 35% off | PFDC | Prices shown for the 80% payout option. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Forex/CFD | E8 One | $5K | $48 | $33.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $10K | $88 | $61.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $25K | $188 | $131.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $50K | $288 | $201.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $100K | $488 | $341.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $200K | $798 | $558.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $400K | $1,598 | $1,118.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $500K | $1,998 | $1,398.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $5K | $28 | $19.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $10K | $59 | $41.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $25K | $138 | $96.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $50K | $218 | $152.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $100K | $468 | $327.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $200K | $949 | $664.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $400K | $1,999 | $1,399.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $500K | $2,469 | $1,728.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $2K | $29 | $24.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $5K | $59 | $50.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $10K | $119 | $101.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $25K | $229 | $194.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $50K | $449 | $381.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $5K | $48 | $24 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $10K | $88 | $44 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $25K | $188 | $94 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $50K | $288 | $144 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $100K | $488 | $244 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $200K | $798 | $399 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $400K | $1,598 | $799 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $500K | $1,998 | $999 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $5K | $28 | $14 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $10K | $59 | $29.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $25K | $138 | $69 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $50K | $218 | $109 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $100K | $468 | $234 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $200K | $949 | $474.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $400K | $1,999 | $999.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $500K | $2,469 | $1,234.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $2K | $29 | $24.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $5K | $59 | $50.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $10K | $119 | $101.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $25K | $229 | $194.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $50K | $449 | $381.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Futures | E8 Signature | $25K | $120 | $90 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Signature | $50K | $170 | $127.50 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Signature | $100K | $280 | $210 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Signature | $150K | $450 | $337.50 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $25K | $228 | $148.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $50K | $328 | $213.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $100K | $588 | $382.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $200K | $1,088 | $707.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $25K | $128 | $83.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $50K | $218 | $141.70 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $100K | $338 | $219.70 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $150K | $438 | $284.70 | 35% off | PFDC | 80% payout option |
 
 ### E8 Markets evaluation rules by program
 

@@ -20,6 +20,37 @@ Spanning Forex/CFD and futures, Atlas Funded is profiled here with company infor
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/atlas-funded/ (markdown: https://propfirmdiscount.com/deals/atlas-funded/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: ATLAS VANQUISH FZCO (trading name); Atlas Funded LTD (Saint Lucia)
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Sotheby Building, Ground Floor, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker, Volumetrica, Tradara, HyperProp, Atlas Pro
+- Platform geo-restrictions (firm-stated): MetaTrader 5 not available to customers in the United States
+- Payout methods: Not Published
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Within 24 hours (Terms: 1-5 business days) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @atlasfunded (https://x.com/atlasfunded) · Discord: https://discord.gg/atlasfunded (https://discord.gg/atlasfunded) · Telegram: not found on official site · Instagram: @atlasfunded (https://www.instagram.com/atlasfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-11
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | Reward credit expiry | No expiry | Reward credit expires 30 days after issue (welcome $20 expires 30 days after unlock; topped-up/payout Balance/VIP do not expire) | https://help.atlasfunded.com/atlas-balance |
+| 2026-12-05 | Atlas Pro futures platform | — | Atlas Pro futures platform launched (browser-based, SuperDOM, chart loss limits); CFD version launched 2026-12-03 | https://docs.atlasfunded.com/atlas-pro |
+
 ## Atlas Funded challenge pricing & trading rules
 
 The Atlas Funded discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/atlasfunded.
@@ -28,54 +59,54 @@ The pricing table covers 48 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Instant | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Instant | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Instant | $50K | $381 | $190.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Instant | $100K | $635 | $317.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Instant | $200K | $969 | $484.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Instant | $300K | $1,379 | $689.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Instant | $400K | $1,826 | $913 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | Access | $5K | $57 | $28.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | Access | $10K | $93 | $46.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | Access | $25K | $181 | $90.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | Access | $50K | $268 | $134 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | Access | $100K | $497 | $248.50 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | Access | $200K | $950 | $475 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | Access | $300K | $1,452 | $726 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | Access | $400K | $1,744 | $872 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Forex/CFD | 1-Step | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 1-Step | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 1-Step | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 1-Step | $50K | $284 | $142 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 1-Step | $100K | $478 | $239 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 1-Step | $200K | $867 | $433.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 2-Step | $5K | $43 | $21.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 2-Step | $10K | $79 | $39.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 2-Step | $25K | $160 | $80 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 2-Step | $50K | $240 | $120 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 2-Step | $100K | $443 | $221.50 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Forex/CFD | 2-Step | $200K | $816 | $408 | 50% off | PFD | Prices shown for the Standard model type. One-Time Payment |
-| Futures | Atlas Standard | $25K | $105 | $52.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
-| Futures | Atlas Standard | $50K | $169 | $84.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
-| Futures | Atlas Standard | $100K | $269 | $134.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
-| Futures | Atlas Standard | $150K | $359 | $179.50 | 50% off | PFD | Prices shown with a daily loss limit. One-Time Payment |
-| Futures | Atlas Apex | $25K | $89 | $44.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
-| Futures | Atlas Apex | $50K | $155 | $77.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
-| Futures | Atlas Apex | $100K | $239 | $119.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
-| Futures | Atlas Apex | $150K | $339 | $169.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. One-Time Payment |
-| Futures | Atlas Daily | $25K | $85 | $42.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
-| Futures | Atlas Daily | $50K | $129 | $64.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
-| Futures | Atlas Daily | $100K | $199 | $99.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
-| Futures | Atlas Daily | $150K | $279 | $139.50 | 50% off | PFD | Prices shown for the 40% consistency rule. One-Time Payment |
-| Futures | Atlas Direct | $25K | $349 | $174.50 | 50% off | PFD | One-Time Payment |
-| Futures | Atlas Direct | $50K | $499 | $249.50 | 50% off | PFD | One-Time Payment |
-| Futures | Atlas Direct | $100K | $649 | $324.50 | 50% off | PFD | One-Time Payment |
-| Futures | Atlas Direct | $150K | $799 | $399.50 | 50% off | PFD | One-Time Payment |
-| Futures | Atlas Access Futures | $25K | $174 | $87 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Futures | Atlas Access Futures | $50K | $254 | $127 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
-| Futures | Atlas Access Futures | $150K | $484 | $242 | 50% off | PFD | $5 to start; pay the rest only if you pass. Prices shown are the total fee ($5 + funded fee). Activation fee after passing |
+| Forex/CFD | Instant | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $50K | $381 | $190.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $100K | $635 | $317.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $200K | $969 | $484.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $300K | $1,379 | $689.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $400K | $1,826 | $913 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Access | $5K | $57 | $28.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $10K | $93 | $46.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $25K | $181 | $90.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $50K | $268 | $134 | 50% off | PFD | - |
+| Forex/CFD | Access | $100K | $497 | $248.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $200K | $950 | $475 | 50% off | PFD | - |
+| Forex/CFD | Access | $300K | $1,452 | $726 | 50% off | PFD | - |
+| Forex/CFD | Access | $400K | $1,744 | $872 | 50% off | PFD | - |
+| Forex/CFD | 1-Step | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $50K | $284 | $142 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $100K | $478 | $239 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $200K | $867 | $433.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $5K | $43 | $21.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $10K | $79 | $39.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $25K | $160 | $80 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $50K | $240 | $120 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $100K | $443 | $221.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $200K | $816 | $408 | 50% off | PFD | Prices shown for the Standard model type. |
+| Futures | Atlas Standard | $25K | $105 | $52.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Standard | $50K | $169 | $84.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Standard | $100K | $269 | $134.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Standard | $150K | $359 | $179.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Apex | $25K | $89 | $44.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Apex | $50K | $155 | $77.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Apex | $100K | $239 | $119.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Apex | $150K | $339 | $169.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Daily | $25K | $85 | $42.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Daily | $50K | $129 | $64.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Daily | $100K | $199 | $99.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Daily | $150K | $279 | $139.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Direct | $25K | $349 | $174.50 | 50% off | PFD | - |
+| Futures | Atlas Direct | $50K | $499 | $249.50 | 50% off | PFD | - |
+| Futures | Atlas Direct | $100K | $649 | $324.50 | 50% off | PFD | - |
+| Futures | Atlas Direct | $150K | $799 | $399.50 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $25K | $174 | $87 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $50K | $254 | $127 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $150K | $484 | $242 | 50% off | PFD | - |
 
 ### Atlas Funded evaluation rules by program
 

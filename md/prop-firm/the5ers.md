@@ -20,6 +20,24 @@ The5ers profile brings company information, contact details and trader reviews t
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the5ers/ (markdown: https://propfirmdiscount.com/deals/the5ers/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FIVE PERCENT ONLINE LTD
+- Founded year: 2016
+- HQ country: United Kingdom
+- Registered / HQ address: Enstar House, 168 Praed Street, London W2 1RH, UK
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradingView, BlackArrow (Futures)
+- Platform geo-restrictions (firm-stated): MetaQuotes platforms prohibited for US residents (Terms: 'Using the MetaQuotes platforms is prohibited for US residents')
+- Payout methods: Rise, Crypto, Bank Wire, Hub Credits
+- Minimum payout: $150 profit (CFD); 4% of initial balance profit (Futures)
+- Payout processing time (published claim, not independently verified): Up to 3 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Bosnia and Herzegovina, Burundi, Central African Republic, Congo Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Eritrea, Guinea, Guinea-Bissau, Iran, Iraq, Israel, Kherson, Laos, Lebanon, Liberia, Libya, Luhansk, Myanmar, North Korea, Palestine, Papua New Guinea, Russia, Somalia, South Sudan, Sudan, Syria, Vanuatu, Venezuela, Yemen, Zaporizhzhia
+- Official social channels: X: @the5erstrading (https://x.com/the5erstrading) · Discord: https://hub.the5ers.com/discord (https://hub.the5ers.com/discord) · Telegram: not found on official site · Instagram: @the5erstrading (https://www.instagram.com/the5erstrading/)
+- Official website last checked: 2026-12-27
+
 ## The5ers challenge pricing & trading rules
 
 The The5ers discount code NKY03MTJGM offers 5% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/the5ers.

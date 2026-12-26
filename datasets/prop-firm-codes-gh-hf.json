@@ -333,21 +333,21 @@
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13845,
-            "title": "TX3mas Day 1 Spotlight",
+            "deal_id": 14248,
+            "title": "Hello 2027, 27% Off Every Account",
             "offer_type": "coupon",
-            "discount_value": "35%",
+            "discount_value": "27%",
             "scope": [
-                "Every Account; Day 1 Spotlight 1 Phase Challenges"
+                "Every Account"
             ],
-            "date_published": "2026-12-14",
-            "date_exp": "2026-12-25 (ended)",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/"
+            "date_published": "2026-12-26",
+            "date_exp": "2027-01-01",
+            "event": "New Year's Eve",
+            "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/"
         },
         "deal_count": {
-            "total": 68,
-            "this_year": 51,
+            "total": 69,
+            "this_year": 52,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/tx3funding",
@@ -1377,21 +1377,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13467,
-            "title": "Turbo Challenge at $0 Upfront",
-            "offer_type": "coupon",
-            "discount_value": "$0 Entry",
+            "deal_id": 14247,
+            "title": "$100K Account for $99 This Christmas Drop",
+            "offer_type": "deal",
+            "discount_value": "Only $99",
             "scope": [
-                "Turbo Challenge, All Sizes"
+                "$100K Account, Christmas Drop 7"
             ],
-            "date_published": "2026-11-24",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/"
+            "date_published": "2026-12-26",
+            "date_exp": "Limited time",
+            "event": "Christmas",
+            "post_url": "https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/"
         },
         "deal_count": {
-            "total": 12,
-            "this_year": 7,
+            "total": 13,
+            "this_year": 8,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/directfundedtrader",

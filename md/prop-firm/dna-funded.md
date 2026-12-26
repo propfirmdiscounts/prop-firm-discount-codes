@@ -12,6 +12,14 @@ DNA Funded formerly sold 1 Phase, 2 Phase, Rapid and Instant Funding evaluations
 - Firm overview page: https://propfirmdiscount.com/prop-firm/dna-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/dna-funded/ (markdown: https://propfirmdiscount.com/deals/dna-funded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Reported suspended from October 2026; website no longer resolves and the firm has stopped selling (third-party reports, unverified). • No official closure announcement found as of 2026-12-26.
+- Primary risk source: https://propfirmreviews.net/reviews/dna-funded/
+- Risk last checked: 2026-12-26
+
 ## DNA Funded active promotions & deal ledger
 
 - Full DNA Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/dna-funded/ (markdown mirror: https://propfirmdiscount.com/deals/dna-funded/md)

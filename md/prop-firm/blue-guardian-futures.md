@@ -20,6 +20,24 @@ The futures arm of Blue Guardian gets its own profile here, with company informa
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/blue-guardian-futures/ (markdown: https://propfirmdiscount.com/deals/blue-guardian-futures/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Blue Guardian Limited (simulated trading platforms); Iconic Exchange FZCO (educational products and payment processing; Terms: trading as Blue Guardian); Blue Guardian Marketing LLC (related entity, non-operational support/administrative)
+- Founded year: Not Published
+- HQ country: Saint Lucia; United Arab Emirates
+- Registered / HQ address: The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia (Blue Guardian Limited); Premises NO. 001-32135, IFZA Business Park, DDP Dubai, U.A.E. (Iconic Exchange FZCO); 801 Icon Tower, Barsha Heights, Tecom, Dubai, UAE (Blue Guardian Marketing LLC, related)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: NinjaTrader, Tradovate
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: $500 (Zero/Elite/Reserve/Direct/Instant Reserve, Crypto or Rise); $250 on $25K/$50K and $500 on $100K/$150K (Express, Crypto or Rise)
+- Payout processing time (published claim, not independently verified): Within 24 business hours (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Andorra, Angola, Bahamas, Barbados, Belarus, Bosnia and Herzegovina, Botswana, Bulgaria, Burundi, Cambodia, Central African Republic, Crimea, Cuba, Côte d'Ivoire, Democratic Republic of the Congo, Ecuador, Ethiopia, Ghana, Iceland, Indonesia, Iran, Iraq, Israel, Jamaica, Kosovo, Laos, Lebanon, Liberia, Libya, Malaysia, Mauritius, Mongolia, Montenegro, Morocco, Myanmar, Nicaragua, North Korea, Pakistan, Panama, Papua New Guinea, Russia, Somalia, South Sudan, Sri Lanka, Sudan, Syria, Trinidad and Tobago, Tunisia, Turkey, Uganda, Ukraine, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @blueguardiancom (https://x.com/blueguardiancom) · Discord: https://discord.gg/blueguardian (https://discord.gg/blueguardian) · Telegram: @blueguardiancapital (https://t.me/blueguardiancapital) · Instagram: @blueguardian (https://www.instagram.com/blueguardian/)
+- Official website last checked: 2026-12-27
+
 ## Blue Guardian Futures challenge pricing & trading rules
 
 The Blue Guardian Futures discount code PFD offers 40% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/blueguardianfutures.
@@ -28,24 +46,24 @@ The pricing table covers 18 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Elite | $25K | $165 | $123.75 | 25% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Elite | $50K | $231.67 | $173.75 | 25% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Elite | $100K | $365 | $273.75 | 25% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Elite | $150K | $498.33 | $373.75 | 25% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Reserve | $25K | $90 | $67.50 | 25% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Reserve | $50K | $148.33 | $111.25 | 25% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Reserve | $100K | $265 | $198.75 | 25% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Reserve | $150K | $373.33 | $280 | 25% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Zero | $25K | $140 | $105 | 25% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Zero | $50K | $198.33 | $148.75 | 25% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Zero | $100K | $306.67 | $230 | 25% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Zero | $150K | $423.33 | $317.50 | 25% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Direct | $25K | $365 | $273.75 | 25% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Direct | $50K | $581.67 | $436.25 | 25% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Direct | $100K | $748.33 | $561.25 | 25% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Direct | $150K | $915 | $686.25 | 25% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Labs Instant Reserve | $50K | $350 | $210 | 40% off | PFD | Funded from day one. Available for a limited time. One-Time Payment. No Activation Fee. |
-| Labs The Gauntlet | $50K | $69 | $41.40 | 40% off | PFD | BG Labs Drop #002. $50K Challenge · Bank it or climb. First come, first served · Max. 3 Gauntlet accounts per trader (lifetime). |
+| Elite | $25K | $165 | $99 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Elite | $50K | $231.67 | $139 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Elite | $100K | $365 | $219 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Elite | $150K | $498.33 | $299 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Reserve | $25K | $90 | $54 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Reserve | $50K | $148.33 | $89 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Reserve | $100K | $265 | $159 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Reserve | $150K | $373.33 | $224 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Zero | $25K | $140 | $84 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Zero | $50K | $198.33 | $119 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Zero | $100K | $306.67 | $184 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Zero | $150K | $423.33 | $254 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Direct | $25K | $365 | $219 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Direct | $50K | $581.67 | $349 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Direct | $100K | $748.33 | $449 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Direct | $150K | $915 | $549 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Labs Instant Reserve | $50K | $570 | $342 | 40% off | PFD | Instant Reserve is a limited-time $50K instant funded account requiring 7 qualifying days per payout. |
+| Labs The Gauntlet | $50K | $69 | $41.40 | 40% off | PFD | A two-stage $50K challenge: bank $1,500 after the second stage or climb for a $3,000 final payout. |
 
 ### Blue Guardian Futures evaluation rules by program
 

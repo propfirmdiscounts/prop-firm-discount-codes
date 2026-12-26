@@ -16,6 +16,24 @@ London-based Alpha Capital Group is set out here with company information, conta
 - Firm overview page: https://propfirmdiscount.com/prop-firm/alpha-capital-group/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/alpha-capital-group/ (markdown: https://propfirmdiscount.com/deals/alpha-capital-group/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Alpha Capital Group Limited
+- Founded year: 2021
+- HQ country: United Kingdom
+- Registered / HQ address: 6-7 Waterside, Station Road, Harpenden, AL5 4US, United Kingdom
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, DXtrade, TradeLocker
+- Platform geo-restrictions (firm-stated): MetaTrader 5 (MT5) unavailable for U.S. residents; U.S. residents offered cTrader, DXtrade and TradeLocker
+- Payout methods: Rise, Crypto, Bank Wire, Wise
+- Minimum payout: $100 gross profit (bi-weekly, most plans); on-demand: 2% gross profit (Alpha Pro/Swing/One/Three), Alpha Direct 3% buffer + 1% gross, Alpha99 $1,000 first payout / $100 subsequent
+- Payout processing time (published claim, not independently verified): Within 2 business days of approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Democratic Republic of the Congo, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Region of Crimea, Russia, Sanctioned areas of Ukraine, Somalia, South Sudan, Sudan, Syria, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @AlphaCapitalUK (https://x.com/AlphaCapitalUK) · Discord: https://discord.gg/W5aKKmPRdR (https://discord.gg/W5aKKmPRdR) · Telegram: not found on official site · Instagram: @alphacapitalgroupuk (https://www.instagram.com/alphacapitalgroupuk/)
+- Official website last checked: 2026-12-27
+
 ## Alpha Capital Group challenge pricing & trading rules
 
 Compare every Alpha Capital Group challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/alphacapitalgroup.

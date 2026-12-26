@@ -16,6 +16,14 @@ My Forex Funds was shut down following regulatory action and is recorded here th
 - Firm overview page: https://propfirmdiscount.com/prop-firm/my-forex-funds-mff/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/my-forex-funds-mff/ (markdown: https://propfirmdiscount.com/deals/my-forex-funds-mff/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`)
+- Risk source type: Firm Official Statement (`firm_official`)
+- Risk details: • Closed since 2023 and still not selling as of 2026-12-26. • Firm announced a return on 2027-01-04 with a restoration plan for pre-closure accounts. • Flag stays closure until sales actually reopen.
+- Primary risk source: https://x.com/MyForexFunds/status/2131436798564032551
+- Risk last checked: 2026-12-26
+
 ## My Forex Funds (MFF) active promotions & deal ledger
 
 - Full My Forex Funds (MFF) campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/my-forex-funds-mff/ (markdown mirror: https://propfirmdiscount.com/deals/my-forex-funds-mff/md)

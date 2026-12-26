@@ -20,6 +20,36 @@ Instant accounts are only part of the story at Instant Funding, so this profile 
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/instant-funding/ (markdown: https://propfirmdiscount.com/deals/instant-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Acello Ltd (UK, payment agent; trading name Instant Funding / Instant Funding South Africa); IF Pro Ltd (Saint Lucia)
+- Founded year: 2021
+- HQ country: United Kingdom; Saint Lucia (IF Pro Ltd)
+- Registered / HQ address: Acello Ltd, 128 City Road, London EC1V 2NX, United Kingdom; IF Pro Ltd, Rodney Bayside Building, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader
+- Platform geo-restrictions (firm-stated): MT5 and cTrader available outside the US only (US traders offered Match-Trader)
+- Payout methods: Rise, Crypto
+- Minimum payout: $25 (some programs also require 1.5%/3% profit threshold before payout)
+- Payout processing time (published claim, not independently verified): Within 48 business hours (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, Congo Republic, Crimea, Cuba, Democratic Republic of the Congo, Eritrea, Guinea, Guinea-Bissau, Iran, Liberia, Libya, Myanmar, North Korea, Papua New Guinea, Russia, Somalia, South Sudan, Sudan, Syria, Vanuatu, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @instantfundingio (https://x.com/instantfundingio) · Discord: https://discord.gg/3W6xT9sXaS (https://discord.gg/3W6xT9sXaS) · Telegram: @instantfundingio (https://t.me/instantfundingio) · Instagram: @instantfundingio (https://www.instagram.com/instantfundingio/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-18
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | VIP BLACK programme | — | Invite-only VIP BLACK announced (dedicated account manager, personalised gifts, exclusive VIP offers, VIP hospitality); invitation criteria and pricing not published | https://x.com/InstantFunding_/status/2134016960828526748 |
+
 ## Instant Funding challenge pricing & trading rules
 
 The Instant Funding discount code PFD offers 20% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/instantfunding.
@@ -28,49 +58,49 @@ The pricing table covers 43 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Instant Funding Lite | $1.25K | $67 | $53.60 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Instant Funding Lite | $2.5K | $103 | $82.40 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Instant Funding Lite | $5K | $191 | $152.80 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Instant Funding Lite | $10K | $367 | $293.60 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Instant Funding Lite | $20K | $719 | $575.20 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Instant Funding Lite | $40K | $1,479 | $1,183.20 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Instant Funding Lite | $80K | $2,959 | $2,367.20 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| IF Micro Lite | $5K | $82 | $65.60 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| IF Micro Lite | $10K | $115 | $92 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| IF Micro Lite | $25K | $248 | $198.40 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| IF Micro Lite | $50K | $398 | $318.40 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| IF Micro Lite | $100K | $798 | $638.40 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| One-Phase Lite | $5K | $57 | $45.60 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| One-Phase Lite | $10K | $100 | $80 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| One-Phase Lite | $25K | $185 | $148 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| One-Phase Lite | $50K | $284 | $227.20 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| One-Phase Lite | $100K | $500 | $400 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Evolve | $10K | $49 | $39.20 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Evolve | $25K | $69 | $55.20 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Evolve | $50K | $99 | $79.20 | 20% off | PFD | One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $0.625K | $44 | $35.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $1.25K | $84 | $67.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $2.5K | $129 | $103.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $5K | $239 | $191.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $10K | $459 | $367.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $20K | $899 | $719.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $40K | $1,849 | $1,479.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $80K | $3,699 | $2,959.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Instant Funding Pro | $120K | $5,499 | $4,399.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| IF Micro Pro | $5K | $91 | $72.80 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| IF Micro Pro | $10K | $153 | $122.40 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| IF Micro Pro | $25K | $307 | $245.60 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| IF Micro Pro | $50K | $614 | $491.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| IF Micro Pro | $100K | $1,076 | $860.80 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| One-Phase Pro | $10K | $159 | $127.20 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| One-Phase Pro | $25K | $256 | $204.80 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| One-Phase Pro | $50K | $530 | $424 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| One-Phase Pro | $100K | $933 | $746.40 | 20% off | PFD | Commission Free account type (default); RAW variant also offered \| One-Time Payment \| No Activation Fee |
-| Activation (Pass Now Pay Later) | $5K | $89 | $71.20 | 20% off | PFD | $4 to start, remaining Activation Fee only after you pass \| Commission Free account type (default) · $4 now + $85 on pass |
-| Activation (Pass Now Pay Later) | $10K | $152 | $121.60 | 20% off | PFD | $4 to start, remaining Activation Fee only after you pass \| Commission Free account type (default) · $4 now + $148 on pass |
-| Activation (Pass Now Pay Later) | $25K | $254 | $203.20 | 20% off | PFD | $4 to start, remaining Activation Fee only after you pass \| Commission Free account type (default) · $4 now + $250 on pass |
-| Activation (Pass Now Pay Later) | $50K | $417 | $333.60 | 20% off | PFD | $4 to start, remaining Activation Fee only after you pass \| Commission Free account type (default) · $4 now + $413 on pass |
-| Activation (Pass Now Pay Later) | $100K | $703 | $562.40 | 20% off | PFD | $4 to start, remaining Activation Fee only after you pass \| Commission Free account type (default) · $4 now + $699 on pass |
+| Instant Funding Lite | $1.25K | $67 | $53.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $2.5K | $103 | $82.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $5K | $191 | $152.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $10K | $367 | $293.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $20K | $719 | $575.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $40K | $1,479 | $1,183.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $80K | $2,959 | $2,367.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $5K | $82 | $65.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $10K | $115 | $92 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $25K | $248 | $198.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $50K | $398 | $318.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $100K | $798 | $638.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $5K | $57 | $45.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $10K | $100 | $80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $25K | $185 | $148 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $50K | $284 | $227.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $100K | $500 | $400 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Evolve | $10K | $49 | $39.20 | 20% off | PFD | USD |
+| Evolve | $25K | $69 | $55.20 | 20% off | PFD | USD |
+| Evolve | $50K | $99 | $79.20 | 20% off | PFD | USD |
+| Instant Funding Pro | $0.625K | $44 | $35.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $1.25K | $84 | $67.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $2.5K | $129 | $103.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $5K | $239 | $191.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $10K | $459 | $367.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $20K | $899 | $719.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $40K | $1,849 | $1,479.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $80K | $3,699 | $2,959.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $120K | $5,499 | $4,399.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $5K | $91 | $72.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $10K | $153 | $122.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $25K | $307 | $245.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $50K | $614 | $491.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $100K | $1,076 | $860.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $10K | $159 | $127.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $25K | $256 | $204.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $50K | $530 | $424 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $100K | $933 | $746.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Activation (Pass Now Pay Later) | $5K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $85 on pass |
+| Activation (Pass Now Pay Later) | $10K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $148 on pass |
+| Activation (Pass Now Pay Later) | $25K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $250 on pass |
+| Activation (Pass Now Pay Later) | $50K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $413 on pass |
+| Activation (Pass Now Pay Later) | $100K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $699 on pass |
 
 ### Instant Funding evaluation rules by program
 

@@ -63,6 +63,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% Off | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
+| 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
+| 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% Off | No Code Required | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
 | 2026-12-25 | Phoenix Trader Funding | Phoenix Trader Funding Blueprint $25K From $29 | Only $29 | No Code Required | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/ |
 | 2026-12-25 | Alpha Funded | Alpha Funded Christmas 71% Off Next Challenge | 71% Off | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-71-off-next-challenge/ |
 | 2026-12-25 | Funded Trader Markets | Funded Trader Markets $25K Instant Funded for $79 | Only $79 | No Code Required | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-25k-instant-funded-79/ |
@@ -90,6 +93,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Direct Free Second | Buy 1 Get 1 Free | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-direct/ |
 | 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Zero Free Second | Buy 1 Get 1 Free | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero-2/ |
 | 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Zero Free Second | Buy 1 Get 1 Free | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero/ |
-| 2026-12-24 | FundingTraders | FundingTraders Grand Finale 75% Off Every Size (code PFD) | 75% Off | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/ |
-| 2026-12-24 | Bitfunded | Bitfunded Christmas Drop: 65% Off, BOGO, Free Instant | 65% Off | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-christmas-drop-65-off-bogo-free-instant/ |
-| 2026-12-24 | Finotive Funding | Finotive Funding Christmas 65% Off Every Account | 65% Off | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/ |

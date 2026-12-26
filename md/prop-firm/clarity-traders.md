@@ -13,6 +13,14 @@ Clarity Traders runs Instant, One Step and Two Step Forex/CFD accounts covering 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/clarity-traders/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/clarity-traders/ (markdown: https://propfirmdiscount.com/deals/clarity-traders/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Single trader allegation in December 2026: a $1,873.67 payout refused over 4 trades under $34.01 closed in under 60 seconds; firm terms prohibit sub-60-second trades (unverified). • Individual dispute, not a systemic payout signal.
+- Primary risk source: https://davefinances.com/clarity-traders-1873-payout-dispute-34-dollar-trades/
+- Risk last checked: 2026-12-26
+
 ## Clarity Traders challenge pricing & trading rules
 
 Compare every Clarity Traders challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/claritytraders.

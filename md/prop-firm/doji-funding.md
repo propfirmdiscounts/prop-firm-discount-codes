@@ -22,6 +22,24 @@ Doji Perps, formerly Doji Funding, now runs configurable perpetual futures evalu
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/doji-funding/ (markdown: https://propfirmdiscount.com/deals/doji-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Volatys Dynamics LTD
+- Founded year: Not Published
+- HQ country: Gibraltar
+- Registered / HQ address: Suite 4.3.02, Block 4, Eurotowers, Gibraltar GX11 1AA
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: DXtrade
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Confirmo
+- Minimum payout: 2% of initial account size (1-Step); 1% of initial account size (2-Step)
+- Payout processing time (published claim, not independently verified): 24-48 hours on average (median ~24h; Rise transfer 1-5 business days) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Syria
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Doji Perps challenge pricing & trading rules
 
 The Doji Perps discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/dojifunding.
@@ -30,36 +48,36 @@ The pricing table covers 30 account options across the Perps market. Prices show
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 1-Step Fast Track | $5K | $37 | $18.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $10K | $57 | $28.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $15K | $76 | $38 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $20K | $95 | $47.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $25K | $114 | $57 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $30K | $134 | $67 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $35K | $153 | $76.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $40K | $172 | $86 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $45K | $191 | $95.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $50K | $239 | $119.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $60K | $297 | $148.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $70K | $354 | $177 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $80K | $412 | $206 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $90K | $460 | $230 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 1-Step Fast Track | $100K | $451 | $225.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $5K | $43 | $21.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $10K | $56 | $28 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $15K | $68 | $34 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $20K | $81 | $40.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $25K | $93 | $46.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $30K | $106 | $53 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $35K | $119 | $59.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $40K | $131 | $65.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $45K | $144 | $72 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $50K | $156 | $78 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $60K | $194 | $97 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $70K | $219 | $109.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $80K | $238 | $119 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $90K | $247 | $123.50 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
-| 2-Step Classic | $100K | $250 | $125 | 50% off | PFD | Prices shown for the official default configuration · One-Time Payment · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $5K | $37 | $18.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $10K | $57 | $28.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $15K | $76 | $38 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $20K | $95 | $47.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $25K | $114 | $57 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $30K | $134 | $67 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $35K | $153 | $76.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $40K | $172 | $86 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $45K | $191 | $95.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $50K | $239 | $119.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $60K | $297 | $148.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $70K | $354 | $177 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $80K | $412 | $206 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $90K | $460 | $230 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 1-Step Fast Track | $100K | $451 | $225.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $5K | $43 | $21.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $10K | $56 | $28 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $15K | $68 | $34 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $20K | $81 | $40.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $25K | $93 | $46.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $30K | $106 | $53 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $35K | $119 | $59.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $40K | $131 | $65.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $45K | $144 | $72 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $50K | $156 | $78 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $60K | $194 | $97 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $70K | $219 | $109.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $80K | $238 | $119 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $90K | $247 | $123.50 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
+| 2-Step Classic | $100K | $250 | $125 | 50% off | PFD | Prices shown for the official default configuration · Rules configurable at purchase on dojiperps.com (perpetual futures) |
 
 ### Doji Perps evaluation rules by program
 

@@ -15,6 +15,14 @@ ATFunded, supported by broker ATFX, is profiled here with company information, c
 - Firm overview page: https://propfirmdiscount.com/prop-firm/atfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/atfunded/ (markdown: https://propfirmdiscount.com/deals/atfunded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Delisted (`delisted`)
+- Risk source type: Firm Official Statement (`firm_official`)
+- Risk details: • Delisted by Prop Firm Match; still listed as of 2026-12-26. • Firm paused operations on 2026-06-05 with full refunds for active accounts and eligible profits payable; MT5 was set close-only that day. • Official X silent since June 2026; no relaunch seen as of 2026-12-26.
+- Primary risk source: https://x.com/ATFunded/status/2062815314350346671
+- Risk last checked: 2026-12-26
+
 ## ATFunded active promotions & deal ledger
 
 - Full ATFunded campaign history (26 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atfunded/ (markdown mirror: https://propfirmdiscount.com/deals/atfunded/md)

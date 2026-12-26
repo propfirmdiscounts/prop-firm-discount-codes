@@ -12,6 +12,14 @@ Funded Prime is held on record here through company information, contact details
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funded-prime/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-prime/ (markdown: https://propfirmdiscount.com/deals/funded-prime/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Website offline as of 2026-12-26; closure not confirmed (unverified).
+- Primary risk source: https://au.trustpilot.com/review/fundedprime.com
+- Risk last checked: 2026-12-26
+
 ## Funded Prime active promotions & deal ledger
 
 - Full Funded Prime campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-prime/ (markdown mirror: https://propfirmdiscount.com/deals/funded-prime/md)

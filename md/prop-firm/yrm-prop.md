@@ -15,6 +15,14 @@ New York futures firm YRM Prop is covered here as a company profile with contact
 - Firm overview page: https://propfirmdiscount.com/prop-firm/yrm-prop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/yrm-prop/ (markdown: https://propfirmdiscount.com/deals/yrm-prop/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`)
+- Risk source type: Firm Official Statement (`firm_official`)
+- Risk details: • Firm homepage states funding is currently unavailable and new funded accounts are not being offered (checked 2026-12-26). • No start date or payout evidence published.
+- Primary risk source: https://yrmprop.com/
+- Risk last checked: 2026-12-26
+
 ## YRM Prop active promotions & deal ledger
 
 - Full YRM Prop campaign history (2 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/yrm-prop/ (markdown mirror: https://propfirmdiscount.com/deals/yrm-prop/md)

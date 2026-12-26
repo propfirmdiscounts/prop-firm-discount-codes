@@ -15,6 +15,32 @@ Chicago-based Topstep is centred on the Trading Combine, and this profile presen
 - Firm overview page: https://propfirmdiscount.com/prop-firm/topstep/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/topstep/ (markdown: https://propfirmdiscount.com/deals/topstep/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Topstep LLC (simulated program); TopstepFunded LLC (live funded); Topstep Brokerage LLC (introducing brokerage)
+- Founded year: 2012 (Topstep Trader launch; parent Patak Trading Partners founded 2010)
+- HQ country: United States
+- Registered / HQ address: 130 S Jefferson St, Suite 200, Chicago, IL 60661
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Quantower, TopstepX
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, ACH, Aeropay, Prop-to-Brokerage
+- Minimum payout: $125
+- Payout processing time (published claim, not independently verified): ACH 1–3 business days (US), 3–5 business days (international); Wire 1 business day (US), 1–3 business days (international); Aeropay within minutes (US); Prop-to-Brokerage near-instant (US) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Angola, Bangladesh, Belarus, Burundi, Cambodia, Chad, Congo, Cuba, Equatorial Guinea, Eritrea, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Kazakhstan, Kenya, Kyrgyzstan, Laos, Lebanon, Libya, Mali, Morocco, Mozambique, Myanmar, Nepal, Nicaragua, Niger, North Korea, Pakistan, Palestine, Russia, Rwanda, Somalia, South Sudan, Sudan, Syria, Tajikistan, Tanzania, Tunisia, Turkmenistan, Uganda, Ukraine, Uzbekistan, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @topstep (https://x.com/topstep) · Discord: https://discord.gg/topstep (https://discord.gg/topstep) · Telegram: not found on official site · Instagram: @topstep (https://www.instagram.com/topstep/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`)
+- Risk source type: Firm Official Statement (`firm_official`)
+- Risk details: • Firm warned on 2026-12-11 about scam impersonation emails demanding an Account Closure Fee to release payouts. • Topstep states it never charges a payout-release fee; only trust @topstep.com addresses. • Impersonation risk only — firm operating normally.
+- Primary risk source: https://x.com/Topstep/status/2131446902117773423
+- Risk last checked: 2026-12-26
+
 ## Topstep challenge pricing & trading rules
 
 Compare every Topstep challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/topstep.

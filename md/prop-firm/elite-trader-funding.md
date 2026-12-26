@@ -16,6 +16,14 @@ CME futures traders can work through this Elite Trader Funding profile in order:
 - Firm overview page: https://propfirmdiscount.com/prop-firm/elite-trader-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/elite-trader-funding/ (markdown: https://propfirmdiscount.com/deals/elite-trader-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Delisted (`delisted`)
+- Risk source type: Official Warning List (`warning_list`)
+- Risk details: • Delisted by Prop Firm Match; still listed as of 2026-12-26. • Firm still operating and selling in December 2026; delisting reason not published in the listing.
+- Primary risk source: https://propfirmmatch.com/unlisted-firms
+- Risk last checked: 2026-12-26
+
 ## Elite Trader Funding challenge pricing & trading rules
 
 Compare every Elite Trader Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/elitetraderfunding.

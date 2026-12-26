@@ -15,6 +15,14 @@ MyFxCapital built its name on a two-step evaluation system with Direct Funding a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/myfxcapital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/myfxcapital/ (markdown: https://propfirmdiscount.com/deals/myfxcapital/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Website offline as of 2026-12-26; closure not confirmed (unverified).
+- Primary risk source: https://propfirmpal.com/firms/unverified/my-fx-capital
+- Risk last checked: 2026-12-26
+
 ## MyFxCapital active promotions & deal ledger
 
 - Full MyFxCapital campaign history (3 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/myfxcapital/ (markdown mirror: https://propfirmdiscount.com/deals/myfxcapital/md)

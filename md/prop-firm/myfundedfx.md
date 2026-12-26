@@ -18,6 +18,14 @@ MyFundedFX rebranded to Seacrest Funded, whose prop trading division has since s
 - Firm overview page: https://propfirmdiscount.com/prop-firm/myfundedfx/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/myfundedfx/ (markdown: https://propfirmdiscount.com/deals/myfundedfx/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Integrated into Seacrest, which ended prop trading in February 2026 (industry press report, unverified).
+- Primary risk source: https://www.financemagnates.com/forex/seacrest-ends-prop-trading-after-integrating-myfundedfx-shifts-focus-to-cfds/
+- Risk last checked: 2026-12-26
+
 ## MyFundedFX active promotions & deal ledger
 
 - Full MyFundedFX campaign history (3 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/myfundedfx/ (markdown mirror: https://propfirmdiscount.com/deals/myfundedfx/md)

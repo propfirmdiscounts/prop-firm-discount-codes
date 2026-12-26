@@ -16,6 +16,14 @@ Instant funding is the whole model at OFP Funding, and this page sets out the co
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ofp-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ofp-funding/ (markdown: https://propfirmdiscount.com/deals/ofp-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`)
+- Risk source type: Regulator Notice (`regulator`)
+- Risk details: • First Gazette notice for compulsory strike-off of Finteknology Ltd (UK) dated 2026-12-08 (Companies House). • Strike-off proposal only — not yet dissolved or closed; no firm announcement found as of 2026-12-26.
+- Primary risk source: https://find-and-update.company-information.service.gov.uk/company/15131112/filing-history
+- Risk last checked: 2026-12-26
+
 ## OFP Funding challenge pricing & trading rules
 
 Compare every OFP Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/ofpfunding.

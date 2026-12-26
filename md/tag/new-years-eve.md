@@ -2,12 +2,13 @@
 
 Celebrate New Year’s Eve with exclusive prop firm discounts, reduced evaluation fees, and limited-time trading deals. Unlock special year-end savings from top firms before the new trading season begins.
 
-As of 2026-12-21, the biggest offers this month: 90% OFF with code NYBOGO at Upcomers, 60% OFF with code GALLOP60 at PipFarm, and 55% OFF with code CSV at Goat Funded Trader.
+As of 2026-12-26, the biggest offers this month: 90% OFF with code NYBOGO at Upcomers, 60% OFF with code GALLOP60 at PipFarm, and 55% OFF with code CSV at Goat Funded Trader.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 50% Off Evaluations (code CSV) | 50% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/ |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 55% Off Instant (code CSV) | 55% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/ |
 | 2026-12-19 | Dominion Funding | Dominion Funding 25% Off Plus Free Second Account | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/ |
@@ -37,4 +38,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-01-05 | Sure Leverage Funding | Sure Leverage Funding New Year Deal: 30% Off Entry Fees + 10% Larger Account (Over $50K) | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-new-year-30-off-over-50k/ |
 | 2026-01-05 | Sure Leverage Funding | Sure Leverage Funding New Year Offer: 50% Off Entry Fees + 10% Larger Account ($50K & Under) | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-new-year-50-off-50k-under/ |
 | 2026-01-05 | BrightFunded | BrightFunded New Year Promo: 15% Off For New Customers | 15% OFF | Ended | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-new-year-15-percent-off-new-customers/ |
-| 2026-01-05 | BrightFunded | BrightFunded New Year Deal: 10% Off All Challenges | 10% OFF | Ended | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-new-year-10-percent-off/ |

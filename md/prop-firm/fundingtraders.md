@@ -20,6 +20,32 @@ Trading-style fit is the thread through this FundingTraders profile: company inf
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundingtraders/ (markdown: https://propfirmdiscount.com/deals/fundingtraders/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FundingTraders US Inc (education company); Funding Traders Group Limited (Saint Lucia; operates fundingtraders.com, Terms)
+- Founded year: Not Published
+- HQ country: United States; Saint Lucia
+- Registered / HQ address: 1111 Brickell Ave Suite 2800, Miami, FL 33131 (FundingTraders US Inc); The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia (Funding Traders Group Limited)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker, QTerminal
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: $50 Crypto (USDT-ERC20) / $200 Rise (bank transfer); Instant Funding also requires profit >1% of initial balance
+- Payout processing time (published claim, not independently verified): Crypto 28–48 business hours, Rise 2–7 business days (Next-Gen); Crypto 2–5 business days, Rise 3–7 business days (Instant Funding) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Kazakhstan, North Korea, Syria
+- Official social channels: X: @funding_traders (https://x.com/funding_traders) · Discord: https://discord.gg/FundingTraders (https://discord.gg/FundingTraders) · Telegram: @fundingtraders (https://t.me/fundingtraders) · Instagram: @fundingtraders (https://www.instagram.com/fundingtraders/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: Delisted (`delisted`)
+- Risk source type: Official Warning List (`warning_list`)
+- Risk details: • Delisted by Prop Firm Match (listed as Funding Traders, dated 2026-02-16); still listed as of 2026-12-26. • Firm still operating and selling in December 2026; delisting reason not published in the listing.
+- Primary risk source: https://propfirmmatch.com/unlisted-firms
+- Risk last checked: 2026-12-26
+
 ## FundingTraders challenge pricing & trading rules
 
 The FundingTraders discount code PFD offers 75% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundingtraders.
@@ -28,52 +54,52 @@ The pricing table covers 46 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Instant | $5K | $99 | $24.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $10K | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $20K | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $25K | $319 | $79.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $50K | $479 | $119.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $100K | $749 | $187.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $200K | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $250K | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $400K | $2,349 | $587.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| Instant | $500K | $3,997 | $999.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $5K | $90 | $22.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $10K | $150 | $37.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $25K | $290 | $72.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $50K | $430 | $107.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $100K | $750 | $187.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $200K | $1,250 | $312.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $5K | $79 | $19.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $10K | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $20K | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $25K | $259 | $64.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $50K | $379 | $94.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $100K | $669 | $167.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $200K | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $250K | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Day | $500K | $3,297 | $824.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $5K | $59 | $14.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $10K | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $20K | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $25K | $229 | $57.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $50K | $329 | $82.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $100K | $589 | $147.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $200K | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $250K | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step | $500K | $2,997 | $749.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $5K | $108 | $27 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $10K | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $20K | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $25K | $348 | $87 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $50K | $516 | $129 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $100K | $900 | $225 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $200K | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $250K | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 2-Step Swing | $500K | $4,497 | $1,124.25 | 75% off | PFD | Original price is for the MT5 platform. One-Time Payment. New rules effective 3 January 2027. |
-| 1-Step Rush | $5K | $39 | $9.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. One-Time Payment. Max 10 accounts. Add-ons: Zero Fees (+30%), Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
-| 1-Step Rush | $10K | $69 | $17.25 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. One-Time Payment. Max 10 accounts. Add-ons: Zero Fees (+30%), Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
-| 1-Step Rush | $20K | $119 | $29.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. One-Time Payment. Max 10 accounts. Add-ons: Zero Fees (+30%), Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
+| Instant | $5K | $99 | $24.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $10K | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $20K | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $25K | $319 | $79.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $50K | $479 | $119.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $100K | $749 | $187.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $200K | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $250K | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $400K | $2,349 | $587.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $500K | $3,997 | $999.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $5K | $90 | $22.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $10K | $150 | $37.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $25K | $290 | $72.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $50K | $430 | $107.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $100K | $750 | $187.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $200K | $1,250 | $312.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $5K | $79 | $19.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $10K | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $20K | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $25K | $259 | $64.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $50K | $379 | $94.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $100K | $669 | $167.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $200K | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $250K | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $500K | $3,297 | $824.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $5K | $59 | $14.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $10K | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $20K | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $25K | $229 | $57.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $50K | $329 | $82.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $100K | $589 | $147.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $200K | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $250K | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $500K | $2,997 | $749.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $5K | $108 | $27 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $10K | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $20K | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $25K | $348 | $87 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $50K | $516 | $129 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $100K | $900 | $225 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $200K | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $250K | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $500K | $4,497 | $1,124.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step Rush | $5K | $39 | $9.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
+| 1-Step Rush | $10K | $69 | $17.25 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
+| 1-Step Rush | $20K | $119 | $29.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
 
 ### FundingTraders evaluation rules by program
 

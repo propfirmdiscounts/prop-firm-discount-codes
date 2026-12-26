@@ -12,6 +12,14 @@ Novus Trader's one-step forex and CFD challenge is profiled here through company
 - Firm overview page: https://propfirmdiscount.com/prop-firm/novus-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/novus-trader/ (markdown: https://propfirmdiscount.com/deals/novus-trader/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Domain parked/for sale since October 2026; closure not confirmed (unverified).
+- Primary risk source: https://propfirmpal.com/firms/unverified/novus-trader
+- Risk last checked: 2026-12-26
+
 ## Novus Trader active promotions & deal ledger
 
 - Full Novus Trader campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/novus-trader/ (markdown mirror: https://propfirmdiscount.com/deals/novus-trader/md)

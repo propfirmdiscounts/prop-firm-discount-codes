@@ -20,6 +20,24 @@ Paris-based Phoenix Trader Funding focuses on futures, and this page brings toge
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/phoenix-trader-funding/ (markdown: https://propfirmdiscount.com/deals/phoenix-trader-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Phoenix Trader Funding SASU
+- Founded year: 2024
+- HQ country: France
+- Registered / HQ address: 60 rue François Ier, 75008 Paris, France
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: NinjaTrader, Tradovate, Rithmic, Quantower, Volumetrica, ATAS, Odin, DeepCharts, DeepMap
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Wise, PayPal, Payoneer
+- Minimum payout: $75 (Classic, Daily, Spark Starter); $30 (Spark Seed); $1 / effectively none (Merit)
+- Payout processing time (published claim, not independently verified): Usually processed in under 48 hours; average payout time under 6 hours (published claim — not independently verified)
+- Restricted countries: Abkhazia, Afghanistan, Belarus, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Ethiopia, Georgia, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Luhansk, Mali, Moldova, Myanmar, Nicaragua, North Korea, Palestine, Russia, Somalia, South Ossetia, South Sudan, Sudan, Syria, Ukraine, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @PhoenixTFunding (https://x.com/PhoenixTFunding) · Discord: https://discord.gg/phoenixtraderfunding (https://discord.gg/phoenixtraderfunding) · Telegram: not found on official site · Instagram: @phoenix_trader_funding (https://www.instagram.com/phoenix_trader_funding/)
+- Official website last checked: 2026-12-27
+
 ## Phoenix Trader Funding challenge pricing & trading rules
 
 The Phoenix Trader Funding discount code PFD offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/phoenixtraderfunding.

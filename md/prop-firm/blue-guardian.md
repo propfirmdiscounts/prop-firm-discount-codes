@@ -20,6 +20,32 @@ Blue Guardian runs Forex/CFD and futures accounts under one brand, and this prof
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/blue-guardian/ (markdown: https://propfirmdiscount.com/deals/blue-guardian/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Blue Guardian Limited (simulated trading platforms); Iconic Exchange FZCO (educational products and payment processing; Terms: trading as Blue Guardian); Blue Guardian Marketing LLC (related entity, non-operational support/administrative)
+- Founded year: Not Published
+- HQ country: Saint Lucia; United Arab Emirates
+- Registered / HQ address: The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia (Blue Guardian Limited); Premises NO. 001-32135, IFZA Business Park, DDP Dubai, U.A.E. (Iconic Exchange FZCO); 801 Icon Tower, Barsha Heights, Tecom, Dubai, UAE (Blue Guardian Marketing LLC, related)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader, NinjaTrader, Tradovate
+- Platform geo-restrictions (firm-stated): US clients can only use Match Trader (CFD); MT5 not available to US clients
+- Payout methods: Rise, Crypto
+- Minimum payout: $100 Crypto / $500 Rise (CFD); $500 (Futures Zero/Elite/Reserve/Direct/Instant Reserve, Crypto or Rise); $250 on $25K/$50K and $500 on $100K/$150K (Futures Express, Crypto or Rise)
+- Payout processing time (published claim, not independently verified): Within 24 business hours (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Andorra (Futures only), Angola (Futures only), Bahamas (Futures only), Barbados (Futures only), Belarus (Futures only), Bosnia and Herzegovina (Futures only), Botswana (Futures only), Bulgaria (Futures only), Burundi (Futures only), Cambodia (Futures only), Central African Republic (Futures only), Crimea (Futures only), Cuba, Côte d'Ivoire (Futures only), Democratic Republic of the Congo (Futures only), Ecuador (Futures only), Ethiopia (Futures only), Ghana (Futures only), Iceland (Futures only), Indonesia (Futures only), Iran, Iraq (Futures only), Israel (Futures only), Jamaica (Futures only), Jordan (CFD only), Kosovo (Futures only), Laos (Futures only), Lebanon (Futures only), Liberia (Futures only), Libya, Malaysia (Futures only), Mauritius (Futures only), Mongolia (Futures only), Montenegro (Futures only), Morocco (Futures only), Myanmar, Nicaragua (Futures only), North Korea, Pakistan (Futures only), Panama (Futures only), Papua New Guinea (Futures only), Philippines (CFD only), Russia (Futures only), Senegal (CFD only), Somalia (Futures only), South Sudan (Futures only), Sri Lanka (Futures only), Sudan (Futures only), Syria, Trinidad and Tobago (Futures only), Tunisia (Futures only), Turkey (Futures only), Uganda (Futures only), Ukraine (Futures only), Venezuela (Futures only), Vietnam, Yemen (Futures only), Zimbabwe (Futures only)
+- Official social channels: X: @blueguardiancom (https://x.com/blueguardiancom) · Discord: https://discord.gg/blueguardian (https://discord.gg/blueguardian) · Telegram: @blueguardiancapital (https://t.me/blueguardiancapital) · Instagram: @blueguardian (https://www.instagram.com/blueguardian/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: Payout Risk / Dispute Warning (`payout_risk`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Trader complaints in December 2026 alleged the payout button was disabled from 2026-11-27 (Trustpilot reports, unverified case by case). • Not a confirmed firm-wide payout halt; firm operating and selling through December 2026.
+- Primary risk source: https://davefinances.com/blue-guardian-and-alpha-futures-face-fresh-payout-disputes/
+- Risk last checked: 2026-12-26
+
 ## Blue Guardian challenge pricing & trading rules
 
 The Blue Guardian discount code PFD offers 40% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/blueguardian.
@@ -28,52 +54,52 @@ The pricing table covers 46 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $5K | $84 | $58.80 | 30% off | PFD | Get funded instantly, get paid on demand. · Avg. Reward: $289.00 |
-| Forex/CFD | Instant | $10K | $116.67 | $81.67 | 30% off | PFD | Get funded instantly, get paid on demand. · Avg. Reward: $525.00 |
-| Forex/CFD | Instant | $25K | $242.67 | $169.87 | 30% off | PFD | Get funded instantly, get paid on demand. · Avg. Reward: $1,211.00 |
-| Forex/CFD | Instant | $50K | $378 | $264.60 | 30% off | PFD | Get funded instantly, get paid on demand. · Avg. Reward: $1,879.00 |
-| Forex/CFD | Instant | $100K | $726.83 | $508.78 | 30% off | PFD | Get funded instantly, get paid on demand. · Avg. Reward: $3,860.00 |
-| Forex/CFD | Instant | $200K | $1,213.33 | $849.33 | 30% off | PFD | Get funded instantly, get paid on demand. · Avg. Reward: $7,728.00 |
-| Forex/CFD | Instant | $400K | $2,566.67 | $1,796.67 | 30% off | PFD | Get funded instantly, get paid on demand. · Avg. Reward: $15,456.00 |
-| Forex/CFD | 1 Step Standard | $5K | $46.67 | $32.67 | 30% off | PFD | One target, one step. Fastest path to funded. · Avg. Reward: $176.00 |
-| Forex/CFD | 1 Step Standard | $10K | $77 | $53.90 | 30% off | PFD | One target, one step. Fastest path to funded. · Avg. Reward: $464.00 |
-| Forex/CFD | 1 Step Standard | $25K | $156.33 | $109.43 | 30% off | PFD | One target, one step. Fastest path to funded. · Avg. Reward: $1,843.00 |
-| Forex/CFD | 1 Step Standard | $50K | $233.33 | $163.33 | 30% off | PFD | One target, one step. Fastest path to funded. · Avg. Reward: $1,340.00 |
-| Forex/CFD | 1 Step Standard | $100K | $464.33 | $325.03 | 30% off | PFD | One target, one step. Fastest path to funded. · Avg. Reward: $2,676.00 |
-| Forex/CFD | 1 Step Standard | $200K | $858.67 | $601.07 | 30% off | PFD | One target, one step. Fastest path to funded. · Avg. Reward: $5,167.00 |
-| Forex/CFD | 1 Step Nano | $5K | $31.10 | $21.77 | 30% off | PFD | The most affordable 1-phase model. |
-| Forex/CFD | 1 Step Nano | $10K | $45.10 | $31.57 | 30% off | PFD | The most affordable 1-phase model. |
-| Forex/CFD | 1 Step Nano | $25K | $91.77 | $64.24 | 30% off | PFD | The most affordable 1-phase model. |
-| Forex/CFD | 1 Step Nano | $50K | $186.67 | $130.67 | 30% off | PFD | The most affordable 1-phase model. |
-| Forex/CFD | 1 Step Nano | $100K | $373.33 | $261.33 | 30% off | PFD | The most affordable 1-phase model. |
-| Forex/CFD | 1 Step Nano | $200K | $682.50 | $477.75 | 30% off | PFD | The most affordable 1-phase model. |
-| Forex/CFD | 2 Step Standard | $5K | $37.33 | $26.13 | 30% off | PFD | Two phases, your pace. Room to prove your skills. · Avg. Reward: $256.00 |
-| Forex/CFD | 2 Step Standard | $10K | $87.50 | $61.25 | 30% off | PFD | Two phases, your pace. Room to prove your skills. · Avg. Reward: $404.00 |
-| Forex/CFD | 2 Step Standard | $25K | $179.67 | $125.77 | 30% off | PFD | Two phases, your pace. Room to prove your skills. · Avg. Reward: $860.00 |
-| Forex/CFD | 2 Step Standard | $50K | $270.67 | $189.47 | 30% off | PFD | Two phases, your pace. Room to prove your skills. · Avg. Reward: $1,523.00 |
-| Forex/CFD | 2 Step Standard | $100K | $540.17 | $378.12 | 30% off | PFD | Two phases, your pace. Room to prove your skills. · Avg. Reward: $2,673.00 |
-| Forex/CFD | 2 Step Standard | $200K | $1,085 | $759.50 | 30% off | PFD | Two phases, your pace. Room to prove your skills. · Avg. Reward: $4,807.00 |
-| Forex/CFD | 2 Step Nano | $25K | $77.77 | $54.44 | 30% off | PFD | The most affordable 2-phase model. |
-| Forex/CFD | 2 Step Nano | $50K | $148.17 | $103.72 | 30% off | PFD | The most affordable 2-phase model. |
-| Forex/CFD | 2 Step Nano | $100K | $278.83 | $195.18 | 30% off | PFD | The most affordable 2-phase model. |
-| Forex/CFD | 2 Step Nano | $200K | $536.67 | $375.67 | 30% off | PFD | The most affordable 2-phase model. |
-| Futures | Elite | $25K | $165 | $115.50 | 30% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Futures | Elite | $50K | $231.67 | $162.17 | 30% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Futures | Elite | $100K | $365 | $255.50 | 30% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Futures | Elite | $150K | $498.33 | $348.83 | 30% off | PFD | Premium caps. Fast cadence. One-Time Payment. No Activation Fee. |
-| Futures | Reserve | $25K | $90 | $63 | 30% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Reserve | $50K | $148.33 | $103.83 | 30% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Reserve | $100K | $265 | $185.50 | 30% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Reserve | $150K | $373.33 | $261.33 | 30% off | PFD | Most flexible option. With and without DLL. Prices shown for the DLL option with the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Zero | $25K | $140 | $98 | 30% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Zero | $50K | $198.33 | $138.83 | 30% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Zero | $100K | $306.67 | $214.67 | 30% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Zero | $150K | $423.33 | $296.33 | 30% off | PFD | Daily payouts. Cash flow on tap. Prices shown for the EOD drawdown option with No Daily Loss Limit and the 40% consistency rule. One-Time Payment. No Activation Fee. |
-| Futures | Direct | $25K | $365 | $255.50 | 30% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Futures | Direct | $50K | $581.67 | $407.17 | 30% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Futures | Direct | $100K | $748.33 | $523.83 | 30% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Futures | Direct | $150K | $915 | $640.50 | 30% off | PFD | Skip the eval. No shortcuts after. One-Time Payment. No Activation Fee. |
-| Futures | Labs Instant Reserve | $50K | $350 | $210 | 40% off | PFD | Funded from day one. Available for a limited time. One-Time Payment. No Activation Fee. |
+| Forex/CFD | Instant | $5K | $84 | $50.40 | 40% off | PFD | Instant funded access with on-demand payout requests, a 3% daily loss limit and 6% trailing drawdown. · Avg. Reward: $289.00 |
+| Forex/CFD | Instant | $10K | $116.67 | $70 | 40% off | PFD | Instant funded access with on-demand payout requests, a 3% daily loss limit and 6% trailing drawdown. · Avg. Reward: $525.00 |
+| Forex/CFD | Instant | $25K | $242.67 | $145.60 | 40% off | PFD | Instant funded access with on-demand payout requests, a 3% daily loss limit and 6% trailing drawdown. · Avg. Reward: $1,211.00 |
+| Forex/CFD | Instant | $50K | $378 | $226.80 | 40% off | PFD | Instant funded access with on-demand payout requests, a 3% daily loss limit and 6% trailing drawdown. · Avg. Reward: $1,879.00 |
+| Forex/CFD | Instant | $100K | $726.83 | $436.10 | 40% off | PFD | Instant funded access with on-demand payout requests, a 3% daily loss limit and 6% trailing drawdown. · Avg. Reward: $3,860.00 |
+| Forex/CFD | Instant | $200K | $1,213.33 | $728 | 40% off | PFD | Instant funded access with on-demand payout requests, a 3% daily loss limit and 6% trailing drawdown. · Avg. Reward: $7,728.00 |
+| Forex/CFD | Instant | $400K | $2,566.67 | $1,540 | 40% off | PFD | Instant funded access with on-demand payout requests, a 3% daily loss limit and 6% trailing drawdown. · Avg. Reward: $15,456.00 |
+| Forex/CFD | 1 Step Standard | $5K | $46.67 | $28 | 40% off | PFD | A single-phase evaluation with a 9% profit target, 4% daily loss limit and 6% trailing drawdown. · Avg. Reward: $176.00 |
+| Forex/CFD | 1 Step Standard | $10K | $77 | $46.20 | 40% off | PFD | A single-phase evaluation with a 9% profit target, 4% daily loss limit and 6% trailing drawdown. · Avg. Reward: $464.00 |
+| Forex/CFD | 1 Step Standard | $25K | $156.33 | $93.80 | 40% off | PFD | A single-phase evaluation with a 9% profit target, 4% daily loss limit and 6% trailing drawdown. · Avg. Reward: $1,843.00 |
+| Forex/CFD | 1 Step Standard | $50K | $233.33 | $140 | 40% off | PFD | A single-phase evaluation with a 9% profit target, 4% daily loss limit and 6% trailing drawdown. · Avg. Reward: $1,340.00 |
+| Forex/CFD | 1 Step Standard | $100K | $464.33 | $278.60 | 40% off | PFD | A single-phase evaluation with a 9% profit target, 4% daily loss limit and 6% trailing drawdown. · Avg. Reward: $2,676.00 |
+| Forex/CFD | 1 Step Standard | $200K | $858.67 | $515.20 | 40% off | PFD | A single-phase evaluation with a 9% profit target, 4% daily loss limit and 6% trailing drawdown. · Avg. Reward: $5,167.00 |
+| Forex/CFD | 1 Step Nano | $5K | $31.10 | $18.66 | 40% off | PFD | A one-phase Nano evaluation with a 10% profit target, 50% consistency rule and up to 100% profit split. |
+| Forex/CFD | 1 Step Nano | $10K | $45.10 | $27.06 | 40% off | PFD | A one-phase Nano evaluation with a 10% profit target, 50% consistency rule and up to 100% profit split. |
+| Forex/CFD | 1 Step Nano | $25K | $91.77 | $55.06 | 40% off | PFD | A one-phase Nano evaluation with a 10% profit target, 50% consistency rule and up to 100% profit split. |
+| Forex/CFD | 1 Step Nano | $50K | $186.67 | $112 | 40% off | PFD | A one-phase Nano evaluation with a 10% profit target, 50% consistency rule and up to 100% profit split. |
+| Forex/CFD | 1 Step Nano | $100K | $373.33 | $224 | 40% off | PFD | A one-phase Nano evaluation with a 10% profit target, 50% consistency rule and up to 100% profit split. |
+| Forex/CFD | 1 Step Nano | $200K | $682.50 | $409.50 | 40% off | PFD | A one-phase Nano evaluation with a 10% profit target, 50% consistency rule and up to 100% profit split. |
+| Forex/CFD | 2 Step Standard | $5K | $37.33 | $22.40 | 40% off | PFD | A two-phase evaluation with 8% and 4% profit targets, a 4% daily loss limit and 8% static drawdown. · Avg. Reward: $256.00 |
+| Forex/CFD | 2 Step Standard | $10K | $87.50 | $52.50 | 40% off | PFD | A two-phase evaluation with 8% and 4% profit targets, a 4% daily loss limit and 8% static drawdown. · Avg. Reward: $404.00 |
+| Forex/CFD | 2 Step Standard | $25K | $179.67 | $107.80 | 40% off | PFD | A two-phase evaluation with 8% and 4% profit targets, a 4% daily loss limit and 8% static drawdown. · Avg. Reward: $860.00 |
+| Forex/CFD | 2 Step Standard | $50K | $270.67 | $162.40 | 40% off | PFD | A two-phase evaluation with 8% and 4% profit targets, a 4% daily loss limit and 8% static drawdown. · Avg. Reward: $1,523.00 |
+| Forex/CFD | 2 Step Standard | $100K | $540.17 | $324.10 | 40% off | PFD | A two-phase evaluation with 8% and 4% profit targets, a 4% daily loss limit and 8% static drawdown. · Avg. Reward: $2,673.00 |
+| Forex/CFD | 2 Step Standard | $200K | $1,085 | $651 | 40% off | PFD | A two-phase evaluation with 8% and 4% profit targets, a 4% daily loss limit and 8% static drawdown. · Avg. Reward: $4,807.00 |
+| Forex/CFD | 2 Step Nano | $25K | $77.77 | $46.66 | 40% off | PFD | A two-phase Nano evaluation with 8% and 5% profit targets, a 3% daily loss limit and 10% static drawdown. |
+| Forex/CFD | 2 Step Nano | $50K | $148.17 | $88.90 | 40% off | PFD | A two-phase Nano evaluation with 8% and 5% profit targets, a 3% daily loss limit and 10% static drawdown. |
+| Forex/CFD | 2 Step Nano | $100K | $278.83 | $167.30 | 40% off | PFD | A two-phase Nano evaluation with 8% and 5% profit targets, a 3% daily loss limit and 10% static drawdown. |
+| Forex/CFD | 2 Step Nano | $200K | $536.67 | $322 | 40% off | PFD | A two-phase Nano evaluation with 8% and 5% profit targets, a 3% daily loss limit and 10% static drawdown. |
+| Futures | Elite | $25K | $165 | $99 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, EOD trailing drawdown and payouts every 3 days. |
+| Futures | Elite | $50K | $231.67 | $139 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, EOD trailing drawdown and payouts every 3 days. |
+| Futures | Elite | $100K | $365 | $219 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, EOD trailing drawdown and payouts every 3 days. |
+| Futures | Elite | $150K | $498.33 | $299 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, EOD trailing drawdown and payouts every 3 days. |
+| Futures | Reserve | $25K | $90 | $54 | 40% off | PFD | A customizable one-step futures evaluation with a 6% profit target and a choice of daily loss limit or none. |
+| Futures | Reserve | $50K | $148.33 | $89 | 40% off | PFD | A customizable one-step futures evaluation with a 6% profit target and a choice of daily loss limit or none. |
+| Futures | Reserve | $100K | $265 | $159 | 40% off | PFD | A customizable one-step futures evaluation with a 6% profit target and a choice of daily loss limit or none. |
+| Futures | Reserve | $150K | $373.33 | $224 | 40% off | PFD | A customizable one-step futures evaluation with a 6% profit target and a choice of daily loss limit or none. |
+| Futures | Zero | $25K | $140 | $84 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, daily payout requests and no payout cap in funded. |
+| Futures | Zero | $50K | $198.33 | $119 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, daily payout requests and no payout cap in funded. |
+| Futures | Zero | $100K | $306.67 | $184 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, daily payout requests and no payout cap in funded. |
+| Futures | Zero | $150K | $423.33 | $254 | 40% off | PFD | A one-step futures evaluation with a 6% profit target, daily payout requests and no payout cap in funded. |
+| Futures | Direct | $25K | $365 | $219 | 40% off | PFD | Instant funded futures access with EOD static drawdown and consistency that scales across payouts. |
+| Futures | Direct | $50K | $581.67 | $349 | 40% off | PFD | Instant funded futures access with EOD static drawdown and consistency that scales across payouts. |
+| Futures | Direct | $100K | $748.33 | $449 | 40% off | PFD | Instant funded futures access with EOD static drawdown and consistency that scales across payouts. |
+| Futures | Direct | $150K | $915 | $549 | 40% off | PFD | Instant funded futures access with EOD static drawdown and consistency that scales across payouts. |
+| Futures | Labs Instant Reserve | $50K | $570 | $342 | 40% off | PFD | A limited-time instant funded $50K futures account with a $2,500 payout cap and 7 qualifying days before payout. |
 
 ### Blue Guardian evaluation rules by program
 

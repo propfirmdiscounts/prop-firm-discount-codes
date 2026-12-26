@@ -1,6 +1,6 @@
 # Direct Funded Trader Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Direct Funded Trader Discount Code (checked 2026-11-24):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/directfundedtrader.
+> **Verified Direct Funded Trader Discount Code (checked 2026-12-26):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/directfundedtrader.
 
 Direct Funded Trader's Forex/CFD range is organised here through company information, contact details and trader reviews, with official regular fees listed by account type and size. The standard Evaluation sits beside Turbo, Fast Funding Standard and Instant Funding accounts covering forex, indices and commodities, and each route sets out profit target, drawdown, consistency, profit split and payout rules so traders can compare structure before entering. Current deals and discount codes are listed on the separate Direct Funded Trader deals page.
 
@@ -10,7 +10,7 @@ Direct Funded Trader's Forex/CFD range is organised here through company informa
 - Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/directfundedtrader
-- Deal last verified: 2026-11-24
+- Deal last verified: 2026-12-26
 - Trustpilot score: 2.6/5 (234 reviews)
 - Official web: directfundedtrader.com
 - Email: support@directfundedtrader.com
@@ -67,4 +67,5 @@ The pricing table covers 20 account options across the Forex/CFD market. Prices 
 ## Direct Funded Trader active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/directfundedtrader
-- Full Direct Funded Trader campaign history (12 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/direct-funded-trader/ (markdown mirror: https://propfirmdiscount.com/deals/direct-funded-trader/md)
+- Latest live campaign: [Direct Funded Trader $100K Account for $99 Christmas](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) — Only $99 (ends: Limited time)
+- Full Direct Funded Trader campaign history (13 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/direct-funded-trader/ (markdown mirror: https://propfirmdiscount.com/deals/direct-funded-trader/md)

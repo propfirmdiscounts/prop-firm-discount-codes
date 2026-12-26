@@ -19,6 +19,24 @@ Three markets come together in this IQ Capital profile: company information, con
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/iq-capital/ (markdown: https://propfirmdiscount.com/deals/iq-capital/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: BEYOND IQ CAPITAL LTD (operator); Payora Group Ltd (paying agent, Cyprus)
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradingView, NinjaTrader, Tradovate, Quantower, Volumetrica, ATAS, Deepchart
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: No minimum ($0)
+- Payout processing time (published claim, not independently verified): Guaranteed within 48 hours; 3 hours average (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Bosnia and Herzegovina, Burundi, Central African Republic, Cuba, Democratic Republic of the Congo, Eritrea, Guatemala, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Moldova, Myanmar, Nicaragua, Niger, Nigeria, North Korea, Pakistan, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Tunisia, Türkiye, Ukraine, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @IQCapital_io (https://x.com/IQCapital_io) · Discord: https://discord.gg/VUcdSbjHPG (https://discord.gg/VUcdSbjHPG) · Telegram: not found on official site · Instagram: @iqcapitalofficial (https://www.instagram.com/iqcapitalofficial/)
+- Official website last checked: 2026-12-27
+
 ## IQ Capital challenge pricing & trading rules
 
 The IQ Capital discount code PFD1 offers 80% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/iq-capital.

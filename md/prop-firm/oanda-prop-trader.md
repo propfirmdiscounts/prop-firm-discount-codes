@@ -19,6 +19,14 @@ This OANDA Prop Trader profile records the firm after its programme ended follow
 - Firm overview page: https://propfirmdiscount.com/prop-firm/oanda-prop-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/oanda-prop-trader/ (markdown: https://propfirmdiscount.com/deals/oanda-prop-trader/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Delisted (`delisted`)
+- Risk source type: Official Warning List (`warning_list`)
+- Risk details: • Delisted by Prop Firm Match; still listed as of 2026-12-26. • Delisting reason not published in the listing.
+- Primary risk source: https://propfirmmatch.com/unlisted-firms
+- Risk last checked: 2026-12-26
+
 ## OANDA Prop Trader active promotions & deal ledger
 
 - Full OANDA Prop Trader campaign history (2 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/oanda-prop-trader/ (markdown mirror: https://propfirmdiscount.com/deals/oanda-prop-trader/md)

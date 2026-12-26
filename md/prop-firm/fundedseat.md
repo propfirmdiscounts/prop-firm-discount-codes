@@ -20,6 +20,14 @@ Account structure takes centre stage in this FundedSeat profile: company informa
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedseat/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedseat/ (markdown: https://propfirmdiscount.com/deals/fundedseat/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Closure announced 2026-09-28, citing limitations from major trading platforms (industry press report, unverified). • A marketing page was loadable again on 2026-12-25; any relaunch is unconfirmed.
+- Primary risk source: https://www.tradingview.com/news/financemagnates:1e8643272094b:0-futures-prop-firm-fundedseat-closes-due-to-limitations-from-big-trading-platforms/
+- Risk last checked: 2026-12-26
+
 ## FundedSeat challenge pricing & trading rules
 
 Compare every FundedSeat challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedseat.

@@ -19,6 +19,24 @@ Futures traders can compare Top One Futures account routes here, starting with c
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/top-one-futures/ (markdown: https://propfirmdiscount.com/deals/top-one-futures/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Top One Futures, LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 1621 Central Ave, Suite 8433, Cheyenne, WY 82001
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Hyperprop, DeepCharts, BlackArrow, WealthCharts
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $250 (X-ZERO 25K) / $500 (other accounts)
+- Payout processing time (published claim, not independently verified): Less than 12 hours average (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Angola, Antarctica, Armenia, Azerbaijan, Bahamas, Barbados, Belarus, Bosnia & Herzegovina, Botswana, Burkina Faso, Burundi, Cambodia, Central African Republic, Chad, Crimea, Cuba, Côte d'Ivoire, Democratic Republic of the Congo, Djibouti, Ecuador, Ethiopia, Ghana, Guinea-Bissau, Iceland, Indonesia, Iran, Iraq, Jamaica, Jordan, Kazakhstan, Kosovo, Kuwait, Laos, Lebanon, Lesotho, Liberia, Libya, Malawi, Mauritius, Mongolia, Montenegro, Morocco, Myanmar, Nicaragua, North Korea, North Macedonia, Pakistan, Palestine / Palestinian Territory, Panama, Papua New Guinea, Philippines, Russia (Russian Federation), Rwanda, Sierra Leone, Somalia, South Sudan, Sri Lanka, Sudan, Syria, Tajikistan, Timor-Leste, Trinidad and Tobago, Tunisia, Turkey, Uganda, Ukraine, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @TopOneFutures (https://x.com/TopOneFutures) · Discord: https://discord.gg/6wTPNM9XwN (https://discord.gg/6wTPNM9XwN) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Top One Futures challenge pricing & trading rules
 
 The Top One Futures discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/toponefutures.

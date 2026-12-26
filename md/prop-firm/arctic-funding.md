@@ -17,6 +17,14 @@ Arctic Funding has ceased operations and its website is no longer available, so 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/arctic-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/arctic-funding/ (markdown: https://propfirmdiscount.com/deals/arctic-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Reported closed; arcticfunding.com no longer resolves (third-party tracker, unverified). • No official closure announcement found as of 2026-12-26.
+- Primary risk source: https://top30forexbrokers.com/propfirm/arctic-funding-review/
+- Risk last checked: 2026-12-26
+
 ## Arctic Funding challenge pricing & trading rules
 
 Compare every Arctic Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/arcticfunding.

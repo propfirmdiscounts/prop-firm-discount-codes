@@ -16,6 +16,14 @@ FORFX remains on record here as a closed firm, with company information, contact
 - Firm overview page: https://propfirmdiscount.com/prop-firm/forfx/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/forfx/ (markdown: https://propfirmdiscount.com/deals/forfx/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Permanently closed in June 2026 following an official discontinuation announcement on 2026-04-17 (industry tracker quoting the firm, unverified).
+- Primary risk source: https://propdesknews.com/graveyard/
+- Risk last checked: 2026-12-26
+
 ## FORFX active promotions & deal ledger
 
 - Full FORFX campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/forfx/ (markdown mirror: https://propfirmdiscount.com/deals/forfx/md)

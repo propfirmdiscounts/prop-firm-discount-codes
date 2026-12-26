@@ -16,6 +16,14 @@ Route comparison drives this FTUK profile: company information and contact detai
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ftuk/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ftuk/ (markdown: https://propfirmdiscount.com/deals/ftuk/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Trader-reported case of a $3,274 payout denied in November 2026 (unverified, single case). • Firm still operating and launching products in December 2026.
+- Primary risk source: https://propfirmcase.com/
+- Risk last checked: 2026-12-26
+
 ## FTUK challenge pricing & trading rules
 
 Compare every FTUK challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/ftuk.

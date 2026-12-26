@@ -16,6 +16,24 @@ Futures traders researching My Funded Futures can start with the company profile
 - Firm overview page: https://propfirmdiscount.com/prop-firm/my-funded-futures/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/my-funded-futures/ (markdown: https://propfirmdiscount.com/deals/my-funded-futures/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: MyFunded Futures, LLC (Futures); Funding Perpetuals Holdings, Inc. (Perps)
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Quantower, Volumetrica, ATAS, Hyperprop, DeepChart
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, ACH
+- Minimum payout: $250 (first payout: Rapid / Pro / Builder); $100 (Expert; subsequent Rapid / Pro / Builder payouts; Live accounts)
+- Payout processing time (published claim, not independently verified): Within 24 hours (90% of payouts processed in under 8 hours; bank transfer 24–48 hours after approval) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, American Samoa, Angola, Anguilla, Antarctica, Antigua and Barbuda, Bahamas, Bangladesh, Belarus, Bolivia, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Chad, Congo, Cuba, Democratic Republic of the Congo, Djibouti, Dominica, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Fiji, French Guiana, Gabon, Gambia, Grenada, Guadeloupe, Guam, Guinea, Guinea-Bissau, Guyana, Haiti, Iran, Iraq, Kazakhstan, Kyrgyzstan, Laos, Lebanon, Lesotho, Liberia, Libya, Madagascar, Malawi, Maldives, Mali, Martinique, Mauritania, Micronesia, Mongolia, Montenegro, Mozambique, Myanmar, Nepal, New Caledonia, Nicaragua, Niger, North Korea, North Macedonia, Pakistan, Palau, Palestine, Papua New Guinea, Puerto Rico, Republic of Kosovo, Russia, Rwanda, Réunion, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Solomon Islands, Somalia, South Sudan, Sudan, Suriname, Syria, Tajikistan, Tanzania, Togo, Tonga, Trinidad and Tobago, Turkmenistan, U.S. Virgin Islands, Uganda, Ukraine, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zambia, Zimbabwe
+- Official social channels: X: @MyFundedFutures (https://x.com/MyFundedFutures) · Discord: https://discord.gg/d7tUceuxg8 (https://discord.gg/d7tUceuxg8) · Telegram: not found on official site · Instagram: @myfundedfuturesofficial (https://www.instagram.com/myfundedfuturesofficial/)
+- Official website last checked: 2026-12-27
+
 ## My Funded Futures challenge pricing & trading rules
 
 Compare every My Funded Futures challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/myfundedfutures.
