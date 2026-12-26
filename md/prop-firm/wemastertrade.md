@@ -48,5 +48,4 @@ The pricing table covers 9 account options across the Forex/CFD market. Prices s
 ## WeMasterTrade active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (30% off) — claim at https://propfirmdiscount.com/go/wemastertrade
-- Latest live campaign: [WeMasterTrade Christmas 33% Off All Accounts](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/) — 33% Off (ends: 2026-12-25)
 - Full WeMasterTrade campaign history (32 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/wemastertrade/ (markdown mirror: https://propfirmdiscount.com/deals/wemastertrade/md)

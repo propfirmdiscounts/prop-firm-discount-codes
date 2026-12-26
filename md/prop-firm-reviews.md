@@ -115,7 +115,7 @@
 | 109 | Instant Funding | 2.8 | 4380 | PFD | 20% | https://propfirmdiscount.com/go/instantfunding | https://propfirmdiscount.com/prop-firm/instant-funding/ |
 | 110 | Atmos Funded | 2.8 | 373 | - | - | https://propfirmdiscount.com/go/atmosfunded | https://propfirmdiscount.com/prop-firm/atmos-funded/ |
 | 111 | Dominion Funding | 2.8 | 297 | PFD5PC | 5% | https://propfirmdiscount.com/go/dominionfunding | https://propfirmdiscount.com/prop-firm/dominion-funding/ |
-| 112 | Blue Guardian | 2.7 | 2183 | PFD | 50% | https://propfirmdiscount.com/go/blueguardian | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
+| 112 | Blue Guardian | 2.7 | 2183 | PFD | 40% | https://propfirmdiscount.com/go/blueguardian | https://propfirmdiscount.com/prop-firm/blue-guardian/ |
 | 113 | FunderPro | 2.6 | 1590 | - | - | https://propfirmdiscount.com/go/funderpro | https://propfirmdiscount.com/prop-firm/funderpro/ |
 | 114 | Upcomers | 2.6 | 620 | - | - | https://propfirmdiscount.com/go/upcomers | https://propfirmdiscount.com/prop-firm/upcomers/ |
 | 115 | CK PropFirm | 2.6 | 411 | - | - | https://propfirmdiscount.com/go/ckcapital | https://propfirmdiscount.com/prop-firm/ckcapital/ |

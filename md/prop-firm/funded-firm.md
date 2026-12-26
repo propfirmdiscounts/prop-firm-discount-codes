@@ -62,5 +62,4 @@ The pricing table covers 24 account options across the Forex/CFD market. Prices 
 
 ## Funded Firm active promotions & deal ledger
 
-- Latest live campaign: [Funded Firm Christmas 50% Off All Accounts](https://propfirmdiscount.com/deals/funded-firm/funded-firm-christmas-50-off-all-accounts/) — 50% Off (ends: 2026-12-25)
 - Full Funded Firm campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funded-firm/ (markdown mirror: https://propfirmdiscount.com/deals/funded-firm/md)

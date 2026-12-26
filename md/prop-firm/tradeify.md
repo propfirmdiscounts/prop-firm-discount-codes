@@ -24,49 +24,49 @@ The pricing table covers 43 account options across Futures, Perps and Forex/CFD 
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Futures | Growth Gauntlet | $10K | $46 | $23 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
-| Futures | Growth Gauntlet | $25K | $89 | $44.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
-| Futures | Growth Gauntlet | $50K | $136 | $68 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
-| Futures | Growth Gauntlet | $100K | $243 | $121.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
-| Futures | Growth Gauntlet | $150K | $384 | $192 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
-| Futures | Select | $25K | $109 | $54.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
-| Futures | Select | $50K | $174 | $87 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
-| Futures | Select | $100K | $265 | $132.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
-| Futures | Select | $150K | $369 | $184.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
-| Futures | Select | $300K | $525 | $262.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
-| Futures | Lightning | $25K | $345 | $172.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
-| Futures | Lightning | $50K | $492 | $246 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
-| Futures | Lightning | $100K | $660 | $330 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
-| Futures | Lightning | $150K | $796 | $398 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
-| Futures | Miami V3 | $10K | $191 | $95.50 | 50% off | No code required — discount via link | One-Time Payment per evaluation. Configurable: DLL None/Soft, profit target 5%/6%/7%, split 70%/80%/90%. Shown: No DLL, 80% split, target 6% (10K/25K) / 7% (50K) (official default variant). |
-| Futures | Miami V3 | $25K | $368 | $184 | 50% off | No code required — discount via link | One-Time Payment per evaluation. Configurable: DLL None/Soft, profit target 5%/6%/7%, split 70%/80%/90%. Shown: No DLL, 80% split, target 6% (10K/25K) / 7% (50K) (official default variant). |
-| Futures | Miami V3 | $50K | $591 | $295.50 | 50% off | No code required — discount via link | One-Time Payment per evaluation. Configurable: DLL None/Soft, profit target 5%/6%/7%, split 70%/80%/90%. Shown: No DLL, 80% split, target 6% (10K/25K) / 7% (50K) (official default variant). |
-| Futures | Forge Lightning Challenge | $10K | $113 | $56.50 | 50% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
-| Futures | Forge Lightning Challenge | $25K | $199 | $99.50 | 50% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
-| Futures | Forge Lightning Challenge | $50K | $322 | $161 | 50% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
-| Futures | Forge Lightning Challenge | $100K | $499 | $249.50 | 50% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
-| Perps | Evaluation | $5K | $66 | $33 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
-| Perps | Evaluation | $10K | $129 | $64.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
-| Perps | Evaluation | $25K | $318 | $159 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
-| Perps | Evaluation | $50K | $644 | $322 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
-| Forex/CFD | 1-Step Daily | $10K | $89 | $44.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 1-Step Daily | $25K | $149 | $74.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 1-Step Daily | $50K | $249 | $124.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 1-Step Daily | $100K | $429 | $214.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Classic | $5K | $55 | $27.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Classic | $10K | $109 | $54.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Classic | $25K | $249 | $124.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Classic | $50K | $499 | $249.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Classic | $100K | $915 | $457.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Lite | $10K | $40 | $20 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Lite | $25K | $132 | $66 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Lite | $50K | $215 | $107.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | 2-Step Lite | $100K | $332 | $166 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | Direct | $5K | $85 | $42.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | Direct | $10K | $119 | $59.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | Direct | $25K | $299 | $149.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | Direct | $50K | $579 | $289.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
-| Forex/CFD | Direct | $100K | $999 | $499.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Futures | Growth Gauntlet | $10K | $46 | $27.60 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
+| Futures | Growth Gauntlet | $25K | $89 | $53.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
+| Futures | Growth Gauntlet | $50K | $136 | $81.60 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
+| Futures | Growth Gauntlet | $100K | $243 | $145.80 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
+| Futures | Growth Gauntlet | $150K | $384 | $230.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform. 5 payouts max; account ends after payout 5. |
+| Futures | Select | $25K | $109 | $65.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
+| Futures | Select | $50K | $174 | $104.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
+| Futures | Select | $100K | $265 | $159 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
+| Futures | Select | $150K | $369 | $221.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
+| Futures | Select | $300K | $525 | $315 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Tradovate platform (official default variant). |
+| Futures | Lightning | $25K | $345 | $207 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
+| Futures | Lightning | $50K | $492 | $295.20 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
+| Futures | Lightning | $100K | $660 | $396 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
+| Futures | Lightning | $150K | $796 | $477.60 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Instant funding. Tradovate platform (official default variant). |
+| Futures | Miami V3 | $10K | $191 | $114.60 | 40% off | No code required — discount via link | One-Time Payment per evaluation. Configurable: DLL None/Soft, profit target 5%/6%/7%, split 70%/80%/90%. Shown: No DLL, 80% split, target 6% (10K/25K) / 7% (50K) (official default variant). |
+| Futures | Miami V3 | $25K | $368 | $220.80 | 40% off | No code required — discount via link | One-Time Payment per evaluation. Configurable: DLL None/Soft, profit target 5%/6%/7%, split 70%/80%/90%. Shown: No DLL, 80% split, target 6% (10K/25K) / 7% (50K) (official default variant). |
+| Futures | Miami V3 | $50K | $591 | $354.60 | 40% off | No code required — discount via link | One-Time Payment per evaluation. Configurable: DLL None/Soft, profit target 5%/6%/7%, split 70%/80%/90%. Shown: No DLL, 80% split, target 6% (10K/25K) / 7% (50K) (official default variant). |
+| Futures | Forge Lightning Challenge | $10K | $113 | $67.80 | 40% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
+| Futures | Forge Lightning Challenge | $25K | $199 | $119.40 | 40% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
+| Futures | Forge Lightning Challenge | $50K | $322 | $193.20 | 40% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
+| Futures | Forge Lightning Challenge | $100K | $499 | $299.40 | 40% off | No code required — discount via link | Limited-run Forge Drop 004. Starts funded, no evaluation. |
+| Perps | Evaluation | $5K | $66 | $39.60 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
+| Perps | Evaluation | $10K | $129 | $77.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
+| Perps | Evaluation | $25K | $318 | $190.80 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
+| Perps | Evaluation | $50K | $644 | $386.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. Standard trading fees (official default variant). |
+| Forex/CFD | 1-Step Daily | $10K | $89 | $53.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 1-Step Daily | $25K | $149 | $89.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 1-Step Daily | $50K | $249 | $149.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 1-Step Daily | $100K | $429 | $257.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Classic | $5K | $55 | $33 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Classic | $10K | $109 | $65.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Classic | $25K | $249 | $149.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Classic | $50K | $499 | $299.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Classic | $100K | $915 | $549 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Lite | $10K | $40 | $24 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Lite | $25K | $132 | $79.20 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Lite | $50K | $215 | $129 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | 2-Step Lite | $100K | $332 | $199.20 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | Direct | $5K | $85 | $51 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | Direct | $10K | $119 | $71.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | Direct | $25K | $299 | $179.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | Direct | $50K | $579 | $347.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
+| Forex/CFD | Direct | $100K | $999 | $599.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment. MT5 platform. |
 
 ### Tradeify evaluation rules by program
 
@@ -102,5 +102,4 @@ The pricing table covers 43 account options across Futures, Perps and Forex/CFD 
 
 ## Tradeify active promotions & deal ledger
 
-- Latest live campaign: [Tradeify Christmas Ladder Up to 50% Off](https://propfirmdiscount.com/deals/tradeify/tradeify-christmas-ladder-up-to-50-off/) — 50% Off (ends: 2026-12-25)
 - Full Tradeify campaign history (27 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/tradeify/ (markdown mirror: https://propfirmdiscount.com/deals/tradeify/md)

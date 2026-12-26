@@ -1,36 +1,23 @@
 # TX3 Funding TX3mas 35% Off Every Account
 
-TX3 Funding is offering 35% off.
+TX3 Funding was offering 35% off.
 
 > TX3 Funding opens 12 Days of TX3mas, checked 14 Dec 2026, with 35% Off every account and a Day 1 spotlight on 1 Phase Challenges through 25 December.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-14
-- Deal ends: 2026-12-25
+- Deal ends: 2026-12-25 (ended)
 - Prop firm: TX3 Funding
 - Firm page: https://propfirmdiscount.com/prop-firm/tx3-funding/
 - Deals hub: https://propfirmdiscount.com/deals/tx3-funding/
 - Summary: Checked 14 Dec 2026, TX3 Funding runs 35% Off every account for 12 Days of TX3mas, spotlighting 1 Phase Challenges first, while exclusive code PFD1 (25% Off) stands separately.
 - Discount: 35% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Every account; Day 1 spotlight 1 Phase Challenges
 - Claim discount url: https://propfirmdiscount.com/go/tx3funding
 - Deal url: https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/
 
-## Estimated checkout fees with this 35% off deal (Forex/CFD — 1 Phase)
-
-| Account Size | Regular Fee | Est. Deal Price (-35%) | Code |
-|---|---|---|---|
-| $10K | $99 | **$64.35** | Show Code on Deal Page |
-| $25K | $189 | **$122.85** | Show Code on Deal Page |
-| $50K | $289 | **$187.85** | Show Code on Deal Page |
-| $100K | $479 | **$311.35** | Show Code on Deal Page |
-| $200K | $949 | **$616.85** | Show Code on Deal Page |
-
-*Sample regular vs. discounted fees for TX3 Funding; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/tx3funding.*
-
-Apply standing code **PFD1** at checkout for 25% off any TX3 Funding challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/tx3funding.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD1** (25% off eligible TX3 Funding challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/tx3funding.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

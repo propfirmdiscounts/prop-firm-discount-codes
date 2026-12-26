@@ -145,5 +145,4 @@ The pricing table covers 73 account options across Forex/CFD and Perps markets. 
 ## AquaFunded active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (35% off) — claim at https://propfirmdiscount.com/go/aquafunded
-- Latest live campaign: [AquaFunded Perps Launch 40% Off Founding Entry](https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/) — 40% Off (ends: 2026-12-25)
 - Full AquaFunded campaign history (75 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/aquafunded/ (markdown mirror: https://propfirmdiscount.com/deals/aquafunded/md)

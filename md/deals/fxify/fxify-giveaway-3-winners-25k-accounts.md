@@ -25,7 +25,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [FXIFY Pass Now, Pay Later From $5](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) | - | From $5 Start | Limited time |
+| [FXIFY Pass Now, Pay Later From $5](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) | - | From $5 Start | Ended |
 | [FXIFY Christmas: 30% Off All Programs](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) | Christmas | 30% Off | 2026-12-27 |
 | [FXIFY: 35% Off All Programs, One Step Static Included](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/) | - | 35% Off | 2026-12-09 (ended) |
 | [FXIFY Black Friday: 35% Off All Programs](https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/) | Black Friday | 35% Off | 2026-12-09 23:59 (ended) |

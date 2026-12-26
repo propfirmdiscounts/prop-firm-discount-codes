@@ -1,6 +1,6 @@
 # Phoenix Trader Funding Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Phoenix Trader Funding Discount Code (checked 2026-12-15):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phoenixtraderfunding.
+> **Verified Phoenix Trader Funding Discount Code (checked 2026-12-25):** Enter standing code **PFD** at checkout for **30% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/phoenixtraderfunding.
 
 Paris-based Phoenix Trader Funding focuses on futures, and this page brings together its company information, contact details and trader reviews with regular fees by account type and size. Classic, Daily, Spark and Merit evaluations lead toward pre-funded and scaled accounts across equity, FX, metals and energy futures, with consistency, drawdown and payout terms set out for each route so traders can judge the path to funding. Current deals and discount codes are listed on the separate Phoenix Trader Funding deals page.
 
@@ -10,7 +10,7 @@ Paris-based Phoenix Trader Funding focuses on futures, and this page brings toge
 - Discount: 30% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/phoenixtraderfunding
-- Deal last verified: 2026-12-15
+- Deal last verified: 2026-12-25
 - Trustpilot score: 4.5/5 (266 reviews)
 - Official web: phoenixtraderfunding.com
 - Email: contact@phoenixtraderfunding.com
@@ -54,4 +54,5 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 ## Phoenix Trader Funding active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (30% off) — claim at https://propfirmdiscount.com/go/phoenixtraderfunding
-- Full Phoenix Trader Funding campaign history (26 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/phoenix-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/phoenix-trader-funding/md)
+- Latest live campaign: [Phoenix Trader Funding Blueprint $25K From $29](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/) — Only $29 (ends: Limited time)
+- Full Phoenix Trader Funding campaign history (27 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/phoenix-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/phoenix-trader-funding/md)

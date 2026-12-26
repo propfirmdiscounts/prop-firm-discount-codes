@@ -35,7 +35,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [The5ers Winter Booster 10 TradePoints per $1](https://propfirmdiscount.com/deals/the5ers/the5ers-winter-booster-10-tradepoints-per-1/) | - | 10 TradePoints per $1 | Limited time |
+| [The5ers Winter Booster 10 TradePoints per $1](https://propfirmdiscount.com/deals/the5ers/the5ers-winter-booster-10-tradepoints-per-1/) | - | 10 TradePoints per $1 | Ended |
 | [The5ers New Year Offer: $2.5K High Stakes Account for $12](https://propfirmdiscount.com/deals/the5ers/the5ers-new-year-high-stakes-deal/) | New Year's Eve | Only $12 | Ended |
 | [The5ers Black Friday: 15% Off All Accounts + 5% Off Select High Stakes](https://propfirmdiscount.com/deals/the5ers/the5ers-black-friday-promotion/) | Black Friday | 15% Off | Ended |
 

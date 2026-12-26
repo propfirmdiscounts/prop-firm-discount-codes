@@ -92,5 +92,4 @@ The pricing table covers 37 account options across Forex/CFD and Futures markets
 ## TX3 Funding active promotions & deal ledger
 
 - Evergreen standing code: **PFD1** (25% off) — claim at https://propfirmdiscount.com/go/tx3funding
-- Latest live campaign: [TX3 Funding TX3mas 35% Off Every Account](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/) — 35% Off (ends: 2026-12-25)
 - Full TX3 Funding campaign history (68 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/tx3-funding/ (markdown mirror: https://propfirmdiscount.com/deals/tx3-funding/md)

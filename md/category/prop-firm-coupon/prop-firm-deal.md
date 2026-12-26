@@ -1,6 +1,6 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 339 listings from 93 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 340 listings from 94 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
 As of 2026-12-25, the biggest offers this month: 80% OFF at IQ Capital, 65% OFF at Bitfunded, and 62% OFF with code LOWESTPRICE62 at Sure Leverage Funding.
 
@@ -8,14 +8,15 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | Phoenix Trader Funding | Phoenix Trader Funding Blueprint $25K From $29 | Only $29 | Limited time | No Code Required | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/ |
 | 2026-12-25 | Funded Trader Markets | Funded Trader Markets $25K Instant Funded for $79 | Only $79 | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-trader-markets/funded-trader-markets-25k-instant-funded-79/ |
 | 2026-12-25 | Atlas Funded | Atlas Funded Boxing Day 45% Off Evaluations | 45% OFF | 2026-12-27 | No Code Required | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/ |
 | 2026-12-25 | ThaurusGuru | ThaurusGuru Christmas Up to 30% Off Two Step $50K | 30% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/thaurusguru/thaurusguru-christmas-up-to-30-off-two-step-50k/ |
-| 2026-12-25 | WeMasterTrade | WeMasterTrade Christmas 33% Off All Accounts | 33% OFF | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/ |
+| 2026-12-25 | WeMasterTrade | WeMasterTrade Christmas 33% Off All Accounts | 33% OFF | 2026-12-25 (ended) | No Code Required | https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/ |
 | 2026-12-25 | CoinProp | CoinProp Christmas 35% Off Signature, 20% Booster | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/coinprop/coinprop-christmas-35-off-signature-20-off-booster/ |
 | 2026-12-25 | Funding Your Trades | Funding Your Trades Christmas 60% Off Buy 1 Get 3 | 60% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/ |
 | 2026-12-25 | FundedNext | FundedNext Miracle 7 CFD BOGO, Second Account Free | Buy One Get One Free | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/ |
-| 2026-12-25 | Blue Guardian | Blue Guardian Day 12: 50% Off, 5th Account Free | 50% OFF | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/ |
+| 2026-12-25 | Blue Guardian | Blue Guardian Day 12: 50% Off, 5th Account Free | 50% OFF | 2026-12-25 (ended) | No Code Required | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/ |
 | 2026-12-25 | Ylos Trading | Ylos Trading Funded Reset From $99 Christmas Deal | From $99 | 2026-12-25 07:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/ylos-trading/ylos-trading-funded-reset-from-99-christmas/ |
 | 2026-12-24 | WSFunded | WSFunded PRIME 100K Challenge for $110 at Christmas | Only $75 | Limited time | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-prime-100k-challenge-110-instant-payout/ |
 | 2026-12-24 | Bitfunded | Bitfunded Christmas Drop: 65% Off, BOGO, Free Instant | 65% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-christmas-drop-65-off-bogo-free-instant/ |
@@ -36,8 +37,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-23 | PipFarm | PipFarm Holiday Bonus 50% Off Any Challenge | 50% OFF | 2027-01-02 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/ |
 | 2026-12-23 | Hola Prime | Hola Prime 1-Step Fly Up to 80% Profit Split | 80% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/hola-prime/hola-prime-1-step-fly-up-to-80-profit-split/ |
 | 2026-12-23 | IQ Capital | IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off | 80% OFF | 2026-12-23 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/ |
-| 2026-12-23 | AquaFunded | AquaFunded Perps Launch 40% Off Founding Entry | 40% OFF | 2026-12-25 | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/ |
-| 2026-12-22 | Upcomers | Upcomers Christmas 92% Off $50K to $2M Accounts | 92% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-92-off-50k-200k-2m/ |
+| 2026-12-23 | AquaFunded | AquaFunded Perps Launch 40% Off Founding Entry | 40% OFF | 2026-12-25 (ended) | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/ |
 
 ## About this archive
 

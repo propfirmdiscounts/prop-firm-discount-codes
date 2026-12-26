@@ -1,13 +1,13 @@
 # AquaFunded Perps Launch 40% Off Founding Entry
 
-AquaFunded is offering 40% off.
+AquaFunded was offering 40% off.
 
 > AquaFunded Perps launch pricing, verified 23 Dec 2026, cuts founding entry by 40% Off across 170+ assets, with the sale ending in less than 48 hours.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-23
-- Deal ends: 2026-12-25
+- Deal ends: 2026-12-25 (ended)
 - Prop firm: AquaFunded
 - Firm page: https://propfirmdiscount.com/prop-firm/aquafunded/
 - Deals hub: https://propfirmdiscount.com/deals/aquafunded/
@@ -17,19 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/aquafunded
 - Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/
 
-## Estimated checkout fees with this 40% off deal (Perps — Standard \| 1-Step)
-
-| Account Size | Regular Fee | Est. Deal Price (-40%) | Code |
-|---|---|---|---|
-| $5K | $41 | **$24.60** | No Code Required |
-| $10K | $79 | **$47.40** | No Code Required |
-| $25K | $191 | **$114.60** | No Code Required |
-| $50K | $374 | **$224.40** | No Code Required |
-| $100K | $733 | **$439.80** | No Code Required |
-
-*Sample regular vs. discounted fees for AquaFunded; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/aquafunded.*
-
-Apply standing code **PFD** at checkout for 35% off any AquaFunded challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/aquafunded.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (35% off eligible AquaFunded challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/aquafunded.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

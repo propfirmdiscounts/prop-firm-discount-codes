@@ -49,5 +49,4 @@ The pricing table covers 10 account options across the Forex/CFD market. Prices 
 
 ## We Get Funded active promotions & deal ledger
 
-- Latest live campaign: [We Get Funded Christmas Buy 1 Get 3 Free Challenges](https://propfirmdiscount.com/deals/we-get-funded/we-get-funded-christmas-buy-1-get-3-free/) — Buy 1 Get 3 Free (ends: 2026-12-25)
 - Full We Get Funded campaign history (25 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/we-get-funded/ (markdown mirror: https://propfirmdiscount.com/deals/we-get-funded/md)

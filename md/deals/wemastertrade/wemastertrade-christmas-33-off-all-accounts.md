@@ -1,13 +1,13 @@
 # WeMasterTrade Christmas 33% Off All Accounts
 
-WeMasterTrade is offering 33% off.
+WeMasterTrade was offering 33% off.
 
 > WeMasterTrade Santa's Secret Deal gives 33% Off all accounts, verified 25 Dec 2026, valid 24 to 25 December only for traders checking routes at checkout.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-25
-- Deal ends: 2026-12-25
+- Deal ends: 2026-12-25 (ended)
 - Prop firm: WeMasterTrade
 - Firm page: https://propfirmdiscount.com/prop-firm/wemastertrade/
 - Deals hub: https://propfirmdiscount.com/deals/wemastertrade/
@@ -17,17 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/wemastertrade
 - Deal url: https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/
 
-## Estimated checkout fees with this 33% off deal (1-Phase Challenge)
-
-| Account Size | Regular Fee | Est. Deal Price (-33%) | Code |
-|---|---|---|---|
-| $10K | $45 | **$30.15** | No Code Required |
-| $25K | $115 | **$77.05** | No Code Required |
-| $50K | $225 | **$150.75** | No Code Required |
-
-*Sample regular vs. discounted fees for WeMasterTrade; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/wemastertrade.*
-
-Apply standing code **PFD** at checkout for 30% off any WeMasterTrade challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/wemastertrade.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (30% off eligible WeMasterTrade challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/wemastertrade.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

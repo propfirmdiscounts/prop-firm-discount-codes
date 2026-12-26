@@ -76,5 +76,4 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 ## ThinkCapital active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/thinkcapital
-- Latest live campaign: [ThinkCapital 12 Days Giveaway $225K in Prizes](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) — $225K in Prizes (ends: 2026-12-25)
 - Full ThinkCapital campaign history (34 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/thinkcapital/ (markdown mirror: https://propfirmdiscount.com/deals/thinkcapital/md)

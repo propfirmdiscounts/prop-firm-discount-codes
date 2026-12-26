@@ -37,7 +37,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 | Title | Event | Discount | Discount code | Expires |
 |---|---|---|---|---|
 | [FundingTraders Day 13 Giveaway for 6 Winners](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/) | Christmas | 6 Winners | No Code Required | Limited time |
-| [FundingTraders Christmas 70% Off Free Upgrades](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/) | Christmas | 70% Off | PFD | 2026-12-25 |
+| [FundingTraders Christmas 70% Off Free Upgrades](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/) | Christmas | 70% Off | PFD | 2026-12-25 (ended) |
 | [FundingTraders $5K Instant Funded Only $25 Winter](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/) | Christmas | Only $25 | PFD | 2026-12-31 |
 | [FundingTraders 1-Step Rush From $39 Winter](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-1-step-rush-39-funded-winter/) | - | From $39 | No Code Required | 2026-12-31 |
 | [FundingTraders Green Monday 50% Off Plus Add-Ons](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) | Flash Sale | 50% Off | PFD | 2026-12-15 (ended) |

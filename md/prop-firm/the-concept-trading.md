@@ -96,5 +96,4 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 
 ## The Concept Trading active promotions & deal ledger
 
-- Latest live campaign: [The Concept Trading Christmas: 40% Off Eligible Programs](https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-christmas-40-off-eligible-programs/) — 40% Off (ends: 2026-12-25)
 - Full The Concept Trading campaign history (49 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-concept-trading/ (markdown mirror: https://propfirmdiscount.com/deals/the-concept-trading/md)

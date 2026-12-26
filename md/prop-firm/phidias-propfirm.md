@@ -37,7 +37,7 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 | Premium | $50K | $723 | $144.60 | 80% off | PFD | One-Time Payment. No Activation Fee. Original price is the One-Time Payment price. · Premium Exclusive Features \| One payment. Zero fees after |
 | Premium | $100K | $900 | $180 | 80% off | PFD | One-Time Payment. No Activation Fee. Original price is the One-Time Payment price. · Premium Exclusive Features \| One payment. Zero fees after |
 | Premium | $150K | $1,123 | $224.60 | 80% off | PFD | One-Time Payment. No Activation Fee. Original price is the One-Time Payment price. · Premium Exclusive Features \| One payment. Zero fees after |
-| 10K Challenge Advent Edition | $10K | $50 | $50 | - | PFD | Advent Edition (Dec 1 to 24). $50 first entry, then $30 per new account after a breach. $50,000 prize pool. · $50 first entry \| $30 re-entry after a breach \| $50,000 prize pool |
+| 10K Drawdown Challenge | $10K | $66 | $50 | $16 off | PFD | Per-entry competition · $24,000 prize pool · Top 10 cash prizes · Per-entry competition · $24,000 prize pool · Top 10 cash prizes |
 
 ### Phidias Propfirm evaluation rules by program
 
@@ -50,8 +50,8 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 - **Premium (e.g. $100K)**
   - Challenge Rules: Profit Target: $6,000 · Daily Drawdown: None · Min Trading Days: 1 · Consistency Rule: None · Leverage: 14 E-mini / 140 micro max contracts · Max Drawdown: $3,000 EOD Trailing
   - Performance Rules: Consistency Rule: 30% max per day · Min Trading Days: 5 valid days between payouts · Leverage: 14 E-mini / 140 micro max contracts · Profit Split: Progressive 75% to 100% (75/80/85/90/100% by payout) · First Payout: After 5 valid trading days · Payout Cap: $2,500 per payout cycle · Max Drawdown: $3,000 EOD Trailing · Daily Drawdown: None
-- **10K Challenge Advent Edition (e.g. $10K)**
-  - Challenge Rules: Max Drawdown: $10,000 EOD Trailing · Leverage: 25 E-mini / 250 micro max contracts
+- **10K Drawdown Challenge (e.g. $10K)**
+  - Challenge Rules: Max Drawdown: $10,000 Trailing EOD · Leverage: Not published on official site · Profit Target: None, ranked by total profit · Daily Drawdown: Not published on official site · Min Trading Days: Not published on official site · Profit Split: None, prizes paid to Phidias Wallet · Consistency Rule: Not published on official site
 
 ## Phidias Propfirm active promotions & deal ledger
 

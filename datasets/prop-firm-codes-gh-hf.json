@@ -341,7 +341,7 @@
                 "Every Account; Day 1 Spotlight 1 Phase Challenges"
             ],
             "date_published": "2026-12-14",
-            "date_exp": "2026-12-25",
+            "date_exp": "2026-12-25 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/"
         },
@@ -521,7 +521,7 @@
                 "Aquafunded Perps Founding Launch Entry, 170+ Assets"
             ],
             "date_published": "2026-12-23",
-            "date_exp": "2026-12-25",
+            "date_exp": "2026-12-25 (ended)",
             "event": "Flash Sale",
             "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/"
         },
@@ -665,7 +665,7 @@
                 "New Traders Only, Free Account Creation 14-25 December 2026, Simulated Lightning, Nexus, Bolt Or Bolt Flex Accounts"
             ],
             "date_published": "2026-12-17",
-            "date_exp": "2026-12-25",
+            "date_exp": "2026-12-25 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/"
         },
@@ -831,7 +831,7 @@
         "prop_firm": "Blue Guardian",
         "slug": "blue-guardian",
         "code": "PFD",
-        "discount": "50%",
+        "discount": "40%",
         "discount_up_to": 0,
         "is_global": 1,
         "market_type": "Forex/CFD, Futures",
@@ -845,7 +845,7 @@
                 "Elite 50K 5 For $463.34, Reserve 50K 5 For $413.34, Plus Day 12 Giveaway"
             ],
             "date_published": "2026-12-25",
-            "date_exp": "2026-12-25",
+            "date_exp": "2026-12-25 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/"
         },
@@ -1349,7 +1349,7 @@
                 "All Accounts"
             ],
             "date_published": "2026-12-25",
-            "date_exp": "2026-12-25",
+            "date_exp": "2026-12-25 (ended)",
             "event": "Christmas",
             "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/"
         },
@@ -1485,21 +1485,21 @@
         "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13857,
-            "title": "Christmas Rush At 30% Off",
+            "deal_id": 14244,
+            "title": "Blueprint $25K Account From $29",
             "offer_type": "coupon",
-            "discount_value": "30%",
+            "discount_value": "Only $29",
             "scope": [
-                "New Classic, Daily And Spark Challenges"
+                "$25,000 Blueprint Account From Phoenix Labs"
             ],
-            "date_published": "2026-12-15",
-            "date_exp": "2026-12-24 (ended)",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-christmas-rush-30-off/"
+            "date_published": "2026-12-25",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/"
         },
         "deal_count": {
-            "total": 26,
-            "this_year": 25,
+            "total": 27,
+            "this_year": 26,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/phoenixtraderfunding",

@@ -1,13 +1,13 @@
 # ThinkCapital 12 Days Giveaway $225K in Prizes
 
-ThinkCapital is offering $225K in Prizes.
+ThinkCapital was offering $225K in Prizes.
 
 > ThinkCapital 12 Days giveaway offers 12 prizes worth $225K, verified 17 Dec 2026, including a $100K account for new traders entering by 25 December.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-17
-- Deal ends: 2026-12-25
+- Deal ends: 2026-12-25 (ended)
 - Prop firm: ThinkCapital
 - Firm page: https://propfirmdiscount.com/prop-firm/thinkcapital/
 - Deals hub: https://propfirmdiscount.com/deals/thinkcapital/
@@ -17,7 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/thinkcapital
 - Deal url: https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/
 
-Apply standing code **PFD** at checkout for 50% off any ThinkCapital challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/thinkcapital.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (50% off eligible ThinkCapital challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/thinkcapital.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
