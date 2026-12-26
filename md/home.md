@@ -80,9 +80,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-25 | Funding Rock | Funding Rock 30% Off Prime Challenge Christmas Deal | 30% Off | - | https://propfirmdiscount.com/deals/funding-rock/funding-rock-30-off-prime-christmas-challenge/ |
 | 2026-12-25 | Moneta Funded | Moneta Funded Christmas Sale: 50% Off Challenges | 50% Off | - | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-christmas-sale-50-off-challenges/ |
 | 2026-12-25 | UProfit Trader | UProfit Trader Christmas 60% Off First Month DAY 2.0 | 60% Off | - | https://propfirmdiscount.com/deals/uprofit-trader/uprofit-trader-christmas-60-off-first-month-day-2/ |
-| 2026-12-24 | Equity Edge | Equity Edge $300K Instant Account $299 Christmas | Only $299 | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/ |
-| 2026-12-24 | Equity Edge | Equity Edge $200K Instant Account $179 Christmas | Only $179 | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/ |
-| 2026-12-24 | Equity Edge | Equity Edge $100K Instant Account $65 Christmas | Only $65 | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/ |
 | 2026-12-24 | Top One Trader | Top One Trader $12 Christmas Store Credit Discount Code | $12 Off | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-12-dollar-christmas-store-credit/ |
 | 2026-12-24 | CoinProp | CoinProp Up to 25% Off Signature and Booster in December | 25% Off | - | https://propfirmdiscount.com/deals/coinprop/coinprop-december-25-off-signature-booster/ |
 | 2026-12-24 | WSFunded | WSFunded PRIME 100K Challenge for $110 at Christmas | Only $75 | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-prime-100k-challenge-110-instant-payout/ |
@@ -93,3 +90,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | Alpha Capital Group | Alpha Capital Group Door 24: 50% Off All Plans | 50% Off | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-24-50-off-all-plans/ |
 | 2026-12-24 | FundedNext | FundedNext Miracle 6: 20% Off New, 15% Off Existing | 20% Off | - | https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/ |
 | 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Direct Free Second | Buy 1 Get 1 Free | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-direct/ |
+| 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Zero Free Second | Buy 1 Get 1 Free | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero-2/ |
+| 2026-12-24 | Alpha Futures | Alpha Futures Christmas BOGO 25K Zero Free Second | Buy 1 Get 1 Free | - | https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero/ |
+| 2026-12-24 | FundingTraders | FundingTraders Grand Finale 75% Off Every Size (code PFD) | 75% Off | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/ |

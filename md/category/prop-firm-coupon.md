@@ -2,7 +2,7 @@
 
 > Every deal from the last 2 months (since 2026-11-01), newest first, as one table with how each code redeems. Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
-Every prop firm promo code on PropFirmDiscount in one place: 3,683 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
+Every prop firm promo code on PropFirmDiscount in one place: 3,684 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
@@ -27,9 +27,9 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-25 | Northbook | Northbook Christmas 20% Off Classic Accounts to $100K | 20% OFF | 2026-12-25 09:00 (ended) | - | https://propfirmdiscount.com/deals/northbook/northbook-christmas-20-off-classic-100k/ |
 | 2026-12-25 | Moneta Funded | Moneta Funded Christmas Sale: 50% Off Challenges | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-christmas-sale-50-off-challenges/ |
 | 2026-12-25 | UProfit Trader | UProfit Trader Christmas 60% Off First Month DAY 2.0 | 60% OFF | Limited time | - | https://propfirmdiscount.com/deals/uprofit-trader/uprofit-trader-christmas-60-off-first-month-day-2/ |
-| 2026-12-24 | Equity Edge | Equity Edge $300K Instant Account $299 Christmas | Only $299 | 2026-12-25 18:59 | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/ |
-| 2026-12-24 | Equity Edge | Equity Edge $200K Instant Account $179 Christmas | Only $179 | 2026-12-25 18:59 | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/ |
-| 2026-12-24 | Equity Edge | Equity Edge $100K Instant Account $65 Christmas | Only $65 | 2026-12-25 18:59 | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/ |
+| 2026-12-24 | Equity Edge | Equity Edge $300K Instant Account $299 Christmas | Only $299 | 2026-12-25 18:59 (ended) | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/ |
+| 2026-12-24 | Equity Edge | Equity Edge $200K Instant Account $179 Christmas | Only $179 | 2026-12-25 18:59 (ended) | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/ |
+| 2026-12-24 | Equity Edge | Equity Edge $100K Instant Account $65 Christmas | Only $65 | 2026-12-25 18:59 (ended) | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/ |
 | 2026-12-24 | Top One Trader | Top One Trader $12 Christmas Store Credit Discount Code | $12 Off | 2026-12-31 | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-12-dollar-christmas-store-credit/ |
 | 2026-12-24 | CoinProp | CoinProp Up to 25% Off Signature and Booster in December | 25% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/coinprop/coinprop-december-25-off-signature-booster/ |
 | 2026-12-24 | WSFunded | WSFunded PRIME 100K Challenge for $110 at Christmas | Only $75 | Limited time | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-prime-100k-challenge-110-instant-payout/ |
@@ -52,7 +52,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | FTUK | FTUK Christmas Giveaway: $175K Instant Funding | $175K Instant Funding | 2026-12-28 | No Code Required | https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-giveaway-175k-instant-funding/ |
 | 2026-12-24 | IQ Capital | IQ Capital Advent Dec 24: 80% Off, 4th Free | 80% OFF | 2026-12-24 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/ |
 | 2026-12-24 | BloomFunded | BloomFunded Christmas Flash Sale 25% Off Challenges | 25% OFF | 2026-12-27 | - | https://propfirmdiscount.com/deals/bloomfunded/bloomfunded-christmas-flash-sale-25-off-1-step-2-step/ |
-| 2026-12-24 | AIFO | AIFO Christmas 40% Off Eligible Challenge Accounts | 40% OFF | 2026-12-25 19:00 | - | https://propfirmdiscount.com/deals/aifo/aifo-christmas-40-off-eligible-challenge-accounts/ |
+| 2026-12-24 | AIFO | AIFO Christmas 40% Off Eligible Challenge Accounts | 40% OFF | 2026-12-25 19:00 (ended) | - | https://propfirmdiscount.com/deals/aifo/aifo-christmas-40-off-eligible-challenge-accounts/ |
 | 2026-12-24 | Bungee | Bungee Turbo $100K for $385, Turbo Lite $266 | Only $266 | Limited time | No Code Required | https://propfirmdiscount.com/deals/bungee/bungee-turbo-100k-385-turbo-lite-266-deal/ |
 | 2026-12-24 | Mubite | Mubite Nitro 50% Off Christmas Flash Sale $9.99 Start | 50% OFF | 2026-12-26 | No Code Required | https://propfirmdiscount.com/deals/mubite/mubite-nitro-christmas-flash-sale-50-off-999-start/ |
 | 2026-12-23 | PipFarm | PipFarm Rank Free Upgrades and 30-Day Pause | Free Rank Upgrades | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/ |

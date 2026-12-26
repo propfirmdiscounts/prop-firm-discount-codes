@@ -55,5 +55,4 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 
 ## AIFO active promotions & deal ledger
 
-- Latest live campaign: [AIFO Christmas 40% Off Eligible Challenge Accounts](https://propfirmdiscount.com/deals/aifo/aifo-christmas-40-off-eligible-challenge-accounts/) — 40% Off (ends: 2026-12-25 19:00)
 - Full AIFO campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/aifo/ (markdown mirror: https://propfirmdiscount.com/deals/aifo/md)

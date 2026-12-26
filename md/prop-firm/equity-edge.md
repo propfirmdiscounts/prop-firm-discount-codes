@@ -112,5 +112,4 @@ The pricing table covers 52 account options across the Forex/CFD market. Prices 
 ## Equity Edge active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (20% off) — claim at https://propfirmdiscount.com/go/equityedge
-- Latest live campaign: [Equity Edge $300K Instant Account $299 Christmas](https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/) — Only $299 (ends: 2026-12-25 18:59)
 - Full Equity Edge campaign history (51 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/equity-edge/ (markdown mirror: https://propfirmdiscount.com/deals/equity-edge/md)

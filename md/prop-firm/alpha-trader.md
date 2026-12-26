@@ -24,73 +24,73 @@ The pricing table covers 67 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step Lite | $25K | $350 | $105 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step Lite | $50K | $700 | $210 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step Lite | $100K | $900 | $270 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step Lite | $200K | $1,800 | $540 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step Lite | $300K | $2,700 | $810 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step Lite | $400K | $3,600 | $1,080 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step PRO | $25K | $275 | $82.50 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step PRO | $50K | $550 | $165 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step PRO | $100K | $800 | $240 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step PRO | $200K | $1,600 | $480 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step PRO | $300K | $2,400 | $720 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 1 Step PRO | $400K | $3,200 | $960 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Classic | $25K | $350 | $105 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Classic | $50K | $600 | $180 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Classic | $100K | $900 | $270 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Classic | $200K | $1,800 | $540 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Classic | $300K | $2,700 | $810 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Classic | $400K | $3,600 | $1,080 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Standard | $25K | $300 | $90 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Standard | $50K | $500 | $150 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Standard | $100K | $800 | $240 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Standard | $200K | $1,600 | $480 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Standard | $300K | $2,400 | $720 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | 2 Step Standard | $400K | $3,200 | $960 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding Standard | $25K | $299 | $89.70 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding Standard | $50K | $449 | $134.70 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding Standard | $100K | $900 | $270 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding Standard | $200K | $1,800 | $540 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding Standard | $300K | $2,700 | $810 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding Standard | $400K | $3,600 | $1,080 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding Standard | $500K | $6,000 | $1,800 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding PRO | $25K | $598 | $179.40 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding PRO | $50K | $898 | $269.40 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding PRO | $100K | $1,498 | $449.40 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding PRO | $200K | $2,700 | $810 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding PRO | $300K | $4,200 | $1,260 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Instant Funding PRO | $400K | $5,400 | $1,620 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Forex/CFD | Pay Later (Invite Only) | $50K | $359 | $107.70 | 70% off | No code required — discount via link | Invite only. One-Time Payment |
-| Forex/CFD | Pay Later (Invite Only) | $100K | $609 | $182.70 | 70% off | No code required — discount via link | Invite only. One-Time Payment |
-| Forex/CFD | Pay Later (Invite Only) | $200K | $909 | $272.70 | 70% off | No code required — discount via link | Invite only. One-Time Payment |
-| Forex/CFD | Pay Later (Invite Only) | $300K | $1,310 | $393 | 70% off | No code required — discount via link | Invite only. One-Time Payment |
-| Forex/CFD | Pay Later (Invite Only) | $400K | $1,610 | $483 | 70% off | No code required — discount via link | Invite only. One-Time Payment |
-| Forex/CFD | Pay Later (Invite Only) | $500K | $2,010 | $603 | 70% off | No code required — discount via link | Invite only. One-Time Payment |
-| Futures | Evaluation Elite | $50K | $722.50 | $216.75 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Elite | $100K | $1,247.50 | $374.25 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Elite | $150K | $1,872.50 | $561.75 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Flex | $50K | $383.90 | $115.17 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Flex | $100K | $603.90 | $181.17 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Flex | $150K | $823.90 | $247.17 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Flex | $300K | $1,607.65 | $482.30 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Flex | $450K | $2,377.65 | $713.30 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Daily | $50K | $345 | $103.50 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Daily | $100K | $488.75 | $146.63 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Evaluation Daily | $150K | $776.25 | $232.88 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Futures | Instant Flex | $50K | $889.68 | $266.90 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
-| Futures | Instant Flex | $100K | $1,384.68 | $415.40 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
-| Futures | Instant Flex | $150K | $2,044.68 | $613.40 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
-| Futures | Instant Flex | $300K | $4,089.36 | $1,226.81 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
-| Futures | Instant Flex | $450K | $6,134.04 | $1,840.21 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
-| Futures | Instant Zero | $50K | $649 | $194.70 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
-| Futures | Instant Zero | $100K | $849 | $254.70 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
-| Futures | Instant Zero | $150K | $1,049 | $314.70 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
-| Futures | Instant Zero | $300K | $2,060.50 | $618.15 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
-| Futures | Instant Zero | $450K | $3,059.50 | $917.85 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
-| Futures | Instant Daily | $50K | $1,372.50 | $411.75 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
-| Futures | Instant Daily | $100K | $2,497.50 | $749.25 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
-| Futures | Instant Daily | $150K | $3,747.50 | $1,124.25 | 70% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Forex/CFD | 1 Step Lite | $25K | $350 | $101.50 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step Lite | $50K | $700 | $203 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step Lite | $100K | $900 | $261 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step Lite | $200K | $1,800 | $522 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step Lite | $300K | $2,700 | $783 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step Lite | $400K | $3,600 | $1,044 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step PRO | $25K | $275 | $79.75 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step PRO | $50K | $550 | $159.50 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step PRO | $100K | $800 | $232 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step PRO | $200K | $1,600 | $464 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step PRO | $300K | $2,400 | $696 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 1 Step PRO | $400K | $3,200 | $928 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Classic | $25K | $350 | $101.50 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Classic | $50K | $600 | $174 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Classic | $100K | $900 | $261 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Classic | $200K | $1,800 | $522 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Classic | $300K | $2,700 | $783 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Classic | $400K | $3,600 | $1,044 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Standard | $25K | $300 | $87 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Standard | $50K | $500 | $145 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Standard | $100K | $800 | $232 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Standard | $200K | $1,600 | $464 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Standard | $300K | $2,400 | $696 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | 2 Step Standard | $400K | $3,200 | $928 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding Standard | $25K | $299 | $86.71 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding Standard | $50K | $449 | $130.21 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding Standard | $100K | $900 | $261 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding Standard | $200K | $1,800 | $522 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding Standard | $300K | $2,700 | $783 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding Standard | $400K | $3,600 | $1,044 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding Standard | $500K | $6,000 | $1,740 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding PRO | $25K | $598 | $173.42 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding PRO | $50K | $898 | $260.42 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding PRO | $100K | $1,498 | $434.42 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding PRO | $200K | $2,700 | $783 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding PRO | $300K | $4,200 | $1,218 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Instant Funding PRO | $400K | $5,400 | $1,566 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Forex/CFD | Pay Later (Invite Only) | $50K | $359 | $104.11 | 71% off | No code required — discount via link | Invite only. One-Time Payment |
+| Forex/CFD | Pay Later (Invite Only) | $100K | $609 | $176.61 | 71% off | No code required — discount via link | Invite only. One-Time Payment |
+| Forex/CFD | Pay Later (Invite Only) | $200K | $909 | $263.61 | 71% off | No code required — discount via link | Invite only. One-Time Payment |
+| Forex/CFD | Pay Later (Invite Only) | $300K | $1,310 | $379.90 | 71% off | No code required — discount via link | Invite only. One-Time Payment |
+| Forex/CFD | Pay Later (Invite Only) | $400K | $1,610 | $466.90 | 71% off | No code required — discount via link | Invite only. One-Time Payment |
+| Forex/CFD | Pay Later (Invite Only) | $500K | $2,010 | $582.90 | 71% off | No code required — discount via link | Invite only. One-Time Payment |
+| Futures | Evaluation Elite | $50K | $722.50 | $209.53 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Elite | $100K | $1,247.50 | $361.78 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Elite | $150K | $1,872.50 | $543.03 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Flex | $50K | $383.90 | $111.33 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Flex | $100K | $603.90 | $175.13 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Flex | $150K | $823.90 | $238.93 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Flex | $300K | $1,607.65 | $466.22 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Flex | $450K | $2,377.65 | $689.52 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Daily | $50K | $345 | $100.05 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Daily | $100K | $488.75 | $141.74 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Evaluation Daily | $150K | $776.25 | $225.11 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee |
+| Futures | Instant Flex | $50K | $889.68 | $258.01 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Futures | Instant Flex | $100K | $1,384.68 | $401.56 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Futures | Instant Flex | $150K | $2,044.68 | $592.96 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Futures | Instant Flex | $300K | $4,089.36 | $1,185.91 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Futures | Instant Flex | $450K | $6,134.04 | $1,778.87 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Futures | Instant Zero | $50K | $649 | $188.21 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
+| Futures | Instant Zero | $100K | $849 | $246.21 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
+| Futures | Instant Zero | $150K | $1,049 | $304.21 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
+| Futures | Instant Zero | $300K | $2,060.50 | $597.55 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
+| Futures | Instant Zero | $450K | $3,059.50 | $887.26 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss + Consistency ON |
+| Futures | Instant Daily | $50K | $1,372.50 | $398.03 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Futures | Instant Daily | $100K | $2,497.50 | $724.28 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
+| Futures | Instant Daily | $150K | $3,747.50 | $1,086.78 | 71% off | No code required — discount via link | One-Time Payment · No Activation Fee · Daily Loss ON |
 
 ### Alpha Funded evaluation rules by program
 

@@ -1,24 +1,23 @@
 # Equity Edge $300K Instant Account $299 Christmas
 
-Equity Edge is offering Only $299.
+Equity Edge was offering Only $299.
 
 > Equity Edge $300K Instant Account is $299 for Christmas, verified on 24 Dec 2026, with entry until 25 December at 11:59 PM UK time. Rules stay unchanged.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-24
-- Deal ends: 2026-12-25 18:59
+- Deal ends: 2026-12-25 18:59 (ended)
 - Prop firm: Equity Edge
 - Firm page: https://propfirmdiscount.com/prop-firm/equity-edge/
 - Deals hub: https://propfirmdiscount.com/deals/equity-edge/
 - Summary: The $300K Instant Account costs $299 at Christmas, verified on 24 Dec 2026 and valid until 25 December at 11:59 PM UK time, while the exclusive code PFD (20% Off) sits separately at checkout.
 - Discount: Only $299
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: $300K Instant Account, Christmas
 - Claim discount url: https://propfirmdiscount.com/go/equityedge
 - Deal url: https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/
 
-Apply standing code **PFD** at checkout for 20% off any Equity Edge challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/equityedge.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (20% off eligible Equity Edge challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/equityedge.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
@@ -26,8 +25,8 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [Equity Edge $200K Instant Account $179 Christmas](https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/) | Christmas | Only $179 | 2026-12-25 18:59 |
-| [Equity Edge $100K Instant Account $65 Christmas](https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/) | Christmas | Only $65 | 2026-12-25 18:59 |
+| [Equity Edge $200K Instant Account $179 Christmas](https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/) | Christmas | Only $179 | 2026-12-25 18:59 (ended) |
+| [Equity Edge $100K Instant Account $65 Christmas](https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/) | Christmas | Only $65 | 2026-12-25 18:59 (ended) |
 | [Equity Edge Christmas 50% Off Accounts and Free Instant](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-50-off-free-instant/) | Christmas | 50% Off | Limited time |
 | [Equity Edge Day 11 Giveaway 15 x $100,000 Accounts](https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/) | Christmas | 15 x $100,000 Accounts | 2026-12-23 (ended) |
 | [Equity Edge Christmas 150K Instant Bundle $109](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/) | Christmas | Only $109 | Limited time |
