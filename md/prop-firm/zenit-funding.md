@@ -13,6 +13,29 @@ Zenit Funding offers futures traders a choice of drawdown style: Classic with tr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/zenit-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/zenit-funding/ (markdown: https://propfirmdiscount.com/deals/zenit-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Rhea Digital Partners SRL
+- Founded year: Not Published
+- HQ country: Belgium
+- Registered / HQ address: Avenue Louise 231, 1050 Bruxelles, Belgium
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Quantower, Volumetrica, ATAS, Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise
+- Minimum payout: $500 (Classic); $800 (Expert)
+- Payout processing time (published claim, not independently verified): Request validation within 5 business days; effective payment within a maximum of 15 days after validation (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Belarus, Burundi, Cambodia, Central African Republic, Chad, China, Crimea, Cuba, Egypt, Eritrea, Guinea, Guinea-Bissau, Haiti, Hong Kong, Iran, Iraq, Kosovo, Laos, Lebanon, Libya, Mali, Mauritania, Moldova, Mongolia, Morocco, Mozambique, Myanmar, Nicaragua, Niger, North Korea, Pakistan, Palestine, Qatar, Republic of the Congo, Russia, Saudi Arabia, Somalia, South Sudan, Sudan, Syria, Tanzania, Thailand, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United States, Uzbekistan, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: @zenitfunding (https://www.instagram.com/zenitfunding/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Zenit Funding challenge pricing & trading rules
 
 Compare every Zenit Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/zenit-funding.

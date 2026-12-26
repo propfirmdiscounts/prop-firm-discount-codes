@@ -16,6 +16,29 @@ AudaCity Capital's profile brings together company information, contact details 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/audacity-capital-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/audacity-capital-funded/ (markdown: https://propfirmdiscount.com/deals/audacity-capital-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: AudaCity Global LTD (Comoros, trading/services provider); AudaCity International FZCO (UAE, payment facilitator); Propmetry Ltd (Cyprus, payment partner)
+- Founded year: 2012
+- HQ country: United Kingdom; United Arab Emirates; Comoros
+- Registered / HQ address: London, UK (founded/HQ claim); Dubai Silicon Oasis, DDP, Building A2, Dubai, UAE (AudaCity International FZCO); Bonovo Road, Fomboni, Island of Mohéli, Union of Comoros (AudaCity Global LTD); Naxou 1, 1st Floor, Office 103, Strovolos, 2043, Nicosia, Cyprus (Propmetry Ltd)
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT5, DXtrade
+- Platform geo-restrictions (firm-stated): US clients: DXtrade only (MT5 not offered to US clients, per Terms restricted-countries clause)
+- Payout methods: Rise, Crypto, Bank Wire, PayPal, SEPA, SWIFT/Faster Payments
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Same day upon approval (homepage); FAQ: typically 1 business day, bank transfers 3-5 business days (published claim — not independently verified)
+- Restricted countries: Iran, North Korea, Syria, Venezuela
+- Official social channels: X: @AudaCityCapital (https://x.com/AudaCityCapital) · Discord: not found on official site · Telegram: not found on official site · Instagram: @audacitycapital (https://www.instagram.com/audacitycapital/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## AudaCity Capital challenge pricing & trading rules
 
 Compare every AudaCity Capital challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/audacitycapital.

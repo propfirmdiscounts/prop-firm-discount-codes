@@ -13,6 +13,24 @@ Clarity Traders runs Instant, One Step and Two Step Forex/CFD accounts covering 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/clarity-traders/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/clarity-traders/ (markdown: https://propfirmdiscount.com/deals/clarity-traders/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Clarity Traders LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 8 The Green Street, STE A, Dover, Delaware 19901, USA
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT (ERC-20)
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 hours (review; rewards paid after approval) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: @claritytraders (https://www.instagram.com/claritytraders/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified

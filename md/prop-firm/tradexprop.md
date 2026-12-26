@@ -16,6 +16,11 @@ Malaysia-based Tradexprop is profiled here with company information, contact det
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tradexprop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tradexprop/ (markdown: https://propfirmdiscount.com/deals/tradexprop/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Tradexprop challenge pricing & trading rules
 
 Compare every Tradexprop challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tradexprop.

@@ -17,6 +17,29 @@ Perpetuals and futures traders can compare TradoVault here through company infor
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tradovault/ (markdown: https://propfirmdiscount.com/deals/tradovault/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT (TRC20/BEP20)
+- Minimum payout: 1% of account size (1-Step/Futures; $100 on $10,000), 2% (2-Step), 0.5% (Instant)
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: Crimea, Cuba, Donetsk, Iran, Luhansk, North Korea, Syria
+- Official social channels: X: @tradovault (https://x.com/tradovault) · Discord: not found on official site · Telegram: not found on official site · Instagram: @tradovault (https://www.instagram.com/tradovault/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## TradoVault challenge pricing & trading rules
 
 The TradoVault discount code PFD offers 40% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/tradovault.

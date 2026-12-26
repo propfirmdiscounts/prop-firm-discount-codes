@@ -45,6 +45,16 @@ Trading-style fit is the thread through this FundingTraders profile: company inf
 - Risk details: • Delisted by Prop Firm Match (listed as Funding Traders, dated 2026-02-16); still listed as of 2026-12-26. • Firm still operating and selling in December 2026; delisting reason not published in the listing.
 - Primary risk source: https://propfirmmatch.com/unlisted-firms
 - Risk last checked: 2026-12-26
+- Last official event date: 2026-12-22
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | New-rules transition date | Effective 2026-12-18, then moved to 2026-12-21 (open-loss limit 1%, then 2%) | Moved to 2027-01-03 12:00 UTC; open-loss limit 2% (Instant/Flex keep 1%); funded accounts with profit awaiting payout keep the old rules until the payout is approved | https://fundingtraders.com/help/en/articles/18925190-what-is-changing-on-every-account |
+| 2026-12-16 | 1-Step Rush programme | — | On sale until 2026-12-31: 5K $39 / 10K $69 / 20K $119, target 3%, no DLL, minimum 2 funded days | https://x.com/fundingtraders/status/2133222830682616179 |
+| 2026-12-11 | $500K account size | Caps $400K Instant, $200K challenge | $500K LIMITED at checkout (Instant/1-Step Pro/2-Step Day/Swing), merge up to $1M, split 90% | https://x.com/FundingTraders/status/1999474446457524437 |
+| 2026-12-10 | All-account rule overhaul (announced) | Old rules: Clarity/Discipline tiers, lot caps, minimum payout $200 Rise/$50 crypto, Phase 1 target 10%, commission $3/lot | Combined open-loss limit closes trades and ends the account when hit, stop loss within 2 minutes on funded, Clarity/Discipline/overleveraged/lot caps removed, minimum payout 1% of size, Phase 1 target 8%, 4 profitable days ≥0.5% before payout, commission $5/lot (Instant $7), 2-Step Pro sales end and move to Day/Swing | https://fundingtraders.com/help/en/articles/18925190-what-is-changing-on-every-account |
 
 ## FundingTraders challenge pricing & trading rules
 

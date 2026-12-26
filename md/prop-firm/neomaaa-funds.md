@@ -12,6 +12,11 @@ NeomAAA Funds sits alongside a Forex and CFD brokerage, so this profile helps re
 - Firm overview page: https://propfirmdiscount.com/prop-firm/neomaaa-funds/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/neomaaa-funds/ (markdown: https://propfirmdiscount.com/deals/neomaaa-funds/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## NeomAAA Funds active promotions & deal ledger
 
 - Full NeomAAA Funds campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/neomaaa-funds/ (markdown mirror: https://propfirmdiscount.com/deals/neomaaa-funds/md)

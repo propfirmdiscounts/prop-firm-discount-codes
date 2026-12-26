@@ -20,6 +20,11 @@ Stock traders get a dedicated profile here for Trade The Pool, from the team beh
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/trade-the-pool/ (markdown: https://propfirmdiscount.com/deals/trade-the-pool/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Trade The Pool challenge pricing & trading rules
 
 The Trade The Pool discount code WWS4GW offers 10% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/tradethepool.
@@ -33,8 +38,8 @@ The pricing table covers 11 account options across the Stocks market. Prices sho
 | Day Trade - Beginner (FLEX) | $50K | $285 | $256.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
 | Day Trade - Beginner (FLEX) | $100K | $545 | $490.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
 | Day Trade - Beginner (FLEX) | $200K | $1,475 | $1,327.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
-| Day Trade - Advanced (Edge) | $50K | $156 | $140.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. Edge variant. · Edge |
-| Day Trade - Advanced (Edge) | $100K | $266 | $239.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. Edge variant. · Edge |
+| Day Trade - Advanced (MAX) | $50K | $156 | $140.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. MAX variant. · MAX |
+| Day Trade - Advanced (MAX) | $100K | $266 | $239.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. MAX variant. · MAX |
 | Swing (FLEX) | $2K | $87 | $78.30 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
 | Swing (FLEX) | $10K | $420 | $378 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
 | Swing (FLEX) | $20K | $670 | $603 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
@@ -45,7 +50,7 @@ The pricing table covers 11 account options across the Stocks market. Prices sho
 - **Day Trade - Beginner (FLEX) (e.g. $5K)**
   - Challenge: Profit Target: 6% · Daily Drawdown: 2% (daily pause) · Max Drawdown: 4% · Min Trading Days: None (10 positions minimum)
   - Performance: Consistency: 50% · Profit Split: 70% · First Payout: After 14 days
-- **Day Trade - Advanced (Edge) (e.g. $50K)**
+- **Day Trade - Advanced (MAX) (e.g. $50K)**
   - Challenge: Profit Target: 6% · Daily Drawdown: $1,250 (daily pause) · Max Drawdown: $2,000
   - Performance: Consistency: 40% · Profit Split: 80% · First Payout: After 14 days
 - **Swing (FLEX) (e.g. $2K)**

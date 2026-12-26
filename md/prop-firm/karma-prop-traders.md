@@ -16,6 +16,11 @@ Karma Prop Traders was acquired by Sway Funded, which took over its accounts and
 - Firm overview page: https://propfirmdiscount.com/prop-firm/karma-prop-traders/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/karma-prop-traders/ (markdown: https://propfirmdiscount.com/deals/karma-prop-traders/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Karma Prop Traders active promotions & deal ledger
 
 - Full Karma Prop Traders campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/karma-prop-traders/ (markdown mirror: https://propfirmdiscount.com/deals/karma-prop-traders/md)

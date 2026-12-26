@@ -16,6 +16,29 @@ Blueberry Futures offers Ascent and Accelerated futures evaluations that differ 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/blueberry-futures/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/blueberry-futures/ (markdown: https://propfirmdiscount.com/deals/blueberry-futures/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: BBEducation Incorporated
+- Founded year: Not Published
+- HQ country: Cayman Islands
+- Registered / HQ address: 3rd Floor, Athena Towers, 71 Fort Street, PO Box 10035, George Town, Grand Cayman KY1-1001, Cayman Islands
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Black Arrow
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, USDT (TRC20)
+- Minimum payout: $250 (25K account); $500 (50K); $750 (100K); $1,000 (150K) — Accelerated & Ascent plans
+- Payout processing time (published claim, not independently verified): Usually 3–5 business days (crypto) / 5–7 business days (bank transfer) after approval; firm currently notes Step 2 may take up to 7–14 business days (published claim — not independently verified)
+- Restricted countries: Australia, Belarus, Crimea (Ukraine), Cuba, Donetsk (DNR), Iran, Kherson (Ukraine), Luhansk (LNR), Myanmar, North Korea, Pakistan, Russia, Somalia, Sudan, Syria, Venezuela, Zaporizhzhia (Ukraine), Zimbabwe
+- Official social channels: X: not found on official site · Discord: https://discord.gg/blueberryfutures (https://discord.gg/blueberryfutures) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Blueberry Futures challenge pricing & trading rules
 
 Compare every Blueberry Futures challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/blueberryfutures.

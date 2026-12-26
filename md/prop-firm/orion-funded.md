@@ -13,6 +13,29 @@ Orion Funded is a proprietary trading firm offering Forex/CFD, Futures funded ev
 - Firm overview page: https://propfirmdiscount.com/prop-firm/orion-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/orion-funded/ (markdown: https://propfirmdiscount.com/deals/orion-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: ORION GLOBAL - FZCO (United Arab Emirates)
+- Founded year: 2023
+- HQ country: United Arab Emirates
+- Registered / HQ address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader, TradingView, NinjaTrader, Tradovate, DeepCharts
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, USDT
+- Minimum payout: $50-$500 gross request (Futures, model-dependent); CFD Not Published
+- Payout processing time (published claim, not independently verified): Within 48 hours (CFD 48-hour guarantee; homepage claims same-day / within hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, American Samoa (CFD only), Antigua and Barbuda (CFD only), Bangladesh (CFD only), Belize (CFD only), Bouvet Island (CFD only), Burundi (CFD only), Cabo Verde (CFD only), Central African Republic (Futures only), Chad (CFD only), Comoros (CFD only), Cook Islands (CFD only), Cuba, Democratic Republic of the Congo (Futures only), Eritrea (CFD only), Fiji (CFD only), Grenada (CFD only), Guam (Futures only), Guinea (Futures only), Haiti (Futures only), Indonesia (CFD only), Iran, Iraq (Futures only), Libya (Futures only), Mali (Futures only), Myanmar (Futures only), North Korea, Puerto Rico (Futures only), Republic of the Congo (Futures only), Russia (Futures only), Somalia (Futures only), South Sudan (Futures only), Sudan, Syria, Tuvalu (CFD only), U.S. Virgin Islands (Futures only), Ukraine (Futures only), United Arab Emirates, United States (CFD only), Venezuela (Futures only), Vietnam (CFD only), Yemen (Futures only)
+- Official social channels: X: @Orion_Funded (https://x.com/Orion_Funded) · Discord: https://discord.gg/orionfunded (https://discord.gg/orionfunded) · Telegram: not found on official site · Instagram: @orionfunded (https://www.instagram.com/orionfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Orion Funded challenge pricing & trading rules
 
 Compare every Orion Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/orion-funded.

@@ -16,6 +16,18 @@ Upcomers covers Forex/CFD, futures and perpetuals from one profile page holding 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/upcomers/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/upcomers/ (markdown: https://propfirmdiscount.com/deals/upcomers/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-22
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | Trust platform (CFD) | No Trust platform | CFD live on the Trust platform, prices up to 10% cheaper | https://x.com/upcomers_com/status/2135324647747187127 |
+
 ## Upcomers challenge pricing & trading rules
 
 Compare every Upcomers challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/upcomers.

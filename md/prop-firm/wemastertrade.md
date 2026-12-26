@@ -20,6 +20,11 @@ WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here wit
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/wemastertrade/ (markdown: https://propfirmdiscount.com/deals/wemastertrade/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## WeMasterTrade challenge pricing & trading rules
 
 The WeMasterTrade discount code PFD offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/wemastertrade.

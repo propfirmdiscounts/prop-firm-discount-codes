@@ -20,6 +20,29 @@ Forex Funds Flow brings four distinct Forex/CFD routes into one profile, with co
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/forex-funds-flow/ (markdown: https://propfirmdiscount.com/deals/forex-funds-flow/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Fx Funds Flow Ltd; FF Flow LTD
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Ground Floor, The Sotheby Building, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Not Published
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Payouts as fast as 3 days; Terms: processed within a reasonable timeframe after approval (published claim — not independently verified)
+- Restricted countries: Angola, Burkina Faso, Cameroon, Croatia, Côte d'Ivoire, Haiti, Iran, Mali, Monaco, Mozambique, Myanmar, North Korea, Palestine, Republic of the Congo, Somalia, South Sudan, Sudan, Tanzania, Venezuela, West Bank, Yemen
+- Official social channels: X: @forexfundsflow (https://x.com/forexfundsflow) · Discord: https://discord.gg/EsVuc3DGdj (https://discord.gg/EsVuc3DGdj) · Telegram: not found on official site · Instagram: @forexfundsflow (https://www.instagram.com/forexfundsflow/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Forex Funds Flow challenge pricing & trading rules
 
 The Forex Funds Flow discount code PFD offers 10% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/forexfundsflow.

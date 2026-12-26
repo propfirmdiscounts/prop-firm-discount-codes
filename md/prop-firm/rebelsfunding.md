@@ -16,6 +16,18 @@ Slovakia-based RebelsFunding builds its Forex and CFD range around phased progra
 - Firm overview page: https://propfirmdiscount.com/prop-firm/rebelsfunding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/rebelsfunding/ (markdown: https://propfirmdiscount.com/deals/rebelsfunding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-20
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-20 | Account security | Password change/2FA not mandatory | Official email made password change on all trading accounts + 2FA mandatory | https://rebelsfunding.com |
+
 ## RebelsFunding challenge pricing & trading rules
 
 Compare every RebelsFunding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/rebelsfunding.

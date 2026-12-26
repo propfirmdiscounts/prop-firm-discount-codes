@@ -16,6 +16,29 @@ Futures traders comparing OneUp Trader routes can check company information, con
 - Firm overview page: https://propfirmdiscount.com/prop-firm/oneup-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/oneup-trader/ (markdown: https://propfirmdiscount.com/deals/oneup-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: OneUp Trader
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 1007 N Orange St, 4th Floor, Wilmington, DE 19801
+- Execution / capital model (firm-stated claim, not independently verified): Not Published
+- Trading platforms: NinjaTrader, Quantower, Sierra Chart, ATAS, Bookmap, R \| Trader, R \| Trader Pro, Agena Trader, Inside Edge Trader, Investor RT, MotiveWave, MultiCharts, Photon, QScalp, QST - Quick Screen Trading, Track'n Trade, Trade Navigator, Volfix.net, eSignal, Jigsaw Trading, Medved Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Crypto BTC/ETH/USDT
+- Minimum payout: $1,000 USD minimum trader profit share per withdrawal request (all funded accounts)
+- Payout processing time (published claim, not independently verified): Same day / within 24 business hours for bank wire (posts 1-3 business days); crypto processed within 24 business hours, may take up to 14 business days to arrive (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Cuba, Côte d'Ivoire, Democratic Republic of the Congo, Iran, Iraq, Libya, Myanmar, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, The Balkans, Ukraine, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @oneuptrader (https://x.com/oneuptrader) · Discord: not found on official site · Telegram: not found on official site · Instagram: @oneuptrader (https://www.instagram.com/oneuptrader/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## OneUp Trader challenge pricing & trading rules
 
 Compare every OneUp Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/oneuptrader.
@@ -24,16 +47,16 @@ The pricing table covers 10 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Evaluation | $25K | $130 | $52 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $65/mo upfront (50%) + $65 remaining 50% when funded. |
-| Evaluation | $50K | $150 | $60 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $75/mo upfront (50%) + $75 remaining 50% when funded. |
-| Evaluation | $100K | $300 | $120 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $150/mo upfront (50%) + $150 remaining 50% when funded. |
-| Evaluation | $150K | $350 | $140 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $175/mo upfront (50%) + $175 remaining 50% when funded. |
-| Evaluation | $250K | $650 | $260 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $325/mo upfront (50%) + $325 remaining 50% when funded. |
-| Pro Evaluation | $25K | $200 | $80 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $100/mo upfront (50%) + $100 remaining 50% when funded. |
-| Pro Evaluation | $50K | $230 | $92 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $115/mo upfront (50%) + $115 remaining 50% when funded. |
-| Pro Evaluation | $100K | $450 | $180 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $225/mo upfront (50%) + $225 remaining 50% when funded. |
-| Pro Evaluation | $150K | $530 | $212 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $265/mo upfront (50%) + $265 remaining 50% when funded. |
-| Pro Evaluation | $250K | $980 | $392 | 60% off | No code required — discount via link | Monthly subscription (renews every 30 days). Price shown is total if passed in first month: 50% upfront + remaining 50% due when funded (activation-after-pass). · $490/mo upfront (50%) + $490 remaining 50% when funded. |
+| Evaluation | $25K | $65 | $26 | 60% off | No code required — discount via link | Standard 1-step route with a 10-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $65/mo subscription; equal amount due after passing |
+| Evaluation | $50K | $75 | $30 | 60% off | No code required — discount via link | Standard 1-step route with a 10-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $75/mo subscription; equal amount due after passing |
+| Evaluation | $100K | $150 | $60 | 60% off | No code required — discount via link | Standard 1-step route with a 10-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $150/mo subscription; equal amount due after passing |
+| Evaluation | $150K | $175 | $70 | 60% off | No code required — discount via link | Standard 1-step route with a 10-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $175/mo subscription; equal amount due after passing |
+| Evaluation | $250K | $325 | $130 | 60% off | No code required — discount via link | Standard 1-step route with a 10-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $325/mo subscription; equal amount due after passing |
+| Pro Evaluation | $25K | $100 | $40 | 60% off | No code required — discount via link | Faster 1-step route with a 5-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $100/mo subscription; equal amount due after passing |
+| Pro Evaluation | $50K | $115 | $46 | 60% off | No code required — discount via link | Faster 1-step route with a 5-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $115/mo subscription; equal amount due after passing |
+| Pro Evaluation | $100K | $225 | $90 | 60% off | No code required — discount via link | Faster 1-step route with a 5-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $225/mo subscription; equal amount due after passing |
+| Pro Evaluation | $150K | $265 | $106 | 60% off | No code required — discount via link | Faster 1-step route with a 5-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $265/mo subscription; equal amount due after passing |
+| Pro Evaluation | $250K | $490 | $196 | 60% off | No code required — discount via link | Faster 1-step route with a 5-trading-day minimum. Subscription renews every 30 days until passed or cancelled; an equal second amount is due after passing, before funded trading begins. · $490/mo subscription; equal amount due after passing |
 
 ### OneUp Trader evaluation rules by program
 

@@ -20,6 +20,29 @@ CK PropFirm, the rebranded CK Capital, is set out here with company information,
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ckcapital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ckcapital/ (markdown: https://propfirmdiscount.com/deals/ckcapital/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: CK Capital Group LTD
+- Founded year: Not Published
+- HQ country: United Kingdom
+- Registered / HQ address: 6-7 Waterside Court, Neptune Close, Medway City Estate, Rochester, Kent, ME2 4NZ, United Kingdom
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker
+- Platform geo-restrictions (firm-stated): US & Canada: TradeLocker only (MT5 not offered to US/Canada traders)
+- Payout methods: Rise, Crypto, Bank Wire, USDT
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 48 hours (48-hour guarantee; payouts processed ~every 48 hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Brunei, Burundi, Central African Republic, Chad, Crimea Region, Cuba, Democratic Republic of the Congo, Eritrea, Faroe Islands, Iran, Iraq, Kuwait, Libya, Malaysia, Myanmar, North Korea, Russia, Saudi Arabia, Slovakia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen
+- Official social channels: X: not found on official site · Discord: https://discord.gg/pHk7ZQMRmH (https://discord.gg/pHk7ZQMRmH) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## CK PropFirm challenge pricing & trading rules
 
 Compare every CK PropFirm challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/ckcapital.

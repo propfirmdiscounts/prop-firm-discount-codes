@@ -15,6 +15,29 @@ Broker-backed Blueberry Funded is set out here with company information, contact
 - Firm overview page: https://propfirmdiscount.com/prop-firm/blueberry-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/blueberry-funded/ (markdown: https://propfirmdiscount.com/deals/blueberry-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Blueberry Markets (SVG) LLC
+- Founded year: 2024
+- HQ country: Saint Vincent and the Grenadines
+- Registered / HQ address: Euro House, Richmond Hill Road, P.O. Box 2897, Kingstown, Saint Vincent and the Grenadines, VC0100
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Blueberry Markets trading account
+- Minimum payout: $100 (most accounts); $200 (Synthetic accounts); 1% of initial balance (Flex 1-Step)
+- Payout processing time (published claim, not independently verified): Usually within 1-2 business days of approval (currently some payouts may take up to 7-14 days during payment infrastructure upgrade) (published claim — not independently verified)
+- Restricted countries: Afghanistan, American Samoa, Australia, Belarus, Cuba, Guam, Iran, Myanmar, North Korea, Russia, Somalia, Syria, United States, United States Minor Outlying Islands, Yemen
+- Official social channels: X: @BlueberryFunded (https://x.com/BlueberryFunded) · Discord: https://discord.gg/blueberryfunded (https://discord.gg/blueberryfunded) · Telegram: not found on official site · Instagram: @blueberryfunded (https://www.instagram.com/blueberryfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Blueberry Funded challenge pricing & trading rules
 
 Compare every Blueberry Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/blueberryfunded.

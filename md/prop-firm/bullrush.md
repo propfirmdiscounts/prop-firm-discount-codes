@@ -24,6 +24,29 @@ BullRush Prop spans Forex/CFD, crypto, stocks and futures, and this profile orga
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/bullrush/ (markdown: https://propfirmdiscount.com/deals/bullrush/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Bullrush Entertainment LLC; Bullrush Academy LLC (d/b/a BullRush)
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 701 S Carson Street, Suite 200, Carson City, NV 89701
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, GooeyPro
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, USDT, USDC, ETH
+- Minimum payout: $35 (additional monthly withdrawals after 1st withdrawal in month, Phase 4; 1st-withdrawal minimum not stated)
+- Payout processing time (published claim, not independently verified): 1–3 business days (published claim — not independently verified)
+- Restricted countries: Canada, China, Japan, OFAC Sanctioned Countries, Singapore, South Korea
+- Official social channels: X: @Bullrushcomp (https://x.com/Bullrushcomp) · Discord: https://discord.gg/je5XrFXN8D (https://discord.gg/je5XrFXN8D) · Telegram: not found on official site · Instagram: @bullrush_comp (https://www.instagram.com/bullrush_comp/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## BullRush Prop challenge pricing & trading rules
 
 The BullRush Prop discount code 7XTG8N offers 5% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/bullrush.

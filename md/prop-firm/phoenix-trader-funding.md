@@ -38,6 +38,11 @@ Paris-based Phoenix Trader Funding focuses on futures, and this page brings toge
 - Official social channels: X: @PhoenixTFunding (https://x.com/PhoenixTFunding) · Discord: https://discord.gg/phoenixtraderfunding (https://discord.gg/phoenixtraderfunding) · Telegram: not found on official site · Instagram: @phoenix_trader_funding (https://www.instagram.com/phoenix_trader_funding/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Phoenix Trader Funding challenge pricing & trading rules
 
 The Phoenix Trader Funding discount code PFD offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/phoenixtraderfunding.
@@ -46,14 +51,14 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Classic | $25K | $89 | $62.30 | 30% off | PFD | The core Phoenix accounts, with as least rules as possible, best for traders looking to get paid easily. One-Time Payment. No Activation Fee. · Starter - $25,000 starting balance |
-| Classic | $50K | $128 | $89.60 | 30% off | PFD | The core Phoenix accounts, with as least rules as possible, best for traders looking to get paid easily. One-Time Payment. No Activation Fee. · Growth - $50,000 starting balance |
-| Classic | $100K | $269 | $188.30 | 30% off | PFD | The core Phoenix accounts, with as least rules as possible, best for traders looking to get paid easily. One-Time Payment. No Activation Fee. · Scale - $100,000 starting balance |
-| Daily | $10K | $99 | $69.30 | 30% off | PFD | One-Time Payment. No Activation Fee. · Seed - $10,000 starting balance |
-| Daily | $25K | $169 | $118.30 | 30% off | PFD | One-Time Payment. No Activation Fee. · Starter - $25,000 starting balance |
-| Spark | $10K | $73 | $51.10 | 30% off | PFD | Well-balanced accounts with good rules and great pricing. Best for traders looking to get Funded. One-Time Payment. Price shown is total if passed: challenge fee + $29 activation fee after passing. · Seed - $10,000 starting balance. $44 challenge + $29 activation after passing. |
-| Spark | $25K | $103 | $72.10 | 30% off | PFD | Well-balanced accounts with good rules and great pricing. Best for traders looking to get Funded. One-Time Payment. Price shown is total if passed: challenge fee + $29 activation fee after passing. · Starter - $25,000 starting balance. $74 challenge + $29 activation after passing. |
-| Merit | $2K | $69 | $48.30 | 30% off | PFD | Instant Funding, best for experienced traders looking to get funded quickly. One-Time Payment. No Activation Fee. · $2,000 starting balance |
+| Classic | $25K | $89 | $62.30 | 30% off | PFD | The core Phoenix accounts, with as few rules as possible, best for traders looking to get paid easily. · Starter - $25,000 starting balance |
+| Classic | $50K | $128 | $89.60 | 30% off | PFD | The core Phoenix accounts, with as few rules as possible, best for traders looking to get paid easily. · Growth - $50,000 starting balance |
+| Classic | $100K | $269 | $188.30 | 30% off | PFD | The core Phoenix accounts, with as few rules as possible, best for traders looking to get paid easily. · Scale - $100,000 starting balance |
+| Daily | $10K | $99 | $69.30 | 30% off | PFD | Daily payouts: profit above the buffer can be requested the next day. · Seed - $10,000 starting balance |
+| Daily | $25K | $169 | $118.30 | 30% off | PFD | Daily payouts: profit above the buffer can be requested the next day. · Starter - $25,000 starting balance |
+| Spark | $10K | $44 | $30.80 | 30% off | PFD | Well-balanced accounts with good rules, best for traders looking to get funded. · Seed - $10,000 starting balance. $44 challenge + $29 activation after passing. |
+| Spark | $25K | $74 | $51.80 | 30% off | PFD | Well-balanced accounts with good rules, best for traders looking to get funded. · Starter - $25,000 starting balance. $74 challenge + $29 activation after passing. |
+| Merit | $2K | $69 | $48.30 | 30% off | PFD | Instant Funding, best for experienced traders looking to get funded quickly. · $2,000 starting balance |
 
 ### Phoenix Trader Funding evaluation rules by program
 

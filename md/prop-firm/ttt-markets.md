@@ -13,6 +13,11 @@ TTT Markets gives Forex/CFD traders four ways in — 1-Step, 2-Step, Instant and
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ttt-markets/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ttt-markets/ (markdown: https://propfirmdiscount.com/deals/ttt-markets/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## TTT Markets challenge pricing & trading rules
 
 Compare every TTT Markets challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tttmarkets.

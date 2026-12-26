@@ -13,6 +13,11 @@ Tiger Funded keeps its range focused on an Elite family, and this profile sets t
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tiger-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tiger-funded/ (markdown: https://propfirmdiscount.com/deals/tiger-funded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Tiger Funded challenge pricing & trading rules
 
 Compare every Tiger Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tigerfunded.

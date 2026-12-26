@@ -13,6 +13,29 @@ BloomFunded is a proprietary trading firm offering Forex/CFD funded evaluation p
 - Firm overview page: https://propfirmdiscount.com/prop-firm/bloomfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/bloomfunded/ (markdown: https://propfirmdiscount.com/deals/bloomfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: BLOOM GROWTH – FZCO (Dubai, licence 65693)
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Platform 5
+- Platform geo-restrictions (firm-stated): Platform 5 not intended for US residents
+- Payout methods: Crypto, Remmint
+- Minimum payout: $150 (trader share after split)
+- Payout processing time (published claim, not independently verified): Released within 24–48 hours after payout window closes (7/15-day cycles by plan) (published claim — not independently verified)
+- Restricted countries: Cuba, Cyprus, Iran, Iraq, Lebanon, North Korea, Syria, Yemen
+- Official social channels: X: @bloomfunded (https://x.com/bloomfunded) · Discord: https://discord.gg/VdMyB75GyW (https://discord.gg/VdMyB75GyW) · Telegram: not found on official site · Instagram: @bloomfunded.global (https://www.instagram.com/bloomfunded.global/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## BloomFunded challenge pricing & trading rules
 
 Compare every BloomFunded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/bloomfunded.

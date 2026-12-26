@@ -13,6 +13,29 @@ The Upside Funding is a proprietary trading firm offering Forex/CFD funded evalu
 - Firm overview page: https://propfirmdiscount.com/prop-firm/the-upside-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-upside-funding/ (markdown: https://propfirmdiscount.com/deals/the-upside-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Upside Funding Limited
+- Founded year: 2025
+- HQ country: Hong Kong
+- Registered / HQ address: Unit 2A, 17/F, Glenealy Tower, No. 1 Glenealy, Central, Hong Kong
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, USDT, USDC
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: Iran, Myanmar, North Korea, Russia, Syria
+- Official social channels: X: @upsidefunding (https://x.com/upsidefunding) · Discord: https://discord.gg/m8hvwC5yQT (https://discord.gg/m8hvwC5yQT) · Telegram: @the_upside_funding (https://t.me/the_upside_funding) · Instagram: @theupsidefundingofficial (https://www.instagram.com/theupsidefundingofficial/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## The Upside Funding challenge pricing & trading rules
 
 Compare every The Upside Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/the-upside-funding.

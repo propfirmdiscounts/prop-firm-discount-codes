@@ -19,6 +19,24 @@ This Alpha Futures profile gathers company information, contact details and trad
 - Firm overview page: https://propfirmdiscount.com/prop-firm/alpha-futures/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/alpha-futures/ (markdown: https://propfirmdiscount.com/deals/alpha-futures/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Alpha Futures Limited
+- Founded year: 2023
+- HQ country: United Kingdom
+- Registered / HQ address: 1 Allied Business Centre, Coldharbour Lane, Harpenden, England, AL5 4UT
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Quantower, AlphaTrader, WealthCharts, DeepChart
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Bank Wire, Wise, ACH, SWIFT
+- Minimum payout: $200 (Zero); $500 (Standard & Direct); $1,000 (Advanced)
+- Payout processing time (published claim, not independently verified): Approved requests paid in five business days or less (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Burkina Faso (Upper Volta), Burma/Myanmar, Chad, China, Croatia, Cuba, Côte d'Ivoire, Democratic Republic of the Congo, Djibouti, Ethiopia, Guinea-Bissau, Haiti, Iran, Iraq, Jamaica, Jordan, Kenya, Kosovo, Kyrgyzstan, Laos, Lebanon, Lesotho, Libya, Malawi, Malaysia, Mali, Montenegro, Mozambique, Namibia, Nigeria, North Korea, North Macedonia, Northern Cyprus, Pakistan, Palestine, Philippines, Romania, Russia, Rwanda, Senegal, Serbia, Sierra Leone, Slovenia, Somalia, South Sudan, Sudan and Darfur, Syria, Tajikistan, Tanzania, Timor-Leste, Turkey, Ukraine, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @alpha_futures_ (https://x.com/alpha_futures_) · Discord: https://discord.gg/xk35FssWWF (https://discord.gg/xk35FssWWF) · Telegram: not found on official site · Instagram: @alpha_futures (https://www.instagram.com/alpha_futures/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Delisted (`delisted`)
@@ -26,6 +44,16 @@ This Alpha Futures profile gathers company information, contact details and trad
 - Risk details: • Delisted by Prop Firm Match (newest delisting entry, dated 2026-07-12); still listed as of 2026-12-26. • Firm still operating and selling in December 2026; delisting reason not published in the listing.
 - Primary risk source: https://propfirmmatch.com/unlisted-firms
 - Risk last checked: 2026-12-26
+- Last official event date: 2026-12-20
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-20 | Static OPS #003 payout | Marketed as no buffer / no 50% profit withdrawal rule | Withdraw max 50% of profit per withdrawal after 5 winning days of ≥$100, caps $2,000/$2,500/$3,000, split 90% | https://help.alpha-futures.com/en/articles/19007898-static-account-overview |
+| 2026-12-17 | Standard Plan add-on | Consistency rule also applied while Qualified | Add-on from $70 removes the consistency rule while Qualified (still applies in evaluation) | https://x.com/Alpha_Futures_/status/2133549155960136133 |
+| 2026-12-14 | Static OPS #003 programme | — | Static drawdown 4%, no daily loss guard, no consistency, split 90%, 5K/10K/15K list prices $70/$110/$190 | https://x.com/Alpha_Futures_/status/2132461977070866727 |
+| 2026-12-08 | OPS #002 Alpha Daily programme | — | 50K one-step $329, target $4,000, EOD max loss $1,750, consistency 40% evaluation only, Qualified daily withdrawals above the $1,850 buffer ($500–$15,000 per withdrawal, split 90%), $8,000 profit in a day auto-moves to live | https://alpha-futures.com/posts/ops-002 |
 
 ## Alpha Futures challenge pricing & trading rules
 
@@ -35,23 +63,23 @@ The pricing table covers 17 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Zero | $25K | $89 | $44.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee |
-| Zero | $50K | $169 | $84.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee |
-| Zero | $100K | $279 | $139.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee |
-| Standard | $50K | $149 | $74.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee · Optional checkout add-on: Remove the consistency rule after Qualified (no 40% consistency for performance fees) — +$70 (50K) / +$90 (100K) / +$110 (150K), in monthly total billed until you pass; evaluation 50% consistency unchanged · Reset fee: $129 (50K) / $219 (100K) / $299 (150K) |
-| Standard | $100K | $249 | $124.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee · Optional checkout add-on: Remove the consistency rule after Qualified (no 40% consistency for performance fees) — +$70 (50K) / +$90 (100K) / +$110 (150K), in monthly total billed until you pass; evaluation 50% consistency unchanged · Reset fee: $129 (50K) / $219 (100K) / $299 (150K) |
-| Standard | $150K | $349 | $174.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee · Optional checkout add-on: Remove the consistency rule after Qualified (no 40% consistency for performance fees) — +$70 (50K) / +$90 (100K) / +$110 (150K), in monthly total billed until you pass; evaluation 50% consistency unchanged · Reset fee: $129 (50K) / $219 (100K) / $299 (150K) |
-| Advanced | $50K | $209 | $104.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee |
-| Advanced | $100K | $349 | $174.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee |
-| Advanced | $150K | $489 | $244.50 | 50% off | No code required — discount via link | Monthly subscription · No Activation Fee |
-| Direct | $25K | $349 | $174.50 | 50% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Direct | $50K | $519 | $259.50 | 50% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Direct | $100K | $689 | $344.50 | 50% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Direct | $150K | $859 | $429.50 | 50% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| Alpha Daily | $50K | $329 | $164.50 | 50% off | No code required — discount via link | One-Time Payment · No Activation Fee |
-| OPS 003 Static | $5K | $70 | $35 | 50% off | No code required — discount via link | One-Time Payment · No Subscription |
-| OPS 003 Static | $10K | $110 | $55 | 50% off | No code required — discount via link | One-Time Payment · No Subscription |
-| OPS 003 Static | $15K | $149 | $74.50 | 50% off | No code required — discount via link | One-Time Payment · No Subscription |
+| Zero | $25K | $89 | $44.50 | 50% off | No code required — discount via link | Pass in as little as one day |
+| Zero | $50K | $169 | $84.50 | 50% off | No code required — discount via link | Pass in as little as one day |
+| Zero | $100K | $279 | $139.50 | 50% off | No code required — discount via link | Pass in as little as one day |
+| Standard | $50K | $149 | $74.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations |
+| Standard | $100K | $249 | $124.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations |
+| Standard | $150K | $349 | $174.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations |
+| Advanced | $50K | $209 | $104.50 | 50% off | No code required — discount via link | $15,000 max payout |
+| Advanced | $100K | $349 | $174.50 | 50% off | No code required — discount via link | $15,000 max payout |
+| Advanced | $150K | $489 | $244.50 | 50% off | No code required — discount via link | $15,000 max payout |
+| Direct | $25K | $349 | $174.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Direct | $50K | $519 | $259.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Direct | $100K | $689 | $344.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Direct | $150K | $859 | $429.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Alpha Daily | $50K | $329 | $164.50 | 50% off | No code required — discount via link | Daily payout requests |
+| OPS 003 Static | $5K | $70 | $35 | 50% off | No code required — discount via link | Static drawdown |
+| OPS 003 Static | $10K | $110 | $55 | 50% off | No code required — discount via link | Static drawdown |
+| OPS 003 Static | $15K | $190 | $95 | 50% off | No code required — discount via link | Static drawdown |
 
 ### Alpha Futures evaluation rules by program
 

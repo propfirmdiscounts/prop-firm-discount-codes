@@ -13,6 +13,11 @@ Kraken Prop is a proprietary trading firm offering Crypto funded evaluation prog
 - Firm overview page: https://propfirmdiscount.com/prop-firm/kraken-prop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/kraken-prop/ (markdown: https://propfirmdiscount.com/deals/kraken-prop/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Kraken Prop challenge pricing & trading rules
 
 Compare every Kraken Prop challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/kraken-prop.

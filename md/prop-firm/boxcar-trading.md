@@ -13,6 +13,36 @@ Boxcar Trading covers futures through BoxcarPrime, BoxcarFlex and BoxcarPayout e
 - Firm overview page: https://propfirmdiscount.com/prop-firm/boxcar-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/boxcar-trading/ (markdown: https://propfirmdiscount.com/deals/boxcar-trading/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Boxcar Trading Group LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 450 Lexington Avenue, New York, NY 10017, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Rithmic, ProjectX, Quantower, Volumetrica, Sierra Chart, ATAS, Bookmap, MotiveWave, Jigsaw, MultiCharts, TradingThings, EdgeProX
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: WorkMarket, ACH, Bank Wire
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Fast, often within hours after approval; approved payouts may process instantly during business hours (bank delivery may take additional time) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @TradingBoxcar (https://x.com/TradingBoxcar) · Discord: https://discord.gg/Bs5MhC8y5z (https://discord.gg/Bs5MhC8y5z) · Telegram: not found on official site · Instagram: @BoxcarFunding (https://www.instagram.com/BoxcarFunding/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-23
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | Live account progression | One live account per funded account | Up to 5 funded accounts (each with ≥1 payout) merge into 1 live account with a single shared loss floor, split 90/10, trader pays data $139.50/month per exchange | https://boxcartrading.com/support/live-account-progression |
+
 ## Boxcar Trading challenge pricing & trading rules
 
 Compare every Boxcar Trading challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/boxcar-trading.

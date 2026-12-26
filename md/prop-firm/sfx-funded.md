@@ -16,6 +16,11 @@ Dubai-based SFX Funded is profiled here with company information, contact detail
 - Firm overview page: https://propfirmdiscount.com/prop-firm/sfx-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/sfx-funded/ (markdown: https://propfirmdiscount.com/deals/sfx-funded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## SFX Funded challenge pricing & trading rules
 
 Compare every SFX Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/sfxfunded.

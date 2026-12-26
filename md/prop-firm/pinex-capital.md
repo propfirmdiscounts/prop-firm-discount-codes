@@ -13,6 +13,29 @@ PineX Capital is a proprietary trading firm offering Forex/CFD funded evaluation
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pinex-capital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pinex-capital/ (markdown: https://propfirmdiscount.com/deals/pinex-capital/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: PineX Capital Ltd (MetaTrader 5 services, Saint Lucia); Pinex Software Solutions L.L.C-FZ (all other services, UAE)
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, USDT/BTC/ETH
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Review within 3 business days; paid within 1-3 business days after approval (published claim — not independently verified)
+- Restricted countries: Canada, Cuba, Iran, Myanmar, North Korea, Russia, Somalia, Sudan, Syria, United States
+- Official social channels: X: not found on official site · Discord: https://discord.gg/7qZrD6RSux (https://discord.gg/7qZrD6RSux) · Telegram: not found on official site · Instagram: @pinexcapital (https://www.instagram.com/pinexcapital/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## PineX Capital challenge pricing & trading rules
 
 Compare every PineX Capital challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/pinex-capital.

@@ -13,6 +13,29 @@ PnL.com is a proprietary trading firm offering Forex/CFD funded evaluation progr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pnl-com/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pnl-com/ (markdown: https://propfirmdiscount.com/deals/pnl-com/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: PnL Trading S.R.L (Costa Rica); PNL Technologies OÜ (Estonia)
+- Founded year: Not Published
+- HQ country: Costa Rica; Estonia
+- Registered / HQ address: 50 meters north from the Roman catholic church of Guayabo, Central, Mora, San Jose, Costa Rica; Narva mnt 5, Kesklinna linnaosa, 10117 Tallinn, Harju maakond, Estonia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, USDT, USDC
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Algeria, Argentina, Australia, Belarus, Costa Rica, Cuba, Côte d'Ivoire, Democratic Republic of the Congo, Eritrea, Iran, Iraq, Laos, Lebanon, Libya, Myanmar, North Korea, Pakistan, Russia, Somalia, South Sudan, Syria, Ukraine, United Arab Emirates, United Kingdom, United States, Vietnam, Yemen
+- Official social channels: X: @pnlpropfirm (https://x.com/pnlpropfirm) · Discord: not found on official site · Telegram: not found on official site · Instagram: @pnlprop (https://www.instagram.com/pnlprop/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## PnL.com challenge pricing & trading rules
 
 Compare every PnL.com challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/pnl-com.

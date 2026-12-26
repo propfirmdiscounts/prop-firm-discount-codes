@@ -20,6 +20,36 @@ Crypto Fund Trader is profiled here with company information, contact details an
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/crypto-fund-trader/ (markdown: https://propfirmdiscount.com/deals/crypto-fund-trader/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: SWISS RLCRATES AG
+- Founded year: Not Published
+- HQ country: Switzerland
+- Registered / HQ address: Bahnhofstrasse 21, 6300 Zug, Switzerland
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader, CFT Terminal, Bybit
+- Platform geo-restrictions (firm-stated): MT5 unavailable for US residents; Bybit unavailable for US residents (Match-Trader and CFT Terminal: no country restrictions, US accepted)
+- Payout methods: Crypto, Bank Wire, USDT (ERC-20/TRC-20), BTC, ETH
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): 8 hours average (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @cftradercom (https://x.com/cftradercom) · Discord: https://discord.gg/PFgzUEdrGA (https://discord.gg/PFgzUEdrGA) · Telegram: @cryptofundtradercom (https://t.me/cryptofundtradercom) · Instagram: @cryptofundtrader (https://www.instagram.com/cryptofundtrader/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-22
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | Minimum traded days for 2-Phase payout | 15 days | 7 days; 48 hours with the payout add-on | https://x.com/CFTradercom/status/2135356310233260193 |
+
 ## Crypto Fund Trader challenge pricing & trading rules
 
 The Crypto Fund Trader discount code platinum5 offers 5% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/cryptofundtrader.

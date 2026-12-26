@@ -15,6 +15,29 @@ Futures traders get a clean Lucid Trading reference on this page: company inform
 - Firm overview page: https://propfirmdiscount.com/prop-firm/lucid-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/lucid-trading/ (markdown: https://propfirmdiscount.com/deals/lucid-trading/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Lucid Trading Group LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 3500 S Dupont Hwy, Dover, DE 19901
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Rithmic, Quantower, Sierra Chart, ATAS, Bookmap, Tradesea, MotiveWave, Jigsaw, MultiCharts
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: WorkMarket, PayPal, ACH, Plaid Bank Transfer, Echlon
+- Minimum payout: $500
+- Payout processing time (published claim, not independently verified): About 15 minutes on average once approved (firm claim; WorkMarket payouts next business day) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Angola, Bahamas, Barbados, Belarus, Belize, Bosnia and Herzegovina, Botswana, Bulgaria, Burkina Faso, Burundi, Cambodia, Central African Republic, Crimea, Cuba, Côte d'Ivoire, Democratic Republic of the Congo, Donetsk, Ecuador, Ethiopia, Ghana, Guinea, Haiti, Iceland, Indonesia, Iran, Iraq, Jamaica, Kazakhstan, Kenya, Kherson, Kosovo, Kyrgyzstan, Laos, Lebanon, Liberia, Libya, Lithuania, Luhansk, Mali, Mauritius, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nicaragua, Nigeria, North Korea, North Macedonia, Pakistan, Panama, Papua New Guinea, Philippines, Republic of the Congo, Russia, Senegal, Serbia, Sevastopol, Seychelles, Slovenia, Somalia, South Africa, South Sudan, Sri Lanka, Sudan, Syria, Tajikistan, Tanzania, Trinidad and Tobago, Tunisia, Turkey, Uganda, Ukraine, Uzbekistan, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @TradingLucid (https://x.com/TradingLucid) · Discord: https://discord.gg/lucidtrading (https://discord.gg/lucidtrading) · Telegram: not found on official site · Instagram: @tradinglucid (https://www.instagram.com/tradinglucid/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Lucid Trading challenge pricing & trading rules
 
 Compare every Lucid Trading challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/lucidtrading.
@@ -23,22 +46,22 @@ The pricing table covers 16 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| LucidPro | $25K | $116 | $75.40 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidPro | $50K | $180 | $117 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidPro | $100K | $272 | $176.80 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidPro | $150K | $365 | $237.25 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidFlex | $25K | $76 | $49.40 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidFlex | $50K | $127 | $82.55 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidFlex | $100K | $215 | $139.75 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidFlex | $150K | $323 | $209.95 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidDaily | $25K | $86 | $55.90 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidDaily | $50K | $122 | $79.30 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidDaily | $100K | $200 | $130 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidDaily | $150K | $286 | $185.90 | 35% off | No code required — discount via link | Evaluation. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on. |
-| LucidDirect | $25K | $329 | $213.85 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on · DLL none; On Demand Payouts off |
-| LucidDirect | $50K | $515 | $334.75 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on |
-| LucidDirect | $100K | $700 | $455 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on |
-| LucidDirect | $150K | $836 | $543.40 | 35% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Default variant: DLL on, On Demand Payouts on |
+| LucidPro | $25K | $117.43 | $76.33 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $50K | $181.43 | $117.93 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $100K | $280.16 | $182.10 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $150K | $375.96 | $244.37 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidFlex | $25K | $77.43 | $50.33 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidFlex | $50K | $128.43 | $83.48 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidFlex | $100K | $221.46 | $143.95 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidFlex | $150K | $332.69 | $216.25 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $25K | $90.29 | $58.69 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $50K | $129.14 | $83.94 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $100K | $208.86 | $135.76 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $150K | $297.44 | $193.34 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDirect | $25K | $329 | $213.85 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). · DLL none; On Demand Payouts off |
+| LucidDirect | $50K | $515 | $334.75 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
+| LucidDirect | $100K | $700 | $455 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
+| LucidDirect | $150K | $836 | $543.40 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
 
 ### Lucid Trading evaluation rules by program
 

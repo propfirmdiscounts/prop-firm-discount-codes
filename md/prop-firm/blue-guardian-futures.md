@@ -38,6 +38,11 @@ The futures arm of Blue Guardian gets its own profile here, with company informa
 - Official social channels: X: @blueguardiancom (https://x.com/blueguardiancom) · Discord: https://discord.gg/blueguardian (https://discord.gg/blueguardian) · Telegram: @blueguardiancapital (https://t.me/blueguardiancapital) · Instagram: @blueguardian (https://www.instagram.com/blueguardian/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Blue Guardian Futures challenge pricing & trading rules
 
 The Blue Guardian Futures discount code PFD offers 40% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/blueguardianfutures.

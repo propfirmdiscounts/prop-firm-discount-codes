@@ -20,6 +20,11 @@ Dubai-based thePropTrade is profiled here with company information, contact deta
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-prop-trade/ (markdown: https://propfirmdiscount.com/deals/the-prop-trade/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## thePropTrade challenge pricing & trading rules
 
 The thePropTrade discount code PFD offers 20% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/theproptrade.

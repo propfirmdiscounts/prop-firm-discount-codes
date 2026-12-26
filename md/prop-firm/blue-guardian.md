@@ -45,6 +45,15 @@ Blue Guardian runs Forex/CFD and futures accounts under one brand, and this prof
 - Risk details: • Trader complaints in December 2026 alleged the payout button was disabled from 2026-11-27 (Trustpilot reports, unverified case by case). • Not a confirmed firm-wide payout halt; firm operating and selling through December 2026.
 - Primary risk source: https://davefinances.com/blue-guardian-and-alpha-futures-face-fresh-payout-disputes/
 - Risk last checked: 2026-12-26
+- Last official event date: 2026-12-15
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | The Gauntlet Labs #002 programme | — | $69 one-time 50K, +$1,500 eval +$1,500 funded to take $1,500 or push to take $3,000, DD $500, no DLL/consistency | https://x.com/BlueGuardiancom/status/2132815943822922197 |
+| 2026-12-11 | Margin rule | Using >80% margin was a violation (funded CFD soft breach + violating profit removed from 2026-12-01) | Margin rule removed for all traders | https://x.com/BlueGuardiancom/status/2131402761824842140 |
+| 2026-12-02 | Instant Reserve 50K programme (Futures) | Futures only had evaluation/Direct | Instant funded, no evaluation/target/consistency, payout after 7 qualifying days, cap $2,500 per withdrawal, hard DLL $1,500, split 90% | https://blueguardian.com/faq/articles/18426633-how-blue-guardian-works |
 
 ## Blue Guardian challenge pricing & trading rules
 

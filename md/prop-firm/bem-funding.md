@@ -13,6 +13,29 @@ BEM Funding lists its Forex/CFD evaluations on a one-time fee basis across MT5 a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/bem-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/bem-funding/ (markdown: https://propfirmdiscount.com/deals/bem-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: BEX Software Development LLC-FZ (DXtrade/cTrader, UAE); BEM Ltd (MT5, Saint Lucia)
+- Founded year: 2024
+- HQ country: United Arab Emirates; Saint Lucia
+- Registered / HQ address: Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, United Arab Emirates; Saint Lucia (no street address published for BEM Ltd)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, DXtrade
+- Platform geo-restrictions (firm-stated): MT5 and cTrader unavailable to U.S. residents/citizens (access denied)
+- Payout methods: Rise, Crypto, USDC
+- Minimum payout: $150 (USD)
+- Payout processing time (published claim, not independently verified): Reviewed within 3 business days; payouts in hours (firm claim) (published claim — not independently verified)
+- Restricted countries: Abkhazia, Afghanistan, Albania, Armenia, Australia, Azerbaijan, Belarus, Bosnia and Herzegovina, Canada, Central African Republic, China, Cuba, Democratic Republic of the Congo, Eritrea, Georgia, Hong Kong, India, Iran, Iraq, Japan, Kazakhstan, Kiribati, Kosovo, Kyrgyzstan, Lebanon, Libya, Mali, Moldova, Montenegro, Myanmar, New Zealand, Nicaragua, North Korea, North Macedonia, Northern Cyprus, Palestine, Philippines, Republic of Artsakh, Russia, Serbia, Somalia, Somaliland, South Ossetia, South Sudan, Sudan, Syria, Taiwan, Tajikistan, Transnistria, Turkmenistan, Ukraine, United Kingdom, United States, Uzbekistan, Venezuela, Western Sahara, Yemen, Zimbabwe
+- Official social channels: X: @BemFunding (https://x.com/BemFunding) · Discord: https://discord.gg/bemfunding (https://discord.gg/bemfunding) · Telegram: not found on official site · Instagram: @bemfundingofficial (https://www.instagram.com/bemfundingofficial/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## BEM Funding challenge pricing & trading rules
 
 Compare every BEM Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/bemfunding.

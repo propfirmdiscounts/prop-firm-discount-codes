@@ -13,6 +13,29 @@ Eightcap traders can review the broker-backed evaluation range here alongside co
 - Firm overview page: https://propfirmdiscount.com/prop-firm/eightcap/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/eightcap/ (markdown: https://propfirmdiscount.com/deals/eightcap/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Eightcap International Ltd (Challenges operator, Seychelles); Eightcap Group Pty Ltd (Australia); Eightcap Global Limited (Bahamas); Eightcap EU Limited (Cyprus); Eightcap UK Limited (United Kingdom); Eightcap Financial Ltd (Seychelles)
+- Founded year: Not Published
+- HQ country: Seychelles (Challenges); Australia (Group); Bahamas; Cyprus; United Kingdom
+- Registered / HQ address: Office 12, 3rd Floor, IMAD Complex, Ile Du Port, Mahé, Seychelles (Challenges); Level 9, 356 Collins Street, Melbourne VIC 3000, Australia (Group)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, TradeLocker, TradingView
+- Platform geo-restrictions (firm-stated): United States clients cannot purchase Challenges on MT4/MT5; offered TradingView/TradeLocker (firm-stated)
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $100 USD (Challenges One/Two Phase, after profit split)
+- Payout processing time (published claim, not independently verified): Within 2 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, Cuba, Democratic People's Republic of Korea (North Korea), Democratic Republic of the Congo, Eritrea, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Palestine, Russia (and the Crimea, Donetsk, Luhansk regions), Saint Lucia, Somalia, South Sudan, Sudan, Syria, Ukraine, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @8Cchallenges (https://x.com/8Cchallenges) · Discord: https://discord.gg/BFWa674P3Y (https://discord.gg/BFWa674P3Y) · Telegram: not found on official site · Instagram: @eightcapchallenges (https://www.instagram.com/eightcapchallenges/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Eightcap challenge pricing & trading rules
 
 Compare every Eightcap challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/eightcap.

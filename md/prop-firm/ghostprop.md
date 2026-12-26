@@ -13,6 +13,29 @@ GhostProp is a proprietary trading firm offering Futures funded evaluation progr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ghostprop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ghostprop/ (markdown: https://propfirmdiscount.com/deals/ghostprop/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: GHOSTPROP LLC
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, GhostProp app (proprietary powered by Nexus)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise
+- Minimum payout: $250 (standard/custom evaluations; GhostWorks no minimum except Last Light $250)
+- Payout processing time (published claim, not independently verified): Automatic on submission (clean requests; seconds) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Eritrea, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @GhostPropHQ (https://x.com/GhostPropHQ) · Discord: not found on official site · Telegram: not found on official site · Instagram: @ghostprophq (https://www.instagram.com/ghostprophq/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## GhostProp challenge pricing & trading rules
 
 Compare every GhostProp challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/ghostprop.

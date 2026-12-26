@@ -13,6 +13,11 @@ Hoorah runs its Forex/CFD accounts on cTrader, and this profile sets out company
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hoorah/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/hoorah/ (markdown: https://propfirmdiscount.com/deals/hoorah/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Hoorah challenge pricing & trading rules
 
 Compare every Hoorah challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hoorah.

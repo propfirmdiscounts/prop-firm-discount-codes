@@ -13,6 +13,29 @@ DP Funded is the prop trading arm of D Prime, offering 1-Stage and 2-Stage Evalu
 - Firm overview page: https://propfirmdiscount.com/prop-firm/dp-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/dp-funded/ (markdown: https://propfirmdiscount.com/deals/dp-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: D Prime Vanuatu Limited (homepage/footer); Doo Prime Vanuatu Limited (Trader Agreement, Disclaimer, Website T&C)
+- Founded year: Not Published
+- HQ country: Vanuatu
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: D Prime wallet
+- Minimum payout: USD 50
+- Payout processing time (published claim, not independently verified): Usually within 5 business days (published claim — not independently verified)
+- Restricted countries: Canada, Cyprus, Hong Kong, Indonesia, Malaysia, Singapore, Spain, United Arab Emirates, United States
+- Official social channels: X: @DPFunded (https://x.com/DPFunded) · Discord: not found on official site · Telegram: not found on official site · Instagram: @dp_funded (https://www.instagram.com/dp_funded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## DP Funded challenge pricing & trading rules
 
 Compare every DP Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/dp-funded.

@@ -13,6 +13,29 @@ WenCrypto is built for crypto traders, with Single Pass, Double Pass and Buy Now
 - Firm overview page: https://propfirmdiscount.com/prop-firm/wencrypto/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/wencrypto/ (markdown: https://propfirmdiscount.com/deals/wencrypto/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: WEN LTD
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Ground Floor, Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, WenCrypto Terminal, TradingView
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Not Published
+- Official social channels: X: @WenCrypto_ (https://x.com/WenCrypto_) · Discord: https://discord.gg/7WJ9hB8q5C (https://discord.gg/7WJ9hB8q5C) · Telegram: not found on official site · Instagram: @wencrypto_ (https://www.instagram.com/wencrypto_/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## WenCrypto challenge pricing & trading rules
 
 Compare every WenCrypto challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/wencrypto.

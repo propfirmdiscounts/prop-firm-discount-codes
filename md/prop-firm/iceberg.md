@@ -13,6 +13,29 @@ Iceberg is a proprietary trading firm offering Perps funded evaluation programs.
 - Firm overview page: https://propfirmdiscount.com/prop-firm/iceberg/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/iceberg/ (markdown: https://propfirmdiscount.com/deals/iceberg/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Iceberg Inc.
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Iceberg Terminal
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC (Arbitrum One), Account credit
+- Minimum payout: $25 eligible gross profit (1-Step Unlimited/Pro/Turbo/RWA funded); 1% of initial account size eligible gross profit (Instant Funding)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Not Published
+- Official social channels: X: @Icebergdotcash (https://x.com/Icebergdotcash) · Discord: https://discord.gg/hkwpcyKYzV (https://discord.gg/hkwpcyKYzV) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Iceberg challenge pricing & trading rules
 
 Compare every Iceberg challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/iceberg.

@@ -37,6 +37,18 @@ Three markets come together in this IQ Capital profile: company information, con
 - Official social channels: X: @IQCapital_io (https://x.com/IQCapital_io) · Discord: https://discord.gg/VUcdSbjHPG (https://discord.gg/VUcdSbjHPG) · Telegram: not found on official site · Instagram: @iqcapitalofficial (https://www.instagram.com/iqcapitalofficial/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-10
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-10 | Performance Rewards payout method (Rapid Futures + Core/Core-DLL) | Bank Transfer | RISE, RISE email must match the IQ account email | https://support.iqcapital.io/en/articles/15005697-performance-reward-core-core-dll |
+
 ## IQ Capital challenge pricing & trading rules
 
 The IQ Capital discount code PFD1 offers 80% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/iq-capital.
@@ -45,60 +57,60 @@ The pricing table covers 54 account options across Forex/CFD, Futures and Crypto
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Core | $50K | $195 | $39 | 80% off | PFD1 | Activation fee after passing. |
-| Forex/CFD | Core | $100K | $499 | $99.80 | 80% off | PFD1 | Activation fee after passing. |
-| Forex/CFD | Core | $200K | $999 | $199.80 | 80% off | PFD1 | Activation fee after passing. |
-| Forex/CFD | Rapid | $50K | $675 | $135 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Forex/CFD | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
-| Forex/CFD | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
-| Forex/CFD | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
-| Forex/CFD | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
-| Forex/CFD | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
-| Forex/CFD | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
-| Futures | Core | $50K | $675 | $135 | 80% off | PFD1 | Prices shown for the no-activation-fee variant. One-Time Payment. No Activation Fee. |
-| Futures | Core | $100K | $1,125 | $225 | 80% off | PFD1 | Prices shown for the no-activation-fee variant. One-Time Payment. No Activation Fee. |
-| Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Futures | Rapid | $50K | $675 | $135 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Futures | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Futures | Flex | $25K | $475 | $95 | 80% off | PFD1 | Prices shown with the Daily Loss Limit option (not Off) and the 50% consistency option. One-Time Payment. No Activation Fee. |
-| Futures | Flex | $50K | $695 | $139 | 80% off | PFD1 | Prices shown with the Daily Loss Limit option (not Off) and the 50% consistency option. One-Time Payment. No Activation Fee. |
-| Futures | Flex | $100K | $1,125 | $225 | 80% off | PFD1 | Prices shown with the Daily Loss Limit option (not Off) and the 50% consistency option. One-Time Payment. No Activation Fee. |
-| Futures | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Futures | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Crypto | Core | $50K | $195 | $39 | 80% off | PFD1 | Activation fee after passing. |
-| Crypto | Core | $100K | $499 | $99.80 | 80% off | PFD1 | Activation fee after passing. |
-| Crypto | Core | $200K | $999 | $199.80 | 80% off | PFD1 | Activation fee after passing. |
-| Crypto | Rapid | $50K | $675 | $135 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Crypto | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Crypto | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Crypto | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | One-Time Payment. No Activation Fee. |
-| Crypto | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-Step Challenge. One-Time Payment. No Activation Fee. 50% Consistency (Challenge), No Consistency (Funded). |
-| Crypto | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
-| Crypto | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
-| Crypto | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-Step Challenge. One-Time Payment. Price shown with 50% Consistency. Without Consistency: $750 (25K) / $1,500 (50K) / $2,500 (100K). |
-| Crypto | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
-| Crypto | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
-| Crypto | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant Funding. One-Time Payment. No Consistency. |
+| Forex/CFD | Core | $50K | $195 | $39 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Forex/CFD | Core | $100K | $499 | $99.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Forex/CFD | Core | $200K | $999 | $199.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Forex/CFD | Rapid | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Forex/CFD | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Forex/CFD | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Forex/CFD | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Forex/CFD | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Lite | $10K | $345 | $69 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $25K | $545 | $109 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Forex/CFD | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Forex/CFD | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Forex/CFD | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Forex/CFD | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Forex/CFD | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Futures | Core | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: risk mode Max Position Loss 1% or Daily Loss Limit $750/$1,500; activation $0 or $129/$149. |
+| Futures | Core | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: risk mode Max Position Loss 1% or Daily Loss Limit $750/$1,500; activation $0 or $129/$149. |
+| Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
+| Futures | Rapid | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
+| Futures | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
+| Futures | Flex | $25K | $475 | $95 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
+| Futures | Flex | $50K | $695 | $139 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
+| Futures | Flex | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
+| Futures | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Futures | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Crypto | Core | $50K | $195 | $39 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Crypto | Core | $100K | $499 | $99.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Crypto | Core | $200K | $999 | $199.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Crypto | Rapid | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Crypto | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Crypto | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Crypto | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Crypto | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Crypto | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Crypto | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Crypto | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Crypto | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Crypto | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
 
 ### IQ Capital evaluation rules by program
 

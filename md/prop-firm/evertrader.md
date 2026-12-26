@@ -13,6 +13,29 @@ EverTrader's Transparent account family is the focus of this profile, supported 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/evertrader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/evertrader/ (markdown: https://propfirmdiscount.com/deals/evertrader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FinovaTech s.r.o.
+- Founded year: 2021
+- HQ country: Czech Republic
+- Registered / HQ address: Jičínská 226/17, Žižkov, 130 00 Prague, Czech Republic
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: EverStation Pro
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Crypto, Bank Wire, SEPA, USDT (fallback where bank not supported)
+- Minimum payout: 1% of account size (Test Withdrawal exempt; $200 test)
+- Payout processing time (published claim, not independently verified): First payout within 24 hours; subsequent within 15 days max (published claim — not independently verified)
+- Restricted countries: Belarus, Crimea, Cuba, Donetsk, Iran, Luhansk, Myanmar, North Korea, Russia, Sudan, Syria, Venezuela
+- Official social channels: X: @evertradercom (https://x.com/evertradercom) · Discord: https://discord.gg/43XFkHzDY (https://discord.gg/43XFkHzDY) · Telegram: not found on official site · Instagram: @evertradercom (https://www.instagram.com/evertradercom/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## EverTrader challenge pricing & trading rules
 
 Compare every EverTrader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/evertrader.

@@ -17,6 +17,11 @@ T4TCapitalFM has rebranded to Traders4Traders, and this profile keeps its compan
 - Firm overview page: https://propfirmdiscount.com/prop-firm/t4tcapitalfm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/t4tcapitalfm/ (markdown: https://propfirmdiscount.com/deals/t4tcapitalfm/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## T4TCapitalFM challenge pricing & trading rules
 
 Compare every T4TCapitalFM challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/t4tcapitalfm.

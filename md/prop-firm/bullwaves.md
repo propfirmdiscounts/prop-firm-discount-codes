@@ -20,6 +20,29 @@ Choosing between a one-phase and two-phase evaluation is the central question at
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/bullwaves/ (markdown: https://propfirmdiscount.com/deals/bullwaves/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Moonance LLC (Bullwaves Prime owner/operator, Saint Vincent and the Grenadines); Equitex Capital Limited (Bullwaves trading name, Seychelles); ETX Services Limited (Cyprus, technology/marketing); Equitech Marketing Management LLC (UAE)
+- Founded year: Not Published
+- HQ country: Saint Vincent and the Grenadines
+- Registered / HQ address: Suite 305, Griffith Corporate Centre, Beachmont, Kingstown, Saint Vincent and the Grenadines
+- Execution / capital model (firm-stated claim, not independently verified): Not Published
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, USDT
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): 2–5 business days (crypto within 24 hours of approval) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Belgium, Central African Republic, China, Cuba, Iran, Israel, Libya, Maldives, Nicaragua, North Korea, Palestinian Authority/Gaza/West Bank, United States, Venezuela
+- Official social channels: X: @bullwaves (https://x.com/bullwaves) · Discord: https://discord.gg/Mu8tD3wE2k (https://discord.gg/Mu8tD3wE2k) · Telegram: not found on official site · Instagram: @bullwavesprime (https://www.instagram.com/bullwavesprime/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Bullwaves Prime challenge pricing & trading rules
 
 The Bullwaves Prime discount code PFD offers 10% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/bullwaves.

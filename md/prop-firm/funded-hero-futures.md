@@ -38,6 +38,11 @@ Futures traders can work through the Funded Hero Futures range on this page, sta
 - Official social channels: X: @fherofutures (https://x.com/fherofutures) · Discord: https://discord.gg/nxAVgCbJP6 (https://discord.gg/nxAVgCbJP6) · Telegram: @Fundedherofirm (https://t.me/Fundedherofirm) · Instagram: @fundedhero (https://www.instagram.com/fundedhero/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Funded Hero Futures challenge pricing & trading rules
 
 The Funded Hero Futures discount code PFD offers 70% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundedherofutures.

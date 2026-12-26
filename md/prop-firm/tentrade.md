@@ -16,6 +16,11 @@ TenTrade's TenEdge and TenExpress families are organised on this profile by acco
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tentrade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tentrade/ (markdown: https://propfirmdiscount.com/deals/tentrade/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## TenTrade challenge pricing & trading rules
 
 Compare every TenTrade challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tentrade.

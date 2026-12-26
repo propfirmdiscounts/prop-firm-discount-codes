@@ -16,6 +16,29 @@ Darwinex Zero works as a monthly Standard Membership virtual account across Fore
 - Firm overview page: https://propfirmdiscount.com/prop-firm/darwinex-zero/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/darwinex-zero/ (markdown: https://propfirmdiscount.com/deals/darwinex-zero/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Tradeslide Technologies Limited (Darwinex Zero)
+- Founded year: 2012 (Darwinex broker; Darwinex Zero launch year not published)
+- HQ country: United Kingdom
+- Registered / HQ address: 24 Fitzroy Square, London W1T 6EP, England
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, TradingView
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, Darwinex Wallet
+- Minimum payout: €100 (performance fees)
+- Payout processing time (published claim, not independently verified): Processing times may vary; current estimate shown in Withdrawals section (no fixed time published) (published claim — not independently verified)
+- Restricted countries: None (no country restrictions stated)
+- Official social channels: X: @DarwinexZero (https://x.com/DarwinexZero) · Discord: https://discord.gg/GcucEZm9KW (https://discord.gg/GcucEZm9KW) · Telegram: not found on official site · Instagram: @darwinexzero (https://www.instagram.com/darwinexzero/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Darwinex Zero challenge pricing & trading rules
 
 Compare every Darwinex Zero challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/darwinexzero.

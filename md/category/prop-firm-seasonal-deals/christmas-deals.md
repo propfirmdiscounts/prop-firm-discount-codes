@@ -1,13 +1,15 @@
 # Christmas Prop Firm Deal & Holiday Promo Code Prop Firm Deals (2026)
 
-Christmas and end-of-year prop firm sales: 339 coupon codes on challenges, evaluations and resets from 107 firms, including the January-push promos firms launch to catch traders starting the new year.
+Christmas and end-of-year prop firm sales: 341 coupon codes on challenges, evaluations and resets from 107 firms, including the January-push promos firms launch to catch traders starting the new year.
 
-As of 2026-12-26, the biggest offers this month: 71% OFF with code UNWRAP71 at Alpha Funded, 60% OFF with code XMAS at Funding Your Trades, and 60% OFF with code XMAS at Tiger Funded.
+As of 2026-12-26, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 71% OFF with code UNWRAP71 at Alpha Funded, and 60% OFF with code XMAS at Funding Your Trades.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | 2026-12-29 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
+| 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% OFF | 2026-12-28 07:00 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
 | 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | Limited time | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
 | 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% OFF | 2026-12-31 18:59 | No Code Required | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
 | 2026-12-25 | Alpha Funded | Alpha Funded Christmas 71% Off Next Challenge | 71% OFF | 2026-12-26 | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-71-off-next-challenge/ |
@@ -156,8 +158,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-17 | Blueberry Funded | Blueberry Funded 40% Off Instant Lite Christmas Gift | 40% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-instant-lite-christmas-gift/ |
 | 2026-12-17 | Blueberry Funded | Blueberry Funded 35% Off Prime Challenge Christmas Gift | 35% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-35-off-prime-challenge-christmas-gift1/ |
 | 2026-12-17 | Instant Funding | Instant Funding 40% Off Festive Final Ticket | 40% OFF | 2026-12-24 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/ |
-| 2026-12-17 | Bitfunded | Bitfunded Double Christmas 60% Off Buy 2 Get 5 | 60% OFF | 2026-12-23 (ended) | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-double-christmas-60-off-buy-2-get-5/ |
-| 2026-12-17 | Blue Guardian | Blue Guardian 45% Off Zero 5-Pack Christmas Day 4 (code PFD) | 45% OFF | 2026-12-17 (ended) | PFD | https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/ |
 
 ## About this archive
 

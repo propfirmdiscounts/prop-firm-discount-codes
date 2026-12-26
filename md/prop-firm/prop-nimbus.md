@@ -15,6 +15,11 @@ Prop Nimbus is profiled here around its Two Phase Challenge, with company inform
 - Firm overview page: https://propfirmdiscount.com/prop-firm/prop-nimbus/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/prop-nimbus/ (markdown: https://propfirmdiscount.com/deals/prop-nimbus/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Prop Nimbus challenge pricing & trading rules
 
 Compare every Prop Nimbus challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/propnimbus.

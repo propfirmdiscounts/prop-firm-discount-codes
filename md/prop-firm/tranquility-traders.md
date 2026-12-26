@@ -12,6 +12,14 @@ This Tranquility Traders profile keeps company information, contact details and 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tranquility-traders/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tranquility-traders/ (markdown: https://propfirmdiscount.com/deals/tranquility-traders/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Stopped selling; domain shows a Coming Soon page as of 2026-12-26; closure not confirmed (unverified).
+- Primary risk source: https://propfirmtier.com/en/firms/tranquility-traders
+- Risk last checked: 2026-12-26
+
 ## Tranquility Traders active promotions & deal ledger
 
 - Full Tranquility Traders campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/tranquility-traders/ (markdown mirror: https://propfirmdiscount.com/deals/tranquility-traders/md)

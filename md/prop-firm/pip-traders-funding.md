@@ -12,6 +12,11 @@ Readers researching Pip Traders Funding will find company information, contact d
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pip-traders-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pip-traders-funding/ (markdown: https://propfirmdiscount.com/deals/pip-traders-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Pip Traders Funding active promotions & deal ledger
 
 - Full Pip Traders Funding campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pip-traders-funding/ (markdown mirror: https://propfirmdiscount.com/deals/pip-traders-funding/md)

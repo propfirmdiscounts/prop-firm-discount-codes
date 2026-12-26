@@ -7,7 +7,7 @@ Plutus Trade Base, also known as PTB Funding, is profiled here with company info
 - Prop firm: Plutus Trade Base
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/plutustradebase
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-26
 - Trustpilot score: 3.4/5 (1200 reviews)
 - Official web: plutustradebase.com
 - Email: support@plutustradebase.com
@@ -15,6 +15,11 @@ Plutus Trade Base, also known as PTB Funding, is profiled here with company info
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/plutus-trade-base/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/plutus-trade-base/ (markdown: https://propfirmdiscount.com/deals/plutus-trade-base/md)
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
 
 ## Plutus Trade Base challenge pricing & trading rules
 
@@ -66,5 +71,5 @@ The pricing table covers 21 account options across the Forex/CFD market. Prices 
 
 ## Plutus Trade Base active promotions & deal ledger
 
-- Latest live campaign: [Plutus Trade Base VIP $100K Challenge 50% Off](https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-vip-100k-challenge-50-off/) — 50% Off (ends: Limited time)
-- Full Plutus Trade Base campaign history (49 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/plutus-trade-base/ (markdown mirror: https://propfirmdiscount.com/deals/plutus-trade-base/md)
+- Latest live campaign: [Plutus Trade Base Buy 1 Get 1 Free Challenge Deal](https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/) — Buy 1 Get 1 (ends: 2026-12-29)
+- Full Plutus Trade Base campaign history (50 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/plutus-trade-base/ (markdown mirror: https://propfirmdiscount.com/deals/plutus-trade-base/md)

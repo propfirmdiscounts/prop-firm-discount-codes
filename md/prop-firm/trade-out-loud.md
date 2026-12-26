@@ -12,6 +12,11 @@ Trade Out Loud centres on trading education and a live futures room, and this pr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/trade-out-loud/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/trade-out-loud/ (markdown: https://propfirmdiscount.com/deals/trade-out-loud/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Trade Out Loud active promotions & deal ledger
 
 - Full Trade Out Loud campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/trade-out-loud/ (markdown mirror: https://propfirmdiscount.com/deals/trade-out-loud/md)

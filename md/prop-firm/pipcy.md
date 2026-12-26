@@ -13,6 +13,29 @@ Pipcy is a proprietary trading firm offering Forex/CFD funded evaluation program
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pipcy/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pipcy/ (markdown: https://propfirmdiscount.com/deals/pipcy/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Pipcy Ltd. (Saint Lucia — simulated trading services & MT5 platform); Conquest Services Limited (United Arab Emirates — services in other jurisdictions, incl. Instant for non-UAE customers); Rogano Limited (Cyprus — UAE-resident customers & payment processing/settlement)
+- Founded year: Not Published
+- HQ country: Saint Lucia; United Arab Emirates; Cyprus
+- Registered / HQ address: Pipcy Ltd.: Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia; Conquest Services Limited: Office No. 416, Burlington Tower, Business Bay, P.O. Box 487644, Dubai, United Arab Emirates; Rogano Limited: 25 Vasilissis Freiderikis Street, 1st Floor, 1066 Nicosia, Cyprus
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: $100 (amount received by trader after profit split; Classic, Pips Mastery & Instant)
+- Payout processing time (published claim, not independently verified): Within 48 hours of approval (Instant agreement: excludes Sat/Sun) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Democratic Republic of the Congo, Ethiopia, Iran, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @Pipcy_com (https://x.com/Pipcy_com) · Discord: https://discord.gg/kNDsNbK5zs (https://discord.gg/kNDsNbK5zs) · Telegram: @pipcycom (https://t.me/pipcycom) · Instagram: @pipcy.official (https://www.instagram.com/pipcy.official/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Pipcy challenge pricing & trading rules
 
 Compare every Pipcy challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/pipcy.

@@ -13,6 +13,11 @@ Pipzen's X-1 Step and X-2 Step challenges run across both Forex/CFD and crypto, 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pipzen/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pipzen/ (markdown: https://propfirmdiscount.com/deals/pipzen/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Pipzen challenge pricing & trading rules
 
 Compare every Pipzen challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/pipzen.

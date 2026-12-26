@@ -13,6 +13,29 @@ Vanta Trading is a proprietary trading firm offering Forex/CFD funded evaluation
 - Firm overview page: https://propfirmdiscount.com/prop-firm/vanta-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/vanta-trading/ (markdown: https://propfirmdiscount.com/deals/vanta-trading/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Taoshi VT Services (Cayman Islands); Taoshi, Inc. (copyright named in footer)
+- Founded year: Not Published
+- HQ country: Cayman Islands
+- Registered / HQ address: PO Box 144, 3119 9 Forum Lane, Camana Bay, George Town, Grand Cayman KY1-9006, Cayman Islands
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Vanta Trading Desk
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, USDC, Vanta Network alpha rewards
+- Minimum payout: No minimum ($0)
+- Payout processing time (published claim, not independently verified): Weekly (payout cadence; no processing duration stated) (published claim — not independently verified)
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: @VantaTrading (https://x.com/VantaTrading) · Discord: https://discord.gg/vantatrading (https://discord.gg/vantatrading) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Vanta Trading challenge pricing & trading rules
 
 Compare every Vanta Trading challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/vanta-trading.

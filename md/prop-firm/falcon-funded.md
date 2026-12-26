@@ -13,6 +13,29 @@ Falcon Funded is presented here through company information, contact details, tr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/falcon-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/falcon-funded/ (markdown: https://propfirmdiscount.com/deals/falcon-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Falcon Markets Ltd (Saint Lucia, trading activities); Falcon Partnership Limited (Hong Kong SAR, Falcon Markets Group)
+- Founded year: Not Published
+- HQ country: Saint Lucia; Georgia (physical address); Hong Kong
+- Registered / HQ address: Registered: Ground Floor, the Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia; Physical: 101, 37 Platon Ioseliani St, Tbilisi, Georgia; Falcon Partnership Limited: Unit 1603, 16/F, The L. Plaza, 367-375 Queen's Road Central, Sheung Wan, Hong Kong
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, X9Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: 1% of initial account balance (including profit split)
+- Payout processing time (published claim, not independently verified): Payouts processed on the 14th and 28th of each month; first payout after 14 trading days (published claim — not independently verified)
+- Restricted countries: Afghanistan, American Samoa, Antigua and Barbuda, Bangladesh, Belize, Bouvet Island, Burundi, Cabo Verde, Chad, China, Comoros, Cook Islands, Cuba, Eritrea, Fiji, Grenada, Iran, Libya, Mongolia, Myanmar, North Korea, Puerto Rico, Singapore, Sudan, Syria, Tuvalu, United States, Vietnam
+- Official social channels: X: @falconfunded (https://x.com/falconfunded) · Discord: https://discord.gg/U6xunAwwjA (https://discord.gg/U6xunAwwjA) · Telegram: not found on official site · Instagram: @falconfunded (https://www.instagram.com/falconfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Falcon Funded challenge pricing & trading rules
 
 Compare every Falcon Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/falcon-funded.

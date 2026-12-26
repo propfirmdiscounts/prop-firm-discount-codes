@@ -13,6 +13,11 @@ Forex/CFD and crypto traders comparing ThaurusGuru routes can start with the com
 - Firm overview page: https://propfirmdiscount.com/prop-firm/thaurusguru/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/thaurusguru/ (markdown: https://propfirmdiscount.com/deals/thaurusguru/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## ThaurusGuru challenge pricing & trading rules
 
 Compare every ThaurusGuru challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/thaurusguru.

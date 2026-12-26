@@ -13,6 +13,36 @@ Fundora, a Japan-first Forex/CFD firm operated by Quantum Fund Traders, is profi
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundora/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundora/ (markdown: https://propfirmdiscount.com/deals/fundora/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Quantum Fund Traders Inc. (Japan, brand/IP and operator); Fundora Ltd. (Saint Lucia, wholly owned subsidiary, service/platform provision)
+- Founded year: Not Published
+- HQ country: Japan; Saint Lucia (Fundora Ltd.)
+- Registered / HQ address: Kamiyacho Trust Tower 23F, 4-1-1 Toranomon, Minato-ku, Tokyo, Japan; Ground Floor, La Place Creole Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia (Fundora Ltd.)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): 2-3 business days (published claim — not independently verified)
+- Restricted countries: Belarus, India, North Korea, Russia, United States
+- Official social channels: X: @Fundora_trading (https://x.com/Fundora_trading) · Discord: not found on official site · Telegram: not found on official site · Instagram: @fundora.trading (https://www.instagram.com/fundora.trading/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-14
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | Platform/dashboard | cTrader only, old dashboard, maintenance closure 2026-12-12–14 | MT5 added (indices/oil symbols not yet complete, those stay on cTrader), new dashboard requires re-registering with the purchase email | https://fundora-trading.com/sg/news |
+
 ## Fundora challenge pricing & trading rules
 
 Compare every Fundora challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundora.

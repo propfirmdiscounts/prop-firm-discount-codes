@@ -13,6 +13,29 @@ Perpetuals traders can compare Velotrade's Classic 1-Step, Classic 2-Step and Pr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/velotrade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/velotrade/ (markdown: https://propfirmdiscount.com/deals/velotrade/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Velotrade Re Limited (prop firm); Velotrade Management Limited (legacy trade finance)
+- Founded year: 2026 (prop firm launch; parent/legacy group 2016)
+- HQ country: Hong Kong
+- Registered / HQ address: Unit 702, 7/F, Yue Thai Commercial Building, 128 Connaught Road Central, Sheung Wan, Hong Kong
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: DXtrade
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC, USDT
+- Minimum payout: $100 (USD 100)
+- Payout processing time (published claim, not independently verified): Within 24 hours of approval (published claim — not independently verified)
+- Restricted countries: Crimea, Cuba, Donetsk, Iran, Luhansk, North Korea, Syria
+- Official social channels: X: @velotrade (https://x.com/velotrade) · Discord: https://discord.gg/pZa2XWq4YE (https://discord.gg/pZa2XWq4YE) · Telegram: not found on official site · Instagram: @velotrade.prop (https://www.instagram.com/velotrade.prop/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Velotrade challenge pricing & trading rules
 
 Compare every Velotrade challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/velotrade.

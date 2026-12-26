@@ -16,6 +16,29 @@ MyFundedPerps structures its perpetuals range into Select, Elite and Direct tier
 - Firm overview page: https://propfirmdiscount.com/prop-firm/myfundedperps/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/myfundedperps/ (markdown: https://propfirmdiscount.com/deals/myfundedperps/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Funding Perpetuals Holdings, Inc.
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 108 Lakeland Ave, Dover, Delaware, United States
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, MyFundedPerps custom trading terminal
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: $200 (standard); $250 (Elite); $250 (Direct)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Afghanistan, Algeria, Angola, Belarus, Bulgaria, Cambodia, Cameroon, Central African Republic, China, Cuba, Democratic Republic of the Congo, Ethiopia, Ghana, Gibraltar, Guinea, Guyana, Haiti, Hong Kong, Indonesia, Iran, Iraq, Jordan, Kenya, Kosovo, Liberia, Libya, Malaysia, Mali, Malta, Morocco, Myanmar, Nigeria, North Korea, North Macedonia, Pakistan, Philippines, Puerto Rico, Qatar, Republic of the Congo, Romania, Russia, Serbia, Somalia, South Africa, South Sudan, Sudan, Syria, Taiwan, U.S. Virgin Islands, Uganda, Ukraine, Uzbekistan, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @MyFundedPerps (https://x.com/MyFundedPerps) · Discord: https://discord.gg/myfundedfutures (https://discord.gg/myfundedfutures) · Telegram: not found on official site · Instagram: @myfundedperps_ (https://www.instagram.com/myfundedperps_/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## MyFundedPerps challenge pricing & trading rules
 
 Compare every MyFundedPerps challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/myfundedperps.

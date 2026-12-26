@@ -13,6 +13,29 @@ Starfunded's 1-Step and 2-Step challenges sit beside a broad Instant Funding ran
 - Firm overview page: https://propfirmdiscount.com/prop-firm/starfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/starfunded/ (markdown: https://propfirmdiscount.com/deals/starfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: STAR FINANCE LTD
+- Founded year: Not Published
+- HQ country: United Kingdom
+- Registered / HQ address: 86-90 Paul Street, London EC2A 4NE
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, USDT
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 hours of approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, Bangladesh, Belarus, Cambodia, Cuba, Indonesia, Iran, Laos, Malaysia, Myanmar, Nepal, Nigeria, North Korea, Pakistan, Philippines, Russia, Sri Lanka, Sudan, Syria, Thailand, United States, Vietnam
+- Official social channels: X: not found on official site · Discord: https://discord.gg/PdrP5kdXmd (https://discord.gg/PdrP5kdXmd) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Starfunded challenge pricing & trading rules
 
 Compare every Starfunded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/starfunded.

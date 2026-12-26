@@ -16,6 +16,11 @@ Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks
 - Firm overview page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-trading-pit/ (markdown: https://propfirmdiscount.com/deals/the-trading-pit/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## The Trading Pit challenge pricing & trading rules
 
 Compare every The Trading Pit challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/thetradingpit.
@@ -24,24 +29,24 @@ The pricing table covers 18 account options across Forex/CFD, Futures and Stocks
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Prime | $5K | $32 | $20.80 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Prime | $10K | $75 | $48.75 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Prime | $25K | $189 | $122.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Prime | $50K | $303 | $196.95 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Prime | $100K | $474 | $308.10 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Prime | $200K | $949 | $616.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Instant | $5K | $112 | $72.80 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Instant | $10K | $224 | $145.60 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Instant | $20K | $440 | $286 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Instant | $50K | $800 | $520 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
-| Forex/CFD | Instant | $100K | $1,440 | $936 | 35% off | No code required — discount via link | Official default options (Recommended Setup) • No Activation Fee • One-Time Payment |
-| Futures | Prime | $50K | $99 | $64.35 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
-| Futures | Prime | $100K | $189 | $122.85 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
-| Futures | Prime | $150K | $289 | $187.85 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
-| Futures | Instant | $50K | $499 | $324.35 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
-| Futures | Instant | $100K | $699 | $454.35 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
-| Stocks | Stock Challenge | $25K | $95 | $61.75 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
-| Stocks | Stock Challenge | $50K | $225 | $146.25 | 35% off | No code required — discount via link | No Activation Fee • One-Time Payment |
+| Forex/CFD | Prime | $5K | $32 | $20.80 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $10K | $75 | $48.75 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $25K | $189 | $122.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $50K | $303 | $196.95 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $100K | $474 | $308.10 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $200K | $949 | $616.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Instant | $5K | $112 | $72.80 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $10K | $224 | $145.60 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $20K | $440 | $286 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $50K | $800 | $520 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $100K | $1,440 | $936 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Futures | Prime | $50K | $99 | $64.35 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Prime | $100K | $189 | $122.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Prime | $150K | $289 | $187.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Instant | $50K | $499 | $324.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
+| Futures | Instant | $100K | $699 | $454.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
+| Stocks | Stock Challenge | $25K | $95 | $61.75 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
+| Stocks | Stock Challenge | $50K | $225 | $146.25 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
 
 ### The Trading Pit evaluation rules by program
 

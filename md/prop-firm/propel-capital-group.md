@@ -16,6 +16,14 @@ This Propel Capital Group profile is a record of a closed firm: company informat
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propel-capital-group/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propel-capital-group/ (markdown: https://propfirmdiscount.com/deals/propel-capital-group/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Closure announced 2025-08-19 after 14 months, citing fierce competition (industry press quoting the firm, unverified).
+- Primary risk source: https://www.financemagnates.com/forex/prop-firm-propel-capital-folds-after-14-months-ceo-blames-fierce-competition/
+- Risk last checked: 2026-12-26
+
 ## Propel Capital Group active promotions & deal ledger
 
 - Full Propel Capital Group campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/propel-capital-group/ (markdown mirror: https://propfirmdiscount.com/deals/propel-capital-group/md)

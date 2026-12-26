@@ -12,6 +12,11 @@ This Pro Trader Fund profile gathers company information, contact details and tr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pro-trader-fund/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pro-trader-fund/ (markdown: https://propfirmdiscount.com/deals/pro-trader-fund/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Pro Trader Fund active promotions & deal ledger
 
 - Full Pro Trader Fund campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pro-trader-fund/ (markdown mirror: https://propfirmdiscount.com/deals/pro-trader-fund/md)

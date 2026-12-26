@@ -16,6 +16,29 @@ Fintokei's one-phase and two-phase routes are set out here with company informat
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fintokei/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fintokei/ (markdown: https://propfirmdiscount.com/deals/fintokei/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Fintokei a.s. (Czech Republic, website/services operator); AXSE Brokerage Ltd (Seychelles, trading platform and technological infrastructure)
+- Founded year: 2022 (parent Purple Group 2007)
+- HQ country: Czech Republic; Seychelles (AXSE Brokerage Ltd)
+- Registered / HQ address: Masarykova 409/26, Brno-mesto, 602 00 Brno, Czech Republic; Suite 3, Global Village, Jivan's Complex, Mont Fleuri, Mahe, Seychelles (AXSE Brokerage Ltd)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, TradingView
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, Crypto, Walletory
+- Minimum payout: 100 EUR/USD (100 GBP / 250,000 JPY / 2,500 CZK by account currency)
+- Payout processing time (published claim, not independently verified): Processed within 2 business days (average payout time 3 hours 4 minutes) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Cambodia, Central African Republic, Cuba, Democratic Republic of the Congo, Ethiopia, Ghana, Indonesia, Iran, Kenya, Lebanon, Libya, Malaysia, Mali, Morocco, Myanmar, Nicaragua, Nigeria, North Korea, Palestine, Philippines, Russia, Saudi Arabia, Senegal, Somalia, South Africa, South Sudan, Sudan, Syria, Thailand, Türkiye, Ukraine, United Arab Emirates, United States, Venezuela, Vietnam, Yemen
+- Official social channels: X: @FintokeiEN (https://x.com/FintokeiEN) · Discord: not found on official site · Telegram: not found on official site · Instagram: @fintokei_en (https://www.instagram.com/fintokei_en/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Fintokei challenge pricing & trading rules
 
 Compare every Fintokei challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fintokei.

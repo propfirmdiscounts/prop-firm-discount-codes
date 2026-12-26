@@ -13,6 +13,29 @@ Capifront is a proprietary trading firm offering Forex/CFD funded evaluation pro
 - Firm overview page: https://propfirmdiscount.com/prop-firm/capifront/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/capifront/ (markdown: https://propfirmdiscount.com/deals/capifront/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Capifront LLC
+- Founded year: 2026
+- HQ country: United States
+- Registered / HQ address: 784 S Clearwater Loop, Ste R, Post Falls, ID 83854-9599, United States
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Typically within 1–2 business days (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: https://discord.gg/gKAkqYcKWr (https://discord.gg/gKAkqYcKWr) · Telegram: not found on official site · Instagram: @capifront (https://www.instagram.com/capifront/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Capifront challenge pricing & trading rules
 
 Compare every Capifront challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/capifront.

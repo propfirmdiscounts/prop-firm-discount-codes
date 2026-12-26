@@ -12,6 +12,11 @@ FXRK's profile brings together company information, contact details and trader r
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fxrk/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fxrk/ (markdown: https://propfirmdiscount.com/deals/fxrk/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FXRK active promotions & deal ledger
 
 - Full FXRK campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fxrk/ (markdown mirror: https://propfirmdiscount.com/deals/fxrk/md)

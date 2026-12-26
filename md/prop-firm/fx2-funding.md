@@ -16,6 +16,11 @@ FX2 Funding spans Forex/CFD and futures, and this profile keeps both sides reada
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fx2-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fx2-funding/ (markdown: https://propfirmdiscount.com/deals/fx2-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FX2 Funding challenge pricing & trading rules
 
 Compare every FX2 Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fx2funding.

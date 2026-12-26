@@ -15,6 +15,29 @@ Evaluation styles are separated clearly in this Hantec Trader profile: company i
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hantec-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/hantec-trader/ (markdown: https://propfirmdiscount.com/deals/hantec-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: RZR Funded Limited (Saint Lucia); RZR Funded Limited (Mauritius); HM Provider Limited (affiliate, United Kingdom)
+- Founded year: Not Published
+- HQ country: Saint Lucia; Mauritius; United Kingdom (affiliate)
+- Registered / HQ address: Ground Floor, Rodney Court Building, Rodney Bay, Gros Islet, Saint Lucia; 2nd Floor, The Catalyst, 40 Silicon Avenue, Ebene Cybercity, 72201, Mauritius; HM Provider Limited (affiliate): Suite 2, 5th Floor, 1 Broadgate, London EC2M 2QS, United Kingdom
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Platform 5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, PayPal, SEPA, PIX / local payment methods (LATAM/Africa/APAC)
+- Minimum payout: $20 (all programs; minimum request amount)
+- Payout processing time (published claim, not independently verified): Approved within 24 business hours (guarantee); average payout time 10 hours claimed (published claim — not independently verified)
+- Restricted countries: Afghanistan, Australia, Belgium, Brazil (Predictions only), Bulgaria, Czech Republic, Democratic Republic of the Congo, Egypt, Germany, Haiti, Hong Kong (Instant programs only), Iran, Israel, Jordan, Kosovo, Laos, Libya, Malaysia, Mauritius (Instant programs only), Myanmar, North Korea, Pakistan, Puerto Rico, Qatar, Republic of the Congo, Romania, Russia, Serbia, Singapore (Instant programs only), Somalia, South Sudan, Taiwan, Thailand, United Kingdom (Instant programs only), United States, Uzbekistan, Vietnam, Yemen
+- Official social channels: X: @RzrFunded (https://x.com/RzrFunded) · Discord: https://discord.gg/NzrMVU7gtq (https://discord.gg/NzrMVU7gtq) · Telegram: not found on official site · Instagram: @rzrfunded (https://www.instagram.com/rzrfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Hantec Trader challenge pricing & trading rules
 
 Compare every Hantec Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hantectrader.

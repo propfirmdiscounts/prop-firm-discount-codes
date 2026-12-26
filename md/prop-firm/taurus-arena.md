@@ -13,6 +13,29 @@ Futures traders can review Taurus Arena here through company information, trader
 - Firm overview page: https://propfirmdiscount.com/prop-firm/taurus-arena/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/taurus-arena/ (markdown: https://propfirmdiscount.com/deals/taurus-arena/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Dalcia Ltd
+- Founded year: Not Published
+- HQ country: Cyprus
+- Registered / HQ address: Archiepiskopou Makariou C Leoforos 228, 3030 Lemesos, Cyprus
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Quantower, Volumetrica, ATAS, DeepChart
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, USDC (ERC20)
+- Minimum payout: $500
+- Payout processing time (published claim, not independently verified): Up to 48 hours for review; payment initiated within up to an additional 48 hours after approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Angola, Belarus, Benin, Botswana, Burkina Faso, Cambodia, Cameroon, China, Comoros, Cuba, Côte d’Ivoire, Democratic Republic of the Congo, Ecuador, Eswatini, Ethiopia, Ghana, Guinea-Bissau, Guyana, Haiti, Iran, Iraq, Jamaica, Jordan, Kenya, Laos, Lebanon, Liberia, Libya, Madagascar, Mali, Monaco, Mozambique, Myanmar, Namibia, Nicaragua, Nigeria, North Korea, Pakistan, Panama, Papua New Guinea, Philippines, Russia, Senegal, Somalia, South Africa, South Sudan, Sudan, Syria, Tanzania, Trinidad and Tobago, Uganda, Ukraine, United Arab Emirates, United States, Vanuatu, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Taurus Arena challenge pricing & trading rules
 
 Compare every Taurus Arena challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/taurus-arena.

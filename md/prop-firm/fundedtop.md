@@ -15,6 +15,11 @@ FundedTop is recorded here through company information, contact details and trad
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedtop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedtop/ (markdown: https://propfirmdiscount.com/deals/fundedtop/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FundedTop active promotions & deal ledger
 
 - Full FundedTop campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundedtop/ (markdown mirror: https://propfirmdiscount.com/deals/fundedtop/md)

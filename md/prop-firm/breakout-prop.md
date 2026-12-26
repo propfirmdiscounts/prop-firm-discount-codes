@@ -23,6 +23,37 @@ Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profi
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/breakout-prop/ (markdown: https://propfirmdiscount.com/deals/breakout-prop/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Breakout Trading Group LLC; Payward Oceanic Ltd (funded account provider)
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Breakout Terminal
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Crypto, USDC (Ethereum ERC-20)
+- Minimum payout: $50 (after profit split)
+- Payout processing time (published claim, not independently verified): Within hours (24/7 on-demand) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Cambodia, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Eritrea, Ethiopia, Haiti, Iran, Iraq, Lebanon, Libya, Luhansk, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, United States (Stocks only), Venezuela, Zimbabwe
+- Official social channels: X: @breakoutprop (https://x.com/breakoutprop) · Discord: https://discord.gg/breakoutprop (https://discord.gg/breakoutprop) · Telegram: not found on official site · Instagram: @breakoutprop (https://www.instagram.com/breakoutprop/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-15
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | Single stocks 24/7 product | — | 16 single-stock tickers tradable 24/7, fee 0.02% per trade, not available in the US | https://x.com/breakoutprop/status/2132869651751415948 |
+| 2026-12-08 | First payout floor | $1,000–$2,000 profit | Just over $50 (after split), on-demand 24/7, USDC on Ethereum, no minimum trading days | https://breakoutprop.com/guides/breakout-payout-walkthrough/ |
+
 ## Breakout Prop challenge pricing & trading rules
 
 The Breakout Prop discount code 3GVKFT offers 5% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/breakoutprop.

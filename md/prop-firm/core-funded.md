@@ -13,6 +13,29 @@ Core Funded is a proprietary trading firm offering Forex/CFD funded evaluation p
 - Firm overview page: https://propfirmdiscount.com/prop-firm/core-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/core-funded/ (markdown: https://propfirmdiscount.com/deals/core-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Core Markets LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 211 E 43rd St, 7th Flr #259, New York, NY 10017, United States
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, Crypto, SEPA, USDT, ETH, BTC (crypto up to $500 per withdrawal)
+- Minimum payout: $25 (all payout methods)
+- Payout processing time (published claim, not independently verified): Within 24 hours after review (24-hour payout guarantee; delay = 100% profit split) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Ethiopia, Iran, Iraq, Kherson, Lebanon, Libya, Luhansk, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zaporizhzhia, Zimbabwe
+- Official social channels: X: @corefunded (https://x.com/corefunded) · Discord: https://discord.gg/Xh9pQgDkhr (https://discord.gg/Xh9pQgDkhr) · Telegram: not found on official site · Instagram: @corefunded.io (https://www.instagram.com/corefunded.io/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Core Funded challenge pricing & trading rules
 
 Compare every Core Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/core-funded.

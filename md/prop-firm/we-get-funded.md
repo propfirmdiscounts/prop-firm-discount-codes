@@ -16,6 +16,11 @@ French firm We Get Funded is set out here through its company information, conta
 - Firm overview page: https://propfirmdiscount.com/prop-firm/we-get-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/we-get-funded/ (markdown: https://propfirmdiscount.com/deals/we-get-funded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## We Get Funded challenge pricing & trading rules
 
 Compare every We Get Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/wegetfunded.

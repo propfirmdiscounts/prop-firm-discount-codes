@@ -13,6 +13,29 @@ Futures traders comparing Halcyon Trader Funding can start with the company info
 - Firm overview page: https://propfirmdiscount.com/prop-firm/halcyon-trader-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/halcyon-trader-funding/ (markdown: https://propfirmdiscount.com/deals/halcyon-trader-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Halcyon Trader Funding LLC (Michigan, incorporation ID 803303312)
+- Founded year: 2024 (Terms effective 27 Nov 2024; ©2024-2026, rewarding traders >2 years)
+- HQ country: United States
+- Registered / HQ address: 340 Town Center Blvd, Suite E102-179, White Lake, MI 48386, United States (offices White Lake, MI and Fargo, ND)
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Volumetrica, TradingView, Quantower, BlackArrow, DeepCharts
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Rise Pay / RiseWorks
+- Minimum payout: $250 (minimum reward request; Lite/Dynamic guides)
+- Payout processing time (published claim, not independently verified): Average 7 hours (automated via Rise; manual review has no guaranteed timeframe) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Iran, Iraq, Lebanon, Libya, Myanmar, North Korea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen
+- Official social channels: X: @HalcyonFunding (https://x.com/HalcyonFunding) · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Halcyon Trader Funding challenge pricing & trading rules
 
 Compare every Halcyon Trader Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/halcyon-trader-funding.

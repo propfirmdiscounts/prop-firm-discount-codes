@@ -34,9 +34,14 @@ Within the wider Finotive ecosystem, Finotive Futures is the futures arm, profil
 - Payout methods: Crypto, Bank Wire, Revolut
 - Minimum payout: $500 (1-Step & Instant Funded); $250 (Flex)
 - Payout processing time (published claim, not independently verified): Within 24-48 hours of approval (credited to Finotive Pay) (published claim — not independently verified)
-- Restricted countries: Afghanistan, Albania, Angola, Belarus, Bolivia, Bosnia and Herzegovina, Botswana, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Chad, Congo, Crimea, Cuba, Donetsk, Eritrea, Eswatini, Ethiopia, Gambia, Ghana, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Jamaica, Jordan, Kenya, Kosovo, Kyrgyzstan, Laos, Lebanon, Lesotho, Liberia, Libya, Luhansk, Madagascar, Malawi, Mali, Moldova, Monaco, Montenegro, Mozambique, Myanmar, Namibia, Nicaragua, Niger, North Korea, North Macedonia, Pakistan, Palestine, Panama, Philippines, Russia, Rwanda, Senegal, Sierra Leone, Somalia, South Sudan, Sudan, Syria, Tajikistan, Tanzania, Thailand, Togo, Trinidad and Tobago, Tunisia, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United States, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zambia, Zimbabwe
+- Restricted countries: Afghanistan (Live only), Albania (Live only), Angola (Live only), Belarus, Bolivia (Live only), Bosnia and Herzegovina (Live only), Botswana (Live only), Burkina Faso (Live only), Burundi (Live only), Cambodia (Live only), Cameroon (Live only), Central African Republic (Live only), Chad (Live only), Crimea, Cuba, Donetsk, Eritrea (Live only), Eswatini (Live only), Ethiopia (Live only), Gambia (Live only), Ghana (Live only), Guinea (Live only), Guinea-Bissau (Live only), Haiti (Live only), Iran, Iraq (Live only), Jamaica (Live only), Jordan (Live only), Kenya (Live only), Kosovo (Live only), Kyrgyzstan (Live only), Laos (Live only), Lebanon (Live only), Lesotho (Live only), Liberia (Live only), Libya (Live only), Luhansk, Madagascar (Live only), Malawi (Live only), Mali (Live only), Moldova (Live only), Monaco (Live only), Montenegro (Live only), Mozambique (Live only), Myanmar (Live only), Namibia (Live only), Nicaragua (Live only), Niger (Live only), North Korea, North Macedonia (Live only), Pakistan (Live only), Palestine (Live only), Panama (Live only), Philippines (Live only), Republic of the Congo (Live only), Russia, Rwanda (Live only), Senegal (Live only), Sierra Leone (Live only), Somalia (Live only), South Sudan (Live only), Sudan (Live only), Syria, Tajikistan (Live only), Tanzania (Live only), Thailand (Live only), Togo (Live only), Trinidad and Tobago (Live only), Tunisia (Live only), Turkmenistan (Live only), Uganda (Live only), Ukraine (Live only), United Arab Emirates (Live only), Uzbekistan (Live only), Vanuatu (Live only), Venezuela (Live only), Vietnam (Live only), Yemen (Live only), Zambia (Live only), Zimbabwe (Live only)
 - Official social channels: X: @FinotiveFutures (https://x.com/FinotiveFutures) · Discord: https://discord.gg/fPD5rnQJqc (https://discord.gg/fPD5rnQJqc) · Telegram: not found on official site · Instagram: @finotive_futures (https://www.instagram.com/finotive_futures/)
 - Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
 
 ## Finotive Futures challenge pricing & trading rules
 
@@ -46,21 +51,21 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| One Step Evaluation | $25K | $129 | $96.75 | 25% off | PFDC1 | One Step evaluation variant. One-Time Payment. No Activation Fee. |
-| One Step Evaluation | $50K | $199 | $149.25 | 25% off | PFDC1 | One Step evaluation variant. One-Time Payment. No Activation Fee. |
-| One Step Evaluation | $100K | $349 | $261.75 | 25% off | PFDC1 | One Step evaluation variant. One-Time Payment. No Activation Fee. |
-| One Step Evaluation | $150K | $499 | $374.25 | 25% off | PFDC1 | One Step evaluation variant. One-Time Payment. No Activation Fee. |
-| One Step Funded | $25K | $129 | $96.75 | 25% off | PFDC1 | One Step funded stage after passing evaluation; same One Step price. One-Time Payment. No Activation Fee. |
-| One Step Funded | $50K | $199 | $149.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation; same One Step price. One-Time Payment. No Activation Fee. |
-| One Step Funded | $100K | $349 | $261.75 | 25% off | PFDC1 | One Step funded stage after passing evaluation; same One Step price. One-Time Payment. No Activation Fee. |
-| One Step Funded | $150K | $499 | $374.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation; same One Step price. One-Time Payment. No Activation Fee. |
-| Instant | $25K | $349 | $261.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. One-Time Payment. No Activation Fee. |
-| Instant | $50K | $549 | $411.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. One-Time Payment. No Activation Fee. |
-| Instant | $100K | $899 | $674.25 | 25% off | PFDC1 | Instant funded variant, no evaluation. One-Time Payment. No Activation Fee. |
-| Instant | $150K | $1,249 | $936.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. One-Time Payment. No Activation Fee. |
-| Flex Challenge | $50K | $240 | $180 | 25% off | PFDC1 | No Activation Fee |
-| Flex Challenge | $100K | $473 | $354.75 | 25% off | PFDC1 | No Activation Fee |
-| Flex Challenge | $150K | $833 | $624.75 | 25% off | PFDC1 | No Activation Fee |
+| One Step Evaluation | $25K | $129 | $96.75 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Evaluation | $50K | $179 | $134.25 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Evaluation | $100K | $299 | $224.25 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Evaluation | $150K | $399 | $299.25 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Funded | $25K | $129 | $96.75 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| One Step Funded | $50K | $179 | $134.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| One Step Funded | $100K | $299 | $224.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| One Step Funded | $150K | $399 | $299.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| Instant | $25K | $349 | $261.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Instant | $50K | $549 | $411.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Instant | $100K | $899 | $674.25 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Instant | $150K | $1,249 | $936.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Flex Challenge | $50K | $240 | $180 | 25% off | PFDC1 | Flex evaluation and funded variant. |
+| Flex Challenge | $100K | $473 | $354.75 | 25% off | PFDC1 | Flex evaluation and funded variant. |
+| Flex Challenge | $150K | $833 | $624.75 | 25% off | PFDC1 | Flex evaluation and funded variant. |
 
 ### Finotive Futures evaluation rules by program
 

@@ -16,6 +16,29 @@ London-based Lux Trading Firm is profiled here with company information, contact
 - Firm overview page: https://propfirmdiscount.com/prop-firm/lux-trading-firm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/lux-trading-firm/ (markdown: https://propfirmdiscount.com/deals/lux-trading-firm/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Lux Trading Firm Ltd (United Kingdom); Lux Trading Firm ME L.L.C-FZ (Dubai, United Arab Emirates)
+- Founded year: Not Published
+- HQ country: United Kingdom; United Arab Emirates
+- Registered / HQ address: 128 City Road, London ECTV 2NX, United Kingdom; Office No.104 &105, Emaar Square, Building No.4, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Wise, PayPal
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): 3–5 business days (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @FirmLux (https://x.com/FirmLux) · Discord: https://discord.gg/jyv9aPANEX (https://discord.gg/jyv9aPANEX) · Telegram: @firmlux (https://t.me/firmlux) · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Lux Trading Firm challenge pricing & trading rules
 
 Compare every Lux Trading Firm challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/luxtradingfirm.
@@ -24,15 +47,15 @@ The pricing table covers 9 account options across Forex/CFD and Predictions mark
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Instant Funding | $100K | $299 | $209.30 | 30% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same nominal). |
-| Forex/CFD | Instant Funding | $400K | $699 | $489.30 | 30% off | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same nominal). |
-| Forex/CFD | Classic 1-Step | $100K | $199 | $139.30 | 30% off | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same nominal). |
-| Forex/CFD | Classic 1-Step | $400K | $449 | $314.30 | 30% off | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same nominal). |
-| Forex/CFD | Classic 1-Step | $1M | $999 | $699.30 | 30% off | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same nominal). |
-| Predictions | Prediction Markets | $5K | $45 | $31.50 | 30% off | No code required — discount via link | 1-Step Prediction Markets. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same numbers). |
-| Predictions | Prediction Markets | $10K | $85 | $59.50 | 30% off | No code required — discount via link | 1-Step Prediction Markets. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same numbers). |
-| Predictions | Prediction Markets | $20K | $170 | $119 | 30% off | No code required — discount via link | 1-Step Prediction Markets. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same numbers). |
-| Predictions | Prediction Markets | $50K | $350 | $245 | 30% off | No code required — discount via link | 1-Step Prediction Markets. No Activation Fee. One-Time Payment. Price in USD (GBP/EUR toggle, same numbers). |
+| Forex/CFD | Instant Funding | $100K | $299 | $209.30 | 30% off | No code required — discount via link | Instant Funding (INSTA). Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Forex/CFD | Instant Funding | $400K | $699 | $489.30 | 30% off | No code required — discount via link | Instant Funding (INSTA). Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Forex/CFD | Classic 1-Step | $100K | $199 | $139.30 | 30% off | No code required — discount via link | Classic 1-Step Evaluation. Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Forex/CFD | Classic 1-Step | $400K | $449 | $314.30 | 30% off | No code required — discount via link | Classic 1-Step Evaluation. Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Forex/CFD | Classic 1-Step | $1M | $999 | $699.30 | 30% off | No code required — discount via link | Classic 1-Step Evaluation. Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Predictions | Prediction Markets | $5K | $45 | $31.50 | 30% off | No code required — discount via link | 1-Step Prediction Markets. Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Predictions | Prediction Markets | $10K | $85 | $59.50 | 30% off | No code required — discount via link | 1-Step Prediction Markets. Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Predictions | Prediction Markets | $20K | $170 | $119 | 30% off | No code required — discount via link | 1-Step Prediction Markets. Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
+| Predictions | Prediction Markets | $50K | $350 | $245 | 30% off | No code required — discount via link | 1-Step Prediction Markets. Price shown in USD; GBP/EUR toggle uses the same nominal amount. |
 
 ### Lux Trading Firm evaluation rules by program
 

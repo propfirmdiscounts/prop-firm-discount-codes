@@ -1,13 +1,15 @@
 # Prop Firm Coupons & Promo Code Prop Firm Deals (2026)
 
-Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,357 offers from 139 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
+Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,359 offers from 139 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
 
-As of 2026-12-26, the biggest offers this month: 71% OFF with code UNWRAP71 at Alpha Funded, 60% OFF with code XMAS at Funding Your Trades, and 60% OFF with code XMAS at Tiger Funded.
+As of 2026-12-26, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 71% OFF with code UNWRAP71 at Alpha Funded, and 60% OFF with code XMAS at Funding Your Trades.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | 2026-12-29 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
+| 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% OFF | 2026-12-28 07:00 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
 | 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
 | 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | Limited time | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
 | 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% OFF | 2026-12-31 18:59 | No Code Required | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
@@ -36,8 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | Equity Edge | Equity Edge $100K Instant Account $65 Christmas | Only $65 | 2026-12-25 18:59 (ended) | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/ |
 | 2026-12-24 | Top One Trader | Top One Trader $12 Christmas Store Credit Discount Code | $12 Off | 2026-12-31 | - | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-12-dollar-christmas-store-credit/ |
 | 2026-12-24 | CoinProp | CoinProp Up to 25% Off Signature and Booster in December | 25% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/coinprop/coinprop-december-25-off-signature-booster/ |
-| 2026-12-24 | Equity Edge | Equity Edge Christmas 50% Off Accounts and Free Instant | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-50-off-free-instant/ |
-| 2026-12-24 | Phidias Propfirm | Phidias Propfirm Christmas Up to 80% Off 25K for $69 (code PFD) | 80% OFF | 2026-12-31 | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/ |
 
 ## About this archive
 

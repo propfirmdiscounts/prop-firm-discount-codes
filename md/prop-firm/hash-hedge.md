@@ -13,6 +13,29 @@ Hash Hedge is a proprietary trading firm offering Perps, Stocks funded evaluatio
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hash-hedge/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/hash-hedge/ (markdown: https://propfirmdiscount.com/deals/hash-hedge/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Empower Academy Limited (Platform Operator / Evaluation, UAE); FinSmart Solution Ltd. (Live Account access / Commercial Counterparty, Seychelles)
+- Founded year: Not Published
+- HQ country: United Arab Emirates; Seychelles (Live Account)
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT
+- Minimum payout: $1 USD
+- Payout processing time (published claim, not independently verified): Within 72 hours (business days only; homepage: within 3 business days) (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, North Korea, Syria, Yemen
+- Official social channels: X: @hash_hedge (https://x.com/hash_hedge) · Discord: https://discord.gg/5qG5Uf3fXw (https://discord.gg/5qG5Uf3fXw) · Telegram: @hhcomunity (https://t.me/hhcomunity) · Instagram: @hash_hedge (https://www.instagram.com/hash_hedge/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Hash Hedge challenge pricing & trading rules
 
 Compare every Hash Hedge challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hash-hedge.

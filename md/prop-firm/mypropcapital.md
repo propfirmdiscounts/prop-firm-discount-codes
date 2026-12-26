@@ -13,6 +13,29 @@ On-chain simulated evaluations define MyPropCapital, and this profile prices its
 - Firm overview page: https://propfirmdiscount.com/prop-firm/mypropcapital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/mypropcapital/ (markdown: https://propfirmdiscount.com/deals/mypropcapital/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: MyPropCapital Technology Limited
+- Founded year: 2026 (October 2026)
+- HQ country: Hong Kong
+- Registered / HQ address: Unit 909, Prosperity Millennia Plaza, 663 King's Road, Quarry Bay, Hong Kong
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT
+- Minimum payout: No minimum ($0)
+- Payout processing time (published claim, not independently verified): Instant — paid in seconds / to wallet the moment you sign (no review, no queue) (published claim — not independently verified)
+- Restricted countries: Belarus, Crimea, Cuba, Donetsk, Hong Kong, Iran, Luhansk, Myanmar, North Korea, Russia, Syria
+- Official social channels: X: @Mypropcapital (https://x.com/Mypropcapital) · Discord: https://discord.gg/EK2p7y7dY (https://discord.gg/EK2p7y7dY) · Telegram: @mypropcapitalcom (https://t.me/mypropcapitalcom) · Instagram: @mypropcapital (https://www.instagram.com/mypropcapital/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## MyPropCapital challenge pricing & trading rules
 
 Compare every MyPropCapital challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/mypropcapital.

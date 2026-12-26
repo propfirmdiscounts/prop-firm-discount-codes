@@ -13,6 +13,29 @@ FundedFXPro is aimed at manual Forex/CFD traders, and this profile sets out comp
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedfxpro/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedfxpro/ (markdown: https://propfirmdiscount.com/deals/fundedfxpro/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: 2025
+- HQ country: United Arab Emirates
+- Registered / HQ address: Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, VertexFX
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Wise, USDT (TRC20 / ERC20)
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): 24–48 hours (38 hours average) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FundedFXPro challenge pricing & trading rules
 
 Compare every FundedFXPro challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedfxpro.

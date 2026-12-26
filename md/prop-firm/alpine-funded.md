@@ -13,6 +13,29 @@ Swiss firm Alpine Funded prices its Forex/CFD range on a monthly subscription ba
 - Firm overview page: https://propfirmdiscount.com/prop-firm/alpine-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/alpine-funded/ (markdown: https://propfirmdiscount.com/deals/alpine-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Alpine Funded GmbH
+- Founded year: 2024
+- HQ country: Switzerland
+- Registered / HQ address: Sinserstrasse 67, 6330 Cham, Switzerland
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 hours on business days (goal); up to 48 hours in rare cases (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: https://discord.gg/baMQzyz6zN (https://discord.gg/baMQzyz6zN) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Alpine Funded challenge pricing & trading rules
 
 Compare every Alpine Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/alpinefunded.

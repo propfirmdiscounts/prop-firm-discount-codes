@@ -20,6 +20,13 @@ Perpetuals traders get a focused HyroTrader reference here: company information,
 - Risk details: • Firm warned on 2026-12-25 that a HYRO token is unauthorized and unofficial; the firm has issued no token — do not buy. • Hyro Protocol is a product, not a token; warning still standing as of 2026-12-26.
 - Primary risk source: https://x.com/hyrotrader_com/status/2136497986939031941
 - Risk last checked: 2026-12-26
+- Last official event date: 2026-12-25
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | HYRO token / Hyro Protocol | No warning issued | Firm warned the HYRO token is unauthorized/unofficial, the firm has not launched a token, do not buy; Hyro Protocol launched on Solana in the same period (not a token) | https://x.com/hyrotrader_com/status/2136497986939031941 |
 
 ## HyroTrader challenge pricing & trading rules
 

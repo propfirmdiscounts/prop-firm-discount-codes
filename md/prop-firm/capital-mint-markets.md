@@ -13,6 +13,29 @@ Capital Mint Markets is a proprietary trading firm offering Forex/CFD, Perps fun
 - Firm overview page: https://propfirmdiscount.com/prop-firm/capital-mint-markets/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/capital-mint-markets/ (markdown: https://propfirmdiscount.com/deals/capital-mint-markets/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FNX Capital FZCO (trading as Capital Mint Markets)
+- Founded year: 2026
+- HQ country: United Arab Emirates
+- Registered / HQ address: DSO IFZA, Dubai Silicon Oasis, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Match-Trader, Platform 5 (CFD), Cleo (Perps)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, Crypto, USDT (CFD), USDC (Perps)
+- Minimum payout: $100 (CFD); 1% of initial balance in new profit to trigger payout (Perps)
+- Payout processing time (published claim, not independently verified): Within 24 hours, Monday–Friday (CFD evaluation accounts); 24–48 business hours (CFD instant funded) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Burkina Faso, Central African Republic, Crimea (region of Ukraine), Cuba, Democratic Republic of the Congo, Ethiopia, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Mozambique, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Tanzania, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @CapitalMintMkt (https://x.com/CapitalMintMkt) · Discord: https://discord.gg/u2NjfzkwZ2 (https://discord.gg/u2NjfzkwZ2) · Telegram: @capitalmintmarkets (https://t.me/capitalmintmarkets) · Instagram: @capitalmint.markets (https://www.instagram.com/capitalmint.markets/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Capital Mint Markets challenge pricing & trading rules
 
 Compare every Capital Mint Markets challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/capital-mint-markets.

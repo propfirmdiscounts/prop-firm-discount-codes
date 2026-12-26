@@ -13,6 +13,11 @@ WFunded separates its SkillCheck evaluations into Standard and Expedited models,
 - Firm overview page: https://propfirmdiscount.com/prop-firm/wfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/wfunded/ (markdown: https://propfirmdiscount.com/deals/wfunded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## WFunded challenge pricing & trading rules
 
 Compare every WFunded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/wfunded.

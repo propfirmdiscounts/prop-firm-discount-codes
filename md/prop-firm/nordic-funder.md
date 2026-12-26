@@ -13,6 +13,11 @@ Nordic Funder runs one of the broader ranges here, spanning Forex/CFD, crypto an
 - Firm overview page: https://propfirmdiscount.com/prop-firm/nordic-funder/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/nordic-funder/ (markdown: https://propfirmdiscount.com/deals/nordic-funder/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Nordic Funder challenge pricing & trading rules
 
 Compare every Nordic Funder challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/nordicfunder.

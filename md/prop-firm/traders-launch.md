@@ -15,6 +15,29 @@ Traders Launch runs one-step evaluations for futures and crypto, presented here 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/traders-launch/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/traders-launch/ (markdown: https://propfirmdiscount.com/deals/traders-launch/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Traders Launch LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 1700 Market Street, Suite 1005, Philadelphia, PA 19103
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Quantower, Volumetrica, Hyperprop, DeepChart, Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, ACH
+- Minimum payout: $200
+- Payout processing time (published claim, not independently verified): Answer within up to 2 business days of request; payment started within up to 2 business days of approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Guinea, Haiti, Iran, Iraq, Libya, Luhansk, Mali, Myanmar, North Korea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen
+- Official social channels: X: @tradersLaunch (https://x.com/tradersLaunch) · Discord: https://discord.gg/DxWtDcnwbQ (https://discord.gg/DxWtDcnwbQ) · Telegram: not found on official site · Instagram: @traderslaunch (https://www.instagram.com/traderslaunch/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Traders Launch challenge pricing & trading rules
 
 Compare every Traders Launch challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/traderslaunch.

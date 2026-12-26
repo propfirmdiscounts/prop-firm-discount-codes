@@ -23,6 +23,11 @@ This QT Futures profile records a closed futures programme that is no longer acc
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/qt-futures/ (markdown: https://propfirmdiscount.com/deals/qt-futures/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## QT Futures active promotions & deal ledger
 
 - Evergreen standing code: **PFDDEAL** (50% off) — claim at https://propfirmdiscount.com/go/qtfunded

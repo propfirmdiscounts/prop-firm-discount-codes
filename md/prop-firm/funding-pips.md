@@ -34,6 +34,20 @@ Route-by-route comparison suits FundingPips, so this profile sets company inform
 - Official social channels: X: @fundingpips (https://x.com/fundingpips) · Discord: https://discord.gg/fundingpips (https://discord.gg/fundingpips) · Telegram: not found on official site · Instagram: @fundingpips (https://www.instagram.com/fundingpips/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-15
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | LABS EXP 003 Batch 2 programme | — | $99/$25K one-step, target 6%, DLL 1%, static max loss 3%, split 80%, unlimited daily rewards, no buffer/trailing/consistency | https://x.com/fundingpips/status/2132843936783933885 |
+| 2026-12-12 | Consistency score | Reset after reward | No reset after reward (On Demand 100% cap 35%, Zero 15%; 7 profitable days still reset) | https://help.fundingpips.com/en/articles/34501809112081 |
+| 2026-12-09 | Lite programmes + Striking System On Demand | 1 Step Lite and 2 Step Lite on sale; Striking warning 1 recorded, breach only at warning 4 | 1 Step Lite + 2 Step Lite removed (existing accounts keep their rules); Striking warning 1 halves the split, warning 2 leaves 20%, warning 3 breaches and closes the account, no reset | https://help.fundingpips.com/en/articles/48982278587665 |
+
 ## FundingPips challenge pricing & trading rules
 
 Compare every FundingPips challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundingpips.
@@ -42,35 +56,35 @@ The pricing table covers 29 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Zero | $5K | $60 | $46.80 | 22% off | No code required — discount via link | One-Time Payment. Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; reward on demand at 1% profit. |
-| Zero | $10K | $88 | $68.64 | 22% off | No code required — discount via link | One-Time Payment. Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; reward on demand at 1% profit. |
-| Zero | $25K | $188 | $146.64 | 22% off | No code required — discount via link | One-Time Payment. Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; reward on demand at 1% profit. |
-| Zero | $50K | $244 | $190.32 | 22% off | No code required — discount via link | One-Time Payment. Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; reward on demand at 1% profit. |
-| Zero | $100K | $444 | $346.32 | 22% off | No code required — discount via link | One-Time Payment. Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; reward on demand at 1% profit. |
-| Zero | $200K | $888 | $692.64 | 22% off | No code required — discount via link | One-Time Payment. Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; reward on demand at 1% profit. |
-| 1 Step Flex | $5K | $74 | $57.72 | 22% off | No code required — discount via link | 3% Daily Loss variant. One-Time Payment |
-| 1 Step Flex | $10K | $111 | $86.58 | 22% off | No code required — discount via link | 3% Daily Loss variant. One-Time Payment |
-| 1 Step Flex | $25K | $255 | $198.90 | 22% off | No code required — discount via link | 3% Daily Loss variant. One-Time Payment |
-| 1 Step Flex | $50K | $353 | $275.34 | 22% off | No code required — discount via link | 3% Daily Loss variant. One-Time Payment |
-| 1 Step Flex | $100K | $666 | $519.48 | 22% off | No code required — discount via link | 3% Daily Loss variant. One-Time Payment |
-| 1 Step Labs001 | $100K | $99 | $77.22 | 22% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| 2 Step Standard | $5K | $39 | $30.42 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Standard | $10K | $72 | $56.16 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Standard | $25K | $195 | $152.10 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Standard | $50K | $349 | $272.22 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Standard | $100K | $652 | $508.56 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Pro | $5K | $29 | $22.62 | 22% off | No code required — discount via link | Weekly 80% variant. One-Time Payment |
-| 2 Step Pro | $10K | $55 | $42.90 | 22% off | No code required — discount via link | Weekly 80% variant. One-Time Payment |
-| 2 Step Pro | $25K | $145 | $113.10 | 22% off | No code required — discount via link | Weekly 80% variant. One-Time Payment |
-| 2 Step Pro | $50K | $249 | $194.22 | 22% off | No code required — discount via link | Weekly 80% variant. One-Time Payment |
-| 2 Step Pro | $100K | $466 | $363.48 | 22% off | No code required — discount via link | Weekly 80% variant. One-Time Payment |
-| 2 Step Pro | $200K | $919 | $716.82 | 22% off | No code required — discount via link | Weekly 80% variant. One-Time Payment |
-| 2 Step Flex | $5K | $35 | $27.30 | 22% off | No code required — discount via link | Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Flex | $10K | $64 | $49.92 | 22% off | No code required — discount via link | Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Flex | $25K | $175 | $136.50 | 22% off | No code required — discount via link | Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Flex | $50K | $299 | $233.22 | 22% off | No code required — discount via link | Bi-weekly 80% variant. One-Time Payment |
-| 2 Step Flex | $100K | $555 | $432.90 | 22% off | No code required — discount via link | Bi-weekly 80% variant. One-Time Payment |
-| 1 Step Infinity | $25K | $99 | $77.22 | 22% off | No code required — discount via link | Labs EXP 003 Batch 2. Limited experiment. |
+| Zero | $5K | $60 | $46.80 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $10K | $88 | $68.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $25K | $188 | $146.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $50K | $244 | $190.32 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $100K | $444 | $346.32 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $200K | $888 | $692.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| 1 Step Flex | $5K | $74 | $57.72 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $10K | $111 | $86.58 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $25K | $255 | $198.90 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $50K | $353 | $275.34 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $100K | $666 | $519.48 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Labs001 | $100K | $99 | $77.22 | 22% off | No code required — discount via link | Daily reward cycle at 85% split. |
+| 2 Step Standard | $5K | $39 | $30.42 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $10K | $72 | $56.16 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $25K | $195 | $152.10 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $50K | $349 | $272.22 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $100K | $652 | $508.56 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Pro | $5K | $29 | $22.62 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $10K | $55 | $42.90 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $25K | $145 | $113.10 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $50K | $249 | $194.22 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $100K | $466 | $363.48 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $200K | $919 | $716.82 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Flex | $5K | $35 | $27.30 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $10K | $64 | $49.92 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $25K | $175 | $136.50 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $50K | $299 | $233.22 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $100K | $555 | $432.90 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 1 Step Infinity | $25K | $99 | $77.22 | 22% off | No code required — discount via link | Labs EXP 003 Batch 2. Limited experiment; not shown in the official price table. |
 
 ### FundingPips evaluation rules by program
 

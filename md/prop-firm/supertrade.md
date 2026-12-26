@@ -12,6 +12,11 @@ Company information, contact details and trader reviews for SuperTrade are gathe
 - Firm overview page: https://propfirmdiscount.com/prop-firm/supertrade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/supertrade/ (markdown: https://propfirmdiscount.com/deals/supertrade/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## SuperTrade active promotions & deal ledger
 
 - Full SuperTrade campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/supertrade/ (markdown mirror: https://propfirmdiscount.com/deals/supertrade/md)

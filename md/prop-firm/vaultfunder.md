@@ -16,6 +16,14 @@ VaultFunder has ceased operations and is permanently closed, so this profile pre
 - Firm overview page: https://propfirmdiscount.com/prop-firm/vaultfunder/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/vaultfunder/ (markdown: https://propfirmdiscount.com/deals/vaultfunder/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Permanently closed and will not reopen; active accounts refunded (industry tracker quoting an official notice, unverified).
+- Primary risk source: https://propdesknews.com/graveyard/
+- Risk last checked: 2026-12-26
+
 ## VaultFunder active promotions & deal ledger
 
 - Full VaultFunder campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/vaultfunder/ (markdown mirror: https://propfirmdiscount.com/deals/vaultfunder/md)

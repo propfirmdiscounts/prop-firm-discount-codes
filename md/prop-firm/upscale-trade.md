@@ -13,6 +13,11 @@ Upscale Trade spans Forex/CFD and perpetuals with Classic, All markets and Crypt
 - Firm overview page: https://propfirmdiscount.com/prop-firm/upscale-trade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/upscale-trade/ (markdown: https://propfirmdiscount.com/deals/upscale-trade/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Upscale Trade challenge pricing & trading rules
 
 Compare every Upscale Trade challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/upscale-trade.

@@ -13,6 +13,29 @@ Axion Funded offers 1-Step, 2-Step and Instant evaluations across forex, indices
 - Firm overview page: https://propfirmdiscount.com/prop-firm/axion-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/axion-funded/ (markdown: https://propfirmdiscount.com/deals/axion-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Rocksby Ltd
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, TradeLocker
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): 24–48 hours (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: https://discord.gg/axionfunded (https://discord.gg/axionfunded) · Telegram: not found on official site · Instagram: @axionfunded (https://www.instagram.com/axionfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Axion Funded challenge pricing & trading rules
 
 Compare every Axion Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/axion-funded.

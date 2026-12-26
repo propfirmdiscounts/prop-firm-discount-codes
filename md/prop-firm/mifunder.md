@@ -12,6 +12,11 @@ Reset add-ons in both the evaluation and funded phases distinguish MiFunder, who
 - Firm overview page: https://propfirmdiscount.com/prop-firm/mifunder/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/mifunder/ (markdown: https://propfirmdiscount.com/deals/mifunder/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## MiFunder active promotions & deal ledger
 
 - Full MiFunder campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/mifunder/ (markdown mirror: https://propfirmdiscount.com/deals/mifunder/md)

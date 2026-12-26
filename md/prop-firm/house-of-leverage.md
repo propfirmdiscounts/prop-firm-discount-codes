@@ -12,6 +12,11 @@ This House Of Leverage profile gathers the company information, contact details 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/house-of-leverage/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/house-of-leverage/ (markdown: https://propfirmdiscount.com/deals/house-of-leverage/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## House Of Leverage active promotions & deal ledger
 
 - Full House Of Leverage campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/house-of-leverage/ (markdown mirror: https://propfirmdiscount.com/deals/house-of-leverage/md)

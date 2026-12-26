@@ -16,6 +16,11 @@ PropShopTrader covers futures, stocks, Forex/CFD and prediction markets, and thi
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propshoptrader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propshoptrader/ (markdown: https://propfirmdiscount.com/deals/propshoptrader/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## PropShopTrader challenge pricing & trading rules
 
 Compare every PropShopTrader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/propshoptrader.

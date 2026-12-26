@@ -13,6 +13,11 @@ Perpetuals traders can compare Mubite's full ladder on this profile, from One-St
 - Firm overview page: https://propfirmdiscount.com/prop-firm/mubite/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/mubite/ (markdown: https://propfirmdiscount.com/deals/mubite/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Mubite challenge pricing & trading rules
 
 Compare every Mubite challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/mubite.

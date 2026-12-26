@@ -12,6 +12,11 @@ Readers checking Innovated Funded will find company information, contact details
 - Firm overview page: https://propfirmdiscount.com/prop-firm/innovated-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/innovated-funded/ (markdown: https://propfirmdiscount.com/deals/innovated-funded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Innovated Funded active promotions & deal ledger
 
 - Full Innovated Funded campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/innovated-funded/ (markdown mirror: https://propfirmdiscount.com/deals/innovated-funded/md)

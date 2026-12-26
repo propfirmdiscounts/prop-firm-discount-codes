@@ -20,6 +20,29 @@ This Forexive page sets out the firm behind the accounts first, with company inf
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/forexive/ (markdown: https://propfirmdiscount.com/deals/forexive/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FOREXIVE LTD
+- Founded year: 2024
+- HQ country: United Kingdom
+- Registered / HQ address: 86-90 Paul Street, London, EC2A 4NE, United Kingdom
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Platform 5
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @forexive (https://x.com/forexive) · Discord: https://discord.gg/8QdJc2pE (https://discord.gg/8QdJc2pE) · Telegram: not found on official site · Instagram: @forexive (https://www.instagram.com/forexive/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Forexive challenge pricing & trading rules
 
 The Forexive discount code WHCTXQHRIG offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/forexive.

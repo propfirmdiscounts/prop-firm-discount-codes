@@ -12,6 +12,11 @@ This Levels Funding profile collects company information, contact details and tr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/levels-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/levels-funding/ (markdown: https://propfirmdiscount.com/deals/levels-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Levels Funding active promotions & deal ledger
 
 - Full Levels Funding campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/levels-funding/ (markdown mirror: https://propfirmdiscount.com/deals/levels-funding/md)

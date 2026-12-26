@@ -20,6 +20,29 @@ CoinProp is a modern prop firm built for crypto traders. Trade in realistic simu
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/coinprop/ (markdown: https://propfirmdiscount.com/deals/coinprop/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: CoinProp Ltd. (simulated programs, Saint Lucia); Barefoot Enterprises Ltd. d/b/a Afra Digital (platform/trademark, Canada)
+- Founded year: Not Published
+- HQ country: Saint Lucia; Canada
+- Registered / HQ address: Suite 9, 2nd Floor, Gablewoods Complex, Sunny Acres, Castries, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: CPX
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC (Arbitrum / Ethereum)
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Usually within 1 hour after 00:00 UTC processing (never more than 1 business day) (published claim — not independently verified)
+- Restricted countries: Belarus, Crimea, Cuba, Donetsk, Iran, Kherson, Luhansk, North Korea, Russia, Zaporizhzhia
+- Official social channels: X: @coinprop_io (https://x.com/coinprop_io) · Discord: https://discord.gg/e2xtUjAKDm (https://discord.gg/e2xtUjAKDm) · Telegram: not found on official site · Instagram: @coinprop.io (https://www.instagram.com/coinprop.io/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## CoinProp challenge pricing & trading rules
 
 The CoinProp discount code PFD offers 15% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/coinprop.

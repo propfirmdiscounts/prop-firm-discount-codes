@@ -13,6 +13,29 @@ Coinhub Funded is the crypto-native prop arm of the Coinhub brand, offering 2-St
 - Firm overview page: https://propfirmdiscount.com/prop-firm/coinhub-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/coinhub-funded/ (markdown: https://propfirmdiscount.com/deals/coinhub-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Block Entertainment Operating LLC dba Coinhub Funded
+- Founded year: 2026 (Coinhub parent 2019)
+- HQ country: Saint Kitts and Nevis
+- Registered / HQ address: Hunkins Waterfront Plaza, Suite 556, Main Street, Charlestown, Nevis, West Indies
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT (ERC-20 / TRC-20 / BEP-20), Cash at Coinhub ATMs
+- Minimum payout: 1% of initial account balance
+- Payout processing time (published claim, not independently verified): 1–3 business days after approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, China, Cuba, Democratic Republic of the Congo, Eritrea, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @coinhubfunded (https://x.com/coinhubfunded) · Discord: https://discord.gg/coinhubfunded (https://discord.gg/coinhubfunded) · Telegram: not found on official site · Instagram: @coinhubfunded (https://www.instagram.com/coinhubfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Coinhub Funded challenge pricing & trading rules
 
 Compare every Coinhub Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/coinhub-funded.

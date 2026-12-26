@@ -13,6 +13,29 @@ Clickfunded is a proprietary trading firm offering Forex/CFD funded evaluation p
 - Firm overview page: https://propfirmdiscount.com/prop-firm/clickfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/clickfunded/ (markdown: https://propfirmdiscount.com/deals/clickfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Nemesis Creations - FZCO
+- Founded year: 2026
+- HQ country: United Arab Emirates
+- Registered / HQ address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradeLocker, TradingView, Platform 5
+- Platform geo-restrictions (firm-stated): TradeLocker stated to allow USA residents (FAQ); no explicit Platform 5 country block stated
+- Payout methods: Rise
+- Minimum payout: $100 (funded accounts) / $500 (Instant Funded)
+- Payout processing time (published claim, not independently verified): Within 24 hours (FAQ reward cycle claim); Terms: processed within 1-2 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Antarctica, Balkans, Belarus, Burundi, Central African Republic, Comoros Islands, Crimea, Cuba, Darfur, Democratic Republic of the Congo, Donetsk, Equatorial Guinea, Eritrea, Ethiopia, Guinea, Haiti, Iran (Islamic Republic), Iraq, Lebanon, Libya, Luhansk, Mali, Myanmar, Nicaragua, North Korea, North Sudan, Puerto Rico, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Tajikistan, Turkmenistan, Ukraine, United States (Live only), United States Virgin Islands, Venezuela (RB), West Bank and Gaza (Palestine), Yemen (Republic), Zimbabwe
+- Official social channels: X: @clickfundedcom (https://x.com/clickfundedcom) · Discord: https://discord.gg/xvxVzP3VVJ (https://discord.gg/xvxVzP3VVJ) · Telegram: @clickfunded (https://t.me/clickfunded) · Instagram: @clickfunded (https://www.instagram.com/clickfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Clickfunded challenge pricing & trading rules
 
 Compare every Clickfunded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/clickfunded.

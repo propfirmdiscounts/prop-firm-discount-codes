@@ -13,6 +13,11 @@ Instant-funded accounts define Hydra Funding across Forex/CFD, crypto and future
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hydra-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/hydra-funding/ (markdown: https://propfirmdiscount.com/deals/hydra-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Hydra Funding challenge pricing & trading rules
 
 Compare every Hydra Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hydrafunding.

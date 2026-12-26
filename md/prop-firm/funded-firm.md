@@ -13,6 +13,29 @@ Funded Firm offers four ways into a Forex/CFD account, all set out here with com
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funded-firm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-firm/ (markdown: https://propfirmdiscount.com/deals/funded-firm/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FundedFirm LTD
+- Founded year: 2023
+- HQ country: Saint Lucia
+- Registered / HQ address: Unit 1, La Place Creole Building, Rodney Bay, Gros-Islet, Saint Lucia, LC01 601
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire
+- Minimum payout: 1% net profit on live account size (every account; Instant Daily: before split, no $ floor stated)
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, Iraq, Myanmar, North Korea, Russia, Sudan, United Arab Emirates, United States
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: @fundedfirm (https://t.me/fundedfirm) · Instagram: @best.propfirm (https://www.instagram.com/best.propfirm/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Funded Firm challenge pricing & trading rules
 
 Compare every Funded Firm challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedfirm.

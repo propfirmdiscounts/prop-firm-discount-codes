@@ -12,6 +12,11 @@ Ultimate Traders is recorded here through company information, contact details a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ultimate-traders/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ultimate-traders/ (markdown: https://propfirmdiscount.com/deals/ultimate-traders/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Ultimate Traders active promotions & deal ledger
 
 - Full Ultimate Traders campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ultimate-traders/ (markdown mirror: https://propfirmdiscount.com/deals/ultimate-traders/md)

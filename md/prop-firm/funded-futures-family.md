@@ -17,6 +17,36 @@ Funded Futures Family, now operating as Funded Family One, is profiled here with
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funded-futures-family/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-futures-family/ (markdown: https://propfirmdiscount.com/deals/funded-futures-family/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Funded Futures Family LLC (dba Funded Family One)
+- Founded year: 2024
+- HQ country: United States
+- Registered / HQ address: 28780 Single Oak Drive, Suite 160, Temecula, CA 92590, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, TruTik, WealthCharts
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Rise
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Most requests reviewed same day; payment usually within 1 business day after approval (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @fundedfamilyone (https://x.com/fundedfamilyone) · Discord: https://discord.gg/fundedfamilyone (https://discord.gg/fundedfamilyone) · Telegram: not found on official site · Instagram: @fundedfamilyone (https://www.instagram.com/fundedfamilyone/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-21
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | Firm name + S2F Cashout programme | Funded Futures Family, no Cashout programme | Display name changed to Funded Family One; S2F Cashout 50K $59 one-time straight-to-funded, max DD $2,000 intraday trailing, soft DLL $1,000, buffer $2,100, payout $500–$750 first then up to $1,000, split 90/10 | https://intercom.help/funded-futures-family/en/articles/19220127-cashout-plan-overview |
+
 ## Funded Futures Family challenge pricing & trading rules
 
 Compare every Funded Futures Family challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedfuturesfamily.
@@ -25,26 +55,26 @@ The pricing table covers 24 account options across Futures and Perps markets. Pr
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Futures | Velocity | $25K | $179 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default). · Monthly payment. No Activation Fee. TruTik platform (official default). |
-| Futures | Velocity | $50K | $265 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default). · Monthly payment. No Activation Fee. TruTik platform (official default). |
-| Futures | Velocity | $100K | $475 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default). · Monthly payment. No Activation Fee. TruTik platform (official default). |
-| Futures | Velocity | $150K | $675 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default). · Monthly payment. No Activation Fee. TruTik platform (official default). |
-| Futures | Prime | $25K | $144 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). |
-| Futures | Prime | $50K | $204 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). |
-| Futures | Prime | $100K | $319 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). |
-| Futures | Prime | $150K | $425 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); Max version (official default). |
-| Futures | Premier+ | $25K | $119 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). |
-| Futures | Premier+ | $50K | $159 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). |
-| Futures | Premier+ | $100K | $249 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). |
-| Futures | Premier+ | $150K | $459 | - | - | No code required — discount via link | Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). · Monthly payment. No Activation Fee. TruTik platform (official default); EOD version (official default). |
-| Futures | RAW | $50K | $149 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default). · One-Time Payment. No Activation Fee. TruTik platform (official default). |
-| Futures | S2F Payday | $50K | $699.99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default). · One-Time Payment. No Activation Fee. TruTik platform (official default). |
-| Futures | S2F | $25K | $329 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. · One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. |
-| Futures | S2F | $50K | $489 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. · One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. |
-| Futures | S2F | $100K | $629 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. · One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. |
-| Futures | S2F | $150K | $749 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. · One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. |
-| Futures | Sniper | $25K | $69.99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. · One-Time Payment. No Activation Fee. TruTik platform (official default); Labs plan. |
-| Futures | S2F Cashout | $50K | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. TruTik platform (official default). No evaluation - funded from day one. $50K only · Platform fee: WealthCharts $26/mo, Tradovate $39/mo, TruTik free (one fee per user, not per account). · One-Time Payment. No Activation Fee. TruTik platform (official default) · Platform fee: WealthCharts $26/mo, Tradovate $39/mo, TruTik free (one fee per user, not per account). |
+| Futures | Velocity | $25K | $179 | - | - | No code required — discount via link | TruTik platform (official default). · TruTik platform (official default). |
+| Futures | Velocity | $50K | $265 | - | - | No code required — discount via link | TruTik platform (official default). · TruTik platform (official default). |
+| Futures | Velocity | $100K | $475 | - | - | No code required — discount via link | TruTik platform (official default). · TruTik platform (official default). |
+| Futures | Velocity | $150K | $675 | - | - | No code required — discount via link | TruTik platform (official default). · TruTik platform (official default). |
+| Futures | Prime | $25K | $144 | - | - | No code required — discount via link | TruTik platform (official default); Max version. · TruTik platform (official default); Max version. |
+| Futures | Prime | $50K | $204 | - | - | No code required — discount via link | TruTik platform (official default); Max version. · TruTik platform (official default); Max version. |
+| Futures | Prime | $100K | $319 | - | - | No code required — discount via link | TruTik platform (official default); Max version. · TruTik platform (official default); Max version. |
+| Futures | Prime | $150K | $425 | - | - | No code required — discount via link | TruTik platform (official default); Max version. · TruTik platform (official default); Max version. |
+| Futures | Premier+ | $25K | $119 | - | - | No code required — discount via link | TruTik platform (official default); EOD version (official default). · TruTik platform (official default); EOD version (official default). |
+| Futures | Premier+ | $50K | $159 | - | - | No code required — discount via link | TruTik platform (official default); EOD version (official default). · TruTik platform (official default); EOD version (official default). |
+| Futures | Premier+ | $100K | $249 | - | - | No code required — discount via link | TruTik platform (official default); EOD version (official default). · TruTik platform (official default); EOD version (official default). |
+| Futures | Premier+ | $150K | $459 | - | - | No code required — discount via link | TruTik platform (official default); EOD version (official default). · TruTik platform (official default); EOD version (official default). |
+| Futures | RAW | $50K | $149 | - | - | No code required — discount via link | TruTik platform (official default). · TruTik platform (official default). |
+| Futures | S2F Payday | $50K | $699.99 | - | - | No code required — discount via link | TruTik platform (official default). · TruTik platform (official default). |
+| Futures | S2F | $25K | $329 | - | - | No code required — discount via link | TruTik platform (official default); Labs plan. · TruTik platform (official default); Labs plan. |
+| Futures | S2F | $50K | $489 | - | - | No code required — discount via link | TruTik platform (official default); Labs plan. · TruTik platform (official default); Labs plan. |
+| Futures | S2F | $100K | $629 | - | - | No code required — discount via link | TruTik platform (official default); Labs plan. · TruTik platform (official default); Labs plan. |
+| Futures | S2F | $150K | $749 | - | - | No code required — discount via link | TruTik platform (official default); Labs plan. · TruTik platform (official default); Labs plan. |
+| Futures | Sniper | $25K | $69.99 | - | - | No code required — discount via link | TruTik platform (official default); Labs plan. · TruTik platform (official default); Labs plan. |
+| Futures | S2F Cashout | $50K | $59 | - | - | No code required — discount via link | TruTik platform (official default); Labs plan. · TruTik platform (official default); Labs plan. |
 | Perps | Evaluation | $5K | $43 | - | - | No code required — discount via link | One-Time Payment. Default variant: 10% profit target, 5% max loss, 80% profit split. · One-Time Payment. Default variant: 10% profit target, 5% max loss, 80% profit split. |
 | Perps | Evaluation | $10K | $82 | - | - | No code required — discount via link | One-Time Payment. Default variant: 10% profit target, 5% max loss, 80% profit split. · One-Time Payment. Default variant: 10% profit target, 5% max loss, 80% profit split. |
 | Perps | Evaluation | $25K | $207 | - | - | No code required — discount via link | One-Time Payment. Default variant: 10% profit target, 5% max loss, 80% profit split. · One-Time Payment. Default variant: 10% profit target, 5% max loss, 80% profit split. |

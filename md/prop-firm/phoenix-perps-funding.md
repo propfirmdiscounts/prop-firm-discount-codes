@@ -19,6 +19,29 @@ Perpetuals traders can use this Phoenix Perpetuals profile to compare its three 
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/phoenix-perps-funding/ (markdown: https://propfirmdiscount.com/deals/phoenix-perps-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Phoenix Perpetuals SAS
+- Founded year: Not Published
+- HQ country: France
+- Registered / HQ address: 229 rue Saint-Honoré, 75001 Paris, France
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Quantower, Odin, Thor, API
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Store credit
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Afghanistan, Belarus, Canada, Central African Republic, China, Cuba, Democratic Republic of the Congo, Ethiopia, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Yemen
+- Official social channels: X: not found on official site · Discord: https://discord.gg/J3mJGkwE4J (https://discord.gg/J3mJGkwE4J) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Phoenix Perpetuals challenge pricing & trading rules
 
 The Phoenix Perpetuals discount code PFD offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/phoenixperpsfunding.

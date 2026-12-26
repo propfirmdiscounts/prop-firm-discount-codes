@@ -20,6 +20,29 @@ Dominion Funding is presented here with company information, contact details and
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/dominion-funding/ (markdown: https://propfirmdiscount.com/deals/dominion-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Dominion Funding LTD (simulated trading services, Saint Lucia); DOMINION F&D – FZCO (operator/affiliates, UAE law)
+- Founded year: Not Published
+- HQ country: Saint Lucia; United Arab Emirates
+- Registered / HQ address: Ground Floor, Rodney Court Building, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, TradeHawk
+- Platform geo-restrictions (firm-stated): MT5 and cTrader unavailable to U.S. users (firm-stated; MT5 not intended for US citizens/residents)
+- Payout methods: Rise, Crypto, Dominion Markets Account Transfer
+- Minimum payout: No minimum (general); $35 USD (Freehand only)
+- Payout processing time (published claim, not independently verified): Within 48 hours (published claim — not independently verified)
+- Restricted countries: Afghanistan, Barbados, Central African Republic, Cuba, Democratic Republic of the Congo, Guinea-Bissau, Iran, Iraq, Libya, Mali, Myanmar, North Korea, Republic of the Congo, South Sudan, Sudan, Syria, United Arab Emirates, United States, Venezuela, Yemen
+- Official social channels: X: @dominionfunding (https://x.com/dominionfunding) · Discord: https://discord.gg/KfgwG7kEkE (https://discord.gg/KfgwG7kEkE) · Telegram: not found on official site · Instagram: @dominionfundingofficial (https://www.instagram.com/dominionfundingofficial/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Dominion Funding challenge pricing & trading rules
 
 The Dominion Funding discount code PFD5PC offers 5% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/dominionfunding.

@@ -38,6 +38,11 @@ TradingView-based trading is the hook at ThinkCapital, and this profile pairs co
 - Official social channels: X: @thinkcapitalcom (https://x.com/thinkcapitalcom) · Discord: https://discord.gg/GAapJj5yZf (https://discord.gg/GAapJj5yZf) · Telegram: @thinkcapitalcom (https://t.me/thinkcapitalcom) · Instagram: @thinkcapitalfirm (https://www.instagram.com/thinkcapitalfirm/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## ThinkCapital challenge pricing & trading rules
 
 The ThinkCapital discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/thinkcapital.
@@ -46,32 +51,32 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| LIGHTNING | $5K | $59 | $53.10 | 10% off | PFD | One Step Challenge |
-| LIGHTNING | $10K | $99 | $89.10 | 10% off | PFD | One Step Challenge |
-| LIGHTNING | $25K | $199 | $179.10 | 10% off | PFD | One Step Challenge |
-| LIGHTNING | $50K | $299 | $269.10 | 10% off | PFD | One Step Challenge |
-| LIGHTNING | $100K | $499 | $449.10 | 10% off | PFD | One Step Challenge |
-| DUAL STEP | $5K | $59 | $53.10 | 10% off | PFD | Two Step Challenge. Prices shown for the Intraday option. |
-| DUAL STEP | $10K | $99 | $89.10 | 10% off | PFD | Two Step Challenge. Prices shown for the Intraday option. |
-| DUAL STEP | $25K | $199 | $179.10 | 10% off | PFD | Two Step Challenge. Prices shown for the Intraday option. |
-| DUAL STEP | $50K | $299 | $269.10 | 10% off | PFD | Two Step Challenge. Prices shown for the Intraday option. |
-| DUAL STEP | $100K | $499 | $449.10 | 10% off | PFD | Two Step Challenge. Prices shown for the Intraday option. |
-| NEXUS | $5K | $39 | $35.10 | 10% off | PFD | Three Step Challenge |
-| NEXUS | $10K | $79 | $71.10 | 10% off | PFD | Three Step Challenge |
-| NEXUS | $25K | $139 | $125.10 | 10% off | PFD | Three Step Challenge |
-| NEXUS | $50K | $199 | $179.10 | 10% off | PFD | Three Step Challenge |
-| NEXUS | $100K | $349 | $314.10 | 10% off | PFD | Three Step Challenge |
-| BOLT | $2.5K | $39 | $35.10 | 10% off | PFD | Instant Funding. Prices shown for the Bolt option. |
-| BOLT | $5K | $71 | $63.90 | 10% off | PFD | Instant Funding. Prices shown for the Bolt option. |
-| BOLT | $10K | $127 | $114.30 | 10% off | PFD | Instant Funding. Prices shown for the Bolt option. |
-| BOLT | $25K | $279 | $251.10 | 10% off | PFD | Instant Funding. Prices shown for the Bolt option. |
-| BOLT | $50K | $479 | $431.10 | 10% off | PFD | Instant Funding. Prices shown for the Bolt option. |
-| BOLT | $100K | $899 | $809.10 | 10% off | PFD | Instant Funding. Prices shown for the Bolt option. |
-| BOLT FLEX | $2.5K | $59 | $29.50 | 50% off | PFD | Instant Funding. Prices shown for the Bolt Flex option. |
-| BOLT FLEX | $5K | $107 | $53.50 | 50% off | PFD | Instant Funding. Prices shown for the Bolt Flex option. |
-| BOLT FLEX | $10K | $191 | $95.50 | 50% off | PFD | Instant Funding. Prices shown for the Bolt Flex option. |
-| BOLT FLEX | $25K | $419 | $209.50 | 50% off | PFD | Instant Funding. Prices shown for the Bolt Flex option. |
-| BOLT FLEX | $50K | $719 | $359.50 | 50% off | PFD | Instant Funding. Prices shown for the Bolt Flex option. |
+| LIGHTNING | $5K | $59 | $29.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $10K | $99 | $49.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $25K | $199 | $99.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $50K | $299 | $149.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $100K | $499 | $249.50 | 50% off | PFD | One Step Challenge |
+| DUAL STEP | $5K | $59 | $29.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $10K | $99 | $49.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $25K | $199 | $99.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $50K | $299 | $149.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $100K | $499 | $249.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| NEXUS | $5K | $39 | $19.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $10K | $79 | $39.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $25K | $139 | $69.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $50K | $199 | $99.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $100K | $349 | $174.50 | 50% off | PFD | Three Step Challenge |
+| BOLT | $2.5K | $39 | $19.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $5K | $71 | $35.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $10K | $127 | $63.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $25K | $279 | $139.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $50K | $479 | $239.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $100K | $899 | $449.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT FLEX | $2.5K | $59 | $29.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $5K | $107 | $53.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $10K | $191 | $95.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $25K | $419 | $209.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $50K | $719 | $359.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
 
 ### ThinkCapital evaluation rules by program
 

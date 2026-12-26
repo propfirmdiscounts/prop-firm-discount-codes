@@ -16,6 +16,29 @@ BluSky Trading's futures range is profiled here through company information, con
 - Firm overview page: https://propfirmdiscount.com/prop-firm/blusky-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/blusky-trading/ (markdown: https://propfirmdiscount.com/deals/blusky-trading/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: BluSky Trading Company, LLC dba BluSky.pro
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 7901 4th St N Ste 300, St. Petersburg, FL 33702, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Rithmic, Quantower, Volumetrica, Sierra Chart, ATAS, Bookmap, TradeSea, R\|Trader Pro, MotiveWave, Jigsaw, ONYX, BlackArrow, Tickblaze, WealthCharts
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Gusto
+- Minimum payout: $250
+- Payout processing time (published claim, not independently verified): Same business day if requested before 11:00 AM ET Mon–Fri (after 11:00 AM ET: next business day); transfer 1–3 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Angola, Antarctica, Bahamas, Barbados, Belarus, Bonaire, Bosnia and Herzegovina, Botswana, Burkina Faso, Burundi, Cameroon, Cayman Islands, Central African Republic, Chad, Croatia, Cuba, Curaçao, Côte d'Ivoire, Djibouti, Ecuador, Ethiopia, Ghana, Gibraltar, Guinea-Bissau, Guyana, Haiti, Iceland, Indonesia, Iran, Iraq, Isle of Man, Jamaica, Jersey, Jordan, Laos, Lebanon, Liberia, Libya, Libyan Arab Jamahiriya, Madagascar, Mali, Malta, Mauritius, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Nauru, Nepal, Nicaragua, Nigeria, North Korea, North Macedonia, Pakistan, Palestine, Panama, Papua New Guinea, Philippines, Republic of the Congo, Romania, Russia, Rwanda, Saint Barthélemy, Saint Maarten (Dutch part), Saint Martin (French part), Sao Tome and Principe, Senegal, Serbia, Sierra Leone, Slovenia, Somalia, South Africa, South Sudan, Sri Lanka, Sudan/Darfur, Sudan/South Sudan, Syria, Tajikistan, Tanzania, Timor-Leste, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Uganda, Venezuela, Vietnam, Yemen, Yugoslavia, Zimbabwe, Åland Islands
+- Official social channels: X: @BluSkyTrading (https://x.com/BluSkyTrading) · Discord: https://discord.gg/bluskytrading (https://discord.gg/bluskytrading) · Telegram: not found on official site · Instagram: @bluskytrading (https://www.instagram.com/bluskytrading/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## BluSky Trading challenge pricing & trading rules
 
 Compare every BluSky Trading challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/bluskypro.
@@ -24,21 +47,21 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Launch | $50K | $158 | $79 | 50% off | No code required — discount via link | Monthly evaluation (per 30 days); activation/Launch fee due after passing. Daily Loss Limit is optional at checkout (default: None, priced here); choosing it lowers the monthly fee by $10, activation fee unchanged. · $59 per 30 days + $99 activation fee after passing (no Daily Loss Limit, default); optional $1,000 Daily Drawdown: $49 per 30 days + $99 activation |
-| Launch | $100K | $218 | $109 | 50% off | No code required — discount via link | Monthly evaluation (per 30 days); activation/Launch fee due after passing. Daily Loss Limit is optional at checkout (default: None, priced here); choosing it lowers the monthly fee by $10, activation fee unchanged. · $69 per 30 days + $149 activation fee after passing (no Daily Loss Limit, default); optional $1,500 Daily Drawdown: $59 per 30 days + $149 activation |
-| Launch | $200K | $258 | $129 | 50% off | No code required — discount via link | Monthly evaluation (per 30 days); activation/Launch fee due after passing. Daily Loss Limit is optional at checkout (default: None, priced here); choosing it lowers the monthly fee by $10, activation fee unchanged. · $79 per 30 days + $179 activation fee after passing; Static (no Daily Loss Limit, default); optional $1,000 Daily Drawdown: $69 per 30 days + $179 activation |
-| Propel | $25K | $150 | $75 | 50% off | No code required — discount via link | No Activation Fee; monthly evaluation (per 30 days). Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here); choosing it lowers the monthly fee by $10. No Daily Loss Limit option on 300K Static. · No Daily Loss Limit (default): $150 per 30 days; optional $800 Daily Drawdown: $140 per 30 days |
-| Propel | $50K | $160 | $80 | 50% off | No code required — discount via link | No Activation Fee; monthly evaluation (per 30 days). Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here); choosing it lowers the monthly fee by $10. No Daily Loss Limit option on 300K Static. · No Daily Loss Limit (default): $160 per 30 days; optional $1,000 Daily Drawdown: $150 per 30 days |
-| Propel | $100K | $220 | $110 | 50% off | No code required — discount via link | No Activation Fee; monthly evaluation (per 30 days). Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here); choosing it lowers the monthly fee by $10. No Daily Loss Limit option on 300K Static. · No Daily Loss Limit (default): $220 per 30 days; optional $1,500 Daily Drawdown: $210 per 30 days |
-| Propel | $150K | $170 | $85 | 50% off | No code required — discount via link | No Activation Fee; monthly evaluation (per 30 days). Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here); choosing it lowers the monthly fee by $10. No Daily Loss Limit option on 300K Static. · Static; no Daily Loss Limit (default): $170 per 30 days; optional $510 Daily Drawdown: $160 per 30 days |
-| Propel | $200K | $270 | $135 | 50% off | No code required — discount via link | No Activation Fee; monthly evaluation (per 30 days). Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here); choosing it lowers the monthly fee by $10. No Daily Loss Limit option on 300K Static. · Static; no Daily Loss Limit (default): $270 per 30 days; optional $1,000 Daily Drawdown: $260 per 30 days |
-| Propel | $300K | $320 | $160 | 50% off | No code required — discount via link | No Activation Fee; monthly evaluation (per 30 days). Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here); choosing it lowers the monthly fee by $10. No Daily Loss Limit option on 300K Static. · Static |
-| Orbit | $50K | $199 | $99.50 | 50% off | No code required — discount via link | One-Time Payment; No Activation Fee |
-| Orbit | $100K | $299 | $149.50 | 50% off | No code required — discount via link | One-Time Payment; No Activation Fee |
-| Orbit | $150K | $419 | $209.50 | 50% off | No code required — discount via link | One-Time Payment; No Activation Fee |
-| Orbit | $200K | $419 | $209.50 | 50% off | No code required — discount via link | One-Time Payment; No Activation Fee · Static |
-| Instant Funding | $3.5K | $749 | $374.50 | 50% off | No code required — discount via link | One-Time Payment; No Activation Fee · Direct to Funded (Static) |
-| Instant Funding | $50K | $599 | $299.50 | 50% off | No code required — discount via link | One-Time Payment; No Activation Fee · Instant Sim Funded |
+| Launch | $50K | $59 | $29.50 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout (default: None, priced here). · No Daily Loss Limit (default); optional $1,000 Daily Drawdown |
+| Launch | $100K | $69 | $34.50 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout (default: None, priced here). · No Daily Loss Limit (default); optional $1,500 Daily Drawdown |
+| Launch | $200K | $79 | $39.50 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout (default: None, priced here). · Static; No Daily Loss Limit (default); optional $1,000 Daily Drawdown |
+| Propel | $25K | $150 | $75 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here). No Daily Loss Limit option on 300K Static. · No Daily Loss Limit (default); optional $800 Daily Drawdown |
+| Propel | $50K | $160 | $80 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here). No Daily Loss Limit option on 300K Static. · No Daily Loss Limit (default); optional $1,000 Daily Drawdown |
+| Propel | $100K | $220 | $110 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here). No Daily Loss Limit option on 300K Static. · No Daily Loss Limit (default); optional $1,500 Daily Drawdown |
+| Propel | $150K | $170 | $85 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here). No Daily Loss Limit option on 300K Static. · Static; No Daily Loss Limit (default); optional $510 Daily Drawdown |
+| Propel | $200K | $270 | $135 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here). No Daily Loss Limit option on 300K Static. · Static; No Daily Loss Limit (default); optional $1,000 Daily Drawdown |
+| Propel | $300K | $320 | $160 | 50% off | No code required — discount via link | Daily Loss Limit is optional at checkout on 25K-200K (default: None, priced here). No Daily Loss Limit option on 300K Static. · Static; No Daily Loss Limit option |
+| Orbit | $50K | $199 | $99.50 | 50% off | No code required — discount via link | Evaluation expires in 30 days; payouts unlocked at the per-size balance shown in Evaluation Metrics. · Trailing EOD; payouts unlocked at $52,000 |
+| Orbit | $100K | $299 | $149.50 | 50% off | No code required — discount via link | Evaluation expires in 30 days; payouts unlocked at the per-size balance shown in Evaluation Metrics. · Trailing EOD; payouts unlocked at $103,000 |
+| Orbit | $150K | $419 | $209.50 | 50% off | No code required — discount via link | Evaluation expires in 30 days; payouts unlocked at the per-size balance shown in Evaluation Metrics. · Trailing EOD; payouts unlocked at $154,500 |
+| Orbit | $200K | $499 | $249.50 | 50% off | No code required — discount via link | Evaluation expires in 30 days; payouts unlocked at the per-size balance shown in Evaluation Metrics. · Static; payouts unlocked at $206,000 |
+| Instant Funding | $3.5K | $799 | $399.50 | 50% off | No code required — discount via link | Direct to Sim Funded with Static drawdown; no evaluation phase. · Direct to Funded (Static); payouts unlocked at $3,500 balance; 1 mini / 10 micro |
+| Instant Funding | $50K | $599 | $299.50 | 50% off | No code required — discount via link | Direct to Sim Funded with Static drawdown; no evaluation phase. · Instant Sim Funded (Static); payouts unlocked at $52,000 balance; 2 mini / 20 micro |
 
 ### BluSky Trading evaluation rules by program
 

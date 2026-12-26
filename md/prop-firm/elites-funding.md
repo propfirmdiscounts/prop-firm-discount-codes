@@ -13,6 +13,29 @@ Elites Funding is profiled here with company information, contact details, trade
 - Firm overview page: https://propfirmdiscount.com/prop-firm/elites-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/elites-funding/ (markdown: https://propfirmdiscount.com/deals/elites-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: MASTERLABS LIMITED
+- Founded year: 2023
+- HQ country: Gibraltar
+- Registered / HQ address: Suite 2, 260 Main Street, Gibraltar GX11 1AA
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradeLocker
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Crypto, USDT (ERC20)
+- Minimum payout: At least the challenge fee paid
+- Payout processing time (published claim, not independently verified): Within 24 hours (average ~5 hours) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @elitesfunding (https://x.com/elitesfunding) · Discord: not found on official site · Telegram: @elitesfunding (https://t.me/elitesfunding) · Instagram: @elitesfunding (https://www.instagram.com/elitesfunding/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Elites Funding challenge pricing & trading rules
 
 Compare every Elites Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/elitesfunding.

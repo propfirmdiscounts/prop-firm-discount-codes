@@ -16,6 +16,29 @@ Step evaluations and instant funding sit side by side in this FundedSquad profil
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedsquad/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedsquad/ (markdown: https://propfirmdiscount.com/deals/fundedsquad/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Devionics Technology FZCO (UAE, website operator/simulated services); FundedSquad Ltd (Saint Lucia affiliate, Company Number: 2026-00549)
+- Founded year: Not Published
+- HQ country: United Arab Emirates; Saint Lucia (affiliate)
+- Registered / HQ address: DDO IFZA Business Park, Dubai Silicon Oasis, Dubai, PO Box 342001, United Arab Emirates; Ground Floor, The Sotheby Building, Rodney Bay, Gros-Islet, Saint Lucia (FundedSquad Ltd)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, ArcaTrader (Perps/Hyperliquid)
+- Platform geo-restrictions (firm-stated): Services and MT5-related information are not intended for residents of the United States, North Korea, Iran, Libya, Somalia, South Sudan, Sudan, Syria, Yemen, or any jurisdiction subject to applicable sanctions (footer Restrictions)
+- Payout methods: Rise, Crypto
+- Minimum payout: $100 (general; $12.50 Instant Rapid accounts; Rise withdrawals $500+)
+- Payout processing time (published claim, not independently verified): 24–72 business hours (Help Center payout guide; homepage claims rewards within 48 hours) (published claim — not independently verified)
+- Restricted countries: Iran, Libya, Myanmar, North Korea, Somalia, South Sudan, Sudan, Syria, United States, Yemen
+- Official social channels: X: @fundedsquad (https://x.com/fundedsquad) · Discord: https://discord.gg/dn4A3bfMHA (https://discord.gg/dn4A3bfMHA) · Telegram: not found on official site · Instagram: @fundedsquad1 (https://www.instagram.com/fundedsquad1/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FundedSquad challenge pricing & trading rules
 
 Compare every FundedSquad challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedsquad.

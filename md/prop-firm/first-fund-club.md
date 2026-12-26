@@ -13,6 +13,29 @@ First Fund Club is a proprietary trading firm offering Forex/CFD, Stocks, Crypto
 - Firm overview page: https://propfirmdiscount.com/prop-firm/first-fund-club/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/first-fund-club/ (markdown: https://propfirmdiscount.com/deals/first-fund-club/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: SYNCRA SOLUTIONS W.L.L. (brand/domain owner); Prop Account LLC (assessments); Prop Account LC (funded accounts)
+- Founded year: 2026
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Not Published
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Under 24 hours (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: @FFC_Affiliate_Manager (https://t.me/FFC_Affiliate_Manager) · Instagram: @1fund.club (https://www.instagram.com/1fund.club/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## First Fund Club challenge pricing & trading rules
 
 Compare every First Fund Club challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/first-fund-club.

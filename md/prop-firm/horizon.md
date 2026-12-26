@@ -13,6 +13,29 @@ Horizon is a proprietary trading firm offering Perps funded evaluation programs.
 - Firm overview page: https://propfirmdiscount.com/prop-firm/horizon/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/horizon/ (markdown: https://propfirmdiscount.com/deals/horizon/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Horizon Global Trade, Inc. (Delaware, United States)
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 131 Continental Dr, Suite 305, Newark, DE 19713, United States
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Horizon Terminal (proprietary)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC
+- Minimum payout: $20 (Classic/Pro); $1 (Instant)
+- Payout processing time (published claim, not independently verified): Within 24 hours of approval (published claim — not independently verified)
+- Restricted countries: Bangladesh, Belarus, Burkina Faso, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Ethiopia, Haiti, Iran, Iraq, Kazakhstan, Kyrgyzstan, Lebanon, Libya, Luhansk, Mali, Myanmar, Nigeria, North Korea, Pakistan, Republic of the Congo, Russia, Sevastopol, Somalia, South Sudan, Sudan, Syria, Tajikistan, Turkmenistan, Uzbekistan, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @horizontrade (https://x.com/horizontrade) · Discord: https://discord.gg/P7zfuHvRcX (https://discord.gg/P7zfuHvRcX) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Horizon challenge pricing & trading rules
 
 Compare every Horizon challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/horizon.

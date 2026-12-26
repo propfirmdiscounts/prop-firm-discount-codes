@@ -20,6 +20,36 @@ FXIFY offers more routes than most firms, and this profile holds them in one ref
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fxify/ (markdown: https://propfirmdiscount.com/deals/fxify/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FXIFY Solutions Limited
+- Founded year: Not Published
+- HQ country: United Kingdom
+- Registered / HQ address: 142 Central Street, Clerkenwell, London, United Kingdom, EC1V 8AR
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, DXtrade, TradingView
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Within 24 hours (average payout time 7 hours; $1,000 if not paid within 24 hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Belarus, Crimea, Cuba, Democratic Republic of the Congo, Egypt, Eritrea, Ethiopia, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Liberia, Libya, Mali, Morocco, Myanmar, Nicaragua, North Korea, Pakistan, Palestine, Philippines, Russia, Somalia, South Sudan, Sudan, Syria, Tunisia, Turkey, Ukraine, United States, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @fxify (https://x.com/fxify) · Discord: https://discord.gg/fxify (https://discord.gg/fxify) · Telegram: not found on official site · Instagram: @fxify (https://www.instagram.com/fxify/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-17
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-17 | Pass Now, Pay Later programme | — | 1-Step $10K–$200K starting at $5, activation $79–$1,029 paid only after passing, target 5%, DLL 4%, trailing max DD 8%, no consistency, split 90%, funded loss cap 1% per symbol per day | https://fxify.com/pass-now-pay-later/ |
+
 ## FXIFY challenge pricing & trading rules
 
 The FXIFY discount code FXIFY2WRIVW offers 10% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fxify.

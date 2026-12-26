@@ -13,6 +13,29 @@ HyperTicks covers Forex/CFD, futures and perpetuals under one roof, so this prof
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hyperticks/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/hyperticks/ (markdown: https://propfirmdiscount.com/deals/hyperticks/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: XTICKS SERVICES – FZCO
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: Building A1, Dubai Digital Park, 1, Dubai Silicon Oasis, Dubai, UAE
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Volumetrica, ATAS, DeepCharts, DeepDOM, Hyperticks Perps (proprietary)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, PayPal
+- Minimum payout: $500 (25K plan) / $750 (50K) / $1,000 (100K); $50 (Perps)
+- Payout processing time (published claim, not independently verified): Processed twice monthly (5th-10th and 20th-25th); FX page claims <24 hours (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Angola, Bahamas, Barbados, Botswana, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Crimea, Côte d'Ivoire, Democratic Republic of the Congo, Ecuador, Ethiopia, Ghana, Gibraltar, Iraq, Jamaica, Laos, Liberia, Mali, Mongolia, Mozambique, Myanmar, Namibia, Nicaragua, Nigeria, North Korea, Panama, Papua New Guinea, Senegal, Somalia, South Sudan, Sri Lanka, Sudan, Tanzania, Trinidad and Tobago, Uganda, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @hyperticks (https://x.com/hyperticks) · Discord: https://discord.gg/PaC5cdJMJJ (https://discord.gg/PaC5cdJMJJ) · Telegram: not found on official site · Instagram: @hyper.ticks (https://www.instagram.com/hyper.ticks/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## HyperTicks challenge pricing & trading rules
 
 Compare every HyperTicks challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hyperticks.

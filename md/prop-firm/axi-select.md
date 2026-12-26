@@ -13,6 +13,29 @@ Axi Select is a broker-backed, staged programme on a live Axi Forex/CFD account,
 - Firm overview page: https://propfirmdiscount.com/prop-firm/axi-select/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/axi-select/ (markdown: https://propfirmdiscount.com/deals/axi-select/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: AxiTrader LLC (International)
+- Founded year: 2007
+- HQ country: Saint Vincent and the Grenadines
+- Registered / HQ address: Euro House, Richmond Hill Road, Kingstown, Saint Vincent and the Grenadines
+- Execution / capital model (firm-stated claim, not independently verified): Live Capital (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Axi Select trading account deposit
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Monthly — automatic payout on the 1st of each month (performance fee deposited at the beginning of the month) (published claim — not independently verified)
+- Restricted countries: Australia, New Zealand, Vietnam
+- Official social channels: X: @axi_official (https://x.com/axi_official) · Discord: not found on official site · Telegram: @AxiSelectEN (https://t.me/AxiSelectEN) · Instagram: @axi_official (https://www.instagram.com/axi_official/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Axi Select challenge pricing & trading rules
 
 Compare every Axi Select challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/axiselect.

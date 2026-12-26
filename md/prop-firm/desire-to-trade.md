@@ -13,6 +13,29 @@ Rooted in forex education and coaching, Desire to Trade lists a 1 Step Evaluatio
 - Firm overview page: https://propfirmdiscount.com/prop-firm/desire-to-trade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/desire-to-trade/ (markdown: https://propfirmdiscount.com/deals/desire-to-trade/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: 2015 (Desire To Trade blog launched Sep 2015; prop program launch year not published)
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, Volumetrica, PropX, DXFutures, Deepcharts
+- Platform geo-restrictions (firm-stated): DXtrade restricted for US residents (CFD; US traders use PropX)
+- Payout methods: Not Published
+- Minimum payout: Greater of $100 or 1% of starting balance (Instant Funding; no other minimum published)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Belarus, Crimea, Cuba, Donetsk, Iran, Luhansk, North Korea, Russia, Syria
+- Official social channels: X: @desiretotrade (https://x.com/desiretotrade) · Discord: not found on official site · Telegram: not found on official site · Instagram: @etiennecrete (https://www.instagram.com/etiennecrete/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Desire to Trade challenge pricing & trading rules
 
 Compare every Desire to Trade challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/desiretotrade.

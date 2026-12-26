@@ -16,22 +16,29 @@ Futures traders weighing instant access against an evaluation can compare Purdia
 - Firm overview page: https://propfirmdiscount.com/prop-firm/purdia-capital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/purdia-capital/ (markdown: https://propfirmdiscount.com/deals/purdia-capital/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Purdia Capital challenge pricing & trading rules
 
 Compare every Purdia Capital challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/purdia.
 
-The pricing table covers 8 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 10 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Instant Funded | $25K | $349 | $104.70 | 70% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Instant Funded | $50K | $549 | $164.70 | 70% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Pioneer (Instant Funding Pilot) | $100K | $849 | $254.70 | 70% off | No code required — discount via link | Pilot #001 Pioneer. One-Time Payment. No Activation Fee. · No Activation Fee |
-| Static Instant Funded | $100K | $1,499 | $449.70 | 70% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Static Instant Funded | $150K | $2,299 | $689.70 | 70% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Pro Evaluation | $100K | $329 | $98.70 | 70% off | No code required — discount via link | Monthly evaluation fee, plus $130 activation fee charged only after passing. · $199 first month + $130 activation fee after passing |
-| EOD Evaluation | $50K | $309 | $92.70 | 70% off | No code required — discount via link | Monthly evaluation fee, plus $130 activation fee charged only after passing. · $179 first month + $130 activation fee after passing |
-| EOD Evaluation | $100K | $429 | $128.70 | 70% off | No code required — discount via link | Monthly evaluation fee, plus $130 activation fee charged only after passing. · $299 first month + $130 activation fee after passing |
+| Instant Funded | $25K | $349 | $104.70 | 70% off | No code required — discount via link | EOD trailing drawdown · Daily payouts after qualification · 90% profit split · EOD trailing · 2 Minis / 20 Micros |
+| Instant Funded | $50K | $549 | $164.70 | 70% off | No code required — discount via link | EOD trailing drawdown · Daily payouts after qualification · 90% profit split · EOD trailing · 5 Minis / 50 Micros |
+| Pioneer (Instant Funding Pilot) | $100K | $849 | $254.70 | 70% off | No code required — discount via link | Pilot #001 · EOD trailing drawdown · 90% profit split · Pilot #001 · EOD trailing · 7 Minis / 70 Micros |
+| Static Instant Funded | $25K | $549 | $164.70 | 70% off | No code required — discount via link | Static drawdown · Daily payouts after qualification · 90% profit split · Static · 1 Mini / 10 Micros · Copy up to 3 accounts |
+| Static Instant Funded | $50K | $899 | $269.70 | 70% off | No code required — discount via link | Static drawdown · Daily payouts after qualification · 90% profit split · Static · 2 Minis / 20 Micros · Copy up to 3 accounts |
+| Static Instant Funded | $100K | $1,499 | $449.70 | 70% off | No code required — discount via link | Static drawdown · Daily payouts after qualification · 90% profit split · Static · 3 Minis / 30 Micros · Copy 1 account |
+| Static Instant Funded | $150K | $2,299 | $689.70 | 70% off | No code required — discount via link | Static drawdown · Daily payouts after qualification · 90% profit split · Static · 5 Minis / 50 Micros · Copy 1 account |
+| Pro Evaluation | $100K | $199 | $59.70 | 70% off | No code required — discount via link | Intraday trailing drawdown · 90% profit split · Copy up to 3 accounts · Intraday trailing · 10 Minis / 100 Micros |
+| EOD Evaluation | $50K | $179 | $53.70 | 70% off | No code required — discount via link | EOD drawdown · 90% profit split · Copy up to 3 accounts · EOD drawdown · 5 Minis / 50 Micros |
+| EOD Evaluation | $100K | $299 | $89.70 | 70% off | No code required — discount via link | EOD drawdown · 90% profit split · Copy up to 3 accounts · EOD drawdown · 10 Minis / 100 Micros |
 
 ### Purdia Capital evaluation rules by program
 
@@ -39,8 +46,9 @@ The pricing table covers 8 account options across the Futures market. Prices sho
   - Performance Rules: Profit Target: $1,000 (payout qualification) · Daily Drawdown: None · Max Drawdown: $750 (EOD trailing) · Min Trading Days: 10 (incl. 5 profitable days of $125+) · Consistency: None · Profit Split: 90% · First Payout: Daily after qualification · Leverage: 2 Minis / 20 Micros
 - **Pioneer (Instant Funding Pilot) (e.g. $100K)**
   - Performance Rules: Profit Target: $5,500 (payout qualification) · Daily Drawdown: $1,500 · Max Drawdown: $3,300 · Min Trading Days: 7 (incl. 5 profitable days of $300+) · Consistency: None · Profit Split: 90% · First Payout: Daily after qualification · Payout Cap: $2,500 (first payout) · Leverage: 7 Minis / 70 Micros
-- **Static Instant Funded (e.g. $100K)**
-  - Performance Rules: Profit Target: $3,000 (payout qualification) · Daily Drawdown: $1,000 · Max Drawdown: $3,000 (static) · Min Trading Days: 10 (incl. 5 profitable days of $300+) · Consistency: None · Profit Split: 90% · First Payout: Daily after qualification · Leverage: 3 Minis / 30 Micros
+- **Static Instant Funded (e.g. $25K)**
+  - Challenge Rules: Profit Target: $750 · Daily Drawdown: $250 · Max Drawdown: $650 (Static) · Profit Split: 90% · Min Trading Days: 7 (10 on $150K) incl. 5 profitable days: $100 $25K / $200 $50K / $300+ $100K / $500+ $150K · Time Limit: Not Published · Max Leverage: Not Published · Max Contracts: 1 Mini / 10 Micros · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $150,000 ($25K/$50K: copy up to 3 accounts · $100K/$150K: 1 account) · Scaling Plan: Not Published (Not Published in official price table) · First Payout Wait: 7 days · Payout Cycle: Daily — After 7 trading days (10 on $150K) incl. 5 profitable days · 90% profit split · Payout Buffer: Not Published · Payout Cap: Not Published · Copy Trading: Allowed — $25K/$50K up to 3 accounts · $100K/$150K 1 account
 - **Pro Evaluation (e.g. $100K)**
   - Challenge Rules: Profit Target: $6,000 · Daily Drawdown: None · Max Drawdown: $3,000 (intraday trailing) · Min Trading Days: 5 · Leverage: 10 Minis / 100 Micros
   - Performance Rules: Profit Target: $3,000 (payout qualification) · Daily Drawdown: None · Max Drawdown: $3,000 (intraday trailing) · Min Trading Days: 10 (incl. 5 profitable days) · Consistency: None · Profit Split: 90% · First Payout: Daily after qualification · Payout Cap: $10,000 (Temp Sim Funded max transferable profit) · Leverage: 10 Minis / 100 Micros

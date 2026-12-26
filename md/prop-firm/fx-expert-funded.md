@@ -13,6 +13,11 @@ Fx Expert Funded runs a wide Forex/CFD range, organised here with company inform
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fx-expert-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fx-expert-funded/ (markdown: https://propfirmdiscount.com/deals/fx-expert-funded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Fx Expert Funded challenge pricing & trading rules
 
 Compare every Fx Expert Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fxexpertfunded.

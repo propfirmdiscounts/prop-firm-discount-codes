@@ -16,6 +16,29 @@ Take Profit Trader funds futures traders through its Test evaluation, and this p
 - Firm overview page: https://propfirmdiscount.com/prop-firm/take-profit-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/take-profit-trader/ (markdown: https://propfirmdiscount.com/deals/take-profit-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TakeProfitTrader LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 9100 Conroy Windermere Rd, Suite 200, Windermere, FL 34786
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Rithmic, Quantower, ATAS, Bookmap, MultiCharts, MotiveWave, TradeNavigator, VolFix, InvestorRT, Finamark, JigsawTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Wise, PayPal, Plaid, Routable
+- Minimum payout: No minimum ($0) (PRO: any amount above buffer; no minimum profit required between payouts)
+- Payout processing time (published claim, not independently verified): Instant (firm claim: within seconds of request in dashboard; Plaid/PayPal/Wise/Routable) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Angola, Bahamas, Barbados, Belarus, Belize, Bosnia and Herzegovina, Botswana, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Chad, Cote d’Ivoire, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Ecuador, Ethiopia, Ghana, Guinea, Guinea-Bissau, Haiti, Iceland, Indonesia, Iran, Iraq, Jamaica, Kazakhstan, Kenya, Kherson, Kosovo, Kyrgyzstan, Laos, Lebanon, Liberia, Libya, Lithuania, Luhansk, Madagascar, Mali, Mauritius, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nicaragua, Nigeria, North Korea, North Macedonia, Pakistan, Panama, Papua New Guinea, Philippines, Republic of the Congo, Russia, Senegal, Serbia, Sevastopol, Seychelles, Sierra Leone, Slovenia, Somalia, South Africa, South Sudan, Sri Lanka, Sudan, Syria, Tajikistan, Tanzania, Trinidad and Tobago, Tunisia, Turkey, Uganda, Ukraine, Uzbekistan, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @TakeProfitLLC (https://x.com/TakeProfitLLC) · Discord: not found on official site · Telegram: not found on official site · Instagram: @takeprofittrader (https://www.instagram.com/takeprofittrader/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Take Profit Trader challenge pricing & trading rules
 
 Compare every Take Profit Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/takeprofittrader.
@@ -24,15 +47,15 @@ The pricing table covers 9 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Intraday | $25K | $240 | $144 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $110/month + $130 activation after passing |
-| Intraday | $50K | $280 | $168 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $150/month + $130 activation after passing |
-| Intraday | $150K | $490 | $294 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $360/month + $130 activation after passing |
-| Classic | $25K | $280 | $168 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $150/month + $130 activation after passing |
-| Classic | $50K | $300 | $180 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $170/month + $130 activation after passing |
-| Classic | $150K | $595 | $357 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $465/month + $130 activation after passing |
-| EOD | $25K | $290 | $174 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $160/month + $130 activation after passing |
-| EOD | $50K | $339 | $203.40 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $209/month + $130 activation after passing |
-| EOD | $150K | $629 | $377.40 | 40% off | No code required — discount via link | Monthly Test price + $130 PRO activation fee after passing; total shown = first monthly price + $130 activation. · $499/month + $130 activation after passing |
+| Intraday | $25K | $240 | $144 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
+| Intraday | $50K | $280 | $168 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
+| Intraday | $150K | $490 | $294 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
+| Classic | $25K | $280 | $168 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
+| Classic | $50K | $300 | $180 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
+| Classic | $150K | $595 | $357 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
+| EOD | $25K | $290 | $174 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
+| EOD | $50K | $339 | $203.40 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
+| EOD | $150K | $629 | $377.40 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
 
 ### Take Profit Trader evaluation rules by program
 

@@ -7,7 +7,7 @@ Singapore-based PipFarm is presented here through company information, contact d
 - Prop firm: PipFarm
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/pipfarm
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-26
 - Trustpilot score: 3.5/5 (339 reviews)
 - Official web: pipfarm.com
 - Email: support@pipfarm.com
@@ -16,6 +16,24 @@ Singapore-based PipFarm is presented here through company information, contact d
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pipfarm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pipfarm/ (markdown: https://propfirmdiscount.com/deals/pipfarm/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Cleo
+- Platform geo-restrictions (firm-stated): cTrader unavailable in the United States (US traders may join Perpetual Challenges only)
+- Payout methods: Crypto, Bank Wire, Skrill
+- Minimum payout: 30 (Skrill/Crypto, in payout currency $/€/£); 100 (Bank transfer EUR/GBP)
+- Payout processing time (published claim, not independently verified): Review usually takes a few days (payment timing depends on method) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Cuba, Iran, Myanmar, Nicaragua, North Korea, Russia, Somalia, Sudan, Syria, Ukraine, United States (CFD only), Yemen
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Delisted (`delisted`)
@@ -23,6 +41,14 @@ Singapore-based PipFarm is presented here through company information, contact d
 - Risk details: • Delisted by Prop Firm Match; still listed as of 2026-12-26. • Firm still operating and selling in December 2026; delisting reason not published in the listing.
 - Primary risk source: https://propfirmmatch.com/unlisted-firms
 - Risk last checked: 2026-12-26
+- Last official event date: 2026-12-23
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | Rank/Experience Program (new orders from 2026-12-22) | Rank gave fixed benefits | Rank gives 1–7 free upgrades of choice on every new order, allowance fully refreshed each order/account, applies to Perpetuals too; purchases before 2026-12-22 keep the old rules | https://updates.pipfarm.com/changelog/free-upgrades-with-your-rank |
+| 2026-12-23 | Pause account | No pause, 28-day inactivity ran continuously | Pause up to 30 days, once per stage, all clocks stop (time limit, inactivity, payout interval, 360-day lifespan), balance/profit/profitable days/Consistency Score preserved | https://updates.pipfarm.com/changelog/pause-your-account-for-up-to-30-days |
 
 ## PipFarm challenge pricing & trading rules
 
@@ -84,4 +110,5 @@ The pricing table covers 30 account options across Forex/CFD and Perps markets. 
 
 ## PipFarm active promotions & deal ledger
 
-- Full PipFarm campaign history (82 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pipfarm/ (markdown mirror: https://propfirmdiscount.com/deals/pipfarm/md)
+- Latest live campaign: [PipFarm 80% Off Pay With Profits 1-Step Christmas](https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/) — 80% Off (ends: 2026-12-28 07:00)
+- Full PipFarm campaign history (83 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pipfarm/ (markdown mirror: https://propfirmdiscount.com/deals/pipfarm/md)

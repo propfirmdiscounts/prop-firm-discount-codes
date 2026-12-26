@@ -20,6 +20,36 @@ Funded Elite runs a broad multi-market range, and this profile keeps it readable
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-elite/ (markdown: https://propfirmdiscount.com/deals/funded-elite/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Quantum S.r.l.
+- Founded year: Not Published
+- HQ country: Italy
+- Registered / HQ address: Via Maira 13, 04100 Latina (LT), Italy
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader, NinjaTrader, Tradovate, Quantower, Volumetrica, ATAS, WealthCharts, DeepCharts, PerpsElite Terminal
+- Platform geo-restrictions (firm-stated): United States: MetaTrader 5 only (CFD); Myanmar: Match-Trader only (CFD)
+- Payout methods: Rise, Crypto
+- Minimum payout: No minimum ($0) CFD crypto; $500+ Rise (CFD); 1% of starting balance minimum profit (Perps); Futures minimum not published
+- Payout processing time (published claim, not independently verified): CFD within 5 business days of approval; Futures review 24-72 working hours then 1-3 business days; Perps under 24 hours (published claim — not independently verified)
+- Restricted countries: Afghanistan (Futures & Perps only), Albania (Futures only), Algeria, Angola (Futures & Perps only), Bahamas (Futures only), Barbados (Futures only), Belarus (Futures & Perps only), Belize (Futures only), Bosnia and Herzegovina (Futures only), Botswana (Futures only), Bulgaria (Futures & Perps only), Burkina Faso (Futures only), Burundi (Futures only), Cambodia (Futures & Perps only), Cameroon (Perps only), Central African Republic (Futures & Perps only), China (Perps only), Congo (Brazzaville) (Futures & Perps only), Congo (Kinshasa) (Futures & Perps only), Crimea (CFD only), Cuba, Côte d'Ivoire (Futures only), Donetsk and Luhansk regions (CFD only), Ecuador (Futures only), Ethiopia (Futures & Perps only), Ghana (Futures & Perps only), Gibraltar (Perps only), Guinea (Futures & Perps only), Guyana (Perps only), Haiti (Futures & Perps only), Hong Kong (Perps only), Iceland (Futures only), Indonesia (Futures & Perps only), Iran, Iraq, Jamaica (Futures only), Jordan (Perps only), Kazakhstan (Futures only), Kenya, Kosovo (Futures & Perps only), Kyrgyzstan (Futures only), Laos (Futures only), Lebanon (CFD & Futures only), Liberia (Futures & Perps only), Libya, Lithuania (Futures only), Malaysia (Perps only), Mali (Futures & Perps only), Malta (Perps only), Mauritius (Futures only), Mongolia (Futures only), Montenegro (Futures only), Morocco (Futures & Perps only), Mozambique (Futures only), Myanmar (Futures & Perps only), Namibia (Futures only), Nicaragua (Futures only), Niger (Futures only), Nigeria (Futures & Perps only), North Korea, North Macedonia (Futures & Perps only), Pakistan (Futures & Perps only), Panama (Futures only), Papua New Guinea (Futures only), Philippines (Futures & Perps only), Puerto Rico (Perps only), Qatar (Perps only), Romania (Perps only), Russia, Senegal (Futures only), Serbia (Futures & Perps only), Seychelles (Futures only), Slovenia (Futures only), Somalia, South Africa (Futures & Perps only), South Korea (Futures only), South Sudan (Futures & Perps only), Sri Lanka (Futures only), Sudan (Futures & Perps only), Syria, Taiwan (Perps only), Tanzania (Futures only), Trinidad and Tobago (Futures only), Tunisia (Futures only), Türkiye (CFD & Futures only), U.S. Virgin Islands (Perps only), Uganda (Futures & Perps only), Ukraine (Futures & Perps only), Uzbekistan (Futures & Perps only), Venezuela (Futures & Perps only), Vietnam (Futures & Perps only), Yemen (Futures & Perps only), Zimbabwe (Futures & Perps only)
+- Official social channels: X: @FundedElite (https://x.com/FundedElite) · Discord: https://discord.gg/fundedelite (https://discord.gg/fundedelite) · Telegram: not found on official site · Instagram: @fundedelite (https://www.instagram.com/fundedelite/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-18
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | Instant rules/sizes | Consistency applied, DLL 3% mandatory, sizes included $7K and $200K | Consistency removed; DLL 3% optional (DLL with max loss 6% EOD kept, DLL with max loss 4% real-time trailing removed); sizes $15K/$25K/$50K/$100K, $7K/$200K removed | https://faq.fundedelite.com/en/articles/17437205-instant-challenges |
+
 ## Funded Elite challenge pricing & trading rules
 
 The Funded Elite discount code AFF1864062 offers 10% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundedelite.

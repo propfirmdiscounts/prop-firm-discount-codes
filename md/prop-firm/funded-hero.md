@@ -19,6 +19,11 @@ Hero and Villain account families anchor this Funded Hero profile, which pairs c
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-hero/ (markdown: https://propfirmdiscount.com/deals/funded-hero/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Funded Hero challenge pricing & trading rules
 
 The Funded Hero discount code PFD offers 65% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundedhero.
@@ -27,90 +32,90 @@ The pricing table covers 84 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 1 Step Hero | $2.5K | $60 | $21 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $5K | $82 | $28.70 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $10K | $166 | $58.10 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $25K | $334 | $116.90 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $50K | $501 | $175.35 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $75K | $664 | $232.40 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $100K | $817 | $285.95 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $150K | $1,171 | $409.85 | 65% off | PFD | One-Time Payment. |
-| 1 Step Hero | $200K | $1,366 | $478.10 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $2.5K | $38 | $13.30 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $5K | $57 | $19.95 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $10K | $82 | $28.70 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $25K | $250 | $87.50 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $50K | $376 | $131.60 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $75K | $502 | $175.70 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $100K | $628 | $219.80 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $150K | $879 | $307.65 | 65% off | PFD | One-Time Payment. |
-| 1 Step Villain | $200K | $1,028 | $359.80 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $2.5K | $43 | $15.05 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $5K | $60 | $21 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $10K | $101 | $35.35 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $25K | $252 | $88.20 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $50K | $420 | $147 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $75K | $541 | $189.35 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $100K | $656 | $229.60 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $150K | $927 | $324.45 | 65% off | PFD | One-Time Payment. |
-| 2 Step Hero | $200K | $1,182 | $413.70 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $2.5K | $28 | $9.80 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $5K | $38 | $13.30 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $10K | $69 | $24.15 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $25K | $189 | $66.15 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $50K | $314 | $109.90 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $75K | $376 | $131.60 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $100K | $502 | $175.70 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $150K | $691 | $241.85 | 65% off | PFD | One-Time Payment. |
-| 2 Step Villain | $200K | $879 | $307.65 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $2.5K | $34 | $11.90 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $5K | $47 | $16.45 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $10K | $79 | $27.65 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $25K | $198 | $69.30 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $50K | $334 | $116.90 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $75K | $435 | $152.25 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $100K | $517 | $180.95 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $150K | $734 | $256.90 | 65% off | PFD | One-Time Payment. |
-| 3 Step Hero | $200K | $938 | $328.30 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $2.5K | $20 | $7 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $5K | $32 | $11.20 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $10K | $57 | $19.95 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $25K | $125 | $43.75 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $50K | $213 | $74.55 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $75K | $275 | $96.25 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $100K | $376 | $131.60 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $150K | $502 | $175.70 | 65% off | PFD | One-Time Payment. |
-| 3 Step Villain | $200K | $628 | $219.80 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $2.5K | $88 | $30.80 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $5K | $122 | $42.70 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $10K | $268 | $93.80 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $25K | $633 | $221.55 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $50K | $1,048 | $366.80 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $75K | $1,347 | $471.45 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $100K | $1,635 | $572.25 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $150K | $2,230 | $780.50 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $200K | $2,813 | $984.55 | 65% off | PFD | One-Time Payment. |
-| Instant Hero | $300K | $3,978 | $1,392.30 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $2.5K | $158 | $55.30 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $5K | $263 | $92.05 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $10K | $408 | $142.80 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $25K | $839 | $293.65 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $50K | $1,154 | $403.90 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $75K | $1,574 | $550.90 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $100K | $2,099 | $734.65 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $150K | $2,834 | $991.90 | 65% off | PFD | One-Time Payment. |
-| Instant Elite | $200K | $3,254 | $1,138.90 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $2.5K | $71 | $24.85 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $5K | $102 | $35.70 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $10K | $214 | $74.90 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $25K | $507 | $177.45 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $50K | $838 | $293.30 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $75K | $1,078 | $377.30 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $100K | $1,308 | $457.80 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $150K | $1,784 | $624.40 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $200K | $2,250 | $787.50 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $300K | $2,813 | $984.55 | 65% off | PFD | One-Time Payment. |
-| Instant Villain | $400K | $3,254 | $1,138.90 | 65% off | PFD | One-Time Payment. |
+| 1 Step Hero | $2.5K | $60 | $21 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $5K | $82 | $28.70 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $10K | $166 | $58.10 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $25K | $334 | $116.90 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $50K | $501 | $175.35 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $75K | $664 | $232.40 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $100K | $817 | $285.95 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $150K | $1,171 | $409.85 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Hero | $200K | $1,366 | $478.10 | 65% off | PFD | Single-phase Hero variant with 10% target, 4% daily loss and 10% max loss. |
+| 1 Step Villain | $2.5K | $38 | $13.30 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $5K | $57 | $19.95 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $10K | $82 | $28.70 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $25K | $250 | $87.50 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $50K | $376 | $131.60 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $75K | $502 | $175.70 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $100K | $628 | $219.80 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $150K | $879 | $307.65 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 1 Step Villain | $200K | $1,028 | $359.80 | 65% off | PFD | Single-phase Villain variant with 12% target, 3% daily loss and 9% max loss. |
+| 2 Step Hero | $2.5K | $43 | $15.05 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $5K | $60 | $21 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $10K | $101 | $35.35 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $25K | $252 | $88.20 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $50K | $420 | $147 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $75K | $541 | $189.35 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $100K | $656 | $229.60 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $150K | $927 | $324.45 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Hero | $200K | $1,182 | $413.70 | 65% off | PFD | Two-phase Hero variant with 8% then 5% targets and 12% max loss. |
+| 2 Step Villain | $2.5K | $28 | $9.80 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $5K | $38 | $13.30 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $10K | $69 | $24.15 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $25K | $189 | $66.15 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $50K | $314 | $109.90 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $75K | $376 | $131.60 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $100K | $502 | $175.70 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $150K | $691 | $241.85 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 2 Step Villain | $200K | $879 | $307.65 | 65% off | PFD | Two-phase Villain variant with 10% then 5% targets and 10% max loss. |
+| 3 Step Hero | $2.5K | $34 | $11.90 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $5K | $47 | $16.45 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $10K | $79 | $27.65 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $25K | $198 | $69.30 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $50K | $334 | $116.90 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $75K | $435 | $152.25 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $100K | $517 | $180.95 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $150K | $734 | $256.90 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Hero | $200K | $938 | $328.30 | 65% off | PFD | Three-phase Hero variant with 8%, 5% and 5% targets. |
+| 3 Step Villain | $2.5K | $20 | $7 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $5K | $32 | $11.20 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $10K | $57 | $19.95 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $25K | $125 | $43.75 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $50K | $213 | $74.55 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $75K | $275 | $96.25 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $100K | $376 | $131.60 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $150K | $502 | $175.70 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| 3 Step Villain | $200K | $628 | $219.80 | 65% off | PFD | Three-phase Villain variant with 10%, 6% and 6% targets. |
+| Instant Hero | $2.5K | $88 | $30.80 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $5K | $122 | $42.70 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $10K | $268 | $93.80 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $25K | $633 | $221.55 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $50K | $1,048 | $366.80 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $75K | $1,347 | $471.45 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $100K | $1,635 | $572.25 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $150K | $2,230 | $780.50 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $200K | $2,813 | $984.55 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Hero | $300K | $3,978 | $1,392.30 | 65% off | PFD | Instant Hero variant with 3% daily loss and 8% max loss. |
+| Instant Elite | $2.5K | $158 | $55.30 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $5K | $263 | $92.05 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $10K | $408 | $142.80 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $25K | $839 | $293.65 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $50K | $1,154 | $403.90 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $75K | $1,574 | $550.90 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $100K | $2,099 | $734.65 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $150K | $2,834 | $991.90 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Elite | $200K | $3,254 | $1,138.90 | 65% off | PFD | Instant Elite variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $2.5K | $71 | $24.85 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $5K | $102 | $35.70 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $10K | $214 | $74.90 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $25K | $507 | $177.45 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $50K | $838 | $293.30 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $75K | $1,078 | $377.30 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $100K | $1,308 | $457.80 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $150K | $1,784 | $624.40 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $200K | $2,250 | $787.50 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $300K | $2,813 | $984.55 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
+| Instant Villain | $400K | $3,254 | $1,138.90 | 65% off | PFD | Instant Villain variant with 3% daily loss and 6% max loss. |
 
 ### Funded Hero evaluation rules by program
 

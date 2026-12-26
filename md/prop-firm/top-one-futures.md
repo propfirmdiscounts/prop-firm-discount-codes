@@ -37,6 +37,18 @@ Futures traders can compare Top One Futures account routes here, starting with c
 - Official social channels: X: @TopOneFutures (https://x.com/TopOneFutures) · Discord: https://discord.gg/6wTPNM9XwN (https://discord.gg/6wTPNM9XwN) · Telegram: not found on official site · Instagram: not found on official site
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-16
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-16 | X-Zero instant funding programme | — | Instant 25K/50K no evaluation/consistency, 25K list $623, hard DLL $750/$1,500, EOD trailing MLL $1,250/$2,500, 7 winning days, split 90% | https://x.com/TopOneFutures/status/2133207642193682833 |
+
 ## Top One Futures challenge pricing & trading rules
 
 The Top One Futures discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/toponefutures.
@@ -45,24 +57,24 @@ The pricing table covers 18 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Elite Daily | $25K | $178 | $89 | 50% off | PFD | Average Payout for Elite Daily account: $948. Monthly payment. No Activation Fee. · - No Activation Fee- Monthly payment. |
-| Elite Daily | $50K | $218 | $109 | 50% off | PFD | Average Payout for Elite Daily account: $948. Monthly payment. No Activation Fee. · - No Activation Fee- Monthly payment. |
-| Elite Daily | $100K | $398 | $199 | 50% off | PFD | Average Payout for Elite Daily account: $948. Monthly payment. No Activation Fee. · - No Activation Fee- Monthly payment. |
-| Elite Daily | $150K | $549 | $274.50 | 50% off | PFD | Average Payout for Elite Daily account: $948. Monthly payment. No Activation Fee. · - No Activation Fee- Monthly payment. |
-| Elite Access | $25K | $139 | $69.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. One-Time Payment. Activation fee after passing. · - One-Time Payment |
-| Elite Access | $50K | $189 | $94.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. One-Time Payment. Activation fee after passing. · - One-Time Payment |
-| Elite Access | $100K | $259 | $129.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. One-Time Payment. Activation fee after passing. · - One-Time Payment |
-| Elite Access | $150K | $359 | $179.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. One-Time Payment. Activation fee after passing. · - One-Time Payment |
-| INSTANT Sim Funded | $25K | $419 | $209.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. One-Time Payment. · - One-Time Payment |
-| INSTANT Sim Funded | $50K | $679 | $339.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. One-Time Payment. · - One-Time Payment |
-| INSTANT Sim Funded | $100K | $821 | $410.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. One-Time Payment. · - One-Time Payment |
-| INSTANT Sim Funded | $150K | $939 | $469.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. One-Time Payment. · - One-Time Payment |
-| IGNITE Instant Funding | $25K | $218 | $109 | 50% off | PFD | Average Payout for Ignite account: $1,206. One-Time Payment. · - One-Time Payment |
-| IGNITE Instant Funding | $50K | $398 | $199 | 50% off | PFD | Average Payout for Ignite account: $1,206. One-Time Payment. · - One-Time Payment |
-| IGNITE Instant Funding | $100K | $563 | $281.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. One-Time Payment. · - One-Time Payment |
-| IGNITE Instant Funding | $150K | $799 | $399.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. One-Time Payment. · - One-Time Payment |
-| X-Zero | $25K | $623 | $311.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. No Activation Fee. No monthly fee. One-time payment. Max 3 accounts of the same size. Add-ons: 100% profit split (+25%), double contracts (+20%). · - No Activation Fee - One-Time Payment |
-| X-Zero | $50K | $997 | $498.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. No Activation Fee. No monthly fee. One-time payment. Max 3 accounts of the same size. Add-ons: 100% profit split (+25%), double contracts (+20%). · - No Activation Fee - One-Time Payment |
+| Elite Daily | $25K | $178 | $89 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Daily | $50K | $218 | $109 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Daily | $100K | $398 | $199 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Daily | $150K | $549 | $274.50 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Access | $25K | $139 | $69.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| Elite Access | $50K | $189 | $94.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| Elite Access | $100K | $259 | $129.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| Elite Access | $150K | $359 | $179.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| INSTANT Sim Funded | $25K | $419 | $209.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| INSTANT Sim Funded | $50K | $679 | $339.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| INSTANT Sim Funded | $100K | $821 | $410.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| INSTANT Sim Funded | $150K | $939 | $469.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| IGNITE Instant Funding | $25K | $218 | $109 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| IGNITE Instant Funding | $50K | $398 | $199 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| IGNITE Instant Funding | $100K | $563 | $281.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| IGNITE Instant Funding | $150K | $799 | $399.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| X-Zero | $25K | $623 | $311.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. Max 3 accounts of the same size. Payout caps grow on the 2nd and 3rd+ payouts. Optional add-ons: 100% profit split, double contracts. |
+| X-Zero | $50K | $997 | $498.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. Max 3 accounts of the same size. Payout caps grow on the 2nd and 3rd+ payouts. Optional add-ons: 100% profit split, double contracts. |
 
 ### Top One Futures evaluation rules by program
 

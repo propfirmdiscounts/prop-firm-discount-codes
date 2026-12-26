@@ -20,6 +20,29 @@ AquaFutures has merged into AquaFunded and now operates as AquaFunded Futures, s
 - Firm overview page: https://propfirmdiscount.com/prop-firm/aquafutures/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/aquafutures/ (markdown: https://propfirmdiscount.com/deals/aquafutures/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: AquaFunded FZCO t/a AquaFunded (UAE); AquaFunded LTD (Saint Lucia, simulated services)
+- Founded year: 2023
+- HQ country: United Arab Emirates; Saint Lucia
+- Registered / HQ address: IFZA Business Park, DDP, Premises 35882-001, Dubai Silicon Oasis, Dubai, UAE; The Sotheby Building, Ground Floor, Rodney Village, Rodney Bay, Gros-Islet, SW18 1TA, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Deepcharts
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: $500 (Flex/Bolt/Daily Futures); 1% of starting balance (Instant Futures, $250-$1,500)
+- Payout processing time (published claim, not independently verified): Within 24 business hours (Futures; 24-hour payout guarantee, 38-minute average claim) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Anguilla, Azerbaijan, Barbados, Belarus, Benin, Botswana, Burkina Faso, Burundi, Cambodia, Cayman Islands, Central African Republic, Chad, Cuba, Egypt, Eritrea, Ethiopia, Ghana, Gibraltar, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Jordan, Kenya, Kosovo, Kyrgyzstan, Laos, Lebanon, Liberia, Libya, Mali, Mauritania, Morocco, Mozambique, Myanmar, Nepal, Nicaragua, Niger, Nigeria, North Korea, Pakistan, Palestine, Panama, Philippines, Qatar, Republic of the Congo, Russia, Rwanda, Saint Vincent and the Grenadines, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Sudan, Syria, Tajikistan, Tanzania, Thailand, Togo, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, U.S. Virgin Islands, Uganda, Ukraine, Uzbekistan, Venezuela, Vietnam, Yemen, Zambia, Zimbabwe
+- Official social channels: X: @AquaFunded (https://x.com/AquaFunded) · Discord: https://discord.gg/aquafunded (https://discord.gg/aquafunded) · Telegram: @aquafundedofficial (https://t.me/aquafundedofficial) · Instagram: @aquafundedhq (https://www.instagram.com/aquafundedhq/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## AquaFutures challenge pricing & trading rules
 
 Compare every AquaFutures challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/aquafutures.
@@ -28,22 +51,22 @@ The pricing table covers 16 account options across the Futures market. Prices sh
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Flex | $25K | $85 | $34 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Flex | $50K | $127 | $50.80 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Flex | $100K | $215 | $86 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Flex | $150K | $327 | $130.80 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Instant | $25K | $284 | $113.60 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday trailing drawdown, no consistency rule. |
-| Instant | $50K | $455 | $182 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday trailing drawdown, no consistency rule. |
-| Instant | $100K | $712 | $284.80 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday trailing drawdown, no consistency rule. |
-| Instant | $150K | $1,041 | $416.40 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday trailing drawdown, no consistency rule. |
-| Bolt | $25K | $98 | $39.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. EOD trailing drawdown, no eval consistency rule. |
-| Bolt | $50K | $155 | $62 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. EOD trailing drawdown, no eval consistency rule. |
-| Bolt | $100K | $270 | $108 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. EOD trailing drawdown, no eval consistency rule. |
-| Bolt | $150K | $384 | $153.60 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. EOD trailing drawdown, no eval consistency rule. |
-| Daily | $25K | $88 | $35.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: EOD trailing drawdown, 40% consistency. |
-| Daily | $50K | $124 | $49.60 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: EOD trailing drawdown, 40% consistency. |
-| Daily | $100K | $202 | $80.80 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: EOD trailing drawdown, 40% consistency. |
-| Daily | $150K | $288 | $115.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Default variant: EOD trailing drawdown, 40% consistency. |
+| Flex | $25K | $85 | $34 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Flex | $50K | $127 | $50.80 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Flex | $100K | $215 | $86 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Flex | $150K | $327 | $130.80 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Instant | $25K | $284 | $113.60 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Instant | $50K | $455 | $182 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Instant | $100K | $712 | $284.80 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Instant | $150K | $1,041 | $416.40 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Bolt | $25K | $98 | $39.20 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Bolt | $50K | $155 | $62 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Bolt | $100K | $270 | $108 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Bolt | $150K | $384 | $153.60 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Daily | $25K | $88 | $35.20 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
+| Daily | $50K | $124 | $49.60 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
+| Daily | $100K | $202 | $80.80 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
+| Daily | $150K | $288 | $115.20 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
 
 ### AquaFutures evaluation rules by program
 

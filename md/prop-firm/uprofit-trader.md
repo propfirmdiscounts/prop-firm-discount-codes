@@ -13,6 +13,29 @@ Futures traders weighing a subscription model can use this UProfit Trader profil
 - Firm overview page: https://propfirmdiscount.com/prop-firm/uprofit-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/uprofit-trader/ (markdown: https://propfirmdiscount.com/deals/uprofit-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: UProfit Trader LLC
+- Founded year: 2019
+- HQ country: United States
+- Registered / HQ address: 8 The Green, STE B, Dover, DE 19901, Kent County, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Tradovate, Tradoverse
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, USDC, USDT
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 business hours after approval (firm claim; crypto via RISE nearly instant) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Cuba, Iran, Iraq, Libya, Myanmar, North Korea, Pakistan, Sudan, Syria
+- Official social channels: X: @uprofittrader (https://x.com/uprofittrader) · Discord: https://discord.gg/aJDxZnW2hG (https://discord.gg/aJDxZnW2hG) · Telegram: not found on official site · Instagram: @uprofitofficial (https://www.instagram.com/uprofitofficial/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## UProfit Trader challenge pricing & trading rules
 
 Compare every UProfit Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/uprofit-trader.

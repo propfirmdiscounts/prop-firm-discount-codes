@@ -40,6 +40,11 @@ Doji Perps, formerly Doji Funding, now runs configurable perpetual futures evalu
 - Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Doji Perps challenge pricing & trading rules
 
 The Doji Perps discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/dojifunding.

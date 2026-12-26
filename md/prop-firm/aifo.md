@@ -13,6 +13,29 @@ AIFO builds its Forex/CFD evaluations around AI coaching and account analysis, a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/aifo/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/aifo/ (markdown: https://propfirmdiscount.com/deals/aifo/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: AIFO HOLDING LIMITED (Hong Kong); AIFO Global Ltd (Union of Comoros)
+- Founded year: Not Published
+- HQ country: Hong Kong; Comoros
+- Registered / HQ address: RM 4, 15/F SUNWISE IND BLDG, 16-26 WANG WO TSAI ST TSUEN WAN, HONG KONG; Boulevard de Coalancanthe, Mutsamudu, Anjouan, Union of Comoros
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Average review time 24 hours (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Democratic Republic of the Congo, Eritrea, Iran, Iraq, Libya, Mali, Myanmar, Nicaragua, North Korea, Somalia, South Sudan, Sudan, Syria, United States
+- Official social channels: X: @AIFOhq (https://x.com/AIFOhq) · Discord: https://discord.gg/aifo (https://discord.gg/aifo) · Telegram: not found on official site · Instagram: @aifo.official (https://www.instagram.com/aifo.official/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## AIFO challenge pricing & trading rules
 
 Compare every AIFO challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/aifo.
@@ -21,23 +44,23 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Instant | $10K | $129 | $77.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant | $25K | $289 | $173.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant | $50K | $419 | $251.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant | $100K | $699 | $419.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 2-Step | $10K | $79 | $47.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 2-Step | $25K | $169 | $101.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 2-Step | $50K | $259 | $155.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 2-Step | $100K | $449 | $269.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 2-Step | $200K | $849 | $509.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $10K | $89 | $53.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $25K | $189 | $113.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $50K | $299 | $179.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $100K | $489 | $293.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $200K | $899 | $539.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Sprint | $10K | $149 | $89.40 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Sprint | $25K | $329 | $197.40 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Sprint | $50K | $599 | $359.40 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $10K | $129 | $77.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| Instant | $25K | $289 | $173.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| Instant | $50K | $419 | $251.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| Instant | $100K | $699 | $419.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| 2-Step | $10K | $79 | $47.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $25K | $169 | $101.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $50K | $259 | $155.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $100K | $449 | $269.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $200K | $849 | $509.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 1-Step | $10K | $89 | $53.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $25K | $189 | $113.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $50K | $299 | $179.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $100K | $489 | $293.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $200K | $899 | $539.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| Sprint | $10K | $149 | $89.40 | 40% off | No code required — discount via link | Rapid Trading Account |
+| Sprint | $25K | $329 | $197.40 | 40% off | No code required — discount via link | Rapid Trading Account |
+| Sprint | $50K | $599 | $359.40 | 40% off | No code required — discount via link | Rapid Trading Account |
 
 ### AIFO evaluation rules by program
 

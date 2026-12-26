@@ -16,6 +16,24 @@ Route comparison drives this FTUK profile: company information and contact detai
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ftuk/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ftuk/ (markdown: https://propfirmdiscount.com/deals/ftuk/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Aurepayon Ltd
+- Founded year: 2021
+- HQ country: Cyprus
+- Registered / HQ address: Aiolou & Panagioti Diomidous, 9, Katholiki, 3020 Limassol, Cyprus
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader, TradeLocker, WealthCharts, Tradesea
+- Platform geo-restrictions (firm-stated): MetaTrader 5 (MT5) is not available to residents of the United States; U.S. traders offered TradeLocker/Match-Trader (Forex) and WealthCharts (Futures)
+- Payout methods: Rise, Crypto
+- Minimum payout: $500 (Futures); no minimum published for Forex/CFD (payouts below $500 processed via crypto)
+- Payout processing time (published claim, not independently verified): Approval 24–48 working hours; funds typically arrive 1–3 working days after approval (homepage claim: average payout time 1 hour) (published claim — not independently verified)
+- Restricted countries: Algeria, Democratic Republic of the Congo, Iran, Libya, North Korea, Russia, Somalia, South Sudan, Sudan, Vietnam, Yemen
+- Official social channels: X: @ftuk_com (https://x.com/ftuk_com) · Discord: https://discord.gg/FaAckc742J (https://discord.gg/FaAckc742J) · Telegram: not found on official site · Instagram: @ftukcom (https://www.instagram.com/ftukcom/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
@@ -23,6 +41,13 @@ Route comparison drives this FTUK profile: company information and contact detai
 - Risk details: • Trader-reported case of a $3,274 payout denied in November 2026 (unverified, single case). • Firm still operating and launching products in December 2026.
 - Primary risk source: https://propfirmcase.com/
 - Risk last checked: 2026-12-26
+- Last official event date: 2026-12-07
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-07 | Green Light Futures programme | — | One-step $249–$799, target 6%, EOD trailing 4%, soft DLL 3%, best day ≤40%, no time limit/activation fee, split 90%, payout after 5 winning days | https://faq.ftuk.com/en/articles/18849910 |
 
 ## FTUK challenge pricing & trading rules
 

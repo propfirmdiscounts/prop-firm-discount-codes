@@ -17,6 +17,11 @@ Toptier Trader now trades as TX3 Funding, and this profile preserves the former 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/toptier-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/toptier-trader/ (markdown: https://propfirmdiscount.com/deals/toptier-trader/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Toptier Trader challenge pricing & trading rules
 
 Compare every Toptier Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/toptiertrader.
@@ -25,47 +30,47 @@ The pricing table covers 37 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Instant Standard | $7.5K | $65 | $55.25 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Standard | $10K | $95 | $80.75 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Standard | $25K | $190 | $161.50 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Standard | $50K | $285 | $242.25 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Standard | $100K | $475 | $403.75 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Pro | $10K | $50 | $42.50 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Pro | $25K | $100 | $85 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Pro | $50K | $150 | $127.50 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | Instant Pro | $100K | $250 | $212.50 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 1 Phase | $5K | $49 | $41.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 1 Phase | $7.5K | $59 | $50.15 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 1 Phase | $10K | $99 | $84.15 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 1 Phase | $25K | $189 | $160.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 1 Phase | $50K | $289 | $245.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 1 Phase | $100K | $479 | $407.15 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 1 Phase | $200K | $949 | $806.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Flex | $10K | $59 | $50.15 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Flex | $25K | $149 | $126.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Flex | $50K | $199 | $169.15 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Flex | $100K | $349 | $296.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Pro | $5K | $50 | $42.50 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Pro | $7.5K | $65 | $55.25 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Pro | $10K | $129 | $109.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Pro | $25K | $229 | $194.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Pro | $50K | $335 | $284.75 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Pro | $100K | $549 | $466.65 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Forex/CFD | 2 Phase Pro | $200K | $1,099 | $934.15 | 15% off | No code required — discount via link | Official site now TX3 Funding (formerly Toptier Trader). · One-Time Payment |
-| Futures | Instant | $25K | $532 | $452.20 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Instant | $50K | $765 | $650.25 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Instant | $100K | $998 | $848.30 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Instant | $150K | $1,232 | $1,047.20 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Core | $50K | $214 | $181.90 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Core | $100K | $354 | $300.90 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Core | $150K | $514 | $436.90 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Prestige | $50K | $254 | $215.90 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Prestige | $100K | $434 | $368.90 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
-| Futures | Prestige | $150K | $594 | $504.90 | 15% off | No code required — discount via link | Official site now TX3 Futures. · One-Time Payment. No Activation Fee. |
+| Forex/CFD | Instant Standard | $10K | $50 | $42.50 | 15% off | No code required — discount via link | Instant funding with an 80/20 profit split, 3% daily loss limit, 5% maximum loss limit, 7 minimum trading days, and a 15% consistency rule. |
+| Forex/CFD | Instant Standard | $25K | $100 | $85 | 15% off | No code required — discount via link | Instant funding with an 80/20 profit split, 3% daily loss limit, 5% maximum loss limit, 7 minimum trading days, and a 15% consistency rule. |
+| Forex/CFD | Instant Standard | $50K | $150 | $127.50 | 15% off | No code required — discount via link | Instant funding with an 80/20 profit split, 3% daily loss limit, 5% maximum loss limit, 7 minimum trading days, and a 15% consistency rule. |
+| Forex/CFD | Instant Standard | $100K | $250 | $212.50 | 15% off | No code required — discount via link | Instant funding with an 80/20 profit split, 3% daily loss limit, 5% maximum loss limit, 7 minimum trading days, and a 15% consistency rule. |
+| Forex/CFD | Instant Standard | $200K | $450 | $382.50 | 15% off | No code required — discount via link | Instant funding with an 80/20 profit split, 3% daily loss limit, 5% maximum loss limit, 7 minimum trading days, and a 15% consistency rule. |
+| Forex/CFD | Instant Pro | $10K | $50 | $42.50 | 15% off | No code required — discount via link | Instant funding with a 50/50 profit split, 2% daily loss limit, 5% maximum loss limit, 10 minimum trading days, and a 25% consistency rule. |
+| Forex/CFD | Instant Pro | $25K | $100 | $85 | 15% off | No code required — discount via link | Instant funding with a 50/50 profit split, 2% daily loss limit, 5% maximum loss limit, 10 minimum trading days, and a 25% consistency rule. |
+| Forex/CFD | Instant Pro | $50K | $150 | $127.50 | 15% off | No code required — discount via link | Instant funding with a 50/50 profit split, 2% daily loss limit, 5% maximum loss limit, 10 minimum trading days, and a 25% consistency rule. |
+| Forex/CFD | Instant Pro | $100K | $250 | $212.50 | 15% off | No code required — discount via link | Instant funding with a 50/50 profit split, 2% daily loss limit, 5% maximum loss limit, 10 minimum trading days, and a 25% consistency rule. |
+| Forex/CFD | 1 Phase | $5K | $49 | $41.65 | 15% off | No code required — discount via link | One-phase evaluation with a 10% profit target, 3% daily loss limit, 6% maximum loss limit, 85/15 profit split, and 3 minimum trading days. |
+| Forex/CFD | 1 Phase | $7.5K | $59 | $50.15 | 15% off | No code required — discount via link | One-phase evaluation with a 10% profit target, 3% daily loss limit, 6% maximum loss limit, 85/15 profit split, and 3 minimum trading days. |
+| Forex/CFD | 1 Phase | $10K | $99 | $84.15 | 15% off | No code required — discount via link | One-phase evaluation with a 10% profit target, 3% daily loss limit, 6% maximum loss limit, 85/15 profit split, and 3 minimum trading days. |
+| Forex/CFD | 1 Phase | $25K | $189 | $160.65 | 15% off | No code required — discount via link | One-phase evaluation with a 10% profit target, 3% daily loss limit, 6% maximum loss limit, 85/15 profit split, and 3 minimum trading days. |
+| Forex/CFD | 1 Phase | $50K | $289 | $245.65 | 15% off | No code required — discount via link | One-phase evaluation with a 10% profit target, 3% daily loss limit, 6% maximum loss limit, 85/15 profit split, and 3 minimum trading days. |
+| Forex/CFD | 1 Phase | $100K | $479 | $407.15 | 15% off | No code required — discount via link | One-phase evaluation with a 10% profit target, 3% daily loss limit, 6% maximum loss limit, 85/15 profit split, and 3 minimum trading days. |
+| Forex/CFD | 1 Phase | $200K | $949 | $806.65 | 15% off | No code required — discount via link | One-phase evaluation with a 10% profit target, 3% daily loss limit, 6% maximum loss limit, 85/15 profit split, and 3 minimum trading days. |
+| Forex/CFD | 2 Phase Flex | $10K | $59 | $50.15 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 5 minimum trading days. |
+| Forex/CFD | 2 Phase Flex | $25K | $149 | $126.65 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 5 minimum trading days. |
+| Forex/CFD | 2 Phase Flex | $50K | $199 | $169.15 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 5 minimum trading days. |
+| Forex/CFD | 2 Phase Flex | $100K | $349 | $296.65 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 5 minimum trading days. |
+| Forex/CFD | 2 Phase Pro | $5K | $50 | $42.50 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 3 minimum trading days. |
+| Forex/CFD | 2 Phase Pro | $10K | $129 | $109.65 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 3 minimum trading days. |
+| Forex/CFD | 2 Phase Pro | $25K | $229 | $194.65 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 3 minimum trading days. |
+| Forex/CFD | 2 Phase Pro | $50K | $335 | $284.75 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 3 minimum trading days. |
+| Forex/CFD | 2 Phase Pro | $100K | $549 | $466.65 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 3 minimum trading days. |
+| Forex/CFD | 2 Phase Pro | $200K | $1,149 | $976.65 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 3 minimum trading days. |
+| Forex/CFD | 2 Phase Pro | $300K | $1,649 | $1,401.65 | 15% off | No code required — discount via link | Two-phase evaluation with 10% and 5% profit targets, 5% daily loss limit, 10% maximum loss limit, 80/20 profit split, and 3 minimum trading days. |
+| Futures | Instant | $25K | $532 | $452.20 | 15% off | No code required — discount via link | Instant funding with up to 90% profit split, 4% maximum loss, 20% consistency rule, and no minimum trading days. |
+| Futures | Instant | $50K | $765 | $650.25 | 15% off | No code required — discount via link | Instant funding with up to 90% profit split, 4% maximum loss, 20% consistency rule, and no minimum trading days. |
+| Futures | Instant | $100K | $998 | $848.30 | 15% off | No code required — discount via link | Instant funding with up to 90% profit split, 4% maximum loss, 20% consistency rule, and no minimum trading days. |
+| Futures | Instant | $150K | $1,232 | $1,047.20 | 15% off | No code required — discount via link | Instant funding with up to 90% profit split, 4% maximum loss, 20% consistency rule, and no minimum trading days. |
+| Futures | Core | $50K | $214 | $181.90 | 15% off | No code required — discount via link | One-phase evaluation with a 6% profit target, 5 minimum trading days, 90% profit split, and a 40% funded consistency rule. |
+| Futures | Core | $100K | $354 | $300.90 | 15% off | No code required — discount via link | One-phase evaluation with a 6% profit target, 5 minimum trading days, 90% profit split, and a 40% funded consistency rule. |
+| Futures | Core | $150K | $514 | $436.90 | 15% off | No code required — discount via link | One-phase evaluation with a 6% profit target, 5 minimum trading days, 90% profit split, and a 40% funded consistency rule. |
+| Futures | Prestige | $50K | $254 | $215.90 | 15% off | No code required — discount via link | One-phase evaluation with a 6% profit target, 3 minimum trading days, overnight holding, 90% profit split, and a 50% funded consistency rule. |
+| Futures | Prestige | $100K | $434 | $368.90 | 15% off | No code required — discount via link | One-phase evaluation with a 6% profit target, 3 minimum trading days, overnight holding, 90% profit split, and a 50% funded consistency rule. |
+| Futures | Prestige | $150K | $594 | $504.90 | 15% off | No code required — discount via link | One-phase evaluation with a 6% profit target, 3 minimum trading days, overnight holding, 90% profit split, and a 50% funded consistency rule. |
 
 ### Toptier Trader evaluation rules by program
 
-- **Forex/CFD — Instant Standard (e.g. $7.5K)**
+- **Forex/CFD — Instant Standard (e.g. $10K)**
   - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% (Static) · Min Trading Days: 7 · Consistency: 15% · Profit Split: 80% · First Payout: After 14 days · Payout Cap: 5% of initial balance · Leverage: 20:1
 - **Forex/CFD — Instant Pro (e.g. $10K)**
   - Performance Rules: Daily Drawdown: 2% · Max Drawdown: 5% (Trailing) · Min Trading Days: 10 · Consistency: 25% · Profit Split: 50% · First Payout: After 10 days · Payout Cap: 5% of initial balance · Leverage: 20:1

@@ -20,6 +20,11 @@ Super Funded now sits under the Eightcap Challenges brand for new challenges, a 
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/super-funded/ (markdown: https://propfirmdiscount.com/deals/super-funded/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Super Funded challenge pricing & trading rules
 
 The Super Funded discount code CHUN offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/superfunded.

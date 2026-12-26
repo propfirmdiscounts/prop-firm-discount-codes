@@ -13,6 +13,11 @@ Funding Rock's payment structures set it apart, and this profile explains them a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funding-rock/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funding-rock/ (markdown: https://propfirmdiscount.com/deals/funding-rock/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Funding Rock challenge pricing & trading rules
 
 Compare every Funding Rock challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundingrock.

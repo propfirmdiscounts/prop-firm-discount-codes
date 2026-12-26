@@ -37,6 +37,11 @@ SabioTrade runs its own trading platform for Forex and CFD accounts, and this pr
 - Official social channels: X: @SabioTrade (https://x.com/SabioTrade) · Discord: https://discord.gg/sabiotrade (https://discord.gg/sabiotrade) · Telegram: @sabiotrade (https://t.me/sabiotrade) · Instagram: @sabiotrade (https://www.instagram.com/sabiotrade/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## SabioTrade challenge pricing & trading rules
 
 The SabioTrade discount code PFD offers 30% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/sabiotrade.
@@ -45,20 +50,20 @@ The pricing table covers 14 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Single Accounts | $1K | $10 | $7 | 30% off | PFD | Sabio Go - One-Time Payment. No Activation Fee. |
-| Single Accounts | $20K | $139 | $97.30 | 30% off | PFD | Essential - One-Time Payment. No Activation Fee. |
-| Single Accounts | $50K | $339 | $237.30 | 30% off | PFD | Plus - One-Time Payment. No Activation Fee. |
-| Single Accounts | $75K | $709 | $496.30 | 30% off | PFD | VIP PRO (2 x $75K) - One-Time Payment. No Activation Fee. |
-| Single Accounts | $100K | $549 | $384.30 | 30% off | PFD | Advanced - One-Time Payment. No Activation Fee. |
-| Single Accounts | $200K | $1,079 | $755.30 | 30% off | PFD | Ultimate - One-Time Payment. No Activation Fee. |
-| Single Accounts | $650K | $3,449 | $2,414.30 | 30% off | PFD | Prime - One-Time Payment. No Activation Fee. |
-| Single Accounts | $1000K | $6,889 | $4,822.30 | 30% off | PFD | Supreme - One-Time Payment. No Activation Fee. |
-| Day Trading | $35K | $219 | $153.30 | 30% off | PFD | Blaze (Day Trading) - One-Time Payment. No Activation Fee. |
-| Day Trading | $50K | $559 | $391.30 | 30% off | PFD | Daybreak (Day Trading) - One-Time Payment. No Activation Fee. |
-| Day Trading | $100K | $1,689 | $1,182.30 | 30% off | PFD | Surge (Day Trading) - One-Time Payment. No Activation Fee. |
-| Day Trading | $300K | $3,329 | $2,330.30 | 30% off | PFD | Apex (Day Trading) - One-Time Payment. No Activation Fee. |
-| PRO | $20K (pro 3) | $299 | $209.30 | 30% off | PFD | PRO 3 - One-Time Payment. No Activation Fee. |
-| PRO | $20K (pro 12) | $959 | $671.30 | 30% off | PFD | PRO 12 - One-Time Payment. No Activation Fee. |
+| Single Accounts | $1K | $10 | $7 | 30% off | PFD | Sabio Go |
+| Single Accounts | $20K | $139 | $97.30 | 30% off | PFD | Essential |
+| Single Accounts | $50K | $339 | $237.30 | 30% off | PFD | Plus |
+| Single Accounts | $75K | $709 | $496.30 | 30% off | PFD | VIP PRO (2 x $75K) |
+| Single Accounts | $100K | $549 | $384.30 | 30% off | PFD | Advanced |
+| Single Accounts | $200K | $1,079 | $755.30 | 30% off | PFD | Ultimate |
+| Single Accounts | $650K | $3,449 | $2,414.30 | 30% off | PFD | Prime |
+| Single Accounts | $1000K | $6,889 | $4,822.30 | 30% off | PFD | Supreme |
+| Day Trading | $35K | $219 | $153.30 | 30% off | PFD | Blaze |
+| Day Trading | $50K | $559 | $391.30 | 30% off | PFD | Daybreak |
+| Day Trading | $100K | $1,689 | $1,182.30 | 30% off | PFD | Surge |
+| Day Trading | $300K | $3,329 | $2,330.30 | 30% off | PFD | Apex |
+| PRO | $20K (pro 3) | $299 | $209.30 | 30% off | PFD | PRO 3 |
+| PRO | $20K (pro 12) | $959 | $671.30 | 30% off | PFD | PRO 12 |
 
 ### SabioTrade evaluation rules by program
 

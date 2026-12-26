@@ -16,6 +16,29 @@ Atmos Funded is presented here with company information, contact details and tra
 - Firm overview page: https://propfirmdiscount.com/prop-firm/atmos-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/atmos-funded/ (markdown: https://propfirmdiscount.com/deals/atmos-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: AtmosFunded Ltd (Cyprus, operational/educational services); Atmos Global Ltd (Comoros, trading activities)
+- Founded year: Not Published
+- HQ country: Cyprus; Comoros
+- Registered / HQ address: Naxou 1, 1st Floor, Office 103, Strovolos, 2043, Nicosia, Cyprus (AtmosFunded Ltd); Bonovo Road, Fomboni, Island of Mohéli, Union of Comoros (Atmos Global Ltd)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, USDT/BTC/ETH
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): 2-5 business days (help center); homepage claims rewards processed within hours (published claim — not independently verified)
+- Restricted countries: American Samoa, Belarus, Belgium, Iraq, North Korea, Northern Mariana Islands, Palestine, Puerto Rico, Russia, U.S. Virgin Islands, Ukraine, United States, Wallis and Futuna, Yemen, Zimbabwe
+- Official social channels: X: @AtmosFunded (https://x.com/AtmosFunded) · Discord: https://discord.gg/atmos (https://discord.gg/atmos) · Telegram: not found on official site · Instagram: @atmosfunded (https://www.instagram.com/atmosfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Atmos Funded challenge pricing & trading rules
 
 Compare every Atmos Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/atmosfunded.

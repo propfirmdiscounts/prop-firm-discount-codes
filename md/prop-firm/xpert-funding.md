@@ -12,6 +12,14 @@ Xpert Funding is reported closed, and this profile keeps company information, co
 - Firm overview page: https://propfirmdiscount.com/prop-firm/xpert-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/xpert-funding/ (markdown: https://propfirmdiscount.com/deals/xpert-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: Watch / Advisory (`watch`) — community allegation, not independently verified
+- Risk source type: Community Report (Unverified) (`community_unverified`)
+- Risk details: • Reported permanently closing in early 2026 after a cyberattack/insolvency (shutdown tracker relaying a firm statement, unverified). • Website not operating as of 2026-12-26.
+- Primary risk source: https://www.propfirmverifier.com/prop-firm-shutdowns
+- Risk last checked: 2026-12-26
+
 ## Xpert Funding active promotions & deal ledger
 
 - Full Xpert Funding campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/xpert-funding/ (markdown mirror: https://propfirmdiscount.com/deals/xpert-funding/md)

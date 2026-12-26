@@ -13,6 +13,11 @@ MVFunded is the MarketsVox-backed, MT5-based firm behind matching 1 Step and 2 S
 - Firm overview page: https://propfirmdiscount.com/prop-firm/mvfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/mvfunded/ (markdown: https://propfirmdiscount.com/deals/mvfunded/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## MVFunded challenge pricing & trading rules
 
 Compare every MVFunded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/mvfunded.

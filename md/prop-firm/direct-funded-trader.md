@@ -20,6 +20,29 @@ Direct Funded Trader's Forex/CFD range is organised here through company informa
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/direct-funded-trader/ (markdown: https://propfirmdiscount.com/deals/direct-funded-trader/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: DFT Group LLC
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: Business Center 1, M Floor, The Meydan Hotel, Nad Al Sheba, Dubai, U.A.E.
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, USDT
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Albania, Iran, Kosova, Myanmar, Pakistan, United Arab Emirates, Vietnam
+- Official social channels: X: @Direct_Funded (https://x.com/Direct_Funded) · Discord: https://discord.gg/directfundedtrader (https://discord.gg/directfundedtrader) · Telegram: https://t.me/+E8juKxQq9eA1Njg0 (https://t.me/+E8juKxQq9eA1Njg0) · Instagram: @directfundedtradercom (https://www.instagram.com/directfundedtradercom/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Direct Funded Trader challenge pricing & trading rules
 
 The Direct Funded Trader discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/directfundedtrader.

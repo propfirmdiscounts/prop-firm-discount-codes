@@ -16,6 +16,11 @@ Traddoo has closed and is no longer accepting new traders, so this profile serve
 - Firm overview page: https://propfirmdiscount.com/prop-firm/traddoo/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/traddoo/ (markdown: https://propfirmdiscount.com/deals/traddoo/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Traddoo active promotions & deal ledger
 
 - Full Traddoo campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/traddoo/ (markdown mirror: https://propfirmdiscount.com/deals/traddoo/md)

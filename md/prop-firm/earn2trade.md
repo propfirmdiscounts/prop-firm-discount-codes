@@ -38,6 +38,18 @@ Earn2Trade's futures programmes are compared here through company information, c
 - Official social channels: X: @earn2trade (https://x.com/earn2trade) · Discord: https://discord.gg/earn2trade (https://discord.gg/earn2trade) · Telegram: not found on official site · Instagram: @earn2trade (https://www.instagram.com/earn2trade/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-22
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | Trader Career Path / Gauntlet Mini / Access payment model | Monthly subscription, auto-renew | One-time payment for 60 calendar days to pass, no auto-renew, reset = price paid − $5 + a fresh 60 days; existing subscriptions final renewal by 2027-01-30 | https://www.earn2trade.com/blog/earn2trade-one-time-payment-model/ |
+
 ## Earn2Trade challenge pricing & trading rules
 
 The Earn2Trade discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/earn2trade.

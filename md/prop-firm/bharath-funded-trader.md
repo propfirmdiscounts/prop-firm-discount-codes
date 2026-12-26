@@ -13,6 +13,29 @@ Bharath Funded Trader is built for Indian index-options traders, with simulated 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/bharath-funded-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/bharath-funded-trader/ (markdown: https://propfirmdiscount.com/deals/bharath-funded-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Bharath Funded Trader Edutech Services Pvt Ltd
+- Founded year: 2024
+- HQ country: India
+- Registered / HQ address: Oval House, 03/302 British Hotel Lane, Mumbai, Maharashtra 400001, India
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Bharath Funded Trader proprietary platform (web & mobile)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, Verified Indian bank account
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): 24–48 hours (FAQ); 5–7 business days of approval (About) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: @tradewithbft (https://t.me/tradewithbft) · Instagram: @bharathfundedtrader_ (https://www.instagram.com/bharathfundedtrader_/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Bharath Funded Trader challenge pricing & trading rules
 
 Compare every Bharath Funded Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/bharath-funded-trader.

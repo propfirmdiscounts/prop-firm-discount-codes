@@ -16,6 +16,11 @@ Instant funding with static drawdown is the specialism at Sure Leverage Funding,
 - Firm overview page: https://propfirmdiscount.com/prop-firm/sure-leverage-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/sure-leverage-funding/ (markdown: https://propfirmdiscount.com/deals/sure-leverage-funding/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Sure Leverage Funding challenge pricing & trading rules
 
 Compare every Sure Leverage Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/sureleverage.

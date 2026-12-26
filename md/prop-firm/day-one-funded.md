@@ -13,6 +13,29 @@ Day One Funded is a proprietary trading firm offering Forex/CFD, Futures funded 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/day-one-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/day-one-funded/ (markdown: https://propfirmdiscount.com/deals/day-one-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Day One Funded LLC (website operator); Prop Account, LLC (assessments and funded accounts)
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 12345 Parklawn Drive, Suite 200 #1015, Rockville, MD 20852, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, Rithmic, Volumetrica, PropX, Tickblaze
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: $100 or 1% of the account, whichever is greater
+- Payout processing time (published claim, not independently verified): Within 24 hours of approval (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, Lebanon, Libya, Pakistan, Russia, Somalia, Sudan, Syria, Vietnam
+- Official social channels: X: @DayOneFunded (https://x.com/DayOneFunded) · Discord: https://discord.gg/fnQSdpnxfQ (https://discord.gg/fnQSdpnxfQ) · Telegram: not found on official site · Instagram: @dayonefunding (https://www.instagram.com/dayonefunding/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Day One Funded challenge pricing & trading rules
 
 Compare every Day One Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/day-one-funded.

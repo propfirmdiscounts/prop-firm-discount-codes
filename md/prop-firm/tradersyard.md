@@ -13,6 +13,36 @@ TradersYard is a proprietary trading firm offering Futures funded evaluation pro
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tradersyard/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tradersyard/ (markdown: https://propfirmdiscount.com/deals/tradersyard/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TradersYard GmbH
+- Founded year: 2020
+- HQ country: Austria
+- Registered / HQ address: Leonard-Bernstein-Straße 10, 1220 Vienna, Austria
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, Wise
+- Minimum payout: 1% of initial account balance (Futures; Elite fixed reward tiers)
+- Payout processing time (published claim, not independently verified): 1-2 business days after KYC (firm claim: average ~8 hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan (Futures only), Algeria (Futures only), Andorra (Futures only), Angola (Futures only), Bahamas (Futures only), Barbados (Futures only), Belarus (Futures only), Botswana (Futures only), Burkina Faso (Futures only), Burundi (Futures only), Cambodia (Futures only), Central African Republic (Futures only), Cuba (Futures only), Côte d’Ivoire (Futures only), Democratic Republic of the Congo (Futures only), Ecuador (Futures only), Ethiopia (Futures only), Ghana (Futures only), Haiti (Futures only), Iran (Futures only), Iraq (Futures only), Jamaica (Futures only), Kenya (Futures only), Laos (Futures only), Lebanon (Futures only), Liberia (Futures only), Libya (Futures only), Mali (Futures only), Mongolia (Futures only), Mozambique (Futures only), Myanmar (Futures only), Nicaragua (Futures only), Nigeria (Futures only), North Korea (Futures only), Papua New Guinea (Futures only), Philippines (Futures only), Russia (Futures only), Senegal (Futures only), Somalia (Futures only), South Sudan (Futures only), Sudan (Futures only), Syria (Futures only), Trinidad and Tobago (Futures only), Uganda (Futures only), Yemen (Futures only), Zimbabwe (Futures only)
+- Official social channels: X: @TradersYard (https://x.com/TradersYard) · Discord: https://discord.gg/2j2zYnTHYp (https://discord.gg/2j2zYnTHYp) · Telegram: not found on official site · Instagram: @tradersyard (https://www.instagram.com/tradersyard/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-15
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | Live / Elite pathway | Live/scaling pathway existed | Live removed: on reaching 10 rewards across all funded / 3 rewards on one funded / $20,000 cumulative rewards, trader receives the final reward + compensation of 45% of profit on the starting balance (capped at 45% of max DD), all accounts closed, 30-day cooldown, afterwards only the invitation-only simulated Elite with fixed rewards can be bought | https://help.tradersyard.com/en/articles/18852784-futures-faqs |
+
 ## TradersYard challenge pricing & trading rules
 
 Compare every TradersYard challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tradersyard.

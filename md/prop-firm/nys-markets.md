@@ -38,6 +38,11 @@ NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profil
 - Official social channels: X: @NYSMarkets (https://x.com/NYSMarkets) · Discord: https://discord.gg/m8T7h9BtmU (https://discord.gg/m8T7h9BtmU) · Telegram: @nysmarkets (https://t.me/nysmarkets) · Instagram: not found on official site
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## NYS Markets challenge pricing & trading rules
 
 The NYS Markets discount code PFD offers 75% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/nys-markets.

@@ -13,6 +13,29 @@ FunderBlu is a proprietary trading firm offering Forex/CFD funded evaluation pro
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funderblu/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funderblu/ (markdown: https://propfirmdiscount.com/deals/funderblu/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FunderBlu Company Limited (Hong Kong, operator); ElevateBlu FZ-LLC (UAE, marketing)
+- Founded year: 2025 (footer); conceived 2023, global launch January 2026 (About)
+- HQ country: Hong Kong; United Arab Emirates
+- Registered / HQ address: Unit 2904-05, 29/F, Universal Trade Centre, 3 Arbuthnot Road, Central, Hong Kong; Office 2107, The Binary by Omniyat, Business Bay, Dubai, UAE
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Not Published
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Major e-wallets
+- Minimum payout: $100 (1-Step / 2-Step); 4% of initial balance (Instant)
+- Payout processing time (published claim, not independently verified): 24–72 business hours after approval (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @FunderBlu (https://x.com/FunderBlu) · Discord: https://discord.gg/funderblu (https://discord.gg/funderblu) · Telegram: @funderbluofficial (https://t.me/funderbluofficial) · Instagram: @funderblu (https://www.instagram.com/funderblu/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FunderBlu challenge pricing & trading rules
 
 Compare every FunderBlu challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/funderblu.

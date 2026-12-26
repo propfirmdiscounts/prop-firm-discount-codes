@@ -13,6 +13,11 @@ Investiqa splits its range between Forex/CFD and dedicated crypto evaluations, a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/investiqa/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/investiqa/ (markdown: https://propfirmdiscount.com/deals/investiqa/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Investiqa challenge pricing & trading rules
 
 Compare every Investiqa challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/investiqa.

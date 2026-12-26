@@ -23,6 +23,13 @@ My Forex Funds was shut down following regulatory action and is recorded here th
 - Risk details: • Closed since 2023 and still not selling as of 2026-12-26. • Firm announced a return on 2027-01-04 with a restoration plan for pre-closure accounts. • Flag stays closure until sales actually reopen.
 - Primary risk source: https://x.com/MyForexFunds/status/2131436798564032551
 - Risk last checked: 2026-12-26
+- Last official event date: 2026-12-11
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | Return/restoration announcement | Frozen since 2023-08-29, waitlist | Return announced for 2027-01-04; accounts restored to their exact 2023-08-29 phase/equity in 2 stages of 50% each, 30 days apart, choice of original rules or the new structure | https://x.com/MyForexFunds/status/2131436798564032551 |
 
 ## My Forex Funds (MFF) active promotions & deal ledger
 

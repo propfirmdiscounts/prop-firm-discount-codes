@@ -13,6 +13,11 @@ We Fund You Trade offers a single 2-Step Challenge, and this profile sets it out
 - Firm overview page: https://propfirmdiscount.com/prop-firm/we-fund-you-trade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/we-fund-you-trade/ (markdown: https://propfirmdiscount.com/deals/we-fund-you-trade/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## We Fund You Trade challenge pricing & trading rules
 
 Compare every We Fund You Trade challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/wefundyoutrade.

@@ -13,6 +13,11 @@ Options traders get a focused reference in this Strix Options profile: company i
 - Firm overview page: https://propfirmdiscount.com/prop-firm/strix-options/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/strix-options/ (markdown: https://propfirmdiscount.com/deals/strix-options/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Strix Options challenge pricing & trading rules
 
 Compare every Strix Options challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/strix-options.

@@ -13,6 +13,29 @@ Prop Hub is a proprietary trading firm offering Predictions funded evaluation pr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/prop-hub/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/prop-hub/ (markdown: https://propfirmdiscount.com/deals/prop-hub/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Sharikat al-Marfa Ltd
+- Founded year: Not Published
+- HQ country: Seychelles
+- Registered / HQ address: Suite 3, 1st Floor La Ciotat Building, Mont Fleuri, Mahé, Seychelles
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Prop Hub (Polymarket markets)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT (TRC20/BEP20), USDC (ERC20/Polygon/Solana/BEP20)
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 72 hours of request (or KYC approval if verification needed) (published claim — not independently verified)
+- Restricted countries: Central African Republic, Cuba, Democratic Republic of the Congo, Ethiopia, Iran, Iraq, Lebanon, Libya, North Korea, Somalia, South Sudan, Sudan, Syria, U.S. Minor Outlying Islands, Zimbabwe
+- Official social channels: X: @prophubpro (https://x.com/prophubpro) · Discord: not found on official site · Telegram: @prophubpro (https://t.me/prophubpro) · Instagram: @prop_hub_pro (https://www.instagram.com/prop_hub_pro/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Prop Hub challenge pricing & trading rules
 
 Compare every Prop Hub challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/prop-hub.

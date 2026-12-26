@@ -13,6 +13,29 @@ Carrot Funding is a proprietary trading firm offering Perps funded evaluation pr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/carrot-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/carrot-funding/ (markdown: https://propfirmdiscount.com/deals/carrot-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: CTECHNOLOGIES GAMING DEVELOPMENT - FZCO
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Carrot terminal (Hyperliquid venue)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC on-chain
+- Minimum payout: $125 (before profit split)
+- Payout processing time (published claim, not independently verified): Usually within 24 hours (up to 30 days if further checks needed) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @carrotfunding (https://x.com/carrotfunding) · Discord: https://discord.gg/hTW3usP5tJ (https://discord.gg/hTW3usP5tJ) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Carrot Funding challenge pricing & trading rules
 
 Compare every Carrot Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/carrot-funding.

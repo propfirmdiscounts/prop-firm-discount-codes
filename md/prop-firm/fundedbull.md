@@ -13,6 +13,11 @@ FundedBull gives Forex/CFD traders a choice of evaluation pace, profiled here wi
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedbull/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedbull/ (markdown: https://propfirmdiscount.com/deals/fundedbull/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FundedBull challenge pricing & trading rules
 
 Compare every FundedBull challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedbull.

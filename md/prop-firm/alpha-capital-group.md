@@ -34,6 +34,18 @@ London-based Alpha Capital Group is set out here with company information, conta
 - Official social channels: X: @AlphaCapitalUK (https://x.com/AlphaCapitalUK) · Discord: https://discord.gg/W5aKKmPRdR (https://discord.gg/W5aKKmPRdR) · Telegram: not found on official site · Instagram: @alphacapitalgroupuk (https://www.instagram.com/alphacapitalgroupuk/)
 - Official website last checked: 2026-12-27
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-14
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | Ops 001 programme | — | 100K one-step $99, target 5%, DLL 1%, max loss 3%, split 90%, first withdrawal from $103K, max $1,000 per withdrawal, discount codes do not apply | https://alphacapitalgroup.uk/posts/alpha-capital-ops-001-100k-account-for-99 |
+
 ## Alpha Capital Group challenge pricing & trading rules
 
 Compare every Alpha Capital Group challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/alphacapitalgroup.
@@ -42,32 +54,32 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Alpha Direct | $2.5K | $30 | $15 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $5K | $67 | $33.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $10K | $97 | $48.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $25K | $197 | $98.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $50K | $257 | $128.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $100K | $457 | $228.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha Direct | $200K | $897 | $448.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Alpha One | $5K | $37 | $18.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $10K | $67 | $33.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $25K | $157 | $78.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $50K | $237 | $118.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $100K | $397 | $198.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha One | $200K | $647 | $323.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha One 6% variant |
-| Alpha Pro | $5K | $37 | $18.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $10K | $57 | $28.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $25K | $177 | $88.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $50K | $297 | $148.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $100K | $527 | $263.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Alpha Pro | $200K | $997 | $498.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee. Alpha Pro 8% variant |
-| Swing | $5K | $70 | $35 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $10K | $147 | $73.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $25K | $247 | $123.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $50K | $357 | $178.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $100K | $577 | $288.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Swing | $200K | $1,097 | $548.50 | 50% off | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Ops 001 | $100K | $99 | $49.50 | 50% off | No code required — discount via link | Limited release. MT5 only. One-Time Payment |
+| Alpha Direct | $2.5K | $30 | $15 | 50% off | No code required — discount via link | Alpha Direct instant variant shown (3% daily loss, 5% trailing max loss to break-even). On-Demand reward cycle; 90% performance split; weekend holding not allowed. |
+| Alpha Direct | $5K | $67 | $33.50 | 50% off | No code required — discount via link | Alpha Direct instant variant shown (3% daily loss, 5% trailing max loss to break-even). On-Demand reward cycle; 90% performance split; weekend holding not allowed. |
+| Alpha Direct | $10K | $97 | $48.50 | 50% off | No code required — discount via link | Alpha Direct instant variant shown (3% daily loss, 5% trailing max loss to break-even). On-Demand reward cycle; 90% performance split; weekend holding not allowed. |
+| Alpha Direct | $25K | $197 | $98.50 | 50% off | No code required — discount via link | Alpha Direct instant variant shown (3% daily loss, 5% trailing max loss to break-even). On-Demand reward cycle; 90% performance split; weekend holding not allowed. |
+| Alpha Direct | $50K | $257 | $128.50 | 50% off | No code required — discount via link | Alpha Direct instant variant shown (3% daily loss, 5% trailing max loss to break-even). On-Demand reward cycle; 90% performance split; weekend holding not allowed. |
+| Alpha Direct | $100K | $457 | $228.50 | 50% off | No code required — discount via link | Alpha Direct instant variant shown (3% daily loss, 5% trailing max loss to break-even). On-Demand reward cycle; 90% performance split; weekend holding not allowed. |
+| Alpha Direct | $200K | $897 | $448.50 | 50% off | No code required — discount via link | Alpha Direct instant variant shown (3% daily loss, 5% trailing max loss to break-even). On-Demand reward cycle; 90% performance split; weekend holding not allowed. |
+| Alpha One | $5K | $37 | $18.50 | 50% off | No code required — discount via link | Alpha One 6% variant shown. Also available: Alpha One 10% (4% daily loss, 6% trailing max loss) and Alpha One 12% (5% daily loss, 8% trailing max loss). On-Demand reward cycle; 90% performance split add-on available. |
+| Alpha One | $10K | $67 | $33.50 | 50% off | No code required — discount via link | Alpha One 6% variant shown. Also available: Alpha One 10% (4% daily loss, 6% trailing max loss) and Alpha One 12% (5% daily loss, 8% trailing max loss). On-Demand reward cycle; 90% performance split add-on available. |
+| Alpha One | $25K | $157 | $78.50 | 50% off | No code required — discount via link | Alpha One 6% variant shown. Also available: Alpha One 10% (4% daily loss, 6% trailing max loss) and Alpha One 12% (5% daily loss, 8% trailing max loss). On-Demand reward cycle; 90% performance split add-on available. |
+| Alpha One | $50K | $237 | $118.50 | 50% off | No code required — discount via link | Alpha One 6% variant shown. Also available: Alpha One 10% (4% daily loss, 6% trailing max loss) and Alpha One 12% (5% daily loss, 8% trailing max loss). On-Demand reward cycle; 90% performance split add-on available. |
+| Alpha One | $100K | $397 | $198.50 | 50% off | No code required — discount via link | Alpha One 6% variant shown. Also available: Alpha One 10% (4% daily loss, 6% trailing max loss) and Alpha One 12% (5% daily loss, 8% trailing max loss). On-Demand reward cycle; 90% performance split add-on available. |
+| Alpha One | $200K | $647 | $323.50 | 50% off | No code required — discount via link | Alpha One 6% variant shown. Also available: Alpha One 10% (4% daily loss, 6% trailing max loss) and Alpha One 12% (5% daily loss, 8% trailing max loss). On-Demand reward cycle; 90% performance split add-on available. |
+| Alpha Pro | $5K | $37 | $18.50 | 50% off | No code required — discount via link | Alpha Pro 8% variant shown. Also available: Alpha Pro 6% (6%/6% targets, 3% daily loss, 6% static max loss) and Alpha Pro 10% (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; 90% performance split add-on available on On-Demand only. |
+| Alpha Pro | $10K | $57 | $28.50 | 50% off | No code required — discount via link | Alpha Pro 8% variant shown. Also available: Alpha Pro 6% (6%/6% targets, 3% daily loss, 6% static max loss) and Alpha Pro 10% (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; 90% performance split add-on available on On-Demand only. |
+| Alpha Pro | $25K | $177 | $88.50 | 50% off | No code required — discount via link | Alpha Pro 8% variant shown. Also available: Alpha Pro 6% (6%/6% targets, 3% daily loss, 6% static max loss) and Alpha Pro 10% (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; 90% performance split add-on available on On-Demand only. |
+| Alpha Pro | $50K | $297 | $148.50 | 50% off | No code required — discount via link | Alpha Pro 8% variant shown. Also available: Alpha Pro 6% (6%/6% targets, 3% daily loss, 6% static max loss) and Alpha Pro 10% (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; 90% performance split add-on available on On-Demand only. |
+| Alpha Pro | $100K | $527 | $263.50 | 50% off | No code required — discount via link | Alpha Pro 8% variant shown. Also available: Alpha Pro 6% (6%/6% targets, 3% daily loss, 6% static max loss) and Alpha Pro 10% (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; 90% performance split add-on available on On-Demand only. |
+| Alpha Pro | $200K | $997 | $498.50 | 50% off | No code required — discount via link | Alpha Pro 8% variant shown. Also available: Alpha Pro 6% (6%/6% targets, 3% daily loss, 6% static max loss) and Alpha Pro 10% (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; 90% performance split add-on available on On-Demand only. |
+| Swing | $5K | $70 | $35 | 50% off | No code required — discount via link | Alpha Swing variant shown (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; weekend holding allowed. No 90% performance split add-on. |
+| Swing | $10K | $147 | $73.50 | 50% off | No code required — discount via link | Alpha Swing variant shown (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; weekend holding allowed. No 90% performance split add-on. |
+| Swing | $25K | $247 | $123.50 | 50% off | No code required — discount via link | Alpha Swing variant shown (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; weekend holding allowed. No 90% performance split add-on. |
+| Swing | $50K | $357 | $178.50 | 50% off | No code required — discount via link | Alpha Swing variant shown (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; weekend holding allowed. No 90% performance split add-on. |
+| Swing | $100K | $577 | $288.50 | 50% off | No code required — discount via link | Alpha Swing variant shown (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; weekend holding allowed. No 90% performance split add-on. |
+| Swing | $200K | $1,097 | $548.50 | 50% off | No code required — discount via link | Alpha Swing variant shown (10%/5% targets, 5% daily loss, 10% static max loss). Bi-weekly or On-Demand reward cycle; weekend holding allowed. No 90% performance split add-on. |
+| Ops 001 | $100K | $99 | $49.50 | 50% off | No code required — discount via link | Ops 001 variant shown: $100K one-step account, 5% target, 1% daily loss, 90% performance split. Limited Alpha OPS release; up to 3 accounts per trader. |
 
 ### Alpha Capital Group evaluation rules by program
 

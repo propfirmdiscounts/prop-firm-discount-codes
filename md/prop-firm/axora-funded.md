@@ -13,6 +13,29 @@ Axora Funded spans Forex/CFD and futures on its own platform, and this profile o
 - Firm overview page: https://propfirmdiscount.com/prop-firm/axora-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/axora-funded/ (markdown: https://propfirmdiscount.com/deals/axora-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Axora Funded Ltd.
+- Founded year: 2026
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Axora WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT
+- Minimum payout: 50 USDT
+- Payout processing time (published claim, not independently verified): Review aims to complete within 24 hours; USDT sent immediately after approval (firm claim) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @AxoraFunded (https://x.com/AxoraFunded) · Discord: not found on official site · Telegram: @axorafunded (https://t.me/axorafunded) · Instagram: @axorafunded (https://www.instagram.com/axorafunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Axora Funded challenge pricing & trading rules
 
 Compare every Axora Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/axora-funded.

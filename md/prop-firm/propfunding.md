@@ -13,6 +13,29 @@ PropFunding's free-entry one-step evaluation and Express route are set out on th
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propfunding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propfunding/ (markdown: https://propfirmdiscount.com/deals/propfunding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prime Custody (Pty) Ltd
+- Founded year: Not Published
+- HQ country: South Africa
+- Registered / HQ address: 2nd Floor, Nelson Mandela Square, West Tower, Maude St, Johannesburg, Gauteng, 2146, South Africa
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: 64 USDC (funded 4K; 80 PRP minimum profit = 2% of starting balance, 80% share) / $160 USD (live 10K Express; $200 minimum profit = 2% of starting balance, 80% share)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Crimea, Cuba, Donetsk, Iran, Luhansk, Myanmar, North Korea, Russia, United States
+- Official social channels: X: @getpropfunding (https://x.com/getpropfunding) · Discord: https://discord.gg/8z37khrMA6 (https://discord.gg/8z37khrMA6) · Telegram: not found on official site · Instagram: @getpropfunding (https://www.instagram.com/getpropfunding/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## PropFunding challenge pricing & trading rules
 
 Compare every PropFunding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/propfunding.

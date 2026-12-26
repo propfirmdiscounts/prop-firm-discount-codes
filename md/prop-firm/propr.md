@@ -16,6 +16,29 @@ Propr's perpetuals evaluations are laid out on this profile by account type and 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propr/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propr/ (markdown: https://propfirmdiscount.com/deals/propr/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Propr Limited (British Virgin Islands, registration no. 2211330)
+- Founded year: 2026 (launched 14 April 2026)
+- HQ country: British Virgin Islands
+- Registered / HQ address: Trinity Chambers, P.O. Box 4301, Road Town, Tortola VG1110, British Virgin Islands
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Hyperliquid, Polymarket (Predictions)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC (Arbitrum / Hyperliquid)
+- Minimum payout: $20 (Perps Funded; Predictions same $20 minimum after payout unlocked)
+- Payout processing time (published claim, not independently verified): Within 24 hours (on demand; most paid in under 12 hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Bangladesh, Belarus, Burkina Faso, Burundi, Central African Republic, China, Crimea, Cuba, Donetsk, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Luhansk, Mali, Myanmar, Nicaragua, North Korea, Pakistan, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @ProprXYZ (https://x.com/ProprXYZ) · Discord: https://discord.gg/propr (https://discord.gg/propr) · Telegram: not found on official site · Instagram: @propr.xyz (https://www.instagram.com/propr.xyz/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Propr challenge pricing & trading rules
 
 Compare every Propr challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/propr.

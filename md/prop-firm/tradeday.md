@@ -16,6 +16,11 @@ Chicago-based TradeDay evaluates futures day traders with coaching and research 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tradeday/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tradeday/ (markdown: https://propfirmdiscount.com/deals/tradeday/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## TradeDay challenge pricing & trading rules
 
 Compare every TradeDay challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tradeday.
@@ -24,14 +29,14 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Quick Pay | $25K | $99 | $39.60 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Quick Pay | $50K | $124 | $49.60 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Quick Pay | $100K | $248 | $99.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Quick Pay | $150K | $398 | $159.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $25K | $173 | $69.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $50K | $248 | $99.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $100K | $498 | $199.20 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $150K | $725 | $290 | 60% off | No code required — discount via link | One-Time Payment. No Activation Fee. End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Quick Pay | $25K | $99 | $39.60 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Quick Pay | $50K | $124 | $49.60 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Quick Pay | $100K | $248 | $99.20 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Quick Pay | $150K | $398 | $159.20 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $25K | $173 | $69.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $50K | $248 | $99.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $100K | $498 | $199.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $150K | $725 | $290 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
 
 ### TradeDay evaluation rules by program
 

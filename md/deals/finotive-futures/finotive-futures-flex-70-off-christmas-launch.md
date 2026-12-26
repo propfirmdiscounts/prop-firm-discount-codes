@@ -23,9 +23,9 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 | Account Size | Regular Fee | Est. Deal Price (-70%) | Code |
 |---|---|---|---|
 | $25K | $129 | **$38.70** | Show Code on Deal Page |
-| $50K | $199 | **$59.70** | Show Code on Deal Page |
-| $100K | $349 | **$104.70** | Show Code on Deal Page |
-| $150K | $499 | **$149.70** | Show Code on Deal Page |
+| $50K | $179 | **$53.70** | Show Code on Deal Page |
+| $100K | $299 | **$89.70** | Show Code on Deal Page |
+| $150K | $399 | **$119.70** | Show Code on Deal Page |
 
 *Sample regular vs. discounted fees for Finotive Futures; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/finotivefutures.*
 

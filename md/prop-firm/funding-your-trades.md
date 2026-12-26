@@ -20,6 +20,11 @@ The Prime range defines Funding Your Trades, and this profile introduces the fir
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funding-your-trades/ (markdown: https://propfirmdiscount.com/deals/funding-your-trades/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Funding Your Trades challenge pricing & trading rules
 
 The Funding Your Trades discount code PFD offers 2% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundingyourtrades.

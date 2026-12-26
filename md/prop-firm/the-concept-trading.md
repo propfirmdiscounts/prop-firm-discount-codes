@@ -16,6 +16,11 @@ Australia-based The Concept Trading offers a wide Forex and CFD range, organised
 - Firm overview page: https://propfirmdiscount.com/prop-firm/the-concept-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-concept-trading/ (markdown: https://propfirmdiscount.com/deals/the-concept-trading/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## The Concept Trading challenge pricing & trading rules
 
 Compare every The Concept Trading challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/theconcepttrading.

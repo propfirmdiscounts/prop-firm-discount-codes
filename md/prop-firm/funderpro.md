@@ -16,6 +16,29 @@ FunderPro's tiered range is laid out on this page with company information, cont
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funderpro/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funderpro/ (markdown: https://propfirmdiscount.com/deals/funderpro/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FunderPro Saint Lucia Ltd (Saint Lucia, 2025-00393); FunderPro Ltd (Malta, C104558)
+- Founded year: Not Published
+- HQ country: Malta; Saint Lucia
+- Registered / HQ address: Cali House, Level 3, Vjal ir-Riħan, San Gwann SGN 9020, Malta; The Sotheby Building, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, TradeLocker
+- Platform geo-restrictions (firm-stated): MT5-related information/services not intended for US residents (footer); US not in firm restricted-countries list
+- Payout methods: Rise, Crypto, USDC (ERC20)
+- Minimum payout: $100 (One/Classic/Instant CFD; Pro CFD: at least 1% above initial balance; Futures: $200 minimum on 5 trading days)
+- Payout processing time (published claim, not independently verified): Within 24 business hours (average ~8 hours claimed; homepage: aim within 1 working day from approval) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine (Crimea Region; Donetsk Region; Kherson Region; Luhansk Region; Zaporizhzhia Region), Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @FunderPro (https://x.com/FunderPro) · Discord: https://discord.gg/d5Uf3D2Nzk (https://discord.gg/d5Uf3D2Nzk) · Telegram: @funderpro (https://t.me/funderpro) · Instagram: @funderpro (https://www.instagram.com/funderpro/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FunderPro challenge pricing & trading rules
 
 Compare every FunderPro challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/funderpro.
@@ -24,41 +47,41 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | One Phase | $5K | $69 | $55.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | One Phase | $10K | $109 | $87.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | One Phase | $25K | $219 | $175.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | One Phase | $50K | $319 | $255.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | One Phase | $100K | $539 | $431.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | One Phase | $150K | $799 | $639.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | One Phase | $200K | $989 | $791.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Classic | $5K | $69 | $55.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Classic | $10K | $109 | $87.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Classic | $25K | $219 | $175.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Classic | $50K | $319 | $255.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Classic | $100K | $539 | $431.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Classic | $150K | $799 | $639.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Classic | $200K | $989 | $791.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Pro | $5K | $75 | $60 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Pro | $10K | $129 | $103.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Pro | $25K | $239 | $191.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Pro | $50K | $419 | $335.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Pro | $100K | $659 | $527.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Pro | $150K | $979 | $783.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Pro | $200K | $1,319 | $1,055.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Instant Program | $5K | $79 | $63.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Instant Program | $10K | $169 | $135.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Instant Program | $25K | $339 | $271.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Instant Program | $50K | $499 | $399.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Forex/CFD | Instant Program | $100K | $799 | $639.20 | 20% off | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Futures | Beginner | $50K | $79 | $63.20 | 20% off | No code required — discount via link | No Activation Fee, $79/month |
-| Futures | Beginner | $100K | $149 | $119.20 | 20% off | No code required — discount via link | No Activation Fee, $149/month |
-| Futures | Beginner | $150K | $219 | $175.20 | 20% off | No code required — discount via link | No Activation Fee, $219/month |
-| Futures | Mid-Level | $50K | $218 | $174.40 | 20% off | No code required — discount via link | $89/month + $129 activation fee after passing |
-| Futures | Mid-Level | $100K | $278 | $222.40 | 20% off | No code required — discount via link | $149/month + $129 activation fee after passing |
-| Futures | Mid-Level | $150K | $358 | $286.40 | 20% off | No code required — discount via link | $229/month + $129 activation fee after passing |
-| Futures | Professional | $50K | $338 | $270.40 | 20% off | No code required — discount via link | $219/month + $119 activation fee after passing |
-| Futures | Professional | $100K | $448 | $358.40 | 20% off | No code required — discount via link | $329/month + $119 activation fee after passing |
-| Futures | Professional | $150K | $568 | $454.40 | 20% off | No code required — discount via link | $449/month + $119 activation fee after passing |
+| Forex/CFD | One Phase | $5K | $69 | $55.20 | 20% off | No code required — discount via link | 1-Step • 10% target • 3%/6% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | One Phase | $10K | $109 | $87.20 | 20% off | No code required — discount via link | 1-Step • 10% target • 3%/6% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | One Phase | $25K | $219 | $175.20 | 20% off | No code required — discount via link | 1-Step • 10% target • 3%/6% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | One Phase | $50K | $319 | $255.20 | 20% off | No code required — discount via link | 1-Step • 10% target • 3%/6% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | One Phase | $100K | $539 | $431.20 | 20% off | No code required — discount via link | 1-Step • 10% target • 3%/6% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | One Phase | $150K | $799 | $639.20 | 20% off | No code required — discount via link | 1-Step • 10% target • 3%/6% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | One Phase | $200K | $989 | $791.20 | 20% off | No code required — discount via link | 1-Step • 10% target • 3%/6% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Classic | $5K | $69 | $55.20 | 20% off | No code required — discount via link | 2-Step • 10%/5% targets • 5%/10% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Classic | $10K | $109 | $87.20 | 20% off | No code required — discount via link | 2-Step • 10%/5% targets • 5%/10% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Classic | $25K | $219 | $175.20 | 20% off | No code required — discount via link | 2-Step • 10%/5% targets • 5%/10% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Classic | $50K | $319 | $255.20 | 20% off | No code required — discount via link | 2-Step • 10%/5% targets • 5%/10% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Classic | $100K | $539 | $431.20 | 20% off | No code required — discount via link | 2-Step • 10%/5% targets • 5%/10% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Classic | $150K | $799 | $639.20 | 20% off | No code required — discount via link | 2-Step • 10%/5% targets • 5%/10% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Classic | $200K | $989 | $791.20 | 20% off | No code required — discount via link | 2-Step • 10%/5% targets • 5%/10% drawdown • 80% split • Bi-Weekly rewards |
+| Forex/CFD | Pro | $5K | $75 | $60 | 20% off | No code required — discount via link | 2-Step • 10%/8% targets • 5%/10% drawdown • Up to 90% split • On Demand or Weekly rewards |
+| Forex/CFD | Pro | $10K | $129 | $103.20 | 20% off | No code required — discount via link | 2-Step • 10%/8% targets • 5%/10% drawdown • Up to 90% split • On Demand or Weekly rewards |
+| Forex/CFD | Pro | $25K | $239 | $191.20 | 20% off | No code required — discount via link | 2-Step • 10%/8% targets • 5%/10% drawdown • Up to 90% split • On Demand or Weekly rewards |
+| Forex/CFD | Pro | $50K | $419 | $335.20 | 20% off | No code required — discount via link | 2-Step • 10%/8% targets • 5%/10% drawdown • Up to 90% split • On Demand or Weekly rewards |
+| Forex/CFD | Pro | $100K | $659 | $527.20 | 20% off | No code required — discount via link | 2-Step • 10%/8% targets • 5%/10% drawdown • Up to 90% split • On Demand or Weekly rewards |
+| Forex/CFD | Pro | $150K | $979 | $783.20 | 20% off | No code required — discount via link | 2-Step • 10%/8% targets • 5%/10% drawdown • Up to 90% split • On Demand or Weekly rewards |
+| Forex/CFD | Pro | $200K | $1,319 | $1,055.20 | 20% off | No code required — discount via link | 2-Step • 10%/8% targets • 5%/10% drawdown • Up to 90% split • On Demand or Weekly rewards |
+| Forex/CFD | Instant Program | $5K | $79 | $63.20 | 20% off | No code required — discount via link | Instant • 3%/6% drawdown • 80% split (90% with Add-On) • 15% consistency • Bi-Weekly rewards |
+| Forex/CFD | Instant Program | $10K | $169 | $135.20 | 20% off | No code required — discount via link | Instant • 3%/6% drawdown • 80% split (90% with Add-On) • 15% consistency • Bi-Weekly rewards |
+| Forex/CFD | Instant Program | $25K | $339 | $271.20 | 20% off | No code required — discount via link | Instant • 3%/6% drawdown • 80% split (90% with Add-On) • 15% consistency • Bi-Weekly rewards |
+| Forex/CFD | Instant Program | $50K | $499 | $399.20 | 20% off | No code required — discount via link | Instant • 3%/6% drawdown • 80% split (90% with Add-On) • 15% consistency • Bi-Weekly rewards |
+| Forex/CFD | Instant Program | $100K | $799 | $639.20 | 20% off | No code required — discount via link | Instant • 3%/6% drawdown • 80% split (90% with Add-On) • 15% consistency • Bi-Weekly rewards |
+| Futures | Beginner | $50K | $79 | $63.20 | 20% off | No code required — discount via link | Beginner • 6% target • 80% split • $2,500 payout cap • 14-day cycle |
+| Futures | Beginner | $100K | $149 | $119.20 | 20% off | No code required — discount via link | Beginner • 6% target • 80% split • $2,500 payout cap • 14-day cycle |
+| Futures | Beginner | $150K | $219 | $175.20 | 20% off | No code required — discount via link | Beginner • 6% target • 80% split • $2,500 payout cap • 14-day cycle |
+| Futures | Mid-Level | $50K | $89 | $71.20 | 20% off | No code required — discount via link | Mid-Level • 6% target • 80%→90% split • $5,000 payout cap • 14-day cycle |
+| Futures | Mid-Level | $100K | $149 | $119.20 | 20% off | No code required — discount via link | Mid-Level • 6% target • 80%→90% split • $5,000 payout cap • 14-day cycle |
+| Futures | Mid-Level | $150K | $229 | $183.20 | 20% off | No code required — discount via link | Mid-Level • 6% target • 80%→90% split • $5,000 payout cap • 14-day cycle |
+| Futures | Professional | $50K | $219 | $175.20 | 20% off | No code required — discount via link | Professional • 6% target • 80% split • $10,000 payout cap • 14-day cycle • No profitable-day gate |
+| Futures | Professional | $100K | $329 | $263.20 | 20% off | No code required — discount via link | Professional • 6% target • 80% split • $10,000 payout cap • 14-day cycle • No profitable-day gate |
+| Futures | Professional | $150K | $449 | $359.20 | 20% off | No code required — discount via link | Professional • 6% target • 80% split • $10,000 payout cap • 14-day cycle • No profitable-day gate |
 
 ### FunderPro evaluation rules by program
 

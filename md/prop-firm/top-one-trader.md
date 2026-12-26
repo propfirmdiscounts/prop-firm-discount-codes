@@ -16,6 +16,11 @@ Top One Trader offers a broad Forex and CFD range, set out here with company inf
 - Firm overview page: https://propfirmdiscount.com/prop-firm/top-one-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/top-one-trader/ (markdown: https://propfirmdiscount.com/deals/top-one-trader/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Top One Trader challenge pricing & trading rules
 
 Compare every Top One Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/toponetrader.

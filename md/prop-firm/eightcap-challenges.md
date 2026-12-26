@@ -13,6 +13,29 @@ The Eightcap Challenges profile gathers company information, contact details and
 - Firm overview page: https://propfirmdiscount.com/prop-firm/eightcap-challenges/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/eightcap-challenges/ (markdown: https://propfirmdiscount.com/deals/eightcap-challenges/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Eightcap International Ltd (Challenges operator, Seychelles)
+- Founded year: Not Published
+- HQ country: Seychelles
+- Registered / HQ address: Office 12, 1st Floor, 30 De Castro Street, Tortola, Road Town, VG1110, Seychelles
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, TradingView, TradeLocker
+- Platform geo-restrictions (firm-stated): US residents/citizens: MT4 and MT5 not available (Eightcap does not accept US traders on MetaTrader platforms; TradingView/TradeLocker available subject to eligibility)
+- Payout methods: Crypto, Bank Wire, USDT
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Typically within 2 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, Cuba, Democratic Republic of the Congo, Eritrea, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, North Korea, Palestine, Russia, Saint Lucia, Somalia, South Sudan, Sudan, Syria, Ukraine, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @Partners8cap (https://x.com/Partners8cap) · Discord: https://discord.gg/BFWa674P3Y (https://discord.gg/BFWa674P3Y) · Telegram: not found on official site · Instagram: @eightcapchallenges (https://www.instagram.com/eightcapchallenges/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Eightcap Challenges challenge pricing & trading rules
 
 Compare every Eightcap Challenges challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/eightcap-challenges.

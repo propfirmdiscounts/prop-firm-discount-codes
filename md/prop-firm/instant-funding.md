@@ -34,7 +34,7 @@ Instant accounts are only part of the story at Instant Funding, so this profile 
 - Payout methods: Rise, Crypto
 - Minimum payout: $25 (some programs also require 1.5%/3% profit threshold before payout)
 - Payout processing time (published claim, not independently verified): Within 48 business hours (published claim — not independently verified)
-- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, Congo Republic, Crimea, Cuba, Democratic Republic of the Congo, Eritrea, Guinea, Guinea-Bissau, Iran, Liberia, Libya, Myanmar, North Korea, Papua New Guinea, Russia, Somalia, South Sudan, Sudan, Syria, Vanuatu, Venezuela, Yemen, Zimbabwe
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Eritrea, Guinea, Guinea-Bissau, Iran, Liberia, Libya, Myanmar, North Korea, Papua New Guinea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Vanuatu, Venezuela, Yemen, Zimbabwe
 - Official social channels: X: @instantfundingio (https://x.com/instantfundingio) · Discord: https://discord.gg/3W6xT9sXaS (https://discord.gg/3W6xT9sXaS) · Telegram: @instantfundingio (https://t.me/instantfundingio) · Instagram: @instantfundingio (https://www.instagram.com/instantfundingio/)
 - Official website last checked: 2026-12-27
 

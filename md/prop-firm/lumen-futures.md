@@ -13,6 +13,29 @@ Lumen Futures is a proprietary trading firm offering Futures funded evaluation p
 - Firm overview page: https://propfirmdiscount.com/prop-firm/lumen-futures/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/lumen-futures/ (markdown: https://propfirmdiscount.com/deals/lumen-futures/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Lumen Futures LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 2401 Fountain View Dr, Suite 464 #2794, Houston, TX 77057, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: Rithmic, Quantower, Sierra Chart, ATAS, WealthCharts
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise
+- Minimum payout: $500 (all accounts)
+- Payout processing time (published claim, not independently verified): Up to 2 business days for approval; payment sent same day as approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria (Live only), Bangladesh (Live only), Belarus, Bolivia (Live only), Bosnia and Herzegovina, Bulgaria, Burundi, Cambodia (Live only), Cameroon (Live only), Central African Republic, China (Live only), Crimea, Cuba, Donetsk, Ecuador (Live only), Egypt (Live only), Eritrea, Ethiopia, Guinea, Guinea-Bissau, Haiti, India (Live only), Indonesia (Live only), Iran, Iraq, Kenya (Live only), Kherson and Zaporizhzhia regions of Ukraine, Lebanon, Libya, Luhansk, Malaysia (Live only), Mali, Mexico (Live only), Moldova, Myanmar, Nepal (Live only), Nicaragua, Nigeria (Live only), North Korea, Pakistan (Live only), Philippines (Live only), Republic of the Congo, Russia, Somalia, South Sudan, Sri Lanka (Live only), Sudan, Syria, Tanzania, Thailand (Live only), Uganda, Ukraine, Venezuela, Vietnam (Live only), Yemen, Zimbabwe
+- Official social channels: X: @lumenfutures (https://x.com/lumenfutures) · Discord: https://discord.gg/RgSYCcdz3N (https://discord.gg/RgSYCcdz3N) · Telegram: not found on official site · Instagram: @lumenfutures (https://www.instagram.com/lumenfutures/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Lumen Futures challenge pricing & trading rules
 
 Compare every Lumen Futures challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/lumen-futures.

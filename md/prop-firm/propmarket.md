@@ -13,6 +13,29 @@ Prediction-market traders can review PropMarket here through company information
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propmarket/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propmarket/ (markdown: https://propfirmdiscount.com/deals/propmarket/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Polymarket, Kalshi
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: None (no country restrictions stated)
+- Official social channels: X: not found on official site · Discord: https://discord.gg/prop (https://discord.gg/prop) · Telegram: not found on official site · Instagram: @propmrkt (https://www.instagram.com/propmrkt/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## PropMarket challenge pricing & trading rules
 
 Compare every PropMarket challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/propmarket.

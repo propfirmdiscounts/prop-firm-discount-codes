@@ -16,6 +16,29 @@ Maven Trading gives Forex and CFD traders an unusually wide ladder of entry rout
 - Firm overview page: https://propfirmdiscount.com/prop-firm/maven-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/maven-trading/ (markdown: https://propfirmdiscount.com/deals/maven-trading/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: MAVEN EDU - FZCO trading as Maven Trading (contracting entity, UAE, Terms 1.1); Maventrade LTD (footer, Saint Lucia, reg. 2024-00014); GOLDINEXT LTD (related entity, Cyprus, HE 500921)
+- Founded year: 2022
+- HQ country: United Arab Emirates; Saint Lucia
+- Registered / HQ address: DSO-IFZA, IFZA Properties, Dubai Silicon Oasis, Dubai, United Arab Emirates (MAVEN EDU - FZCO); Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros Islet, Saint Lucia (Maventrade LTD); Spyrou Kyprianou 57, Bybloserve Business Center, Floor 2, 6051 Larnaca, Cyprus (GOLDINEXT LTD)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $20 eligible profit (Standard 1/2/3-Step, OMO, BNPL); 3% of initial balance (Instant Funding & Instant Mini); no minimum stated (Prediction Markets)
+- Payout processing time (published claim, not independently verified): Instant payouts (homepage claim); no specific processing timeframe published in FAQ/Terms (published claim — not independently verified)
+- Restricted countries: Belarus, Cuba, Iran, Myanmar, North Korea, Russia, Saint Lucia, Syria, Venezuela
+- Official social channels: X: @maventrading (https://x.com/maventrading) · Discord: https://discord.gg/maventrading (https://discord.gg/maventrading) · Telegram: not found on official site · Instagram: @maventrading (https://www.instagram.com/maventrading/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Maven Trading challenge pricing & trading rules
 
 Compare every Maven Trading challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/maventrading.
@@ -24,53 +47,53 @@ The pricing table covers 47 account options across Forex/CFD and Predictions mar
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Standard 1-Step | $2K | $15 | $12 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 1-Step | $5K | $19 | $15.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 1-Step | $10K | $37 | $29.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 1-Step | $20K | $68 | $54.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 1-Step | $50K | $170 | $136 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 1-Step | $100K | $380 | $304 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 2-Step | $2K | $19 | $15.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 2-Step | $5K | $22 | $17.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 2-Step | $10K | $44 | $35.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 2-Step | $20K | $88 | $70.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 2-Step | $50K | $220 | $176 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 2-Step | $100K | $440 | $352 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 3-Step | $2K | $13 | $10.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 3-Step | $5K | $17 | $13.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 3-Step | $10K | $38 | $30.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 3-Step | $20K | $76 | $60.80 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 3-Step | $50K | $190 | $152 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Standard 3-Step | $100K | $299 | $239.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant | $2K | $15 | $12 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant | $5K | $19 | $15.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant | $10K | $37 | $29.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant | $20K | $68 | $54.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant | $50K | $170 | $136 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant | $100K | $380 | $304 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant – Minis | $2K | $17 | $13.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant – Minis | $5K | $22 | $17.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant – Minis | $10K | $44 | $35.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant – Minis | $20K | $88 | $70.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant – Minis | $50K | $220 | $176 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Instant – Minis | $100K | $440 | $352 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Static 1-step | $2K | $24 | $19.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Static 1-step | $5K | $29 | $23.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Static 1-step | $10K | $58 | $46.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Static 1-step | $20K | $109 | $87.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Static 1-step | $50K | $259 | $207.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Static 1-step | $100K | $540 | $432 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Omo 2-Step | $2K | $19 | $15.20 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Omo 2-Step | $5K | $32 | $25.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Omo 2-Step | $10K | $62 | $49.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Omo 2-Step | $20K | $122 | $97.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Omo 2-Step | $50K | $238 | $190.40 | 20% off | No code required — discount via link | One-Time Payment |
-| Forex/CFD | Omo 2-Step | $100K | $472 | $377.60 | 20% off | No code required — discount via link | One-Time Payment |
-| Predictions | Predictions – Essential | $5K | $44 | $35.20 | 20% off | No code required — discount via link | One-Time Payment. Prediction markets; Essential (official default) variant. |
-| Predictions | Predictions – Essential | $10K | $84 | $67.20 | 20% off | No code required — discount via link | One-Time Payment. Prediction markets; Essential (official default) variant. |
-| Predictions | Predictions – Essential | $20K | $154 | $123.20 | 20% off | No code required — discount via link | One-Time Payment. Prediction markets; Essential (official default) variant. |
-| Predictions | Predictions – Essential | $50K | $359 | $287.20 | 20% off | No code required — discount via link | One-Time Payment. Prediction markets; Essential (official default) variant. |
-| Predictions | Predictions – Essential | $100K | $599 | $479.20 | 20% off | No code required — discount via link | One-Time Payment. Prediction markets; Essential (official default) variant. |
+| Forex/CFD | Standard 1-Step | $2K | $15 | $12 | 20% off | No code required — discount via link | 1-Step evaluation with an 8% profit target, 3% daily loss and 5% trailing maximum loss. |
+| Forex/CFD | Standard 1-Step | $5K | $19 | $15.20 | 20% off | No code required — discount via link | 1-Step evaluation with an 8% profit target, 3% daily loss and 5% trailing maximum loss. |
+| Forex/CFD | Standard 1-Step | $10K | $37 | $29.60 | 20% off | No code required — discount via link | 1-Step evaluation with an 8% profit target, 3% daily loss and 5% trailing maximum loss. |
+| Forex/CFD | Standard 1-Step | $20K | $68 | $54.40 | 20% off | No code required — discount via link | 1-Step evaluation with an 8% profit target, 3% daily loss and 5% trailing maximum loss. |
+| Forex/CFD | Standard 1-Step | $50K | $170 | $136 | 20% off | No code required — discount via link | 1-Step evaluation with an 8% profit target, 3% daily loss and 5% trailing maximum loss. |
+| Forex/CFD | Standard 1-Step | $100K | $380 | $304 | 20% off | No code required — discount via link | 1-Step evaluation with an 8% profit target, 3% daily loss and 5% trailing maximum loss. |
+| Forex/CFD | Standard 2-Step | $2K | $19 | $15.20 | 20% off | No code required — discount via link | 2-Step evaluation with 8% / 5% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Standard 2-Step | $5K | $22 | $17.60 | 20% off | No code required — discount via link | 2-Step evaluation with 8% / 5% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Standard 2-Step | $10K | $44 | $35.20 | 20% off | No code required — discount via link | 2-Step evaluation with 8% / 5% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Standard 2-Step | $20K | $88 | $70.40 | 20% off | No code required — discount via link | 2-Step evaluation with 8% / 5% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Standard 2-Step | $50K | $220 | $176 | 20% off | No code required — discount via link | 2-Step evaluation with 8% / 5% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Standard 2-Step | $100K | $440 | $352 | 20% off | No code required — discount via link | 2-Step evaluation with 8% / 5% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Standard 3-Step | $2K | $13 | $10.40 | 20% off | No code required — discount via link | 3-Step evaluation with 3% / 3% / 3% profit targets, 2% daily loss and 3% static maximum loss. |
+| Forex/CFD | Standard 3-Step | $5K | $17 | $13.60 | 20% off | No code required — discount via link | 3-Step evaluation with 3% / 3% / 3% profit targets, 2% daily loss and 3% static maximum loss. |
+| Forex/CFD | Standard 3-Step | $10K | $38 | $30.40 | 20% off | No code required — discount via link | 3-Step evaluation with 3% / 3% / 3% profit targets, 2% daily loss and 3% static maximum loss. |
+| Forex/CFD | Standard 3-Step | $20K | $76 | $60.80 | 20% off | No code required — discount via link | 3-Step evaluation with 3% / 3% / 3% profit targets, 2% daily loss and 3% static maximum loss. |
+| Forex/CFD | Standard 3-Step | $50K | $190 | $152 | 20% off | No code required — discount via link | 3-Step evaluation with 3% / 3% / 3% profit targets, 2% daily loss and 3% static maximum loss. |
+| Forex/CFD | Standard 3-Step | $100K | $299 | $239.20 | 20% off | No code required — discount via link | 3-Step evaluation with 3% / 3% / 3% profit targets, 2% daily loss and 3% static maximum loss. |
+| Forex/CFD | Instant | $2K | $15 | $12 | 20% off | No code required — discount via link | Instant funded account with 2% daily loss, 3% trailing maximum loss and a 20% consistency score. |
+| Forex/CFD | Instant | $5K | $19 | $15.20 | 20% off | No code required — discount via link | Instant funded account with 2% daily loss, 3% trailing maximum loss and a 20% consistency score. |
+| Forex/CFD | Instant | $10K | $37 | $29.60 | 20% off | No code required — discount via link | Instant funded account with 2% daily loss, 3% trailing maximum loss and a 20% consistency score. |
+| Forex/CFD | Instant | $20K | $68 | $54.40 | 20% off | No code required — discount via link | Instant funded account with 2% daily loss, 3% trailing maximum loss and a 20% consistency score. |
+| Forex/CFD | Instant | $50K | $170 | $136 | 20% off | No code required — discount via link | Instant funded account with 2% daily loss, 3% trailing maximum loss and a 20% consistency score. |
+| Forex/CFD | Instant | $100K | $380 | $304 | 20% off | No code required — discount via link | Instant funded account with 2% daily loss, 3% trailing maximum loss and a 20% consistency score. |
+| Forex/CFD | Instant – Minis | $2K | $17 | $13.60 | 20% off | No code required — discount via link | Instant Minis funded account with 2% daily loss, 3% trailing maximum loss and a consistency score. |
+| Forex/CFD | Instant – Minis | $5K | $22 | $17.60 | 20% off | No code required — discount via link | Instant Minis funded account with 2% daily loss, 3% trailing maximum loss and a consistency score. |
+| Forex/CFD | Instant – Minis | $10K | $44 | $35.20 | 20% off | No code required — discount via link | Instant Minis funded account with 2% daily loss, 3% trailing maximum loss and a consistency score. |
+| Forex/CFD | Instant – Minis | $20K | $88 | $70.40 | 20% off | No code required — discount via link | Instant Minis funded account with 2% daily loss, 3% trailing maximum loss and a consistency score. |
+| Forex/CFD | Instant – Minis | $50K | $220 | $176 | 20% off | No code required — discount via link | Instant Minis funded account with 2% daily loss, 3% trailing maximum loss and a consistency score. |
+| Forex/CFD | Instant – Minis | $100K | $440 | $352 | 20% off | No code required — discount via link | Instant Minis funded account with 2% daily loss, 3% trailing maximum loss and a consistency score. |
+| Forex/CFD | Static 1-step | $2K | $24 | $19.20 | 20% off | No code required — discount via link | Static 1-step evaluation with a 10% profit target, 3% daily loss and 5% static maximum loss. |
+| Forex/CFD | Static 1-step | $5K | $29 | $23.20 | 20% off | No code required — discount via link | Static 1-step evaluation with a 10% profit target, 3% daily loss and 5% static maximum loss. |
+| Forex/CFD | Static 1-step | $10K | $58 | $46.40 | 20% off | No code required — discount via link | Static 1-step evaluation with a 10% profit target, 3% daily loss and 5% static maximum loss. |
+| Forex/CFD | Static 1-step | $20K | $109 | $87.20 | 20% off | No code required — discount via link | Static 1-step evaluation with a 10% profit target, 3% daily loss and 5% static maximum loss. |
+| Forex/CFD | Static 1-step | $50K | $259 | $207.20 | 20% off | No code required — discount via link | Static 1-step evaluation with a 10% profit target, 3% daily loss and 5% static maximum loss. |
+| Forex/CFD | Static 1-step | $100K | $540 | $432 | 20% off | No code required — discount via link | Static 1-step evaluation with a 10% profit target, 3% daily loss and 5% static maximum loss. |
+| Forex/CFD | Omo 2-Step | $2K | $19 | $15.20 | 20% off | No code required — discount via link | Omo 2-Step evaluation with 6% / 8% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Omo 2-Step | $5K | $32 | $25.60 | 20% off | No code required — discount via link | Omo 2-Step evaluation with 6% / 8% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Omo 2-Step | $10K | $62 | $49.60 | 20% off | No code required — discount via link | Omo 2-Step evaluation with 6% / 8% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Omo 2-Step | $20K | $122 | $97.60 | 20% off | No code required — discount via link | Omo 2-Step evaluation with 6% / 8% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Omo 2-Step | $50K | $238 | $190.40 | 20% off | No code required — discount via link | Omo 2-Step evaluation with 6% / 8% profit targets, 4% daily loss and 8% static maximum loss. |
+| Forex/CFD | Omo 2-Step | $100K | $472 | $377.60 | 20% off | No code required — discount via link | Omo 2-Step evaluation with 6% / 8% profit targets, 4% daily loss and 8% static maximum loss. |
+| Predictions | Predictions – Essential | $5K | $44 | $35.20 | 20% off | No code required — discount via link | Prediction markets; Essential variant with a 9% profit target, no daily loss limit and 5% trailing maximum loss. |
+| Predictions | Predictions – Essential | $10K | $84 | $67.20 | 20% off | No code required — discount via link | Prediction markets; Essential variant with a 9% profit target, no daily loss limit and 5% trailing maximum loss. |
+| Predictions | Predictions – Essential | $20K | $154 | $123.20 | 20% off | No code required — discount via link | Prediction markets; Essential variant with a 9% profit target, no daily loss limit and 5% trailing maximum loss. |
+| Predictions | Predictions – Essential | $50K | $359 | $287.20 | 20% off | No code required — discount via link | Prediction markets; Essential variant with a 9% profit target, no daily loss limit and 5% trailing maximum loss. |
+| Predictions | Predictions – Essential | $100K | $599 | $479.20 | 20% off | No code required — discount via link | Prediction markets; Essential variant with a 9% profit target, no daily loss limit and 5% trailing maximum loss. |
 
 ### Maven Trading evaluation rules by program
 

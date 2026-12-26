@@ -16,6 +16,11 @@ WeFund went offline and is no longer operating, so this profile keeps company in
 - Firm overview page: https://propfirmdiscount.com/prop-firm/wefund/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/wefund/ (markdown: https://propfirmdiscount.com/deals/wefund/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## WeFund active promotions & deal ledger
 
 - Full WeFund campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/wefund/ (markdown mirror: https://propfirmdiscount.com/deals/wefund/md)

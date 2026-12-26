@@ -13,6 +13,29 @@ Orbix Firm applies a two-phase evaluation to sports prediction markets across fo
 - Firm overview page: https://propfirmdiscount.com/prop-firm/orbix-firm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/orbix-firm/ (markdown: https://propfirmdiscount.com/deals/orbix-firm/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Northmark Analytics Inc.
+- Founded year: Not Published
+- HQ country: Canada
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Orbix Firm Platform
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Wise, USDT, USDC
+- Minimum payout: $50 USD
+- Payout processing time (published claim, not independently verified): Within 14 calendar days (firm claim) (published claim — not independently verified)
+- Restricted countries: Canada, Crimea, Cuba, Donetsk, Iran, Luhansk, North Korea, Syria, United States
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Orbix Firm challenge pricing & trading rules
 
 Compare every Orbix Firm challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/orbix-firm.

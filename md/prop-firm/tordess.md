@@ -12,6 +12,11 @@ This Tordess profile gathers company information, contact details and trader rev
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tordess/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tordess/ (markdown: https://propfirmdiscount.com/deals/tordess/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Tordess active promotions & deal ledger
 
 - Full Tordess campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/tordess/ (markdown mirror: https://propfirmdiscount.com/deals/tordess/md)

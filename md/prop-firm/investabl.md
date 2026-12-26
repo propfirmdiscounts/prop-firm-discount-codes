@@ -13,6 +13,29 @@ Investabl is a proprietary trading firm offering Forex/CFD funded evaluation pro
 - Firm overview page: https://propfirmdiscount.com/prop-firm/investabl/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/investabl/ (markdown: https://propfirmdiscount.com/deals/investabl/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Investabl Limited
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Ground Floor, Sotheby Building, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Proprietary WebTrader, Investabl Terminal
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT, USDC, Polygon / Ethereum / BSC networks
+- Minimum payout: 1% of account size, capped at $100
+- Payout processing time (published claim, not independently verified): On demand, in seconds (median claim; manual review 24-48 hours for some) (published claim — not independently verified)
+- Restricted countries: Belarus, Crimea, Cuba, Donetsk, Iran, Luhansk, Myanmar, North Korea, Russia, Syria, United States, Venezuela
+- Official social channels: X: @InvestablProp (https://x.com/InvestablProp) · Discord: https://discord.gg/GRacQDStfB (https://discord.gg/GRacQDStfB) · Telegram: @investabl (https://t.me/investabl) · Instagram: @investabl (https://www.instagram.com/investabl/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Investabl challenge pricing & trading rules
 
 Compare every Investabl challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/investabl.

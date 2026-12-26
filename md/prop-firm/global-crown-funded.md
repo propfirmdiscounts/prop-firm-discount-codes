@@ -13,6 +13,36 @@ Global Crown Funded is a proprietary trading firm offering Forex/CFD, Crypto, Fu
 - Firm overview page: https://propfirmdiscount.com/prop-firm/global-crown-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/global-crown-funded/ (markdown: https://propfirmdiscount.com/deals/global-crown-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prop Account, d/b/a Dashboard Analytix; Forest Park FX LTD; Prop Account LLC (United States); Prop Account Cayman, LC (Cayman Islands)
+- Founded year: Not Published
+- HQ country: Cayman Islands; United States
+- Registered / HQ address: Prop Account LC, Suite 2206 Cassia Court, 72 Market Street, Camana Bay, P.O. Box 32302, Grand Cayman KY1-1209, Cayman Islands; Prop Account LLC, 951 Yamato Rd, Suite 270, Boca Raton, FL 33431, United States
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, GooeyPro, DXFutures
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: PropWallet Credit
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: @globalcrownfun (https://x.com/globalcrownfun) · Discord: not found on official site · Telegram: not found on official site · Instagram: @globalcrownfunded (https://www.instagram.com/globalcrownfunded/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-21
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | Official launch | Waitlist/teaser, operating from 2026-12-01 | Launch announced: Forex & Gold 1/2-Step $5K–$250K split 80%, Futures 4-phase $25K–$150K, Crypto 1/2-Step $5K–$200K split 90%, entry prices from $35 | https://www.globalcrownfunded.com/ |
+
 ## Global Crown Funded challenge pricing & trading rules
 
 Compare every Global Crown Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/global-crown-funded.

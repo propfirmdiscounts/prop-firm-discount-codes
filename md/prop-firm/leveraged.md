@@ -13,6 +13,29 @@ Leveraged spans Forex/CFD and crypto, with Turbo Trade adding a pay-after-pass s
 - Firm overview page: https://propfirmdiscount.com/prop-firm/leveraged/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/leveraged/ (markdown: https://propfirmdiscount.com/deals/leveraged/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: GetLeveraged Ltd (Saint Lucia, service provider); Leveraged Capital Management Ltd (billing/payment agent only)
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Robin Kelton Building, Choc Bay, Castries, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, Revolut, Debit Card, Leveraged credits
+- Minimum payout: USD 100 per Reward request
+- Payout processing time (published claim, not independently verified): Within 48 hours after approval (published claim — not independently verified)
+- Restricted countries: Afghanistan, American Samoa, Belarus, Burundi, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Guam, Haiti, Hong Kong, Iran, Iraq, Lebanon, Libya, Macau, Mali, Myanmar, Nicaragua, North Korea, Northern Mariana Islands, Pakistan, Palestine, Puerto Rico, Russia, Somalia, South Sudan, Sudan, Syria, U.S. Virgin Islands, Ukraine, United States, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @get_leveraged (https://x.com/get_leveraged) · Discord: https://discord.gg/getleveraged (https://discord.gg/getleveraged) · Telegram: not found on official site · Instagram: @get_leveraged (https://www.instagram.com/get_leveraged/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Leveraged challenge pricing & trading rules
 
 Compare every Leveraged challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/leveraged.

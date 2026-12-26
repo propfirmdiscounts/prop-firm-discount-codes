@@ -16,6 +16,11 @@ This Funded Trader Markets profile covers Forex/CFD and perpetuals together: com
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funded-trader-markets/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-trader-markets/ (markdown: https://propfirmdiscount.com/deals/funded-trader-markets/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Funded Trader Markets challenge pricing & trading rules
 
 Compare every Funded Trader Markets challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedtradermarkets.

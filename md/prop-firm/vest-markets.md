@@ -13,6 +13,29 @@ Vest Markets runs its Vest Capital funded programme on its own perpetuals exchan
 - Firm overview page: https://propfirmdiscount.com/prop-firm/vest-markets/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/vest-markets/ (markdown: https://propfirmdiscount.com/deals/vest-markets/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Vest Labs Inc. (Prop/Funded program, Delaware); Vest Exchange Inc. (Exchange/Primary Account, Panama)
+- Founded year: Not Published
+- HQ country: United States; Panama (Exchange entity)
+- Registered / HQ address: 850 New Burton Road, Suite 201, Dover, DE 19904, United States (Vest Labs Inc.)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Vest Markets platform
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC (Base / Arbitrum One)
+- Minimum payout: $1 (Funded payout request; 1 USDC minimum withdrawal to external wallet)
+- Payout processing time (published claim, not independently verified): Within 24 hours (payout request review and credit to Payout Balance) (published claim — not independently verified)
+- Restricted countries: American Samoa (Live only), Cuba, Guam (Live only), Iran, Iraq, North Korea, Northern Mariana Islands (Live only), Philippines, Puerto Rico (Live only), Russia, Somalia, Syria, U.S. Virgin Islands (Live only), United Kingdom (Live only), United States (Live only)
+- Official social channels: X: @vest (https://x.com/vest) · Discord: https://discord.gg/vestmarkets (https://discord.gg/vestmarkets) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Vest Markets challenge pricing & trading rules
 
 Compare every Vest Markets challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/vest-markets.

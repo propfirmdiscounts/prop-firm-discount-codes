@@ -13,6 +13,11 @@ Funded Traders Global spans three evaluation lengths, and this profile lays them
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funded-traders-global/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-traders-global/ (markdown: https://propfirmdiscount.com/deals/funded-traders-global/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Funded Traders Global challenge pricing & trading rules
 
 Compare every Funded Traders Global challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/fundedtradersglobal.

@@ -13,6 +13,29 @@ Crypto and prediction-market traders can compare PolyFunded here through company
 - Firm overview page: https://propfirmdiscount.com/prop-firm/polyfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/polyfunded/ (markdown: https://propfirmdiscount.com/deals/polyfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: PolyFunded proprietary dashboard
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Processed bi-weekly (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @PolyFundedXYZ (https://x.com/PolyFundedXYZ) · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## PolyFunded challenge pricing & trading rules
 
 Compare every PolyFunded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/polyfunded.

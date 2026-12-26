@@ -20,6 +20,11 @@ Crypto traders can use this page as their Klein Funding reference: company infor
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/klein-funding/ (markdown: https://propfirmdiscount.com/deals/klein-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Klein Funding challenge pricing & trading rules
 
 The Klein Funding discount code PFD offers 15% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/kleinfunding.

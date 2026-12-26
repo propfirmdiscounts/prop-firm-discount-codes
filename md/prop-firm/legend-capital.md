@@ -13,6 +13,29 @@ Legend Capital is a proprietary trading firm offering Perps funded evaluation pr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/legend-capital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/legend-capital/ (markdown: https://propfirmdiscount.com/deals/legend-capital/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Many Labs Inc
+- Founded year: Not Published
+- HQ country: Panama
+- Registered / HQ address: Panama City, Republic of Panama
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader, Legend Web Terminal / iOS / Android / Telegram Bot (built on Hyperliquid)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDC to Legend wallet
+- Minimum payout: $10 in accumulated profit (Classic); $0.01 in accumulated profit (Instant); 2% of starting balance in profit (Flex)
+- Payout processing time (published claim, not independently verified): Near-instant after payout check (firm goal; no guaranteed processing time stated) (published claim — not independently verified)
+- Restricted countries: Belarus, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Iran, Libya, Luhansk, Myanmar, North Korea, Russia, Sevastopol, Sudan, Syria, United States and its territories, Venezuela, Yemen
+- Official social channels: X: @LegendTrade (https://x.com/LegendTrade) · Discord: not found on official site · Telegram: not found on official site · Instagram: @app.legend (https://www.instagram.com/app.legend/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Legend Capital challenge pricing & trading rules
 
 Compare every Legend Capital challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/legend-capital.

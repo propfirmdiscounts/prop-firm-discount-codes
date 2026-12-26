@@ -19,6 +19,11 @@ A single evaluation route keeps this Fundex profile focused: company information
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundex/ (markdown: https://propfirmdiscount.com/deals/fundex/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Fundex challenge pricing & trading rules
 
 The Fundex discount code PFD offers 10% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundex.

@@ -16,6 +16,36 @@ A single-step evaluation across three markets is the core of Ment Funding, prese
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ment-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ment-funding/ (markdown: https://propfirmdiscount.com/deals/ment-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Dashboard Analytix LLC (US, Ment Funding); Forest Park FX LTD (BVI, mentfunding.com); Prop Account LLC (US, CFD prop accounts); Prop Account Cayman LC (Cayman Islands)
+- Founded year: 2021
+- HQ country: United States; Cayman Islands
+- Registered / HQ address: Pennsylvania, United States (HQ, per Contact); 5900 Balcones Drive, Suite 100, Austin, TX 78731, United States (registered); Cayman Enterprise City, Cayman Islands (Prop Account Cayman LC)
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, Rithmic, ATAS, PropX, DXFutures
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Not Published
+- Official social channels: X: @mentfunding (https://x.com/mentfunding) · Discord: https://discord.gg/ET7hAsEx (https://discord.gg/ET7hAsEx) · Telegram: not found on official site · Instagram: @mentfunding (https://www.instagram.com/mentfunding/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-23
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | Holiday gold/indices leverage | 10:1 | 5:1 until 2027-01-04, withdrawals normal | https://x.com/MentFunding/status/2135560097954718047 |
+
 ## Ment Funding challenge pricing & trading rules
 
 Compare every Ment Funding challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/mentfunding.
@@ -24,18 +54,18 @@ The pricing table covers 17 account options across Forex/CFD, Futures and Stocks
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link | - |
-| Forex/CFD | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link | - |
-| Forex/CFD | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link | - |
-| Forex/CFD | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link | - |
-| Forex/CFD | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link | - |
-| Forex/CFD | 1-Step Evaluation | $1M | $8,600 | $5,590 | 35% off | No code required — discount via link | - |
-| Forex/CFD | 1-Step Evaluation | $2M | $17,200 | $11,180 | 35% off | No code required — discount via link | - |
-| Futures | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link | - |
-| Futures | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link | - |
-| Futures | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link | - |
-| Futures | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link | - |
-| Futures | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link | - |
+| Forex/CFD | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $1M | $8,600 | $5,590 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $2M | $17,200 | $11,180 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Futures | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
 | Stocks | 1-Step Evaluation – Trailing | $5K | $220 | $143 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
 | Stocks | 1-Step Evaluation – Trailing | $10K | $420 | $273 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
 | Stocks | 1-Step Evaluation – Trailing | $25K | $850 | $552.50 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |

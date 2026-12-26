@@ -12,6 +12,11 @@ FXCI is recorded here through company information, contact details and trader re
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fxci/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fxci/ (markdown: https://propfirmdiscount.com/deals/fxci/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FXCI active promotions & deal ledger
 
 - Full FXCI campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fxci/ (markdown mirror: https://propfirmdiscount.com/deals/fxci/md)

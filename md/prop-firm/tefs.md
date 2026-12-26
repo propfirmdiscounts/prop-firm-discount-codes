@@ -13,6 +13,11 @@ TEFS combines education with simulated trading, and this profile separates its o
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tefs/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tefs/ (markdown: https://propfirmdiscount.com/deals/tefs/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## TEFS challenge pricing & trading rules
 
 Compare every TEFS challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tefs.

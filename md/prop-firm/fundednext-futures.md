@@ -20,6 +20,29 @@ This page gives futures traders their own FundedNext Futures reference: company 
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundednext-futures/ (markdown: https://propfirmdiscount.com/deals/fundednext-futures/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: GrowthNext FZE (UAE); FundedNext Ltd (Comoros); FundedNext Limited (Hong Kong, payment processing); Incenteco Ltd (Cyprus); FN PA Ltd (Cyprus); FundedNext LLC (US)
+- Founded year: 2022
+- HQ country: United Arab Emirates
+- Registered / HQ address: GrowthNext FZE, Office no. 7, AI Robotics HUB, C1 Building, AFZ, Ajman, UAE; FundedNext Ltd, Bonovo Road, Fomboni, Island of Mohéli, Comoros
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire, USDT (ERC20/TRC20), USDC (ERC20), Card, FNmarkets direct deposit
+- Minimum payout: $250 (general Performance Reward); $800 (Legacy/Pro/Evaluation plans with 80/20 split); $100 (Live Funded Account)
+- Payout processing time (published claim, not independently verified): Within 24 hours (firm claim: 99.99% of Performance Rewards processed within 24 hours; USDT typically within 24h) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria (Live only), Angola (Live only), Antarctica, Antigua and Barbuda, Bangladesh, Barbados (Live only), Belarus, Belize, Benin (Live only), Bosnia and Herzegovina (Live only), Botswana (Live only), Bouvet Island, Bulgaria (Live only), Burkina Faso, Burundi, Cabo Verde, Cameroon (Live only), Canada except Ontario (Live only), Chad, Christmas Island (Live only), Clipperton Island (Live only), Cocos Islands (Live only), Comoros, Cook Islands, Coral Sea Islands (Live only), Croatia (Live only), Cuba, Cyprus - North (Live only), Côte d'Ivoire, Democratic Republic of the Congo, Dhekelia (Live only), Djibouti, Dominica (Live only), Equatorial Guinea (Live only), Eritrea, Ethiopia (Live only), Falkland Islands (Live only), Fiji, French West Indies (Live only), Gabon (Live only), Gambia (Live only), Ghana (Live only), Grenada, Guinea (Live only), Guinea-Bissau, Guyana (Live only), Haiti (Live only), Heard and McDonald Islands (Live only), Iran, Iraq, Jamaica (Live only), Jordan, Kazakhstan (Live only), Kenya (Live only), Kiribati (Live only), Kosovo (Live only), Laos, Lebanon, Lesotho, Libya, Malawi, Malaysia, Mali, Malta (Live only), Mauritania (Live only), Mauritius (Live only), Mayotte (Live only), Micronesia (Live only), Monaco (Live only), Mongolia (Live only), Montenegro (Live only), Montserrat (Live only), Morocco (Live only), Mozambique (Live only), Myanmar, Namibia (Live only), Nauru (Live only), Nepal (Live only), Nicaragua (Live only), Niger (Live only), Nigeria (Live only), North Korea, North Macedonia (Live only), Northern Mariana Islands (Live only), Pakistan (Live only), Palestinian Territory Occupied, Panama (Live only), Philippines (Live only), Qatar (Live only), Republic of the Congo, Romania (Live only), Russia, Rwanda, Saint Vincent and the Grenadines (Live only), Sao Tome and Principe (Live only), Senegal (Live only), Serbia (Live only), Seychelles (Live only), Sierra Leone, Slovenia (Live only), Somalia, South Africa (Live only), South Sudan, Sri Lanka, Sudan, Suriname (Live only), Svalbard and Jan Mayen (Live only), Syria, Tajikistan, Tanzania (Live only), Timor-Leste, Togo (Live only), Trinidad and Tobago (Live only), Tunisia (Live only), Turkey (Live only), Turkmenistan (Live only), Tuvalu, Uganda (Live only), Ukraine, Venezuela, Vietnam, Western Balkans (Live only), Western Sahara (Live only), Yemen, Zambia (Live only), Zimbabwe (Live only)
+- Official social channels: X: @FundedNext (https://x.com/FundedNext) · Discord: https://discord.gg/73JvA8mkbq (https://discord.gg/73JvA8mkbq) · Telegram: not found on official site · Instagram: @fundednext (https://www.instagram.com/fundednext/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## FundedNext Futures challenge pricing & trading rules
 
 The FundedNext Futures discount code PFDC offers up to 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/fundednextfutures.

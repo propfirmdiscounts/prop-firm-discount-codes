@@ -13,6 +13,11 @@ Stampede's Classic, Sprint and Sprint Turbo simulated challenges are compared on
 - Firm overview page: https://propfirmdiscount.com/prop-firm/stampede/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/stampede/ (markdown: https://propfirmdiscount.com/deals/stampede/md)
 
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Stampede challenge pricing & trading rules
 
 Compare every Stampede challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/stampede.

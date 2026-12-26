@@ -13,6 +13,29 @@ Cashed is a proprietary trading firm offering Perps funded evaluation programs. 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/cashed/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/cashed/ (markdown: https://propfirmdiscount.com/deals/cashed/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Cashed
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Cuba, Iran, North Korea, Syria, United Kingdom, United States
+- Official social channels: X: @cashedtrade (https://x.com/cashedtrade) · Discord: https://discord.gg/cashed (https://discord.gg/cashed) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## Cashed challenge pricing & trading rules
 
 Compare every Cashed challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/cashed.

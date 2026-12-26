@@ -34,9 +34,14 @@ Equity Edge runs several evaluation families side by side, and this profile keep
 - Payout methods: Crypto, Bank Wire
 - Minimum payout: $125
 - Payout processing time (published claim, not independently verified): Within 48 hours (2 business days) after approval (published claim — not independently verified)
-- Restricted countries: Afghanistan, Belarus, Central African Republic, Chad, Congo, Crimea, Cuba, Eritrea, Ethiopia, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Mauritania, Myanmar, Nicaragua, North Korea, Pakistan, Qatar, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, United States, Venezuela, Yemen, Zimbabwe
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Chad, Crimea, Cuba, Eritrea, Ethiopia, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Mauritania, Myanmar, Nicaragua, North Korea, Pakistan, Qatar, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, United States, Venezuela, Yemen, Zimbabwe
 - Official social channels: X: @EquityEdgeUK (https://x.com/EquityEdgeUK) · Discord: https://discord.gg/equityedge (https://discord.gg/equityedge) · Telegram: not found on official site · Instagram: @equityedgeuk (https://www.instagram.com/equityedgeuk/)
 - Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
 
 ## Equity Edge challenge pricing & trading rules
 
@@ -46,58 +51,58 @@ The pricing table covers 52 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Legacy 1 Step | $2.5K | $24 | $19.20 | 20% off | PFD | - |
-| Legacy 1 Step | $5K | $29 | $23.20 | 20% off | PFD | - |
-| Legacy 1 Step | $10K | $54 | $43.20 | 20% off | PFD | - |
-| Legacy 1 Step | $25K | $128 | $102.40 | 20% off | PFD | - |
-| Legacy 1 Step | $50K | $278 | $222.40 | 20% off | PFD | - |
-| Legacy 1 Step | $100K | $526 | $420.80 | 20% off | PFD | - |
-| Legacy 2 Step | $2.5K | $25 | $20 | 20% off | PFD | - |
-| Legacy 2 Step | $5K | $32 | $25.60 | 20% off | PFD | - |
-| Legacy 2 Step | $10K | $59 | $47.20 | 20% off | PFD | - |
-| Legacy 2 Step | $25K | $153 | $122.40 | 20% off | PFD | - |
-| Legacy 2 Step | $50K | $296 | $236.80 | 20% off | PFD | - |
-| Legacy 2 Step | $100K | $549 | $439.20 | 20% off | PFD | - |
-| Swift 1 Step | $2.5K | $15 | $12 | 20% off | PFD | - |
-| Swift 1 Step | $5K | $19 | $15.20 | 20% off | PFD | - |
-| Swift 1 Step | $10K | $42 | $33.60 | 20% off | PFD | - |
-| Swift 1 Step | $25K | $117 | $93.60 | 20% off | PFD | - |
-| Swift 1 Step | $50K | $257 | $205.60 | 20% off | PFD | - |
-| Swift 1 Step | $100K | $407 | $325.60 | 20% off | PFD | - |
-| Swift 2 Step | $2.5K | $18 | $14.40 | 20% off | PFD | - |
-| Swift 2 Step | $5K | $22 | $17.60 | 20% off | PFD | - |
-| Swift 2 Step | $10K | $46 | $36.80 | 20% off | PFD | - |
-| Swift 2 Step | $25K | $142 | $113.60 | 20% off | PFD | - |
-| Swift 2 Step | $50K | $274 | $219.20 | 20% off | PFD | - |
-| Swift 2 Step | $100K | $472 | $377.60 | 20% off | PFD | - |
-| Instant | $2.5K | $24 | $19.20 | 20% off | PFD | - |
-| Instant | $5K | $50 | $40 | 20% off | PFD | - |
-| Instant | $10K | $75 | $60 | 20% off | PFD | - |
-| Instant | $25K | $151 | $120.80 | 20% off | PFD | - |
-| Instant | $50K | $175 | $140 | 20% off | PFD | - |
-| Instant | $100K | $305 | $244 | 20% off | PFD | - |
-| Instant | $200K | $605 | $484 | 20% off | PFD | - |
-| Instant | $300K | $899 | $719.20 | 20% off | PFD | - |
-| Flagship 1 Step | $2.5K | $35 | $28 | 20% off | PFD | - |
-| Flagship 1 Step | $5K | $55 | $44 | 20% off | PFD | - |
-| Flagship 1 Step | $10K | $98 | $78.40 | 20% off | PFD | - |
-| Flagship 1 Step | $25K | $198 | $158.40 | 20% off | PFD | - |
-| Flagship 1 Step | $50K | $315 | $252 | 20% off | PFD | - |
-| Flagship 1 Step | $100K | $550 | $440 | 20% off | PFD | - |
-| Flagship 1 Step | $200K | $1,099 | $879.20 | 20% off | PFD | - |
-| Flagship 2 Step | $2.5K | $40 | $32 | 20% off | PFD | - |
-| Flagship 2 Step | $5K | $60 | $48 | 20% off | PFD | - |
-| Flagship 2 Step | $10K | $105 | $84 | 20% off | PFD | - |
-| Flagship 2 Step | $25K | $205 | $164 | 20% off | PFD | - |
-| Flagship 2 Step | $50K | $325 | $260 | 20% off | PFD | - |
-| Flagship 2 Step | $100K | $565 | $452 | 20% off | PFD | - |
-| Flagship 2 Step | $200K | $1,125 | $900 | 20% off | PFD | - |
-| Instant 2.0 (Labs) | $2.5K | $25 | $20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
-| Instant 2.0 (Labs) | $5K | $49 | $39.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
-| Instant 2.0 (Labs) | $10K | $75 | $60 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
-| Instant 2.0 (Labs) | $25K | $149 | $119.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
-| Instant 2.0 (Labs) | $50K | $169 | $135.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
-| Instant 2.0 (Labs) | $100K | $299 | $239.20 | 20% off | PFD | Limited-time Labs drop · Instant funded, no evaluation · One-time fee · 90% split · Daily loss 3% · Trailing max loss 5% · Best-day rule 20% · Payout cap $5,000 per payout · 5 profitable days at 0.5% · News trading allowed |
+| Legacy 1 Step | $2.5K | $24 | $19.20 | 20% off | PFD | Legacy 1-Step · Most popular · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 1 Step | $5K | $29 | $23.20 | 20% off | PFD | Legacy 1-Step · Most popular · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 1 Step | $10K | $54 | $43.20 | 20% off | PFD | Legacy 1-Step · Most popular · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 1 Step | $25K | $128 | $102.40 | 20% off | PFD | Legacy 1-Step · Most popular · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 1 Step | $50K | $278 | $222.40 | 20% off | PFD | Legacy 1-Step · Most popular · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 1 Step | $100K | $526 | $420.80 | 20% off | PFD | Legacy 1-Step · Most popular · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 2 Step | $2.5K | $25 | $20 | 20% off | PFD | Legacy 2-Step · Most popular · 10% / 5% targets · 5% daily loss · 10% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 2 Step | $5K | $32 | $25.60 | 20% off | PFD | Legacy 2-Step · Most popular · 10% / 5% targets · 5% daily loss · 10% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 2 Step | $10K | $59 | $47.20 | 20% off | PFD | Legacy 2-Step · Most popular · 10% / 5% targets · 5% daily loss · 10% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 2 Step | $25K | $153 | $122.40 | 20% off | PFD | Legacy 2-Step · Most popular · 10% / 5% targets · 5% daily loss · 10% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 2 Step | $50K | $296 | $236.80 | 20% off | PFD | Legacy 2-Step · Most popular · 10% / 5% targets · 5% daily loss · 10% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Legacy 2 Step | $100K | $549 | $439.20 | 20% off | PFD | Legacy 2-Step · Most popular · 10% / 5% targets · 5% daily loss · 10% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:40 leverage · 80% split, up to 90% |
+| Swift 1 Step | $2.5K | $15 | $12 | 20% off | PFD | Swift 1-Step · Most affordable · 8% target · 3% daily loss · 5% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 1 Step | $5K | $19 | $15.20 | 20% off | PFD | Swift 1-Step · Most affordable · 8% target · 3% daily loss · 5% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 1 Step | $10K | $42 | $33.60 | 20% off | PFD | Swift 1-Step · Most affordable · 8% target · 3% daily loss · 5% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 1 Step | $25K | $117 | $93.60 | 20% off | PFD | Swift 1-Step · Most affordable · 8% target · 3% daily loss · 5% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 1 Step | $50K | $257 | $205.60 | 20% off | PFD | Swift 1-Step · Most affordable · 8% target · 3% daily loss · 5% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 1 Step | $100K | $407 | $325.60 | 20% off | PFD | Swift 1-Step · Most affordable · 8% target · 3% daily loss · 5% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 2 Step | $2.5K | $18 | $14.40 | 20% off | PFD | Swift 2-Step · Most affordable · 8% / 5% targets · 4% daily loss · 8% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 2 Step | $5K | $22 | $17.60 | 20% off | PFD | Swift 2-Step · Most affordable · 8% / 5% targets · 4% daily loss · 8% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 2 Step | $10K | $46 | $36.80 | 20% off | PFD | Swift 2-Step · Most affordable · 8% / 5% targets · 4% daily loss · 8% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 2 Step | $25K | $142 | $113.60 | 20% off | PFD | Swift 2-Step · Most affordable · 8% / 5% targets · 4% daily loss · 8% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 2 Step | $50K | $274 | $219.20 | 20% off | PFD | Swift 2-Step · Most affordable · 8% / 5% targets · 4% daily loss · 8% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Swift 2 Step | $100K | $472 | $377.60 | 20% off | PFD | Swift 2-Step · Most affordable · 8% / 5% targets · 4% daily loss · 8% static max loss · Min 2 trading days · Unlimited trading period · Up to 1:30 leverage · 80% split, up to 90% |
+| Instant | $2.5K | $24 | $19.20 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Instant | $5K | $50 | $40 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Instant | $10K | $75 | $60 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Instant | $25K | $151 | $120.80 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Instant | $50K | $175 | $140 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Instant | $100K | $305 | $244 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Instant | $200K | $605 | $484 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Instant | $300K | $899 | $719.20 | 20% off | PFD | Instant · No evaluation · 3% daily loss · 5% trailing max loss · 15% consistency · 3% cushion · 1% max risk per trade · Min 7 trading days · 30-day inactivity · Up to 1:30 leverage · 90% split |
+| Flagship 1 Step | $2.5K | $35 | $28 | 20% off | PFD | Flagship 1-Step · Best conditions · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:50 leverage · 80% split, up to 90% |
+| Flagship 1 Step | $5K | $55 | $44 | 20% off | PFD | Flagship 1-Step · Best conditions · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:50 leverage · 80% split, up to 90% |
+| Flagship 1 Step | $10K | $98 | $78.40 | 20% off | PFD | Flagship 1-Step · Best conditions · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:50 leverage · 80% split, up to 90% |
+| Flagship 1 Step | $25K | $198 | $158.40 | 20% off | PFD | Flagship 1-Step · Best conditions · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:50 leverage · 80% split, up to 90% |
+| Flagship 1 Step | $50K | $315 | $252 | 20% off | PFD | Flagship 1-Step · Best conditions · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:50 leverage · 80% split, up to 90% |
+| Flagship 1 Step | $100K | $550 | $440 | 20% off | PFD | Flagship 1-Step · Best conditions · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:50 leverage · 80% split, up to 90% |
+| Flagship 1 Step | $200K | $1,099 | $879.20 | 20% off | PFD | Flagship 1-Step · Best conditions · 10% target · 4% daily loss · 6% trailing max loss · Min 2 trading days · Unlimited trading period · Up to 1:50 leverage · 80% split, up to 90% |
+| Flagship 2 Step | $2.5K | $40 | $32 | 20% off | PFD | Flagship 2-Step · Best conditions · 8% / 5% targets · 4% daily loss · 10% static max loss · Min 3 trading days · Unlimited trading period · Up to 1:100 leverage · 80% split, up to 90% |
+| Flagship 2 Step | $5K | $60 | $48 | 20% off | PFD | Flagship 2-Step · Best conditions · 8% / 5% targets · 4% daily loss · 10% static max loss · Min 3 trading days · Unlimited trading period · Up to 1:100 leverage · 80% split, up to 90% |
+| Flagship 2 Step | $10K | $105 | $84 | 20% off | PFD | Flagship 2-Step · Best conditions · 8% / 5% targets · 4% daily loss · 10% static max loss · Min 3 trading days · Unlimited trading period · Up to 1:100 leverage · 80% split, up to 90% |
+| Flagship 2 Step | $25K | $205 | $164 | 20% off | PFD | Flagship 2-Step · Best conditions · 8% / 5% targets · 4% daily loss · 10% static max loss · Min 3 trading days · Unlimited trading period · Up to 1:100 leverage · 80% split, up to 90% |
+| Flagship 2 Step | $50K | $325 | $260 | 20% off | PFD | Flagship 2-Step · Best conditions · 8% / 5% targets · 4% daily loss · 10% static max loss · Min 3 trading days · Unlimited trading period · Up to 1:100 leverage · 80% split, up to 90% |
+| Flagship 2 Step | $100K | $565 | $452 | 20% off | PFD | Flagship 2-Step · Best conditions · 8% / 5% targets · 4% daily loss · 10% static max loss · Min 3 trading days · Unlimited trading period · Up to 1:100 leverage · 80% split, up to 90% |
+| Flagship 2 Step | $200K | $1,125 | $900 | 20% off | PFD | Flagship 2-Step · Best conditions · 8% / 5% targets · 4% daily loss · 10% static max loss · Min 3 trading days · Unlimited trading period · Up to 1:100 leverage · 80% split, up to 90% |
+| Instant 2.0 (Labs) | $2.5K | $25 | $20 | 20% off | PFD | Instant 2.0 (Labs) · Limited-time Labs drop · Instant funded, no evaluation · 90% split · 3% daily loss · 5% trailing max loss · 20% best-day rule · $5,000 payout cap per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $5K | $49 | $39.20 | 20% off | PFD | Instant 2.0 (Labs) · Limited-time Labs drop · Instant funded, no evaluation · 90% split · 3% daily loss · 5% trailing max loss · 20% best-day rule · $5,000 payout cap per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $10K | $75 | $60 | 20% off | PFD | Instant 2.0 (Labs) · Limited-time Labs drop · Instant funded, no evaluation · 90% split · 3% daily loss · 5% trailing max loss · 20% best-day rule · $5,000 payout cap per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $25K | $149 | $119.20 | 20% off | PFD | Instant 2.0 (Labs) · Limited-time Labs drop · Instant funded, no evaluation · 90% split · 3% daily loss · 5% trailing max loss · 20% best-day rule · $5,000 payout cap per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $50K | $169 | $135.20 | 20% off | PFD | Instant 2.0 (Labs) · Limited-time Labs drop · Instant funded, no evaluation · 90% split · 3% daily loss · 5% trailing max loss · 20% best-day rule · $5,000 payout cap per payout · 5 profitable days at 0.5% · News trading allowed |
+| Instant 2.0 (Labs) | $100K | $299 | $239.20 | 20% off | PFD | Instant 2.0 (Labs) · Limited-time Labs drop · Instant funded, no evaluation · 90% split · 3% daily loss · 5% trailing max loss · 20% best-day rule · $5,000 payout cap per payout · 5 profitable days at 0.5% · News trading allowed |
 
 ### Equity Edge evaluation rules by program
 

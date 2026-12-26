@@ -34,9 +34,14 @@ The5ers profile brings company information, contact details and trader reviews t
 - Payout methods: Rise, Crypto, Bank Wire, Hub Credits
 - Minimum payout: $150 profit (CFD); 4% of initial balance profit (Futures)
 - Payout processing time (published claim, not independently verified): Up to 3 business days (published claim — not independently verified)
-- Restricted countries: Afghanistan, Belarus, Bosnia and Herzegovina, Burundi, Central African Republic, Congo Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Eritrea, Guinea, Guinea-Bissau, Iran, Iraq, Israel, Kherson, Laos, Lebanon, Liberia, Libya, Luhansk, Myanmar, North Korea, Palestine, Papua New Guinea, Russia, Somalia, South Sudan, Sudan, Syria, Vanuatu, Venezuela, Yemen, Zaporizhzhia
+- Restricted countries: Afghanistan, Belarus, Bosnia and Herzegovina, Burundi, Central African Republic, Crimea, Cuba, Democratic Republic of the Congo, Donetsk, Eritrea, Guinea, Guinea-Bissau, Iran, Iraq, Israel, Kherson, Laos, Lebanon, Liberia, Libya, Luhansk, Myanmar, North Korea, Palestine, Papua New Guinea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Vanuatu, Venezuela, Yemen, Zaporizhzhia
 - Official social channels: X: @the5erstrading (https://x.com/the5erstrading) · Discord: https://hub.the5ers.com/discord (https://hub.the5ers.com/discord) · Telegram: not found on official site · Instagram: @the5erstrading (https://www.instagram.com/the5erstrading/)
 - Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
 
 ## The5ers challenge pricing & trading rules
 
@@ -46,32 +51,32 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step Growth | $5K | $52 | $49.40 | 5% off | NKY03MTJGM | Default variant: Pro Growth. One-Time Payment. |
-| Forex/CFD | 1 Step Growth | $10K | $98 | $93.10 | 5% off | NKY03MTJGM | Default variant: Pro Growth. One-Time Payment. |
-| Forex/CFD | 1 Step Growth | $20K | $189 | $179.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. One-Time Payment. |
-| Forex/CFD | 1 Step Growth | $50K | $329 | $312.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. One-Time Payment. |
+| Forex/CFD | 1 Step Growth | $5K | $52 | $49.40 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
+| Forex/CFD | 1 Step Growth | $10K | $98 | $93.10 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
+| Forex/CFD | 1 Step Growth | $20K | $189 | $179.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
+| Forex/CFD | 1 Step Growth | $50K | $329 | $312.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
 | Forex/CFD | 2 Step High Stakes | $2.5K | $19 | $18.05 | 5% off | NKY03MTJGM | Default variant: NEW. |
 | Forex/CFD | 2 Step High Stakes | $5K | $35 | $33.25 | 5% off | NKY03MTJGM | Default variant: NEW. |
 | Forex/CFD | 2 Step High Stakes | $10K | $69 | $65.55 | 5% off | NKY03MTJGM | Default variant: NEW. |
 | Forex/CFD | 2 Step High Stakes | $25K | $176 | $167.20 | 5% off | NKY03MTJGM | Default variant: NEW. |
 | Forex/CFD | 2 Step High Stakes | $50K | $249 | $236.55 | 5% off | NKY03MTJGM | Default variant: NEW. |
 | Forex/CFD | 2 Step High Stakes | $100K | $405 | $384.75 | 5% off | NKY03MTJGM | Default variant: NEW. |
-| Forex/CFD | 3 Step Bootcamp | $20K | $72 | $68.40 | 5% off | NKY03MTJGM | Pay-after-pass: Original Price is total if passed (entry fee + Pro Trader fee). · $22 entry + $50 Pro Trader fee |
-| Forex/CFD | 3 Step Bootcamp | $100K | $300 | $285 | 5% off | NKY03MTJGM | Pay-after-pass: Original Price is total if passed (entry fee + Pro Trader fee). · $95 entry + $205 Pro Trader fee |
-| Forex/CFD | 3 Step Bootcamp | $250K | $575 | $546.25 | 5% off | NKY03MTJGM | Pay-after-pass: Original Price is total if passed (entry fee + Pro Trader fee). · $225 entry + $350 Pro Trader fee |
-| Forex/CFD | Summer Plan 1 Step | $50K | $179 | $170.05 | 5% off | NKY03MTJGM | One-Time Payment. |
-| Forex/CFD | Summer Plan 1 Step | $100K | $249 | $236.55 | 5% off | NKY03MTJGM | One-Time Payment. |
+| Forex/CFD | 3 Step Bootcamp | $20K | $72 | $68.40 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $22 entry + $50 Pro Trader fee |
+| Forex/CFD | 3 Step Bootcamp | $100K | $300 | $285 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $95 entry + $205 Pro Trader fee |
+| Forex/CFD | 3 Step Bootcamp | $250K | $575 | $546.25 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $225 entry + $350 Pro Trader fee |
+| Forex/CFD | Summer Plan 1 Step | $50K | $179 | $170.05 | 5% off | NKY03MTJGM | Default variant: 1 STEP. |
+| Forex/CFD | Summer Plan 1 Step | $100K | $249 | $236.55 | 5% off | NKY03MTJGM | Default variant: 1 STEP. |
 | Forex/CFD | Summer Plan 2 Steps | $50K | $99 | $94.05 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
 | Forex/CFD | Summer Plan 2 Steps | $100K | $149 | $141.55 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
 | Forex/CFD | Summer Plan 2 Steps | $200K | $299 | $284.05 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
-| Forex/CFD | Winter Plan 2 Steps | $50K | $89 | $84.55 | 5% off | NKY03MTJGM | Limited-time seasonal plan. One-Time Payment. |
-| Forex/CFD | Winter Plan 2 Steps | $100K | $139 | $132.05 | 5% off | NKY03MTJGM | Limited-time seasonal plan. One-Time Payment. |
-| Futures | Futures Daytrade | $25K | $57 | $54.15 | 5% off | NKY03MTJGM | One-Time Payment. |
-| Futures | Futures Daytrade | $50K | $97 | $92.15 | 5% off | NKY03MTJGM | One-Time Payment. |
-| Futures | Futures Swing | $25K | $67 | $63.65 | 5% off | NKY03MTJGM | One-Time Payment. |
-| Futures | Futures Swing | $50K | $117 | $111.15 | 5% off | NKY03MTJGM | One-Time Payment. |
-| Futures | Summer Plan Futures | $25K | $653 | $620.35 | 5% off | NKY03MTJGM | Activation fee after passing where shown; Original Price is total if passed. · $53 entry + $600 activation fee upon passing |
-| Futures | Summer Plan Futures | $50K | $94 | $89.30 | 5% off | NKY03MTJGM | Activation fee after passing where shown; Original Price is total if passed. · $94 entry; no activation fee shown for this size |
+| Forex/CFD | Winter Plan 2 Steps | $50K | $89 | $84.55 | 5% off | NKY03MTJGM | Default variant: 2 STEPS. Limited-time seasonal plan. |
+| Forex/CFD | Winter Plan 2 Steps | $100K | $139 | $132.05 | 5% off | NKY03MTJGM | Default variant: 2 STEPS. Limited-time seasonal plan. |
+| Futures | Futures Daytrade | $25K | $57 | $54.15 | 5% off | NKY03MTJGM | Default variant: Daytrade. |
+| Futures | Futures Daytrade | $50K | $97 | $92.15 | 5% off | NKY03MTJGM | Default variant: Daytrade. |
+| Futures | Futures Swing | $25K | $67 | $63.65 | 5% off | NKY03MTJGM | Default variant: Swing. |
+| Futures | Futures Swing | $50K | $117 | $111.15 | 5% off | NKY03MTJGM | Default variant: Swing. |
+| Futures | Summer Plan Futures | $25K | $653 | $620.35 | 5% off | NKY03MTJGM | Default variant: FUTURES. · $53 entry + $600 activation fee upon passing |
+| Futures | Summer Plan Futures | $50K | $94 | $89.30 | 5% off | NKY03MTJGM | Default variant: FUTURES. · $94 entry; no activation fee shown for this size |
 
 ### The5ers evaluation rules by program
 
@@ -104,6 +109,9 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 - **Futures — Futures Swing (e.g. $25K)**
   - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD) · Min Trading Days: 5 qualifying days · Consistency: None
   - Performance Rules: Daily Drawdown: $600 (Daily Pause) · Max Drawdown: $1,000 (EOD) · Min Trading Days: 5 qualifying days · Profit Split: 80% · Consistency: 40%
+- **Futures — Summer Plan Futures (e.g. $25K)**
+  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: Not Published · Min Trading Days: 5 qualifying days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 1 Mini / 10 Micro overnight · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0)
+  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $500,000 · Scaling Plan: Scaling payouts; maximum 5 payouts · First Payout Wait: Not Published · Payout Cycle: Not Published (5 qualifying days, $100/day on $25K; daily pause in Pro stage) · Payout Buffer: Not Published · Payout Cap: Not Published · Overnight Holding: Allowed
 
 ## The5ers active promotions & deal ledger
 

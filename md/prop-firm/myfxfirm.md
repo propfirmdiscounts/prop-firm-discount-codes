@@ -13,6 +13,29 @@ MyFxFirm is a proprietary trading firm offering Forex/CFD funded evaluation prog
 - Firm overview page: https://propfirmdiscount.com/prop-firm/myfxfirm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/myfxfirm/ (markdown: https://propfirmdiscount.com/deals/myfxfirm/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: MyFxFirm Limited
+- Founded year: Not Published
+- HQ country: Ireland
+- Registered / HQ address: Suite 302, 2 Pembroke Street Upper, Dublin 2, Ireland
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradeLocker, MT5, cTrader, TradingView, NinjaTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: None (2-Step Flex / No Drawdown); 1% of account size (Instant Funding; 1.5% on $1,500, 0.5% on $500)
+- Payout processing time (published claim, not independently verified): Crypto 15–20 minutes; Rise 2–3 hours (firm claim) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @myfxfirm (https://x.com/myfxfirm) · Discord: https://discord.gg/wX2pA6kq (https://discord.gg/wX2pA6kq) · Telegram: not found on official site · Instagram: @myfxfirm (https://www.instagram.com/myfxfirm/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+
 ## MyFxFirm challenge pricing & trading rules
 
 Compare every MyFxFirm challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/myfxfirm.

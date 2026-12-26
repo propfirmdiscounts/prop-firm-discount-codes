@@ -16,6 +16,36 @@ Forex/CFD and futures routes share this Hola Prime profile, which pairs company 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hola-prime/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/hola-prime/ (markdown: https://propfirmdiscount.com/deals/hola-prime/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Hola Prime Limited (Hong Kong, parent); Hola Prime Limited Cyprus (Cyprus, subsidiary); Hola Prime Ltd Mauritius (MT5 services)
+- Founded year: Not Published
+- HQ country: Hong Kong; Cyprus; Mauritius
+- Registered / HQ address: L1, Shaw House, 201 Wan Po Road, Tseung Kwan O, Hong Kong; Kyriakou Matsi 16, Eagle House, 10th Floor, Agioi Omologites, 1082 Nicosia, Cyprus; 3rd Floor, Suite 301, St James Court, St Denis Street, Port Louis, Mauritius
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader, TradeLocker, NinjaTrader, Tradovate
+- Platform geo-restrictions (firm-stated): Match-Trader and TradeLocker offered exclusively to clients in the United States and United Kingdom
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $50 (excl. firm share; Rise minimum $500)
+- Payout processing time (published claim, not independently verified): Within 1 hour after approval (review up to 24 business hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, China, Cuba, Democratic People's Republic of Korea, Democratic Republic of the Congo, Eritrea, Guinea, Guinea-Bissau, Haiti, Hong Kong, India, Iran, Iraq, Laos, Libya, Mali, Moldova, Myanmar, Nicaragua, Oman, Pakistan (CFD only), Somalia, Syria, Tunisia, Ukraine, Vietnam (CFD only), Yemen, Zimbabwe
+- Official social channels: X: @HolaPrimeGlobal (https://x.com/HolaPrimeGlobal) · Discord: https://discord.gg/hjDcUcEfgA (https://discord.gg/hjDcUcEfgA) · Telegram: not found on official site · Instagram: @holaprime_global (https://www.instagram.com/holaprime_global/)
+- Official website last checked: 2026-12-27
+
+## Risk Status & Official Changelog
+
+- Current risk flag: No Active Warning (`none`)
+- Risk last checked: 2026-12-26
+- Last official event date: 2026-12-15
+
+### Rule, Pricing & Product Event Log
+
+| Effective Date | Field Changed | Previous Value | New Value | Official / Regulator Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | Risk Calculator + Rule Guard tools | — | Launched 4 calculators (position size/pip value/P&L/margin usage) + Rule Guard showing proximity to DLL | https://x.com/HolaPrimeGlobal/status/2132770139284353483 |
+
 ## Hola Prime challenge pricing & trading rules
 
 Compare every Hola Prime challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/holaprime.

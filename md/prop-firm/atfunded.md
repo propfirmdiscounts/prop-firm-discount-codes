@@ -15,6 +15,24 @@ ATFunded, supported by broker ATFX, is profiled here with company information, c
 - Firm overview page: https://propfirmdiscount.com/prop-firm/atfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/atfunded/ (markdown: https://propfirmdiscount.com/deals/atfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Not Published
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Delisted (`delisted`)
