@@ -13,6 +13,24 @@ WFunded separates its SkillCheck evaluations into Standard and Expedited models,
 - Firm overview page: https://propfirmdiscount.com/prop-firm/wfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/wfunded/ (markdown: https://propfirmdiscount.com/deals/wfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Western Sahara Worldwide Services LTD
+- Founded year: Not Published
+- HQ country: Nigeria
+- Registered / HQ address: 256 Ikorodu Road, Obanikoro, Lagos, Nigeria
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Not Published
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, PayPal
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: None (no country restrictions stated)
+- Official social channels: X: @WillisCapitalHQ (https://x.com/WillisCapitalHQ) · Discord: not found on official site · Telegram: not found on official site · Instagram: @williscapitalhq (https://www.instagram.com/williscapitalhq/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

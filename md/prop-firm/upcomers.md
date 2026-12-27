@@ -16,6 +16,24 @@ Upcomers covers Forex/CFD, futures and perpetuals from one profile page holding 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/upcomers/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/upcomers/ (markdown: https://propfirmdiscount.com/deals/upcomers/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Royal Flow - FZCO; Upcomers Ltd (Saint Lucia); UPCOMERS LTD (Cyprus)
+- Founded year: 2023
+- HQ country: United Arab Emirates
+- Registered / HQ address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader, TradeLocker, Volumetrica, trust.trade, Upcomers X, DeepCharts
+- Platform geo-restrictions (firm-stated): Match-Trader and cTrader are not available to US citizens or US residents (accounts cannot be purchased from the US on those platforms)
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Review up to 48 hours; finance processing within 24 hours after approval; bank transfer 2–5 business days, crypto within 24 hours (max 36 hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Central African Republic, Crimea (region of Ukraine), Cuba, Donetsk (region of Ukraine), Iran, Iraq, Lebanon, Libya, Luhansk (region of Ukraine), Mali, Myanmar, North Korea, Russia, Somalia, Sudan, Syria, Venezuela, Yemen
+- Official social channels: X: @upcomers_com (https://x.com/upcomers_com) · Discord: https://discord.gg/upcomers (https://discord.gg/upcomers) · Telegram: @upcomers_com (https://t.me/upcomers_com) · Instagram: @upcomers_com (https://www.instagram.com/upcomers_com/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

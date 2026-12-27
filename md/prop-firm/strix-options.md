@@ -13,6 +13,24 @@ Options traders get a focused reference in this Strix Options profile: company i
 - Firm overview page: https://propfirmdiscount.com/prop-firm/strix-options/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/strix-options/ (markdown: https://propfirmdiscount.com/deals/strix-options/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Strix Options LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 1945 Brickell Ave, Suite 800, Miami, FL 33129, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: RixTrade
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, ACH
+- Minimum payout: Varies by plan/account (Strix Pro: $200-$2,000 gross)
+- Payout processing time (published claim, not independently verified): A few business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Democratic Republic of the Congo, Eritrea, Haiti, Iran, Iraq, Liberia, Mali, Mozambique, Myanmar, North Korea, Palestine, Republic of the Congo, Russia, South Sudan, Syria, Venezuela, Yemen
+- Official social channels: X: @StrixOptions (https://x.com/StrixOptions) · Discord: https://discord.gg/JSbAA278W8 (https://discord.gg/JSbAA278W8) · Telegram: not found on official site · Instagram: @strixfunding (https://www.instagram.com/strixfunding/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

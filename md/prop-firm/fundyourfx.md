@@ -16,6 +16,24 @@ Side-by-side route comparison shapes this FundYourFX profile, which brings toget
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundyourfx/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundyourfx/ (markdown: https://propfirmdiscount.com/deals/fundyourfx/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FYFX Capital Limited
+- Founded year: 2021
+- HQ country: Hong Kong
+- Registered / HQ address: Unit 1603, 16/F, The L. Plaza, 367-375 Queen's Road Central, Hong Kong
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Platform 5, Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $150
+- Payout processing time (published claim, not independently verified): Within 24 hours (up to 5 business days) (published claim — not independently verified)
+- Restricted countries: Hong Kong, Iran, North Korea
+- Official social channels: X: @FundYourFX (https://x.com/FundYourFX) · Discord: https://discord.gg/EcwR4jTknZ (https://discord.gg/EcwR4jTknZ) · Telegram: not found on official site · Instagram: @fundyourfxofficial (https://www.instagram.com/fundyourfxofficial/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

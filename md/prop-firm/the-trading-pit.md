@@ -16,6 +16,24 @@ Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks
 - Firm overview page: https://propfirmdiscount.com/prop-firm/the-trading-pit/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-trading-pit/ (markdown: https://propfirmdiscount.com/deals/the-trading-pit/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: The Trading Pit Challenge GmbH
+- Founded year: Not Published
+- HQ country: Liechtenstein
+- Registered / HQ address: Wuhrstrasse 6, 9490 Vaduz, Liechtenstein
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader, TradingView, NinjaTrader, Tradovate, Quantower, Volumetrica, Sierra Chart, ATAS, Bookmap
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, SEPA
+- Minimum payout: $100 (CFD Prime); $200 (CFD Instant/Stocks); $500 (Futures Instant)
+- Payout processing time (published claim, not independently verified): Within 24 hours on business days (published claim — not independently verified)
+- Restricted countries: Afghanistan (Futures only), Albania (Futures only), Antarctica (Futures only), Belarus (Futures only), Burkina Faso (Futures only), Burundi, Canada (CFD only), Chad (Futures only), Cuba, Côte d’Ivoire (Futures only), Djibouti (Futures only), Guinea-Bissau (Futures only), Iran, Iraq (Futures only), Laos (Futures only), Lesotho (Futures only), Libya (Futures only), Malawi (Futures only), North Korea, Palestine (Futures only), Republic of the Congo (Futures only), Russia (CFD only), Rwanda (Futures only), Sierra Leone (Futures only), Somalia (Futures only), South Sudan, Sudan, Tajikistan (Futures only), Timor-Leste (Futures only), United States (CFD only), Yemen (Futures only)
+- Official social channels: X: @TheTradingPit_ (https://x.com/TheTradingPit_) · Discord: https://discord.gg/the-trading-pit-989105261002235945 (https://discord.gg/the-trading-pit-989105261002235945) · Telegram: @TheTradingPitOfficial_Telegram (https://t.me/TheTradingPitOfficial_Telegram) · Instagram: @thetradingpitofficial (https://www.instagram.com/thetradingpitofficial/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

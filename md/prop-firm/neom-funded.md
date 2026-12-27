@@ -13,6 +13,24 @@ NEOM Funded offers four distinct phase and activation structures — NEO NOVA, N
 - Firm overview page: https://propfirmdiscount.com/prop-firm/neom-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/neom-funded/ (markdown: https://propfirmdiscount.com/deals/neom-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Neom Triple A IT LLC
+- Founded year: 2023
+- HQ country: United Arab Emirates
+- Registered / HQ address: The Binary by Omniyat, 32 Marasi Drive, Business Bay, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): MT5 (new accounts) unavailable in: United States, Cuba, Iraq, Myanmar, North Korea, Sudan. TradeLocker legacy only (not for new purchases) unavailable in: North Korea, Iran, Syria, Cuba, Crimea, Donetsk People's Republic, Luhansk People's Republic.
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Average 8 hours (not guaranteed); Terms: review/authorise within 15 business days of a complete request (published claim — not independently verified)
+- Restricted countries: Belarus, Canada, Cuba, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, North Korea, Russia, Somalia, Sudan, Syria, Ukraine (Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson regions only), United States, Yemen
+- Official social channels: X: @neomfunded (https://x.com/neomfunded) · Discord: https://discord.gg/neomfunded (https://discord.gg/neomfunded) · Telegram: @neomaaafunds (https://t.me/neomaaafunds) · Instagram: @neomfundedcom (https://www.instagram.com/neomfundedcom/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

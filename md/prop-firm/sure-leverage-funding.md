@@ -16,6 +16,24 @@ Instant funding with static drawdown is the specialism at Sure Leverage Funding,
 - Firm overview page: https://propfirmdiscount.com/prop-firm/sure-leverage-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/sure-leverage-funding/ (markdown: https://propfirmdiscount.com/deals/sure-leverage-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: ASAP Solutions FZ-LLC; Sure Leverage Funding Ltd (Simulated Trading Services, Saint Lucia)
+- Founded year: 2022
+- HQ country: United Arab Emirates; Saint Lucia (Simulated Trading Services)
+- Registered / HQ address: Compass Building, CO-WORKING FOAM0528, Al Shohada Road 10055, Al Hamra Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates; Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia (Simulated Trading Services)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker
+- Platform geo-restrictions (firm-stated): MT5 not available to US residents; US traders use TradeLocker
+- Payout methods: Rise, Crypto
+- Minimum payout: 0.5% of starting balance
+- Payout processing time (published claim, not independently verified): Within 24 business hours (published claim — not independently verified)
+- Restricted countries: Algeria, Crimea, Cuba, Donetsk, Iran, Luhansk, Myanmar, North Korea, Pakistan, Russia, Somalia, Syria, United States (MT5 only)
+- Official social channels: X: @SureLeverage (https://x.com/SureLeverage) · Discord: https://discord.gg/mYhQnWAAyF (https://discord.gg/mYhQnWAAyF) · Telegram: not found on official site · Instagram: @sureleverage (https://www.instagram.com/sureleverage/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

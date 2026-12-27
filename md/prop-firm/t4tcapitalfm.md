@@ -17,6 +17,24 @@ T4TCapitalFM has rebranded to Traders4Traders, and this profile keeps its compan
 - Firm overview page: https://propfirmdiscount.com/prop-firm/t4tcapitalfm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/t4tcapitalfm/ (markdown: https://propfirmdiscount.com/deals/t4tcapitalfm/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Traders4Traders Pty Limited
+- Founded year: 2009
+- HQ country: Australia
+- Registered / HQ address: U 26, 25-27 Hay Street, Port Macquarie NSW 2444, Australia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Wise, PayPal, Credit/debit card
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): 1–7 business days depending on method (Crypto 1–2; PayPal/Wise 2–4; Bank wire 3–5; Credit/debit card 5–7) (published claim — not independently verified)
+- Restricted countries: India (CFD only)
+- Official social channels: X: @Traders4Traders (https://x.com/Traders4Traders) · Discord: https://discord.gg/SRQbURkv6Q (https://discord.gg/SRQbURkv6Q) · Telegram: not found on official site · Instagram: @traders4traders (https://www.instagram.com/traders4traders/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

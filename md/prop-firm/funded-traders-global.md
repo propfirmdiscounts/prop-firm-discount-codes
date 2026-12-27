@@ -13,6 +13,24 @@ Funded Traders Global spans three evaluation lengths, and this profile lays them
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funded-traders-global/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-traders-global/ (markdown: https://propfirmdiscount.com/deals/funded-traders-global/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prop Account LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 625 Kenmoor Ave. SE Ste. 210, Grand Rapids, MI 49546, United States
+- Execution / capital model (firm-stated claim, not independently verified): Live Capital (firm-stated claim — not independently verified)
+- Trading platforms: ThinkMarkets platforms (specific platform names Not Published)
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: @FTGOfficialUS (https://x.com/FTGOfficialUS) · Discord: https://discord.gg/vVMWYZ86RU (https://discord.gg/vVMWYZ86RU) · Telegram: not found on official site · Instagram: @fundedtradersglobal (https://www.instagram.com/fundedtradersglobal/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

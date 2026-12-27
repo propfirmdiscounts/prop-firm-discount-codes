@@ -13,6 +13,24 @@ Perpetuals traders can compare Mubite's full ladder on this profile, from One-St
 - Firm overview page: https://propfirmdiscount.com/prop-firm/mubite/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/mubite/ (markdown: https://propfirmdiscount.com/deals/mubite/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Mubite s.r.o.
+- Founded year: Not Published
+- HQ country: Czech Republic
+- Registered / HQ address: Školská 660/3, Nové Město, Praha 1, 110 00, Czech Republic
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Bybit, Cleo
+- Platform geo-restrictions (firm-stated): Bybit unavailable in United States, Hong Kong, Singapore, Canada, France, United Kingdom, North Korea, Cuba, Iran, Uzbekistan, Russian-controlled regions of Ukraine (Crimea, Donetsk, Luhansk, Sevastopol), Sudan, Syria (traders there offered Cleo)
+- Payout methods: Crypto, Bank Wire, Mubite Points
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Within 6 hours on average (complex cases up to 48 hours) (published claim — not independently verified)
+- Restricted countries: Canada (Bybit only), Crimea (Bybit only), Cuba (Bybit only), Donetsk (Bybit only), France (Bybit only), Hong Kong (Bybit only), Iran, Luhansk (Bybit only), Myanmar, North Korea, Sevastopol (Bybit only), Singapore (Bybit only), Sudan (Bybit only), Syria (Bybit only), United Kingdom (Bybit only), United States (Bybit only), Uzbekistan (Bybit only)
+- Official social channels: X: @mubite_com (https://x.com/mubite_com) · Discord: https://discord.gg/ZzWfVh2aTg (https://discord.gg/ZzWfVh2aTg) · Telegram: @mubiteofficial (https://t.me/mubiteofficial) · Instagram: @mubite_com (https://www.instagram.com/mubite_com/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)
@@ -81,5 +99,4 @@ The pricing table covers 32 account options across the Perps market. Prices show
 
 ## Mubite active promotions & deal ledger
 
-- Latest live campaign: [Mubite Nitro 50% Off Christmas Flash Sale $9.99 Start](https://propfirmdiscount.com/deals/mubite/mubite-nitro-christmas-flash-sale-50-off-999-start/) — 50% Off (ends: 2026-12-26)
 - Full Mubite campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/mubite/ (markdown mirror: https://propfirmdiscount.com/deals/mubite/md)

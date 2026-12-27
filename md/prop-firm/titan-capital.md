@@ -15,6 +15,24 @@ Titan Capital Markets runs one-step, two-step and three-step evaluations, presen
 - Firm overview page: https://propfirmdiscount.com/prop-firm/titan-capital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/titan-capital/ (markdown: https://propfirmdiscount.com/deals/titan-capital/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TG MARKETS LLC
+- Founded year: Not Published
+- HQ country: Saint Vincent and the Grenadines; South Africa
+- Registered / HQ address: Registered: Euro House, Richmond Hill Road, Kingstown, St. Vincent and the Grenadines, P.O. Box 2897 Kingstown; Operating: Wahid Street, Penlyn Estate, Cape Town, South Africa
+- Execution / capital model (firm-stated claim, not independently verified): Not Published
+- Trading platforms: Not Published
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Afghanistan, Algeria, Angola, Burkina Faso, Cameroon, Côte d’Ivoire, Democratic Republic of the Congo, Haiti, Iran, Kenya, Lebanon, Mali, Mozambique, North Korea, Russia, South Sudan, Syria, Tanzania, United States, Vietnam, Yemen
+- Official social channels: X: not found on official site · Discord: https://discord.gg/titancapitalmarkets (https://discord.gg/titancapitalmarkets) · Telegram: not found on official site · Instagram: @titanscapitalmarket (https://www.instagram.com/titanscapitalmarket/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

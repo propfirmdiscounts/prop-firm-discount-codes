@@ -13,6 +13,24 @@ TraderFunder runs matching one-step and two-step challenges across Forex/CFD and
 - Firm overview page: https://propfirmdiscount.com/prop-firm/traderfunder/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/traderfunder/ (markdown: https://propfirmdiscount.com/deals/traderfunder/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prop Account, LLC; Prop Account, LC (Cayman Islands)
+- Founded year: 2021 (beta June 2021; official launch May 2022)
+- HQ country: United States; Cayman Islands
+- Registered / HQ address: 301 Yamato Road Suite 1240, Boca Raton, FL 33431, United States; 4th Floor Harbour Place, 103 South Church Street, PO Box 10240, Grand Cayman, KY1-1002, Cayman Islands
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: not found on official site · Discord: https://discord.gg/yXgYg7A3 (https://discord.gg/yXgYg7A3) · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -56,14 +56,14 @@ The pricing table covers 9 account options across the Forex/CFD market. Prices s
 
 ### EverTrader evaluation rules by program
 
-- **Transparent 2-Step (e.g. $10K)**
+- **Transparent 2-Step (e.g. $50K)**
   - Phase 1: Profit Target: 10% · Daily Drawdown: 5% (initial balance) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50
   - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (initial balance) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50
   - Performance Rules: Daily Drawdown: 5% (initial balance) · Max Drawdown: 10% (static) · Min Trading Days: None · Consistency: None · Profit Split: 90% · First Payout: Day 1 · Payout Cap: None · Leverage: 1:50
-- **Transparent 1-Step (e.g. $10K)**
+- **Transparent 1-Step (e.g. $50K)**
   - Challenge Rules: Profit Target: 8% · Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:30
   - Performance Rules: Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Profit Split: 90% · First Payout: Day 1 · Payout Cap: None · Leverage: 1:30
-- **Transparent Instant (e.g. $10K)**
+- **Transparent Instant (e.g. $50K)**
   - Performance Rules: Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: No wait · Payout Cap: None · Leverage: 1:10
 
 ## EverTrader active promotions & deal ledger

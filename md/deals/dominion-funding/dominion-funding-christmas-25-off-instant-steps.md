@@ -23,10 +23,10 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 | Account Size | Regular Fee | Est. Deal Price (-25%) | Code |
 |---|---|---|---|
 | $7.5K | $79 | **$59.25** | Show Code on Deal Page |
-| $12.5K | $129 | **$96.75** | Show Code on Deal Page |
+| $12.5K | $139 | **$104.25** | Show Code on Deal Page |
 | $25K | $249 | **$186.75** | Show Code on Deal Page |
-| $50K | $369 | **$276.75** | Show Code on Deal Page |
-| $100K | $549 | **$411.75** | Show Code on Deal Page |
+| $50K | $429 | **$321.75** | Show Code on Deal Page |
+| $100K | $649 | **$486.75** | Show Code on Deal Page |
 
 *Sample regular vs. discounted fees for Dominion Funding; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/dominionfunding.*
 
@@ -38,7 +38,7 @@ Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/
 
 | Title | Event | Discount | Expires |
 |---|---|---|---|
-| [Dominion Funding 25% Off Plus Free Second Account](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/) | New Year's Eve | 25% Off | Limited time |
+| [Dominion Funding 25% Off Plus Free Second Account](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/) | New Year's Eve | 25% Off | Ended |
 | [Dominion Funding Sunday Draw: 6 Free Evaluations](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-sunday-draw-6-free-evaluations/) | - | 6 Free Evaluations | Ended |
 | [Dominion Funding Black Friday 40% Off Every Evaluation](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-black-friday-40-off-evaluations/) | Black Friday | 40% Off | Ended |
 | [Dominion Funding: 20% Off All Account Models](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-20-off-all-accounts/) | - | 20% Off | Ended |

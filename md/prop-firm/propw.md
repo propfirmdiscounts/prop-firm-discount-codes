@@ -13,6 +13,24 @@ Crypto perpetuals traders can compare PropW here through company information, tr
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propw/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propw/ (markdown: https://propfirmdiscount.com/deals/propw/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: PROPW INNOVATIONS DMCC
+- Founded year: 2024
+- HQ country: United Arab Emirates
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT (CoinW asset account / on-chain)
+- Minimum payout: 100 USDT
+- Payout processing time (published claim, not independently verified): 3–15 business days (review after withdrawal request) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Bolivia, Cambodia, Canada, China, Cuba, Egypt, Ethiopia, Hong Kong, Iran, Iraq, Libya, Mali, Myanmar, Netherlands, Nicaragua, North Korea, Pakistan, Somalia, Sudan, Syria, Tunisia, Ukraine, United States, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @PropWGlobal (https://x.com/PropWGlobal) · Discord: https://discord.gg/C8enuujTrZ (https://discord.gg/C8enuujTrZ) · Telegram: @PropWGlobal (https://t.me/PropWGlobal) · Instagram: @propw_official (https://www.instagram.com/propw_official/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

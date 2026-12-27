@@ -13,6 +13,24 @@ Upscale Trade spans Forex/CFD and perpetuals with Classic, All markets and Crypt
 - Firm overview page: https://propfirmdiscount.com/prop-firm/upscale-trade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/upscale-trade/ (markdown: https://propfirmdiscount.com/deals/upscale-trade/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, USDT
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 48 hours (published claim — not independently verified)
+- Restricted countries: United States
+- Official social channels: X: @UpscaleTrade (https://x.com/UpscaleTrade) · Discord: https://discord.gg/upscale (https://discord.gg/upscale) · Telegram: @upscale_news_en (https://t.me/upscale_news_en) · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

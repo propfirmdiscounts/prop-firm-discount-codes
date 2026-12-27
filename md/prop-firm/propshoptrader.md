@@ -16,6 +16,24 @@ PropShopTrader covers futures, stocks, Forex/CFD and prediction markets, and thi
 - Firm overview page: https://propfirmdiscount.com/prop-firm/propshoptrader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/propshoptrader/ (markdown: https://propfirmdiscount.com/deals/propshoptrader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: PropShopTrader OÜ
+- Founded year: Not Published
+- HQ country: Estonia
+- Registered / HQ address: Võru tn 254, Tartu linn, Tartu maakond 50111, Estonia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Rithmic, Match-Trader, Volumetrica, ATAS, Quantower, DXtrade, Tickblaze
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: $500 (Futures) / $100 (Equities) / $500 (Predictions) / $100 (CFD)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: @PropShopTrader (https://x.com/PropShopTrader) · Discord: https://discord.gg/huNcn2RvQ9 (https://discord.gg/huNcn2RvQ9) · Telegram: not found on official site · Instagram: @propshoptrader (https://www.instagram.com/propshoptrader/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

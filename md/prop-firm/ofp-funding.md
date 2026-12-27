@@ -16,6 +16,24 @@ Instant funding is the whole model at OFP Funding, and this page sets out the co
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ofp-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ofp-funding/ (markdown: https://propfirmdiscount.com/deals/ofp-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Finteknology Ltd (United Kingdom, trading as OFP Funding); OFP Funding Ltd (Saint Lucia)
+- Founded year: 2021
+- HQ country: United Kingdom; Saint Lucia
+- Registered / HQ address: 48 Warwick Street, London, Greater London, W1B 5AW, United Kingdom; Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, TradeLocker, TradingView, OFPTrader
+- Platform geo-restrictions (firm-stated): Platform selected among those available in User Dashboard; additional restrictions may be imposed by specific Trading Platform terms (Terms 6.1)
+- Payout methods: Not Published
+- Minimum payout: 5% minimum withdrawal
+- Payout processing time (published claim, not independently verified): Within 48 hours (monthly payout day) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Iran, Iraq, North Korea, Russia, Somalia, Syria, Yemen
+- Official social channels: X: @ofpfunding (https://x.com/ofpfunding) · Discord: https://discord.gg/ZsuPTtRBna (https://discord.gg/ZsuPTtRBna) · Telegram: @overviewfundingprogramofficial (https://t.me/overviewfundingprogramofficial) · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Watch / Advisory (`watch`)

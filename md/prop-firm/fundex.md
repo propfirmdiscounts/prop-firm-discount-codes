@@ -19,6 +19,24 @@ A single evaluation route keeps this Fundex profile focused: company information
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundex/ (markdown: https://propfirmdiscount.com/deals/fundex/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: ATS Ventures S.A.
+- Founded year: Not Published
+- HQ country: Panama
+- Registered / HQ address: World Trade Center, 200-B, Suite 306, Calle 53 Este, Marbella, Panama City, Panama
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Fundex Terminal, Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Typically within 60 minutes (maximum 24 hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Cuba, Iran, Iraq, Libya, Myanmar, North Korea, Pakistan, Russia, Somalia, South Sudan, Sudan, Syria, United Arab Emirates, Yemen
+- Official social channels: X: @fundexgg (https://x.com/fundexgg) · Discord: https://discord.gg/fundex (https://discord.gg/fundex) · Telegram: @helpfundex (https://t.me/helpfundex) · Instagram: @fundexgg (https://www.instagram.com/fundexgg/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

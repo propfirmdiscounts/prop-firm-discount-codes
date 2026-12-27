@@ -16,6 +16,24 @@ Dubai-based SFX Funded is profiled here with company information, contact detail
 - Firm overview page: https://propfirmdiscount.com/prop-firm/sfx-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/sfx-funded/ (markdown: https://propfirmdiscount.com/deals/sfx-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: SFX International FZCO
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: 23691-001, A2 Building, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire, USDT (TRC20)
+- Minimum payout: 2% of account size
+- Payout processing time (published claim, not independently verified): Within 48 business hours (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, North Korea, Syria
+- Official social channels: X: @sfxfundedcom (https://x.com/sfxfundedcom) · Discord: https://discord.gg/F7xhN9TkYc (https://discord.gg/F7xhN9TkYc) · Telegram: not found on official site · Instagram: @sfxfunded (https://www.instagram.com/sfxfunded/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -16,6 +16,24 @@ Wall Street Funded trades as WSFunded across Forex/CFD and futures, with company
 - Firm overview page: https://propfirmdiscount.com/prop-firm/wsfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/wsfunded/ (markdown: https://propfirmdiscount.com/deals/wsfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: WSF Technology FZCO; WSFmarkets Ltd
+- Founded year: Not Published
+- HQ country: United Arab Emirates; Saint Lucia
+- Registered / HQ address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates; Ground Floor, Rodney Court Building, Rodney Bay, Gros Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Within 48 hours (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, Lebanon, Libya, North Korea, Pakistan, Russia, Singapore, Somalia, Sudan, Syria, United Arab Emirates, United States, Vietnam
+- Official social channels: X: @WSFunded (https://x.com/WSFunded) · Discord: https://discord.gg/wallstreetfunded (https://discord.gg/wallstreetfunded) · Telegram: @wallstreetfunded (https://t.me/wallstreetfunded) · Instagram: @wsfundedglobal (https://www.instagram.com/wsfundedglobal/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -42,25 +42,25 @@ Compare every Axion Funded challenge side by side — regular and discounted che
 
 The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 1-Step | $5K | $49 | - | - | No code required — discount via link |
-| 1-Step | $10K | $69 | - | - | No code required — discount via link |
-| 1-Step | $25K | $139 | - | - | No code required — discount via link |
-| 1-Step | $50K | $249 | - | - | No code required — discount via link |
-| 1-Step | $100K | $399 | - | - | No code required — discount via link |
-| 1-Step | $200K | $699 | - | - | No code required — discount via link |
-| 2-Step | $5K | $39 | - | - | No code required — discount via link |
-| 2-Step | $10K | $59 | - | - | No code required — discount via link |
-| 2-Step | $25K | $119 | - | - | No code required — discount via link |
-| 2-Step | $50K | $229 | - | - | No code required — discount via link |
-| 2-Step | $100K | $349 | - | - | No code required — discount via link |
-| 2-Step | $200K | $599 | - | - | No code required — discount via link |
-| Instant | $5K | $79 | - | - | No code required — discount via link |
-| Instant | $10K | $169 | - | - | No code required — discount via link |
-| Instant | $25K | $319 | - | - | No code required — discount via link |
-| Instant | $50K | $599 | - | - | No code required — discount via link |
-| Instant | $100K | $999 | - | - | No code required — discount via link |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|
+| 1-Step | $5K | $49 | - | - | No code required — discount via link | 1-Step evaluation with a 9% profit target, 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 1-Step | $10K | $69 | - | - | No code required — discount via link | 1-Step evaluation with a 9% profit target, 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 1-Step | $25K | $139 | - | - | No code required — discount via link | 1-Step evaluation with a 9% profit target, 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 1-Step | $50K | $249 | - | - | No code required — discount via link | 1-Step evaluation with a 9% profit target, 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 1-Step | $100K | $399 | - | - | No code required — discount via link | 1-Step evaluation with a 9% profit target, 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 1-Step | $200K | $699 | - | - | No code required — discount via link | 1-Step evaluation with a 9% profit target, 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 2-Step | $5K | $39 | - | - | No code required — discount via link | 2-Step evaluation with an 8% Phase 1 target and 5% Phase 2 target, 5% daily loss limit, 10% maximum loss limit, 5 minimum trading days per phase, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 2-Step | $10K | $59 | - | - | No code required — discount via link | 2-Step evaluation with an 8% Phase 1 target and 5% Phase 2 target, 5% daily loss limit, 10% maximum loss limit, 5 minimum trading days per phase, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 2-Step | $25K | $119 | - | - | No code required — discount via link | 2-Step evaluation with an 8% Phase 1 target and 5% Phase 2 target, 5% daily loss limit, 10% maximum loss limit, 5 minimum trading days per phase, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 2-Step | $50K | $229 | - | - | No code required — discount via link | 2-Step evaluation with an 8% Phase 1 target and 5% Phase 2 target, 5% daily loss limit, 10% maximum loss limit, 5 minimum trading days per phase, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 2-Step | $100K | $349 | - | - | No code required — discount via link | 2-Step evaluation with an 8% Phase 1 target and 5% Phase 2 target, 5% daily loss limit, 10% maximum loss limit, 5 minimum trading days per phase, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| 2-Step | $200K | $599 | - | - | No code required — discount via link | 2-Step evaluation with an 8% Phase 1 target and 5% Phase 2 target, 5% daily loss limit, 10% maximum loss limit, 5 minimum trading days per phase, unlimited evaluation time and 1:100 leverage. Funded split is 80% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| Instant | $5K | $79 | - | - | No code required — discount via link | Instant funded account with no evaluation phase, a 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days and 1:100 leverage. Funded split is 70% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| Instant | $10K | $169 | - | - | No code required — discount via link | Instant funded account with no evaluation phase, a 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days and 1:100 leverage. Funded split is 70% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| Instant | $25K | $319 | - | - | No code required — discount via link | Instant funded account with no evaluation phase, a 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days and 1:100 leverage. Funded split is 70% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| Instant | $50K | $599 | - | - | No code required — discount via link | Instant funded account with no evaluation phase, a 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days and 1:100 leverage. Funded split is 70% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
+| Instant | $100K | $999 | - | - | No code required — discount via link | Instant funded account with no evaluation phase, a 4% daily loss limit, 8% maximum loss limit, 5 minimum trading days and 1:100 leverage. Funded split is 70% for rewards 1-5, rising to 100% from the 6th reward. News trading and weekend holding are available as add-ons. |
 
 ### Axion Funded evaluation rules by program
 

@@ -15,6 +15,24 @@ Prop Nimbus is profiled here around its Two Phase Challenge, with company inform
 - Firm overview page: https://propfirmdiscount.com/prop-firm/prop-nimbus/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/prop-nimbus/ (markdown: https://propfirmdiscount.com/deals/prop-nimbus/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prop Nimbus (registration number 241036)
+- Founded year: Not Published
+- HQ country: Seychelles
+- Registered / HQ address: 300 House of Francis, Ile du Port, Mahe, Seychelles
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Not Published
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Instant payout (bi-weekly withdrawals) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @PropNimbus (https://x.com/PropNimbus) · Discord: https://discord.gg/YjvTNVsEsT (https://discord.gg/YjvTNVsEsT) · Telegram: not found on official site · Instagram: @propnimbus (https://www.instagram.com/propnimbus/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

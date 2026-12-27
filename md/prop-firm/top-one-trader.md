@@ -16,6 +16,24 @@ Top One Trader offers a broad Forex and CFD range, set out here with company inf
 - Firm overview page: https://propfirmdiscount.com/prop-firm/top-one-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/top-one-trader/ (markdown: https://propfirmdiscount.com/deals/top-one-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Top One Trader, LLC
+- Founded year: Not Published
+- HQ country: Comoros
+- Registered / HQ address: Hamchako, Mutsamudu, Anjouan, Comoros
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader, TradeLocker
+- Platform geo-restrictions (firm-stated): MT5 not available in the United States, Canada, US Minor Outlying Islands, or Puerto Rico
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: 2% of starting balance
+- Payout processing time (published claim, not independently verified): Typically within 24 to 48 business hours (homepage states average 30 minutes) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Armenia, Azerbaijan, Belarus, Cuba, Haiti, Iran, Iraq, Kazakhstan, Kuwait, Lebanon, Libya, Morocco, Myanmar, North Korea, North Macedonia, Pakistan, Russia, Somalia, Sudan, Syria, Turkey, Ukraine, Vietnam
+- Official social channels: X: @TopOneTrader (https://x.com/TopOneTrader) · Discord: https://discord.gg/6UGaEA6bWr (https://discord.gg/6UGaEA6bWr) · Telegram: not found on official site · Instagram: @toponetrader (https://www.instagram.com/toponetrader/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

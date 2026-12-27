@@ -16,6 +16,24 @@ Seacrest Funded shut down its prop trading division, and this profile keeps its 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/seacrestfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/seacrestfunded/ (markdown: https://propfirmdiscount.com/deals/seacrestfunded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Seacrest Markets (PTY) Ltd; MyFunded Capital Solutions Ltd (merchant/seller)
+- Founded year: Not Published
+- HQ country: South Africa
+- Registered / HQ address: 2 Ocean Way, Uhmlanga, Duban, Kwa-Zulu Natala 4320, South Africa
+- Execution / capital model (firm-stated claim, not independently verified): Not Published
+- Trading platforms: Not Published
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Canada, Iran, North Korea, Russia, United States
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified

@@ -17,6 +17,24 @@ Toptier Trader now trades as TX3 Funding, and this profile preserves the former 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/toptier-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/toptier-trader/ (markdown: https://propfirmdiscount.com/deals/toptier-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TX3 Funding LLC (US); Tx3 Funding Global Ltd (Saint Lucia)
+- Founded year: 2021
+- HQ country: United States; Saint Lucia
+- Registered / HQ address: 8 The Green, Suite A, Dover, Delaware 19901, United States; Colony House, 41 Nevis Street, St. John's, Antigua and Barbuda
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Match-Trader, Arizet
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto
+- Minimum payout: 2% profit (Flex/Pro); $100 (1Phase)
+- Payout processing time (published claim, not independently verified): Typically within 1 business day (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Guinea-Bissau, Iran, Iraq, Israel, Lebanon, Libya, Myanmar, New Zealand, North Korea, Republic of the Congo, Russia, Somalia, Sudan, Syria, Venezuela, Vietnam, Yemen
+- Official social channels: X: @tx3funding (https://x.com/tx3funding) · Discord: https://discord.gg/tx3funding (https://discord.gg/tx3funding) · Telegram: not found on official site · Instagram: @tx3funding (https://www.instagram.com/tx3funding/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

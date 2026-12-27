@@ -13,6 +13,24 @@ Pipzen's X-1 Step and X-2 Step challenges run across both Forex/CFD and crypto, 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pipzen/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pipzen/ (markdown: https://propfirmdiscount.com/deals/pipzen/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Forest Park FX LTD
+- Founded year: Not Published
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: @PIP_ZEN (https://x.com/PIP_ZEN) · Discord: https://discord.gg/CB7jYh4F (https://discord.gg/CB7jYh4F) · Telegram: not found on official site · Instagram: @PIP_ZEN (https://www.instagram.com/PIP_ZEN/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

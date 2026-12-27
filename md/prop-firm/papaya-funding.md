@@ -13,6 +13,24 @@ Papaya Funding spans Forex/CFD and futures, and this profile organises its Papay
 - Firm overview page: https://propfirmdiscount.com/prop-firm/papaya-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/papaya-funding/ (markdown: https://propfirmdiscount.com/deals/papaya-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prop Account LLC; Prop Account LC (Cayman Islands)
+- Founded year: 2026
+- HQ country: United States; Cayman Islands
+- Registered / HQ address: 7901 4th St N, Suite 300, St. Petersburg, FL 33702, USA; 2nd Floor, The Sotheby Building, Cricket Square, P.O. Box 30872, George Town, Grand Cayman KY1-1204, Cayman Islands
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, Rithmic, Volumetrica, GooeyPro, DXFutures, Tickblaze
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Store Credits
+- Minimum payout: $100 (Futures; $500 Instant Futures) / 1% of account size (CFD)
+- Payout processing time (published claim, not independently verified): Typically within 24–48 hours of approval (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, Lebanon, Libya, Pakistan, Russia, Somalia, Sudan, Syria, Vietnam
+- Official social channels: X: @papayafunding (https://x.com/papayafunding) · Discord: https://discord.gg/gneMwhfg4x (https://discord.gg/gneMwhfg4x) · Telegram: not found on official site · Instagram: @papayafunding (https://www.instagram.com/papayafunding/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

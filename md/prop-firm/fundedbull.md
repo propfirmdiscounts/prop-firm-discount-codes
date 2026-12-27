@@ -13,6 +13,24 @@ FundedBull gives Forex/CFD traders a choice of evaluation pace, profiled here wi
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedbull/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedbull/ (markdown: https://propfirmdiscount.com/deals/fundedbull/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: RateRight Pte. Ltd.
+- Founded year: Not Published
+- HQ country: Singapore
+- Registered / HQ address: 68 Circular Road, #02-01, 049422, Singapore
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, TradeLocker
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire
+- Minimum payout: $200 for $5,000/$10,000 accounts; 2% of account size for $25,000+ accounts ($500 at $25,000)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Democratic Republic of the Congo, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @FundedBull (https://x.com/FundedBull) · Discord: https://discord.gg/fundedbull (https://discord.gg/fundedbull) · Telegram: @FundedBull (https://t.me/FundedBull) · Instagram: @funded.bull (https://www.instagram.com/funded.bull/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

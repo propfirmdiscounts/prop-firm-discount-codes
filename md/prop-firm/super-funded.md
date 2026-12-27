@@ -20,6 +20,24 @@ Super Funded now sits under the Eightcap Challenges brand for new challenges, a 
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/super-funded/ (markdown: https://propfirmdiscount.com/deals/super-funded/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Eightcap International Ltd
+- Founded year: Not Published
+- HQ country: Seychelles
+- Registered / HQ address: Office 12, 3rd Floor, IMAD Complex, Ile Du Port, Mahé, Seychelles
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, TradeLocker, TradingView
+- Platform geo-restrictions (firm-stated): US residents cannot access MT4/MT5; US clients can use TradingView and TradeLocker
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $100 (amounts below $100 paid via crypto only)
+- Payout processing time (published claim, not independently verified): Within 2 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Crimea, Cuba, Donetsk, Haiti, Iran, Iraq, Lebanon, Libya, Luhansk, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, United States (MT4/MT5 only), Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @8Cchallenges (https://x.com/8Cchallenges) · Discord: https://discord.gg/BFWa674P3Y (https://discord.gg/BFWa674P3Y) · Telegram: not found on official site · Instagram: @eightcapchallenges (https://www.instagram.com/eightcapchallenges/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

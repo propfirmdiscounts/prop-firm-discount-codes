@@ -44,11 +44,11 @@ The pricing table covers 5 account options across the Forex/CFD market. Prices s
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 2-Step Challenge | $10K | $44 | - | - | No code required — discount via link | One-Time Payment; Standard plan (Premium add-ons excluded) |
-| 2-Step Challenge | $25K | $88 | - | - | No code required — discount via link | One-Time Payment; Standard plan (Premium add-ons excluded) |
-| 2-Step Challenge | $50K | $390 | - | - | No code required — discount via link | One-Time Payment; Standard plan (Premium add-ons excluded) |
-| 2-Step Challenge | $100K | $625 | - | - | No code required — discount via link | One-Time Payment; Standard plan (Premium add-ons excluded) |
-| 2-Step Challenge | $200K | $1,236 | - | - | No code required — discount via link | One-Time Payment; Standard plan (Premium add-ons excluded) |
+| 2-Step Challenge | $10K | $44 | - | - | No code required — discount via link | One-time; base plan (add-ons excluded). Fee refunded on 3rd withdrawal. |
+| 2-Step Challenge | $25K | $88 | - | - | No code required — discount via link | One-time; base plan (add-ons excluded). Fee refunded on 3rd withdrawal. |
+| 2-Step Challenge | $50K | $390 | - | - | No code required — discount via link | One-time; base plan (add-ons excluded). Fee refunded on 3rd withdrawal. |
+| 2-Step Challenge | $100K | $625 | - | - | No code required — discount via link | One-time; base plan (add-ons excluded). Fee refunded on 3rd withdrawal. |
+| 2-Step Challenge | $200K | $1,236 | - | - | No code required — discount via link | One-time; base plan (add-ons excluded). Fee refunded on 3rd withdrawal. |
 
 ### FundedFXPro evaluation rules by program
 

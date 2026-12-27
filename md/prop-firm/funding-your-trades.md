@@ -20,6 +20,24 @@ The Prime range defines Funding Your Trades, and this profile introduces the fir
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funding-your-trades/ (markdown: https://propfirmdiscount.com/deals/funding-your-trades/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: PrimeWorks International FZ-LLC
+- Founded year: 2024
+- HQ country: United Arab Emirates
+- Registered / HQ address: FDRK9180, Compass Building, Al Shohada Road, Al Hamra Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Crypto
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): 5-7 business days standard (verification 48-72 hours, up to 96 hours); 24-48 business hours priority (published claim — not independently verified)
+- Restricted countries: Afghanistan, Central African Republic, Cuba, Democratic Republic of the Congo, Guinea, Haiti, Iran, Iraq, Libya, Mali, Myanmar, North Korea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, United Arab Emirates, Venezuela, Yemen
+- Official social channels: X: @FundYourTrades (https://x.com/FundYourTrades) · Discord: https://discord.gg/6NYNSAwxeZ (https://discord.gg/6NYNSAwxeZ) · Telegram: @fundingyourtradesofficial (https://t.me/fundingyourtradesofficial) · Instagram: @fundingyourtrades (https://www.instagram.com/fundingyourtrades/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)
@@ -66,5 +84,4 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 ## Funding Your Trades active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (2% off) — claim at https://propfirmdiscount.com/go/fundingyourtrades
-- Latest live campaign: [Funding Your Trades Christmas 60% Off Buy 1 Get 3](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/) — 60% Off (ends: 2026-12-26)
 - Full Funding Your Trades campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funding-your-trades/ (markdown mirror: https://propfirmdiscount.com/deals/funding-your-trades/md)

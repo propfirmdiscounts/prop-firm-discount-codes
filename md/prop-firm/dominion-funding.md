@@ -47,15 +47,15 @@ Dominion Funding is presented here with company information, contact details and
 
 The Dominion Funding discount code PFD5PC offers 5% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/dominionfunding.
 
-The pricing table covers 30 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD5PC. Discounts may vary by account type and size.
+The pricing table covers 35 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD5PC. Discounts may vary by account type and size.
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
 | 1-Step Lite | $7.5K | $79 | $75.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 1-Step Lite | $12.5K | $129 | $122.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 1-Step Lite | $12.5K | $139 | $132.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 1-Step Lite | $25K | $249 | $236.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 1-Step Lite | $50K | $369 | $350.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 1-Step Lite | $100K | $549 | $521.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 1-Step Lite | $50K | $429 | $407.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 1-Step Lite | $100K | $649 | $616.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 1-Step Standard | $7.5K | $75 | $71.25 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 1-Step Standard | $12.5K | $129 | $122.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 1-Step Standard | $25K | $210 | $199.50 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
@@ -64,23 +64,28 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 | 1-Step Swing | $7.5K | $75 | $71.25 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 1-Step Swing | $12.5K | $125 | $118.75 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 1-Step Swing | $25K | $210 | $199.50 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 1-Step Swing | $50K | $325 | $308.75 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 1-Step Swing | $100K | $565 | $536.75 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 1-Step Swing | $50K | $349 | $331.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 1-Step Swing | $100K | $619 | $588.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 2-Step Standard | $7.5K | $69 | $65.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 2-Step Standard | $12.5K | $109 | $103.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 2-Step Standard | $25K | $189 | $179.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 2-Step Standard | $50K | $295 | $280.25 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | 2-Step Standard | $100K | $559 | $531.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 2-Step Swing | $7.5K | $69 | $65.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 2-Step Swing | $12.5K | $109 | $103.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 2-Step Swing | $25K | $189 | $179.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 2-Step Swing | $50K | $295 | $280.25 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
-| 2-Step Swing | $100K | $599 | $569.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 2-Step Swing | $7.5K | $79 | $75.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 2-Step Swing | $12.5K | $125 | $118.75 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 2-Step Swing | $25K | $219 | $208.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 2-Step Swing | $50K | $349 | $331.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| 2-Step Swing | $100K | $669 | $635.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | Instant | $7.5K | $145 | $137.75 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | Instant | $12.5K | $269 | $255.55 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | Instant | $25K | $398 | $378.10 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | Instant | $50K | $699 | $664.05 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
 | Instant | $100K | $997 | $947.15 | 5% off | PFD5PC | No Activation Fee • One-Time Payment |
+| Freehand | $7.5K | $149 | $141.55 | 5% off | PFD5PC | - |
+| Freehand | $12.5K | $249 | $236.55 | 5% off | PFD5PC | - |
+| Freehand | $25K | $499 | $474.05 | 5% off | PFD5PC | - |
+| Freehand | $50K | $999 | $949.05 | 5% off | PFD5PC | Coming soon |
+| Freehand | $100K | $1,999 | $1,899.05 | 5% off | PFD5PC | Coming soon |
 
 ### Dominion Funding evaluation rules by program
 
@@ -103,6 +108,9 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
   - Performance Rules: Daily Drawdown: $375 (5%) · Max Drawdown: $600 (8%, Static) · Consistency: None · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:30
 - **Instant (e.g. $7.5K)**
   - Performance Rules: Daily Drawdown: $225 (3%) · Max Drawdown: $375 (5%, Trailing) · Min Trading Days: 8 · Consistency: None · Profit Split: 80% · First Payout: On demand · Leverage: 1:30
+- **Freehand (e.g. $7.5K)**
+  - Challenge Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: 6% (Trailing) · Profit Split: 70% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — No minimum profitable days; withdraw any time · Payout Buffer: Not Published · Payout Cap: Not Published · News Trading: Allowed — News trading allowed · Weekend Holding: Allowed · Overnight Holding: Allowed
 
 ## Dominion Funding active promotions & deal ledger
 

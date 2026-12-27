@@ -13,6 +13,24 @@ Stampede's Classic, Sprint and Sprint Turbo simulated challenges are compared on
 - Firm overview page: https://propfirmdiscount.com/prop-firm/stampede/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/stampede/ (markdown: https://propfirmdiscount.com/deals/stampede/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Stampede Ltd
+- Founded year: Not Published
+- HQ country: Cyprus
+- Registered / HQ address: Nikis 1, Anthoupoli, 2350 Nicosia, Cyprus
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Match-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: USDC (Ethereum)
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Same day (in minutes) (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, Myanmar, North Korea, Russia, Syria, Ukraine (Crimea, Donetsk and Luhansk regions only)
+- Official social channels: X: @Stampede_prop (https://x.com/Stampede_prop) · Discord: not found on official site · Telegram: not found on official site · Instagram: @stampede_prop (https://www.instagram.com/stampede_prop/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

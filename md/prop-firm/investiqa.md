@@ -13,6 +13,24 @@ Investiqa splits its range between Forex/CFD and dedicated crypto evaluations, a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/investiqa/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/investiqa/ (markdown: https://propfirmdiscount.com/deals/investiqa/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Investiqa Education SRL; Forest Park FX LTD (partner)
+- Founded year: Not Published
+- HQ country: Romania
+- Registered / HQ address: Strada Pitar Mos no. 27, Sectorul 1, Bucharest, Romania
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto
+- Minimum payout: Greater of $100 or 1% of initial balance (Instant Funding)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: @investiqa (https://x.com/investiqa) · Discord: https://discord.gg/9X56n244gd (https://discord.gg/9X56n244gd) · Telegram: @investiqa (https://t.me/investiqa) · Instagram: @investiqacom (https://www.instagram.com/investiqacom/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)
@@ -26,37 +44,37 @@ The pricing table covers 31 account options across Forex/CFD and Crypto markets.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | One Step | $5K | $35 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | One Step | $10K | $75 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | One Step | $25K | $190 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | One Step | $50K | $375 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | One Step | $100K | $750 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | One Step | $250K | $2,000 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | One Step | $400K | $3,600 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Two Step | $5K | $25 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Two Step | $10K | $50 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Two Step | $25K | $125 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Two Step | $50K | $225 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Two Step | $100K | $450 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Two Step | $250K | $1,250 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Two Step | $400K | $2,200 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Instant Funding | $5K | $200 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Instant Funding | $10K | $400 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Instant Funding | $25K | $1,125 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Instant Funding | $50K | $2,500 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Forex/CFD | Instant Funding | $100K | $5,000 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | One Step Crypto | $5K | $45 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | One Step Crypto | $10K | $95 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | One Step Crypto | $25K | $250 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | One Step Crypto | $50K | $525 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | One Step Crypto | $100K | $1,050 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | One Step Crypto | $200K | $2,150 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | Two Step Crypto | $5K | $35 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | Two Step Crypto | $10K | $80 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | Two Step Crypto | $25K | $210 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | Two Step Crypto | $50K | $430 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | Two Step Crypto | $100K | $900 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
-| Crypto | Two Step Crypto | $200K | $2,000 | - | - | No code required — discount via link | Default platform: DXTRADE. No add-ons. |
+| Forex/CFD | One Step | $5K | $35 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | One Step | $10K | $75 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | One Step | $25K | $190 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | One Step | $50K | $375 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | One Step | $100K | $750 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | One Step | $250K | $2,000 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | One Step | $400K | $3,600 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Two Step | $5K | $25 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Two Step | $10K | $50 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Two Step | $25K | $125 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Two Step | $50K | $225 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Two Step | $100K | $450 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Two Step | $250K | $1,250 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Two Step | $400K | $2,200 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Remove Lock on Payout +25%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Forex/CFD | Instant Funding | $5K | $200 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Profit Share 90% +20%; Hold Over Weekend +10%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No weekend holding without add-on; 30-day inactivity rule. |
+| Forex/CFD | Instant Funding | $10K | $400 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Profit Share 90% +20%; Hold Over Weekend +10%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No weekend holding without add-on; 30-day inactivity rule. |
+| Forex/CFD | Instant Funding | $25K | $1,125 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Profit Share 90% +20%; Hold Over Weekend +10%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No weekend holding without add-on; 30-day inactivity rule. |
+| Forex/CFD | Instant Funding | $50K | $2,500 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Profit Share 90% +20%; Hold Over Weekend +10%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No weekend holding without add-on; 30-day inactivity rule. |
+| Forex/CFD | Instant Funding | $100K | $5,000 | - | - | No code required — discount via link | Platforms: DXTRADE, Match-Trader, cTrader, PropX. Add-ons: Profit Share 90% +20%; Hold Over Weekend +10%; Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No weekend holding without add-on; 30-day inactivity rule. |
+| Crypto | One Step Crypto | $5K | $45 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | One Step Crypto | $10K | $95 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | One Step Crypto | $25K | $250 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | One Step Crypto | $50K | $525 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | One Step Crypto | $100K | $1,050 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | One Step Crypto | $200K | $2,150 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | Two Step Crypto | $5K | $35 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | Two Step Crypto | $10K | $80 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | Two Step Crypto | $25K | $210 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | Two Step Crypto | $50K | $430 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | Two Step Crypto | $100K | $900 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
+| Crypto | Two Step Crypto | $200K | $2,000 | - | - | No code required — discount via link | Platforms: DXTRADE, PropX. Add-ons: Payout Protector +25%; Rapid Payout Bi-Weekly +5%, Weekly +10%, Daily +15%. No maximum time limit; 30-day inactivity rule. |
 
 ### Investiqa evaluation rules by program
 

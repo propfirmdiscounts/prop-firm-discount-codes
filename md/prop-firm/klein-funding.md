@@ -20,6 +20,24 @@ Crypto traders can use this page as their Klein Funding reference: company infor
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/klein-funding/ (markdown: https://propfirmdiscount.com/deals/klein-funding/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: KUENTECH LLC
+- Founded year: 2024
+- HQ country: United States
+- Registered / HQ address: 131 Continental Drive, Suite 305, Newark, DE 19713, United States
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Bybit, Cleo
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Wise
+- Minimum payout: No monetary minimum stated (Instant Pro: 4% profit after 3 days)
+- Payout processing time (published claim, not independently verified): 4-24 hours (usually within 4 hours; bank transfers may take longer) (published claim — not independently verified)
+- Restricted countries: None (no country restrictions stated)
+- Official social channels: X: @kleinfunding (https://x.com/kleinfunding) · Discord: https://discord.gg/wg2KJXSpTW (https://discord.gg/wg2KJXSpTW) · Telegram: not found on official site · Instagram: @propklein (https://www.instagram.com/propklein/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)
@@ -38,27 +56,27 @@ The pricing table covers 26 account options across the Crypto market. Prices sho
 | Cleo One Step | $25K | $264 | $224.40 | 15% off | PFD | Cleo Standard — default variant |
 | Cleo One Step | $50K | $504 | $428.40 | 15% off | PFD | Cleo Standard — default variant |
 | Cleo One Step | $100K | $972 | $826.20 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $5K | $45 | $38.25 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $10K | $82.50 | $70.13 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $25K | $195 | $165.75 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $50K | $360 | $306 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $100K | $660 | $561 | 15% off | PFD | Cleo Standard — default variant |
-| Bybit Instant Pro | $1.25K | $70.80 | $60.18 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $2.5K | $126 | $107.10 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $5K | $189.60 | $161.16 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $10K | $355.20 | $301.92 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $25K | $870 | $739.50 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $50K | $1,662 | $1,412.70 | 15% off | PFD | Standard — default variant |
-| Bybit One Step | $5K | $69.30 | $58.91 | 15% off | PFD | Standard — default variant |
+| Cleo Flex | $5K | $36 | $30.60 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $10K | $66 | $56.10 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $25K | $156 | $132.60 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $50K | $288 | $244.80 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $100K | $528 | $448.80 | 15% off | PFD | Cleo Standard — default variant |
+| Bybit Instant Pro | $1.25K | $63.60 | $54.06 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $2.5K | $114 | $96.90 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $5K | $172.80 | $146.88 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $10K | $322.80 | $274.38 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $25K | $790.80 | $672.18 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $50K | $1,510.80 | $1,284.18 | 15% off | PFD | Standard — default variant |
+| Bybit One Step | $5K | $66 | $56.10 | 15% off | PFD | Standard — default variant |
 | Bybit One Step | $10K | $126 | $107.10 | 15% off | PFD | Standard — default variant |
 | Bybit One Step | $25K | $300 | $255 | 15% off | PFD | Standard — default variant |
 | Bybit One Step | $50K | $588 | $499.80 | 15% off | PFD | Standard — default variant |
 | Bybit One Step | $100K | $1,140 | $969 | 15% off | PFD | Standard — default variant |
-| Bybit Two Step | $5K | $78 | $66.30 | 15% off | PFD | Standard — default variant |
+| Bybit Two Step | $5K | $54 | $45.90 | 15% off | PFD | Standard — default variant |
 | Bybit Two Step | $10K | $102 | $86.70 | 15% off | PFD | Standard — default variant |
 | Bybit Two Step | $25K | $240 | $204 | 15% off | PFD | Standard — default variant |
 | Bybit Two Step | $50K | $474 | $402.90 | 15% off | PFD | Standard — default variant |
-| Bybit Two Step | $100K | $1,050 | $892.50 | 15% off | PFD | Standard — default variant |
+| Bybit Two Step | $100K | $912 | $775.20 | 15% off | PFD | Standard — default variant |
 
 ### Klein Funding evaluation rules by program
 

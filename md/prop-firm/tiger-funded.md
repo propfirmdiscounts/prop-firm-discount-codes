@@ -13,6 +13,24 @@ Tiger Funded keeps its range focused on an Elite family, and this profile sets t
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tiger-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tiger-funded/ (markdown: https://propfirmdiscount.com/deals/tiger-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: ALPHAEDGE PRO – FZCO; Alphaedgepro Services (Europe) Ltd
+- Founded year: 2024
+- HQ country: United Arab Emirates; Cyprus
+- Registered / HQ address: ALPHAEDGE PRO – FZCO: IFZA Dubai Silicon Oasis, Dubai, United Arab Emirates; Alphaedgepro Services (Europe) Ltd: Pindou, 4 Egkomi, Nicosia, Cyprus
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, TradeLocker, Platform 5
+- Platform geo-restrictions (firm-stated): No platform geo-restriction stated; cTrader listed as Coming Soon on homepage, FAQ lists TradeLocker/Match-Trader only.
+- Payout methods: Rise
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): 1–2 business days (published claim — not independently verified)
+- Restricted countries: Cuba, Iran, Myanmar, North Korea, Russia, Syria, Yemen
+- Official social channels: X: @tigerfunded (https://x.com/tigerfunded) · Discord: https://discord.gg/u5j7QpdZax (https://discord.gg/u5j7QpdZax) · Telegram: @tigerfunded_official (https://t.me/tigerfunded_official) · Instagram: @tigerfunded.official (https://www.instagram.com/tigerfunded.official/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -102,5 +102,4 @@ The pricing table covers 26 account options across the Forex/CFD market. Prices 
 
 ## Alpha Capital Group active promotions & deal ledger
 
-- Latest live campaign: [Alpha Capital Group Door 24: 50% Off All Plans](https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-door-24-50-off-all-plans/) — 50% Off (ends: 2026-12-26)
 - Full Alpha Capital Group campaign history (59 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-capital-group/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-capital-group/md)

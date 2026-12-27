@@ -16,6 +16,24 @@ French firm We Get Funded is set out here through its company information, conta
 - Firm overview page: https://propfirmdiscount.com/prop-firm/we-get-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/we-get-funded/ (markdown: https://propfirmdiscount.com/deals/we-get-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: WeGetFunded LTD (reg. 2025-00757); Catalyst Creations FZCO (payment subsidiary, Dubai)
+- Founded year: 2023 (public launch; idea 2022)
+- HQ country: Saint Lucia
+- Registered / HQ address: Ground Floor, Sotheby Building, Rodney Village, Rodney Bay, Gros Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, TradingView
+- Platform geo-restrictions (firm-stated): Evaluation/funded accounts exclusively on MT5; MT4, MT5 and TradingView only on the discretionary LIVE account via partner broker. No platform geo-restriction stated.
+- Payout methods: Rise, WeGetCoins (optional internal credit)
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): 48–72 business hours review; payment within 7–10 business days after approval via RISE (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Bangladesh, Belarus, Central African Republic, Cuba, Democratic Republic of the Congo, Ethiopia, India, Iran, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, United Arab Emirates, Venezuela, Yemen, Zimbabwe
+- Official social channels: X: @wegetfunded (https://x.com/wegetfunded) · Discord: https://discord.gg/rrcRVgq2J3 (https://discord.gg/rrcRVgq2J3) · Telegram: @wegetfunded (https://t.me/wegetfunded) · Instagram: @wegetfundedcom (https://www.instagram.com/wegetfundedcom/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -13,6 +13,24 @@ We Fund You Trade offers a single 2-Step Challenge, and this profile sets it out
 - Firm overview page: https://propfirmdiscount.com/prop-firm/we-fund-you-trade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/we-fund-you-trade/ (markdown: https://propfirmdiscount.com/deals/we-fund-you-trade/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Schubi Computer Software Trading LLC
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: 102-0 Naser Ahmed Saeed Mhd Al Awadhi Building, Al Raffa, Dubai, UAE
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Bank Wire
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: https://discord.gg/wfyt (https://discord.gg/wfyt) · Telegram: not found on official site · Instagram: @wefundyoutrade (https://www.instagram.com/wefundyoutrade/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -16,6 +16,24 @@ FX2 Funding spans Forex/CFD and futures, and this profile keeps both sides reada
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fx2-funding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fx2-funding/ (markdown: https://propfirmdiscount.com/deals/fx2-funding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FX2 Funding, LTD
+- Founded year: 2022 (launched)
+- HQ country: Saint Lucia
+- Registered / HQ address: Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade
+- Platform geo-restrictions (firm-stated): None stated (platforms via GooeyTrade per FAQ)
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: 1% of initial account balance
+- Payout processing time (published claim, not independently verified): Within 48 hours (average payout time 8 hours claimed) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Canada, Central African Republic, Cuba, Democratic Republic of the Congo, Guinea-Bissau, Iran, Iraq, Libya, Mali, North Korea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, United States, Venezuela, Yemen
+- Official social channels: X: @fx2funding (https://x.com/fx2funding) · Discord: https://discord.gg/aZCxtaNMCv (https://discord.gg/aZCxtaNMCv) · Telegram: not found on official site · Instagram: @fx2funding (https://www.instagram.com/fx2funding/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)
@@ -29,32 +47,32 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | 2-Step Challenge | $5K | $50 | $40 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 2-Step Challenge | $10K | $95 | $76 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 2-Step Challenge | $25K | $235 | $188 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 2-Step Challenge | $50K | $465 | $372 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 2-Step Challenge | $100K | $925 | $740 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Challenge | $5K | $60 | $48 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Challenge | $10K | $95 | $76 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Challenge | $25K | $190 | $152 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Challenge | $50K | $285 | $228 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Challenge | $100K | $565 | $452 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Challenge | $200K | $1,125 | $900 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Pro Challenge | $5K | $80 | $64 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Pro Challenge | $10K | $135 | $108 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Pro Challenge | $25K | $260 | $208 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | 1-Step Pro Challenge | $50K | $385 | $308 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | Instant Funding | $5K | $200 | $160 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | Instant Funding | $10K | $400 | $320 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | Instant Funding | $25K | $1,125 | $900 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | Instant Funding | $50K | $2,500 | $2,000 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Forex/CFD | Instant Funding | $100K | $5,000 | $4,000 | 20% off | No code required — discount via link | One-Time Payment. No Activation Fee. Match-Trader platform pricing (PropX is $10 less). |
-| Futures | Starter Plan | $50K | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Rithmic platform pricing. |
-| Futures | Starter Plan | $100K | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Rithmic platform pricing. |
-| Futures | Starter Plan | $150K | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Rithmic platform pricing. |
-| Futures | Expert Plan | $50K | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Rithmic platform pricing. |
-| Futures | Expert Plan | $100K | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Rithmic platform pricing. |
-| Futures | Expert Plan | $150K | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Rithmic platform pricing. |
+| Forex/CFD | 2-Step Challenge | $5K | $50 | $40 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $10K | $95 | $76 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $25K | $235 | $188 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $50K | $465 | $372 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $100K | $925 | $740 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $5K | $60 | $48 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $10K | $95 | $76 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $25K | $190 | $152 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $50K | $285 | $228 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $100K | $565 | $452 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $200K | $1,125 | $900 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $5K | $70 | $56 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $10K | $125 | $100 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $25K | $250 | $200 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $50K | $375 | $300 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $5K | $190 | $152 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $10K | $390 | $312 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $25K | $1,115 | $892 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $50K | $2,490 | $1,992 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $100K | $4,990 | $3,992 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Futures | Starter Plan | $50K | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Starter Plan | $100K | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Starter Plan | $150K | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Expert Plan | $50K | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Expert Plan | $100K | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Expert Plan | $150K | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
 
 ### FX2 Funding evaluation rules by program
 

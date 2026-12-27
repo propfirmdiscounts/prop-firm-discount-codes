@@ -16,6 +16,24 @@ Futures traders weighing instant access against an evaluation can compare Purdia
 - Firm overview page: https://propfirmdiscount.com/prop-firm/purdia-capital/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/purdia-capital/ (markdown: https://propfirmdiscount.com/deals/purdia-capital/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Purdia Capital LLC
+- Founded year: 2022
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Bank Wire, ACH
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Processed daily on business days (ACH arrival may take several business days) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Andorra, Antarctica, Armenia, Azerbaijan, Bahamas, Bahrain, Bangladesh, Belarus, Bolivia, Bosnia and Herzegovina, Botswana, Burkina Faso, Burundi, Cambodia, Cameroon, Canada [PARTIAL - Ontario only accepted], Central African Republic, Chad, China, Cuba, Cyprus, Côte d'Ivoire, Democratic Republic of the Congo, Ecuador, Egypt, Eritrea, Ethiopia, Gabon, Georgia, Ghana, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Israel, Jamaica, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Laos, Lebanon, Libya, Madagascar, Malaysia, Mali, Mauritania, Moldova, Montenegro, Morocco, Mozambique, Myanmar, Nepal, Nicaragua, Niger, North Korea, North Macedonia, Oman, Pakistan, Palestine, Panama, Philippines, Qatar, Republic of the Congo, Russia, Saudi Arabia, Senegal, Serbia, Somalia, South Sudan, Sudan, Syria, Tajikistan, Tanzania, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine [PARTIAL - certain regions], United Arab Emirates, Uzbekistan, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

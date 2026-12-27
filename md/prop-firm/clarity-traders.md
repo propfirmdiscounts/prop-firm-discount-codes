@@ -47,24 +47,24 @@ The pricing table covers 18 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Instant | $5K | $95 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $10K | $139 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $25K | $279 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $50K | $415 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $100K | $789 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $200K | $1,133 | - | - | No code required — discount via link | One-Time Payment |
-| One Step | $5K | $59 | - | - | No code required — discount via link | One-Time Payment |
-| One Step | $10K | $117 | - | - | No code required — discount via link | One-Time Payment |
-| One Step | $25K | $177 | - | - | No code required — discount via link | One-Time Payment |
-| One Step | $50K | $349 | - | - | No code required — discount via link | One-Time Payment |
-| One Step | $100K | $687 | - | - | No code required — discount via link | One-Time Payment |
-| One Step | $200K | $1,133 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $5K | $55 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $10K | $109 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $25K | $169 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $50K | $329 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $100K | $599 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $200K | $1,099 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $5K | $95 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Instant | $10K | $139 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Instant | $25K | $279 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Instant | $50K | $415 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Instant | $100K | $789 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Instant | $200K | $1,133 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| One Step | $5K | $59 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| One Step | $10K | $117 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| One Step | $25K | $177 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| One Step | $50K | $349 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| One Step | $100K | $687 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| One Step | $200K | $1,133 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Two Step | $5K | $55 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Two Step | $10K | $109 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Two Step | $25K | $169 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Two Step | $50K | $329 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Two Step | $100K | $599 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
+| Two Step | $200K | $1,099 | - | - | No code required — discount via link | One-Time Payment · TradeLocker / MT5 · Forex, Metals, Indices, Crypto, Energies · Add-ons: 100% split, weekly payouts, refund, EA, weekend trading, double leverage |
 
 ### Clarity Traders evaluation rules by program
 

@@ -13,6 +13,24 @@ Funding Rock's payment structures set it apart, and this profile explains them a
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funding-rock/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funding-rock/ (markdown: https://propfirmdiscount.com/deals/funding-rock/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Mindwave Training LTD
+- Founded year: Not Published
+- HQ country: Cyprus
+- Registered / HQ address: 401/2 Ayias Elenis 36, Nicosia 1061, Cyprus
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, TradeLocker
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Rise, Crypto
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Up to 48 hours (excluding weekends and holidays); 6 hours average (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, Cuba, Eritrea, Guinea, Guinea-Bissau, Iran, Iraq, Israel, Laos, Lebanon, Liberia, Libya, Myanmar, North Korea, Palestine, Papua New Guinea, Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Vanuatu, Venezuela, Yemen
+- Official social channels: X: @FundingRock (https://x.com/FundingRock) · Discord: https://discord.gg/ayHcCy7wTG (https://discord.gg/ayHcCy7wTG) · Telegram: not found on official site · Instagram: @funding_rock (https://www.instagram.com/funding_rock/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

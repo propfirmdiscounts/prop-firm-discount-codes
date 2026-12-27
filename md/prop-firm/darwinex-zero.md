@@ -12,7 +12,7 @@ Darwinex Zero works as a monthly Standard Membership virtual account across Fore
 - Official web: darwinexzero.com
 - Email: info@darwinexzero.com
 - Address: 24 Fitzroy Square, London, W1T 6EP, United Kingdom
-- Market type: Forex/CFD, Futures, Crypto
+- Market type: Forex/CFD, Futures, Crypto, Stocks
 - Firm overview page: https://propfirmdiscount.com/prop-firm/darwinex-zero/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/darwinex-zero/ (markdown: https://propfirmdiscount.com/deals/darwinex-zero/md)
 
@@ -43,22 +43,26 @@ Darwinex Zero works as a monthly Standard Membership virtual account across Fore
 
 Compare every Darwinex Zero challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/darwinexzero.
 
-The pricing table covers 3 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 4 account options across Forex/CFD, Futures, Crypto and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Priced on the official default Monthly Standard Membership. |
-| Futures | Standard Membership | Virtual Account | $56 | $44.80 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Priced on the official default Monthly Standard Membership (Futures account: $50 membership + $6/month market data feed). |
-| Crypto | Standard Membership | Virtual Account | $50 | $40 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. Priced on the official default Monthly Standard Membership (Crypto CFD account). |
+| Forex/CFD | Standard Membership | $100K Virtual Account | $50 | $40 | 20% off | No code required — discount via link | $50/month Standard Membership (monthly plan; $40/month yearly, $35/month 3-year equivalents). No activation fee. TradingView, MT4 & MT5; $100K virtual equity. |
+| Futures | Standard Membership | $1M Virtual Account | $56 | $44.80 | 20% off | No code required — discount via link | $56/month = $50 Standard Membership + $6 Futures data feed (included). Yearly $46/month and 3-year $41/month equivalents incl. data feed. No activation fee. MT5 only; $1M virtual equity. |
+| Crypto | Standard Membership | $100K Virtual Account | $50 | $40 | 20% off | No code required — discount via link | $50/month Standard Membership (monthly plan; $40/month yearly, $35/month 3-year equivalents). No activation fee. 7 Crypto CFDs, 100% margin, commission 0.05%. |
+| Stocks | Standard Membership | $100K Virtual Account | $50 | $40 | 20% off | No code required — discount via link | $50/month Standard Membership (monthly plan; $40/month yearly, $35/month 3-year equivalents). No activation fee. MT5 only; 1,000+ US stocks & ETFs, commission 0.02% (min $1). |
 
 ### Darwinex Zero evaluation rules by program
 
-- **Forex/CFD — Standard Membership (e.g. Virtual Account)**
+- **Forex/CFD — Standard Membership (e.g. $100K Virtual Account)**
   - Performance Rules: Profit Split: 15% performance fee · First Payout: Monthly in arrears · Leverage: Forex/CFD up to 1:30; Futures exchange margin; Crypto 1:1
-- **Futures — Standard Membership (e.g. Virtual Account)**
+- **Futures — Standard Membership (e.g. $1M Virtual Account)**
   - Performance Rules: Profit Split: 15% performance fee · First Payout: Monthly in arrears · Leverage: Up to 1:30
-- **Crypto — Standard Membership (e.g. Virtual Account)**
+- **Crypto — Standard Membership (e.g. $100K Virtual Account)**
   - Performance Rules: Profit Split: 15% performance fee · First Payout: Monthly in arrears · Leverage: Up to 1:30
+- **Stocks — Standard Membership (e.g. $100K Virtual Account)**
+  - Challenge Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: None (Not Published) · Profit Split: 15% performance fee · Min Trading Days: 15 days · Time Limit: Unlimited (90-day inactivity limit) · Eval Consistency: No (Calibration: minimum 25 trading decisions over at least 15 trading days; no return target or pass/fail) · Max Leverage: Up to 1:5 (20–100% margin) · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: $50 — Restart fee equals one monthly payment ($50); track record resets and DarwinIA eligibility restarts · Monthly Fee: $50/mo (Eval & Funded) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refund (Conditional refund within 14 days if no trades placed and account unused; otherwise generally non-refundable (see official refund policy)) · No Activation Fee: Yes · One-Time Payment: No
+  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation (No fixed drawdown limit; VaR-based Risk Engine normalizes risk to a 6.5% monthly VaR target) · Funded Consistency: No (No fixed % consistency rule; DarwinIA rating, D-Score, correlation and diversification are assessed) · Max Capital Allocation: $3,000,000 (€3M over 6 months in DarwinIA Gold; Silver maximum €375K/month) · Scaling Plan: DarwinIA Silver monthly allocations up to €375K/month (6-month allocations); DarwinIA Gold after 8+ months, up to €500K/month and €3M over 6 months, subject to rating and eligibility · First Payout Wait: 90 days · Payout Cycle: Quarterly — 15% performance fee with high-water mark; monthly high-water-mark add-on available · Payout Buffer: None ($0) · Payout Cap: No cap
 
 ## Darwinex Zero active promotions & deal ledger
 

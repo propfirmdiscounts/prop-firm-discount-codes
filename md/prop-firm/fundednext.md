@@ -129,5 +129,4 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 ## FundedNext active promotions & deal ledger
 
 - Evergreen standing code: **PFDC** (up to 20% off) — claim at https://propfirmdiscount.com/go/fundednext
-- Latest live campaign: [FundedNext Miracle 7 CFD BOGO, Second Account Free](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/) — Buy One Get One Free (ends: 2026-12-26)
 - Full FundedNext campaign history (45 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundednext/ (markdown mirror: https://propfirmdiscount.com/deals/fundednext/md)

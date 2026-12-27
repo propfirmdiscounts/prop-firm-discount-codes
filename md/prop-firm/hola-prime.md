@@ -50,7 +50,7 @@ Forex/CFD and futures routes share this Hola Prime profile, which pairs company 
 
 Compare every Hola Prime challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/holaprime.
 
-The pricing table covers 44 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 46 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
@@ -61,6 +61,7 @@ The pricing table covers 44 account options across Forex/CFD and Futures markets
 | Forex/CFD | 1-Step Prime | $50K | $329 | $65.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | 1-Step Prime | $100K | $549 | $109.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | 1-Step Prime | $200K | $1,109 | $221.80 | 80% off | No code required — discount via link | - |
+| Forex/CFD | 2-Step Prime | $2K | $9 | $1.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | 2-Step Prime | $5K | $35 | $7 | 80% off | No code required — discount via link | - |
 | Forex/CFD | 2-Step Prime | $10K | $69 | $13.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | 2-Step Prime | $25K | $159 | $31.80 | 80% off | No code required — discount via link | - |
@@ -71,6 +72,7 @@ The pricing table covers 44 account options across Forex/CFD and Futures markets
 | Forex/CFD | 2-Step Lite | $25K | $129 | $25.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | 2-Step Lite | $50K | $229 | $45.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | 2-Step Lite | $100K | $399 | $79.80 | 80% off | No code required — discount via link | - |
+| Forex/CFD | Direct Account | $2K | $49 | $9.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | Direct Account | $5K | $109 | $21.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | Direct Account | $10K | $199 | $39.80 | 80% off | No code required — discount via link | - |
 | Forex/CFD | Direct Account | $25K | $439 | $87.80 | 80% off | No code required — discount via link | - |
@@ -104,16 +106,16 @@ The pricing table covers 44 account options across Forex/CFD and Futures markets
 - **Forex/CFD — 1-Step Prime (e.g. $2K)**
   - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 2 days · Leverage: 1:50
   - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3 profitable days · Consistency: None · Profit Split: 80% · First Payout: 14 days · Leverage: 1:50
-- **Forex/CFD — 2-Step Prime (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 3 days · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 3 days · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 3 profitable days · Consistency: None · Profit Split: 80% · First Payout: 14 days · Leverage: 1:50
+- **Forex/CFD — 2-Step Prime (e.g. $2K)**
+  - Challenge Rules: Profit Target: Phase 1: 8% · Phase 2: 5% · Max Drawdown: Static · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $400,000 ($400K initial max, up to $4M after scaling) · Scaling Plan: 25% balance increase every 3 months with 10% total profit and 2 payouts in the period; scale up to $4M and up to 100% profit split. · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Biweekly 80% split, 14-day cycle, 3 profitable days (0.5% each). · Payout Buffer: None ($0) · Payout Cap: No cap · News Trading: Conditional — Funded: with add-on · Expert Advisors (EAs): Conditional — With add-on · Weekend Holding: Conditional — Funded swing: with add-on · Overnight Holding: Conditional — Funded swing: with add-on
 - **Forex/CFD — 2-Step Lite (e.g. $10K)**
   - Phase 1: Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown: 8% (Static) · Min Trading Days: 3 days · Leverage: 1:100
   - Phase 2: Profit Target: 4% · Daily Drawdown: 3% · Max Drawdown: 8% (Static) · Min Trading Days: 3 days · Leverage: 1:100
   - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 8% (Static) · Min Trading Days: 3 profitable days · Consistency: None · Profit Split: 80% · First Payout: 14 days · Leverage: 1:50
-- **Forex/CFD — Direct Account (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 7% (EOD Trailing) · Min Trading Days: None · Consistency: 20% · Profit Split: 90% · First Payout: 14 days · Leverage: 1:50
+- **Forex/CFD — Direct Account (e.g. $2K)**
+  - Challenge Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 7% (End-of-Day (EOD)) · Profit Split: 80% – 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $400,000 ($400K initial max, up to $4M after scaling) · Scaling Plan: 25% balance increase every 3 months with 10% total profit and 2 payouts in the period; scale up to $4M and up to 100% profit split. · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Biweekly 80% or 90% split (choice at checkout), 14-day cycle, consistency score up to 20%. · Payout Buffer: None ($0) · Payout Cap: No cap · News Trading: Prohibited · Expert Advisors (EAs): Prohibited · Weekend Holding: Prohibited · Overnight Holding: Allowed
 - **Forex/CFD — 1-Step Fly (e.g. $10K)**
   - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency: 50% · Leverage: 1:100
   - Performance Rules: Daily Drawdown: None · Max Drawdown: 5% (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 70% · First Payout: Anytime · Leverage: 1:50

@@ -1,13 +1,13 @@
 # Funding Your Trades Christmas 60% Off Buy 1 Get 3
 
-Funding Your Trades is offering 60% off.
+Funding Your Trades was offering 60% off.
 
 > Funding Your Trades Christmas Day flash gives 60% Off plus Buy 1, Get 3 same-size accounts, verified 25 Dec 2026, for 24 hours only across stated routes.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-25
-- Deal ends: 2026-12-26
+- Deal ends: 2026-12-26 (ended)
 - Prop firm: Funding Your Trades
 - Firm page: https://propfirmdiscount.com/prop-firm/funding-your-trades/
 - Deals hub: https://propfirmdiscount.com/deals/funding-your-trades/
@@ -17,7 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/fundingyourtrades
 - Deal url: https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/
 
-Apply standing code **PFD** at checkout for 2% off any Funding Your Trades challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundingyourtrades.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (2% off eligible Funding Your Trades challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundingyourtrades.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

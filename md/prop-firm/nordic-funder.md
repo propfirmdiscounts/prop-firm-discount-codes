@@ -13,6 +13,24 @@ Nordic Funder runs one of the broader ranges here, spanning Forex/CFD, crypto an
 - Firm overview page: https://propfirmdiscount.com/prop-firm/nordic-funder/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/nordic-funder/ (markdown: https://propfirmdiscount.com/deals/nordic-funder/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prop Account, LLC
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 951 Yamato Rd, Suite 270, Boca Raton, FL 33431, USA
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade, PropX
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise
+- Minimum payout: 1% of account size (Instant Lite); no minimum stated for other programs
+- Payout processing time (published claim, not independently verified): Review within 48 hours; paid within 24 hours of approval (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @NordicFunder (https://x.com/NordicFunder) · Discord: https://discord.gg/AHEKNXz34n (https://discord.gg/AHEKNXz34n) · Telegram: not found on official site · Instagram: @nordicfunder (https://www.instagram.com/nordicfunder/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -16,6 +16,24 @@ My Forex Funds was shut down following regulatory action and is recorded here th
 - Firm overview page: https://propfirmdiscount.com/prop-firm/my-forex-funds-mff/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/my-forex-funds-mff/ (markdown: https://propfirmdiscount.com/deals/my-forex-funds-mff/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Global Solutions Operations FZE
+- Founded year: Not Published
+- HQ country: United Arab Emirates
+- Registered / HQ address: SHAMS Free Zone, Sharjah, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MetaTrader
+- Platform geo-restrictions (firm-stated): MetaTrader platform access is not available to United States residents
+- Payout methods: Not Published
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Same day (processed end of day) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Canada, Central African Republic, Cuba, Democratic Republic of the Congo, Iran, Iraq, Israel, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, United Arab Emirates, Venezuela, Yemen
+- Official social channels: X: @MyForexFunds (https://x.com/MyForexFunds) · Discord: https://discord.gg/myforexfunds (https://discord.gg/myforexfunds) · Telegram: not found on official site · Instagram: @myforexfunds (https://www.instagram.com/myforexfunds/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Closure / Operations Ceased (`closure`)

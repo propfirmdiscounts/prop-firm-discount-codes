@@ -16,6 +16,24 @@ Australia-based The Concept Trading offers a wide Forex and CFD range, organised
 - Firm overview page: https://propfirmdiscount.com/prop-firm/the-concept-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-concept-trading/ (markdown: https://propfirmdiscount.com/deals/the-concept-trading/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: The Concept AU/NZ Pty Ltd
+- Founded year: Not Published
+- HQ country: Australia
+- Registered / HQ address: Tower 2, Suite 101/55 Plaza Parade, Maroochydore QLD 4558, Australia
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT4, MT5, cTrader, Match-Trader, DXtrade, TradeLocker
+- Platform geo-restrictions (firm-stated): US traders not permitted on MetaQuotes (MT4/MT5) platform; accepted on other platforms
+- Payout methods: Crypto, Bank Wire, PayPal, Revolut
+- Minimum payout: No minimum ($0)
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Iran, North Korea, OFAC Sanctioned Countries, United States (MT4/MT5 only)
+- Official social channels: X: @TConceptTrading (https://x.com/TConceptTrading) · Discord: not found on official site · Telegram: not found on official site · Instagram: @the_concept_trading (https://www.instagram.com/the_concept_trading/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

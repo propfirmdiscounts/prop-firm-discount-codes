@@ -13,6 +13,24 @@ Fx Expert Funded runs a wide Forex/CFD range, organised here with company inform
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fx-expert-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fx-expert-funded/ (markdown: https://propfirmdiscount.com/deals/fx-expert-funded/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: 2020 ("since 2020" on official site)
+- HQ country: United Kingdom
+- Registered / HQ address: The Frames, 1 Phipp Street, EC2A 4PS, London, United Kingdom
+- Execution / capital model (firm-stated claim, not independently verified): Live Capital (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, TradeLocker
+- Platform geo-restrictions (firm-stated): None stated (platform by program: Prime TradeLocker; Low Risk MT5 on Funding page, cTrader in FAQ)
+- Payout methods: Crypto, Bank Wire, Wise, PayPal, Skrill, Payoneer, Neteller, Perfect Money, UPI
+- Minimum payout: $50 (Prime daily payout); Normal account: 10% profit target required for withdrawal request; Low Risk: balance at least 5% above starting balance
+- Payout processing time (published claim, not independently verified): Program-dependent: Normal requests on 15th/30th, paid within 2 working days after approval; Alpha Instant weekly; 2-Step and Low Risk bi-weekly (Funding page); Prime daily. FAQ Low Risk: Thu cutoff paid Fri, some methods 3-10 working days (published claim — not independently verified)
+- Restricted countries: None (no country restrictions stated)
+- Official social channels: X: @Fundedfx (https://x.com/Fundedfx) · Discord: not found on official site · Telegram: https://t.me/+vuLOc1FrB6w2ZTJl (https://t.me/+vuLOc1FrB6w2ZTJl) · Instagram: @fxexpertfunded (https://www.instagram.com/fxexpertfunded/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -20,6 +20,24 @@ WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here wit
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/wemastertrade/ (markdown: https://propfirmdiscount.com/deals/wemastertrade/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: WeMasterTrade LTD (reg. 2025-00321, Saint Lucia)
+- Founded year: Not Published
+- HQ country: Canada (HQ); Saint Lucia (registered)
+- Registered / HQ address: Vancouver, British Columbia, Canada (HQ); Ground Floor, Sotheby Building, Rodney Village, Rodney Bay, Gros Islet, Saint Lucia (registered)
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Match-Trader
+- Platform geo-restrictions (firm-stated): MT5 not available in Vietnam, United States, Canada, Israel, North Korea and Iran; Match-Trader also offered.
+- Payout methods: Crypto, Bank Wire, Volet
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Processed within 24 hours after required procedures (homepage average 6 hours) (published claim — not independently verified)
+- Restricted countries: Canada, Central African Republic, Cuba, Democratic Republic of the Congo, Iran, Israel, Lebanon, Libya, Nicaragua, North Korea, Somalia, South Sudan, Sudan, Syria, United States, Vietnam, Yemen
+- Official social channels: X: @WeMasterTrade_ (https://x.com/WeMasterTrade_) · Discord: https://discord.gg/5HQtMu24Uq (https://discord.gg/5HQtMu24Uq) · Telegram: @lovewecopytrade (https://t.me/lovewecopytrade) · Instagram: @wemastertradeglobal (https://www.instagram.com/wemastertradeglobal/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

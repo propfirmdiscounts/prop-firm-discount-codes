@@ -20,6 +20,24 @@ Account structure takes centre stage in this FundedSeat profile: company informa
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedseat/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedseat/ (markdown: https://propfirmdiscount.com/deals/fundedseat/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FT Imperium Ltd; Cygnus Software Solutions LLC (payments)
+- Founded year: Not Published
+- HQ country: Bulgaria; United States (payments entity)
+- Registered / HQ address: 19 Lavele Str., Sofia 1000; 30 N Gould St Ste 23143, Sheridan, WY 82801, United States (Cygnus Software Solutions LLC)
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, Rithmic, Quantower, ATAS, WealthCharts, DeepCharts, TradeSea
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $250 (25K; varies by plan/account size)
+- Payout processing time (published claim, not independently verified): 5 hours guaranteed (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Angola, Austria, Bahamas, Bangladesh, Barbados, Belarus, Belgium, Bosnia & Herzegovina, Botswana, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, China, Crimea, Croatia, Cuba, Cyprus, Czech Republic, Côte d'Ivoire, Democratic Republic of the Congo, Denmark, Ecuador, Estonia, Ethiopia, Finland, France, Germany, Ghana, Gibraltar, Greece, Guinea, Haiti, Hong Kong, Hungary, Iceland, Indonesia, Iran, Iraq, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kenya, Kosovo, Laos, Latvia, Lebanon, Liberia, Libya, Lithuania, Luxembourg, Malaysia, Mali, Malta, Mauritius, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nepal, Netherlands, Nicaragua, Nigeria, North Korea, North Macedonia, Pakistan (Live only), Panama, Papua New Guinea, Philippines, Poland, Portugal, Qatar, Republic of the Congo, Romania, Russia, Rwanda, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Sweden, Syria, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @FS_Futures (https://x.com/FS_Futures) · Discord: https://discord.gg/FundedSeat (https://discord.gg/FundedSeat) · Telegram: not found on official site · Instagram: @FundedSeat (https://www.instagram.com/FundedSeat/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Closure / Operations Ceased (`closure`) — community allegation, not independently verified

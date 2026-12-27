@@ -1,13 +1,13 @@
 # FundedNext Miracle 7 CFD BOGO, Second Account Free
 
-FundedNext is offering Buy One Get One Free.
+FundedNext was offering Buy One Get One Free.
 
 > FundedNext Miracle 7 pairs an eligible CFD purchase with a free second account at its milestone, verified 25 Dec 2026, inside a 24-hour Christmas window.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-25
-- Deal ends: 2026-12-26
+- Deal ends: 2026-12-26 (ended)
 - Prop firm: FundedNext
 - Firm page: https://propfirmdiscount.com/prop-firm/fundednext/
 - Deals hub: https://propfirmdiscount.com/deals/fundednext/
@@ -17,7 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/fundednext
 - Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/
 
-Apply standing code **PFDC** at checkout for up to 20% off any FundedNext challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundednext.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFDC** (up to 20% off eligible FundedNext challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundednext.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

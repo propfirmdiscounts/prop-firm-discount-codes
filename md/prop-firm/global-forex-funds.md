@@ -13,6 +13,24 @@ Global Forex Funds is profiled here with company information, contact details an
 - Firm overview page: https://propfirmdiscount.com/prop-firm/global-forex-funds/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/global-forex-funds/ (markdown: https://propfirmdiscount.com/deals/global-forex-funds/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Graybyte Ltd
+- Founded year: 2023
+- HQ country: United Kingdom
+- Registered / HQ address: 128 City Road, London, EC1V 2NX, United Kingdom
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TradeLocker, TradeDock
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $100 (GFF+); 10% profit threshold (HFT)
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

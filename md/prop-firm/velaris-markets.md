@@ -13,6 +13,24 @@ Velaris Markets is a proprietary trading firm offering Forex/CFD funded evaluati
 - Firm overview page: https://propfirmdiscount.com/prop-firm/velaris-markets/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/velaris-markets/ (markdown: https://propfirmdiscount.com/deals/velaris-markets/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Velaris Markets Limited
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Ground Floor, The Sotheby Building, Rodney Bay, Gros-Islet, Saint Lucia, P.O. Box 838, Castries, Saint Lucia, LC01 101
+- Execution / capital model (firm-stated claim, not independently verified): Live Capital (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire, Card, BTC, USDT
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Within 24 hours (crypto withdrawals) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Central African Republic, Cuba, Democratic Republic of the Congo, Haiti, Iran, Iraq, Lebanon, Libya, Mali, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, United States, Venezuela, Yemen
+- Official social channels: X: @velarismarkets (https://x.com/velarismarkets) · Discord: https://discord.gg/j3h5wrzA4E (https://discord.gg/j3h5wrzA4E) · Telegram: @velarismarkets (https://t.me/velarismarkets) · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

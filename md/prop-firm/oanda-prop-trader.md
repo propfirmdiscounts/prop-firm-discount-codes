@@ -19,6 +19,24 @@ This OANDA Prop Trader profile records the firm after its programme ended follow
 - Firm overview page: https://propfirmdiscount.com/prop-firm/oanda-prop-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/oanda-prop-trader/ (markdown: https://propfirmdiscount.com/deals/oanda-prop-trader/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: OANDA Assessments Limited
+- Founded year: Not Published
+- HQ country: Malta
+- Registered / HQ address: 171 Old Bakery Street, Valletta, VLT 1455, Malta
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Not Published
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Not Published
+- Official social channels: X: not found on official site · Discord: not found on official site · Telegram: not found on official site · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: Delisted (`delisted`)

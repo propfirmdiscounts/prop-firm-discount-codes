@@ -44,27 +44,27 @@ The pricing table covers 13 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Alpine Pass | $10K | $129 | - | - | No code required — discount via link | Monthly subscription in EUR. No Activation Fee. |
-| Alpine Pass | $25K | $229 | - | - | No code required — discount via link | Monthly subscription in EUR. No Activation Fee. |
-| Alpine Pass | $50K | $429 | - | - | No code required — discount via link | Monthly subscription in EUR. No Activation Fee. |
-| Base Camp | $10K | $149 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| Base Camp | $25K | $249 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| Base Camp | $50K | $349 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| Base Camp | $100K | $599 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| Base Camp | $200K | $1,099 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| 2-Step Challenge | $10K | $75 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| 2-Step Challenge | $25K | $189 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| 2-Step Challenge | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| 2-Step Challenge | $100K | $429 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
-| 2-Step Challenge | $200K | $949 | - | - | No code required — discount via link | One-Time Payment. Prices in EUR. |
+| Alpine Pass | $10K | $129 | - | - | No code required — discount via link | Instant funding variant with rewards at each +10% profit milestone and a monthly reset. · EUR/month; 14-day trial €29 |
+| Alpine Pass | $25K | $229 | - | - | No code required — discount via link | Instant funding variant with rewards at each +10% profit milestone and a monthly reset. · EUR/month; 14-day trial €39 |
+| Alpine Pass | $50K | $429 | - | - | No code required — discount via link | Instant funding variant with rewards at each +10% profit milestone and a monthly reset. · EUR/month; 14-day trial €99 |
+| Base Camp Instant Funding | $10K | $149 | - | - | No code required — discount via link | Instant funding variant with no challenge; trade from day one. · EUR; sale €74 |
+| Base Camp Instant Funding | $25K | $249 | - | - | No code required — discount via link | Instant funding variant with no challenge; trade from day one. · EUR; sale €124 |
+| Base Camp Instant Funding | $50K | $349 | - | - | No code required — discount via link | Instant funding variant with no challenge; trade from day one. · EUR; sale €174 |
+| Base Camp Instant Funding | $100K | $599 | - | - | No code required — discount via link | Instant funding variant with no challenge; trade from day one. · EUR; sale €299 |
+| Base Camp Instant Funding | $200K | $1,099 | - | - | No code required — discount via link | Instant funding variant with no challenge; trade from day one. · EUR; sale €549 |
+| Alpine 2-Step | $10K | $75 | - | - | No code required — discount via link | Two-step evaluation variant with a retry included. · EUR |
+| Alpine 2-Step | $25K | $189 | - | - | No code required — discount via link | Two-step evaluation variant with a retry included. · EUR |
+| Alpine 2-Step | $50K | $299 | - | - | No code required — discount via link | Two-step evaluation variant with a retry included. · EUR |
+| Alpine 2-Step | $100K | $429 | - | - | No code required — discount via link | Two-step evaluation variant with a retry included. · EUR |
+| Alpine 2-Step | $200K | $949 | - | - | No code required — discount via link | Two-step evaluation variant with a retry included. · EUR |
 
 ### Alpine Funded evaluation rules by program
 
 - **Alpine Pass (e.g. $10K)**
   - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (soft, from day's starting balance) · Max Drawdown: None · Min Trading Days: 10 profitable days (0.5%+ each) · Consistency: 30% (best day max. share of profit) · Profit Split: 80%, up to 100% · First Payout: Each further +10% (max. 1 reward / 30 days) · Payout Cap: $800 per +10% · Leverage: Up to 1:100
-- **Base Camp (e.g. $10K)**
+- **Base Camp Instant Funding (e.g. $10K)**
   - Performance Rules: Profit Target: 5% per payout level · Daily Drawdown: 3% (from day's starting balance) · Max Drawdown: 5% (static, from starting balance) · Min Trading Days: 3 trading days · Profit Split: 80%, up to 100% · First Payout: On demand at +5% level · Payout Cap: 5% profit per level · Leverage: Up to 1:100
-- **2-Step Challenge (e.g. $10K)**
+- **Alpine 2-Step (e.g. $10K)**
   - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (from day's starting balance) · Max Drawdown: 10% (static, from starting balance) · Min Trading Days: 4 days · Consistency: None
   - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (from day's starting balance) · Max Drawdown: 10% (static, from starting balance) · Min Trading Days: 4 days · Consistency: None · Profit Split: 80% · First Payout: Every 14 days · Leverage: Up to 1:100
 

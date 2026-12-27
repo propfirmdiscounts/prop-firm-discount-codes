@@ -17,6 +17,24 @@ Monevis has rebranded to Zentro Funding, and this profile keeps the original ran
 - Firm overview page: https://propfirmdiscount.com/prop-firm/monevis/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/monevis/ (markdown: https://propfirmdiscount.com/deals/monevis/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Monevis Brokers Ltd
+- Founded year: 2023
+- HQ country: Not Published
+- Registered / HQ address: Not Published
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Iran, North Korea, South Sudan, Sudan, Yemen
+- Official social channels: X: @monevis (https://x.com/monevis) · Discord: not found on official site · Telegram: @monevisfunding (https://t.me/monevisfunding) · Instagram: @moneviscom (https://www.instagram.com/moneviscom/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

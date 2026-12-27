@@ -13,6 +13,24 @@ FundedX covers both phased evaluations and instant access, profiled here with co
 - Firm overview page: https://propfirmdiscount.com/prop-firm/fundedx/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/fundedx/ (markdown: https://propfirmdiscount.com/deals/fundedx/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Xenon Group Inc.
+- Founded year: Not Published
+- HQ country: Saint Lucia
+- Registered / HQ address: Ground Floor, Rodney Court Building, Rodney Bay, Gros-Islet, Saint Lucia
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, cTrader, TradeLocker
+- Platform geo-restrictions (firm-stated): Not Published
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): Within 24 hours (published claim — not independently verified)
+- Restricted countries: Afghanistan, Belarus, Cuba, Iran, Myanmar, North Korea, Palestine, Russia, Syria, United States, Venezuela
+- Official social channels: X: not found on official site · Discord: https://discord.gg/fundedx (https://discord.gg/fundedx) · Telegram: @teamfundedx (https://t.me/teamfundedx) · Instagram: @fundedx_official (https://www.instagram.com/fundedx_official/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

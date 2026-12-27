@@ -95,5 +95,4 @@ The pricing table covers 27 account options across Forex/CFD and Perps markets. 
 
 ## FundedSquad active promotions & deal ledger
 
-- Latest live campaign: [FundedSquad Discount Code 65% Off Christmas BOGO Deal](https://propfirmdiscount.com/deals/fundedsquad/fundedsquad-christmas-65-off-every-model-bogo/) — 65% Off (ends: 2026-12-26)
 - Full FundedSquad campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundedsquad/ (markdown mirror: https://propfirmdiscount.com/deals/fundedsquad/md)

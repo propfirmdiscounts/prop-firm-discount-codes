@@ -13,6 +13,24 @@ Futureify, the futures firm formerly known as FXIFY Futures, is profiled here wi
 - Firm overview page: https://propfirmdiscount.com/prop-firm/futureify/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/futureify/ (markdown: https://propfirmdiscount.com/deals/futureify/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: FXIFY Futures Limited
+- Founded year: Not Published
+- HQ country: Ireland
+- Registered / HQ address: Suite 302, 2 Pembroke Street Upper, Dublin, Dublin 2, Ireland
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: NinjaTrader, Tradovate, TradingView
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise
+- Minimum payout: $500 (Direct all sizes; Flex $50K) / $1,000 (Flex $100K) / $1,500 (Flex $150K)
+- Payout processing time (published claim, not independently verified): 2 business days (average 24 business hours) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Burkina Faso, Cabo Verde, Cameroon (Live only), Central African Republic (Live only), Crimea, Cuba, Democratic Republic of the Congo (Live only), Ghana, Guinea (Live only), Guinea-Bissau (Live only), Haiti, Iran, Iraq, Kenya (Live only), Lebanon, Liberia (Live only), Libya, Mali, Mozambique (Live only), Myanmar, Namibia (Live only), Nicaragua, Nigeria (Live only), North Korea, Republic of the Congo (Live only), Russia, Senegal (Live only), Somalia, South Sudan, Sudan, Syria, Tanzania (Live only), Uganda (Live only), Venezuela, Vietnam (Live only), Yemen, Zimbabwe
+- Official social channels: X: @futureifycom (https://x.com/futureifycom) · Discord: https://discord.gg/futureify (https://discord.gg/futureify) · Telegram: not found on official site · Instagram: @futureifycom (https://www.instagram.com/futureifycom/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

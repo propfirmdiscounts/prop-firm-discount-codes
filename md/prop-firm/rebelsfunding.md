@@ -16,6 +16,24 @@ Slovakia-based RebelsFunding builds its Forex and CFD range around phased progra
 - Firm overview page: https://propfirmdiscount.com/prop-firm/rebelsfunding/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/rebelsfunding/ (markdown: https://propfirmdiscount.com/deals/rebelsfunding/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: RIFM, s. r. o.
+- Founded year: 2023
+- HQ country: Slovakia
+- Registered / HQ address: Landererova 8, 811 09 Bratislava - Staré Mesto, Slovak Republic
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: RF-Trader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Within 14 calendar days (published claim — not independently verified)
+- Restricted countries: Democratic Republic of the Congo, Iran, Iraq, North Korea, Pakistan, South Sudan, Sudan, Syria, Yemen
+- Official social channels: X: @rebelsfunding (https://x.com/rebelsfunding) · Discord: https://discord.gg/rebelsfundingofficial (https://discord.gg/rebelsfundingofficial) · Telegram: @rebelsfunding (https://t.me/rebelsfunding) · Instagram: @rebelsfunding (https://www.instagram.com/rebelsfunding/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

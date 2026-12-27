@@ -16,6 +16,24 @@ TenTrade's TenEdge and TenExpress families are organised on this profile by acco
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tentrade/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tentrade/ (markdown: https://propfirmdiscount.com/deals/tentrade/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Evalanch Ltd; SKAI Consultancy Ltd (Cyprus payment agent)
+- Founded year: Not Published
+- HQ country: Seychelles; Cyprus (payment agent)
+- Registered / HQ address: CT House, Office 9A, Providence, Mahe, Seychelles; 12, Archiepiskopou Makariou III, Kristelina Court, Office 201, 4000 Mesa Geitonia, Limassol, Cyprus (payment agent)
+- Execution / capital model (firm-stated claim, not independently verified): Live Capital (firm-stated claim — not independently verified)
+- Trading platforms: MT5, Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, Crimea, Cuba, Côte d'Ivoire, Donetsk, Guinea, Guinea-Bissau, Haiti, Iran, Iraq, Lebanon, Libya, Luhansk, Mali, Myanmar, Nicaragua, North Korea, Portugal (Investment services only), Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Tunisia, Ukraine, United States, Venezuela, Yemen
+- Official social channels: X: @tentradeglobal (https://x.com/tentradeglobal) · Discord: not found on official site · Telegram: @tentradeofficial (https://t.me/tentradeofficial) · Instagram: not found on official site
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)
@@ -69,5 +87,4 @@ The pricing table covers 24 account options across the Forex/CFD market. Prices 
 
 ## TenTrade active promotions & deal ledger
 
-- Latest live campaign: [TenTrade Christmas 25% Off All Funded Accounts](https://propfirmdiscount.com/deals/tentrade/tentrade-christmas-25-off-funded-accounts/) — 25% Off (ends: 2026-12-26)
 - Full TenTrade campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/tentrade/ (markdown mirror: https://propfirmdiscount.com/deals/tentrade/md)

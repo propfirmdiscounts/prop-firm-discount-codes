@@ -13,6 +13,24 @@ TTT Markets gives Forex/CFD traders four ways in — 1-Step, 2-Step, Instant and
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ttt-markets/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ttt-markets/ (markdown: https://propfirmdiscount.com/deals/ttt-markets/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TTT Markets Ltd (Saint Lucia, No. 2025-00681); TGN Media Ltd (UK payment/marketing agent, Company No. 15498177)
+- Founded year: 2022
+- HQ country: Saint Lucia; United Kingdom (payment/marketing agent)
+- Registered / HQ address: Ground Floor, Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, Saint Lucia, LC06 201; 42-44 Bishopsgate, London, United Kingdom, EC2N 4AH (TGN Media Ltd payment/marketing agent)
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5, TTT WebTrader
+- Platform geo-restrictions (firm-stated): MT5 not available in United States, Iran, North Korea, or any jurisdiction where distribution/use would contravene local law/regulation (TTT WebTrader offered instead)
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $100
+- Payout processing time (published claim, not independently verified): 1-2 business days once approved (help centre; homepage claims ~1 hour average) (published claim — not independently verified)
+- Restricted countries: Iran (MT5 only), North Korea (MT5 only), United States (MT5 only)
+- Official social channels: X: @TTTMarkets (https://x.com/TTTMarkets) · Discord: https://discord.gg/AtRQQmv87s (https://discord.gg/AtRQQmv87s) · Telegram: @tttmarkets (https://t.me/tttmarkets) · Instagram: @tttmarkets (https://www.instagram.com/tttmarkets/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

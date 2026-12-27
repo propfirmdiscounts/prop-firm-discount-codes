@@ -1,13 +1,13 @@
 # Breakout Prop $50K Turbo Evaluation at $180
 
-Breakout Prop is offering $50K Turbo $180.
+Breakout Prop was offering $50K Turbo $180.
 
 > Breakout Prop lists the $50K Turbo evaluation at $180, verified 19 Dec 2026, for crypto traders comparing one-step challenge entry costs and rules.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-19
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: Breakout Prop
 - Firm page: https://propfirmdiscount.com/prop-firm/breakout-prop/
 - Deals hub: https://propfirmdiscount.com/deals/breakout-prop/
@@ -17,7 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/breakoutprop
 - Deal url: https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-50k-turbo-evaluation-180/
 
-Apply standing code **3GVKFT** at checkout for 5% off any Breakout Prop challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/breakoutprop.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **3GVKFT** (5% off eligible Breakout Prop challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/breakoutprop.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

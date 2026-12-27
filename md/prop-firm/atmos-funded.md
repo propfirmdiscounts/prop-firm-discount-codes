@@ -47,22 +47,22 @@ The pricing table covers 16 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 1-Step Nova | $10K | $84 | $42 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). No Activation Fee. · $5 upfront + $79 after passing = $84 total if passed |
-| 1-Step Nova | $25K | $189 | $94.50 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). No Activation Fee. · $5 upfront + $184 after passing = $189 total if passed |
-| 1-Step Nova | $50K | $350 | $175 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). No Activation Fee. · $5 upfront + $345 after passing = $350 total if passed |
-| 1-Step Nova | $100K | $574 | $287 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). No Activation Fee. · $5 upfront + $569 after passing = $574 total if passed |
-| 1-Step Nova | $200K | $1,034 | $517 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). No Activation Fee. · $5 upfront + $1,029 after passing = $1,034 total if passed |
-| 2-Step | $5K | $63 | $31.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| 2-Step | $10K | $94 | $47 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| 2-Step | $25K | $214 | $107 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| 2-Step | $50K | $329 | $164.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| 2-Step | $100K | $549 | $274.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| 2-Step | $200K | $989 | $494.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| Instant Funding | $5K | $75 | $37.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| Instant Funding | $10K | $124 | $62 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| Instant Funding | $25K | $240 | $120 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| Instant Funding | $50K | $374 | $187 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
-| Instant Funding | $100K | $649 | $324.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 1-Step Nova | $10K | $84 | $42 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $79 after passing = $84 total if passed |
+| 1-Step Nova | $25K | $189 | $94.50 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $184 after passing = $189 total if passed |
+| 1-Step Nova | $50K | $350 | $175 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $345 after passing = $350 total if passed |
+| 1-Step Nova | $100K | $574 | $287 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $569 after passing = $574 total if passed |
+| 1-Step Nova | $200K | $1,034 | $517 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $1,029 after passing = $1,034 total if passed |
+| 2-Step | $5K | $39 | $19.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $10K | $59 | $29.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $25K | $109 | $54.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $50K | $189 | $94.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $100K | $349 | $174.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $200K | $579 | $289.50 | 50% off | No code required — discount via link | - |
+| Instant Funding | $5K | $75 | $37.50 | 50% off | No code required — discount via link | - |
+| Instant Funding | $10K | $124 | $62 | 50% off | No code required — discount via link | - |
+| Instant Funding | $25K | $240 | $120 | 50% off | No code required — discount via link | - |
+| Instant Funding | $50K | $374 | $187 | 50% off | No code required — discount via link | - |
+| Instant Funding | $100K | $649 | $324.50 | 50% off | No code required — discount via link | - |
 
 ### Atmos Funded evaluation rules by program
 

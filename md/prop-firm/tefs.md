@@ -13,6 +13,24 @@ TEFS combines education with simulated trading, and this profile separates its o
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tefs/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tefs/ (markdown: https://propfirmdiscount.com/deals/tefs/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TEFS Marketing Management LLC; TEF Systems Ltd (Cyprus)
+- Founded year: 2017
+- HQ country: United Arab Emirates; Cyprus
+- Registered / HQ address: AL ZAHRAA TECHNO CENTRE, Al Raffa, Dubai, UAE, Office No. 101; Karaiskaki 19, Rodochori Court, 1st Floor, 3032 Limassol, Cyprus
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Proprietary WebTrader
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: $200
+- Payout processing time (published claim, not independently verified): Monthly; processed by the 15th day of the following month (published claim — not independently verified)
+- Restricted countries: United States
+- Official social channels: X: @tefs_academy (https://x.com/tefs_academy) · Discord: https://discord.gg/GEREcHWB58 (https://discord.gg/GEREcHWB58) · Telegram: not found on official site · Instagram: @tefs_academy (https://www.instagram.com/tefs_academy/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

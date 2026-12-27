@@ -16,6 +16,24 @@ Malaysia-based Tradexprop is profiled here with company information, contact det
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tradexprop/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tradexprop/ (markdown: https://propfirmdiscount.com/deals/tradexprop/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Prop Account, LLC; Prop Account, LC (Cayman Islands)
+- Founded year: 2023
+- HQ country: United States; Cayman Islands
+- Registered / HQ address: 951 Yamato Road, Suite 270, Boca Raton, FL 33431, United States; Suite #4-210, Governors Square, 23 Lime Tree Bay Avenue, PO Box 10240, Grand Cayman, KY1-1002, Cayman Islands
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, Match-Trader, DXtrade
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Not Published
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: OFAC Sanctioned Countries
+- Official social channels: X: not found on official site · Discord: https://discord.gg/tradexprop (https://discord.gg/tradexprop) · Telegram: @tradexprop (https://t.me/tradexprop) · Instagram: @tradexprop (https://www.instagram.com/tradexprop/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

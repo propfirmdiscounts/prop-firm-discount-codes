@@ -44,14 +44,14 @@ The pricing table covers 8 account options across the Forex/CFD market. Prices s
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| 2-Step Evaluation | $5K | $59 | - | - | No code required — discount via link | One-Time Payment · Starter |
-| 2-Step Evaluation | $10K | $115 | - | - | No code required — discount via link | One-Time Payment · Professional |
-| 2-Step Evaluation | $25K | $219 | - | - | No code required — discount via link | One-Time Payment · Elite |
-| 2-Step Evaluation | $50K | $329 | - | - | No code required — discount via link | One-Time Payment · Master |
-| 2-Step Evaluation | $100K | $589 | - | - | No code required — discount via link | One-Time Payment · Legendary |
-| 2-Step Evaluation | $200K | $1,149 | - | - | No code required — discount via link | One-Time Payment · Whale |
-| 2-Step Evaluation | $500K | $2,499 | - | - | No code required — discount via link | One-Time Payment · Institutional |
-| 2-Step Evaluation | $1M | $4,500 | - | - | No code required — discount via link | One-Time Payment · Founder's Club |
+| 2-Step Evaluation | $5K | $59 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Starter |
+| 2-Step Evaluation | $10K | $115 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Professional |
+| 2-Step Evaluation | $25K | $219 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Elite |
+| 2-Step Evaluation | $50K | $329 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Master |
+| 2-Step Evaluation | $100K | $589 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Legendary |
+| 2-Step Evaluation | $200K | $1,149 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Whale |
+| 2-Step Evaluation | $500K | $2,499 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Institutional |
+| 2-Step Evaluation | $1M | $4,500 | - | - | No code required — discount via link | Two-phase evaluation: Phase 1 target 8%, Phase 2 target 4%; 5% daily and 12% total drawdown; 90% profit split with daily payouts. · Founder's Club |
 
 ### Axon Funded evaluation rules by program
 

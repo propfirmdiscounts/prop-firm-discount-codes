@@ -44,14 +44,14 @@ The pricing table covers 8 account options across the Forex/CFD market. Prices s
 
 | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|
-| Classic 2-Step | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
-| Classic 2-Step | $25K | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
-| Classic 2-Step | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
-| Classic 2-Step | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
-| Direct 1-Step | $10K | $149 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
-| Direct 1-Step | $25K | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
-| Direct 1-Step | $50K | $349 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
-| Direct 1-Step | $100K | $549 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Priced at official default 1:10 leverage (same price at every leverage). |
+| Classic 2-Step | $10K | $99 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
+| Classic 2-Step | $25K | $199 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
+| Classic 2-Step | $50K | $299 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
+| Classic 2-Step | $100K | $499 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
+| Direct 1-Step | $10K | $149 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
+| Direct 1-Step | $25K | $249 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
+| Direct 1-Step | $50K | $349 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
+| Direct 1-Step | $100K | $549 | - | - | No code required — discount via link | One-time payment. No activation fee. Fee refunded when you pass. Same price at every leverage (1:10 to 1:500). Add-ons at checkout: Reward Split Boost 80% to 90% (+20% of fee); No Minimum Trading Days (+15% of fee). |
 
 ### CMC Funded evaluation rules by program
 

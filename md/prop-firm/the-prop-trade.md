@@ -20,6 +20,24 @@ Dubai-based thePropTrade is profiled here with company information, contact deta
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/the-prop-trade/ (markdown: https://propfirmdiscount.com/deals/the-prop-trade/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: The Prop Trade Ltd; QuantElite – FZCO
+- Founded year: Not Published
+- HQ country: Saint Lucia; United Arab Emirates
+- Registered / HQ address: The Prop Trade Ltd: Ground Floor Rodney Court Building, Rodney Bay, Gros Islet, Saint Lucia; QuantElite – FZCO: Unit 456/9-001, IFZA Business Park, Dubai Silicon Oasis, Dubai, United Arab Emirates
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: cTrader, TradeLocker, MT5
+- Platform geo-restrictions (firm-stated): MetaTrader 5 (MT5) and cTrader access denied to U.S. residents/citizens where use would violate applicable laws; U.S. clients are offered TradeLocker only.
+- Payout methods: Crypto, Nigerian Bank Transfer
+- Minimum payout: Not Published
+- Payout processing time (published claim, not independently verified): Not Published
+- Restricted countries: Afghanistan, Belarus, Burundi, Central African Republic, China, Crimea Region, Cuba, Democratic Republic of the Congo, Eritrea, Guinea-Bissau, Iran, Iraq, Lebanon, Libya, Mali, Myanmar, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, United States, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @thePropTrade (https://x.com/thePropTrade) · Discord: https://discord.gg/theproptrade (https://discord.gg/theproptrade) · Telegram: not found on official site · Instagram: @theproptrade_com (https://www.instagram.com/theproptrade_com/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

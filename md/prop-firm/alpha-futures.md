@@ -98,5 +98,4 @@ The pricing table covers 17 account options across the Futures market. Prices sh
 
 ## Alpha Futures active promotions & deal ledger
 
-- Latest live campaign: [Alpha Futures Christmas BOGO 25K Direct Free Second](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-direct/) — Buy 1 Get 1 Free (ends: 2026-12-26)
 - Full Alpha Futures campaign history (47 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/alpha-futures/ (markdown mirror: https://propfirmdiscount.com/deals/alpha-futures/md)

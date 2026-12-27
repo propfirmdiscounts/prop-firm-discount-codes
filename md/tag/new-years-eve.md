@@ -11,7 +11,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 50% Off Evaluations (code CSV) | 50% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/ |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 55% Off Instant (code CSV) | 55% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/ |
-| 2026-12-19 | Dominion Funding | Dominion Funding 25% Off Plus Free Second Account | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/ |
+| 2026-12-19 | Dominion Funding | Dominion Funding 25% Off Plus Free Second Account | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/ |
 | 2026-02-18 | PipFarm | PipFarm Lunar New Year: 60% Off One-Stage Challenges | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/pipfarm/pipfarm-lunar-new-year-60-off/ |
 | 2026-02-17 | FXIFY | FXIFY Chinese New Year Sale: 28% Off Programs + Free Addons | 28% OFF | Ended | - | https://propfirmdiscount.com/deals/fxify/fxify-chinese-new-year-28-off-free-addons/ |
 | 2026-02-16 | FundingTraders | FundingTraders Lunar New Year: 32% Off All Challenge Fees (code PFD) | 32% OFF | Ended | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-lunar-new-year-32-off/ |

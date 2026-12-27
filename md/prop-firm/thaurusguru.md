@@ -13,6 +13,24 @@ Forex/CFD and crypto traders comparing ThaurusGuru routes can start with the com
 - Firm overview page: https://propfirmdiscount.com/prop-firm/thaurusguru/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/thaurusguru/ (markdown: https://propfirmdiscount.com/deals/thaurusguru/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: ThauTech s.r.o. (operator); Thaurus Ltd.
+- Founded year: 2024
+- HQ country: Slovakia; Mauritius
+- Registered / HQ address: Cernysevskeho 10, 85101 Bratislava, Slovak Republic; 8th Floor, Hennessy Tower, Pope Hennessy Street, Port Louis, Mauritius
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: MT5
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Crypto, Bank Wire
+- Minimum payout: $50
+- Payout processing time (published claim, not independently verified): Around 5 hours average; Instant/Instant Pro payout review within 3 business days (published claim — not independently verified)
+- Restricted countries: Belarus, Canada, Crimea, Cuba, Donetsk, Iran, Iraq, Luhansk, Myanmar, North Korea, Russia, Syria, United States
+- Official social channels: X: @ThaurusGuru (https://x.com/ThaurusGuru) · Discord: https://discord.gg/8Vh4yUq8aG (https://discord.gg/8Vh4yUq8aG) · Telegram: not found on official site · Instagram: @thaurusguru (https://www.instagram.com/thaurusguru/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

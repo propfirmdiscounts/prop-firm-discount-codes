@@ -60,25 +60,25 @@ The Breakout Prop discount code 3GVKFT offers 5% off eligible accounts. Compare 
 
 The pricing table covers 17 account options across the Crypto market. Prices shown include the discount applied using code 3GVKFT. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step Classic | $5K | $45 | $42.75 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Classic | $10K | $85 | $80.75 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Classic | $25K | $215 | $204.25 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Classic | $50K | $400 | $380 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Classic | $100K | $800 | $760 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Pro | $5K | $33 | $31.35 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Pro | $10K | $65 | $61.75 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Pro | $25K | $150 | $142.50 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Pro | $50K | $280 | $266 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Pro | $100K | $545 | $517.75 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Pro | $200K | $1,090 | $1,035.50 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Turbo | $5K | $20 | $19 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Turbo | $10K | $40 | $38 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Turbo | $25K | $95 | $90.25 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Turbo | $50K | $180 | $171 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Turbo | $100K | $330 | $313.50 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
-| 1-Step Turbo | $200K | $660 | $627 | 5% off | 3GVKFT | No Activation Fee. One-Time Payment |
+| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|
+| 1-Step Classic | $5K | $45 | $42.75 | 5% off | 3GVKFT |
+| 1-Step Classic | $10K | $85 | $80.75 | 5% off | 3GVKFT |
+| 1-Step Classic | $25K | $215 | $204.25 | 5% off | 3GVKFT |
+| 1-Step Classic | $50K | $400 | $380 | 5% off | 3GVKFT |
+| 1-Step Classic | $100K | $800 | $760 | 5% off | 3GVKFT |
+| 1-Step Pro | $5K | $33 | $31.35 | 5% off | 3GVKFT |
+| 1-Step Pro | $10K | $65 | $61.75 | 5% off | 3GVKFT |
+| 1-Step Pro | $25K | $150 | $142.50 | 5% off | 3GVKFT |
+| 1-Step Pro | $50K | $280 | $266 | 5% off | 3GVKFT |
+| 1-Step Pro | $100K | $545 | $517.75 | 5% off | 3GVKFT |
+| 1-Step Pro | $200K | $1,090 | $1,035.50 | 5% off | 3GVKFT |
+| 1-Step Turbo | $5K | $20 | $19 | 5% off | 3GVKFT |
+| 1-Step Turbo | $10K | $40 | $38 | 5% off | 3GVKFT |
+| 1-Step Turbo | $25K | $95 | $90.25 | 5% off | 3GVKFT |
+| 1-Step Turbo | $50K | $180 | $171 | 5% off | 3GVKFT |
+| 1-Step Turbo | $100K | $330 | $313.50 | 5% off | 3GVKFT |
+| 1-Step Turbo | $200K | $660 | $627 | 5% off | 3GVKFT |
 
 ### Breakout Prop evaluation rules by program
 
@@ -95,5 +95,4 @@ The pricing table covers 17 account options across the Crypto market. Prices sho
 ## Breakout Prop active promotions & deal ledger
 
 - Evergreen standing code: **3GVKFT** (5% off) — claim at https://propfirmdiscount.com/go/breakoutprop
-- Latest live campaign: [Breakout Prop $50K Turbo Evaluation at $180](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-50k-turbo-evaluation-180/) — $50K Turbo $180 (ends: Limited time)
 - Full Breakout Prop campaign history (8 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/breakout-prop/ (markdown mirror: https://propfirmdiscount.com/deals/breakout-prop/md)

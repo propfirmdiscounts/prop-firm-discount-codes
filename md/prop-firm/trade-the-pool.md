@@ -20,6 +20,24 @@ Stock traders get a dedicated profile here for Trade The Pool, from the team beh
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/trade-the-pool/ (markdown: https://propfirmdiscount.com/deals/trade-the-pool/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Five Percent Online Ltd
+- Founded year: Not Published
+- HQ country: Israel
+- Registered / HQ address: 2 HaTidhar st., Raanana, Israel
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: Trader Evolution
+- Platform geo-restrictions (firm-stated): Trader Evolution desktop version is not available for macOS; Mac users can use the web version or iOS app
+- Payout methods: Crypto, Bank Wire, Hub credits, Credit card
+- Minimum payout: $300 ($150 for $5K accounts)
+- Payout processing time (published claim, not independently verified): 3-5 business days (published claim — not independently verified)
+- Restricted countries: Afghanistan, Algeria, Belarus, Canada, Crimea, Cuba, Eritrea, Ethiopia, Gaza, Iran, Iraq, Israel, Lebanon, Libya, Myanmar, Nepal, North Korea, Palestine, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, United Kingdom, United States, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @TradeThePool (https://x.com/TradeThePool) · Discord: not found on official site · Telegram: not found on official site · Instagram: @tradethepool (https://www.instagram.com/tradethepool/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

@@ -19,6 +19,24 @@ Hero and Villain account families anchor this Funded Hero profile, which pairs c
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-hero/ (markdown: https://propfirmdiscount.com/deals/funded-hero/md)
 - JSON record: https://propfirmdiscount.com/api/prop-firm-codes/
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: Not Published
+- Founded year: Not Published
+- HQ country: United States
+- Registered / HQ address: 7901 4th St. N, Ste. 300, St. Petersburg, FL 33702, USA
+- Execution / capital model (firm-stated claim, not independently verified): Simulated Execution (firm-stated claim — not independently verified)
+- Trading platforms: TradeLocker
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Straight to Broker
+- Minimum payout: 1% minimum profit in the payout cycle (no fixed $ minimum stated; $50k Live Account: no minimum)
+- Payout processing time (published claim, not independently verified): Within 2 business days (48-hour payout guarantee) (published claim — not independently verified)
+- Restricted countries: Not Published
+- Official social channels: X: @fundedherox (https://x.com/fundedherox) · Discord: https://discord.gg/nxAVgCbJP6 (https://discord.gg/nxAVgCbJP6) · Telegram: @Fundedherofirm (https://t.me/Fundedherofirm) · Instagram: @fundedhero (https://www.instagram.com/fundedhero/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)

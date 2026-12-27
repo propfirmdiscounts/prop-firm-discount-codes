@@ -54,32 +54,32 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Daily | $5K | $49 | $26.95 | 45% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $10K | $97 | $53.35 | 45% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $25K | $197 | $108.35 | 45% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $50K | $297 | $163.35 | 45% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $100K | $497 | $273.35 | 45% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $200K | $997 | $548.35 | 45% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $5K | $47 | $25.85 | 45% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $10K | $87 | $47.85 | 45% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $25K | $187 | $102.85 | 45% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $50K | $277 | $152.35 | 45% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $100K | $477 | $262.35 | 45% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $200K | $947 | $520.85 | 45% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | Instant | $5K | $45 | $24.75 | 45% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $10K | $85 | $46.75 | 45% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $25K | $177 | $97.35 | 45% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $50K | $267 | $146.85 | 45% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $100K | $457 | $251.35 | 45% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $200K | $897 | $493.35 | 45% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Futures | BrightPlus | $25K | $120 | $66 | 45% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $50K | $165 | $90.75 | 45% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $100K | $280 | $154 | 45% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $150K | $380 | $209 | 45% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $25K | $130 | $71.50 | 45% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $50K | $190 | $104.50 | 45% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $100K | $340 | $187 | 45% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $150K | $460 | $253 | 45% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Forex/CFD | 1-Step Daily | $5K | $49 | $31.85 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
+| Forex/CFD | 1-Step Daily | $10K | $97 | $63.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
+| Forex/CFD | 1-Step Daily | $25K | $197 | $128.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
+| Forex/CFD | 1-Step Daily | $50K | $297 | $193.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
+| Forex/CFD | 1-Step Daily | $100K | $497 | $323.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
+| Forex/CFD | 1-Step Daily | $200K | $997 | $648.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
+| Forex/CFD | 2-Step Bright | $5K | $47 | $30.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
+| Forex/CFD | 2-Step Bright | $10K | $87 | $56.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
+| Forex/CFD | 2-Step Bright | $25K | $187 | $121.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
+| Forex/CFD | 2-Step Bright | $50K | $277 | $180.05 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
+| Forex/CFD | 2-Step Bright | $100K | $477 | $310.05 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
+| Forex/CFD | 2-Step Bright | $200K | $947 | $615.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
+| Forex/CFD | Instant | $5K | $45 | $29.25 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $10K | $85 | $55.25 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $25K | $177 | $115.05 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $50K | $267 | $173.55 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $100K | $457 | $297.05 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $200K | $897 | $583.05 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Futures | BrightPlus | $25K | $120 | $78 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $50K | $165 | $107.25 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $100K | $280 | $182 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $150K | $380 | $247 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $25K | $130 | $84.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $50K | $190 | $123.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $100K | $340 | $221 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $150K | $460 | $299 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
 
 ### BrightFunded evaluation rules by program
 

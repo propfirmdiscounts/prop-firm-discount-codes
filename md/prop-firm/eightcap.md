@@ -59,7 +59,7 @@ The pricing table covers 12 account options across the Forex/CFD market. Prices 
 
 ### Eightcap evaluation rules by program
 
-- **One Phase (e.g. $5K)**
+- **One Phase (e.g. $100K)**
   - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: 5 days · Consistency: 30% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 5% of initial balance · Leverage: 1:100
   - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: None · Consistency: 30% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 5% of initial balance · Leverage: 1:100
 - **Two Phase (e.g. $5K)**

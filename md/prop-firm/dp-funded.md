@@ -52,9 +52,9 @@ The pricing table covers 14 account options across the Forex/CFD market. Prices 
 | 1-Stage Evaluation | $250K | $2,088 | - | - | No code required — discount via link | One-Time Payment |
 | 1-Stage Evaluation | $400K | $3,688 | - | - | No code required — discount via link | One-Time Payment |
 | 2-Stage Evaluation | $5K | $38 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $10K | $78 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $25K | $148 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $50K | $258 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $10K | $68 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $25K | $168 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $50K | $288 | - | - | No code required — discount via link | One-Time Payment |
 | 2-Stage Evaluation | $100K | $488 | - | - | No code required — discount via link | One-Time Payment |
 | 2-Stage Evaluation | $250K | $1,288 | - | - | No code required — discount via link | One-Time Payment |
 | 2-Stage Evaluation | $400K | $3,688 | - | - | No code required — discount via link | One-Time Payment |

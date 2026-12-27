@@ -16,6 +16,24 @@ Chicago-based TradeDay evaluates futures day traders with coaching and research 
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tradeday/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tradeday/ (markdown: https://propfirmdiscount.com/deals/tradeday/md)
 
+## Official Website Disclosures (Firm-Stated)
+
+> Note: Values in this section reflect statements published on the firm's official website/terms and are not independently verified.
+
+- Legal entity: TradeDay LLC
+- Founded year: 2020
+- HQ country: United States
+- Registered / HQ address: 2nd Floor, 412 S. Wells, Chicago, Illinois 60607, United States
+- Execution / capital model (firm-stated claim, not independently verified): Hybrid (Simulated & Live) (firm-stated claim — not independently verified)
+- Trading platforms: TradingView, NinjaTrader, Tradovate, Rithmic, Quantower, Volumetrica, Sierra Chart, ATAS, Bookmap, TradeDayX, MotiveWave, Jigsaw, Deep Charts, EdgeProX, TickBlaze
+- Platform geo-restrictions (firm-stated): None stated
+- Payout methods: Rise, Crypto, Bank Wire
+- Minimum payout: $250
+- Payout processing time (published claim, not independently verified): Within 24 hours on business days (requests before 5:30pm CT) (published claim — not independently verified)
+- Restricted countries: Afghanistan, Albania, Algeria, Angola, Balkans, Barbados, Belarus, Bosnia and Herzegovina, Botswana, British Virgin Islands, Bulgaria, Burkina Faso, Burundi, Cameroon, Canada (outside Ontario) (Live only), Cayman Islands, Central African Republic, Cote d’Ivoire / Ivory Coast, Crimea Region of Ukraine, Croatia, Cuba, Democratic Republic of the Congo, Ecuador, Ethiopia, Germany (Live only), Ghana, Gibraltar, Guam, Guyana, Haiti, Iceland, Indonesia, Iran, Iraq, Jamaica, Jordan, Kosovo, Laos, Lebanon, Liberia, Libya, Magnitsky, Mali, Malta, Mauritius, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nepal, Nicaragua, Nigeria, North Korea, North Macedonia, Pakistan, Palestine, Panama, Papua New Guinea, Philippines, Puerto Rico, Romania, Russia, Senegal, Serbia, Slovenia, Somalia, South Africa, South Sudan, Sri Lanka, Sudan/Darfur, Syria, Tanzania, Trinidad and Tobago, Tunisia, Turkey, U.S. Virgin Islands, Uganda, Ukraine, Venezuela, Vietnam, Yemen, Zimbabwe
+- Official social channels: X: @TradeDayFunding (https://x.com/TradeDayFunding) · Discord: https://discord.gg/PywKW7PK6B (https://discord.gg/PywKW7PK6B) · Telegram: not found on official site · Instagram: @tradedayfunding (https://www.instagram.com/tradedayfunding/)
+- Official website last checked: 2026-12-27
+
 ## Risk Status & Official Changelog
 
 - Current risk flag: No Active Warning (`none`)
