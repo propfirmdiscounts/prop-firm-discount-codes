@@ -2,12 +2,17 @@
 
 > Every deal from the last 2 months (since 2026-11-01), newest first, as one table with how each code redeems. Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
-Every prop firm promo code on PropFirmDiscount in one place: 3,695 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
+Every prop firm promo code on PropFirmDiscount in one place: 3,701 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Apex Trader Funding | Apex Trader Funding 50% Off Evaluations Now | 50% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-50-off-evaluations-activation-separate/ |
+| 2026-12-27 | Bullwaves Prime | Bullwaves Prime December 40% Off All Challenges | 40% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-december-40-off-all-challenges/ |
+| 2026-12-27 | Top One Trader | Top One Trader Up to 80% Off Instant Funding | 80% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/ |
+| 2026-12-27 | The Concept Trading | The Concept Trading Final Countdown 45% Off Programs | 45% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/ |
+| 2026-12-27 | AquaFunded | AquaFunded New Year Sale 35% Off Every Account Type | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/ |
 | 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% OFF | 2026-12-28 15:00 | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
 | 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
 | 2026-12-27 | Alpha Capital Group | Alpha Capital Group 30% Off + Buy 1 Get 1 Free Direct | 30% OFF | 2027-01-01 18:59 | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-30-off-direct-buy-1-get-1/ |

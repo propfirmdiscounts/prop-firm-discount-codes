@@ -40,7 +40,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-12-03 | FundingTraders | FundingTraders Cyber Monday Deal: 40% Off + 100% Profit Split (code PFD) | 40% OFF | Ended | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-cyber-monday-40-off-100-profit-split/ |
 | 2025-12-03 | BrightFunded | BrightFunded Cyber Monday Deal: 25% OFF + 15% Profit Share | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/bright-funded/brightfunded-cyber-monday-25-off-profit-share-2/ |
 | 2025-12-02 | Blueberry Funded | Blueberry Funded Cyber Monday Deal: 60% OFF Futures Challenges | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-cyber-monday-60-off-futures/ |
-| 2025-12-02 | Hantec Trader | Hantec Trader Cyber Monday Extended: 25% Off All Challenges | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-cyber-monday-extended-25-off/ |
+| 2025-12-02 | RZR Funded | Hantec Trader Cyber Monday Extended: 25% Off All Challenges | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-cyber-monday-extended-25-off/ |
 | 2025-12-02 | OFP Funding | OFP Funding Cyber Monday Deal: 45% OFF + 130% Profit Split | 45% OFF | Ended | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-cyber-monday-45-off-profit-split/ |
 | 2025-12-02 | MyFxCapital | MyFxCapital Cyber Monday Flash Sale: 70% OFF 2-Step Evaluations | 70% OFF | Ended | - | https://propfirmdiscount.com/deals/myfxcapital/myfxcapital-cyber-monday-70-off-2-step/ |
 | 2025-12-01 | SFX Funded | SFX Funded Cyber Monday Deal: 50% OFF All Challenges + Free Retry | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-cyber-monday-50-off-free-retry/ |
@@ -77,7 +77,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-12-01 | OFP Funding | OFP Funding Cyber Monday Deal: 55% Off Instant Classic + Bonus | 55% OFF | Ended | - | https://propfirmdiscount.com/deals/ofp-funding/ofp-funding-cyber-monday-55-off-instant-classic/ |
 | 2025-12-01 | Earn2Trade | Earn2Trade Cyber Monday Offer: 60% OFF + Free Activation | 60% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/earn2trade/earn2trade-cyber-monday-60-off-free-activation/ |
 | 2025-12-01 | My Funded Futures | MyFunded Futures Cyber Monday Deal: 30% Off Pro Plans + Reset Giveaway | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/my-funded-futures/myfunded-futures-cyber-monday-30-off/ |
-| 2025-12-01 | Hantec Trader | Hantec Trader Cyber Monday: 20% OFF All Programs (Ends Tonight) | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-cyber-monday-20-off/ |
+| 2025-12-01 | RZR Funded | Hantec Trader Cyber Monday: 20% OFF All Programs (Ends Tonight) | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-cyber-monday-20-off/ |
 | 2025-12-01 | Bitfunded | Bitfunded Cyber Monday Deal: Buy 3 Get 3 Free + 100% Profit Share | 50% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-cyber-monday-buy-3-get-3-free/ |
 | 2025-12-01 | QT Funded | QT Funded Cyber Monday Deal: 55% OFF + Free Account | 55% OFF | Ended | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-cyber-monday-55-off-free-account/ |
 | 2025-12-01 | Seacrest Markets | Seacrest Markets Cyber Monday Offer: 30% OFF + Triple Rewards | 30% OFF | Ended | - | https://propfirmdiscount.com/deals/seacrest-markets/seacrest-markets-cyber-monday-30-off-triple-rewards/ |
@@ -87,7 +87,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2025-12-01 | Alpha Capital Group | Alpha Capital Group Cyber Monday Offer: 35% OFF (Limited Time) | 35% OFF | Ended | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-cyber-monday-35-off/ |
 | 2025-12-01 | FTUK | FTUK Cyber Monday Sale: 50% Off All Accounts + Free Add-Ons | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/ftuk/ftuk-cyber-monday-sale-50-off-free-addons/ |
 | 2025-12-01 | Finotive Funding | Finotive Funding Cyber Monday Deal: 40% OFF Site Wide (Extra 25% with code) – Up to 65% OFF | 40% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-cyber-monday-40-off/ |
-| 2025-11-28 | Hantec Trader | Hantec Trader Black Friday & Cyber Monday: 15% Off + Weekly Payouts | 15% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-black-friday-cyber-monday-15-off-weekly-payouts/ |
+| 2025-11-28 | RZR Funded | Hantec Trader Black Friday & Cyber Monday: 15% Off + Weekly Payouts | 15% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-black-friday-cyber-monday-15-off-weekly-payouts/ |
 | 2025-11-26 | Apex Trader Funding | Apex Trader Funding Black Friday: 80% Off + $10 PA Fee Deal | 80% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-black-friday-80-off-10-pa-fee/ |
 | 2024-12-02 | Atlas Funded | Atlas Funded 50% Off Evaluations – Cyber Monday Sale | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-evaluations-cyber-monday/ |
 

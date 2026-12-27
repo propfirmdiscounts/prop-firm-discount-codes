@@ -1,13 +1,16 @@
 # New Year's Eve Prop Firm Discount & Coupon Hub Prop Firm Deals (2026)
 
-New year prop firm promos: 84 January discount codes from 49 firms on evaluations, resets and challenge bundles — the offers traders reach for when a funded account is the resolution that sticks. Newest deals first.
+New year prop firm promos: 87 January discount codes from 50 firms on evaluations, resets and challenge bundles — the offers traders reach for when a funded account is the resolution that sticks. Newest deals first.
 
-As of 2026-12-27, the biggest offers this month: 90% OFF with code NYBOGO at Upcomers, 60% OFF with code GALLOP60 at PipFarm, and 55% OFF with code NY55 at Moneta Funded.
+As of 2026-12-27, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 60% OFF with code GALLOP60 at PipFarm, and 55% OFF with code NY55 at Moneta Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Top One Trader | Top One Trader Up to 80% Off Instant Funding | 80% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/ |
+| 2026-12-27 | The Concept Trading | The Concept Trading Final Countdown 45% Off Programs | 45% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/ |
+| 2026-12-27 | AquaFunded | AquaFunded New Year Sale 35% Off Every Account Type | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/ |
 | 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
 | 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader New Year 50% Off Evaluations (code CSV) | 50% OFF | Limited time | CSV | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/ |

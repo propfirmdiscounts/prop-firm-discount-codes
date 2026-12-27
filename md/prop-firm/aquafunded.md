@@ -1,6 +1,6 @@
 # AquaFunded Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified AquaFunded Discount Code (checked 2026-12-23):** Enter standing code **PFD** at checkout for **35% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/aquafunded.
+> **Verified AquaFunded Discount Code (checked 2026-12-27):** Enter standing code **PFD** at checkout for **35% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/aquafunded.
 
 AquaFunded's Forex/CFD range is laid out here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Instant Standard, Pro and Flex accounts sit beside One Step Standard, Flex and Turbo and Two Step Standard, Pro and Elite evaluations, letting traders compare entry fee against profit target, drawdown, consistency, profit split and payout timing for each route. Current deals and discount codes are listed on the separate AquaFunded deals page.
 
@@ -10,7 +10,7 @@ AquaFunded's Forex/CFD range is laid out here through company information, conta
 - Discount: 35% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/aquafunded
-- Deal last verified: 2026-12-23
+- Deal last verified: 2026-12-27
 - Trustpilot score: 1.8/5 (1215 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
@@ -183,4 +183,5 @@ The pricing table covers 73 account options across Forex/CFD and Perps markets. 
 ## AquaFunded active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (35% off) — claim at https://propfirmdiscount.com/go/aquafunded
-- Full AquaFunded campaign history (75 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/aquafunded/ (markdown mirror: https://propfirmdiscount.com/deals/aquafunded/md)
+- Latest live campaign: [AquaFunded New Year Sale 35% Off Every Account Type](https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/) — 35% Off (ends: Limited time)
+- Full AquaFunded campaign history (76 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/aquafunded/ (markdown mirror: https://propfirmdiscount.com/deals/aquafunded/md)

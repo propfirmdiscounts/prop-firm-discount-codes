@@ -1,13 +1,18 @@
 # Prop Firm Coupons & Promo Code Prop Firm Deals (2026)
 
-Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,365 offers from 139 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
+Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,370 offers from 139 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
 
-As of 2026-12-27, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 71% OFF with code UNWRAP71 at Alpha Funded, and 60% OFF with code XMAS60 at Funded Elite.
+As of 2026-12-27, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 60% OFF with code XMAS60 at Funded Elite, and 55% OFF with code NY55 at Moneta Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Apex Trader Funding | Apex Trader Funding 50% Off Evaluations Now | 50% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-50-off-evaluations-activation-separate/ |
+| 2026-12-27 | Bullwaves Prime | Bullwaves Prime December 40% Off All Challenges | 40% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-december-40-off-all-challenges/ |
+| 2026-12-27 | Top One Trader | Top One Trader Up to 80% Off Instant Funding | 80% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/ |
+| 2026-12-27 | The Concept Trading | The Concept Trading Final Countdown 45% Off Programs | 45% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/ |
+| 2026-12-27 | AquaFunded | AquaFunded New Year Sale 35% Off Every Account Type | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/ |
 | 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% OFF | 2026-12-28 15:00 | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
 | 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
 | 2026-12-27 | Alpha Capital Group | Alpha Capital Group 30% Off + Buy 1 Get 1 Free Direct | 30% OFF | 2027-01-01 18:59 | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-30-off-direct-buy-1-get-1/ |
@@ -33,11 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-25 | Tiger Funded | Tiger Funded Christmas 60% Off and Buy 1 Get 3 | 60% OFF | Limited time | - | https://propfirmdiscount.com/deals/tiger-funded/tiger-funded-christmas-60-off-buy-1-get-3/ |
 | 2026-12-25 | Velotrade | Velotrade Christmas Sale: 40% Off Every Evaluation | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/velotrade/velotrade-christmas-40-off-every-evaluation/ |
 | 2026-12-25 | First Fund Club | First Fund Club 40% Off Christmas Challenge Discount Code | 40% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/first-fund-club/first-fund-club-40-off-christmas-challenges/ |
-| 2026-12-25 | Pipcy | Pipcy Quick Start: 25% Off Instant Accounts | 25% OFF | Limited time | - | https://propfirmdiscount.com/deals/pipcy/pipcy-quick-start-25-off-instant-accounts/ |
-| 2026-12-25 | Pipcy | Pipcy Winter Carnival: 50% Off Challenge Fees | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/pipcy/pipcy-winter-carnival-50-off-challenge-fees/ |
-| 2026-12-25 | Funding Rock | Funding Rock 30% Off Prime Challenge Christmas Deal | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/funding-rock/funding-rock-30-off-prime-christmas-challenge/ |
-| 2026-12-25 | Northbook | Northbook Christmas 20% Off Classic Accounts to $100K | 20% OFF | 2026-12-25 09:00 (ended) | - | https://propfirmdiscount.com/deals/northbook/northbook-christmas-20-off-classic-100k/ |
-| 2026-12-25 | Moneta Funded | Moneta Funded Christmas Sale: 50% Off Challenges | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-christmas-sale-50-off-challenges/ |
 
 ## About this archive
 

@@ -23,10 +23,10 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-04-03 | Traders Launch | Traders Launch 25% Off Easter Challenge Pricing | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-25-percent-easter-discount/ |
 | 2026-04-03 | thePropTrade | thePropTrade – 100% Profit Split on PayFlex Accounts | Full Profit Split | Ended | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-100-profit-split-payflex-easter/ |
 | 2026-04-03 | thePropTrade | thePropTrade – 25% Off Plus 100% Profit Split on 50K Accounts | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-25-off-100-profit-split-easter/ |
-| 2026-04-02 | Hantec Trader | Hantec Trader: 25% Off All Challenge Programs (Easter) | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-25-off-easter/ |
+| 2026-04-02 | RZR Funded | Hantec Trader: 25% Off All Challenge Programs (Easter) | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-25-off-easter/ |
 | 2026-04-02 | HyroTrader | HyroTrader 20% Off All Challenges: Easter Promotion Details | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-20-percent-off-easter-discount/ |
 | 2026-04-02 | SFX Funded | SFX Funded Easter Promo: 80K Instant Funded Account for $88 | Only $88 | Ended | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-easter-80k-instant-88/ |
-| 2026-04-02 | Hantec Trader | Hantec Trader 25% Off All Programs Easter Promotion | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-25-off-all-programs-easter-promotion/ |
+| 2026-04-02 | RZR Funded | Hantec Trader 25% Off All Programs Easter Promotion | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-25-off-all-programs-easter-promotion/ |
 | 2026-04-02 | AudaCity Capital | AudaCity Capital: 25% Off All Programs Challenge Pricing | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-25-off-all-programs-3/ |
 | 2026-04-02 | FundingTraders | Funding Traders Easter Promotion: 40% Off & Buy 1 Get 1 Free (code PFD) | 40% OFF | Ended | PFD | https://propfirmdiscount.com/deals/fundingtraders/funding-traders-easter-40-bogo-promotion/ |
 | 2026-04-02 | WSFunded | WSFunded 40% Easter Discount on Evaluation Accounts ($2.5k-$25k) | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/wsfunded/wsfunded-40-easter-discount-evaluation-accounts/ |

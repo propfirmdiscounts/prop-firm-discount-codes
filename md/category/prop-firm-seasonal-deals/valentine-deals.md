@@ -17,7 +17,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-02-14 | Equity Edge | Equity Edge Valentine’s Day: 200K Instant Account for $169 | Only $169 | Ended | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-valentines-200k-instant-169/ |
 | 2026-02-14 | Equity Edge | Equity Edge Valentine’s Day: 100K Instant Account for $69 | Only $69 | Ended | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-valentines-100k-instant-69/ |
 | 2026-02-14 | Klein Funding | Klein Funding Valentine’s Day Deal: 5% Off Standard Accounts + Free Evaluation Included | 5% OFF | Ended | - | https://propfirmdiscount.com/deals/klein-funding/klein-funding-valentines-day-standard-account-promo/ |
-| 2026-02-13 | Hantec Trader | Hantec Trader Valentine’s Day Sale: 20% Off Account Purchase Cost | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-valentines-day-20-off/ |
+| 2026-02-13 | RZR Funded | Hantec Trader Valentine’s Day Sale: 20% Off Account Purchase Cost | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-valentines-day-20-off/ |
 | 2026-02-13 | Forexive | Forexive Valentine’s Day Sale: 50% Off Evaluations & Free $1K Instant Account | 50% OFF | Ended | - | https://propfirmdiscount.com/deals/forexive/forexive-valentines-day-promotion/ |
 | 2026-02-13 | FundingPips | FundingPips 20% Off Challenge Pricing: Valentine’s Day Offer | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/funding-pips/fundingpips-valentines-day-promotion/ |
 | 2026-02-13 | Traders Launch | Traders Launch Valentine’s Day: 20% Off All Evaluation Accounts | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-valentines-day-20-off/ |

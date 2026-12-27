@@ -1,6 +1,6 @@
 # Bullwaves Prime Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Bullwaves Prime Discount Code (checked 2026-12-24):** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bullwaves.
+> **Verified Bullwaves Prime Discount Code (checked 2026-12-27):** Enter standing code **PFD** at checkout for **10% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/bullwaves.
 
 Choosing between a one-phase and two-phase evaluation is the central question at Bullwaves Prime, and this profile lays out company information, contact details, trader reviews and official regular one-time Forex/CFD fees by account type and size. Both the 1 Step and 2 Step challenges also cover indices, commodities and crypto, with profit target, drawdown, minimum trading days, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Bullwaves Prime deals page.
 
@@ -10,7 +10,7 @@ Choosing between a one-phase and two-phase evaluation is the central question at
 - Discount: 10% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bullwaves
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-27
 - Trustpilot score: 3.5/5 (646 reviews)
 - Official web: bullwaves.com
 - Email: support@bullwaves.com
@@ -79,4 +79,5 @@ The pricing table covers 13 account options across the Forex/CFD market. Prices 
 ## Bullwaves Prime active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (10% off) — claim at https://propfirmdiscount.com/go/bullwaves
-- Full Bullwaves Prime campaign history (28 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bullwaves/ (markdown mirror: https://propfirmdiscount.com/deals/bullwaves/md)
+- Latest live campaign: [Bullwaves Prime December 40% Off All Challenges](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-december-40-off-all-challenges/) — 40% Off (ends: Limited time)
+- Full Bullwaves Prime campaign history (29 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bullwaves/ (markdown mirror: https://propfirmdiscount.com/deals/bullwaves/md)

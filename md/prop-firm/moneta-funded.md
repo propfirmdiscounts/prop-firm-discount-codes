@@ -44,34 +44,34 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code |
 |---|---|---|---|---|---|---|
-| Instant Funding | $5K | USD | $33 | $16.50 | 50% off | No code required — discount via link |
-| Instant Funding | $10K | USD | $73 | $36.50 | 50% off | No code required — discount via link |
-| Instant Funding | $25K | USD | $171 | $85.50 | 50% off | No code required — discount via link |
-| Instant Funding | $50K | USD | $266 | $133 | 50% off | No code required — discount via link |
-| Instant Funding | $100K | USD | $454 | $227 | 50% off | No code required — discount via link |
-| Instant Funding Pro | $5K | USD | $250 | $125 | 50% off | No code required — discount via link |
-| Instant Funding Pro | $10K | USD | $500 | $250 | 50% off | No code required — discount via link |
-| Instant Funding Pro | $25K | USD | $1,250 | $625 | 50% off | No code required — discount via link |
-| Instant Funding Pro | $50K | USD | $2,400 | $1,200 | 50% off | No code required — discount via link |
-| Instant Funding Pro | $100K | USD | $5,300 | $2,650 | 50% off | No code required — discount via link |
-| Phoenix Instant | $2.5K | USD | $155 | $77.50 | 50% off | No code required — discount via link |
-| Phoenix Instant | $5K | USD | $279 | $139.50 | 50% off | No code required — discount via link |
-| Phoenix Instant | $10K | USD | $479 | $239.50 | 50% off | No code required — discount via link |
-| Phoenix Instant | $20K | USD | $919 | $459.50 | 50% off | No code required — discount via link |
-| Phoenix Instant | $40K | USD | $2,079 | $1,039.50 | 50% off | No code required — discount via link |
-| Phoenix Instant | $80K | USD | $4,299 | $2,149.50 | 50% off | No code required — discount via link |
-| 1-Step Daily | $50K | USD | $142 | $71 | 50% off | No code required — discount via link |
-| 1-Step Daily | $100K | USD | $284 | $142 | 50% off | No code required — discount via link |
-| 1-Step Daily | $200K | USD | $568 | $284 | 50% off | No code required — discount via link |
-| 2-Step | $5K | USD | $33 | $16.50 | 50% off | No code required — discount via link |
-| 2-Step | $10K | USD | $71 | $35.50 | 50% off | No code required — discount via link |
-| 2-Step | $25K | USD | $169 | $84.50 | 50% off | No code required — discount via link |
-| 2-Step | $50K | USD | $365 | $182.50 | 50% off | No code required — discount via link |
-| 2-Step | $100K | USD | $660 | $330 | 50% off | No code required — discount via link |
-| Sprint | $10K | USD | $60 | $30 | 50% off | No code required — discount via link |
-| Sprint | $25K | USD | $150 | $75 | 50% off | No code required — discount via link |
-| Sprint | $50K | USD | $300 | $150 | 50% off | No code required — discount via link |
-| Sprint | $100K | USD | $600 | $300 | 50% off | No code required — discount via link |
+| Instant Funding | $5K | USD | $33 | $14.85 | 55% off | No code required — discount via link |
+| Instant Funding | $10K | USD | $73 | $32.85 | 55% off | No code required — discount via link |
+| Instant Funding | $25K | USD | $171 | $76.95 | 55% off | No code required — discount via link |
+| Instant Funding | $50K | USD | $266 | $119.70 | 55% off | No code required — discount via link |
+| Instant Funding | $100K | USD | $454 | $204.30 | 55% off | No code required — discount via link |
+| Instant Funding Pro | $5K | USD | $250 | $112.50 | 55% off | No code required — discount via link |
+| Instant Funding Pro | $10K | USD | $500 | $225 | 55% off | No code required — discount via link |
+| Instant Funding Pro | $25K | USD | $1,250 | $562.50 | 55% off | No code required — discount via link |
+| Instant Funding Pro | $50K | USD | $2,400 | $1,080 | 55% off | No code required — discount via link |
+| Instant Funding Pro | $100K | USD | $5,300 | $2,385 | 55% off | No code required — discount via link |
+| Phoenix Instant | $2.5K | USD | $155 | $69.75 | 55% off | No code required — discount via link |
+| Phoenix Instant | $5K | USD | $279 | $125.55 | 55% off | No code required — discount via link |
+| Phoenix Instant | $10K | USD | $479 | $215.55 | 55% off | No code required — discount via link |
+| Phoenix Instant | $20K | USD | $919 | $413.55 | 55% off | No code required — discount via link |
+| Phoenix Instant | $40K | USD | $2,079 | $935.55 | 55% off | No code required — discount via link |
+| Phoenix Instant | $80K | USD | $4,299 | $1,934.55 | 55% off | No code required — discount via link |
+| 1-Step Daily | $50K | USD | $142 | $63.90 | 55% off | No code required — discount via link |
+| 1-Step Daily | $100K | USD | $284 | $127.80 | 55% off | No code required — discount via link |
+| 1-Step Daily | $200K | USD | $568 | $255.60 | 55% off | No code required — discount via link |
+| 2-Step | $5K | USD | $33 | $14.85 | 55% off | No code required — discount via link |
+| 2-Step | $10K | USD | $71 | $31.95 | 55% off | No code required — discount via link |
+| 2-Step | $25K | USD | $169 | $76.05 | 55% off | No code required — discount via link |
+| 2-Step | $50K | USD | $365 | $164.25 | 55% off | No code required — discount via link |
+| 2-Step | $100K | USD | $660 | $297 | 55% off | No code required — discount via link |
+| Sprint | $10K | USD | $60 | $27 | 55% off | No code required — discount via link |
+| Sprint | $25K | USD | $150 | $67.50 | 55% off | No code required — discount via link |
+| Sprint | $50K | USD | $300 | $135 | 55% off | No code required — discount via link |
+| Sprint | $100K | USD | $600 | $270 | 55% off | No code required — discount via link |
 
 ### Moneta Funded evaluation rules by program
 

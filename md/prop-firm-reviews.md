@@ -34,7 +34,7 @@
 | 28 | Fintokei | 4.4 | 1535 | - | - | https://propfirmdiscount.com/go/fintokei | https://propfirmdiscount.com/prop-firm/fintokei/ |
 | 29 | We Get Funded | 4.4 | 1284 | - | - | https://propfirmdiscount.com/go/wegetfunded | https://propfirmdiscount.com/prop-firm/we-get-funded/ |
 | 30 | Trade The Pool | 4.4 | 1105 | WWS4GW | 10% | https://propfirmdiscount.com/go/tradethepool | https://propfirmdiscount.com/prop-firm/trade-the-pool/ |
-| 31 | Hantec Trader | 4.4 | 956 | - | - | https://propfirmdiscount.com/go/hantectrader | https://propfirmdiscount.com/prop-firm/hantec-trader/ |
+| 31 | RZR Funded | 4.4 | 956 | - | - | https://propfirmdiscount.com/go/hantectrader | https://propfirmdiscount.com/prop-firm/hantec-trader/ |
 | 32 | Traders Launch | 4.4 | 84 | - | - | https://propfirmdiscount.com/go/traderslaunch | https://propfirmdiscount.com/prop-firm/traders-launch/ |
 | 33 | Super Funded | 4.4 | 58 | CHUN | 30% | https://propfirmdiscount.com/go/superfunded | https://propfirmdiscount.com/prop-firm/super-funded/ |
 | 34 | FXIFY | 4.3 | 6899 | FXIFY2WRIVW | 10% | https://propfirmdiscount.com/go/fxify | https://propfirmdiscount.com/prop-firm/fxify/ |

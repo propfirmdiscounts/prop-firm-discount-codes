@@ -2,12 +2,15 @@
 
 Holiday and seasonal prop firm discounts (Black Friday, Christmas, New Year, Halloween…). Verified codes and short-window offers, updated in real time.
 
-As of 2026-12-27, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 71% OFF with code UNWRAP71 at Alpha Funded, and 60% OFF with code XMAS60 at Funded Elite.
+As of 2026-12-27, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 80% OFF with code FROSTY at PipFarm, and 60% OFF with code XMAS60 at Funded Elite.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Top One Trader | Top One Trader Up to 80% Off Instant Funding | 80% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/ |
+| 2026-12-27 | The Concept Trading | The Concept Trading Final Countdown 45% Off Programs | 45% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/ |
+| 2026-12-27 | AquaFunded | AquaFunded New Year Sale 35% Off Every Account Type | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/ |
 | 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% OFF | 2026-12-28 15:00 | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
 | 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
 | 2026-12-27 | Funded Elite | Funded Elite Christmas $1 Flash Challenge Entry Deal | Only $1 | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/ |
@@ -35,9 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-25 | Northbook | Northbook Christmas 20% Off Classic Accounts to $100K | 20% OFF | 2026-12-25 09:00 (ended) | - | https://propfirmdiscount.com/deals/northbook/northbook-christmas-20-off-classic-100k/ |
 | 2026-12-25 | Moneta Funded | Moneta Funded Christmas Sale: 50% Off Challenges | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-christmas-sale-50-off-challenges/ |
 | 2026-12-25 | UProfit Trader | UProfit Trader Christmas 60% Off First Month DAY 2.0 | 60% OFF | Limited time | - | https://propfirmdiscount.com/deals/uprofit-trader/uprofit-trader-christmas-60-off-first-month-day-2/ |
-| 2026-12-24 | Equity Edge | Equity Edge $300K Instant Account $299 Christmas | Only $299 | 2026-12-25 18:59 (ended) | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/ |
-| 2026-12-24 | Equity Edge | Equity Edge $200K Instant Account $179 Christmas | Only $179 | 2026-12-25 18:59 (ended) | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/ |
-| 2026-12-24 | Equity Edge | Equity Edge $100K Instant Account $65 Christmas | Only $65 | 2026-12-25 18:59 (ended) | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/ |
 
 ## About this archive
 

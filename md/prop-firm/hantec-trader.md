@@ -1,10 +1,10 @@
-# Hantec Trader Profile, Challenge Rules, Fees & Trader Reviews
+# RZR Funded Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Official Hantec Trader Registration & Active Offers:** https://propfirmdiscount.com/go/hantectrader
+> **Official RZR Funded Registration & Active Offers:** https://propfirmdiscount.com/go/hantectrader
 
-Evaluation styles are separated clearly in this Hantec Trader profile: company information, contact details and trader reviews, followed by regular fees by account type and size. Express one-step, Enhanced and EnhancedX two-step and Endurance three-step routes sit with Instant Funding, Instant Lite and Instant24 accounts, plus prediction-market challenges, each showing profit target, drawdown and payout rules. Check the separate Hantec Trader deals page for whether anything is currently tracked.
+RZR Funded, formerly Hantec Trader, gives Forex/CFD traders two arenas — classic evaluations and prediction-market challenges on real-world events — and this profile brings together company information, contact details and trader reviews with regular fees by account type and size. Express one-step, Enhanced and EnhancedX two-step and Endurance three-step routes sit alongside Instant Funding, Instant Lite and Instant24 accounts, each with profit target, drawdown and payout rules to compare. Check the separate RZR Funded deals page for whether anything is currently tracked.
 
-- Prop firm: Hantec Trader
+- Prop firm: RZR Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/hantectrader
 - Deal last verified: 2026-10-14
@@ -38,9 +38,9 @@ Evaluation styles are separated clearly in this Hantec Trader profile: company i
 - Current risk flag: No Active Warning (`none`)
 - Risk last checked: 2026-12-26
 
-## Hantec Trader challenge pricing & trading rules
+## RZR Funded challenge pricing & trading rules
 
-Compare every Hantec Trader challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hantectrader.
+Compare every RZR Funded challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/hantectrader.
 
 The pricing table covers 50 account options across Forex/CFD and Predictions markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
@@ -97,7 +97,7 @@ The pricing table covers 50 account options across Forex/CFD and Predictions mar
 | Predictions | Prediction 1-Step | $50K | USD | $350 | $227.50 | 35% off | No code required — discount via link | Prediction Markets (Beta). |
 | Predictions | Prediction 1-Step | $100K | USD | $700 | $455 | 35% off | No code required — discount via link | Prediction Markets (Beta). |
 
-### Hantec Trader evaluation rules by program
+### RZR Funded evaluation rules by program
 
 - **Forex/CFD — Instant24 (e.g. $2K)**
   - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 2% · Max Drawdown: 3% (Trailing) · Profit Split: 80% (95% add-on) · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) · Max Leverage: Up to 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
@@ -132,6 +132,6 @@ The pricing table covers 50 account options across Forex/CFD and Predictions mar
   - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (No consistency; single-trade profit cap 1% of starting balance) · Max Capital Allocation: $500,000 ($500K combined Prediction max allocation) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 7 days · Payout Cycle: 7 days — Profit above starting balance; full-profit withdrawal; min $20 · Payout Buffer: Not Published · Payout Cap: Not Published
   - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
-## Hantec Trader active promotions & deal ledger
+## RZR Funded active promotions & deal ledger
 
-- Full Hantec Trader campaign history (35 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/hantec-trader/ (markdown mirror: https://propfirmdiscount.com/deals/hantec-trader/md)
+- Full RZR Funded campaign history (35 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/hantec-trader/ (markdown mirror: https://propfirmdiscount.com/deals/hantec-trader/md)

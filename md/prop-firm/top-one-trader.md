@@ -7,7 +7,7 @@ Top One Trader offers a broad Forex and CFD range, set out here with company inf
 - Prop firm: Top One Trader
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/toponetrader
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-27
 - Trustpilot score: 4.3/5 (3512 reviews)
 - Official web: toponetrader.com
 - Email: Admin@toponetrader.com
@@ -47,44 +47,44 @@ The pricing table covers 38 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| 1-Step FLASH | $5K | USD | $64 | $19.20 | 70% off | No code required — discount via link | MatchTrader platform |
-| 1-Step FLASH | $10K | USD | $107 | $32.10 | 70% off | No code required — discount via link | MatchTrader platform |
-| 1-Step FLASH | $25K | USD | $215 | $64.50 | 70% off | No code required — discount via link | MatchTrader platform |
-| 1-Step FLASH | $50K | USD | $286 | $85.80 | 70% off | No code required — discount via link | MatchTrader platform |
-| 1-Step FLASH | $100K | USD | $575 | $172.50 | 70% off | No code required — discount via link | MatchTrader platform |
-| 1-Step FLASH | $200K | USD | $1,079 | $323.70 | 70% off | No code required — discount via link | MatchTrader platform |
-| 2-Step PRO | $5K | USD | $69 | $20.70 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| 2-Step PRO | $10K | USD | $162 | $48.60 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| 2-Step PRO | $25K | USD | $209 | $62.70 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| 2-Step PRO | $50K | USD | $435 | $130.50 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| 2-Step PRO | $100K | USD | $541 | $162.30 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| 2-Step PRO | $150K | USD | $863 | $258.90 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| 2-Step PRO | $300K | USD | $1,398 | $419.40 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Instant Prime | $5K | USD | $94 | $28.20 | 70% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
-| Instant Prime | $10K | USD | $223 | $66.90 | 70% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
-| Instant Prime | $25K | USD | $296 | $88.80 | 70% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
-| Instant Prime | $50K | USD | $410 | $123 | 70% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
-| Instant Prime | $100K | USD | $798 | $239.40 | 70% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
-| Instant Prime | $200K | USD | $1,776 | $532.80 | 70% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
-| Instant Funding | $5K | USD | $135 | $40.50 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Instant Funding | $10K | USD | $226 | $67.80 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Instant Funding | $25K | USD | $423 | $126.90 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Instant Funding | $50K | USD | $586 | $175.80 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Instant Funding | $100K | USD | $1,142 | $342.60 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Instant Funding | $200K | USD | $2,537 | $761.10 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Magnum Account | $500K | USD | $3,495 | $1,048.50 | 70% off | No code required — discount via link | MatchTrader (official default platform) |
-| Nova Challenge | $5K | USD | $66 | $19.80 | 70% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $59 after passing |
-| Nova Challenge | $10K | USD | $106 | $31.80 | 70% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $99 after passing |
-| Nova Challenge | $25K | USD | $172 | $51.60 | 70% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $165 after passing |
-| Nova Challenge | $50K | USD | $282 | $84.60 | 70% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $275 after passing |
-| Nova Challenge | $100K | USD | $557 | $167.10 | 70% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $550 after passing |
-| Nova Challenge | $200K | USD | $887 | $266.10 | 70% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $880 after passing |
-| Nova Challenge | $300K | USD | $1,254 | $376.20 | 70% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $1,247 after passing |
-| X-DAILY | $5K | USD | $65 | $19.50 | 70% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
-| X-DAILY | $10K | USD | $109 | $32.70 | 70% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
-| X-DAILY | $25K | USD | $219 | $65.70 | 70% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
-| X-DAILY | $50K | USD | $299 | $89.70 | 70% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
-| X-DAILY | $100K | USD | $599 | $179.70 | 70% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
+| 1-Step FLASH | $5K | USD | $64 | $12.80 | 80% off | No code required — discount via link | MatchTrader platform |
+| 1-Step FLASH | $10K | USD | $107 | $21.40 | 80% off | No code required — discount via link | MatchTrader platform |
+| 1-Step FLASH | $25K | USD | $215 | $43 | 80% off | No code required — discount via link | MatchTrader platform |
+| 1-Step FLASH | $50K | USD | $286 | $57.20 | 80% off | No code required — discount via link | MatchTrader platform |
+| 1-Step FLASH | $100K | USD | $575 | $115 | 80% off | No code required — discount via link | MatchTrader platform |
+| 1-Step FLASH | $200K | USD | $1,079 | $215.80 | 80% off | No code required — discount via link | MatchTrader platform |
+| 2-Step PRO | $5K | USD | $69 | $13.80 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| 2-Step PRO | $10K | USD | $162 | $32.40 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| 2-Step PRO | $25K | USD | $209 | $41.80 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| 2-Step PRO | $50K | USD | $435 | $87 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| 2-Step PRO | $100K | USD | $541 | $108.20 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| 2-Step PRO | $150K | USD | $863 | $172.60 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| 2-Step PRO | $300K | USD | $1,398 | $279.60 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Instant Prime | $5K | USD | $94 | $18.80 | 80% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
+| Instant Prime | $10K | USD | $223 | $44.60 | 80% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
+| Instant Prime | $25K | USD | $296 | $59.20 | 80% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
+| Instant Prime | $50K | USD | $410 | $82 | 80% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
+| Instant Prime | $100K | USD | $798 | $159.60 | 80% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
+| Instant Prime | $200K | USD | $1,776 | $355.20 | 80% off | No code required — discount via link | One-Time Payment; MatchTrader (official default platform) |
+| Instant Funding | $5K | USD | $135 | $27 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Instant Funding | $10K | USD | $226 | $45.20 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Instant Funding | $25K | USD | $423 | $84.60 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Instant Funding | $50K | USD | $586 | $117.20 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Instant Funding | $100K | USD | $1,142 | $228.40 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Instant Funding | $200K | USD | $2,537 | $507.40 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Magnum Account | $500K | USD | $3,495 | $699 | 80% off | No code required — discount via link | MatchTrader (official default platform) |
+| Nova Challenge | $5K | USD | $66 | $13.20 | 80% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $59 after passing |
+| Nova Challenge | $10K | USD | $106 | $21.20 | 80% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $99 after passing |
+| Nova Challenge | $25K | USD | $172 | $34.40 | 80% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $165 after passing |
+| Nova Challenge | $50K | USD | $282 | $56.40 | 80% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $275 after passing |
+| Nova Challenge | $100K | USD | $557 | $111.40 | 80% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $550 after passing |
+| Nova Challenge | $200K | USD | $887 | $177.40 | 80% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $880 after passing |
+| Nova Challenge | $300K | USD | $1,254 | $250.80 | 80% off | No code required — discount via link | TradeLocker platform; pay-after-pass (total if passed, split per size) · $7 now + $1,247 after passing |
+| X-DAILY | $5K | USD | $65 | $13 | 80% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
+| X-DAILY | $10K | USD | $109 | $21.80 | 80% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
+| X-DAILY | $25K | USD | $219 | $43.80 | 80% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
+| X-DAILY | $50K | USD | $299 | $59.80 | 80% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
+| X-DAILY | $100K | USD | $599 | $119.80 | 80% off | No code required — discount via link | One-Time Payment; Launchpad limited experimental account |
 
 ### Top One Trader evaluation rules by program
 
@@ -119,5 +119,5 @@ The pricing table covers 38 account options across the Forex/CFD market. Prices 
 
 ## Top One Trader active promotions & deal ledger
 
-- Latest live campaign: [Top One Trader $12 Christmas Store Credit Discount Code](https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-12-dollar-christmas-store-credit/) — $12 Off (ends: 2026-12-31)
-- Full Top One Trader campaign history (26 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/top-one-trader/ (markdown mirror: https://propfirmdiscount.com/deals/top-one-trader/md)
+- Latest live campaign: [Top One Trader Up to 80% Off Instant Funding](https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/) — 80% Off (ends: 2026-12-31)
+- Full Top One Trader campaign history (27 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/top-one-trader/ (markdown mirror: https://propfirmdiscount.com/deals/top-one-trader/md)

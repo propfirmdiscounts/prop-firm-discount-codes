@@ -7,7 +7,7 @@ Australia-based The Concept Trading offers a wide Forex and CFD range, organised
 - Prop firm: The Concept Trading
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/theconcepttrading
-- Deal last verified: 2026-12-14
+- Deal last verified: 2026-12-27
 - Trustpilot score: 4.6/5 (468 reviews)
 - Official web: theconcepttrading.com
 - Email: admin@theconcepttrading.com
@@ -47,36 +47,36 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Premier | $3K | USD | $297 | $178.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
-| Premier | $5K | USD | $497 | $298.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
-| Premier | $10K | USD | $997 | $598.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
-| Premier | $25K | USD | $2,497 | $1,498.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
-| Traditional | $1K | USD | $97 | $58.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
-| Traditional | $1.5K | USD | $147 | $88.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
-| Traditional | $2K | USD | $197 | $118.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
-| Traditional | $2.5K | USD | $247 | $148.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
-| Empire | $10K | USD | $997 | $598.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
-| Empire | $25K | USD | $2,497 | $1,498.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
-| Empire | $50K | USD | $4,997 | $2,998.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
-| Empire | $100K | USD | $9,997 | $5,998.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
-| Empire | $200K | USD | $19,997 | $11,998.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
-| Xtreme | $10K | USD | $300 | $180 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
-| Xtreme | $20K | USD | $600 | $360 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
-| Xtreme | $50K | USD | $2,000 | $1,200 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
-| Xtreme | $100K | USD | $5,000 | $3,000 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
-| Foundation | $5K | USD | $65 | $39 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Foundation model. |
-| Foundation | $10K | USD | $110 | $66 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Foundation model. |
-| Foundation | $25K | USD | $260 | $156 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Foundation model. |
-| Instant Funded - Traditional Starter L1 | $500K | USD | $15 | $9 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Traditional model. |
-| Instant Funded - Empire Starter L1 | $1K | USD | $97 | $58.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Empire model. |
-| Instant Funded - Jr Associate | $1K | USD | $117 | $70.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Traditional model. |
-| Instant Funded - Asst Manager | $2K | USD | $237 | $142.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Traditional model. |
-| Instant Funded - Associate | $5.1K | USD | $357 | $214.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Premier model. |
-| Instant Funded - Explorer | $10K | USD | $360 | $216 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Xtreme model. |
-| Instant Funded - Spanish | $10K | USD | $1,197 | $718.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Empire model. |
-| Instant Funded - Executive | $17K | USD | $1,197 | $718.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Premier model. |
-| Instant Funded - Legend | $50K | USD | $2,400 | $1,440 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Xtreme model. |
-| Instant Funded - Mongol | $50K | USD | $5,997 | $3,598.20 | 40% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Empire model. |
+| Premier | $3K | USD | $297 | $163.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
+| Premier | $5K | USD | $497 | $273.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
+| Premier | $10K | USD | $997 | $548.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
+| Premier | $25K | USD | $2,497 | $1,373.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Premier model. |
+| Traditional | $1K | USD | $97 | $53.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
+| Traditional | $1.5K | USD | $147 | $80.85 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
+| Traditional | $2K | USD | $197 | $108.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
+| Traditional | $2.5K | USD | $247 | $135.85 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Traditional model. |
+| Empire | $10K | USD | $997 | $548.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
+| Empire | $25K | USD | $2,497 | $1,373.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
+| Empire | $50K | USD | $4,997 | $2,748.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
+| Empire | $100K | USD | $9,997 | $5,498.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
+| Empire | $200K | USD | $19,997 | $10,998.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Empire model. |
+| Xtreme | $10K | USD | $300 | $165 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
+| Xtreme | $20K | USD | $600 | $330 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
+| Xtreme | $50K | USD | $2,000 | $1,100 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
+| Xtreme | $100K | USD | $5,000 | $2,750 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Xtreme model. |
+| Foundation | $5K | USD | $65 | $35.75 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Foundation model. |
+| Foundation | $10K | USD | $110 | $60.50 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Foundation model. |
+| Foundation | $25K | USD | $260 | $143 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Foundation model. |
+| Instant Funded - Traditional Starter L1 | $500K | USD | $15 | $8.25 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Traditional model. |
+| Instant Funded - Empire Starter L1 | $1K | USD | $97 | $53.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Empire model. |
+| Instant Funded - Jr Associate | $1K | USD | $117 | $64.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Traditional model. |
+| Instant Funded - Asst Manager | $2K | USD | $237 | $130.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Traditional model. |
+| Instant Funded - Associate | $5.1K | USD | $357 | $196.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Premier model. |
+| Instant Funded - Explorer | $10K | USD | $360 | $198 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Xtreme model. |
+| Instant Funded - Spanish | $10K | USD | $1,197 | $658.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Empire model. |
+| Instant Funded - Executive | $17K | USD | $1,197 | $658.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Premier model. |
+| Instant Funded - Legend | $50K | USD | $2,400 | $1,320 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Xtreme model. |
+| Instant Funded - Mongol | $50K | USD | $5,997 | $3,298.35 | 45% off | No code required — discount via link | One-Time Payment. No Activation Fee. Instant Funded, Empire model. |
 
 ### The Concept Trading evaluation rules by program
 
@@ -143,4 +143,5 @@ The pricing table covers 30 account options across the Forex/CFD market. Prices 
 
 ## The Concept Trading active promotions & deal ledger
 
-- Full The Concept Trading campaign history (49 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-concept-trading/ (markdown mirror: https://propfirmdiscount.com/deals/the-concept-trading/md)
+- Latest live campaign: [The Concept Trading Final Countdown 45% Off Programs](https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/) — 45% Off (ends: 2026-12-31)
+- Full The Concept Trading campaign history (50 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-concept-trading/ (markdown mirror: https://propfirmdiscount.com/deals/the-concept-trading/md)

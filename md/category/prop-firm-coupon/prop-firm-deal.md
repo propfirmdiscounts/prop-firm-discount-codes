@@ -1,13 +1,18 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 353 listings from 97 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 358 listings from 98 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
-As of 2026-12-27, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 60% OFF with code XMAS60 at Funded Elite, and 55% OFF with code NY55 at Moneta Funded.
+As of 2026-12-27, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 60% OFF with code XMAS60 at Funded Elite, and 55% OFF with code NY55 at Moneta Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Apex Trader Funding | Apex Trader Funding 50% Off Evaluations Now | 50% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-50-off-evaluations-activation-separate/ |
+| 2026-12-27 | Bullwaves Prime | Bullwaves Prime December 40% Off All Challenges | 40% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-december-40-off-all-challenges/ |
+| 2026-12-27 | Top One Trader | Top One Trader Up to 80% Off Instant Funding | 80% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/ |
+| 2026-12-27 | The Concept Trading | The Concept Trading Final Countdown 45% Off Programs | 45% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/ |
+| 2026-12-27 | AquaFunded | AquaFunded New Year Sale 35% Off Every Account Type | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/ |
 | 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% OFF | 2026-12-28 15:00 | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
 | 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
 | 2026-12-27 | Alpha Capital Group | Alpha Capital Group 30% Off + Buy 1 Get 1 Free Direct | 30% OFF | 2027-01-01 18:59 | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-30-off-direct-buy-1-get-1/ |
@@ -33,11 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | WSFunded | WSFunded PRIME 100K Challenge for $110 at Christmas | Only $75 | Limited time | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-prime-100k-challenge-110-instant-payout/ |
 | 2026-12-24 | Bitfunded | Bitfunded Christmas Drop: 65% Off, BOGO, Free Instant | 65% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-christmas-drop-65-off-bogo-free-instant/ |
 | 2026-12-24 | FTUK | FTUK Christmas Giveaway: $175K Instant Funding | $175K Instant Funding | 2026-12-28 | No Code Required | https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-giveaway-175k-instant-funding/ |
-| 2026-12-24 | IQ Capital | IQ Capital Advent Dec 24: 80% Off, 4th Free | 80% OFF | 2026-12-24 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/ |
-| 2026-12-24 | Bungee | Bungee Turbo $100K for $385, Turbo Lite $266 | Only $266 | Limited time | No Code Required | https://propfirmdiscount.com/deals/bungee/bungee-turbo-100k-385-turbo-lite-266-deal/ |
-| 2026-12-24 | Mubite | Mubite Nitro 50% Off Christmas Flash Sale $9.99 Start | 50% OFF | 2026-12-26 (ended) | No Code Required | https://propfirmdiscount.com/deals/mubite/mubite-nitro-christmas-flash-sale-50-off-999-start/ |
-| 2026-12-23 | PipFarm | PipFarm Rank Free Upgrades and 30-Day Pause | Free Rank Upgrades | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/ |
-| 2026-12-23 | PipFarm | PipFarm $20K Instant Account for $25 Christmas | $20K Instant for $25 | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/ |
 
 ## About this archive
 

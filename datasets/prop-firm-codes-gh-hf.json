@@ -513,21 +513,21 @@
         "market_type": "Forex/CFD, Perps",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14045,
-            "title": "Perps Launch 40% Off",
-            "offer_type": "deal",
-            "discount_value": "40%",
+            "deal_id": 14257,
+            "title": "New Year Sale Takes 35% Off Every Account Type",
+            "offer_type": "coupon",
+            "discount_value": "35%",
             "scope": [
-                "Aquafunded Perps Founding Launch Entry, 170+ Assets"
+                "Every Account, Every Size, Instant Pro, One-Step, Two-Step, Cfd Refund Term"
             ],
-            "date_published": "2026-12-23",
-            "date_exp": "2026-12-25 (ended)",
-            "event": "Flash Sale",
-            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/"
+            "date_published": "2026-12-27",
+            "date_exp": "Limited time",
+            "event": "New Year's Eve",
+            "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/"
         },
         "deal_count": {
-            "total": 75,
-            "this_year": 41,
+            "total": 76,
+            "this_year": 42,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/aquafunded",
@@ -549,21 +549,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14198,
-            "title": "Christmas 70% Off Challenges From $25K to $400K",
+            "deal_id": 14262,
+            "title": "December, 40% Off Challenges",
             "offer_type": "coupon",
-            "discount_value": "70%",
+            "discount_value": "40%",
             "scope": [
-                "$25K To $400K Challenges, Free Retry, 90% Profit Split, 20 Spots, Maximum 3 Per Trader, Christmas"
+                "All Challenges, $100 Cash Bonus Upon First Approved Payout"
             ],
-            "date_published": "2026-12-24",
-            "date_exp": "2026-12-25 08:59 (ended)",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/"
+            "date_published": "2026-12-27",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-december-40-off-all-challenges/"
         },
         "deal_count": {
-            "total": 28,
-            "this_year": 19,
+            "total": 29,
+            "this_year": 20,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/bullwaves",

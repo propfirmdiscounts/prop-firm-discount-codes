@@ -24,7 +24,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-04-03 | Traders Launch | Traders Launch 25% Off Easter Challenge Pricing | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/traders-launch/traders-launch-25-percent-easter-discount/ |
 | 2026-04-03 | thePropTrade | thePropTrade – 100% Profit Split on PayFlex Accounts | Full Profit Split | Ended | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-100-profit-split-payflex-easter/ |
 | 2026-04-03 | thePropTrade | thePropTrade – 25% Off Plus 100% Profit Split on 50K Accounts | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-25-off-100-profit-split-easter/ |
-| 2026-04-02 | Hantec Trader | Hantec Trader: 25% Off All Challenge Programs (Easter) | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-25-off-easter/ |
+| 2026-04-02 | RZR Funded | Hantec Trader: 25% Off All Challenge Programs (Easter) | 25% OFF | Ended | - | https://propfirmdiscount.com/deals/hantec-trader/hantec-trader-25-off-easter/ |
 | 2026-04-02 | HyroTrader | HyroTrader 20% Off All Challenges: Easter Promotion Details | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-20-percent-off-easter-discount/ |
 | 2026-04-02 | Blueberry Futures | Blueberry Futures 60% Discount on 25K Ascent Challenge | 60% OFF | Ended | - | https://propfirmdiscount.com/deals/blueberry-futures/blueberry-futures-60-discount-25k-ascent-challenge/ |
 | 2026-04-02 | SFX Funded | SFX Funded Easter Promo: 80K Instant Funded Account for $88 | Only $88 | Ended | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-easter-80k-instant-88/ |
