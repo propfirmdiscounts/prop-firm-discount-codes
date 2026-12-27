@@ -42,23 +42,23 @@ Compare every Iceberg challenge side by side — regular and discounted checkout
 
 The pricing table covers 15 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant Funding | $5K | $167 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
-| Instant Funding | $10K | $337 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
-| Instant Funding | $25K | $767 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
-| 1 Step Unlimited | $5K | $47 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
-| 1 Step Unlimited | $10K | $92 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
-| 1 Step Unlimited | $25K | $237 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
-| 1 Step Pro | $5K | $35 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
-| 1 Step Pro | $10K | $69 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
-| 1 Step Pro | $25K | $157 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
-| 1 Step Turbo | $5K | $19 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
-| 1 Step Turbo | $10K | $49 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
-| 1 Step Turbo | $25K | $119 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
-| 1-Step RWA | $5K | $39 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
-| 1-Step RWA | $10K | $79 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
-| 1-Step RWA | $25K | $179 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant Funding | $5K | USD | $167 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
+| Instant Funding | $10K | USD | $337 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
+| Instant Funding | $25K | USD | $767 | - | - | No code required — discount via link | Instant funding · Default variant: standard Instant Funding (only variant published) · $50K and $100K coming soon on official site · Default variant: standard Instant Funding |
+| 1 Step Unlimited | $5K | USD | $47 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
+| 1 Step Unlimited | $10K | USD | $92 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
+| 1 Step Unlimited | $25K | USD | $237 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Unlimited (only variant published) · Default variant: standard 1 Step Unlimited |
+| 1 Step Pro | $5K | USD | $35 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
+| 1 Step Pro | $10K | USD | $69 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
+| 1 Step Pro | $25K | USD | $157 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Pro (only variant published) · Default variant: standard 1 Step Pro |
+| 1 Step Turbo | $5K | USD | $19 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
+| 1 Step Turbo | $10K | USD | $49 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
+| 1 Step Turbo | $25K | USD | $119 | - | - | No code required — discount via link | 1-Step evaluation · Default variant: standard 1 Step Turbo (only variant published) · Default variant: standard 1 Step Turbo |
+| 1-Step RWA | $5K | USD | $39 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
+| 1-Step RWA | $10K | USD | $79 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
+| 1-Step RWA | $25K | USD | $179 | - | - | No code required — discount via link | 1-Step RWA perpetuals evaluation · Default variant: standard 1-Step RWA (only variant published) · Default variant: standard 1-Step RWA |
 
 ### Iceberg evaluation rules by program
 

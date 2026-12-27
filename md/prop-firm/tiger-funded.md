@@ -42,38 +42,41 @@ Compare every Tiger Funded challenge side by side — regular and discounted che
 
 The pricing table covers 18 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant Elite | $10K | $147 | $58.80 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| Instant Elite | $25K | $229 | $91.60 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| Instant Elite | $50K | $409 | $163.60 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| Instant Elite | $100K | $704 | $281.60 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| Instant Elite | $200K | $1,227 | $490.80 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| Instant Elite | $500K | $2,198 | $879.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 1 Step Elite | $10K | $130 | $52 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 1 Step Elite | $25K | $230 | $92 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 1 Step Elite | $50K | $318 | $127.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 1 Step Elite | $100K | $530 | $212 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 1 Step Elite | $200K | $838 | $335.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 1 Step Elite | $500K | $1,550 | $620 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 2 Step Elite | $10K | $110 | $44 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 2 Step Elite | $25K | $170 | $68 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 2 Step Elite | $50K | $298 | $119.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 2 Step Elite | $100K | $490 | $196 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 2 Step Elite | $200K | $798 | $319.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
-| 2 Step Elite | $500K | $1,470 | $588 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant Elite | $10K | USD | $147 | $58.80 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| Instant Elite | $25K | USD | $229 | $91.60 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| Instant Elite | $50K | USD | $409 | $163.60 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| Instant Elite | $100K | USD | $704 | $281.60 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| Instant Elite | $200K | USD | $1,227 | $490.80 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| Instant Elite | $500K | USD | $2,198 | $879.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 1 Step Elite | $10K | USD | $130 | $52 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 1 Step Elite | $25K | USD | $230 | $92 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 1 Step Elite | $50K | USD | $318 | $127.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 1 Step Elite | $100K | USD | $530 | $212 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 1 Step Elite | $200K | USD | $838 | $335.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 1 Step Elite | $500K | USD | $1,550 | $620 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 2 Step Elite | $10K | USD | $110 | $44 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 2 Step Elite | $25K | USD | $170 | $68 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 2 Step Elite | $50K | USD | $298 | $119.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 2 Step Elite | $100K | USD | $490 | $196 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 2 Step Elite | $200K | USD | $798 | $319.20 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
+| 2 Step Elite | $500K | USD | $1,470 | $588 | 60% off | No code required — discount via link | Elite rules, Platform 5 (official defaults) |
 
 ### Tiger Funded evaluation rules by program
 
 - **Instant Elite (e.g. $10K)**
-  - Performance Rules: Daily Drawdown: 2.5% (Equity-based) · Max Drawdown: 5% (Trailing) · Min Trading Days: None · Consistency Rule: None · Profit Split: 80% (100% add-on) · First Payout: On Demand · Payout Cap: 3% first payout, then uncapped · Leverage: 1:50 (Forex, funded)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 2.5% · Max Drawdown: 5% (Trailing) · Profit Split: 80% (100% add-on) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No (No consistency rule) · Max Leverage: 1:50 (Forex, funded) · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (200% refund with first payout) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Daily 2.5% / Max 5% trailing) · Funded Consistency: No (No consistency rule) · Max Capital Allocation: $2,000,000 ($2M standard scaling ceiling; up to $4M with Scaling Boost add-on) · Scaling Plan: +15% of initial balance after 12% profit within 3 months · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Min payout $100; 80% split (100% add-on); processed within 24h · Payout Buffer: 5% · Payout Cap: 3% first payout, then uncapped
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Evaluation only; not allowed on funded · Copy Trading: Prohibited — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Prohibited
 - **1 Step Elite (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (Balance/Equity-based) · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency Rule: None · Leverage: 1:100 (Forex, evaluation)
-  - Performance Rules: Daily Drawdown: 3% (Balance/Equity-based) · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency Rule: None · Profit Split: 80% (100% add-on) · First Payout: 21 days · Payout Cap: 3% first payout, then uncapped · Leverage: 1:50 (Forex, funded)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (Balance/Equity-based) · Max Drawdown: 6% (Static) (Static) · Profit Split: 80% (100% add-on) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No (No consistency rule) · Max Leverage: 1:100 (Forex, evaluation) · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Reset Fee: Free ($0) — Free reset if in profit and no rule breach · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (200% refund with first payout) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Daily 3% / Max 6%) · Funded Consistency: No (No consistency rule) · Max Capital Allocation: $2,000,000 ($2M standard scaling ceiling; up to $4M with Scaling Boost add-on) · Scaling Plan: +15% of initial balance after 12% profit within 3 months · First Payout Wait: 21 days · Payout Cycle: On-demand after first wait — Min payout $100; 80% split (100% add-on); processed within 24h · Payout Buffer: 4% · Payout Cap: 2% first, 4% second, then uncapped
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Evaluation only; not allowed on funded · Copy Trading: Prohibited — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Prohibited
 - **2 Step Elite (e.g. $10K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (Balance/Equity-based) · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency Rule: None · Leverage: 1:100 (Forex, evaluation)
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (Balance/Equity-based) · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency Rule: None · Leverage: 1:100 (Forex, evaluation)
-  - Performance Rules: Daily Drawdown: 5% (Balance/Equity-based) · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency Rule: None · Profit Split: 80% (100% add-on) · First Payout: 21 days · Payout Cap: 3% first payout, then uncapped · Leverage: 1:50 (Forex, funded)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% (Balance/Equity-based) · Max Drawdown: 10% (Static) (Static) · Profit Split: 80% (100% add-on) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No (No consistency rule) · Max Leverage: 1:100 (Forex, evaluation) · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Reset Fee: Free ($0) — Free reset if in profit and no rule breach · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (200% refund with first payout) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Daily 5% / Max 10% static (initial balance)) · Funded Consistency: No · Max Capital Allocation: $2,000,000 ($2M standard scaling ceiling; up to $4M with Scaling Boost add-on) · Scaling Plan: +15% of initial balance after 12% profit within 3 months · First Payout Wait: 21 days · Payout Cycle: On-demand after first wait — Min payout $100; 80% split (100% add-on); processed within 24h · Payout Buffer: 4% · Payout Cap: 2% first, 4% second, then uncapped
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Evaluation only; not allowed on funded · Copy Trading: Prohibited — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Prohibited
 
 ## Tiger Funded active promotions & deal ledger
 

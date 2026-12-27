@@ -42,38 +42,40 @@ Compare every Stampede challenge side by side — regular and discounted checkou
 
 The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Classic | $5K | $59 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Classic | $10K | $105 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Classic | $25K | $229 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Classic | $50K | $359 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Classic | $100K | $579 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint | $5K | $75 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint | $10K | $135 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint | $25K | $295 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint | $50K | $439 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint | $100K | $779 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint | $200K | $1,390 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint Turbo | $5K | $39 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint Turbo | $10K | $65 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint Turbo | $25K | $125 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint Turbo | $50K | $229 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint Turbo | $100K | $419 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
-| Sprint Turbo | $200K | $839 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Classic | $5K | USD | $59 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Classic | $10K | USD | $105 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Classic | $25K | USD | $229 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Classic | $50K | USD | $359 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Classic | $100K | USD | $579 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint | $5K | USD | $75 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint | $10K | USD | $135 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint | $25K | USD | $295 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint | $50K | USD | $439 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint | $100K | USD | $779 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint | $200K | USD | $1,390 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint Turbo | $5K | USD | $39 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint Turbo | $10K | USD | $65 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint Turbo | $25K | USD | $125 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint Turbo | $50K | USD | $229 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint Turbo | $100K | USD | $419 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
+| Sprint Turbo | $200K | USD | $839 | - | - | No code required — discount via link | No Activation Fee. One-Time Payment. Standard 80/20 split variant (90/10 add-on excluded). |
 
 ### Stampede evaluation rules by program
 
 - **Classic (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (balance/equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 1 day · Consistency: None · Leverage: 1:30 (FX)
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (balance/equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 1 day · Consistency: None · Leverage: 1:30 (FX)
-  - Performance: Daily Drawdown: 5% (balance/equity-based) · Max Drawdown: 10% (static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On demand after first profitable trade · Payout Cap: No cap · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% (balance/equity-based) · Max Drawdown: 10% (static) (Static) · Profit Split: 80% · Min Trading Days: 1 day per step (2 total) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 FX / 1:10 indices, metals & energy / 1:2 crypto · Activation Fee: Free ($0) · Reset Fee: Not Available (No resets; breached accounts close permanently) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refunded once cumulative profit share paid equals or exceeds the Classic fee paid) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $200,000 ($200K max total funded + active account size) · Scaling Plan: +25% balance steps up to 2x starting size; every 4 months with 10% cumulative profit & 2 payouts · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — From first profitable funded trade; $50 minimum; USDC, same-day processing · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed — Allowed, including funded stage · Expert Advisors (EAs): Allowed — EAs allowed; 10-second minimum hold; HFT / tick scalping prohibited · Copy Trading: Conditional — Own trades/accounts only; copying other traders or signals prohibited · Weekend Holding: Allowed — Weekend holding allowed on every plan · Overnight Holding: Allowed — Overnight holding allowed · Scalping: Conditional — 10-second minimum hold; sub-60-second / HFT patterns prohibited · Hedging: Prohibited — Hedging / risk-free opposite positions prohibited · Martingale / Grid: Prohibited — Martingale and grid strategies prohibited
 - **Sprint (e.g. $5K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 4% (balance/equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Leverage: 1:30 (FX)
-  - Performance: Daily Drawdown: 4% (balance/equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On demand after first profitable trade · Payout Cap: No cap · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (balance/equity-based) · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: 1 day · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 FX / 1:10 indices, metals & energy / 1:2 crypto · Activation Fee: Free ($0) · Reset Fee: Not Available (No resets; breached accounts close permanently) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Sprint fee is not refunded (24h no-trade cancellation excepted)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $200,000 ($200K max total funded + active account size) · Scaling Plan: +25% balance steps up to 2x starting size; every 4 months with 10% cumulative profit & 2 payouts · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — From first profitable funded trade; $50 minimum; USDC, same-day processing · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed — Allowed, including funded stage · Expert Advisors (EAs): Allowed — EAs allowed; 10-second minimum hold; HFT / tick scalping prohibited · Copy Trading: Conditional — Own trades/accounts only; copying other traders or signals prohibited · Weekend Holding: Allowed — Weekend holding allowed on every plan · Overnight Holding: Allowed — Overnight holding allowed · Scalping: Conditional — 10-second minimum hold; sub-60-second / HFT patterns prohibited · Hedging: Prohibited — Hedging / risk-free opposite positions prohibited · Martingale / Grid: Prohibited — Martingale and grid strategies prohibited
 - **Sprint Turbo (e.g. $5K)**
-  - Challenge: Profit Target: 9% · Daily Drawdown: 3% (balance/equity-based) · Max Drawdown: 3% (static) · Min Trading Days: None · Consistency: None · Leverage: 1:30 (FX)
-  - Performance: Daily Drawdown: 3% (balance/equity-based) · Max Drawdown: 3% (static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On demand after first profitable trade · Payout Cap: No cap · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% (balance/equity-based) · Max Drawdown: 3% (static) (Static) · Profit Split: 80% · Min Trading Days: 1 day · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 FX / 1:10 indices, metals & energy / 1:2 crypto · Activation Fee: Free ($0) · Reset Fee: Not Available (No resets; breached accounts close permanently) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Sprint Turbo fee is not refunded (24h no-trade cancellation excepted)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $200,000 ($200K max total funded + active account size) · Scaling Plan: +25% balance steps up to 2x starting size; every 4 months with 10% cumulative profit & 2 payouts · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — From first profitable funded trade; $50 minimum; USDC, same-day processing · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed — Allowed, including funded stage · Expert Advisors (EAs): Allowed — EAs allowed; 10-second minimum hold; HFT / tick scalping prohibited · Copy Trading: Conditional — Own trades/accounts only; copying other traders or signals prohibited · Weekend Holding: Allowed — Weekend holding allowed on every plan · Overnight Holding: Allowed — Overnight holding allowed · Scalping: Conditional — 10-second minimum hold; sub-60-second / HFT patterns prohibited · Hedging: Prohibited — Hedging / risk-free opposite positions prohibited · Martingale / Grid: Prohibited — Martingale and grid strategies prohibited
 
 ## Stampede active promotions & deal ledger
 

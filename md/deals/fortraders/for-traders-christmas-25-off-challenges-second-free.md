@@ -20,7 +20,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 25% off deal (Forex/CFD — Pay After Pass)
 
-| Account Size | Regular Fee | Est. Deal Price (-25%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-25%) | Code |
 |---|---|---|---|
 | $25K | $29 | **$21.75** | Show Code on Deal Page |
 | $50K | $39 | **$29.25** | Show Code on Deal Page |

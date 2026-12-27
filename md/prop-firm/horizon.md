@@ -42,15 +42,15 @@ Compare every Horizon challenge side by side — regular and discounted checkout
 
 The pricing table covers 7 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step Classic | $5K | $71 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| 1-Step Classic | $10K | $134 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| 1-Step Pro | $5K | $35 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| 1-Step Pro | $10K | $68 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Instant | $0.5K | $10 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $2.5K | $50 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Instant | $5K | $100 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Step Classic | $5K | USD | $71 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| 1-Step Classic | $10K | USD | $134 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| 1-Step Pro | $5K | USD | $35 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| 1-Step Pro | $10K | USD | $68 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Instant | $0.5K | USD | $10 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Instant | $2.5K | USD | $50 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Instant | $5K | USD | $100 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
 
 ### Horizon evaluation rules by program
 

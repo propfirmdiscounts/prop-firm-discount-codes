@@ -49,16 +49,16 @@ Compare every TradersYard challenge side by side — regular and discounted chec
 
 The pricing table covers 8 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Standard 1-Step | $25K | $49 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $1,000 |
-| Standard 1-Step | $50K | $99 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $1,500 |
-| Standard 1-Step | $100K | $219 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $2,500 |
-| Standard 1-Step | $150K | $339 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $3,500 |
-| Premium 1-Step | $25K | $109 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $2,000 |
-| Premium 1-Step | $50K | $219 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $3,000 |
-| Premium 1-Step | $100K | $459 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $4,000 |
-| Premium 1-Step | $150K | $699 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $5,000 |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Standard 1-Step | $25K | USD | $49 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $1,000 |
+| Standard 1-Step | $50K | USD | $99 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $1,500 |
+| Standard 1-Step | $100K | USD | $219 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $2,500 |
+| Standard 1-Step | $150K | USD | $339 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $3,500 |
+| Premium 1-Step | $25K | USD | $109 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $2,000 |
+| Premium 1-Step | $50K | USD | $219 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $3,000 |
+| Premium 1-Step | $100K | USD | $459 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $4,000 |
+| Premium 1-Step | $150K | USD | $699 | - | - | No code required — discount via link | Custom 1-Step Futures · No Activation Fee · One-Time Payment · Default variant · No Activation Fee · One-Time Payment · Cap $5,000 |
 
 ### TradersYard evaluation rules by program
 

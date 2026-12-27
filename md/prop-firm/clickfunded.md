@@ -42,20 +42,20 @@ Compare every Clickfunded challenge side by side — regular and discounted chec
 
 The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step Fast Track | $25K | $49.99 | - | - | No code required — discount via link | 1-Step Fast Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| 1-Step Fast Track | $50K | $79.99 | - | - | No code required — discount via link | 1-Step Fast Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| 1-Step Fast Track | $100K | $149.99 | - | - | No code required — discount via link | 1-Step Fast Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| 1-Step Fast Track | $200K | $259.99 | - | - | No code required — discount via link | 1-Step Fast Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| 2-Step Pro Track | $50K | $99.99 | - | - | No code required — discount via link | 2-Step Pro Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| 2-Step Pro Track | $100K | $179.99 | - | - | No code required — discount via link | 2-Step Pro Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| 2-Step Pro Track | $200K | $329.99 | - | - | No code required — discount via link | 2-Step Pro Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| 2-Step Pro Track | $300K | $469.99 | - | - | No code required — discount via link | 2-Step Pro Track · Prices in EUR · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| Instant Funded | $45K | $1,499.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · Prices in EUR · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| Instant Funded | $90K | $2,999.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · Prices in EUR · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| Instant Funded | $180K | $5,999.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · Prices in EUR · 100% reward split, Swap-Free and Fast Pass add-ons available |
-| Instant Funded | $260K | $7,999.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · Prices in EUR · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| Account | Account Size | Currency | Regular (€) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Step Fast Track | $25K | EUR | €49.99 | - | - | No code required — discount via link | 1-Step Fast Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| 1-Step Fast Track | $50K | EUR | €79.99 | - | - | No code required — discount via link | 1-Step Fast Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| 1-Step Fast Track | $100K | EUR | €149.99 | - | - | No code required — discount via link | 1-Step Fast Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| 1-Step Fast Track | $200K | EUR | €259.99 | - | - | No code required — discount via link | 1-Step Fast Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| 2-Step Pro Track | $50K | EUR | €99.99 | - | - | No code required — discount via link | 2-Step Pro Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| 2-Step Pro Track | $100K | EUR | €179.99 | - | - | No code required — discount via link | 2-Step Pro Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| 2-Step Pro Track | $200K | EUR | €329.99 | - | - | No code required — discount via link | 2-Step Pro Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| 2-Step Pro Track | $300K | EUR | €469.99 | - | - | No code required — discount via link | 2-Step Pro Track · €199.99 activation fee · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| Instant Funded | $45K | EUR | €1,499.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| Instant Funded | $90K | EUR | €2,999.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| Instant Funded | $180K | EUR | €5,999.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · 100% reward split, Swap-Free and Fast Pass add-ons available |
+| Instant Funded | $260K | EUR | €7,999.99 | - | - | No code required — discount via link | Instant Funded · Limited Drop · 100% reward split, Swap-Free and Fast Pass add-ons available |
 
 ### Clickfunded evaluation rules by program
 

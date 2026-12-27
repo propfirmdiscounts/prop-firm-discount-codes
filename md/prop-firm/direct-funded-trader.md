@@ -49,43 +49,47 @@ The Direct Funded Trader discount code PFD offers 50% off eligible accounts. Com
 
 The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Evaluation | $5K | $31 | $15.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
-| Evaluation | $10K | $27 | $13.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
-| Evaluation | $15K | $100 | $50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
-| Evaluation | $25K | $199 | $99.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
-| Evaluation | $50K | $299 | $149.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
-| Evaluation | $100K | $479 | $239.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
-| Evaluation | $200K | $979 | $489.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
-| Turbo | $15K | $80 | $40 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $80 (total if passed: $80). |
-| Turbo | $25K | $159.20 | $79.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $159.20 (total if passed: $159.20). |
-| Turbo | $50K | $239.20 | $119.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $239.20 (total if passed: $239.20). |
-| Turbo | $100K | $383.20 | $191.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $383.20 (total if passed: $383.20). |
-| Turbo | $200K | $783.20 | $391.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $783.20 (total if passed: $783.20). |
-| Fast Funding Standard | $15K | $150 | $75 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
-| Fast Funding Standard | $25K | $280 | $140 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
-| Fast Funding Standard | $50K | $350 | $175 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
-| Fast Funding Standard | $100K | $590 | $295 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
-| Instant Funding | $5K | $50 | $25 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
-| Instant Funding | $10K | $98 | $49 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
-| Instant Funding | $25K | $340 | $170 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
-| Instant Funding | $50K | $450 | $225 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Evaluation | $5K | USD | $31 | $15.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
+| Evaluation | $10K | USD | $27 | $13.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
+| Evaluation | $15K | USD | $100 | $50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
+| Evaluation | $25K | USD | $199 | $99.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
+| Evaluation | $50K | USD | $299 | $149.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
+| Evaluation | $100K | USD | $479 | $239.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
+| Evaluation | $200K | USD | $979 | $489.50 | 50% off | PFD | 2 Phase Challenge. One-Time Payment. |
+| Turbo | $15K | USD | $80 | $40 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $80 (total if passed: $80). |
+| Turbo | $25K | USD | $159.20 | $79.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $159.20 (total if passed: $159.20). |
+| Turbo | $50K | USD | $239.20 | $119.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $239.20 (total if passed: $239.20). |
+| Turbo | $100K | USD | $383.20 | $191.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $383.20 (total if passed: $383.20). |
+| Turbo | $200K | USD | $783.20 | $391.60 | 50% off | PFD | 1 Phase Challenge. $0 to start; activation fee after passing. · $0 to start. Activation fee after passing challenge: $783.20 (total if passed: $783.20). |
+| Fast Funding Standard | $15K | USD | $150 | $75 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
+| Fast Funding Standard | $25K | USD | $280 | $140 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
+| Fast Funding Standard | $50K | USD | $350 | $175 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
+| Fast Funding Standard | $100K | USD | $590 | $295 | 50% off | PFD | 1 Phase Challenge (Fast Funding Standard). One-Time Payment. |
+| Instant Funding | $5K | USD | $50 | $25 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
+| Instant Funding | $10K | USD | $98 | $49 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
+| Instant Funding | $25K | USD | $340 | $170 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
+| Instant Funding | $50K | USD | $450 | $225 | 50% off | PFD | Instant Funding. No evaluation. One-Time Payment. |
 
 ### Direct Funded Trader evaluation rules by program
 
 - **Evaluation (e.g. $5K)**
-  - Phase 1: Profit Target: $400 (8%) · Daily Drawdown: $250 (5%) · Max Drawdown: $500 (10%, Static) · Min Trading Days: 5 · Leverage: 1:100
-  - Phase 2: Profit Target: $250 (5%) · Daily Drawdown: $250 (5%) · Max Drawdown: $500 (10%, Static) · Min Trading Days: 5 · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: $250 (5%) · Max Drawdown: $500 (10%, Static) · Consistency: None · Profit Split: 80% · First Payout: After 4 trading weeks · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: 70% – 100% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Registration fee refunded; official site advertises 150% refund (conditions apply)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Up to $1M via scaling plan) · Scaling Plan: Scale up to $1,000,000 · First Payout Wait: 7 days · Payout Cycle: Weekly / Bi-weekly / Monthly — Reward period choice: Weekly 70%, Biweekly 80%, Monthly 100% profit share · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed in challenge; restricted/prohibited on funded/live around listed releases · Expert Advisors (EAs): Allowed — EAs, indicators and trade copiers allowed; HFT prohibited · Copy Trading: Conditional — Trade copiers allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Allowed · Martingale / Grid: Not Published
 - **Turbo (e.g. $15K)**
-  - Challenge Rules: Profit Target: $900 (6%) · Daily Drawdown: $450 (3%) · Max Drawdown: $1,200 (8%, Static) · Min Trading Days: 2 · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: $450 (3%) · Max Drawdown: $1,200 (8%, Static) · Consistency: None · Profit Split: 80% · First Payout: After 4 trading weeks · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 8% (Static) · Profit Split: 70% – 100% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Up to $1M via scaling plan) · Scaling Plan: Scale up to $1,000,000 · First Payout Wait: 7 days · Payout Cycle: Weekly / Bi-weekly / Monthly — Reward period choice: Weekly 70%, Biweekly 80%, Monthly 100% profit share · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed in challenge; restricted/prohibited on funded/live around listed releases · Expert Advisors (EAs): Allowed — EAs, indicators and trade copiers allowed; HFT prohibited · Copy Trading: Conditional — Trade copiers allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Allowed · Martingale / Grid: Not Published
 - **Fast Funding Standard (e.g. $15K)**
-  - Challenge Rules: Profit Target: $1,500 (10%) · Daily Drawdown: $600 (4%) · Max Drawdown: $1,050 (7%, Static) · Min Trading Days: 5 · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: $600 (4%) · Max Drawdown: $1,050 (7%, Static) · Consistency: None · Profit Split: 80% · First Payout: After 4 trading weeks · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 7% (Static) · Profit Split: 70% – 100% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Registration fee refunded; official site advertises 150% refund (conditions apply)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Up to $1M via scaling plan) · Scaling Plan: Scale up to $1,000,000 · First Payout Wait: 7 days · Payout Cycle: Weekly / Bi-weekly / Monthly — Reward period choice: Weekly 70%, Biweekly 80%, Monthly 100% profit share · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed in challenge; restricted/prohibited on funded/live around listed releases · Expert Advisors (EAs): Allowed — EAs, indicators and trade copiers allowed; HFT prohibited · Copy Trading: Conditional — Trade copiers allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Allowed · Martingale / Grid: Not Published
 - **Instant Funding (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: $150 (3%) · Max Drawdown: $300 (6%, Static) · Min Trading Days: 3 · Consistency: 30% · Profit Split: 80% · First Payout: After 4 trading weeks · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Profit Split: 70% – 100% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) — 30% consistency; 2% single-trade loss limit · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) — 30% consistency; 2% single-trade loss limit · Max Capital Allocation: $1,000,000 (Up to $1M via scaling plan) · Scaling Plan: Scale up to $1,000,000 · First Payout Wait: 7 days · Payout Cycle: Weekly / Bi-weekly / Monthly — Reward period choice: Weekly 70%, Biweekly 80%, Monthly 100% profit share · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed in challenge; restricted/prohibited on funded/live around listed releases · Expert Advisors (EAs): Allowed — EAs, indicators and trade copiers allowed; HFT prohibited · Copy Trading: Conditional — Trade copiers allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Allowed · Martingale / Grid: Not Published
 
 ## Direct Funded Trader active promotions & deal ledger
 

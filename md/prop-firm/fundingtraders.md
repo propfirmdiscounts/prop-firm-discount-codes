@@ -62,76 +62,81 @@ The FundingTraders discount code PFD offers 75% off eligible accounts. Compare r
 
 The pricing table covers 46 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant | $5K | $99 | $24.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $10K | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $20K | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $25K | $319 | $79.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $50K | $479 | $119.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $100K | $749 | $187.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $200K | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $250K | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $400K | $2,349 | $587.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| Instant | $500K | $3,997 | $999.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $5K | $90 | $22.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $10K | $150 | $37.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $25K | $290 | $72.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $50K | $430 | $107.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $100K | $750 | $187.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Pro10 | $200K | $1,250 | $312.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $5K | $79 | $19.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $10K | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $20K | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $25K | $259 | $64.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $50K | $379 | $94.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $100K | $669 | $167.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $200K | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $250K | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Day | $500K | $3,297 | $824.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $5K | $59 | $14.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $10K | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $20K | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $25K | $229 | $57.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $50K | $329 | $82.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $100K | $589 | $147.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $200K | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $250K | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step | $500K | $2,997 | $749.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $5K | $108 | $27 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $10K | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $20K | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $25K | $348 | $87 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $50K | $516 | $129 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $100K | $900 | $225 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $200K | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $250K | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 2-Step Swing | $500K | $4,497 | $1,124.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
-| 1-Step Rush | $5K | $39 | $9.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
-| 1-Step Rush | $10K | $69 | $17.25 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
-| 1-Step Rush | $20K | $119 | $29.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant | $5K | USD | $99 | $24.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $10K | USD | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $20K | USD | $179 | $44.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $25K | USD | $319 | $79.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $50K | USD | $479 | $119.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $100K | USD | $749 | $187.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $200K | USD | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $250K | USD | $1,349 | $337.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $400K | USD | $2,349 | $587.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| Instant | $500K | USD | $3,997 | $999.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $5K | USD | $90 | $22.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $10K | USD | $150 | $37.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $25K | USD | $290 | $72.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $50K | USD | $430 | $107.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $100K | USD | $750 | $187.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Pro10 | $200K | USD | $1,250 | $312.50 | 75% off | PFD | Sales end 3 Jan 2027. Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $5K | USD | $79 | $19.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $10K | USD | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $20K | USD | $129 | $32.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $25K | USD | $259 | $64.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $50K | USD | $379 | $94.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $100K | USD | $669 | $167.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $200K | USD | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $250K | USD | $1,099 | $274.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Day | $500K | USD | $3,297 | $824.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $5K | USD | $59 | $14.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $10K | USD | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $20K | USD | $109 | $27.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $25K | USD | $229 | $57.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $50K | USD | $329 | $82.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $100K | USD | $589 | $147.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $200K | USD | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $250K | USD | $999 | $249.75 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step | $500K | USD | $2,997 | $749.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $5K | USD | $108 | $27 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $10K | USD | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $20K | USD | $180 | $45 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $25K | USD | $348 | $87 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $50K | USD | $516 | $129 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $100K | USD | $900 | $225 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $200K | USD | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $250K | USD | $1,500 | $375 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 2-Step Swing | $500K | USD | $4,497 | $1,124.25 | 75% off | PFD | Original price is for the MT5 platform. New rules effective 3 January 2027. |
+| 1-Step Rush | $5K | USD | $39 | $9.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
+| 1-Step Rush | $10K | USD | $69 | $17.25 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
+| 1-Step Rush | $20K | USD | $119 | $29.75 | 75% off | PFD | Sale ends 31 Dec 2026. Original price is for the MT5 platform. Max 10 accounts. Add-ons: Daily Drawdown Shield (+20%), Keep Your Profit (+25%), Evaluation Profit Share (+30%). |
 
 ### FundingTraders evaluation rules by program
 
 - **Instant (e.g. $100K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% Trailing · Min Trading Days: None · Consistency Rule: 15% · Profit Split: 90% · First Payout: On-Demand · Leverage: Up to 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Not Published) · Profit Split: 90% - 100% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: Yes (15% max/day) — Risk per trade: 1% · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 7 days · Payout Cycle: 7 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2-Step Pro10 (e.g. $100K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: 4 · Consistency Rule: None · Leverage: Up to 1:50
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: 4 · Consistency Rule: None · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: 4 profitable days · Consistency Rule: None · Profit Split: 80% · First Payout: 21 Days · Leverage: Up to 1:100 (Day) / 1:30 (Swing)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Not Published) · Profit Split: 80% - 100% · Min Trading Days: 4 days · Time Limit: Not Published · Eval Consistency: No (Risk per trade: 2%) · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refundable; trigger not published in price table) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 21 days · Payout Cycle: 14-21 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2-Step Day (e.g. $100K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: None · Consistency Rule: None · Leverage: Up to 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: None · Consistency Rule: None · Leverage: Up to 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: 4 profitable days · Consistency Rule: None · Profit Split: 80% · First Payout: 21 Days · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Not Published) · Profit Split: 80% - 100% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No (Risk per trade: 2%; funded min trading days: 4) · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refundable; trigger not published in price table) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 21 days · Payout Cycle: 14-21 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step (e.g. $100K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 10% Trailing · Min Trading Days: None · Consistency Rule: None · Leverage: Up to 1:100
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 10% Trailing · Min Trading Days: None · Consistency Rule: 50% · Profit Split: 90% · First Payout: 21 Days · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 10% (Not Published) · Profit Split: 90% - 100% · Min Trading Days: 4 days · Time Limit: Not Published · Eval Consistency: Yes (50% max/day) — Risk per trade: 2% · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refundable; trigger not published in price table) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2-Step Swing (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: 4 · Consistency Rule: None · Leverage: Up to 1:30
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: 4 · Consistency Rule: None · Leverage: Up to 1:30
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% Static · Min Trading Days: 4 profitable days · Consistency Rule: None · Profit Split: 70% → 80% → 90% · First Payout: 21 Days · Leverage: Up to 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Not Published) · Profit Split: 70% - 90% · Min Trading Days: 4 days · Time Limit: Not Published · Eval Consistency: No (Risk per trade: 2%; funded min trading days: 2) · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refundable; trigger not published in price table) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 21 days · Payout Cycle: 14-21 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step Rush (e.g. $5K)**
-  - Performance Rules: Profit Target: 3% · Daily Drawdown: None · Max Drawdown: 3% Trailing · Min Trading Days: 2 · Consistency Rule: None in challenge / 40% funded · Profit Split: 80% · First Payout: 21 Days · Payout Cap: None stated on official site · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: Not Published · Daily Drawdown: Not Published · Max Drawdown: Not Published (Not Published) · Profit Split: Not Published · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## FundingTraders active promotions & deal ledger
 

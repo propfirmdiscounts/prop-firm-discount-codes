@@ -1,13 +1,17 @@
 # Christmas Prop Firm Deal & Holiday Promo Code Prop Firm Deals (2026)
 
-Christmas and end-of-year prop firm sales: 341 coupon codes on challenges, evaluations and resets from 107 firms, including the January-push promos firms launch to catch traders starting the new year.
+Christmas and end-of-year prop firm sales: 345 coupon codes on challenges, evaluations and resets from 107 firms, including the January-push promos firms launch to catch traders starting the new year.
 
-As of 2026-12-26, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 71% OFF with code UNWRAP71 at Alpha Funded, and 60% OFF with code XMAS at Funding Your Trades.
+As of 2026-12-27, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 71% OFF with code UNWRAP71 at Alpha Funded, and 60% OFF with code XMAS60 at Funded Elite.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% OFF | 2026-12-28 15:00 | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas $1 Flash Challenge Entry Deal | Only $1 | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 40% Off Free Retry | 40% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 60% Off Instant Account | 60% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/ |
 | 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | 2026-12-29 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
 | 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% OFF | 2026-12-28 07:00 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
 | 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | Limited time | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
@@ -154,10 +158,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-17 | Funded Trading Plus | Funded Trading Plus 40% Off Festive Flash Sale | 40% OFF | Ended | - | https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/ |
 | 2026-12-17 | Crypto Fund Trader | Crypto Fund Trader 20% Off Christmas Roulette | 20% OFF | 2026-12-17 (ended) | - | https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/ |
 | 2026-12-17 | Alpha Capital Group | Alpha Capital Group $200K Direct for $197 Door 17 | Only $197 | 2026-12-17 (ended) | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-200k-direct-197-door-17/ |
-| 2026-12-17 | Lark Funding | Lark Funding Buy 1 Get 3 Christmas Bundle $25K+ | Buy 1 Get 3 | 2026-12-31 23:59 | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-buy-1-get-3-christmas-bundle/ |
-| 2026-12-17 | Blueberry Funded | Blueberry Funded 40% Off Instant Lite Christmas Gift | 40% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-40-off-instant-lite-christmas-gift/ |
-| 2026-12-17 | Blueberry Funded | Blueberry Funded 35% Off Prime Challenge Christmas Gift | 35% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/blueberry-funded/blueberry-funded-35-off-prime-challenge-christmas-gift1/ |
-| 2026-12-17 | Instant Funding | Instant Funding 40% Off Festive Final Ticket | 40% OFF | 2026-12-24 (ended) | - | https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/ |
 
 ## About this archive
 

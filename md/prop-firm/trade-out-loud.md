@@ -9,6 +9,7 @@ Trade Out Loud centres on trading education and a live futures room, and this pr
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tradeoutloud
 - Deal last verified: none yet
 - Official web: tradeoutloud.com
+- Market type: Futures, Stocks
 - Firm overview page: https://propfirmdiscount.com/prop-firm/trade-out-loud/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/trade-out-loud/ (markdown: https://propfirmdiscount.com/deals/trade-out-loud/md)
 
@@ -34,6 +35,35 @@ Trade Out Loud centres on trading education and a live futures room, and this pr
 
 - Current risk flag: No Active Warning (`none`)
 - Risk last checked: 2026-12-26
+
+## Trade Out Loud challenge pricing & trading rules
+
+Compare every Trade Out Loud challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/tradeoutloud.
+
+The pricing table covers 9 account options across Futures and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Futures | FUTURES Live Trading Room | 1 Day Pass | USD | $25 | - | - | No code required — discount via link | One-time pass; live trading room access, not an evaluation |
+| Futures | FUTURES Live Trading Room | 5 Day Pass | USD | $100 | - | - | No code required — discount via link | One-time 5-day pass; live trading room access, not an evaluation |
+| Futures | FUTURES Live Trading Room | Monthly | USD | $299 | - | - | No code required — discount via link | Monthly subscription; live trading room access, not an evaluation |
+| Futures | FUTURES Live Trading Room | Yearly | USD | $2,999 | - | - | No code required — discount via link | Yearly subscription; live trading room access, not an evaluation |
+| Futures | Power Income FUTURES Day Trading Course | Course | USD | $7,997 | - | - | No code required — discount via link | One-time course price; education, not an evaluation |
+| Futures | Power Income FUTURES Day Trading Course | Course + Trading Incubator | USD | $9,997 | - | - | No code required — discount via link | One-time Trading Incubator price; education, not an evaluation |
+| Stocks | Stocks Swing Trader | Monthly | USD | $199 | - | - | No code required — discount via link | Monthly subscription; swing trader service, not an evaluation |
+| Stocks | Stocks Swing Trader | Yearly | USD | $1,999 | - | - | No code required — discount via link | Yearly subscription; swing trader service, not an evaluation |
+| Stocks | Stocks Swing Trading Course | Course | USD | $7,999 | - | - | No code required — discount via link | One-time course price; education, not an evaluation |
+
+### Trade Out Loud evaluation rules by program
+
+- **Futures — FUTURES Live Trading Room (e.g. 1 Day Pass)**
+  - Evaluation & Fees: Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+- **Futures — Power Income FUTURES Day Trading Course (e.g. Course)**
+  - Evaluation & Fees: Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+- **Stocks — Stocks Swing Trader (e.g. Monthly)**
+  - Evaluation & Fees: Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+- **Stocks — Stocks Swing Trading Course (e.g. Course)**
+  - Evaluation & Fees: Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
 
 ## Trade Out Loud active promotions & deal ledger
 

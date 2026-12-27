@@ -42,17 +42,17 @@ Compare every Carrot Funding challenge side by side — regular and discounted c
 
 The pricing table covers 9 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Start Challenge | $5K | $11 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
-| Start Challenge | $10K | $14 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
-| Start Challenge | $20K | $26 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
-| Standard Challenge | $10K | $25 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
-| Standard Challenge | $50K | $149 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
-| Standard Challenge | $100K | $309 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
-| 1-Phase Challenge | $10K | $79 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
-| 1-Phase Challenge | $50K | $339 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
-| 1-Phase Challenge | $100K | $549 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Start Challenge | $5K | USD | $11 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
+| Start Challenge | $10K | USD | $14 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
+| Start Challenge | $20K | USD | $26 | - | - | No code required — discount via link | Default Start preset · 2-Phase · Challenge options configurable in builder · Default Start preset · 2-Phase · Challenge options configurable in builder |
+| Standard Challenge | $10K | USD | $25 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
+| Standard Challenge | $50K | USD | $149 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
+| Standard Challenge | $100K | USD | $309 | - | - | No code required — discount via link | Default Standard preset · 2-Phase · Challenge options configurable in builder · Default Standard preset · 2-Phase · Challenge options configurable in builder |
+| 1-Phase Challenge | $10K | USD | $79 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
+| 1-Phase Challenge | $50K | USD | $339 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
+| 1-Phase Challenge | $100K | USD | $549 | - | - | No code required — discount via link | Default 1-Phase preset · Challenge options configurable in builder · Default 1-Phase preset · Challenge options configurable in builder |
 
 ### Carrot Funding evaluation rules by program
 

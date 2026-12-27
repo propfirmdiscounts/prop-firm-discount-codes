@@ -44,43 +44,45 @@ Compare every Titan Capital challenge side by side — regular and discounted ch
 
 The pricing table covers 18 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Instant Funding | $5K | $79 | $31.60 | 60% off | No code required — discount via link |
-| Instant Funding | $10K | $109 | $43.60 | 60% off | No code required — discount via link |
-| Instant Funding | $25K | $219 | $87.60 | 60% off | No code required — discount via link |
-| Instant Funding | $50K | $309 | $123.60 | 60% off | No code required — discount via link |
-| 1 Step | $10K | $89 | $35.60 | 60% off | No code required — discount via link |
-| 1 Step | $25K | $169 | $67.60 | 60% off | No code required — discount via link |
-| 1 Step | $50K | $339 | $135.60 | 60% off | No code required — discount via link |
-| 1 Step | $100K | $489 | $195.60 | 60% off | No code required — discount via link |
-| 2 Step | $10K | $89 | $35.60 | 60% off | No code required — discount via link |
-| 2 Step | $25K | $169 | $67.60 | 60% off | No code required — discount via link |
-| 2 Step | $50K | $339 | $135.60 | 60% off | No code required — discount via link |
-| 2 Step | $100K | $489 | $195.60 | 60% off | No code required — discount via link |
-| 2 Step | $200K | $989 | $395.60 | 60% off | No code required — discount via link |
-| 3 Step | $10K | $69 | $27.60 | 60% off | No code required — discount via link |
-| 3 Step | $25K | $139 | $55.60 | 60% off | No code required — discount via link |
-| 3 Step | $50K | $279 | $111.60 | 60% off | No code required — discount via link |
-| 3 Step | $100K | $389 | $155.60 | 60% off | No code required — discount via link |
-| 3 Step | $200K | $789 | $315.60 | 60% off | No code required — discount via link |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Instant Funding | $5K | USD | $79 | $31.60 | 60% off | No code required — discount via link |
+| Instant Funding | $10K | USD | $109 | $43.60 | 60% off | No code required — discount via link |
+| Instant Funding | $25K | USD | $219 | $87.60 | 60% off | No code required — discount via link |
+| Instant Funding | $50K | USD | $309 | $123.60 | 60% off | No code required — discount via link |
+| 1 Step | $10K | USD | $89 | $35.60 | 60% off | No code required — discount via link |
+| 1 Step | $25K | USD | $169 | $67.60 | 60% off | No code required — discount via link |
+| 1 Step | $50K | USD | $339 | $135.60 | 60% off | No code required — discount via link |
+| 1 Step | $100K | USD | $489 | $195.60 | 60% off | No code required — discount via link |
+| 2 Step | $10K | USD | $89 | $35.60 | 60% off | No code required — discount via link |
+| 2 Step | $25K | USD | $169 | $67.60 | 60% off | No code required — discount via link |
+| 2 Step | $50K | USD | $339 | $135.60 | 60% off | No code required — discount via link |
+| 2 Step | $100K | USD | $489 | $195.60 | 60% off | No code required — discount via link |
+| 2 Step | $200K | USD | $989 | $395.60 | 60% off | No code required — discount via link |
+| 3 Step | $10K | USD | $69 | $27.60 | 60% off | No code required — discount via link |
+| 3 Step | $25K | USD | $139 | $55.60 | 60% off | No code required — discount via link |
+| 3 Step | $50K | USD | $279 | $111.60 | 60% off | No code required — discount via link |
+| 3 Step | $100K | USD | $389 | $155.60 | 60% off | No code required — discount via link |
+| 3 Step | $200K | USD | $789 | $315.60 | 60% off | No code required — discount via link |
 
 ### Titan Capital evaluation rules by program
 
 - **Instant Funding (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% (Trailing, Equity-based) · Max Drawdown: 6% (Trailing, Equity-based) · Min Trading Days: 4 days · Profit Split: 70% · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% (Trailing, Equity-based) · Max Drawdown: 6% (Trailing, Equity-based) (Trailing) · Profit Split: 70% · Min Trading Days: 4 days · Time Limit: Not Published · Max Leverage: Up to 1:100
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1 Step (e.g. $10K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 4% (Trailing, Equity-based) · Max Drawdown: 6% (Trailing, Equity-based) · Min Trading Days: 5 days
-  - Performance Rules: Daily Drawdown: 4% (Trailing, Equity-based) · Max Drawdown: 6% (Trailing, Equity-based) · Profit Split: 90% · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 4% (Trailing, Equity-based) · Max Drawdown: 6% (Trailing, Equity-based) (Trailing) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: Not Published · Max Leverage: Up to 1:100
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Step (e.g. $10K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) · Min Trading Days: 3 days
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) · Min Trading Days: 3 days
-  - Performance Rules: Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) · Profit Split: 90% · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) (Static) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Not Published · Max Leverage: Up to 1:100
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **3 Step (e.g. $10K)**
-  - Phase 1: Profit Target: 6% · Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) · Min Trading Days: 3 days
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) · Min Trading Days: 3 days
-  - Phase 3: Profit Target: 6% · Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) · Min Trading Days: 3 days
-  - Performance Rules: Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) · Profit Split: 95% · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 6% · Phase 3: 6% · Daily Drawdown: 4% (Static, Balance-based) · Max Drawdown: 10% (Static, Balance-based) (Static) · Profit Split: 95% · Min Trading Days: 3 days · Time Limit: Not Published · Max Leverage: Up to 1:100
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Titan Capital active promotions & deal ledger
 

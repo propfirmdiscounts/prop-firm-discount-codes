@@ -49,43 +49,47 @@ The thePropTrade discount code PFD offers 20% off eligible accounts. Compare reg
 
 The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant Zero | $5K | $79 | $63.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| Instant Zero | $10K | $119 | $95.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| Instant Zero | $25K | $209 | $167.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| Instant Zero | $50K | $349 | $279.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| Instant Zero | $100K | $649 | $519.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 1-Step Classic | $5K | $59 | $47.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 1-Step Classic | $10K | $99 | $79.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 1-Step Classic | $25K | $199 | $159.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 1-Step Classic | $50K | $319 | $255.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 1-Step Classic | $100K | $599 | $479.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 2-Steps Classic | $5K | $55 | $44 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 2-Steps Classic | $10K | $79 | $63.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 2-Steps Classic | $25K | $159 | $127.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 2-Steps Classic | $50K | $289 | $231.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| 2-Steps Classic | $100K | $529 | $423.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
-| PayFlex Edge | $5K | $38.99 | $31.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $29 activation fee |
-| PayFlex Edge | $10K | $65.99 | $52.79 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $56 activation fee |
-| PayFlex Edge | $25K | $158.99 | $127.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $149 activation fee |
-| PayFlex Edge | $50K | $278.99 | $223.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $269 activation fee |
-| PayFlex Edge | $100K | $428.99 | $343.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $419 activation fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant Zero | $5K | USD | $79 | $63.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| Instant Zero | $10K | USD | $119 | $95.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| Instant Zero | $25K | USD | $209 | $167.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| Instant Zero | $50K | USD | $349 | $279.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| Instant Zero | $100K | USD | $649 | $519.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 1-Step Classic | $5K | USD | $59 | $47.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 1-Step Classic | $10K | USD | $99 | $79.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 1-Step Classic | $25K | USD | $199 | $159.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 1-Step Classic | $50K | USD | $319 | $255.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 1-Step Classic | $100K | USD | $599 | $479.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 2-Steps Classic | $5K | USD | $55 | $44 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 2-Steps Classic | $10K | USD | $79 | $63.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 2-Steps Classic | $25K | USD | $159 | $127.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 2-Steps Classic | $50K | USD | $289 | $231.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| 2-Steps Classic | $100K | USD | $529 | $423.20 | 20% off | PFD | Default variant: MT5 platform (USD program). |
+| PayFlex Edge | $5K | USD | $38.99 | $31.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $29 activation fee |
+| PayFlex Edge | $10K | USD | $65.99 | $52.79 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $56 activation fee |
+| PayFlex Edge | $25K | USD | $158.99 | $127.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $149 activation fee |
+| PayFlex Edge | $50K | USD | $278.99 | $223.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $269 activation fee |
+| PayFlex Edge | $100K | USD | $428.99 | $343.19 | 20% off | PFD | Default variant: MT5 platform (USD program). Pay-after-pass: Original Price is total if passed (entry + activation fee after passing). · $9.99 entry + $419 activation fee |
 
 ### thePropTrade evaluation rules by program
 
 - **Instant Zero (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Consistency: 30% (TPT Score) · Max Drawdown: 6% (Trailing Lock) · Min Trading Days: None · Profit Split: 80% · First Payout: On demand · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Locks at Starting Balance) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) — Funded stage; 3 profitable days (+0.5%/day) for payout · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $100,000 ($100K per program; $400K total across 4 programs) · Scaling Plan: +25% balance after 10% profit over 4 consecutive months; up to $2M · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Minimum withdrawal $100; 3 profitable days (+0.5%/day); 30% consistency · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after high-impact news · Expert Advisors (EAs): Conditional — Third-party / identical EA strategies prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — HFT prohibited · Hedging: Conditional — Opposite-direction / cross-account hedging prohibited · Martingale / Grid: Prohibited
 - **1-Step Classic (e.g. $5K)**
-  - Challenge Rules: Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3 · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Profit Split: 80% · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) — 3 profitable days (+0.5%/day) · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $100,000 ($100K per program; $400K total across 4 programs) · Scaling Plan: +25% balance after 10% profit over 4 consecutive months; up to $2M · First Payout Wait: 14 days · Payout Cycle: 7 days — Minimum withdrawal $100; 3 profitable days (+0.5%/day); 30% consistency · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after high-impact news · Expert Advisors (EAs): Conditional — Third-party / identical EA strategies prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — HFT prohibited · Hedging: Conditional — Opposite-direction / cross-account hedging prohibited · Martingale / Grid: Prohibited
 - **2-Steps Classic (e.g. $5K)**
-  - Phase 1: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 3 · Leverage: 1:50
-  - Phase 2: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 3 · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Profit Split: 80% · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) — 3 profitable days (+0.5%/day) · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $100,000 ($100K per program; $400K total across 4 programs) · Scaling Plan: +25% balance after 10% profit over 4 consecutive months; up to $2M · First Payout Wait: 14 days · Payout Cycle: 14 days — Minimum withdrawal $100; 3 profitable days (+0.5%/day); 30% consistency · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after high-impact news · Expert Advisors (EAs): Conditional — Third-party / identical EA strategies prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — HFT prohibited · Hedging: Conditional — Opposite-direction / cross-account hedging prohibited · Martingale / Grid: Prohibited
 - **PayFlex Edge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 3% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing Lock) · Min Trading Days: None · Leverage: 1:50 · Consistency: 0% (TPT Score)
-  - Performance Rules: Daily Drawdown: 3% · Consistency: 30% (TPT Score) · Max Drawdown: 6% (Trailing Lock) · Min Trading Days: None · Profit Split: 80% · First Payout: On demand · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 3% · Daily Drawdown: 3% · Max Drawdown: 6% (Locks at Starting Balance) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 · Activation Fee: $29 (one-time) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $100,000 ($100K per program; $400K total across 4 programs) · Scaling Plan: +25% balance after 10% profit over 4 consecutive months; up to $2M · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Minimum withdrawal $100; 30% consistency applies · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after high-impact news · Expert Advisors (EAs): Conditional — Third-party / identical EA strategies prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — HFT prohibited · Hedging: Conditional — Opposite-direction / cross-account hedging prohibited · Martingale / Grid: Prohibited
 
 ## thePropTrade active promotions & deal ledger
 

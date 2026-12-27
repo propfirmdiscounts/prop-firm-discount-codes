@@ -53,86 +53,94 @@ The BullRush Prop discount code 7XTG8N offers 5% off eligible accounts. Compare 
 
 The pricing table covers 47 account options across Forex/CFD, Crypto, Stocks and Futures markets. Prices shown include the discount applied using code 7XTG8N. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | 2-Step Assessment | $5K | $26 | $24.70 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Forex/CFD | 2-Step Assessment | $10K | $50 | $47.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Forex/CFD | 2-Step Assessment | $25K | $98 | $93.10 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Forex/CFD | 2-Step Assessment | $50K | $197 | $187.15 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Forex/CFD | 2-Step Assessment | $100K | $359 | $341.05 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Forex/CFD | 2-Step Assessment | $200K | $718 | $682.10 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Forex/CFD | Three Step Assessment | $5K | $45 | $42.75 | 5% off | 7XTG8N | No Activation Fee |
-| Forex/CFD | Three Step Assessment | $10K | $90 | $85.50 | 5% off | 7XTG8N | No Activation Fee |
-| Forex/CFD | Three Step Assessment | $25K | $180 | $171 | 5% off | 7XTG8N | No Activation Fee |
-| Forex/CFD | Three Step Assessment | $50K | $350 | $332.50 | 5% off | 7XTG8N | No Activation Fee |
-| Forex/CFD | Three Step Assessment | $100K | $700 | $665 | 5% off | 7XTG8N | No Activation Fee |
-| Forex/CFD | Three Step Assessment | $200K | $1,400 | $1,330 | 5% off | 7XTG8N | No Activation Fee |
-| Crypto | 1-Step Classic | $5K | $45 | $42.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Classic | $10K | $85 | $80.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Classic | $25K | $215 | $204.25 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Classic | $50K | $400 | $380 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Classic | $100K | $800 | $760 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Pro | $5K | $33 | $31.35 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Pro | $10K | $65 | $61.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Pro | $25K | $150 | $142.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Pro | $50K | $280 | $266 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Pro | $100K | $545 | $517.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Pro | $200K | $1,090 | $1,035.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Turbo | $5K | $20 | $19 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Turbo | $10K | $40 | $38 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Turbo | $25K | $95 | $90.25 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Turbo | $50K | $180 | $171 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Turbo | $100K | $330 | $313.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Crypto | 1-Step Turbo | $200K | $660 | $627 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Stocks | Equities S&P 100 One-Step | $5K | $45 | $42.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Stocks | Equities S&P 100 One-Step | $10K | $65 | $61.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Stocks | Equities S&P 100 One-Step | $25K | $150 | $142.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Stocks | Equities S&P 100 One-Step | $50K | $300 | $285 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Stocks | Equities S&P 100 One-Step | $100K | $600 | $570 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Stocks | Equities S&P 100 One-Step | $200K | $1,400 | $1,330 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step | $25K | $135 | $128.25 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step | $50K | $185 | $175.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step | $100K | $285 | $270.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step | $150K | $370 | $351.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step Lite | $25K | $100 | $95 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step Lite | $50K | $140 | $133 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step Lite | $100K | $225 | $213.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | One-Step Lite | $150K | $420 | $399 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | Instant | $25K | $340 | $323 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | Instant | $50K | $520 | $494 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | Instant | $100K | $700 | $665 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
-| Futures | Instant | $150K | $840 | $798 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | 2-Step Assessment | $5K | USD | $26 | $24.70 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Forex/CFD | 2-Step Assessment | $10K | USD | $50 | $47.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Forex/CFD | 2-Step Assessment | $25K | USD | $98 | $93.10 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Forex/CFD | 2-Step Assessment | $50K | USD | $197 | $187.15 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Forex/CFD | 2-Step Assessment | $100K | USD | $359 | $341.05 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Forex/CFD | 2-Step Assessment | $200K | USD | $718 | $682.10 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Forex/CFD | Three Step Assessment | $5K | USD | $45 | $42.75 | 5% off | 7XTG8N | No Activation Fee |
+| Forex/CFD | Three Step Assessment | $10K | USD | $90 | $85.50 | 5% off | 7XTG8N | No Activation Fee |
+| Forex/CFD | Three Step Assessment | $25K | USD | $180 | $171 | 5% off | 7XTG8N | No Activation Fee |
+| Forex/CFD | Three Step Assessment | $50K | USD | $350 | $332.50 | 5% off | 7XTG8N | No Activation Fee |
+| Forex/CFD | Three Step Assessment | $100K | USD | $700 | $665 | 5% off | 7XTG8N | No Activation Fee |
+| Forex/CFD | Three Step Assessment | $200K | USD | $1,400 | $1,330 | 5% off | 7XTG8N | No Activation Fee |
+| Crypto | 1-Step Classic | $5K | USD | $45 | $42.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Classic | $10K | USD | $85 | $80.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Classic | $25K | USD | $215 | $204.25 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Classic | $50K | USD | $400 | $380 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Classic | $100K | USD | $800 | $760 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Pro | $5K | USD | $33 | $31.35 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Pro | $10K | USD | $65 | $61.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Pro | $25K | USD | $150 | $142.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Pro | $50K | USD | $280 | $266 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Pro | $100K | USD | $545 | $517.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Pro | $200K | USD | $1,090 | $1,035.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Turbo | $5K | USD | $20 | $19 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Turbo | $10K | USD | $40 | $38 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Turbo | $25K | USD | $95 | $90.25 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Turbo | $50K | USD | $180 | $171 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Turbo | $100K | USD | $330 | $313.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Crypto | 1-Step Turbo | $200K | USD | $660 | $627 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Stocks | Equities S&P 100 One-Step | $5K | USD | $45 | $42.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Stocks | Equities S&P 100 One-Step | $10K | USD | $65 | $61.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Stocks | Equities S&P 100 One-Step | $25K | USD | $150 | $142.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Stocks | Equities S&P 100 One-Step | $50K | USD | $300 | $285 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Stocks | Equities S&P 100 One-Step | $100K | USD | $600 | $570 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Stocks | Equities S&P 100 One-Step | $200K | USD | $1,400 | $1,330 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step | $25K | USD | $135 | $128.25 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step | $50K | USD | $185 | $175.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step | $100K | USD | $285 | $270.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step | $150K | USD | $370 | $351.50 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step Lite | $25K | USD | $100 | $95 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step Lite | $50K | USD | $140 | $133 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step Lite | $100K | USD | $225 | $213.75 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | One-Step Lite | $150K | USD | $420 | $399 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | Instant | $25K | USD | $340 | $323 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | Instant | $50K | USD | $520 | $494 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | Instant | $100K | USD | $700 | $665 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
+| Futures | Instant | $150K | USD | $840 | $798 | 5% off | 7XTG8N | No Activation Fee. One-Time Payment |
 
 ### BullRush Prop evaluation rules by program
 
 - **Forex/CFD — 2-Step Assessment (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 3.5% · Max Drawdown: 6% (static) · Min Trading Days: 4 · Leverage: 1:100 FX; 1:50 gold/silver; 1:20 commodities; 1:10 indices; 1:2 crypto
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 3.5% · Max Drawdown: 6% (static) · Min Trading Days: 3 · Leverage: 1:100 FX; 1:50 gold/silver; 1:20 commodities; 1:10 indices; 1:2 crypto
-  - Performance: Daily Drawdown: 3.5% · Max Drawdown: 6% (static) · Consistency: 25% · Profit Split: 80% · First Payout: Every 14 days · Payout Cap: 5% per payout · Leverage: 1:100 FX; 1:50 gold/silver; 1:20 commodities; 1:10 indices; 1:2 crypto
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (static) (Static) · Profit Split: 80% (90% add-on) · Min Trading Days: 1 day · Time Limit: Not Published · Max Leverage: 1:100 FX; 1:50 gold/silver; 1:20 commodities; 1:10 indices; 1:2 crypto · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Three Step Assessment (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 7% (trailing, stops at +7%) · Consistency: <40% · Leverage: 20:1 FX; 10:1 other instruments
-  - Phase 2: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 7% (trailing, stops at +7%) · Consistency: <40% · Leverage: 20:1 FX; 10:1 other instruments
-  - Performance: Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 7% (trailing, stops at +7%) · Consistency: None · Profit Split: 75% · First Payout: On demand · Leverage: 20:1 FX; 10:1 other instruments
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Phase 3: 10% · Daily Drawdown: None · Max Drawdown: 7% (trailing, stops at +7%) (Trailing) · Profit Split: 75% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) — Challenge >40%; funded none · Max Leverage: 20:1 FX; 10:1 other instruments · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — 1-Step Classic (e.g. $5K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (static)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% (static) · Profit Split: 80%
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (static) (Static) · Profit Split: 80% (90% add-on) · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — 1-Step Pro (e.g. $5K)**
-  - Challenge: Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 5% (static)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 5% (static) · Profit Split: 80%
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 5% (static) (Static) · Profit Split: 80% (90% add-on) · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — 1-Step Turbo (e.g. $5K)**
-  - Challenge: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (static)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 3% (static) · Profit Split: 80%
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (static) (Static) · Profit Split: 80% (90% add-on) · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Stocks — Equities S&P 100 One-Step (e.g. $5K)**
-  - Challenge: Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown: 5% (static)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 5% (static) · Profit Split: 80% · First Payout: Monthly
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 2.5% (trailing) · Max Drawdown: 3% (trailing) (Trailing) · Profit Split: 80% · Min Trading Days: 3 profitable days @ 0.50% · Time Limit: Not Published · Eval Consistency: No (25% consistency funded only) · Max Leverage: Up to 2:1 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Prohibited — No (closed 15:55 EST) · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — One-Step (e.g. $25K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: 1.8% (daily max cap) · Max Drawdown: 4% · Min Trading Days: 5 profitable days · Leverage: 2 mini / 20 micro contracts
-  - Performance: Daily Drawdown: 1.8% (daily max cap) · Max Drawdown: 4% · Min Trading Days: 5 profitable days · Consistency: 40% · Profit Split: 80% · Leverage: 2 mini / 20 micro contracts
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 1.8% (daily max cap) · Max Drawdown: 4% (Not Published) · Profit Split: 80% · Min Trading Days: 5 profitable days · Time Limit: Not Published · Eval Consistency: No (40% consistency funded only) · Max Leverage: Not Published · Max Contracts: 2/20 to 10/100 Mini/Micro by size · Activation Fee: Free ($0) · Reset Fee: $90 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (1% profit for payout) · Payout Buffer: 1% profit for payout · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — One-Step Lite (e.g. $25K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% · Min Trading Days: 5 profitable days · Consistency: 50% · Leverage: 2 mini / 20 micro contracts
-  - Performance: Daily Drawdown: None · Max Drawdown: 4% · Min Trading Days: 5 profitable days · Profit Split: 80% · Leverage: 2 mini / 20 micro contracts
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% (Not Published) · Profit Split: 80% · Min Trading Days: 5 profitable days · Time Limit: Not Published · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Max Contracts: 2/20 to 10/100 Mini/Micro by size · Activation Fee: Free ($0) · Reset Fee: $60 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (Not Published) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Instant (e.g. $25K)**
-  - Performance: Daily Drawdown: 1.8% (daily max cap) · Max Drawdown: 4% · Min Trading Days: 5 profitable days · Consistency: 20% · Profit Split: 80% · Leverage: 2 mini / 20 micro contracts
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Instant) · Daily Drawdown: 1.8% daily max cap · Max Drawdown: 3.33% (Not Published) · Profit Split: 80% · Min Trading Days: 5 profitable days · Time Limit: Not Published · Eval Consistency: Yes (20% max/day) · Max Leverage: Not Published · Max Contracts: 2/20 to 10/100 Mini/Micro by size · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (1% profit for payout) · Payout Buffer: 1% profit for payout · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## BullRush Prop active promotions & deal ledger
 

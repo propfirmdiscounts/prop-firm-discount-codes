@@ -20,7 +20,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 70% off deal (Crypto — 1-Step Pro)
 
-| Account Size | Regular Fee | Est. Deal Price (-70%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-70%) | Code |
 |---|---|---|---|
 | $10K | $65 | **$19.50** | Show Code on Deal Page |
 | $25K | $150 | **$45** | Show Code on Deal Page |

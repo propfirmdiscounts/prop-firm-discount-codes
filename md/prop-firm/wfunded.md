@@ -42,55 +42,59 @@ Compare every WFunded challenge side by side — regular and discounted checkout
 
 The pricing table covers 28 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| SkillCheck (Standard) Two-phase | $5K | $45 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) Two-phase | $10K | $89 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) Two-phase | $25K | $189 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) Two-phase | $50K | $310 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) Two-phase | $100K | $450 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) Two-phase | $200K | $999 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) One-phase | $5K | $70 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) One-phase | $10K | $135 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) One-phase | $25K | $250 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) One-phase | $50K | $400 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) One-phase | $100K | $650 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Standard) One-phase | $200K | $1,210 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) Two-phase | $5K | $45 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) Two-phase | $10K | $89 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) Two-phase | $25K | $189 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) Two-phase | $50K | $310 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) Two-phase | $100K | $450 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) Two-phase | $200K | $999 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) One-phase | $5K | $70 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) One-phase | $10K | $135 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) One-phase | $25K | $250 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) One-phase | $50K | $400 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) One-phase | $100K | $650 | - | - | No code required — discount via link | One-Time Payment |
-| SkillCheck (Expedited) One-phase | $200K | $1,210 | - | - | No code required — discount via link | One-Time Payment |
-| Direct Funding | $5K | $198 | - | - | No code required — discount via link | One-Time Payment |
-| Direct Funding | $10K | $398 | - | - | No code required — discount via link | One-Time Payment |
-| Direct Funding | $25K | $798 | - | - | No code required — discount via link | One-Time Payment |
-| Direct Funding | $50K | $1,198 | - | - | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| SkillCheck (Standard) Two-phase | $5K | USD | $45 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) Two-phase | $10K | USD | $89 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) Two-phase | $25K | USD | $189 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) Two-phase | $50K | USD | $310 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) Two-phase | $100K | USD | $450 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) Two-phase | $200K | USD | $999 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) One-phase | $5K | USD | $70 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) One-phase | $10K | USD | $135 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) One-phase | $25K | USD | $250 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) One-phase | $50K | USD | $400 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) One-phase | $100K | USD | $650 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Standard) One-phase | $200K | USD | $1,210 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) Two-phase | $5K | USD | $45 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) Two-phase | $10K | USD | $89 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) Two-phase | $25K | USD | $189 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) Two-phase | $50K | USD | $310 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) Two-phase | $100K | USD | $450 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) Two-phase | $200K | USD | $999 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) One-phase | $5K | USD | $70 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) One-phase | $10K | USD | $135 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) One-phase | $25K | USD | $250 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) One-phase | $50K | USD | $400 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) One-phase | $100K | USD | $650 | - | - | No code required — discount via link | One-Time Payment |
+| SkillCheck (Expedited) One-phase | $200K | USD | $1,210 | - | - | No code required — discount via link | One-Time Payment |
+| Direct Funding | $5K | USD | $198 | - | - | No code required — discount via link | One-Time Payment |
+| Direct Funding | $10K | USD | $398 | - | - | No code required — discount via link | One-Time Payment |
+| Direct Funding | $25K | USD | $798 | - | - | No code required — discount via link | One-Time Payment |
+| Direct Funding | $50K | USD | $1,198 | - | - | No code required — discount via link | One-Time Payment |
 
 ### WFunded evaluation rules by program
 
 - **SkillCheck (Standard) Two-phase (e.g. $5K)**
-  - Phase 1: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (Balance-Based) · Min Trading Days: 5 days · Leverage: 1:100
-  - Phase 2: Profit Target: 10% · Daily Drawdown: 5% (Balance-Based) · Max Drawdown: 10% (Balance-Based) · Min Trading Days: 5 days
-  - Performance Rules: Daily Drawdown: 5% (Balance-Based) · Max Drawdown: 10% (Balance-Based) · Profit Split: 80% (70% first withdrawal) · First Payout: Monthly, then bi-weekly
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 10% · Daily Drawdown: None · Max Drawdown: 5% (Balance-Based) (Not Published) · Profit Split: 80% (70% first withdrawal) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Conditional — Inconsistency rule applies; no % published. Phase 2/Live: 5% daily, 10% max. · Max Leverage: 1:100 · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Reset Policy: Reset fee discount for SkillCheck; no refund for reset · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Refunded in full with first payout/withdrawal) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Live: 5% daily / 10% max, balance-based; funded SL mandatory) · Funded Consistency: Conditional — Inconsistency rule applies; no % published · Max Capital Allocation: $500,000 (Up to $500K after scaling; min withdrawal $100) · Scaling Plan: 20% realised profit in 3 months; scale up to $500K max · First Payout Wait: 30 days · Payout Cycle: Bi-weekly — First payout monthly, then bi-weekly; min $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed; funded traders must use stop loss · Expert Advisors (EAs): Conditional — Allowed except HFT, grid/martingale, arbitrage, tick scalping · Copy Trading: Prohibited — Copy trading prohibited · Weekend Holding: Conditional — Allowed; funded traders must use stop loss · Overnight Holding: Not Published · Scalping: Not Published — Tick-scalping EAs prohibited · Hedging: Prohibited — Hedging across multiple accounts not allowed · Martingale / Grid: Prohibited — Grid/martingale EAs prohibited
 - **SkillCheck (Standard) One-phase (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (Balance-Based) · Max Drawdown: 6% (Balance-Based) · Min Trading Days: 5 days · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 4% (Balance-Based) · Max Drawdown: 6% (Balance-Based) · Profit Split: 80% (70% first withdrawal) · First Payout: Monthly, then bi-weekly
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (Balance-Based) · Max Drawdown: 6% (Balance-Based) (Not Published) · Profit Split: 80% (70% first withdrawal) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Conditional — Inconsistency rule applies; no % published · Max Leverage: 1:100 · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Reset Policy: Reset fee discount for SkillCheck; no refund for reset · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Refunded in full with first payout/withdrawal) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Live: 4% daily / 6% max, balance-based; funded SL mandatory) · Funded Consistency: Conditional — Inconsistency rule applies; no % published · Max Capital Allocation: $500,000 (Up to $500K after scaling; min withdrawal $100) · Scaling Plan: 20% realised profit in 3 months; scale up to $500K max · First Payout Wait: 30 days · Payout Cycle: Bi-weekly — First payout monthly, then bi-weekly; min $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed; funded traders must use stop loss · Expert Advisors (EAs): Conditional — Allowed except HFT, grid/martingale, arbitrage, tick scalping · Copy Trading: Prohibited — Copy trading prohibited · Weekend Holding: Conditional — Allowed; funded traders must use stop loss · Overnight Holding: Not Published · Scalping: Not Published — Tick-scalping EAs prohibited · Hedging: Prohibited — Hedging across multiple accounts not allowed · Martingale / Grid: Prohibited — Grid/martingale EAs prohibited
 - **SkillCheck (Expedited) Two-phase (e.g. $5K)**
-  - Phase 1: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (Balance-Based) · Min Trading Days: 5 days · Leverage: 1:100
-  - Phase 2: Profit Target: 10% · Daily Drawdown: 5% (Balance-Based) · Max Drawdown: 10% (Balance-Based) · Min Trading Days: 5 days
-  - Performance Rules: Daily Drawdown: 5% (Balance-Based) · Max Drawdown: 10% (Balance-Based) · Profit Split: 80% (70% first withdrawal) · First Payout: Monthly, then bi-weekly
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 10% · Daily Drawdown: None · Max Drawdown: 5% (Balance-Based) (Not Published) · Profit Split: 80% (70% first withdrawal) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Conditional — Inconsistency rule applies; no % published. Phase 2/Live: 5% daily, 10% max. · Max Leverage: 1:100 · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Reset Policy: Reset fee discount for SkillCheck; no refund for reset · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Refunded in full with first payout/withdrawal) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Live: 5% daily / 10% max, balance-based; funded SL mandatory) · Funded Consistency: Conditional — Inconsistency rule applies; no % published · Max Capital Allocation: $500,000 (Up to $500K after scaling; min withdrawal $100) · Scaling Plan: 20% realised profit in 3 months; scale up to $500K max · First Payout Wait: 30 days · Payout Cycle: Bi-weekly — First payout monthly, then bi-weekly; min $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed; funded traders must use stop loss · Expert Advisors (EAs): Conditional — Allowed except HFT, grid/martingale, arbitrage, tick scalping · Copy Trading: Prohibited — Copy trading prohibited · Weekend Holding: Conditional — Allowed; funded traders must use stop loss · Overnight Holding: Not Published · Scalping: Not Published — Tick-scalping EAs prohibited · Hedging: Prohibited — Hedging across multiple accounts not allowed · Martingale / Grid: Prohibited — Grid/martingale EAs prohibited
 - **SkillCheck (Expedited) One-phase (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (Balance-Based) · Max Drawdown: 6% (Balance-Based) · Min Trading Days: 5 days · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 4% (Balance-Based) · Max Drawdown: 6% (Balance-Based) · Profit Split: 80% (70% first withdrawal) · First Payout: Monthly, then bi-weekly
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (Balance-Based) · Max Drawdown: 6% (Balance-Based) (Not Published) · Profit Split: 80% (70% first withdrawal) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Conditional — Inconsistency rule applies; no % published · Max Leverage: 1:100 · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Reset Policy: Reset fee discount for SkillCheck; no refund for reset · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Refunded in full with first payout/withdrawal) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Live: 4% daily / 6% max, balance-based; funded SL mandatory) · Funded Consistency: Conditional — Inconsistency rule applies; no % published · Max Capital Allocation: $500,000 (Up to $500K after scaling; min withdrawal $100) · Scaling Plan: 20% realised profit in 3 months; scale up to $500K max · First Payout Wait: 30 days · Payout Cycle: Bi-weekly — First payout monthly, then bi-weekly; min $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed; funded traders must use stop loss · Expert Advisors (EAs): Conditional — Allowed except HFT, grid/martingale, arbitrage, tick scalping · Copy Trading: Prohibited — Copy trading prohibited · Weekend Holding: Conditional — Allowed; funded traders must use stop loss · Overnight Holding: Not Published · Scalping: Not Published — Tick-scalping EAs prohibited · Hedging: Prohibited — Hedging across multiple accounts not allowed · Martingale / Grid: Prohibited — Grid/martingale EAs prohibited
 - **Direct Funding (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% (Fixed) · Max Drawdown: 5% (Trailing Until Initial) · Min Trading Days: 5 days · Profit Split: 80% (70% first withdrawal) · First Payout: Monthly, then bi-weekly · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Direct Funding) · Daily Drawdown: 3% · Max Drawdown: 5% trailing until initial balance (Locks at Starting Balance) · Profit Split: 80% (70% first withdrawal) · Min Trading Days: 5 days · Time Limit: 14 days inactivity limit · Eval Consistency: Conditional — Inconsistency rule applies; no % published · Max Leverage: 1:50 · Max Contracts: N/A (Forex/CFD) · Activation Fee: Free ($0) · Reset Policy: Reset discount stated for SkillCheck programs · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (3% daily / 5% max trailing until initial balance; funded SL mandatory) · Funded Consistency: Conditional — Inconsistency rule applies; no % published · Max Capital Allocation: $50,000 (Largest Direct Funding size $50K; min withdrawal $100) · Scaling Plan: Not Published (Scaling plan described for live-funded SkillCheck; Direct not specified) · First Payout Wait: 30 days · Payout Cycle: Bi-weekly — First payout monthly, then bi-weekly; min $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Allowed; funded traders must use stop loss · Expert Advisors (EAs): Conditional — Allowed except HFT, grid/martingale, arbitrage, tick scalping · Copy Trading: Prohibited — Copy trading prohibited · Weekend Holding: Conditional — Allowed; funded traders must use stop loss · Overnight Holding: Not Published · Scalping: Not Published — Tick-scalping EAs prohibited · Hedging: Prohibited — Hedging across multiple accounts not allowed · Martingale / Grid: Prohibited — Grid/martingale EAs prohibited
 
 ## WFunded active promotions & deal ledger
 

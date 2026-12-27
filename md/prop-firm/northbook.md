@@ -7,7 +7,7 @@ Northbook is a proprietary trading firm offering funded trader evaluation progra
 - Prop firm: Northbook
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/northbook
-- Deal last verified: 2026-12-25
+- Deal last verified: 2026-12-27
 - Official web: northbook.xyz
 - Firm overview page: https://propfirmdiscount.com/prop-firm/northbook/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/northbook/ (markdown: https://propfirmdiscount.com/deals/northbook/md)
@@ -37,4 +37,5 @@ Northbook is a proprietary trading firm offering funded trader evaluation progra
 
 ## Northbook active promotions & deal ledger
 
-- Full Northbook campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/northbook/ (markdown mirror: https://propfirmdiscount.com/deals/northbook/md)
+- Latest live campaign: [Northbook Prime Christmas 20% Off, 8% Drawdown](https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/) — 20% Off (ends: 2026-12-28 15:00)
+- Full Northbook campaign history (2 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/northbook/ (markdown mirror: https://propfirmdiscount.com/deals/northbook/md)

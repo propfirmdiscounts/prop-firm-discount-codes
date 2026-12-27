@@ -49,38 +49,43 @@ Compare every Boxcar Trading challenge side by side — regular and discounted c
 
 The pricing table covers 16 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| BoxcarPrime | $25K | $116 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
-| BoxcarPrime | $50K | $180 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
-| BoxcarPrime | $100K | $272 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
-| BoxcarPrime | $150K | $365 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
-| BoxcarFlex | $25K | $76 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
-| BoxcarFlex | $50K | $127 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
-| BoxcarFlex | $100K | $215 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
-| BoxcarFlex | $150K | $323 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
-| BoxcarPayout | $25K | $86 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
-| BoxcarPayout | $50K | $122 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
-| BoxcarPayout | $100K | $200 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
-| BoxcarPayout | $150K | $286 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
-| BoxcarFunded | $25K | $329 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
-| BoxcarFunded | $50K | $515 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
-| BoxcarFunded | $100K | $700 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
-| BoxcarFunded | $150K | $836 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| BoxcarPrime | $25K | USD | $116 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
+| BoxcarPrime | $50K | USD | $180 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
+| BoxcarPrime | $100K | USD | $272 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
+| BoxcarPrime | $150K | USD | $365 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit (official default) |
+| BoxcarFlex | $25K | USD | $76 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
+| BoxcarFlex | $50K | USD | $127 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
+| BoxcarFlex | $100K | USD | $215 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
+| BoxcarFlex | $150K | USD | $323 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; with Daily Loss Limit and 40% consistency (official defaults) |
+| BoxcarPayout | $25K | USD | $86 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
+| BoxcarPayout | $50K | USD | $122 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
+| BoxcarPayout | $100K | USD | $200 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
+| BoxcarPayout | $150K | USD | $286 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee; Daily Loss Limit, Eval EOD/Funded Intraday, 40% consistency (official defaults) |
+| BoxcarFunded | $25K | USD | $329 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
+| BoxcarFunded | $50K | USD | $515 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
+| BoxcarFunded | $100K | USD | $700 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
+| BoxcarFunded | $150K | USD | $836 | - | - | No code required — discount via link | One-Time Payment; No Activation Fee |
 
 ### Boxcar Trading evaluation rules by program
 
 - **BoxcarPrime (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,250 · Max Drawdown: $1,000 (EOD) · Daily Drawdown: $600 · Consistency: None · Min Trading Days: 1
-  - Performance Rules: Max Drawdown: $1,000 (EOD) · Daily Drawdown: $600 · Consistency: 40% · Profit Split: 90% · First Payout: After 3 days ($250 cycle goal) · Payout Cap: $1,000 first / $1,500 later
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Eval Consistency: No · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $81 — Reset = lower of original amount paid or current ONTRACK price; max 2 per account · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees generally non-refundable; unused evaluation may be considered at Boxcar's discretion) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Scaling Plan: No · First Payout Wait: 3 days · Payout Cycle: On-demand — After reaching the 40% consistency cycle profit goal; request anytime · Payout Buffer: Retain $26,100 / $52,100 / $103,100 / $154,600 by size · Payout Cap: $1,000 first / $1,500 later
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **BoxcarFlex (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,250 · Max Drawdown: $1,000 (EOD) · Daily Drawdown: $600 · Consistency: 40%
-  - Performance Rules: Max Drawdown: $1,000 (EOD) · Daily Drawdown: $600 · Consistency: None · Profit Split: 90% · First Payout: After 5 qualifying days ($100+ each) · Payout Cap: $1,000 (50% of profit)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 0 (None) · Eval Consistency: Yes (40% max/day) · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $45 — Reset = lower of original amount paid or current ONTRACK price; max 2 per account · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees generally non-refundable; unused evaluation may be considered at Boxcar's discretion) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: No · First Payout Wait: 5 days · Payout Cycle: On-demand — After 5 profitable days (+0.5% of account size/day) · Payout Buffer: None · Payout Cap: 50%
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **BoxcarPayout (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,250 · Max Drawdown: $1,000 (EOD) · Daily Drawdown: $600 · Consistency: 40%
-  - Performance Rules: Max Drawdown: $1,000 (Intraday) · Daily Drawdown: $600 · Consistency: None · Profit Split: 90% · First Payout: Daily (buffer retained) · Payout Cap: None
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Eval Consistency: Yes (40% max/day) · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $60 — Reset = lower of original amount paid or current ONTRACK price; max 2 per account · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees generally non-refundable; unused evaluation may be considered at Boxcar's discretion) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Daily: See per-size Daily Loss Limit · Max: See per-size Max Loss Limit · Intraday Trailing · Funded: Intraday trailing drawdown (evaluation: EOD) · Funded Consistency: Yes (40% max/day) · Scaling Plan: No · First Payout Wait: 3 days · Payout Cycle: On-demand — After reaching cycle profit goal; 40% consistency implies at least 3 profitable days · Payout Buffer: None · Payout Cap: $1,000 (first 5 payouts)
+  - Trading Rules: News Trading: Conditional (±2m window) — Evaluation: allowed. Funded: no new positions within 2 min before/after high-impact news · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **BoxcarFunded (e.g. $25K)**
-  - Performance Rules: Max Drawdown: $1,000 (EOD) · Daily Drawdown: None · Consistency: 20% · Profit Split: 90% · First Payout: After $1,500 first-cycle goal · Payout Cap: $1,000 (payouts 1-3) / $1,500 (payout 4+)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Instant Funded) · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 0 (None) · Eval Consistency: No · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $230 — Reset = lower of original amount paid or current ONTRACK price; max 2 per account · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees generally non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Scaling Plan: No · First Payout Wait: 5 days · Payout Cycle: On-demand — After 5 profitable days · Payout Buffer: None · Payout Cap: $1,000 (payouts 1-3) / $1,500 (payout 4+)
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Boxcar Trading active promotions & deal ledger
 

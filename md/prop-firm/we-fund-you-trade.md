@@ -42,19 +42,19 @@ Compare every We Fund You Trade challenge side by side — regular and discounte
 
 The pricing table covers 4 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2-Step Challenge | $25K | $197 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
-| 2-Step Challenge | $50K | $297 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
-| 2-Step Challenge | $100K | $577 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
-| 2-Step Challenge | $200K | $997 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2-Step Challenge | $25K | USD | $197 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
+| 2-Step Challenge | $50K | USD | $297 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
+| 2-Step Challenge | $100K | USD | $577 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
+| 2-Step Challenge | $200K | USD | $997 | - | - | No code required — discount via link | One-Time Payment, No Activation Fee |
 
 ### We Fund You Trade evaluation rules by program
 
 - **2-Step Challenge (e.g. $25K)**
-  - Phase 1: Profit Target: $2,500 (10%) · Daily Drawdown: $1,250 (5%, based on previous day's closing equity) · Max Drawdown: $2,500 (10%, trailing) · Min Trading Days: 5 days · Consistency: Smallest trade at least 35% of largest trade · Leverage: 1:100
-  - Phase 2: Profit Target: $1,250 (5%) · Daily Drawdown: $1,250 (5%, based on previous day's closing equity) · Max Drawdown: $2,500 (10%, trailing) · Min Trading Days: 5 days · Consistency: Smallest trade at least 35% of largest trade · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: $1,250 (5%, based on previous day's closing equity) · Max Drawdown: $2,500 (10%, trailing) · Consistency: Smallest trade at least 35% of largest trade · Profit Split: 70% (first 3 payouts), then 85% · First Payout: Bi-monthly (twice per month) · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: 80% (first 3 payouts), then 85% · Min Trading Days: 5 days each phase · Time Limit: Unlimited · Eval Consistency: Yes (35% max/day) — Trade-size: smallest trade at least 35% of largest per stage; daily loss 5% of prior-day closing equity · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Challenge fee refunded on first profit withdrawal) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (35% max/day) — Trade-size consistency: smallest trade at least 35% of largest trade per stage · Max Capital Allocation: $600,000 (Max $600,000 across max 3 funded accounts) · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Twice per month — Bank wire; all trades closed. First withdrawal = challenge fee refund; subsequent min $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed — No restrictions around news / high-impact releases · Expert Advisors (EAs): Prohibited — EAs not allowed · Copy Trading: Prohibited — Copy trading to pass evaluation prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Minimum trade duration 3 minutes · Hedging: Conditional — Same-account long/short allowed; opposite positions across accounts prohibited · Martingale / Grid: Conditional — Grid / group hedging prohibited; martingale not published
 
 ## We Fund You Trade active promotions & deal ledger
 

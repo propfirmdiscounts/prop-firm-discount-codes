@@ -42,20 +42,20 @@ Compare every Lumen Futures challenge side by side — regular and discounted ch
 
 The pricing table covers 12 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Classic | $25K | $223 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Classic | $50K | $373 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Classic | $100K | $548 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Classic | $150K | $723 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Horizon | $25K | $198 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Horizon | $50K | $323 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Horizon | $100K | $498 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Horizon | $150K | $673 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
-| Zenith | $25K | $573 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
-| Zenith | $50K | $898 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
-| Zenith | $100K | $1,223 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
-| Zenith | $150K | $1,448 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Classic | $25K | USD | $223 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Classic | $50K | USD | $373 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Classic | $100K | USD | $548 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Classic | $150K | USD | $723 | - | - | No code required — discount via link | Classic · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $25K | USD | $198 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $50K | USD | $323 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $100K | USD | $498 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Horizon | $150K | USD | $673 | - | - | No code required — discount via link | Horizon · One-Step Evaluation · One-Time Payment · No Activation Fee |
+| Zenith | $25K | USD | $573 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
+| Zenith | $50K | USD | $898 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
+| Zenith | $100K | USD | $1,223 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
+| Zenith | $150K | USD | $1,448 | - | - | No code required — discount via link | Zenith · Instant Funding · One-Time Payment · No Activation Fee |
 
 ### Lumen Futures evaluation rules by program
 

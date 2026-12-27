@@ -42,23 +42,23 @@ Compare every The Upside Funding challenge side by side — regular and discount
 
 The pricing table covers 15 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2-Step Evaluation | $5K | $39 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 2-Step Evaluation | $10K | $79 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 2-Step Evaluation | $25K | $149 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 2-Step Evaluation | $50K | $279 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 2-Step Evaluation | $100K | $529 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 2-Step Evaluation | $200K | $999 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 1-Step Evaluation | $5K | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 1-Step Evaluation | $10K | $89 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 1-Step Evaluation | $25K | $179 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 1-Step Evaluation | $50K | $359 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| 1-Step Evaluation | $100K | $699 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
-| Instant Funding | $5K | $179 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
-| Instant Funding | $10K | $299 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
-| Instant Funding | $25K | $649 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
-| Instant Funding | $50K | $1,099 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2-Step Evaluation | $5K | USD | $39 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 2-Step Evaluation | $10K | USD | $79 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 2-Step Evaluation | $25K | USD | $149 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 2-Step Evaluation | $50K | USD | $279 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 2-Step Evaluation | $100K | USD | $529 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 2-Step Evaluation | $200K | USD | $999 | - | - | No code required — discount via link | 2-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 1-Step Evaluation | $5K | USD | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 1-Step Evaluation | $10K | USD | $89 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 1-Step Evaluation | $25K | USD | $179 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 1-Step Evaluation | $50K | USD | $359 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| 1-Step Evaluation | $100K | USD | $699 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment · 85% profit split (95% add-on available) |
+| Instant Funding | $5K | USD | $179 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
+| Instant Funding | $10K | USD | $299 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
+| Instant Funding | $25K | USD | $649 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
+| Instant Funding | $50K | USD | $1,099 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · 45% first payout, then 85% profit split (95% add-on available) |
 
 ### The Upside Funding evaluation rules by program
 

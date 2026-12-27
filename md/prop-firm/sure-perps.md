@@ -51,20 +51,20 @@ Compare every Sure Perps challenge side by side — regular and discounted check
 
 The pricing table covers 12 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Custom 1-Step | $1K | $22 | $19.80 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
-| Custom 1-Step | $2.5K | $55 | $49.50 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
-| Custom 1-Step | $5K | $90 | $81 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
-| Custom 1-Step | $10K | $180 | $162 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
-| Custom 1-Step | $25K | $430 | $387 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
-| Custom 1-Step | $50K | $850 | $765 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
-| Instant | $0.5K | $11 | $9.90 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
-| Instant | $1K | $40 | $36 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
-| Instant | $5K | $200 | $180 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
-| Instant | $10K | $400 | $360 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
-| Instant | $25K | $1,000 | $900 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
-| Instant | $50K | $2,000 | $1,800 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Custom 1-Step | $1K | USD | $22 | $19.80 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
+| Custom 1-Step | $2.5K | USD | $55 | $49.50 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
+| Custom 1-Step | $5K | USD | $90 | $81 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
+| Custom 1-Step | $10K | USD | $180 | $162 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
+| Custom 1-Step | $25K | USD | $430 | $387 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
+| Custom 1-Step | $50K | USD | $850 | $765 | 10% off | No code required — discount via link | Custom 1-Step evaluation · Default variant · Default variant |
+| Instant | $0.5K | USD | $11 | $9.90 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
+| Instant | $1K | USD | $40 | $36 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
+| Instant | $5K | USD | $200 | $180 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
+| Instant | $10K | USD | $400 | $360 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
+| Instant | $25K | USD | $1,000 | $900 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
+| Instant | $50K | USD | $2,000 | $1,800 | 10% off | No code required — discount via link | Instant funded · Default variant · Default variant |
 
 ### Sure Perps evaluation rules by program
 

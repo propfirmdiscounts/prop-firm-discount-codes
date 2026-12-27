@@ -42,31 +42,34 @@ Compare every Vest Markets challenge side by side — regular and discounted che
 
 The pricing table covers 15 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant Accounts | $0.5K | $10 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Instant Accounts | $1K | $40 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Instant Accounts | $2.5K | $100 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Instant Accounts | $5K | $200 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Instant Accounts | $10K | $400 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Instant Accounts | $25K | $1,000 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Instant Accounts | $50K | $2,000 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Instant Accounts | $100K | $4,000 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
-| Evaluation Accounts | $1K | $22 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · One-Time Payment |
-| Evaluation Accounts | $2.5K | $55 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · One-Time Payment |
-| Evaluation Accounts | $5K | $90 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Silver. One-Time Payment |
-| Evaluation Accounts | $10K | $180 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Gold. One-Time Payment |
-| Evaluation Accounts | $25K | $430 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Platinum. One-Time Payment |
-| Evaluation Accounts | $50K | $850 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Emerald. One-Time Payment |
-| Evaluation Accounts | $100K | $1,790 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant Accounts | $0.5K | USD | $10 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Instant Accounts | $1K | USD | $40 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Instant Accounts | $2.5K | USD | $100 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Instant Accounts | $5K | USD | $200 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Instant Accounts | $10K | USD | $400 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Instant Accounts | $25K | USD | $1,000 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Instant Accounts | $50K | USD | $2,000 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Instant Accounts | $100K | USD | $4,000 | - | - | No code required — discount via link | One-Time Payment. Default variant: 4% max drawdown (2% on $500), 95% profit split, no daily loss limit. · One-Time Payment |
+| Evaluation Accounts | $1K | USD | $22 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · One-Time Payment |
+| Evaluation Accounts | $2.5K | USD | $55 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · One-Time Payment |
+| Evaluation Accounts | $5K | USD | $90 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Silver. One-Time Payment |
+| Evaluation Accounts | $10K | USD | $180 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Gold. One-Time Payment |
+| Evaluation Accounts | $25K | USD | $430 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Platinum. One-Time Payment |
+| Evaluation Accounts | $50K | USD | $850 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · Emerald. One-Time Payment |
+| Evaluation Accounts | $100K | USD | $1,790 | - | - | No code required — discount via link | One-Time Payment. 1-Step evaluation, default variant: 10% profit target, 6% max drawdown, 80% profit split, no daily loss limit. · One-Time Payment |
 
 ### Vest Markets evaluation rules by program
 
 - **Instant Accounts (e.g. $0.5K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $10 (2%, static) · Min Trading Days: None · Consistency: None · Profit Split: 95% · First Payout: On-demand (processed within 24 hours) · Payout Cap: None · Leverage: Up to 100x (market-dependent)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 4% (2% on $500) (Static) · Profit Split: 95% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 100x (market-dependent) · Max Contracts: N/A (Perps) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Up to 10 accounts; $500K total allocation) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Anytime; $1 minimum; processed within 24 hours · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited — API trading not available · Copy Trading: Not Published — Cross-account trading allowed; copy trading not published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Allowed — Opposite positions allowed · Martingale / Grid: Not Published
 - **Evaluation Accounts (e.g. $1K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: None · Max Drawdown: $60 (6%, static) · Min Trading Days: None · Consistency: None · Leverage: Up to 100x (market-dependent)
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $60 (6%, static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On-demand (processed within 24 hours) · Payout Cap: None · Leverage: Up to 100x (market-dependent)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 100x (market-dependent) · Max Contracts: N/A (Perps) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Up to 10 accounts; $500K total allocation) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Anytime; $1 minimum; processed within 24 hours · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited — API trading not available · Copy Trading: Not Published — Cross-account trading allowed; copy trading not published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Allowed — Opposite positions allowed · Martingale / Grid: Not Published
 
 ## Vest Markets active promotions & deal ledger
 

@@ -42,51 +42,57 @@ Compare every MyPropCapital challenge side by side — regular and discounted ch
 
 The pricing table covers 26 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Prestige 1-Step | $1K | $19 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige 1-Step | $3K | $55 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige 1-Step | $5K | $87 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige 1-Step | $10K | $176 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige 1-Step | $25K | $421 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige 1-Step | $50K | $839 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige Instant | $1K | $39 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige Instant | $3K | $125 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige Instant | $5K | $200 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige Instant | $10K | $400 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige Instant | $25K | $1,000 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige Instant | $50K | $2,000 | - | - | No code required — discount via link | One-Time Payment |
-| Prestige Build your own | $1K | $19 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
-| Prestige Build your own | $3K | $55 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
-| Prestige Build your own | $5K | $87 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
-| Prestige Build your own | $10K | $176 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
-| Prestige Build your own | $25K | $421 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
-| Prestige Build your own | $50K | $839 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
-| Premium 1 Step Classic | $5K | $48 | - | - | No code required — discount via link | One-Time Payment |
-| Premium 1 Step Classic | $10K | $95 | - | - | No code required — discount via link | One-Time Payment |
-| Premium 1 Step Classic | $25K | $237 | - | - | No code required — discount via link | One-Time Payment |
-| Premium 1 Step Classic | $50K | $473 | - | - | No code required — discount via link | One-Time Payment |
-| Premium 1 Step Turbo | $5K | $34 | - | - | No code required — discount via link | One-Time Payment |
-| Premium 1 Step Turbo | $10K | $67 | - | - | No code required — discount via link | One-Time Payment |
-| Premium 1 Step Turbo | $25K | $174 | - | - | No code required — discount via link | One-Time Payment |
-| Premium 1 Step Turbo | $50K | $320 | - | - | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Prestige 1-Step | $1K | USD | $19 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige 1-Step | $3K | USD | $55 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige 1-Step | $5K | USD | $87 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige 1-Step | $10K | USD | $176 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige 1-Step | $25K | USD | $421 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige 1-Step | $50K | USD | $839 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige Instant | $1K | USD | $39 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige Instant | $3K | USD | $125 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige Instant | $5K | USD | $200 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige Instant | $10K | USD | $400 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige Instant | $25K | USD | $1,000 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige Instant | $50K | USD | $2,000 | - | - | No code required — discount via link | One-Time Payment |
+| Prestige Build your own | $1K | USD | $19 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
+| Prestige Build your own | $3K | USD | $55 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
+| Prestige Build your own | $5K | USD | $87 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
+| Prestige Build your own | $10K | USD | $176 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
+| Prestige Build your own | $25K | USD | $421 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
+| Prestige Build your own | $50K | USD | $839 | - | - | No code required — discount via link | One-Time Payment. Priced at the official default Build your own settings: 10% profit target, 6% max loss, 80% reward. |
+| Premium 1 Step Classic | $5K | USD | $48 | - | - | No code required — discount via link | One-Time Payment |
+| Premium 1 Step Classic | $10K | USD | $95 | - | - | No code required — discount via link | One-Time Payment |
+| Premium 1 Step Classic | $25K | USD | $237 | - | - | No code required — discount via link | One-Time Payment |
+| Premium 1 Step Classic | $50K | USD | $473 | - | - | No code required — discount via link | One-Time Payment |
+| Premium 1 Step Turbo | $5K | USD | $34 | - | - | No code required — discount via link | One-Time Payment |
+| Premium 1 Step Turbo | $10K | USD | $67 | - | - | No code required — discount via link | One-Time Payment |
+| Premium 1 Step Turbo | $25K | USD | $174 | - | - | No code required — discount via link | One-Time Payment |
+| Premium 1 Step Turbo | $50K | USD | $320 | - | - | No code required — discount via link | One-Time Payment |
 
 ### MyPropCapital evaluation rules by program
 
 - **Prestige 1-Step (e.g. $1K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Leverage: 1:10
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 6% (static) · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 1:10
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:25 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund within 14 days if no trade placed; non-refundable after first trade) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 (Up to $100K Skilled Trader accounts per person; max account $50K) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Prestige Instant (e.g. $1K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 4% (static) · Consistency: None · Profit Split: 95% · First Payout: Any time · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 4% (Static) · Profit Split: 95% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund within 14 days if no trade placed; non-refundable after first trade) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 (Up to $100K Skilled Trader accounts per person; max account $50K) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Prestige Build your own (e.g. $1K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Leverage: 1:10
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 6% (static) · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 1:10
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:25 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund within 14 days if no trade placed; non-refundable after first trade) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 (Up to $100K Skilled Trader accounts per person; max account $50K) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Premium 1 Step Classic (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 2% (balance-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Leverage: 1:10
-  - Performance Rules: Daily Drawdown: 2% (balance-based) · Max Drawdown: 6% (static) · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 1:10
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 2% (balance-based) · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:25 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund within 14 days if no trade placed; non-refundable after first trade) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 (Up to $100K Skilled Trader accounts per person; max account $50K) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Premium 1 Step Turbo (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: None · Max Drawdown: 3% (static) · Min Trading Days: None · Consistency: None · Leverage: 1:10
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 3% (static) · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 1:10
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: None · Max Drawdown: 3% (static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:25 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund within 14 days if no trade placed; non-refundable after first trade) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 (Up to $100K Skilled Trader accounts per person; max account $50K) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional — News lock: no new trades 15 min before to 10 min after NFP/CPI/FOMC · Expert Advisors (EAs): Prohibited · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 
 ## MyPropCapital active promotions & deal ledger
 

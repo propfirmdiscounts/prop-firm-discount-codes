@@ -45,75 +45,77 @@ Compare every PropShopTrader challenge side by side — regular and discounted c
 
 The pricing table covers 39 account options across Futures, Stocks, Forex/CFD and Predictions markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Futures | Pro | $25K | $109 | $54.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Pro | $50K | $169 | $84.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Pro | $100K | $269 | $134.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Pro | $150K | $365 | $182.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $25K | $79 | $39.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $50K | $139 | $69.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $100K | $259 | $129.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $150K | $375 | $187.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $25K | $329 | $164.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $50K | $515 | $257.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $100K | $700 | $350 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $150K | $836 | $418 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Stocks | Equities One-step Assessment | $25K | $215 | $107.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Stocks | Equities One-step Assessment | $50K | $429 | $214.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Stocks | Equities One-step Assessment | $100K | $859 | $429.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Stocks | Equities One-step Assessment | $150K | $1,429 | $714.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $5K | $74 | $37 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $10K | $128 | $64 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $25K | $289 | $144.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $50K | $559 | $279.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $100K | $1,096 | $548 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $5K | $40 | $20 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $10K | $75 | $37.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $25K | $180 | $90 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $50K | $325 | $162.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $100K | $645 | $322.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $5K | $290 | $145 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $10K | $575 | $287.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $25K | $1,610 | $805 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $50K | $3,575 | $1,787.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $100K | $7,145 | $3,572.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $5K | $175 | $87.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $10K | $345 | $172.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $25K | $965 | $482.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $50K | $2,145 | $1,072.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $100K | $4,290 | $2,145 | 50% off | No code required — discount via link | One-Time Payment. |
-| Predictions | Prediction Markets One Step | $5K | $95 | $47.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
-| Predictions | Prediction Markets One Step | $10K | $189 | $94.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
-| Predictions | Prediction Markets One Step | $25K | $499 | $249.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Futures | Pro | $25K | USD | $109 | $54.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Pro | $50K | USD | $169 | $84.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Pro | $100K | USD | $269 | $134.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Pro | $150K | USD | $365 | $182.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $25K | USD | $89 | $44.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $50K | USD | $139 | $69.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $100K | USD | $259 | $129.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $150K | USD | $375 | $187.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $25K | USD | $335 | $167.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $50K | USD | $515 | $257.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $100K | USD | $700 | $350 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $150K | USD | $836 | $418 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Stocks | Equities One-step Assessment | $25K | USD | $215 | $107.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Stocks | Equities One-step Assessment | $50K | USD | $429 | $214.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Stocks | Equities One-step Assessment | $100K | USD | $859 | $429.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Stocks | Equities One-step Assessment | $150K | USD | $1,429 | $714.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $5K | USD | $74 | $37 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $10K | USD | $128 | $64 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $25K | USD | $289 | $144.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $50K | USD | $559 | $279.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $100K | USD | $1,096 | $548 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $5K | USD | $40 | $20 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $10K | USD | $75 | $37.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $25K | USD | $180 | $90 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $50K | USD | $325 | $162.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $100K | USD | $645 | $322.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $5K | USD | $290 | $145 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $10K | USD | $575 | $287.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $25K | USD | $1,610 | $805 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $50K | USD | $3,575 | $1,787.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $100K | USD | $7,145 | $3,572.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $5K | USD | $175 | $87.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $10K | USD | $345 | $172.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $25K | USD | $965 | $482.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $50K | USD | $2,145 | $1,072.50 | 50% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $100K | USD | $4,290 | $2,145 | 50% off | No code required — discount via link | One-Time Payment. |
+| Predictions | Prediction Markets One Step | $5K | USD | $95 | $47.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
+| Predictions | Prediction Markets One Step | $10K | USD | $189 | $94.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
+| Predictions | Prediction Markets One Step | $25K | USD | $499 | $249.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
 
 ### PropShopTrader evaluation rules by program
 
 - **Futures — Pro (e.g. $25K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% trailing (end of day) · Min Trading Days: 1 · Consistency: None · Leverage: 1 Mini or 10 Micros
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 4% trailing (end of day) · Min Trading Days: 3 · Consistency: 40% · Profit Split: 90% · First Payout: 3 trading days · Payout Cap: $1,000 first request · Leverage: 1 Mini or 10 Micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% trailing (end of day) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Eval Consistency: No · Max Leverage: 1 Mini or 10 Micros
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Payout Cap: $1,000 first request
 - **Futures — Flex (e.g. $25K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% trailing (end of day) · Min Trading Days: 3 · Consistency: 40% · Leverage: 1 Mini or 10 Micros
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 4% trailing (end of day) · Min Trading Days: 5 · Consistency: 40% · Profit Split: 90% · First Payout: 5 trading days · Payout Cap: $1,000 first request · Leverage: 1 Mini or 10 Micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% trailing (end of day) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Eval Consistency: Yes (40% max/day) · Max Leverage: 1 Mini or 10 Micros
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Payout Cap: $1,000 first request
 - **Futures — Direct (e.g. $25K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 4% trailing (end of day) · Min Trading Days: 5 · Consistency: 40% · Profit Split: 90% · First Payout: 5 trading days · Payout Cap: $1,000 first request · Leverage: 1 Mini or 10 Micros
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: End-of-Day (EOD) · Profit Split: 90% · Min Trading Days: 5 days · Max Leverage: 1 Mini or 10 Micros
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Payout Cap: $1,000 first request
 - **Stocks — Equities One-step Assessment (e.g. $25K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 2.5% trailing (intraday) · Max Drawdown: 3% trailing · Leverage: 2:1
-  - Performance Rules: Daily Drawdown: 2.5% trailing (intraday) · Max Drawdown: 3% trailing · Min Trading Days: 3 profitable days · Consistency: 25% · Profit Split: 80% · First Payout: 14 days · Leverage: 2:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 2.5% trailing (intraday) · Max Drawdown: 3% trailing (Trailing) · Profit Split: 80% · Min Trading Days: 3 profitable days · Max Leverage: 2:1
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · First Payout Wait: 14 days
 - **Forex/CFD — CFD One Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 8% trailing (end of day) · Consistency: 40% · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 8% trailing (end of day) · Consistency: None · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 8% trailing (end of day) (End-of-Day (EOD)) · Profit Split: 80% · Eval Consistency: Yes (40% max/day) · Max Leverage: Up to 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · First Payout Wait: 14 days · Payout Cap: No cap
 - **Forex/CFD — CFD Two Step (e.g. $5K)**
-  - Phase 1: Profit Target: 5% · Daily Drawdown: 3% · Max Drawdown: 10% static · Consistency: None · Leverage: Up to 1:50
-  - Phase 2: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 10% static · Consistency: None · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 10% static · Consistency: None · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 10% · Daily Drawdown: 3% · Max Drawdown: 10% static (Static) · Profit Split: 80% · Eval Consistency: No · Max Leverage: Up to 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · First Payout Wait: 14 days · Payout Cap: No cap
 - **Forex/CFD — CFD Instant Funding (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% trailing (end of day) · Min Trading Days: None · Consistency: 20% · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: End-of-Day (EOD) · Profit Split: 80% · Min Trading Days: None (0 days) · Max Leverage: Up to 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · First Payout Wait: 14 days · Payout Cap: No cap
 - **Forex/CFD — CFD Instant Funding Lite (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% trailing (end of day) · Min Trading Days: None · Consistency: 30% · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: End-of-Day (EOD) · Profit Split: 80% · Min Trading Days: None (0 days) · Max Leverage: Up to 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · First Payout Wait: 14 days · Payout Cap: No cap
 - **Predictions — Prediction Markets One Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% trailing (equity) · Consistency: 5% · Leverage: None
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 6% trailing (equity) · Consistency: 5% · Profit Split: 80% · First Payout: 7 days · Leverage: None
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: None · Max Drawdown: 6% trailing (equity) (Trailing) · Profit Split: 80% · Eval Consistency: Yes (5% max/day) · Max Leverage: None
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (5% max/day) · First Payout Wait: 7 days
 
 ## PropShopTrader active promotions & deal ledger
 

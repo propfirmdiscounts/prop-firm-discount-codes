@@ -48,20 +48,20 @@ The Fundex discount code PFD offers 10% off eligible accounts. Compare regular a
 
 The pricing table covers 5 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2-Step Classic | $10K | $89 | $80.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
-| 2-Step Classic | $25K | $259 | $233.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
-| 2-Step Classic | $50K | $359 | $323.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
-| 2-Step Classic | $100K | $529 | $476.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
-| 2-Step Classic | $200K | $1,139 | $1,025.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2-Step Classic | $10K | USD | $89 | $80.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $25K | USD | $259 | $233.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $50K | USD | $359 | $323.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $100K | USD | $529 | $476.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
+| 2-Step Classic | $200K | USD | $1,139 | $1,025.10 | 10% off | PFD | Trading platform: Fundex Terminal, Match Trader \| One-Time Payment \| No Activation Fee · No Activation Fee |
 
 ### Fundex evaluation rules by program
 
 - **2-Step Classic (e.g. $100K)**
-  - Phase 1 Rules: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 5 · Consistency: None · Profit Split: 70% · First Payout: Instant on-demand · Payout Cap: None · Leverage: FX 1:16 \| Metals 1:4 \| BTC/ETH 1:4 \| Other Crypto 1:2
-  - Phase 2 Rules: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: 5 · Consistency: None · Profit Split: 70% · First Payout: Instant on-demand · Payout Cap: None · Leverage: FX 1:16 \| Metals 1:4 \| BTC/ETH 1:4 \| Other Crypto 1:2
-  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 70% · First Payout: Instant on-demand · Payout Cap: None · Leverage: FX 1:16 \| Metals 1:4 \| BTC/ETH 1:4 \| Other Crypto 1:2
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) (Static) · Profit Split: 70% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: FX 1:16 \| Metals 1:4 \| BTC/ETH 1:4 \| Other Crypto 1:2 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable on Passing (Full fee refund on pass) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Funded daily drawdown: None; max drawdown 10% static) · Funded Consistency: No · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Min payout $50; instant on-demand · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Fundex active promotions & deal ledger
 

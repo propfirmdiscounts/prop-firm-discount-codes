@@ -45,56 +45,58 @@ Compare every Fintokei challenge side by side — regular and discounted checkou
 
 The pricing table covers 27 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| StartTrader | $5K | $34 | $27.20 | 20% off | No code required — discount via link | One-Time Payment |
-| SwiftTrader | $5K | $44 | $35.20 | 20% off | No code required — discount via link | One-Time Payment |
-| SwiftTrader | $10K | $89 | $71.20 | 20% off | No code required — discount via link | One-Time Payment |
-| SwiftTrader | $20K | $144 | $115.20 | 20% off | No code required — discount via link | One-Time Payment |
-| SwiftTrader | $50K | $299 | $239.20 | 20% off | No code required — discount via link | One-Time Payment |
-| SwiftTrader | $100K | $499 | $399.20 | 20% off | No code required — discount via link | One-Time Payment |
-| SwiftTrader | $200K | $1,099 | $879.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader | $5K | $49 | $39.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader | $10K | $99 | $79.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader | $20K | $159 | $127.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader | $50K | $329 | $263.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader | $100K | $549 | $439.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader | $200K | $1,249 | $999.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader | $400K | $2,599 | $2,079.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Swing | $5K | $69 | $55.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Swing | $10K | $119 | $95.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Swing | $20K | $199 | $159.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Swing | $50K | $419 | $335.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Swing | $100K | $679 | $543.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Swing | $200K | $1,499 | $1,199.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Scalp | $5K | $69 | $55.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Scalp | $10K | $119 | $95.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Scalp | $20K | $199 | $159.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Scalp | $50K | $419 | $335.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Scalp | $100K | $679 | $543.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Scalp | $200K | $1,499 | $1,199.20 | 20% off | No code required — discount via link | One-Time Payment |
-| ProTrader Scalp | $400K | $3,099 | $2,479.20 | 20% off | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| StartTrader | $5K | USD | $34 | $27.20 | 20% off | No code required — discount via link | One-Time Payment |
+| SwiftTrader | $5K | USD | $44 | $35.20 | 20% off | No code required — discount via link | One-Time Payment |
+| SwiftTrader | $10K | USD | $89 | $71.20 | 20% off | No code required — discount via link | One-Time Payment |
+| SwiftTrader | $20K | USD | $144 | $115.20 | 20% off | No code required — discount via link | One-Time Payment |
+| SwiftTrader | $50K | USD | $299 | $239.20 | 20% off | No code required — discount via link | One-Time Payment |
+| SwiftTrader | $100K | USD | $499 | $399.20 | 20% off | No code required — discount via link | One-Time Payment |
+| SwiftTrader | $200K | USD | $1,099 | $879.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader | $5K | USD | $49 | $39.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader | $10K | USD | $99 | $79.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader | $20K | USD | $159 | $127.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader | $50K | USD | $329 | $263.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader | $100K | USD | $549 | $439.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader | $200K | USD | $1,249 | $999.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader | $400K | USD | $2,599 | $2,079.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Swing | $5K | USD | $69 | $55.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Swing | $10K | USD | $119 | $95.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Swing | $20K | USD | $199 | $159.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Swing | $50K | USD | $419 | $335.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Swing | $100K | USD | $679 | $543.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Swing | $200K | USD | $1,499 | $1,199.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Scalp | $5K | USD | $69 | $55.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Scalp | $10K | USD | $119 | $95.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Scalp | $20K | USD | $199 | $159.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Scalp | $50K | USD | $419 | $335.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Scalp | $100K | USD | $679 | $543.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Scalp | $200K | USD | $1,499 | $1,199.20 | 20% off | No code required — discount via link | One-Time Payment |
+| ProTrader Scalp | $400K | USD | $3,099 | $2,479.20 | 20% off | No code required — discount via link | One-Time Payment |
 
 ### Fintokei evaluation rules by program
 
 - **StartTrader (e.g. $5K)**
-  - Challenge Rules: Profit Target: 3% · Daily Drawdown: 2% (EOD equity-based) · Max Drawdown: 8% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:25
-  - Performance Rules: Daily Drawdown: 2% (EOD equity-based) · Max Drawdown: 8% (static) · Min Trading Days: 3 · Consistency: None · Profit Split: 80% · First Payout: After 3 trading days · Payout Cap: $400 total · Leverage: 1:25
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 3% · Daily Drawdown: 2% (EOD equity-based) · Max Drawdown: 8% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: 60 days (min 3 days) · Eval Consistency: No (Maximum allowed risk on open trades: -3%) · Max Leverage: 1:25 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $5,000 (Largest account $5,000) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Instant payouts; up to 2 payouts · Payout Buffer: Not Published · Payout Cap: $400 total
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 5s) prohibited · Hedging: Prohibited — Opposite trading/hedging across multiple accounts prohibited · Martingale / Grid: Not Published
 - **SwiftTrader (e.g. $5K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: 2% (EOD equity-based) · Max Drawdown: 3% (static) · Min Trading Days: 3 · Consistency: 3% daily profit cap · Leverage: 1:25
-  - Performance Rules: Daily Drawdown: 2% (EOD equity-based) · Max Drawdown: 3% (static) · Min Trading Days: 3 · Consistency: 3% daily profit cap · Profit Split: 90% · First Payout: Any time · Leverage: 1:25
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 2% (EOD equity-based) · Max Drawdown: 3% (static) (Static) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: 60 days (min 3 days) · Eval Consistency: No (Maximum allowed risk on open trades: -3%) · Max Leverage: 1:25 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $200,000 (Largest account $200,000) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Instant payouts; minimum payout +3% profit · Payout Buffer: +3% profit (minimum payout) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 5s) prohibited · Hedging: Prohibited — Opposite trading/hedging across multiple accounts prohibited · Martingale / Grid: Not Published
 - **ProTrader (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:100
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 6% · Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited (min 3 days) · Eval Consistency: No (Maximum allowed risk on open trades: -3%) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $400,000 (Largest account $400,000) · Scaling Plan: Loyalty program: virtual capital boost up to +25% after 3 consecutive payouts · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Instant payouts; minimum payout +3% profit · Payout Buffer: +3% profit (minimum payout) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 5s) prohibited · Hedging: Prohibited — Opposite trading/hedging across multiple accounts prohibited · Martingale / Grid: Not Published
 - **ProTrader Swing (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (EOD balance-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:25
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 5% (EOD balance-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:25
-  - Performance Rules: Daily Drawdown: 5% (EOD balance-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 1:25
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 6% · Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited (min 3 days) · Eval Consistency: No (Maximum allowed risk on open trades: -3%) · Max Leverage: 1:25 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $200,000 (Largest account $200,000) · Scaling Plan: Loyalty program: virtual capital boost up to +25% after 3 consecutive payouts · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Instant payouts; minimum payout +3% profit · Payout Buffer: +3% profit (minimum payout) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 5s) prohibited · Hedging: Prohibited — Opposite trading/hedging across multiple accounts prohibited · Martingale / Grid: Not Published
 - **ProTrader Scalp (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:100
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 6% · Daily Drawdown: 5% (EOD equity-based) · Max Drawdown: 10% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited (min 3 days) · Eval Consistency: No (Maximum allowed risk on open trades: -3%) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $400,000 (Largest account $400,000) · Scaling Plan: Loyalty program: virtual capital boost up to +25% after 3 consecutive payouts · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Instant payouts; minimum payout +3% profit · Payout Buffer: +3% profit (minimum payout) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 5s) prohibited · Hedging: Prohibited — Opposite trading/hedging across multiple accounts prohibited · Martingale / Grid: Not Published
 
 ## Fintokei active promotions & deal ledger
 

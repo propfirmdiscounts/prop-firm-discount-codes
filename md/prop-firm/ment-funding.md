@@ -52,37 +52,40 @@ Compare every Ment Funding challenge side by side — regular and discounted che
 
 The pricing table covers 17 account options across Forex/CFD, Futures and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
-| Forex/CFD | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
-| Forex/CFD | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
-| Forex/CFD | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
-| Forex/CFD | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
-| Forex/CFD | 1-Step Evaluation | $1M | $8,600 | $5,590 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
-| Forex/CFD | 1-Step Evaluation | $2M | $17,200 | $11,180 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
-| Futures | 1-Step Evaluation | $25K | $250 | $162.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
-| Futures | 1-Step Evaluation | $50K | $450 | $292.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
-| Futures | 1-Step Evaluation | $100K | $750 | $487.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
-| Futures | 1-Step Evaluation | $200K | $1,500 | $975 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
-| Futures | 1-Step Evaluation | $400K | $3,000 | $1,950 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
-| Stocks | 1-Step Evaluation – Trailing | $5K | $220 | $143 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
-| Stocks | 1-Step Evaluation – Trailing | $10K | $420 | $273 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
-| Stocks | 1-Step Evaluation – Trailing | $25K | $850 | $552.50 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
-| Stocks | 1-Step Evaluation – Trailing | $50K | $1,675 | $1,088.75 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
-| Stocks | 1-Step Evaluation – Trailing | $100K | $4,286 | $2,785.90 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | 1-Step Evaluation | $25K | USD | $250 | $162.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $50K | USD | $450 | $292.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $100K | USD | $750 | $487.50 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $200K | USD | $1,500 | $975 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $400K | USD | $3,000 | $1,950 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $1M | USD | $8,600 | $5,590 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Forex/CFD | 1-Step Evaluation | $2M | USD | $17,200 | $11,180 | 35% off | No code required — discount via link | Forex/CFD. Static drawdown variant; $2M tier carries a 35% consistency rule and 2.5% daily profit cap. |
+| Futures | 1-Step Evaluation | $25K | USD | $250 | $162.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $50K | USD | $450 | $292.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $100K | USD | $750 | $487.50 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $200K | USD | $1,500 | $975 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Futures | 1-Step Evaluation | $400K | USD | $3,000 | $1,950 | 35% off | No code required — discount via link | Futures. Static drawdown variant; front-month CME contracts, positions auto-close at 15:55 CST. |
+| Stocks | 1-Step Evaluation – Trailing | $5K | USD | $220 | $143 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
+| Stocks | 1-Step Evaluation – Trailing | $10K | USD | $420 | $273 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
+| Stocks | 1-Step Evaluation – Trailing | $25K | USD | $850 | $552.50 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
+| Stocks | 1-Step Evaluation – Trailing | $50K | USD | $1,675 | $1,088.75 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
+| Stocks | 1-Step Evaluation – Trailing | $100K | USD | $4,286 | $2,785.90 | 35% off | No code required — discount via link | Equities. Trailing drawdown (official default) variant. |
 
 ### Ment Funding evaluation rules by program
 
 - **Forex/CFD — 1-Step Evaluation (e.g. $25K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% (Static) · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 75% · First Payout: Any time · Payout Cap: No cap · Leverage: Up to 20:1
-  - Performance Rules: Daily Drawdown: 5% (Static) · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 75% · First Payout: Any time · Payout Cap: No cap · Leverage: Up to 20:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% (Static) · Max Drawdown: 6% (Static) (Static) · Profit Split: 75% – 90% with add-on · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Conditional (35%) — $2M tier only; none $25K-$1M · Max Leverage: Up to 20:1 (XAUUSD/indices 10:1) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Max drawdown locks at starting balance after first withdrawal) · Funded Consistency: Conditional (35%) — Only on accounts above $1M ($2M tier); none $25K-$1M · Max Capital Allocation: $5,000,000 ($2M maximum funded account directly; scaling to $5M) · Scaling Plan: Account doubles after first withdrawal, 3 months above 2% in any rolling 6 months, and 10% total profits; up to $5M · First Payout Wait: 0 days (On-demand) · Payout Cycle: 30 days — First withdrawal any time; then every 30 days · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening within 3 min before/after news · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Conditional — With checkout add-on · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Allowed — Single account only · Martingale / Grid: Allowed — Any strategy permitted
 - **Futures — 1-Step Evaluation (e.g. $25K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency: 33% · Profit Split: 75% · First Payout: Any time
-  - Performance Rules: Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency: 33% · Profit Split: 75% · First Payout: Any time
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) (Static) · Profit Split: 75% – 90% with add-on · Min Trading Days: 3 days (via 33% consistency) · Time Limit: 90 days (365-day add-on on $400K) · Eval Consistency: Yes (33% max/day) — Evaluation and before each payout · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Max drawdown locks at starting balance after first withdrawal) · Funded Consistency: Yes (33% max/day) — Before each payout · Max Capital Allocation: $5,000,000 ($400K largest listed size; scaling up to $5M) · Scaling Plan: Account doubles after first withdrawal, 3 months above 2% in any rolling 6 months, and 10% total profits; up to $5M · First Payout Wait: 0 days (On-demand) · Payout Cycle: 30 days — After profit target and 33% consistency met · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Stocks — 1-Step Evaluation – Trailing (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (Static) · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: 33% · Profit Split: 75% · First Payout: Any time
-  - Performance Rules: Daily Drawdown: 4% (Static) · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: 33% · Profit Split: 75% · First Payout: Any time
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 80% – 90% with add-on · Min Trading Days: 3 profitable days (0.5%+) · Time Limit: Unlimited · Eval Consistency: Yes (33% max/day) — Trailing variant: evaluation only · Max Leverage: 2:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (Trailing variant: no funded consistency) · Max Capital Allocation: $5,000,000 ($100K largest listed size; scaling up to $5M) · Scaling Plan: Account doubles after first withdrawal, 3 months above 2% in any rolling 6 months, and 10% total profits; up to $5M · First Payout Wait: 14 days · Payout Cycle: 14 days — After 3 profitable days (0.5%+); $100 minimum · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed — Swing program · Overnight Holding: Allowed — Swing program · Scalping: Conditional — 1-minute minimum hold · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Ment Funding active promotions & deal ledger
 

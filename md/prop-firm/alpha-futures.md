@@ -61,40 +61,52 @@ Compare every Alpha Futures challenge side by side — regular and discounted ch
 
 The pricing table covers 17 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Zero | $25K | $89 | $44.50 | 50% off | No code required — discount via link | Pass in as little as one day |
-| Zero | $50K | $169 | $84.50 | 50% off | No code required — discount via link | Pass in as little as one day |
-| Zero | $100K | $279 | $139.50 | 50% off | No code required — discount via link | Pass in as little as one day |
-| Standard | $50K | $149 | $74.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations |
-| Standard | $100K | $249 | $124.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations |
-| Standard | $150K | $349 | $174.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations |
-| Advanced | $50K | $209 | $104.50 | 50% off | No code required — discount via link | $15,000 max payout |
-| Advanced | $100K | $349 | $174.50 | 50% off | No code required — discount via link | $15,000 max payout |
-| Advanced | $150K | $489 | $244.50 | 50% off | No code required — discount via link | $15,000 max payout |
-| Direct | $25K | $349 | $174.50 | 50% off | No code required — discount via link | Skip the evaluation |
-| Direct | $50K | $519 | $259.50 | 50% off | No code required — discount via link | Skip the evaluation |
-| Direct | $100K | $689 | $344.50 | 50% off | No code required — discount via link | Skip the evaluation |
-| Direct | $150K | $859 | $429.50 | 50% off | No code required — discount via link | Skip the evaluation |
-| Alpha Daily | $50K | $329 | $164.50 | 50% off | No code required — discount via link | Daily payout requests |
-| OPS 003 Static | $5K | $70 | $35 | 50% off | No code required — discount via link | Static drawdown |
-| OPS 003 Static | $10K | $110 | $55 | 50% off | No code required — discount via link | Static drawdown |
-| OPS 003 Static | $15K | $190 | $95 | 50% off | No code required — discount via link | Static drawdown |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Zero | $25K | USD | $89 | $44.50 | 50% off | No code required — discount via link | Pass in as little as one day |
+| Zero | $50K | USD | $169 | $84.50 | 50% off | No code required — discount via link | Pass in as little as one day |
+| Zero | $100K | USD | $279 | $139.50 | 50% off | No code required — discount via link | Pass in as little as one day |
+| Standard | $50K | USD | $149 | $74.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations. Optional add-on removes the 40% consistency rule once Qualified: $50K +$70, $100K +$90, $150K +$110. |
+| Standard | $100K | USD | $249 | $124.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations. Optional add-on removes the 40% consistency rule once Qualified: $50K +$70, $100K +$90, $150K +$110. |
+| Standard | $150K | USD | $349 | $174.50 | 50% off | No code required — discount via link | No daily loss guard on evaluations. Optional add-on removes the 40% consistency rule once Qualified: $50K +$70, $100K +$90, $150K +$110. |
+| Advanced | $50K | USD | $209 | $104.50 | 50% off | No code required — discount via link | $15,000 max payout |
+| Advanced | $100K | USD | $349 | $174.50 | 50% off | No code required — discount via link | $15,000 max payout |
+| Advanced | $150K | USD | $489 | $244.50 | 50% off | No code required — discount via link | $15,000 max payout |
+| Direct | $25K | USD | $349 | $174.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Direct | $50K | USD | $519 | $259.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Direct | $100K | USD | $689 | $344.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Direct | $150K | USD | $859 | $429.50 | 50% off | No code required — discount via link | Skip the evaluation |
+| Alpha Daily | $50K | USD | $329 | $164.50 | 50% off | No code required — discount via link | Daily payout requests |
+| OPS 003 Static | $5K | USD | $70 | $35 | 50% off | No code required — discount via link | Static drawdown |
+| OPS 003 Static | $10K | USD | $110 | $55 | 50% off | No code required — discount via link | Static drawdown |
+| OPS 003 Static | $15K | USD | $190 | $95 | 50% off | No code required — discount via link | Static drawdown |
 
 ### Alpha Futures evaluation rules by program
 
 - **Zero (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 (6%) · Daily Drawdown: $500 (2%, soft Daily Loss Guard) · Max Drawdown: $1,000 (4%, EOD trailing) · Min Trading Days: 1 day · Consistency: None (evaluation) · Profit Split: 90% · First Payout: After 5 winning days of $200+ · Payout Cap: $1,000 per withdrawal · Leverage: Max 1 mini / 10 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 2% · Max Drawdown: $1,000 (4%, EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 1 mini / 10 micros · Activation Fee: Free ($0) · Reset Fee: $79 — Evaluation reset per size · Monthly Fee: $89/mo (Evaluation) · No Activation Fee: Yes · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: Not Published in price table · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (Qualified minimum: 5 winning days) · Payout Buffer: Not Published · Payout Cap: $1,000 per withdrawal
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Standard (e.g. $50K)**
-  - Challenge Rules: Profit Target: $3,000 (6%) · Daily Drawdown: None (evaluation) · Max Drawdown: $2,000 (4%, EOD trailing) · Consistency: 50% (evaluation) · Profit Split: 90% · First Payout: After 5 winning days of $200+ · Payout Cap: $3,000 per withdrawal · Leverage: Max 5 minis / 50 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None (evaluation) · Max Drawdown: $2,000 (4%, EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 2 days · Time Limit: Not Published · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Max Contracts: 5 minis / 50 micros · Activation Fee: Free ($0) · Reset Fee: $129 — Evaluation reset per size · Monthly Fee: $149/mo (Evaluation) · No Activation Fee: Yes · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) — 40% on Qualified; optional add-on removes consistency once Qualified: $50K +$70, $100K +$90, $150K +$110 · Max Capital Allocation: Not Published in price table · Scaling Plan: No · First Payout Wait: Not Published · Payout Cycle: Not Published (Qualified minimum: 5 winning days) · Payout Buffer: Not Published · Payout Cap: $3,000 per withdrawal
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Advanced (e.g. $50K)**
-  - Challenge Rules: Profit Target: $4,000 (8%) · Daily Drawdown: None · Max Drawdown: $1,750 (3.5%, EOD trailing) · Consistency: 40% (evaluation only) · Profit Split: 90% · First Payout: After 5 winning days of $200+ · Payout Cap: $15,000 per withdrawal · Leverage: Max 5 minis / 50 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $4,000 · Daily Drawdown: None · Max Drawdown: $1,750 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: 5 minis / 50 micros · Activation Fee: Free ($0) · Reset Fee: $189 — Evaluation reset per size · Monthly Fee: $209/mo (Evaluation) · No Activation Fee: Yes · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published in price table · Scaling Plan: No · First Payout Wait: Not Published · Payout Cycle: Not Published (Qualified minimum: 5 winning days) · Payout Buffer: Not Published · Payout Cap: $15,000 per withdrawal
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Direct (e.g. $25K)**
-  - Performance Rules: Profit Target: $1,500 (6%, first withdrawal) · Daily Drawdown: $500 (2%, soft Daily Loss Guard) · Max Drawdown: $1,000 (4%, EOD trailing) · Consistency: 20% · Profit Split: 90% · First Payout: After profit target and consistency met · Payout Cap: $1,000 per withdrawal · Leverage: Max 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: $1,500 first · $1,000 after · Daily Drawdown: $500 · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (20% max/day) · Max Leverage: Not Published · Max Contracts: 2 minis / 20 micros · Activation Fee: Free ($0) · Reset Policy: Not Published in price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: Not Published in price table · Scaling Plan: No · First Payout Wait: Not Published · Payout Cycle: Not Published (Payout profit target per size) · Payout Buffer: Not Published · Payout Cap: $1,000 per withdrawal
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Alpha Daily (e.g. $50K)**
-  - Challenge Rules: Profit Target: $4,000 (8%) · Daily Drawdown: None · Max Drawdown: $1,750 (3.5%, EOD trailing) · Consistency: 40% (evaluation only) · Profit Split: 90% · First Payout: Daily, above $1,850 buffer · Payout Cap: $15,000 per withdrawal · Leverage: Max 3 minis / 30 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $4,000 (8%) · Daily Drawdown: None · Max Drawdown: $1,750 (3.5%, EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: 3 minis / 30 micros · Activation Fee: Free ($0) · Reset Fee: $219 — Evaluation reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $150,000 (Up to 3 accounts) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily above $1,850 buffer; $500 net profit between requests · Payout Buffer: $1,850 · Payout Cap: $15,000 per withdrawal
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **OPS 003 Static (e.g. $5K)**
-  - Challenge Rules: Profit Target: $400 (8%) · Daily Drawdown: None · Max Drawdown: $200 (4%, static) · Consistency: None · Profit Split: 90% · First Payout: Every 5 winning days of $100+ ($200 min withdrawal) · Payout Cap: $2,000 per withdrawal · Leverage: Max 5 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $400 · Daily Drawdown: None · Max Drawdown: $200 (Static) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 5 micros · Activation Fee: Free ($0) · Reset Fee: Not Available (Resets: None) · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published in price table · Scaling Plan: No · First Payout Wait: Not Published · Payout Cycle: Every 5 winning days — $100+ each winning day; request $200-$2,000, up to 50% of profits · Payout Buffer: None · Payout Cap: $2,000
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Alpha Futures active promotions & deal ledger
 

@@ -42,21 +42,21 @@ Compare every MyFxFirm challenge side by side — regular and discounted checkou
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Flex Evaluation | $2.5K | $14.99 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
-| Flex Evaluation | $5K | $34 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
-| Flex Evaluation | $25K | $129 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
-| Flex Evaluation | $100K | $399 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
-| No Drawdown | $2.5K | $29.99 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
-| No Drawdown | $5K | $69 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
-| No Drawdown | $25K | $199 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
-| No Drawdown | $100K | $599 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
-| Instant Funding | $0.5K | $4.99 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
-| Instant Funding | $2.5K | $49 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
-| Instant Funding | $5K | $99 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
-| Instant Funding | $25K | $239 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
-| Instant Funding | $100K | $789 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Flex Evaluation | $2.5K | USD | $14.99 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
+| Flex Evaluation | $5K | USD | $34 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
+| Flex Evaluation | $25K | USD | $129 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
+| Flex Evaluation | $100K | USD | $399 | - | - | No code required — discount via link | Flex Evaluation · 2-Step · One-Time Payment · No Activation Fee |
+| No Drawdown | $2.5K | USD | $29.99 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
+| No Drawdown | $5K | USD | $69 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
+| No Drawdown | $25K | USD | $199 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
+| No Drawdown | $100K | USD | $599 | - | - | No code required — discount via link | No Drawdown · One-Time Payment · No Activation Fee |
+| Instant Funding | $0.5K | USD | $4.99 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
+| Instant Funding | $2.5K | USD | $49 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
+| Instant Funding | $5K | USD | $99 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
+| Instant Funding | $25K | USD | $239 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
+| Instant Funding | $100K | USD | $789 | - | - | No code required — discount via link | Instant Funding · One-Time Payment · No Activation Fee |
 
 ### MyFxFirm evaluation rules by program
 

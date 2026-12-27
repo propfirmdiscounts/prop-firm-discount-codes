@@ -45,58 +45,62 @@ Compare every Tradexprop challenge side by side — regular and discounted check
 
 The pricing table covers 31 account options across Forex/CFD and Crypto markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | X-1 Step | $5K | $45 | $27 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-1 Step | $10K | $85 | $51 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-1 Step | $25K | $215 | $129 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-1 Step | $50K | $395 | $237 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-1 Step | $100K | $795 | $477 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-1 Step | $250K | $2,155 | $1,293 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-1 Step | $400K | $3,755 | $2,253 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-2 Step | $5K | $35 | $21 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-2 Step | $10K | $75 | $45 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-2 Step | $25K | $155 | $93 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-2 Step | $50K | $310 | $186 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-2 Step | $100K | $615 | $369 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-2 Step | $250K | $1,540 | $924 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | X-2 Step | $400K | $2,465 | $1,479 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | Instant Funded X | $5K | $200 | $120 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | Instant Funded X | $10K | $400 | $240 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | Instant Funded X | $25K | $1,125 | $675 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | Instant Funded X | $50K | $2,500 | $1,500 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Forex/CFD | Instant Funded X | $100K | $5,000 | $3,000 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
-| Crypto | X-1 Step | $5K | $45 | $27 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-1 Step | $10K | $95 | $57 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-1 Step | $25K | $250 | $150 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-1 Step | $50K | $525 | $315 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-1 Step | $100K | $1,050 | $630 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-1 Step | $200K | $2,150 | $1,290 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-2 Step | $5K | $35 | $21 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-2 Step | $10K | $80 | $48 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-2 Step | $25K | $210 | $126 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-2 Step | $50K | $430 | $258 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-2 Step | $100K | $900 | $540 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
-| Crypto | X-2 Step | $200K | $2,000 | $1,200 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | X-1 Step | $5K | USD | $45 | $27 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-1 Step | $10K | USD | $85 | $51 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-1 Step | $25K | USD | $215 | $129 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-1 Step | $50K | USD | $395 | $237 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-1 Step | $100K | USD | $795 | $477 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-1 Step | $250K | USD | $2,155 | $1,293 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-1 Step | $400K | USD | $3,755 | $2,253 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-2 Step | $5K | USD | $35 | $21 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-2 Step | $10K | USD | $75 | $45 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-2 Step | $25K | USD | $155 | $93 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-2 Step | $50K | USD | $310 | $186 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-2 Step | $100K | USD | $615 | $369 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-2 Step | $250K | USD | $1,540 | $924 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | X-2 Step | $400K | USD | $2,465 | $1,479 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | Instant Funded X | $5K | USD | $200 | $120 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | Instant Funded X | $10K | USD | $400 | $240 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | Instant Funded X | $25K | USD | $1,125 | $675 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | Instant Funded X | $50K | USD | $2,500 | $1,500 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Forex/CFD | Instant Funded X | $100K | USD | $5,000 | $3,000 | 40% off | No code required — discount via link | One-Time Payment. 80% profit split (official default variant; 90% add-on). |
+| Crypto | X-1 Step | $5K | USD | $45 | $27 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-1 Step | $10K | USD | $95 | $57 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-1 Step | $25K | USD | $250 | $150 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-1 Step | $50K | USD | $525 | $315 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-1 Step | $100K | USD | $1,050 | $630 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-1 Step | $200K | USD | $2,150 | $1,290 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-2 Step | $5K | USD | $35 | $21 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-2 Step | $10K | USD | $80 | $48 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-2 Step | $25K | USD | $210 | $126 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-2 Step | $50K | USD | $430 | $258 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-2 Step | $100K | USD | $900 | $540 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
+| Crypto | X-2 Step | $200K | USD | $2,000 | $1,200 | 40% off | No code required — discount via link | One-Time Payment. 90% profit split (official default variant). |
 
 ### Tradexprop evaluation rules by program
 
 - **Forex/CFD — X-1 Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (Static) · Consistency: 45% · Leverage: 50:1
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (Static) · Consistency: 45% · Profit Split: 80% · First Payout: After 14 days · Leverage: 50:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (Static) (Static) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (45% max/day) — No single day >45% of total profit. · Max Leverage: 50:1 · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees non-refundable; no fee refund with first payout.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (45% max/day) — No single day >45% of total profit in funded phase. · Max Capital Allocation: $1,000,000 (Maximum evaluation allocation $1M.) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — First payout after 14 days; thereafter every 14 days. · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing within 3 min before/after high-impact news; holding allowed. · Expert Advisors (EAs): Conditional — EAs/third-party strategies facilitating copy trading or passing challenges prohibited. · Copy Trading: Conditional — Only between trader's own accounts; third-party copy prohibited. · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Within a single account only; cross-account hedging prohibited. · Martingale / Grid: Not Published
 - **Forex/CFD — X-2 Step (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 8% (Static) · Consistency: 45% · Leverage: 50:1
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 8% (Static) · Consistency: 45% · Leverage: 50:1
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 8% (Static) · Consistency: 45% · Profit Split: 80% · First Payout: After 14 days · Leverage: 50:1
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (45% max/day) — No single day >45% of total profit. · Max Leverage: 50:1 · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees non-refundable; no fee refund with first payout.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (45% max/day) — No single day >45% of total profit in funded phase. · Max Capital Allocation: $1,000,000 (Maximum evaluation allocation $1M.) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — First payout after 14 days; thereafter every 14 days. · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing within 3 min before/after high-impact news; holding allowed. · Expert Advisors (EAs): Conditional — EAs/third-party strategies facilitating copy trading or passing challenges prohibited. · Copy Trading: Conditional — Only between trader's own accounts; third-party copy prohibited. · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Within a single account only; cross-account hedging prohibited. · Martingale / Grid: Not Published
 - **Forex/CFD — Instant Funded X (e.g. $5K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 5% · Max Drawdown: 8% (Trailing) · Consistency: None · Profit Split: 80% · First Payout: Any time · Leverage: 50:1
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 5% · Max Drawdown: 8% (Trailing) (Trailing) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited (30-day inactivity rule) · Eval Consistency: No (No consistency rules.) · Max Leverage: 50:1 · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees non-refundable; no fee refund with first payout.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Max trailing drawdown locks at starting balance at payout.) · Funded Consistency: No (No consistency rules (official Instant Funded X page).) · Max Capital Allocation: $1,000,000 (Maximum evaluation allocation $1M; Instant sizes up to $100k.) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published (Instant first payout (official page); subsequent cycle not stated there.) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing within 3 min before/after high-impact news; holding allowed. · Expert Advisors (EAs): Allowed — EA allowed (official Instant page), subject to prohibited-trading policy. · Copy Trading: Conditional — Only between trader's own accounts; third-party copy prohibited. · Weekend Holding: Conditional — Flat for weekend unless Weekend Hold add-on purchased. · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Within a single account only; cross-account hedging prohibited. · Martingale / Grid: Not Published
 - **Crypto — X-1 Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: None (daily cap ±3%) · Max Drawdown: 6% (Static) · Min Trading Days: None · Leverage: Up to 5:1
-  - Performance Rules: Daily Drawdown: None (daily cap ±3%) · Max Drawdown: 6% (Static) · Profit Split: 90% · First Payout: Any time · Leverage: Up to 5:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: ±3% daily cap · Max Drawdown: 6% (Static) (Static) · Profit Split: 90% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 5:1 · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees non-refundable; no fee refund with first payout.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $1,000,000 (Maximum evaluation allocation $1M.) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly — Instant first payout; thereafter every 30 days. · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published — News rule not published for Crypto on official page. · Expert Advisors (EAs): Conditional — EAs/third-party strategies facilitating copy trading or passing challenges prohibited. · Copy Trading: Conditional — Only between trader's own accounts; third-party copy prohibited. · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Within a single account only; cross-account hedging prohibited. · Martingale / Grid: Not Published
 - **Crypto — X-2 Step (e.g. $5K)**
-  - Phase 1: Profit Target: 6% · Daily Drawdown: None (daily cap ±3%) · Max Drawdown: 9% (Static) · Min Trading Days: None · Leverage: Up to 5:1
-  - Phase 2: Profit Target: 9% · Daily Drawdown: None (daily cap ±3%) · Max Drawdown: 9% (Static) · Min Trading Days: None · Leverage: Up to 5:1
-  - Performance Rules: Daily Drawdown: None (daily cap ±3%) · Max Drawdown: 9% (Static) · Profit Split: 90% · First Payout: Any time · Leverage: Up to 5:1
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 9% · Daily Drawdown: ±3% daily cap · Max Drawdown: 9% (Static) (Static) · Profit Split: 90% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 5:1 · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees non-refundable; no fee refund with first payout.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $1,000,000 (Maximum evaluation allocation $1M.) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly — Instant first payout; thereafter every 30 days. · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published — News rule not published for Crypto on official page. · Expert Advisors (EAs): Conditional — EAs/third-party strategies facilitating copy trading or passing challenges prohibited. · Copy Trading: Conditional — Only between trader's own accounts; third-party copy prohibited. · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Within a single account only; cross-account hedging prohibited. · Martingale / Grid: Not Published
 
 ## Tradexprop active promotions & deal ledger
 

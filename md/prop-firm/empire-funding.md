@@ -42,32 +42,35 @@ Compare every Empire Funding challenge side by side — regular and discounted c
 
 The pricing table covers 16 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1 Step | $10K | $65.99 | - | - | No code required — discount via link | One-Time Payment |
-| 1 Step | $25K | $125.99 | - | - | No code required — discount via link | One-Time Payment |
-| 1 Step | $50K | $235.99 | - | - | No code required — discount via link | One-Time Payment |
-| 1 Step | $100K | $370.99 | - | - | No code required — discount via link | One-Time Payment |
-| 1 Step | $150K | $575.99 | - | - | No code required — discount via link | One-Time Payment |
-| 1 Step | $200K | $895.99 | - | - | No code required — discount via link | One-Time Payment |
-| 1 Step | $500K | $1,995.99 | - | - | No code required — discount via link | One-Time Payment |
-| 1 Step | $1M | $3,195.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $10K | $149.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $25K | $329.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $50K | $549.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $100K | $949.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $150K | $1,299.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $200K | $1,599.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $500K | $3,499.99 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $1M | $5,999.99 | - | - | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1 Step | $10K | USD | $65.99 | - | - | No code required — discount via link | One-Time Payment |
+| 1 Step | $25K | USD | $125.99 | - | - | No code required — discount via link | One-Time Payment |
+| 1 Step | $50K | USD | $235.99 | - | - | No code required — discount via link | One-Time Payment |
+| 1 Step | $100K | USD | $370.99 | - | - | No code required — discount via link | One-Time Payment |
+| 1 Step | $150K | USD | $575.99 | - | - | No code required — discount via link | One-Time Payment |
+| 1 Step | $200K | USD | $895.99 | - | - | No code required — discount via link | One-Time Payment |
+| 1 Step | $500K | USD | $1,995.99 | - | - | No code required — discount via link | One-Time Payment |
+| 1 Step | $1M | USD | $3,195.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $10K | USD | $149.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $25K | USD | $329.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $50K | USD | $549.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $100K | USD | $949.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $150K | USD | $1,299.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $200K | USD | $1,599.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $500K | USD | $3,499.99 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $1M | USD | $5,999.99 | - | - | No code required — discount via link | One-Time Payment |
 
 ### Empire Funding evaluation rules by program
 
 - **1 Step (e.g. $10K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (trailing) · Min Trading Days: 5 days
-  - Performance: Daily Drawdown: 4% · Max Drawdown: 8% (trailing) · Profit Split: 80% · First Payout: Weekly (after 5 trading days) · Payout Cap: 65% of account size
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (trailing) (Trailing) · Profit Split: 80% · Min Trading Days: 5 days · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Level-Up scaling available (see official Scaling page) · First Payout Wait: 7 days · Payout Cycle: Weekly — Min withdrawal $150; 7 active days + 5 trading days · Payout Buffer: Not Published · Payout Cap: 65% of account size
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant (e.g. $10K)**
-  - Performance: Daily Drawdown: 4% · Max Drawdown: 6% (trailing) · Min Trading Days: 5 days · Profit Split: 80% · First Payout: Weekly (after 5 trading days) · Payout Cap: 60% of account size
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Profit Split: 80% · Min Trading Days: 5 days · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Level-Up scaling available (see official Scaling page) · First Payout Wait: 5 days · Payout Cycle: Weekly — Min withdrawal $200; 5 active days + 5 trading days · Payout Buffer: Not Published · Payout Cap: 60% of account size
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Empire Funding active promotions & deal ledger
 

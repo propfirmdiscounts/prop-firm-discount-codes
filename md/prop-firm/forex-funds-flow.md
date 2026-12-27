@@ -49,42 +49,47 @@ The Forex Funds Flow discount code PFD offers 10% off eligible accounts. Compare
 
 The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant Boost | $2.5K | $49 | $44.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Boost | $5K | $99 | $89.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Boost | $10K | $199 | $179.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Boost | $25K | $499 | $449.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Boost | $50K | $999 | $899.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Static | $5K | $179 | $161.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Static | $10K | $379 | $341.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Static | $25K | $1,099 | $989.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Static | $50K | $2,399 | $2,159.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| Instant Static | $100K | $4,799 | $4,319.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 1 Step Challenge | $5K | $59 | $53.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 1 Step Challenge | $10K | $99 | $89.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 1 Step Challenge | $25K | $189 | $170.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 1 Step Challenge | $50K | $319 | $287.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 1 Step Challenge | $100K | $529 | $476.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 2 Step Challenge | $5K | $49 | $44.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 2 Step Challenge | $10K | $89 | $80.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 2 Step Challenge | $25K | $159 | $143.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 2 Step Challenge | $50K | $289 | $260.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
-| 2 Step Challenge | $100K | $499 | $449.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant Boost | $2.5K | USD | $49 | $44.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Boost | $5K | USD | $99 | $89.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Boost | $10K | USD | $199 | $179.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Boost | $25K | USD | $499 | $449.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Boost | $50K | USD | $999 | $899.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Static | $5K | USD | $179 | $161.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Static | $10K | USD | $379 | $341.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Static | $25K | USD | $1,099 | $989.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Static | $50K | USD | $2,399 | $2,159.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| Instant Static | $100K | USD | $4,799 | $4,319.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 1 Step Challenge | $5K | USD | $59 | $53.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 1 Step Challenge | $10K | USD | $99 | $89.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 1 Step Challenge | $25K | USD | $189 | $170.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 1 Step Challenge | $50K | USD | $319 | $287.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 1 Step Challenge | $100K | USD | $529 | $476.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 2 Step Challenge | $5K | USD | $49 | $44.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 2 Step Challenge | $10K | USD | $89 | $80.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 2 Step Challenge | $25K | USD | $159 | $143.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 2 Step Challenge | $50K | USD | $289 | $260.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
+| 2 Step Challenge | $100K | USD | $499 | $449.10 | 10% off | PFD | Default (no power-ups) • No Activation Fee • One-Time Payment |
 
 ### Forex Funds Flow evaluation rules by program
 
 - **Instant Boost (e.g. $2.5K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 3% (Static) · Min Trading Days: 3 days · Consistency: None · Profit Split: 65% (up to 80%) · First Payout: Every 3 trading days · Leverage: 1:10
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 3% (Static) · Profit Split: 65% (up to 80%) · Min Trading Days: 3 days · Time Limit: Unlimited · Max Leverage: 1:10 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 3 days · Payout Cycle: Every 3 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Optional power-up · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant Static (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 2% (soft lock) · Max Drawdown: 8% (Static) · Min Trading Days: 10 days · Payout Cap: 2% daily profit cap (soft lock) · Profit Split: 75% · First Payout: Every 10 days · Leverage: 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 2% · Max Drawdown: 8% (Static) · Profit Split: 75% · Min Trading Days: 10 days · Time Limit: Unlimited · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: 10 days · Payout Cycle: Every 10 days · Payout Buffer: Not Published · Payout Cap: 2% daily profit cap (soft lock)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Optional power-up · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1 Step Challenge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: 3 days · Profit Split: 75% · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: 3 days · Consistency: None · Payout Cap: None · Profit Split: 75% · First Payout: After 2 weeks (min. 3 trading days) · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 75% · Min Trading Days: 3 days · Time Limit: Unlimited · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Optional power-up · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 12% (Static) · Min Trading Days: 3 days · Profit Split: 75% · Leverage: 1:30
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 12% (Static) · Min Trading Days: 3 days · Profit Split: 75% · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 12% (Static) · Consistency: None · Profit Split: 75% · First Payout: Bi-weekly · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 12% (Static) (Static) · Profit Split: 75% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Optional power-up · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Forex Funds Flow active promotions & deal ledger
 

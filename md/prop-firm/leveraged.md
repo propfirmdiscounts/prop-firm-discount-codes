@@ -42,64 +42,71 @@ Compare every Leveraged challenge side by side — regular and discounted checko
 
 The pricing table covers 32 account options across Forex/CFD and Crypto markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Turbo Trade | $10K | $85 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $76.12 after passing |
-| Forex/CFD | Turbo Trade | $25K | $189 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $180.12 after passing |
-| Forex/CFD | Turbo Trade | $50K | $349 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $340.12 after passing |
-| Forex/CFD | Turbo Trade | $100K | $549 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $540.12 after passing |
-| Forex/CFD | Turbo Trade | $150K | $825 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $816.12 after passing |
-| Forex/CFD | Turbo Trade | $200K | $1,098 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $1,089.12 after passing |
-| Forex/CFD | Leveraged ONE | $10K | $29 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged ONE | $25K | $49 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged ONE | $50K | $99 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged ONE | $100K | $188 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged ONE | $150K | $299 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged ONE | $200K | $399 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Sprint | $10K | $49 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Sprint | $25K | $119 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Sprint | $50K | $239 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Sprint | $100K | $439 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Instant | $10K | $89 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Instant | $25K | $179 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Instant | $50K | $299 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Instant | $100K | $499 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Nitro | $10K | $149 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Nitro | $25K | $299 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Nitro | $50K | $549 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Leveraged Nitro | $100K | $999 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Executive | $250K | $749 | - | - | No code required — discount via link | 3-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Executive | $500K | $1,499 | - | - | No code required — discount via link | 3-Step. No Activation Fee. One-Time Payment. |
-| Forex/CFD | Executive | $1M | $2,999 | - | - | No code required — discount via link | 3-Step. No Activation Fee. One-Time Payment. |
-| Crypto | Crypto Program | $10K | $89 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $39 evaluation + $50 activation after passing |
-| Crypto | Crypto Program | $25K | $219 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $69 evaluation + $150 activation after passing |
-| Crypto | Crypto Program | $50K | $399 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $149 evaluation + $250 activation after passing |
-| Crypto | Crypto Program | $100K | $649 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $249 evaluation + $400 activation after passing |
-| Crypto | Crypto Program | $150K | $989 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $389 evaluation + $600 activation after passing |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Turbo Trade | $10K | USD | $85 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $76.12 after passing |
+| Forex/CFD | Turbo Trade | $25K | USD | $189 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $180.12 after passing |
+| Forex/CFD | Turbo Trade | $50K | USD | $349 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $340.12 after passing |
+| Forex/CFD | Turbo Trade | $100K | USD | $549 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $540.12 after passing |
+| Forex/CFD | Turbo Trade | $150K | USD | $825 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $816.12 after passing |
+| Forex/CFD | Turbo Trade | $200K | USD | $1,098 | - | - | No code required — discount via link | 1-Step. Pay-after-pass: $8.88 today, remaining balance after passing. · $8.88 today + $1,089.12 after passing |
+| Forex/CFD | Leveraged ONE | $10K | USD | $29 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged ONE | $25K | USD | $49 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged ONE | $50K | USD | $99 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged ONE | $100K | USD | $188 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged ONE | $150K | USD | $299 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged ONE | $200K | USD | $399 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Sprint | $10K | USD | $49 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Sprint | $25K | USD | $119 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Sprint | $50K | USD | $239 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Sprint | $100K | USD | $439 | - | - | No code required — discount via link | 1-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Instant | $10K | USD | $89 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Instant | $25K | USD | $179 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Instant | $50K | USD | $299 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Instant | $100K | USD | $499 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Nitro | $10K | USD | $149 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Nitro | $25K | USD | $299 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Nitro | $50K | USD | $549 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Leveraged Nitro | $100K | USD | $999 | - | - | No code required — discount via link | Instant Funding. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Executive | $250K | USD | $749 | - | - | No code required — discount via link | 3-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Executive | $500K | USD | $1,499 | - | - | No code required — discount via link | 3-Step. No Activation Fee. One-Time Payment. |
+| Forex/CFD | Executive | $1M | USD | $2,999 | - | - | No code required — discount via link | 3-Step. No Activation Fee. One-Time Payment. |
+| Crypto | Crypto Program | $10K | USD | $89 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $39 evaluation + $50 activation after passing |
+| Crypto | Crypto Program | $25K | USD | $219 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $69 evaluation + $150 activation after passing |
+| Crypto | Crypto Program | $50K | USD | $399 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $149 evaluation + $250 activation after passing |
+| Crypto | Crypto Program | $100K | USD | $649 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $249 evaluation + $400 activation after passing |
+| Crypto | Crypto Program | $150K | USD | $989 | - | - | No code required — discount via link | 1-Step. Activation fee after passing (included in total). · $389 evaluation + $600 activation after passing |
 
 ### Leveraged evaluation rules by program
 
 - **Forex/CFD — Turbo Trade (e.g. $10K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None · Leverage: 1:30 (FX)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: 3 (0.5% profitable) · Consistency: 20% · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 80% – 95% (add-on) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 (FX) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $400,000 ($400K total across all programs (max $300K in Turbo)) · Scaling Plan: No (No scaling plan) · First Payout Wait: 14 days · Payout Cycle: 14 days — After 3 profitable days (+0.5%/day) · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trading 5 min before/after red-folder news (add-on available) · Expert Advisors (EAs): Conditional — Self-developed EAs only; commercial EAs prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Manual trading; HFT prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Forex/CFD — Leveraged ONE (e.g. $10K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None · Leverage: 1:30 (FX)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: 3 (0.5% profitable) · Consistency: 20% · Profit Split: 80% · First Payout: After 14 days · Payout Cap: Unlimited · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 80% – 95% (add-on) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 (FX) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $400,000 ($400K total across all programs (max $300K in ONE)) · Scaling Plan: No (No scaling plan) · First Payout Wait: 14 days · Payout Cycle: 14 days — After 3 profitable days (+0.5%/day) · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trading 5 min before/after red-folder news (add-on available) · Expert Advisors (EAs): Conditional — Self-developed EAs only; commercial EAs prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Manual trading; HFT prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Forex/CFD — Leveraged Sprint (e.g. $10K)**
-  - Challenge: Profit Target: 2% · Daily Drawdown: 1% · Max Drawdown: 1% (Static) · Leverage: 1:30 (FX)
-  - Performance: Daily Drawdown: 1% · Max Drawdown: 1% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: Instant · Payout Cap: 2% (first reward) · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 2% · Daily Drawdown: 1% · Max Drawdown: 1% (Static) (Static) · Profit Split: 80% – 95% (add-on) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 (FX) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $200,000 ($400K total across all programs (max $200K in Sprint)) · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: 14 days — 1st reward on demand, then every 14 days · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed (±5m window) — No trading 5 min before/after red-folder news (add-on available) · Expert Advisors (EAs): Conditional — Self-developed EAs only; commercial EAs prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Manual trading; HFT prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Forex/CFD — Leveraged Instant (e.g. $10K)**
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: 5 (0.5% profitable) · Consistency: 20% · Profit Split: 80% · First Payout: After 14 days · Payout Cap: 10% (first two rewards) · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Instant) · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Profit Split: 80% – 95% (add-on) · Min Trading Days: 5 (0.5% profitable) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: 1:30 (FX) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $100,000 ($400K total across all programs (max $100K in Instant)) · Scaling Plan: No (No scaling plan) · First Payout Wait: 14 days · Payout Cycle: 14 days — After 5 profitable days (+0.5%/day); floating loss max 2% · Payout Buffer: 3% · Payout Cap: 10% per reward cycle
+  - Trading Rules: News Trading: Conditional (±5m window) — No trading 5 min before/after red-folder news (add-on available) · Expert Advisors (EAs): Conditional — Self-developed EAs only; commercial EAs prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Manual trading; HFT prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Forex/CFD — Leveraged Nitro (e.g. $10K)**
-  - Performance: Daily Drawdown: 2% · Max Drawdown: 4% (Trailing) · Min Trading Days: 5 (0.5% profitable) · Consistency: 20% · Profit Split: 80% · First Payout: After 7 days · Payout Cap: 5% (first reward) · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Profit Target: None (Instant) · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Profit Split: 80% · Min Trading Days: 5 (0.5% profitable) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 (FX) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 ($400K total across all programs (max $100K in Nitro)) · Scaling Plan: No (No scaling plan) · First Payout Wait: 14 days · Payout Cycle: 14 days — After 5 profitable days (+0.5%/day); floating loss max 1% · Payout Buffer: None ($0) · Payout Cap: 6% per reward cycle
+  - Trading Rules: News Trading: Conditional (±5m window) — No trading 5 min before/after red-folder news (add-on available) · Expert Advisors (EAs): Conditional — Self-developed EAs only; commercial EAs prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Manual trading; HFT prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Forex/CFD — Executive (e.g. $250K)**
-  - Phase 1: Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3 (0.5% profitable) · Leverage: 1:30 (FX)
-  - Phase 2: Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3 (0.5% profitable) · Leverage: 1:30 (FX)
-  - Phase 3: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3 (0.5% profitable) · Leverage: 1:30 (FX)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3 (0.5% profitable) · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:30 (FX)
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 8% · Phase 3: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) (Static) · Profit Split: 80% – 95% (add-on) · Min Trading Days: 3 (0.5% profitable) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: 1:30 (FX) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $1,000,000 (Up to $1M in Executive (separate from $400K cap for other programs)) · Scaling Plan: No (No scaling plan) · First Payout Wait: 14 days · Payout Cycle: 14 days — After 3 profitable days (+0.5%/day); 5-day cycle add-on available · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trading 5 min before/after red-folder news (add-on available) · Expert Advisors (EAs): Conditional — Self-developed EAs only; commercial EAs prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Manual trading; HFT prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Crypto — Crypto Program (e.g. $10K)**
-  - Challenge: Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None · Leverage: 1:15
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: 3 (0.5% profitable) · Consistency: 20% · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:15
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 80% – 95% (add-on) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:15 · Activation Fee: $50 (one-time) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $150,000 ($400K total across all programs (max $150K in Crypto)) · Scaling Plan: No (No scaling plan) · First Payout Wait: 14 days · Payout Cycle: 14 days — After 3 profitable days (+0.5%/day) · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trading 5 min before/after red-folder news (add-on available) · Expert Advisors (EAs): Conditional — Self-developed EAs only; commercial EAs prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Manual trading; HFT prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 
 ## Leveraged active promotions & deal ledger
 

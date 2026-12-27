@@ -42,23 +42,26 @@ Compare every Futureify challenge side by side — regular and discounted checko
 
 The pricing table covers 7 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Flex Evaluation | $50K | $179 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Flex Evaluation | $100K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Flex Evaluation | $150K | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Direct Instant Funded | $25K | $395 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Direct Instant Funded | $50K | $579 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Direct Instant Funded | $100K | $779 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Direct Instant Funded | $150K | $959 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Flex Evaluation | $50K | USD | $179 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Flex Evaluation | $100K | USD | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Flex Evaluation | $150K | USD | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Direct Instant Funded | $25K | USD | $395 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Direct Instant Funded | $50K | USD | $579 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Direct Instant Funded | $100K | USD | $779 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Direct Instant Funded | $150K | USD | $959 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
 ### Futureify evaluation rules by program
 
 - **Flex Evaluation (e.g. $50K)**
-  - Challenge Rules: Profit Target: $3,000 · Daily Drawdown: $1,000 · Max Drawdown: $1,750 (EOD trailing) · Min Trading Days: None · Consistency: 50%
-  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $1,750 (EOD trailing) · Consistency: 40% · Profit Split: 90% · First Payout: Every 5 winning days · Payout Cap: $2,000 per request (50% of profit)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $3,000 · Daily Drawdown: $1,000 · Max Drawdown: $1,750 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 0 (None) · Time Limit: 30 calendar days · Eval Consistency: Yes (50% max/day) — Evaluation only; no single day >50% of total profit · Max Leverage: Not Published · Max Contracts: 3 Mini / 30 Micro · Activation Fee: Free ($0) · Reset Fee: $89 — Flex Evaluation only; active/breached; restores starting balance & 30-day period · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Full refund only if no trades placed; after trading starts, non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Trailing EOD drawdown; locks at starting balance after 1st payout) · Funded Consistency: Yes (40% max/day) — Funded stage; no single day >40% of total profit · Max Capital Allocation: $750,000 (Max 5 active accounts combined (Flex + Direct)) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 5 winning days ($150/$200/$250 by size); processed within 2 business days · Payout Buffer: $500 min payout · Payout Cap: $2,000 max (50% profit return)
+  - Trading Rules: News Trading: Allowed — Allowed; manage volatility around major releases · Expert Advisors (EAs): Allowed — EAs/automated scripts permitted · Copy Trading: Allowed — Own accounts only; no third-party copying · Weekend Holding: Prohibited — Close by 4:10 PM ET; no weekend holding · Overnight Holding: Prohibited — Close by 4:10 PM ET daily · Scalping: Conditional — Micro-scalping prohibited · Hedging: Conditional — News hedging prohibited · Martingale / Grid: Not Published
 - **Direct Instant Funded (e.g. $25K)**
-  - Performance Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD trailing) · Consistency: 25% · Profit Split: 90% · First Payout: Any time · Payout Cap: $1,000 per request
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (25% max/day) — Until 1st payout; removed after if met · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: Not Available (Resets not available for Direct; must repurchase) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Full refund only if no trades placed; after trading starts, non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Trailing EOD drawdown; locks at starting balance after 1st payout) · Funded Consistency: Yes (25% max/day) — Applies until 1st payout; removed after 1st payout if met · Max Capital Allocation: $750,000 (Max 5 active accounts combined (Flex + Direct)) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Anytime after profit goal; min payout $500; processed within 2 business days · Payout Buffer: None ($0) · Payout Cap: $1,000 per request
+  - Trading Rules: News Trading: Allowed — Allowed; manage volatility around major releases · Expert Advisors (EAs): Allowed — EAs/automated scripts permitted · Copy Trading: Allowed — Own accounts only; no third-party copying · Weekend Holding: Prohibited — Close by 4:10 PM ET; no weekend holding · Overnight Holding: Prohibited — Close by 4:10 PM ET daily · Scalping: Conditional — Micro-scalping prohibited · Hedging: Conditional — News hedging prohibited · Martingale / Grid: Not Published
 
 ## Futureify active promotions & deal ledger
 

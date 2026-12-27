@@ -49,69 +49,73 @@ The The5ers discount code NKY03MTJGM offers 5% off eligible accounts. Compare re
 
 The pricing table covers 26 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code NKY03MTJGM. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | 1 Step Growth | $5K | $52 | $49.40 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
-| Forex/CFD | 1 Step Growth | $10K | $98 | $93.10 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
-| Forex/CFD | 1 Step Growth | $20K | $189 | $179.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
-| Forex/CFD | 1 Step Growth | $50K | $329 | $312.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
-| Forex/CFD | 2 Step High Stakes | $2.5K | $19 | $18.05 | 5% off | NKY03MTJGM | Default variant: NEW. |
-| Forex/CFD | 2 Step High Stakes | $5K | $35 | $33.25 | 5% off | NKY03MTJGM | Default variant: NEW. |
-| Forex/CFD | 2 Step High Stakes | $10K | $69 | $65.55 | 5% off | NKY03MTJGM | Default variant: NEW. |
-| Forex/CFD | 2 Step High Stakes | $25K | $176 | $167.20 | 5% off | NKY03MTJGM | Default variant: NEW. |
-| Forex/CFD | 2 Step High Stakes | $50K | $249 | $236.55 | 5% off | NKY03MTJGM | Default variant: NEW. |
-| Forex/CFD | 2 Step High Stakes | $100K | $405 | $384.75 | 5% off | NKY03MTJGM | Default variant: NEW. |
-| Forex/CFD | 3 Step Bootcamp | $20K | $72 | $68.40 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $22 entry + $50 Pro Trader fee |
-| Forex/CFD | 3 Step Bootcamp | $100K | $300 | $285 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $95 entry + $205 Pro Trader fee |
-| Forex/CFD | 3 Step Bootcamp | $250K | $575 | $546.25 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $225 entry + $350 Pro Trader fee |
-| Forex/CFD | Summer Plan 1 Step | $50K | $179 | $170.05 | 5% off | NKY03MTJGM | Default variant: 1 STEP. |
-| Forex/CFD | Summer Plan 1 Step | $100K | $249 | $236.55 | 5% off | NKY03MTJGM | Default variant: 1 STEP. |
-| Forex/CFD | Summer Plan 2 Steps | $50K | $99 | $94.05 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
-| Forex/CFD | Summer Plan 2 Steps | $100K | $149 | $141.55 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
-| Forex/CFD | Summer Plan 2 Steps | $200K | $299 | $284.05 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
-| Forex/CFD | Winter Plan 2 Steps | $50K | $89 | $84.55 | 5% off | NKY03MTJGM | Default variant: 2 STEPS. Limited-time seasonal plan. |
-| Forex/CFD | Winter Plan 2 Steps | $100K | $139 | $132.05 | 5% off | NKY03MTJGM | Default variant: 2 STEPS. Limited-time seasonal plan. |
-| Futures | Futures Daytrade | $25K | $57 | $54.15 | 5% off | NKY03MTJGM | Default variant: Daytrade. |
-| Futures | Futures Daytrade | $50K | $97 | $92.15 | 5% off | NKY03MTJGM | Default variant: Daytrade. |
-| Futures | Futures Swing | $25K | $67 | $63.65 | 5% off | NKY03MTJGM | Default variant: Swing. |
-| Futures | Futures Swing | $50K | $117 | $111.15 | 5% off | NKY03MTJGM | Default variant: Swing. |
-| Futures | Summer Plan Futures | $25K | $653 | $620.35 | 5% off | NKY03MTJGM | Default variant: FUTURES. · $53 entry + $600 activation fee upon passing |
-| Futures | Summer Plan Futures | $50K | $94 | $89.30 | 5% off | NKY03MTJGM | Default variant: FUTURES. · $94 entry; no activation fee shown for this size |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | 1 Step Growth | $5K | USD | $52 | $49.40 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
+| Forex/CFD | 1 Step Growth | $10K | USD | $98 | $93.10 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
+| Forex/CFD | 1 Step Growth | $20K | USD | $189 | $179.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
+| Forex/CFD | 1 Step Growth | $50K | USD | $329 | $312.55 | 5% off | NKY03MTJGM | Default variant: Pro Growth. |
+| Forex/CFD | 2 Step High Stakes | $2.5K | USD | $19 | $18.05 | 5% off | NKY03MTJGM | Default variant: NEW. |
+| Forex/CFD | 2 Step High Stakes | $5K | USD | $35 | $33.25 | 5% off | NKY03MTJGM | Default variant: NEW. |
+| Forex/CFD | 2 Step High Stakes | $10K | USD | $69 | $65.55 | 5% off | NKY03MTJGM | Default variant: NEW. |
+| Forex/CFD | 2 Step High Stakes | $25K | USD | $176 | $167.20 | 5% off | NKY03MTJGM | Default variant: NEW. |
+| Forex/CFD | 2 Step High Stakes | $50K | USD | $249 | $236.55 | 5% off | NKY03MTJGM | Default variant: NEW. |
+| Forex/CFD | 2 Step High Stakes | $100K | USD | $405 | $384.75 | 5% off | NKY03MTJGM | Default variant: NEW. |
+| Forex/CFD | 3 Step Bootcamp | $20K | USD | $72 | $68.40 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $22 entry + $50 Pro Trader fee |
+| Forex/CFD | 3 Step Bootcamp | $100K | USD | $300 | $285 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $95 entry + $205 Pro Trader fee |
+| Forex/CFD | 3 Step Bootcamp | $250K | USD | $575 | $546.25 | 5% off | NKY03MTJGM | Default variant: 3 STEPS Bootcamp. · $225 entry + $350 Pro Trader fee |
+| Forex/CFD | Summer Plan 1 Step | $50K | USD | $179 | $170.05 | 5% off | NKY03MTJGM | Default variant: 1 STEP. |
+| Forex/CFD | Summer Plan 1 Step | $100K | USD | $249 | $236.55 | 5% off | NKY03MTJGM | Default variant: 1 STEP. |
+| Forex/CFD | Summer Plan 2 Steps | $50K | USD | $99 | $94.05 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
+| Forex/CFD | Summer Plan 2 Steps | $100K | USD | $149 | $141.55 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
+| Forex/CFD | Summer Plan 2 Steps | $200K | USD | $299 | $284.05 | 5% off | NKY03MTJGM | Default variant: 10/5 profit targets. |
+| Forex/CFD | Winter Plan 2 Steps | $50K | USD | $89 | $84.55 | 5% off | NKY03MTJGM | Default variant: 2 STEPS. Limited-time seasonal plan. |
+| Forex/CFD | Winter Plan 2 Steps | $100K | USD | $139 | $132.05 | 5% off | NKY03MTJGM | Default variant: 2 STEPS. Limited-time seasonal plan. |
+| Futures | Futures Daytrade | $25K | USD | $57 | $54.15 | 5% off | NKY03MTJGM | Default variant: Daytrade. |
+| Futures | Futures Daytrade | $50K | USD | $97 | $92.15 | 5% off | NKY03MTJGM | Default variant: Daytrade. |
+| Futures | Futures Swing | $25K | USD | $67 | $63.65 | 5% off | NKY03MTJGM | Default variant: Swing. |
+| Futures | Futures Swing | $50K | USD | $117 | $111.15 | 5% off | NKY03MTJGM | Default variant: Swing. |
+| Futures | Summer Plan Futures | $25K | USD | $653 | $620.35 | 5% off | NKY03MTJGM | Default variant: FUTURES. · $53 entry + $600 activation fee upon passing |
+| Futures | Summer Plan Futures | $50K | USD | $94 | $89.30 | 5% off | NKY03MTJGM | Default variant: FUTURES. · $94 entry; no activation fee shown for this size |
 
 ### The5ers evaluation rules by program
 
 - **Forex/CFD — 1 Step Growth (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 3 profitable days · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% · Profit Split: 75% (up to 100%) · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Not Published) · Profit Split: 75% (up to 100%) · Min Trading Days: 3 profitable days · Time Limit: Unlimited · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $4,000,000 · Scaling Plan: Scaling available; scale up to $4M · First Payout Wait: 14 days · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 2 Step High Stakes (e.g. $2.5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 3 · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 3 · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% · Profit Split: 80% (up to 100%) · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Not Published) · Profit Split: 80% (up to 100%) · Min Trading Days: 3 days · Time Limit: Unlimited · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refund shown in official price table; trigger not stated there) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $4,000,000 · Scaling Plan: 10% profit target for scaling; 3 profitable days for scaling · First Payout Wait: 14 days · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 3 Step Bootcamp (e.g. $20K)**
-  - Phase 1: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 5% · Leverage: 1:30
-  - Phase 2: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 5% · Leverage: 1:30
-  - Phase 3: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 5% · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 3% (Daily Pause) · Max Drawdown: 4% · Profit Split: 50% (up to 100%) · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 6% · Phase 3: 6% · Daily Drawdown: None · Max Drawdown: 5% (Not Published) · Profit Split: 50% (up to 100%) · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: 1:30 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $4,000,000 · Scaling Plan: Pro balance scales; $20K / $100K / $250K Pro sizes in official table · First Payout Wait: 14 days · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Summer Plan 1 Step (e.g. $50K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 1 (min. trades) · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% · Consistency: 50% · Max Drawdown: 6% · Payout Cap: $1,000 · Profit Split: 75% · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Not Published) · Profit Split: 75% · Min Trading Days: 1 (min. trades) · Time Limit: Not Published · Eval Consistency: Yes (50% max/day) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $200,000 (Max 2 accounts) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Not Published (Min withdrawal $250; payout cap $1,000 on $50K) · Payout Buffer: Not Published · Payout Cap: 2%
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Summer Plan 2 Steps (e.g. $50K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 10% · Min Trading Days: 1 (min. trades) · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 3% · Max Drawdown: 10% · Min Trading Days: 1 (min. trades) · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% · Consistency: 50% · Max Drawdown: 10% · Payout Cap: $1,000 · Profit Split: 80% · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 3% · Max Drawdown: 10% (Not Published) · Profit Split: 80% · Min Trading Days: 1 (min. trades) · Time Limit: Not Published · Eval Consistency: Yes (50% max/day) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 2nd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Not Published (Min withdrawal $250) · Payout Buffer: Not Published · Payout Cap: $1,000
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Winter Plan 2 Steps (e.g. $50K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 10% (Static) · Min Trading Days: 1 (min. trades) · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 3% · Max Drawdown: 10% (Static) · Min Trading Days: 1 (min. trades) · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% · Consistency: 50% · Max Drawdown: 10% (Static) · Payout Cap: Up to $1,500 (tiered) · Profit Split: 80% (up to 100%) · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 3% · Max Drawdown: 10% (Static) (Static) · Profit Split: 80% (up to 100%) · Min Trading Days: 1 (min. trades) · Time Limit: Not Published · Eval Consistency: Yes (50% max/day) — Funded stage consistency · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Partial Refund with 3rd Payout (70% refund in credits) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $200,000 (Max 2 accounts) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Not Published (Min withdrawal $250) · Payout Buffer: Not Published · Payout Cap: Up to $1,500 (tiered)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Futures Daytrade (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD) · Min Trading Days: 5 qualifying days · Consistency: None
-  - Performance Rules: Daily Drawdown: $600 (Daily Pause) · Max Drawdown: $1,000 (EOD) · Min Trading Days: 5 qualifying days · Profit Split: 80% · Consistency: 40%
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD) (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 5 qualifying days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $500,000 (Trade up to 5 accounts) · Scaling Plan: Scaling payouts; maximum 5 payouts · First Payout Wait: Not Published · Payout Cycle: Not Published (5 qualifying days, $150/day; daily pause $1,250 on $50K) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Futures Swing (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD) · Min Trading Days: 5 qualifying days · Consistency: None
-  - Performance Rules: Daily Drawdown: $600 (Daily Pause) · Max Drawdown: $1,000 (EOD) · Min Trading Days: 5 qualifying days · Profit Split: 80% · Consistency: 40%
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD) (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 5 qualifying days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $500,000 (Trade up to 5 accounts) · Scaling Plan: Scaling payouts; maximum 5 payouts · First Payout Wait: Not Published · Payout Cycle: Not Published (5 qualifying days, $150/day; daily pause $1,250 on $50K) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Summer Plan Futures (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: Not Published · Min Trading Days: 5 qualifying days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 1 Mini / 10 Micro overnight · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0)
-  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $500,000 · Scaling Plan: Scaling payouts; maximum 5 payouts · First Payout Wait: Not Published · Payout Cycle: Not Published (5 qualifying days, $100/day on $25K; daily pause in Pro stage) · Payout Buffer: Not Published · Payout Cap: Not Published · Overnight Holding: Allowed
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: Not Published · Min Trading Days: 5 qualifying days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 1 Mini / 10 Micro overnight · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $500,000 · Scaling Plan: Scaling payouts; maximum 5 payouts · First Payout Wait: Not Published · Payout Cycle: Not Published (5 qualifying days, $100/day on $25K; daily pause in Pro stage) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## The5ers active promotions & deal ledger
 

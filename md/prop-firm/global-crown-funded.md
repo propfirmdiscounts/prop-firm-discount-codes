@@ -49,36 +49,36 @@ Compare every Global Crown Funded challenge side by side — regular and discoun
 
 The pricing table covers 28 account options across Forex/CFD, Crypto and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Forex & Gold 1-Step | $5K | $35 | $21 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 1-Step | $10K | $75 | $45 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 1-Step | $25K | $190 | $114 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 1-Step | $50K | $375 | $225 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 1-Step | $100K | $750 | $450 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 1-Step | $250K | $2,000 | $1,200 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 2-Step | $5K | $35 | $21 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 2-Step | $10K | $69 | $41.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 2-Step | $25K | $149 | $89.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 2-Step | $50K | $269 | $161.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 2-Step | $100K | $499 | $299.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Forex/CFD | Forex & Gold 2-Step | $250K | $1,250 | $750 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Crypto | Crypto 1-Step | $5K | $45 | $27 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Crypto | Crypto 1-Step | $10K | $95 | $57 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Crypto | Crypto 1-Step | $25K | $250 | $150 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Crypto | Crypto 1-Step | $50K | $525 | $315 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Crypto | Crypto 1-Step | $100K | $1,050 | $630 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Crypto | Crypto 1-Step | $200K | $2,150 | $1,290 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
-| Crypto | Crypto 2-Step | $5K | $35 | $21 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Crypto | Crypto 2-Step | $10K | $80 | $48 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Crypto | Crypto 2-Step | $25K | $210 | $126 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Crypto | Crypto 2-Step | $50K | $430 | $258 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Crypto | Crypto 2-Step | $100K | $900 | $540 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Crypto | Crypto 2-Step | $200K | $2,000 | $1,200 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
-| Futures | Futures 4-Phase | $25K | $265 | $159 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
-| Futures | Futures 4-Phase | $50K | $525 | $315 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
-| Futures | Futures 4-Phase | $100K | $1,000 | $600 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
-| Futures | Futures 4-Phase | $150K | $1,595 | $957 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Forex & Gold 1-Step | $5K | USD | $35 | $21 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 1-Step | $10K | USD | $75 | $45 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 1-Step | $25K | USD | $190 | $114 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 1-Step | $50K | USD | $375 | $225 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 1-Step | $100K | USD | $750 | $450 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 1-Step | $250K | USD | $2,000 | $1,200 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 2-Step | $5K | USD | $35 | $21 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 2-Step | $10K | USD | $69 | $41.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 2-Step | $25K | USD | $149 | $89.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 2-Step | $50K | USD | $269 | $161.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 2-Step | $100K | USD | $499 | $299.40 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Forex/CFD | Forex & Gold 2-Step | $250K | USD | $1,250 | $750 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Crypto | Crypto 1-Step | $5K | USD | $45 | $27 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Crypto | Crypto 1-Step | $10K | USD | $95 | $57 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Crypto | Crypto 1-Step | $25K | USD | $250 | $150 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Crypto | Crypto 1-Step | $50K | USD | $525 | $315 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Crypto | Crypto 1-Step | $100K | USD | $1,050 | $630 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Crypto | Crypto 1-Step | $200K | USD | $2,150 | $1,290 | 40% off | No code required — discount via link | 1-Step Evaluation · One-time fee |
+| Crypto | Crypto 2-Step | $5K | USD | $35 | $21 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Crypto | Crypto 2-Step | $10K | USD | $80 | $48 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Crypto | Crypto 2-Step | $25K | USD | $210 | $126 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Crypto | Crypto 2-Step | $50K | USD | $430 | $258 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Crypto | Crypto 2-Step | $100K | USD | $900 | $540 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Crypto | Crypto 2-Step | $200K | USD | $2,000 | $1,200 | 40% off | No code required — discount via link | 2-Step Evaluation · One-time fee |
+| Futures | Futures 4-Phase | $25K | USD | $265 | $159 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
+| Futures | Futures 4-Phase | $50K | USD | $525 | $315 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
+| Futures | Futures 4-Phase | $100K | USD | $1,000 | $600 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
+| Futures | Futures 4-Phase | $150K | USD | $1,595 | $957 | 40% off | No code required — discount via link | 4-Phase Evaluation · One-time fee · Checkout-only monthly One Step Futures $150–$360/mo also offered |
 
 ### Global Crown Funded evaluation rules by program
 

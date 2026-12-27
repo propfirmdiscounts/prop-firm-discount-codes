@@ -2,12 +2,18 @@
 
 > Every deal from the last 2 months (since 2026-11-01), newest first, as one table with how each code redeems. Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
-Every prop firm promo code on PropFirmDiscount in one place: 3,691 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
+Every prop firm promo code on PropFirmDiscount in one place: 3,695 listed deals covering challenges, evaluations, resets and funded-account add-ons from 148 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% OFF | 2026-12-28 15:00 | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
+| 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
+| 2026-12-27 | Alpha Capital Group | Alpha Capital Group 30% Off + Buy 1 Get 1 Free Direct | 30% OFF | 2027-01-01 18:59 | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-30-off-direct-buy-1-get-1/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas $1 Flash Challenge Entry Deal | Only $1 | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 40% Off Free Retry | 40% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 60% Off Instant Account | 60% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/ |
 | 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | 2026-12-29 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
 | 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% OFF | 2026-12-28 07:00 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
 | 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |

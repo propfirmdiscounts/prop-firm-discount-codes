@@ -42,29 +42,32 @@ Compare every TEFS challenge side by side — regular and discounted checkout fe
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Challenge | $1.5K | $19 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Intro. One-Time Payment |
-| Challenge | $5K | $55 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Builder. One-Time Payment |
-| Challenge | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Growth. One-Time Payment |
-| Challenge | $25K | $199 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Advanced. One-Time Payment |
-| Challenge | $50K | $319 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Pro. One-Time Payment |
-| Challenge | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Elite. One-Time Payment |
-| Challenge | $200K | $969 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Premium. One-Time Payment |
-| Instant Funding | $2K | $75 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Intro. One-Time Payment |
-| Instant Funding | $12.5K | $445 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Builder. One-Time Payment |
-| Instant Funding | $20K | $765 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Growth. One-Time Payment |
-| Instant Funding | $66K | $2,485 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Advanced. One-Time Payment |
-| Instant Funding | $130K | $4,945 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Pro. One-Time Payment |
-| Instant Funding | $210K | $7,975 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Elite. One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Challenge | $1.5K | USD | $19 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Intro. One-Time Payment |
+| Challenge | $5K | USD | $55 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Builder. One-Time Payment |
+| Challenge | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Growth. One-Time Payment |
+| Challenge | $25K | USD | $199 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Advanced. One-Time Payment |
+| Challenge | $50K | USD | $319 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Pro. One-Time Payment |
+| Challenge | $100K | USD | $499 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Elite. One-Time Payment |
+| Challenge | $200K | USD | $969 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). · Premium. One-Time Payment |
+| Instant Funding | $2K | USD | $75 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Intro. One-Time Payment |
+| Instant Funding | $12.5K | USD | $445 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Builder. One-Time Payment |
+| Instant Funding | $20K | USD | $765 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Growth. One-Time Payment |
+| Instant Funding | $66K | USD | $2,485 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Advanced. One-Time Payment |
+| Instant Funding | $130K | USD | $4,945 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Pro. One-Time Payment |
+| Instant Funding | $210K | USD | $7,975 | - | - | No code required — discount via link | One-Time Payment. Multi-asset account (stocks, Forex, crypto, commodities, indices, futures). Account size is buying power. · Elite. One-Time Payment |
 
 ### TEFS evaluation rules by program
 
 - **Challenge (e.g. $1.5K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% static · Min Trading Days: 4 days · Leverage: Forex 16x, Metals 8x, Futures/Indices 5x, Stocks 1x, Crypto 0.5x
-  - Performance: Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 6% static · Min Trading Days: None · Profit Split: 80% · First Payout: 30 days after first trade (monthly) · Payout Cap: $15,000/month · Leverage: Forex 16x, Metals 8x, Futures/Indices 5x, Stocks 1x, Crypto 0.5x
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% static (Static) · Profit Split: 80% · Min Trading Days: 4 days · Time Limit: Unlimited · Max Leverage: Forex 16x, Metals 8x, Futures/Indices 5x, Stocks 1x, Crypto 0.5x · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $460,000 · Scaling Plan: Not Published · First Payout Wait: 30 days · Payout Cycle: Monthly · Payout Buffer: Not Published · Payout Cap: $15,000/month
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant Funding (e.g. $2K)**
-  - Performance: Profit Target: None · Daily Drawdown: None · Max Drawdown: 5% static · Min Trading Days: None · Profit Split: 65% · First Payout: Monthly (month-end) · Payout Cap: $15,000/month · Leverage: Forex 16x, Metals 8x, Futures/Indices 5x, Stocks 1x, Crypto 0.5x
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 5% (Static) · Profit Split: 65% - 85% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: Forex 16x, Metals 8x, Futures/Indices 5x, Stocks 1x, Crypto 0.5x · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $460,000 · Scaling Plan: Not Published · First Payout Wait: 30 days · Payout Cycle: Monthly · Payout Buffer: Not Published · Payout Cap: $15,000/month
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## TEFS active promotions & deal ledger
 

@@ -42,29 +42,32 @@ Compare every EverTrader challenge side by side — regular and discounted check
 
 The pricing table covers 9 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Transparent 2-Step | $10K | $139 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent 2-Step | $25K | $349 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent 2-Step | $50K | $399 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent 1-Step | $10K | $99 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent 1-Step | $25K | $199 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent 1-Step | $50K | $349 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent Instant | $10K | $189 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent Instant | $25K | $429 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
-| Transparent Instant | $50K | $899 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Transparent 2-Step | $10K | USD | $139 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent 2-Step | $25K | USD | $349 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent 2-Step | $50K | USD | $399 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent 1-Step | $10K | USD | $99 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent 1-Step | $25K | USD | $199 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent 1-Step | $50K | USD | $349 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent Instant | $10K | USD | $189 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent Instant | $25K | USD | $429 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
+| Transparent Instant | $50K | USD | $899 | - | - | No code required — discount via link | No Activation Fee, One-Time Payment |
 
 ### EverTrader evaluation rules by program
 
 - **Transparent 2-Step (e.g. $50K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% (initial balance) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (initial balance) · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% (initial balance) · Max Drawdown: 10% (static) · Min Trading Days: None · Consistency: None · Profit Split: 90% · First Payout: Day 1 · Payout Cap: None · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% (initial balance) · Max Drawdown: 10% (static) (Static) · Profit Split: 90% → 95% · Min Trading Days: 3 per phase · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — 14 days between payouts; +7% above cushion after first payout; min payout 1%; $200 Test Withdrawal day 1 · Payout Buffer: 10% cushion; 5% after 2 payouts; 0 after 4 payouts · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Conditional — Same trade across multiple accounts forbidden · Martingale / Grid: Not Published
 - **Transparent 1-Step (e.g. $50K)**
-  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Profit Split: 90% · First Payout: Day 1 · Payout Cap: None · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) (Static) · Profit Split: 90% → 95% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — 14 days between payouts; +10% above cushion after first payout; min payout 1%; $100 Test Withdrawal day 1 · Payout Buffer: 10% cushion; 5% after 2 payouts; 0 after 4 payouts · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Conditional — Same trade across multiple accounts forbidden · Martingale / Grid: Not Published
 - **Transparent Instant (e.g. $50K)**
-  - Performance Rules: Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: No wait · Payout Cap: None · Leverage: 1:10
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% (initial balance) · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: None · Eval Consistency: No · Max Leverage: 1:10 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (No exam to refund) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — First payout processed in 24h; 14 days between payouts; +10% above cushion after first payout · Payout Buffer: 10% cushion; 0 after 4 payouts · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Conditional — Same trade across multiple accounts forbidden · Martingale / Grid: Not Published
 
 ## EverTrader active promotions & deal ledger
 

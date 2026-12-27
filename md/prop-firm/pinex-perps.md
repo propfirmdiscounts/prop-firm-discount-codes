@@ -49,22 +49,22 @@ Compare every PineX Perps challenge side by side — regular and discounted chec
 
 The pricing table covers 14 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Turbo | $5K | $28 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Turbo | $10K | $55 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Turbo | $25K | $132 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Turbo | $50K | $220 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Pro | $5K | $35 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Pro | $10K | $60 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Pro | $25K | $160 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Pro | $50K | $300 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Pro | $100K | $600 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Classic | $5K | $60 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Classic | $10K | $110 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Classic | $25K | $275 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Classic | $50K | $500 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
-| Classic | $100K | $999 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Turbo | $5K | USD | $28 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Turbo | $10K | USD | $55 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Turbo | $25K | USD | $132 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Turbo | $50K | USD | $220 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Pro | $5K | USD | $35 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Pro | $10K | USD | $60 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Pro | $25K | USD | $160 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Pro | $50K | USD | $300 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Pro | $100K | USD | $600 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Classic | $5K | USD | $60 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Classic | $10K | USD | $110 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Classic | $25K | USD | $275 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Classic | $50K | USD | $500 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
+| Classic | $100K | USD | $999 | - | - | No code required — discount via link | Default variant: 80% reward split · One-Time Payment · Configurable 90% split add-on · 80% split default variant · One-Time Payment |
 
 ### PineX Perps evaluation rules by program
 

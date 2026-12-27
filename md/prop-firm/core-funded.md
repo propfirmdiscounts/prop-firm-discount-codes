@@ -42,39 +42,39 @@ Compare every Core Funded challenge side by side — regular and discounted chec
 
 The pricing table covers 31 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant | $5K | $99 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| Instant | $10K | $149 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| Instant | $25K | $249 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| Instant | $50K | $449 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| Instant | $100K | $799 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| Instant | $200K | $1,499 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| Instant | $300K | $2,499 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| Instant | $400K | $4,999 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
-| 1-Step | $5K | $39 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $10K | $59 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $15K | $79 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $25K | $99 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $50K | $199 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $100K | $399 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $200K | $699 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $300K | $1,099 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 1-Step | $400K | $2,099 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
-| 2-Step | $5K | $49 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $10K | $69 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $15K | $89 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $25K | $109 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $50K | $229 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $100K | $449 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $200K | $799 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $300K | $1,299 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step | $400K | $2,499 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
-| 2-Step Flex | $10K | $79 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
-| 2-Step Flex | $25K | $179 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
-| 2-Step Flex | $50K | $329 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
-| 2-Step Flex | $100K | $599 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
-| 2-Step Flex | $200K | $1,099 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant | $5K | USD | $99 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $10K | USD | $149 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $25K | USD | $249 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $50K | USD | $449 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $100K | USD | $799 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $200K | USD | $1,499 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $300K | USD | $2,499 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| Instant | $400K | USD | $4,999 | - | - | No code required — discount via link | Default variant: Standard Instant · No Activation Fee · Configurable add-ons · Standard Instant default variant · No Activation Fee |
+| 1-Step | $5K | USD | $39 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $10K | USD | $59 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $15K | USD | $79 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $25K | USD | $99 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $50K | USD | $199 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $100K | USD | $399 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $200K | USD | $699 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $300K | USD | $1,099 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 1-Step | $400K | USD | $2,099 | - | - | No code required — discount via link | Default variant: Standard 1-Step · No Activation Fee · Configurable add-ons · Standard 1-Step default variant · No Activation Fee |
+| 2-Step | $5K | USD | $49 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $10K | USD | $69 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $15K | USD | $89 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $25K | USD | $109 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $50K | USD | $229 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $100K | USD | $449 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $200K | USD | $799 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $300K | USD | $1,299 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step | $400K | USD | $2,499 | - | - | No code required — discount via link | Default variant: Standard 2-Step · No Activation Fee · Configurable add-ons · Standard 2-Step default variant · No Activation Fee |
+| 2-Step Flex | $10K | USD | $79 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $25K | USD | $179 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $50K | USD | $329 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $100K | USD | $599 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
+| 2-Step Flex | $200K | USD | $1,099 | - | - | No code required — discount via link | Default variant: Standard 2-Step Flex · No Activation Fee · Configurable add-ons · Standard 2-Step Flex default variant · No Activation Fee |
 
 ### Core Funded evaluation rules by program
 

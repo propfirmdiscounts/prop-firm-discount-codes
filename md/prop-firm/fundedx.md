@@ -42,47 +42,51 @@ Compare every FundedX challenge side by side — regular and discounted checkout
 
 The pricing table covers 24 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Turbo | $10K | $49 | - | - | No code required — discount via link |
-| Turbo | $25K | $99 | - | - | No code required — discount via link |
-| Turbo | $50K | $199 | - | - | No code required — discount via link |
-| Turbo | $100K | $299 | - | - | No code required — discount via link |
-| 1 Phase | $5K | $76 | - | - | No code required — discount via link |
-| 1 Phase | $10K | $106 | - | - | No code required — discount via link |
-| 1 Phase | $25K | $196 | - | - | No code required — discount via link |
-| 1 Phase | $50K | $246 | - | - | No code required — discount via link |
-| 1 Phase | $100K | $376 | - | - | No code required — discount via link |
-| 1 Phase | $200K | $696 | - | - | No code required — discount via link |
-| 2 Phase | $5K | $76 | - | - | No code required — discount via link |
-| 2 Phase | $10K | $106 | - | - | No code required — discount via link |
-| 2 Phase | $25K | $196 | - | - | No code required — discount via link |
-| 2 Phase | $50K | $246 | - | - | No code required — discount via link |
-| 2 Phase | $100K | $376 | - | - | No code required — discount via link |
-| 2 Phase | $200K | $696 | - | - | No code required — discount via link |
-| Instant | $5K | $60 | - | - | No code required — discount via link |
-| Instant | $10K | $89 | - | - | No code required — discount via link |
-| Instant | $25K | $189 | - | - | No code required — discount via link |
-| Instant | $50K | $289 | - | - | No code required — discount via link |
-| Instant | $100K | $489 | - | - | No code required — discount via link |
-| Instant | $200K | $689 | - | - | No code required — discount via link |
-| Instant | $400K | $3,000 | - | - | No code required — discount via link |
-| Instant | $800K | $5,000 | - | - | No code required — discount via link |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Turbo | $10K | USD | $49 | - | - | No code required — discount via link |
+| Turbo | $25K | USD | $99 | - | - | No code required — discount via link |
+| Turbo | $50K | USD | $199 | - | - | No code required — discount via link |
+| Turbo | $100K | USD | $299 | - | - | No code required — discount via link |
+| 1 Phase | $5K | USD | $76 | - | - | No code required — discount via link |
+| 1 Phase | $10K | USD | $106 | - | - | No code required — discount via link |
+| 1 Phase | $25K | USD | $196 | - | - | No code required — discount via link |
+| 1 Phase | $50K | USD | $246 | - | - | No code required — discount via link |
+| 1 Phase | $100K | USD | $376 | - | - | No code required — discount via link |
+| 1 Phase | $200K | USD | $696 | - | - | No code required — discount via link |
+| 2 Phase | $5K | USD | $76 | - | - | No code required — discount via link |
+| 2 Phase | $10K | USD | $106 | - | - | No code required — discount via link |
+| 2 Phase | $25K | USD | $196 | - | - | No code required — discount via link |
+| 2 Phase | $50K | USD | $246 | - | - | No code required — discount via link |
+| 2 Phase | $100K | USD | $376 | - | - | No code required — discount via link |
+| 2 Phase | $200K | USD | $696 | - | - | No code required — discount via link |
+| Instant | $5K | USD | $60 | - | - | No code required — discount via link |
+| Instant | $10K | USD | $89 | - | - | No code required — discount via link |
+| Instant | $25K | USD | $189 | - | - | No code required — discount via link |
+| Instant | $50K | USD | $289 | - | - | No code required — discount via link |
+| Instant | $100K | USD | $489 | - | - | No code required — discount via link |
+| Instant | $200K | USD | $689 | - | - | No code required — discount via link |
+| Instant | $400K | USD | $3,000 | - | - | No code required — discount via link |
+| Instant | $800K | USD | $5,000 | - | - | No code required — discount via link |
 
 ### FundedX evaluation rules by program
 
 - **Turbo (e.g. $10K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 5% · Min Trading Days: None · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 5% · Min Trading Days: None · Consistency: None · Profit Split: 95% · First Payout: Every 14 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 5% · Daily Drawdown: 3% · Max Drawdown: 4% (Not Published) · Profit Split: 100% · Min Trading Days: None (0 days) · Time Limit: 7 days · Max Leverage: 1:50 · Fee Refund Policy: Non-refundable (No refunds after credentials issued (fundedx.com/refund))
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $100,000 (Largest Turbo account size published on fundedx.com) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Allowed · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1 Phase (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency: 60% · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Min Trading Days: None · Consistency: 60% · Profit Split: 95% · First Payout: Every 14 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 7% (Not Published) · Profit Split: 80% - 100% · Min Trading Days: 5 days · Time Limit: Unlimited · Max Leverage: 1:50 · Fee Refund Policy: Non-refundable (No refunds after credentials issued (fundedx.com/refund))
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $200,000 (Largest 1 Phase account size published on fundedx.com) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Phase (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: None · Consistency: None · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: None · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: None · Consistency: None · Profit Split: 95% · First Payout: Every 14 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Not Published) · Profit Split: 80% - 100% · Min Trading Days: 3 days · Time Limit: Unlimited · Max Leverage: 1:50 · Fee Refund Policy: Non-refundable (No refunds after credentials issued (fundedx.com/refund))
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $200,000 (Largest 2 Phase account size published on fundedx.com) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% (Static) · Min Trading Days: 7 · Consistency: 15% · Profit Split: 95% · First Payout: Every 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (Not Published) · Profit Split: 95% · Min Trading Days: 7 days · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) — No single day may exceed 15% of total profit at payout · Max Leverage: 1:50 · Fee Refund Policy: Non-refundable (No refunds after credentials issued (fundedx.com/refund))
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) — No single day may exceed 15% of total profit at payout · Max Capital Allocation: $800,000 (Largest Instant account size published on fundedx.com) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Minimum 7 trading days before withdrawal · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Conditional — No tick scalping · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## FundedX active promotions & deal ledger
 

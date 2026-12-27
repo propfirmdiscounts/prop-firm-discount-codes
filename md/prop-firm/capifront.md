@@ -42,41 +42,41 @@ Compare every Capifront challenge side by side — regular and discounted checko
 
 The pricing table covers 33 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2-Step | $3K | $19 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
-| 2-Step | $5K | $29 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
-| 2-Step | $10K | $49 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
-| 2-Step | $25K | $119 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
-| 2-Step | $50K | $209 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
-| 2-Step | $100K | $339 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
-| 2-Step | $200K | $449 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
-| 1-Step | $3K | $29 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
-| 1-Step | $5K | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
-| 1-Step | $10K | $69 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
-| 1-Step | $25K | $129 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
-| 1-Step | $50K | $229 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
-| 1-Step | $100K | $369 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
-| 1-Step | $200K | $549 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
-| 3-Step | $3K | $17 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
-| 3-Step | $5K | $27 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
-| 3-Step | $10K | $45 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
-| 3-Step | $25K | $109 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
-| 3-Step | $50K | $189 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
-| 3-Step | $100K | $299 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
-| 3-Step | $200K | $399 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
-| Pro | $3K | $39 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
-| Pro | $5K | $69 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
-| Pro | $10K | $99 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
-| Pro | $25K | $179 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
-| Pro | $50K | $319 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
-| Pro | $100K | $519 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
-| Pro | $200K | $769 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
-| Instant | $10K | $139 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
-| Instant | $25K | $299 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
-| Instant | $50K | $399 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
-| Instant | $100K | $599 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
-| Instant | $200K | $899 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2-Step | $3K | USD | $19 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $5K | USD | $29 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $10K | USD | $49 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $25K | USD | $119 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $50K | USD | $209 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $100K | USD | $339 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 2-Step | $200K | USD | $449 | - | - | No code required — discount via link | 2-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $3K | USD | $29 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $5K | USD | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $10K | USD | $69 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $25K | USD | $129 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $50K | USD | $229 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $100K | USD | $369 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 1-Step | $200K | USD | $549 | - | - | No code required — discount via link | 1-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $3K | USD | $17 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $5K | USD | $27 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $10K | USD | $45 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $25K | USD | $109 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $50K | USD | $189 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $100K | USD | $299 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| 3-Step | $200K | USD | $399 | - | - | No code required — discount via link | 3-Step Evaluation · One-time fee (refundable on first payout) |
+| Pro | $3K | USD | $39 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $5K | USD | $69 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $10K | USD | $99 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $25K | USD | $179 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $50K | USD | $319 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $100K | USD | $519 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Pro | $200K | USD | $769 | - | - | No code required — discount via link | 1-Step Pro Evaluation · One-time fee (refundable on first payout) |
+| Instant | $10K | USD | $139 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $25K | USD | $299 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $50K | USD | $399 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $100K | USD | $599 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
+| Instant | $200K | USD | $899 | - | - | No code required — discount via link | Instant Funded · One-time fee (not refunded) |
 
 ### Capifront evaluation rules by program
 

@@ -49,68 +49,78 @@ Compare every Arctic Funding challenge side by side — regular and discounted c
 
 The pricing table covers 31 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | CFD 1 Step | $25K | $190 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
-| Forex/CFD | CFD 1 Step | $50K | $375 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
-| Forex/CFD | CFD 1 Step | $100K | $750 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
-| Forex/CFD | CFD 1 Step | $150K | $1,170 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
-| Forex/CFD | CFD 1 Step | $200K | $1,585 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
-| Forex/CFD | CFD 2 Step | $25K | $244 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
-| Forex/CFD | CFD 2 Step | $50K | $480 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
-| Forex/CFD | CFD 2 Step | $100K | $960 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
-| Forex/CFD | CFD 2 Step | $150K | $1,440 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
-| Forex/CFD | CFD 2 Step | $200K | $1,920 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
-| Forex/CFD | CFD Mini | $10K | $10 | - | - | No code required — discount via link | CFD Mini 1-Step evaluation. |
-| Forex/CFD | CFD Instant | $2.5K | $29 | - | - | No code required — discount via link | CFD Instant funded account. |
-| Forex/CFD | CFD Instant | $5K | $39 | - | - | No code required — discount via link | CFD Instant funded account. |
-| Forex/CFD | CFD Instant | $10K | $59 | - | - | No code required — discount via link | CFD Instant funded account. |
-| Forex/CFD | CFD Instant | $25K | $99 | - | - | No code required — discount via link | CFD Instant funded account. |
-| Forex/CFD | CFD Instant | $50K | $199 | - | - | No code required — discount via link | CFD Instant funded account. |
-| Forex/CFD | CFD Instant | $100K | $399 | - | - | No code required — discount via link | CFD Instant funded account. |
-| Forex/CFD | CFD Instant | $200K | $799 | - | - | No code required — discount via link | CFD Instant funded account. |
-| Futures | Futures 1 Step | $25K | $62 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
-| Futures | Futures 1 Step | $50K | $124 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
-| Futures | Futures 1 Step | $100K | $186 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
-| Futures | Futures 1 Step | $150K | $249 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
-| Futures | Futures Mini | $10K | $10 | - | - | No code required — discount via link | Futures Mini 1-Step evaluation. |
-| Futures | Futures Instant | $50K | $199 | - | - | No code required — discount via link | Futures Instant funded account. |
-| Futures | Futures Instant | $100K | $399 | - | - | No code required — discount via link | Futures Instant funded account. |
-| Futures | Futures Instant | $150K | $599 | - | - | No code required — discount via link | Futures Instant funded account. |
-| Crypto | Crypto 1 Step | $25K | $262 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
-| Crypto | Crypto 1 Step | $50K | $525 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
-| Crypto | Crypto 1 Step | $100K | $1,050 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
-| Crypto | Crypto 1 Step | $150K | $1,550 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
-| Crypto | Crypto Mini | $10K | $10 | - | - | No code required — discount via link | Crypto Mini 1-Step evaluation. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | CFD 1 Step | $25K | USD | $190 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
+| Forex/CFD | CFD 1 Step | $50K | USD | $375 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
+| Forex/CFD | CFD 1 Step | $100K | USD | $750 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
+| Forex/CFD | CFD 1 Step | $150K | USD | $1,170 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
+| Forex/CFD | CFD 1 Step | $200K | USD | $1,585 | - | - | No code required — discount via link | CFD 1-Step evaluation. |
+| Forex/CFD | CFD 2 Step | $25K | USD | $244 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
+| Forex/CFD | CFD 2 Step | $50K | USD | $480 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
+| Forex/CFD | CFD 2 Step | $100K | USD | $960 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
+| Forex/CFD | CFD 2 Step | $150K | USD | $1,440 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
+| Forex/CFD | CFD 2 Step | $200K | USD | $1,920 | - | - | No code required — discount via link | CFD 2-Step evaluation. |
+| Forex/CFD | CFD Mini | $10K | USD | $10 | - | - | No code required — discount via link | CFD Mini 1-Step evaluation. |
+| Forex/CFD | CFD Instant | $2.5K | USD | $29 | - | - | No code required — discount via link | CFD Instant funded account. |
+| Forex/CFD | CFD Instant | $5K | USD | $39 | - | - | No code required — discount via link | CFD Instant funded account. |
+| Forex/CFD | CFD Instant | $10K | USD | $59 | - | - | No code required — discount via link | CFD Instant funded account. |
+| Forex/CFD | CFD Instant | $25K | USD | $99 | - | - | No code required — discount via link | CFD Instant funded account. |
+| Forex/CFD | CFD Instant | $50K | USD | $199 | - | - | No code required — discount via link | CFD Instant funded account. |
+| Forex/CFD | CFD Instant | $100K | USD | $399 | - | - | No code required — discount via link | CFD Instant funded account. |
+| Forex/CFD | CFD Instant | $200K | USD | $799 | - | - | No code required — discount via link | CFD Instant funded account. |
+| Futures | Futures 1 Step | $25K | USD | $62 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
+| Futures | Futures 1 Step | $50K | USD | $124 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
+| Futures | Futures 1 Step | $100K | USD | $186 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
+| Futures | Futures 1 Step | $150K | USD | $249 | - | - | No code required — discount via link | Futures 1-Step evaluation. |
+| Futures | Futures Mini | $10K | USD | $10 | - | - | No code required — discount via link | Futures Mini 1-Step evaluation. |
+| Futures | Futures Instant | $50K | USD | $199 | - | - | No code required — discount via link | Futures Instant funded account. |
+| Futures | Futures Instant | $100K | USD | $399 | - | - | No code required — discount via link | Futures Instant funded account. |
+| Futures | Futures Instant | $150K | USD | $599 | - | - | No code required — discount via link | Futures Instant funded account. |
+| Crypto | Crypto 1 Step | $25K | USD | $262 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
+| Crypto | Crypto 1 Step | $50K | USD | $525 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
+| Crypto | Crypto 1 Step | $100K | USD | $1,050 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
+| Crypto | Crypto 1 Step | $150K | USD | $1,550 | - | - | No code required — discount via link | Crypto 1-Step evaluation. |
+| Crypto | Crypto Mini | $10K | USD | $10 | - | - | No code required — discount via link | Crypto Mini 1-Step evaluation. |
 
 ### Arctic Funding evaluation rules by program
 
 - **Forex/CFD — CFD 1 Step (e.g. $25K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (trailing) · Consistency: None · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (trailing) · Consistency: None · Profit Split: 80% · First Payout: Anytime · Payout Cap: Unlimited · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (trailing) (Trailing) · Profit Split: 80% · Min Trading Days: Not Published · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Up to $1M combined / 20 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±3m window) · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — CFD 2 Step (e.g. $25K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: 4 · Leverage: 1:50
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: 4 · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 7% (static) · Min Trading Days: 4 · Profit Split: 90% · First Payout: Anytime · Payout Cap: Unlimited · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (static) (Static) · Profit Split: 90% · Min Trading Days: 4 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 · Max Contracts: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Up to $1M combined / 20 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±3m window) · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — CFD Mini (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (static) · Consistency: 25% · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (static) · Consistency: 25% · Profit Split: 60% · First Payout: After $300 profit (3%) · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (static) (Static) · Profit Split: 60% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (25% max/day) · Max Leverage: 1:50 · Max Contracts: Not Published · Activation Fee: $100 (one-time) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (3% profit required; 7/10 profitable days) · Payout Buffer: 3% · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — CFD Instant (e.g. $2.5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 4% (EOD trailing) · Min Trading Days: None · Consistency: 15% · Profit Split: 75% · First Payout: Anytime · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 4% (End-of-Day (EOD)) · Profit Split: 75% · Min Trading Days: None (0 days) · Time Limit: 14 days inactivity · Eval Consistency: Yes (15% max/day) · Max Leverage: 1:50 · Max Contracts: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: 30 days — First payout anytime; minimum withdrawal 1% · Payout Buffer: 5% · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Futures 1 Step (e.g. $25K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 3% (intraday trailing) · Consistency: 40% · Leverage: 3 minis / 30 micros
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 3% (intraday trailing) · Min Trading Days: 5 profitable days · Consistency: 40% · Profit Split: 90% · First Payout: After 5 profitable days · Payout Cap: 5% per payout · Leverage: 3 minis / 30 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 3% (intraday trailing) (Intraday Trailing) · Profit Split: 90% · Min Trading Days: 5 profitable days · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: Per size (50K: 3 minis / 30 micros) · Activation Fee: $149 (one-time) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Every 5 profitable days — 5 profitable days · Payout Buffer: 3% · Payout Cap: 5% per payout
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Futures Mini (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (static) · Consistency: 25% · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (static) · Consistency: 25% · Profit Split: 60% · First Payout: After $300 profit (3%) · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (static) (Static) · Profit Split: 60% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (25% max/day) · Max Leverage: 1:50 · Max Contracts: Not Published · Activation Fee: $100 (one-time) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (3% profit required; 7/10 profitable days) · Payout Buffer: 3% · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Futures Instant (e.g. $50K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 4% (EOD trailing) · Min Trading Days: None · Consistency: 15% · Profit Split: 75% · First Payout: Anytime · Leverage: 3 minis / 30 micros
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 4% (End-of-Day (EOD)) · Profit Split: 75% · Min Trading Days: None (0 days) · Time Limit: 14 days inactivity · Eval Consistency: Yes (15% max/day) · Max Leverage: Not Published · Max Contracts: 3 minis / 30 micros · Monthly Fee: $29/mo · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: 30 days — First payout anytime; minimum withdrawal 1% · Payout Buffer: 5% · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Crypto 1 Step (e.g. $25K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: ±3% daily cap · Max Drawdown: 6% (static) · Consistency: None · Leverage: 5:1 BTC/ETH, 2:1 others
-  - Performance Rules: Daily Drawdown: ±3% daily cap · Max Drawdown: 6% (static) · Consistency: None · Profit Split: 90% · First Payout: Anytime · Payout Cap: Unlimited · Leverage: 5:1 BTC/ETH, 2:1 others
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: ±3% daily cap · Max Drawdown: 6% (static) (Static) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 5:1 BTC/ETH, 2:1 others · Max Contracts: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Crypto Mini (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (static) · Consistency: 25% · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (static) · Consistency: 25% · Profit Split: 60% · First Payout: After $300 profit (3%) · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (static) (Static) · Profit Split: 60% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (25% max/day) · Max Leverage: Up to 1:50 · Max Contracts: Not Published · Activation Fee: $100 (one-time) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (3% profit required; 7/10 profitable days) · Payout Buffer: 3% · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Arctic Funding active promotions & deal ledger
 

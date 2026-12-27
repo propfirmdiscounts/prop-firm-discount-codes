@@ -42,16 +42,16 @@ Compare every BloomFunded challenge side by side — regular and discounted chec
 
 The pricing table covers 8 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step | $5K | $75 | $56.25 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 1-Step | $10K | $150 | $112.50 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 1-Step | $25K | $220 | $165 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
-| 2-Step | $5K | $59 | $44.25 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 2-Step | $10K | $95 | $71.25 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
-| 2-Step | $25K | $169 | $126.75 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
-| Instant | $5K | $125 | $93.75 | 25% off | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
-| Instant | $10K | $200 | $150 | 25% off | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Step | $5K | USD | $75 | $56.25 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 1-Step | $10K | USD | $150 | $112.50 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 1-Step | $25K | USD | $220 | $165 | 25% off | No code required — discount via link | Synthetic indices only · 1-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
+| 2-Step | $5K | USD | $59 | $44.25 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 2-Step | $10K | USD | $95 | $71.25 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 80% |
+| 2-Step | $25K | USD | $169 | $126.75 | 25% off | No code required — discount via link | Synthetic indices only · 2-Step evaluation · Synthetic indices only · Default variant · Profit split 60% |
+| Instant | $5K | USD | $125 | $93.75 | 25% off | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
+| Instant | $10K | USD | $200 | $150 | 25% off | No code required — discount via link | Synthetic indices only · Instant funded · Synthetic indices only · Default variant · Profit split 80% |
 
 ### BloomFunded evaluation rules by program
 

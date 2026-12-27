@@ -20,7 +20,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 80% off deal (Express to Live)
 
-| Account Size | Regular Fee | Est. Deal Price (-80%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-80%) | Code |
 |---|---|---|---|
 | $25K | $277 | **$55.40** | PFD |
 | $50K | $723 | **$144.60** | PFD |

@@ -49,52 +49,57 @@ The ThinkCapital discount code PFD offers 50% off eligible accounts. Compare reg
 
 The pricing table covers 26 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| LIGHTNING | $5K | $59 | $29.50 | 50% off | PFD | One Step Challenge |
-| LIGHTNING | $10K | $99 | $49.50 | 50% off | PFD | One Step Challenge |
-| LIGHTNING | $25K | $199 | $99.50 | 50% off | PFD | One Step Challenge |
-| LIGHTNING | $50K | $299 | $149.50 | 50% off | PFD | One Step Challenge |
-| LIGHTNING | $100K | $499 | $249.50 | 50% off | PFD | One Step Challenge |
-| DUAL STEP | $5K | $59 | $29.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
-| DUAL STEP | $10K | $99 | $49.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
-| DUAL STEP | $25K | $199 | $99.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
-| DUAL STEP | $50K | $299 | $149.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
-| DUAL STEP | $100K | $499 | $249.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
-| NEXUS | $5K | $39 | $19.50 | 50% off | PFD | Three Step Challenge |
-| NEXUS | $10K | $79 | $39.50 | 50% off | PFD | Three Step Challenge |
-| NEXUS | $25K | $139 | $69.50 | 50% off | PFD | Three Step Challenge |
-| NEXUS | $50K | $199 | $99.50 | 50% off | PFD | Three Step Challenge |
-| NEXUS | $100K | $349 | $174.50 | 50% off | PFD | Three Step Challenge |
-| BOLT | $2.5K | $39 | $19.50 | 50% off | PFD | Instant Funding — Bolt variant. |
-| BOLT | $5K | $71 | $35.50 | 50% off | PFD | Instant Funding — Bolt variant. |
-| BOLT | $10K | $127 | $63.50 | 50% off | PFD | Instant Funding — Bolt variant. |
-| BOLT | $25K | $279 | $139.50 | 50% off | PFD | Instant Funding — Bolt variant. |
-| BOLT | $50K | $479 | $239.50 | 50% off | PFD | Instant Funding — Bolt variant. |
-| BOLT | $100K | $899 | $449.50 | 50% off | PFD | Instant Funding — Bolt variant. |
-| BOLT FLEX | $2.5K | $59 | $29.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
-| BOLT FLEX | $5K | $107 | $53.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
-| BOLT FLEX | $10K | $191 | $95.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
-| BOLT FLEX | $25K | $419 | $209.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
-| BOLT FLEX | $50K | $719 | $359.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| LIGHTNING | $5K | USD | $59 | $29.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $10K | USD | $99 | $49.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $25K | USD | $199 | $99.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $50K | USD | $299 | $149.50 | 50% off | PFD | One Step Challenge |
+| LIGHTNING | $100K | USD | $499 | $249.50 | 50% off | PFD | One Step Challenge |
+| DUAL STEP | $5K | USD | $59 | $29.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $10K | USD | $99 | $49.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $25K | USD | $199 | $99.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $50K | USD | $299 | $149.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| DUAL STEP | $100K | USD | $499 | $249.50 | 50% off | PFD | Two Step Challenge — Intraday and Swing variants; Intraday shown. |
+| NEXUS | $5K | USD | $39 | $19.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $10K | USD | $79 | $39.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $25K | USD | $139 | $69.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $50K | USD | $199 | $99.50 | 50% off | PFD | Three Step Challenge |
+| NEXUS | $100K | USD | $349 | $174.50 | 50% off | PFD | Three Step Challenge |
+| BOLT | $2.5K | USD | $39 | $19.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $5K | USD | $71 | $35.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $10K | USD | $127 | $63.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $25K | USD | $279 | $139.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $50K | USD | $479 | $239.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT | $100K | USD | $899 | $449.50 | 50% off | PFD | Instant Funding — Bolt variant. |
+| BOLT FLEX | $2.5K | USD | $59 | $29.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $5K | USD | $107 | $53.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $10K | USD | $191 | $95.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $25K | USD | $419 | $209.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
+| BOLT FLEX | $50K | USD | $719 | $359.50 | 50% off | PFD | Instant Funding — Bolt Flex variant. |
 
 ### ThinkCapital evaluation rules by program
 
 - **LIGHTNING (e.g. $5K)**
-  - Challenge Rules: Consistency Rule: None · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% Trailing · Min Trading Days: 3 days · Leverage: 1:30
-  - Performance Rules: Consistency Rule: None · Daily Drawdown: 3% · Max Drawdown: 6% Trailing · Profit Split: 80% (90% with scaling or add-on) · First Payout: 14 days · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% Trailing (Trailing) · Profit Split: 80% (90% with scaling) · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: 1:30
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (6% trailing (funded max loss)) · Funded Consistency: No · Max Capital Allocation: $600,000 (Firm-wide: manage up to $600K (official site)) · Scaling Plan: Profit split increases from 80% to 90% with scaling · First Payout Wait: 14 days · Payout Cycle: 14 days — 7-day payout frequency available as add-on · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **DUAL STEP (e.g. $5K)**
-  - Phase 1: Consistency Rule: None · Profit Target: 9% · Daily Drawdown: 4% · Max Drawdown: 7% Static · Min Trading Days: 3 days · Leverage: Dynamic up to 1:100
-  - Phase 2: Consistency Rule: None · Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 7% Static · Min Trading Days: 3 days · Leverage: Dynamic up to 1:100
-  - Performance Rules: Consistency Rule: None · Daily Drawdown: 4% · Max Drawdown: 8% Static · Profit Split: 80% (90% with scaling or add-on) · First Payout: 14 days · Leverage: Dynamic up to 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 9% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 7% (Intraday equity-based / Swing balance-based) (Static) · Profit Split: 80% (90% with scaling) · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Dynamic up to 1:100
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Funded max loss 8% (Intraday equity-based / Swing balance-based)) · Max Capital Allocation: $600,000 (Firm-wide: manage up to $600K (official site)) · Scaling Plan: Profit split increases from 80% to 90% with scaling · First Payout Wait: 14 days · Payout Cycle: 14 days — 7-day payout frequency available as add-on · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Swing variant only; not Intraday · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Swing variant only; not Intraday · Overnight Holding: Conditional — Swing variant only; not Intraday · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **NEXUS (e.g. $5K)**
-  - Phase 1: Consistency Rule: None · Profit Target: 7% · Daily Drawdown: 4% · Max Drawdown: 8% Static · Min Trading Days: 3 days · Leverage: 1:100
-  - Phase 2: Consistency Rule: None · Profit Target: 6% (Phase 3: 5%) · Daily Drawdown: 4% · Max Drawdown: 8% Static · Min Trading Days: 3 days · Leverage: 1:100
-  - Performance Rules: Consistency Rule: None · Daily Drawdown: 4% · Max Drawdown: 8% Static · Profit Split: 80% (90% with scaling or add-on) · First Payout: 14 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 7% · Phase 2: 6% · Phase 3: 5% · Daily Drawdown: 4% · Max Drawdown: 8% Static (Static) · Profit Split: 80% (90% with scaling) · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: 1:100
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (8% (funded max loss)) · Max Capital Allocation: $600,000 (Firm-wide: manage up to $600K (official site)) · Scaling Plan: Profit split increases from 80% to 90% with scaling · First Payout Wait: 14 days · Payout Cycle: 14 days — 7-day payout frequency available as add-on · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **BOLT (e.g. $2.5K)**
-  - Performance Rules: Consistency Rule: 20% · Daily Drawdown: 3% · Max Drawdown: 6% Trailing (equity-based) · Min Trading Days: None · Profit Split: 80% (90% with scaling or add-on) · First Payout: 14 days · Leverage: Dynamic up to 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% trailing, equity-based (Trailing) · Profit Split: 80% (90% add-on) · Min Trading Days: None (0 days) · Time Limit: Not Published · Max Leverage: Dynamic up to 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (6% trailing, equity-based (funded)) · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $600,000 (Firm-wide: manage up to $600K (official site)) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days — On-Demand Payouts and 90% profit split available as add-ons · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Weekend Holding available as add-on · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **BOLT FLEX (e.g. $2.5K)**
-  - Performance Rules: Consistency Rule: 25% · Daily Drawdown: 3% · Max Drawdown: 7% Trailing (balance-based) · Min Trading Days: None · Profit Split: 80% (90% with scaling or add-on) · First Payout: 14 days · Leverage: Dynamic up to 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 7% trailing, balance-based (Trailing) · Profit Split: 80% (90% add-on) · Min Trading Days: None (0 days) · Time Limit: Not Published · Max Leverage: Dynamic up to 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (7% trailing, balance-based (funded)) · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $600,000 (Firm-wide: manage up to $600K (official site)) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days — On-Demand Payouts and 90% profit split available as add-ons · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Weekend Holding available as add-on · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## ThinkCapital active promotions & deal ledger
 

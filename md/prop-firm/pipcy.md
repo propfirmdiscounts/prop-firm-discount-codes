@@ -42,38 +42,38 @@ Compare every Pipcy challenge side by side — regular and discounted checkout f
 
 The pricing table covers 30 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Classic 1-Step | $2.5K | $44 | $22 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Classic 1-Step | $5K | $77 | $38.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Classic 1-Step | $10K | $129 | $64.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Classic 1-Step | $25K | $245 | $122.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Classic 1-Step | $50K | $389 | $194.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Classic 1-Step | $100K | $699 | $349.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Classic 1-Step | $200K | $1,499 | $749.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Classic 2-Step | $2.5K | $34 | $17 | 50% off | No code required — discount via link | 2-Step Evaluation |
-| Classic 2-Step | $5K | $60 | $30 | 50% off | No code required — discount via link | 2-Step Evaluation |
-| Classic 2-Step | $10K | $105 | $52.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
-| Classic 2-Step | $25K | $209 | $104.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
-| Classic 2-Step | $50K | $345 | $172.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
-| Classic 2-Step | $100K | $619 | $309.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
-| Classic 2-Step | $200K | $1,269 | $634.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
-| Pips Mastery X2 | $2.5K | $29 | $14.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X2 | $5K | $41 | $20.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X2 | $10K | $78 | $39 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X2 | $25K | $137 | $68.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X2 | $50K | $275 | $137.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X2 | $100K | $479 | $239.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X3 | $2.5K | $25 | $12.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X3 | $5K | $37 | $18.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X3 | $10K | $54 | $27 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X3 | $25K | $125 | $62.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X3 | $50K | $217 | $108.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Pips Mastery X3 | $100K | $449 | $224.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
-| Instant | $10K | $350 | $175 | 50% off | No code required — discount via link | Instant Funded |
-| Instant | $25K | $750 | $375 | 50% off | No code required — discount via link | Instant Funded |
-| Instant | $50K | $1,420 | $710 | 50% off | No code required — discount via link | Instant Funded |
-| Instant | $100K | $2,700 | $1,350 | 50% off | No code required — discount via link | Instant Funded |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Classic 1-Step | $2.5K | USD | $44 | $22 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Classic 1-Step | $5K | USD | $77 | $38.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Classic 1-Step | $10K | USD | $129 | $64.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Classic 1-Step | $25K | USD | $245 | $122.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Classic 1-Step | $50K | USD | $389 | $194.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Classic 1-Step | $100K | USD | $699 | $349.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Classic 1-Step | $200K | USD | $1,499 | $749.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Classic 2-Step | $2.5K | USD | $34 | $17 | 50% off | No code required — discount via link | 2-Step Evaluation |
+| Classic 2-Step | $5K | USD | $60 | $30 | 50% off | No code required — discount via link | 2-Step Evaluation |
+| Classic 2-Step | $10K | USD | $105 | $52.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
+| Classic 2-Step | $25K | USD | $209 | $104.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
+| Classic 2-Step | $50K | USD | $345 | $172.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
+| Classic 2-Step | $100K | USD | $619 | $309.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
+| Classic 2-Step | $200K | USD | $1,269 | $634.50 | 50% off | No code required — discount via link | 2-Step Evaluation |
+| Pips Mastery X2 | $2.5K | USD | $29 | $14.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X2 | $5K | USD | $41 | $20.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X2 | $10K | USD | $78 | $39 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X2 | $25K | USD | $137 | $68.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X2 | $50K | USD | $275 | $137.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X2 | $100K | USD | $479 | $239.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X3 | $2.5K | USD | $25 | $12.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X3 | $5K | USD | $37 | $18.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X3 | $10K | USD | $54 | $27 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X3 | $25K | USD | $125 | $62.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X3 | $50K | USD | $217 | $108.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Pips Mastery X3 | $100K | USD | $449 | $224.50 | 50% off | No code required — discount via link | 1-Step Evaluation |
+| Instant | $10K | USD | $350 | $175 | 50% off | No code required — discount via link | Instant Funded |
+| Instant | $25K | USD | $750 | $375 | 50% off | No code required — discount via link | Instant Funded |
+| Instant | $50K | USD | $1,420 | $710 | 50% off | No code required — discount via link | Instant Funded |
+| Instant | $100K | USD | $2,700 | $1,350 | 50% off | No code required — discount via link | Instant Funded |
 
 ### Pipcy evaluation rules by program
 

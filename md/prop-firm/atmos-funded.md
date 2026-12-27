@@ -45,36 +45,39 @@ Compare every Atmos Funded challenge side by side — regular and discounted che
 
 The pricing table covers 16 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step Nova | $10K | $84 | $42 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $79 after passing = $84 total if passed |
-| 1-Step Nova | $25K | $189 | $94.50 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $184 after passing = $189 total if passed |
-| 1-Step Nova | $50K | $350 | $175 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $345 after passing = $350 total if passed |
-| 1-Step Nova | $100K | $574 | $287 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $569 after passing = $574 total if passed |
-| 1-Step Nova | $200K | $1,034 | $517 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $1,029 after passing = $1,034 total if passed |
-| 2-Step | $5K | $39 | $19.50 | 50% off | No code required — discount via link | - |
-| 2-Step | $10K | $59 | $29.50 | 50% off | No code required — discount via link | - |
-| 2-Step | $25K | $109 | $54.50 | 50% off | No code required — discount via link | - |
-| 2-Step | $50K | $189 | $94.50 | 50% off | No code required — discount via link | - |
-| 2-Step | $100K | $349 | $174.50 | 50% off | No code required — discount via link | - |
-| 2-Step | $200K | $579 | $289.50 | 50% off | No code required — discount via link | - |
-| Instant Funding | $5K | $75 | $37.50 | 50% off | No code required — discount via link | - |
-| Instant Funding | $10K | $124 | $62 | 50% off | No code required — discount via link | - |
-| Instant Funding | $25K | $240 | $120 | 50% off | No code required — discount via link | - |
-| Instant Funding | $50K | $374 | $187 | 50% off | No code required — discount via link | - |
-| Instant Funding | $100K | $649 | $324.50 | 50% off | No code required — discount via link | - |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Step Nova | $10K | USD | $84 | $42 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $79 after passing = $84 total if passed |
+| 1-Step Nova | $25K | USD | $189 | $94.50 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $184 after passing = $189 total if passed |
+| 1-Step Nova | $50K | USD | $350 | $175 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $345 after passing = $350 total if passed |
+| 1-Step Nova | $100K | USD | $574 | $287 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $569 after passing = $574 total if passed |
+| 1-Step Nova | $200K | USD | $1,034 | $517 | 50% off | No code required — discount via link | Pay after pass: $5 upfront + balance after passing (see size note). · $5 upfront + $1,029 after passing = $1,034 total if passed |
+| 2-Step | $5K | USD | $63 | $31.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $10K | USD | $94 | $47 | 50% off | No code required — discount via link | - |
+| 2-Step | $25K | USD | $214 | $107 | 50% off | No code required — discount via link | - |
+| 2-Step | $50K | USD | $329 | $164.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $100K | USD | $549 | $274.50 | 50% off | No code required — discount via link | - |
+| 2-Step | $200K | USD | $989 | $494.50 | 50% off | No code required — discount via link | - |
+| Instant Funding | $5K | USD | $75 | $37.50 | 50% off | No code required — discount via link | - |
+| Instant Funding | $10K | USD | $124 | $62 | 50% off | No code required — discount via link | - |
+| Instant Funding | $25K | USD | $240 | $120 | 50% off | No code required — discount via link | - |
+| Instant Funding | $50K | USD | $374 | $187 | 50% off | No code required — discount via link | - |
+| Instant Funding | $100K | USD | $649 | $324.50 | 50% off | No code required — discount via link | - |
 
 ### Atmos Funded evaluation rules by program
 
 - **1-Step Nova (e.g. $10K)**
-  - Challenge Rules: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: None · Consistency: None · Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: 7 profitable days · Consistency: None · Profit Split: Up to 90% · First Payout: On demand · Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Trailing) · Profit Split: Up to 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $400,000 ($400,000 max allocation) · Scaling Plan: Scale up after 4 months, 2 payouts, and 15% profit to increase funded capital · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±2m window) — No trading ±2 min around high-impact news · Expert Advisors (EAs): Allowed — Unapproved arbitrage/HFT EAs prohibited · Copy Trading: Conditional — Only between your own Atmos accounts · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Conditional — Within same account only; across accounts prohibited · Martingale / Grid: Prohibited
 - **2-Step (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% (static) · Consistency: None · Profit Split: Up to 90% · First Payout: 14 days · Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: Up to 90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $400,000 ($400,000 max allocation) · Scaling Plan: Scale up after 4 months, 2 payouts, and 15% profit to increase funded capital · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±2m window) — No trading ±2 min around high-impact news · Expert Advisors (EAs): Allowed — Unapproved arbitrage/HFT EAs prohibited · Copy Trading: Conditional — Only between your own Atmos accounts · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Conditional — Within same account only; across accounts prohibited · Martingale / Grid: Prohibited
 - **Instant Funding (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% (trailing) · Consistency: 20% · Profit Split: Up to 90% · First Payout: 14 days · Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Profit Split: Up to 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: 1:50 Forex / 1:15 Metals / 1:10 Indices / 1:2 Crypto · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $200,000 ($200,000 max allocation) · Scaling Plan: Scale up after 4 months, 2 payouts, and 15% profit to increase funded capital · First Payout Wait: 14 days · Payout Cycle: 14 days — Minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±2m window) — No trading ±2 min around high-impact news · Expert Advisors (EAs): Allowed — Unapproved arbitrage/HFT EAs prohibited · Copy Trading: Conditional — Only between your own Atmos accounts · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Conditional — Within same account only; across accounts prohibited · Martingale / Grid: Prohibited
 
 ## Atmos Funded active promotions & deal ledger
 

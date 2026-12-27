@@ -19,7 +19,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 45% off deal (Futures — Atlas Access Futures)
 
-| Account Size | Regular Fee | Est. Deal Price (-45%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-45%) | Code |
 |---|---|---|---|
 | $25K | $174 | **$95.70** | No Code Required |
 | $50K | $254 | **$139.70** | No Code Required |

@@ -55,118 +55,137 @@ The IQ Capital discount code PFD1 offers 80% off eligible accounts. Compare regu
 
 The pricing table covers 54 account options across Forex/CFD, Futures and Crypto markets. Prices shown include the discount applied using code PFD1. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Core | $50K | $195 | $39 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
-| Forex/CFD | Core | $100K | $499 | $99.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
-| Forex/CFD | Core | $200K | $999 | $199.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
-| Forex/CFD | Rapid | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
-| Forex/CFD | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
-| Forex/CFD | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
-| Forex/CFD | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
-| Forex/CFD | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Forex/CFD | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Forex/CFD | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Forex/CFD | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Forex/CFD | Classic Lite | $10K | $345 | $69 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Forex/CFD | Classic Lite | $25K | $545 | $109 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Forex/CFD | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Forex/CFD | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Forex/CFD | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Forex/CFD | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
-| Forex/CFD | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
-| Forex/CFD | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
-| Forex/CFD | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
-| Forex/CFD | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
-| Forex/CFD | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
-| Futures | Core | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: risk mode Max Position Loss 1% or Daily Loss Limit $750/$1,500; activation $0 or $129/$149. |
-| Futures | Core | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: risk mode Max Position Loss 1% or Daily Loss Limit $750/$1,500; activation $0 or $129/$149. |
-| Futures | Rapid | $25K | $395 | $79 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
-| Futures | Rapid | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
-| Futures | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
-| Futures | Flex | $25K | $475 | $95 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
-| Futures | Flex | $50K | $695 | $139 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
-| Futures | Flex | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
-| Futures | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
-| Futures | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
-| Crypto | Core | $50K | $195 | $39 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
-| Crypto | Core | $100K | $499 | $99.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
-| Crypto | Core | $200K | $999 | $199.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
-| Crypto | Rapid | $50K | $675 | $135 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
-| Crypto | Rapid | $100K | $1,125 | $225 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
-| Crypto | Instant Funding | $50K | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
-| Crypto | Instant Funding | $100K | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
-| Crypto | Classic Pro | $10K | $495 | $99 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Crypto | Classic Pro | $25K | $925 | $185 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Crypto | Classic Pro | $50K | $1,745 | $349 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Crypto | Classic Pro | $100K | $2,625 | $525 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
-| Crypto | Classic Lite | $10K | $245 | $49 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Crypto | Classic Lite | $25K | $495 | $99 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Crypto | Classic Lite | $50K | $995 | $199 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Crypto | Classic Lite | $100K | $1,745 | $349 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Crypto | Classic Lite | $200K | $3,245 | $649 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
-| Crypto | Unlimit Challenge | $25K | $500 | $100 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
-| Crypto | Unlimit Challenge | $50K | $1,000 | $200 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
-| Crypto | Unlimit Challenge | $100K | $2,000 | $400 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
-| Crypto | Unlimit Instant | $25K | $2,000 | $400 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
-| Crypto | Unlimit Instant | $50K | $4,000 | $800 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
-| Crypto | Unlimit Instant | $100K | $5,000 | $1,000 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Core | $50K | USD | $195 | $39 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Forex/CFD | Core | $100K | USD | $499 | $99.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Forex/CFD | Core | $200K | USD | $999 | $199.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Forex/CFD | Rapid | $50K | USD | $675 | $135 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Forex/CFD | Rapid | $100K | USD | $1,125 | $225 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Forex/CFD | Instant Funding | $50K | USD | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Forex/CFD | Instant Funding | $100K | USD | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Forex/CFD | Classic Pro | $10K | USD | $495 | $99 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Pro | $25K | USD | $925 | $185 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Pro | $50K | USD | $1,745 | $349 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Pro | $100K | USD | $2,625 | $525 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Forex/CFD | Classic Lite | $10K | USD | $345 | $69 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $25K | USD | $545 | $109 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $50K | USD | $995 | $199 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $100K | USD | $1,745 | $349 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Classic Lite | $200K | USD | $3,245 | $649 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Forex/CFD | Unlimit Challenge | $25K | USD | $500 | $100 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Forex/CFD | Unlimit Challenge | $50K | USD | $1,000 | $200 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Forex/CFD | Unlimit Challenge | $100K | USD | $2,000 | $400 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Forex/CFD | Unlimit Instant | $25K | USD | $2,000 | $400 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Forex/CFD | Unlimit Instant | $50K | USD | $4,000 | $800 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Forex/CFD | Unlimit Instant | $100K | USD | $5,000 | $1,000 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Futures | Core | $50K | USD | $675 | $135 | 80% off | PFD1 | 1-step variant: risk mode Max Position Loss 1% or Daily Loss Limit $750/$1,500; activation $0 or $129/$149. |
+| Futures | Core | $100K | USD | $1,125 | $225 | 80% off | PFD1 | 1-step variant: risk mode Max Position Loss 1% or Daily Loss Limit $750/$1,500; activation $0 or $129/$149. |
+| Futures | Rapid | $25K | USD | $395 | $79 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
+| Futures | Rapid | $50K | USD | $675 | $135 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
+| Futures | Rapid | $100K | USD | $1,125 | $225 | 80% off | PFD1 | 1-step variant: payout Daily or Every 3 Days; 40% consistency in evaluation, none when funded. |
+| Futures | Flex | $25K | USD | $475 | $95 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
+| Futures | Flex | $50K | USD | $695 | $139 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
+| Futures | Flex | $100K | USD | $1,125 | $225 | 80% off | PFD1 | 1-step variant: Daily Loss Limit option and 50% consistency option shown; consistency Off adds $40. |
+| Futures | Instant Funding | $50K | USD | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Futures | Instant Funding | $100K | USD | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Crypto | Core | $50K | USD | $195 | $39 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Crypto | Core | $100K | USD | $499 | $99.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Crypto | Core | $200K | USD | $999 | $199.80 | 80% off | PFD1 | 1-step variant: max position loss 1% (0.5% on funded 200K), no daily loss limit. |
+| Crypto | Rapid | $50K | USD | $675 | $135 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Crypto | Rapid | $100K | USD | $1,125 | $225 | 80% off | PFD1 | 1-step variant: 40% consistency in evaluation, none when funded; daily payouts. |
+| Crypto | Instant Funding | $50K | USD | $1,745 | $349 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Crypto | Instant Funding | $100K | USD | $3,495 | $699 | 80% off | PFD1 | Instant variant: 30% consistency, max position loss 0.5%, no daily loss limit. |
+| Crypto | Classic Pro | $10K | USD | $495 | $99 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Pro | $25K | USD | $925 | $185 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Pro | $50K | USD | $1,745 | $349 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Pro | $100K | USD | $2,625 | $525 | 80% off | PFD1 | 2-step Pro variant: 50% consistency in evaluation, none when funded; 5% buffer. |
+| Crypto | Classic Lite | $10K | USD | $245 | $49 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $25K | USD | $495 | $99 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $50K | USD | $995 | $199 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $100K | USD | $1,745 | $349 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Classic Lite | $200K | USD | $3,245 | $649 | 80% off | PFD1 | 2-step Lite variant: 50% consistency in evaluation, none when funded; 3% buffer and 3% payout cap. |
+| Crypto | Unlimit Challenge | $25K | USD | $500 | $100 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Crypto | Unlimit Challenge | $50K | USD | $1,000 | $200 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Crypto | Unlimit Challenge | $100K | USD | $2,000 | $400 | 80% off | PFD1 | 1-step variant: with 50% consistency $500/$1,000/$2,000; without consistency $750/$1,500/$2,500. |
+| Crypto | Unlimit Instant | $25K | USD | $2,000 | $400 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Crypto | Unlimit Instant | $50K | USD | $4,000 | $800 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
+| Crypto | Unlimit Instant | $100K | USD | $5,000 | $1,000 | 80% off | PFD1 | Instant variant: no consistency, daily payouts, no payout cap. |
 
 ### IQ Capital evaluation rules by program
 
 - **Forex/CFD — Core (e.g. $50K)**
-  - Phase 1: Profit Target: $4,000 · Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: None
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days · Payout Cap: $1,500 (1st), $2,500 (5th+)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 90/10 · Min Trading Days: 1 (One-Day-Pass) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Activation Fee: $129 (one-time) · Reset Fee: $299 — Funded reset; 200K not published · Monthly Fee: None (One-time fee) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $2,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: None ($0) · Payout Cap: $1,500 (1st), $2,500 (5th+)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Rapid (e.g. $50K)**
-  - Phase 1: Profit Target: $3,000 · Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 40%
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 40% · Profit Split: 80/20 · First Payout: Daily · Payout Cap: $1,000 (1st-5th), $2,500 (6th+)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 80/20 · Min Trading Days: 1 (One-Day-Pass) · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Activation Fee: Free ($0) · Reset Fee: Free ($0) — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Max 5 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: $2,000 · Payout Cap: 1st-2nd $1,000, 3rd-5th $1,500
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Instant Funding (e.g. $50K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 6% (End-of-Day (EOD)) · Profit Split: 90/10 · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) · Max Leverage: Not Published · Activation Fee: Free ($0) · Reset Fee: $299 — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: None ($0) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Classic Pro (e.g. $10K)**
-  - Phase 1: Consistency: 50% · Profit Target: 10% ($1,000) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
-  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
-  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 5% ($500) · Max Drawdown: 10% Balance-based trailing ($1,000) · Buffer: 5% ($500) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 0.5% ($50)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (End-of-Day (EOD)) · Profit Split: 70%-90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Max allocation $500K) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: 5% · Payout Cap: No cap
+  - Trading Rules: News Trading: Prohibited (±2m window) — trading 2 min before/after high-impact news · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Classic Lite (e.g. $10K)**
-  - Phase 1: Consistency: 50% · Profit Target: 8% ($800) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
-  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
-  - Funded: Consistency: None · Payout Cap: 3% · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Balance-based trailing ($500) · Buffer: 3% ($300) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 1% ($100)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 3% · Max Drawdown: 5% (Static) · Profit Split: 70%-90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Max allocation $500K) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: 3% · Payout Cap: 3%
+  - Trading Rules: News Trading: Prohibited (±2m window) — trading 2 min before/after high-impact news · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Unlimit Challenge (e.g. $25K)**
-  - Challenge Rules: Consistency: 50% (Without Consistency: $750) · Profit Target: 10% ($2,500) · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · Payout Cap: None
-  - Funded: Consistency: 50% / None (variant chosen) · Payout Cap: None · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) (Static) · Profit Split: 80% · Min Trading Days: 1 day · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Unlimit Instant (e.g. $25K)**
-  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 10% ($2,500) · Max Drawdown: 10% Static ($2,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $2,500 / $5,000 / $6,500 · Max Drawdown: $2,500 / $5,000 / $6,500 (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Core (e.g. $50K)**
-  - Phase 1: Profit Target: $3,000 · Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: None
-  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: None · Profit Split: 90/10 · First Payout: Every 5 days (min. profit day $200) · Payout Cap: $1,500 (1st-5th)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $4,000 · Daily Drawdown: $750 (DLL variant) · Max Drawdown: $3,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 90/10 · Min Trading Days: 1 (One-Day-Pass) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: $299 — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: None ($0) · Payout Cap: 1st $1,500, 2nd-5th $2,500
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Rapid (e.g. $25K)**
-  - Phase 1: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 40% · Leverage: 1 mini / 10 micros max contracts
-  - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,000 EOD Trailing · Consistency Rule: 40% · Profit Split: 80/20 · First Payout: Daily · Leverage: 1 mini / 10 micros max contracts
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 80/20 · Min Trading Days: 1 (One-Day-Pass) · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: Free ($0) — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Max 5 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily or Every 3 Days · Payout Buffer: $1,000 · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Flex (e.g. $25K)**
-  - Phase 1: Profit Target: $1,500 · Daily Drawdown: $650 · Max Drawdown: $1,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 50%
-  - Performance Rules: Daily Drawdown: $650 · Max Drawdown: $1,000 EOD Trailing · Consistency Rule: None · Profit Split: 90/10 · First Payout: Every 5 days (min. profit day $150) · Payout Cap: $1,000 (1st-5th)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: $650 · Max Drawdown: $1,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 90/10 · Min Trading Days: 1 (One-Day-Pass) · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: Free ($0) — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes · Max Capital Allocation: $500,000 (Max 5 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: $1,000 · Payout Cap: $1,000 (1st-5th)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Instant Funding (e.g. $50K)**
-  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 6% (End-of-Day (EOD)) · Profit Split: 90/10 · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: $299 — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: None ($0) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Core (e.g. $50K)**
-  - Phase 1: Profit Target: $4,000 · Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: None
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days · Payout Cap: $1,500 (1st), $2,500 (5th+)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 90/10 · Min Trading Days: 1 (One-Day-Pass) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Activation Fee: $129 (one-time) · Reset Fee: $299 — Funded reset; 200K not published · Monthly Fee: None (One-time fee) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $2,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: None ($0) · Payout Cap: $1,500 (1st), $2,500 (5th+)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Rapid (e.g. $50K)**
-  - Phase 1: Profit Target: $3,000 · Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Min Trading Days: 1 (One-Day-Pass) · Consistency Rule: 40%
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing · Consistency Rule: 40% · Profit Split: 80/20 · First Payout: Daily · Payout Cap: $1,000 (1st-5th), $2,500 (6th+)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: $2,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 80/20 · Min Trading Days: 1 (One-Day-Pass) · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Activation Fee: Free ($0) · Reset Fee: Free ($0) — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Max 5 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: $2,000 · Payout Cap: 1st-2nd $1,000, 3rd-5th $1,500
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Instant Funding (e.g. $50K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 EOD Trailing · Consistency Rule: 30% · Profit Split: 90/10 · First Payout: Every 10 days
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 6% (End-of-Day (EOD)) · Profit Split: 90/10 · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) · Max Leverage: Not Published · Activation Fee: Free ($0) · Reset Fee: $299 — Funded reset · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: None ($0) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Classic Pro (e.g. $10K)**
-  - Phase 1: Consistency: 50% · Profit Target: 10% ($1,000) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
-  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 5% ($500) · Max Drawdown: 10% EOD ($1,000) · Max Position Loss: 2% ($200) · Max Allocation: $500K · News Trading: No trading 2 min before/after high-impact news
-  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 5% ($500) · Max Drawdown: 10% Balance-based trailing ($1,000) · Buffer: 5% ($500) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 0.5% ($50)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (End-of-Day (EOD)) · Profit Split: 70%-90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Max allocation $500K) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: 5% · Payout Cap: No cap
+  - Trading Rules: News Trading: Prohibited (±2m window) — trading 2 min before/after high-impact news · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Classic Lite (e.g. $10K)**
-  - Phase 1: Consistency: 50% · Profit Target: 8% ($800) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
-  - Phase 2: Consistency: 50% · Profit Target: 5% ($500) · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Static ($500) · Max Position Loss: 2% ($200) · Max Allocation: 500K · News Trading: No trading 2 min before/after high-impact news
-  - Funded: Consistency: None · Payout Cap: 3% · Daily Drawdown: 3% ($300) · Max Drawdown: 5% Balance-based trailing ($500) · Buffer: 3% ($300) · Profit Split: 70%-90% · First Payout: Every 10 days · Max Position Loss: 1% ($100)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 3% · Max Drawdown: 5% (Static) · Profit Split: 70%-90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Max allocation $500K) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 10 days · Payout Cycle: 10 days · Payout Buffer: 3% · Payout Cap: 3%
+  - Trading Rules: News Trading: Prohibited (±2m window) — trading 2 min before/after high-impact news · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Unlimit Challenge (e.g. $25K)**
-  - Challenge Rules: Consistency: 50% (Without Consistency: $750) · Profit Target: 10% ($2,500) · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · Payout Cap: None
-  - Funded: Consistency: 50% / None (variant chosen) · Payout Cap: None · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% ($750) soft · Max Drawdown: 6% Static ($1,500) (Static) · Profit Split: 80% · Min Trading Days: 1 day · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — Unlimit Instant (e.g. $25K)**
-  - Funded: Consistency: None · Payout Cap: None · Daily Drawdown: 10% ($2,500) · Max Drawdown: 10% Static ($2,500) · Max Accounts: 10 · Profit Split: 80% · First Payout: Daily, on demand
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $2,500 / $5,000 / $6,500 · Max Drawdown: $2,500 / $5,000 / $6,500 (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Monthly Fee: None (One-time fee)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Max 10 accounts) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## IQ Capital active promotions & deal ledger
 

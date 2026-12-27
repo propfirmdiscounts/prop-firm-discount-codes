@@ -49,33 +49,36 @@ The Super Funded discount code CHUN offers 30% off eligible accounts. Compare re
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the discount applied using code CHUN. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| One Phase | $5K | $69 | $48.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
-| One Phase | $10K | $119 | $83.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
-| One Phase | $25K | $259 | $181.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
-| One Phase | $50K | $429 | $300.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
-| One Phase | $100K | $659 | $461.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
-| One Phase | $200K | $1,299 | $909.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
-| Two Phase | $5K | $59 | $41.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
-| Two Phase | $10K | $99 | $69.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
-| Two Phase | $25K | $219 | $153.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
-| Two Phase | $50K | $389 | $272.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
-| Two Phase | $100K | $599 | $419.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
-| Two Phase | $200K | $1,199 | $839.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
-| Day Trader Challenges | $10K | $5 | $3.50 | 30% off | CHUN | Day Trader - One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| One Phase | $5K | USD | $69 | $48.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
+| One Phase | $10K | USD | $119 | $83.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
+| One Phase | $25K | USD | $259 | $181.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
+| One Phase | $50K | USD | $429 | $300.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
+| One Phase | $100K | USD | $659 | $461.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
+| One Phase | $200K | USD | $1,299 | $909.30 | 30% off | CHUN | One Phase - One-Time Payment. No Activation Fee. |
+| Two Phase | $5K | USD | $59 | $41.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
+| Two Phase | $10K | USD | $99 | $69.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
+| Two Phase | $25K | USD | $219 | $153.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
+| Two Phase | $50K | USD | $389 | $272.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
+| Two Phase | $100K | USD | $599 | $419.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
+| Two Phase | $200K | USD | $1,199 | $839.30 | 30% off | CHUN | Two Phase - One-Time Payment. No Activation Fee. |
+| Day Trader Challenges | $10K | USD | $5 | $3.50 | 30% off | CHUN | Day Trader - One-Time Payment. No Activation Fee. |
 
 ### Super Funded evaluation rules by program
 
 - **One Phase (e.g. $5K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 4% (Balance-based) · Max Drawdown: 8% (Static) · Min Trading Days: 5 days · Consistency: None
-  - Performance: Daily Drawdown: 4% (Balance-based) · Max Drawdown: 8% (Static) · Min Trading Days: 7 days · Consistency: 30% · Profit Split: 80% · First Payout: 14 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (Balance-based) · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% (up to 90% add-on) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $600,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Two Phase (e.g. $5K)**
-  - Phase 1: Profit Target: 9% · Daily Drawdown: 5% (Balance-based) · Max Drawdown: 10% (Static) · Min Trading Days: 3 days · Consistency: 50%
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (Balance-based) · Max Drawdown: 10% (Static) · Min Trading Days: 3 days · Consistency: 50%
-  - Performance: Daily Drawdown: 5% (Balance-based) · Max Drawdown: 10% (Static) · Min Trading Days: 5 days · Consistency: 50% · Profit Split: 80% · First Payout: 14 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 9% · Phase 2: 5% · Daily Drawdown: 5% (Balance-based) · Max Drawdown: 10% (Static) (Static) · Profit Split: 80% (up to 90% add-on) · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $600,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Day Trader Challenges (e.g. $10K)**
-  - Challenge: Profit Target: Varies by stake, duration & multiplier · Max Drawdown: $17-$67 · Min Trading Days: None (1-8 hours) · Consistency: 40% per symbol / 60% per asset class · Profit Split: 2x-10x multiplier · First Payout: Immediate · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: Varies by stake, duration & multiplier · Daily Drawdown: None · Max Drawdown: $17-$67 (Not Published) · Profit Split: 2x-10x multiplier · Min Trading Days: None (1-8 hours) · Time Limit: 1-8 hours · Eval Consistency: Yes (40% max/day) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $100,000 (Up to 10x multiplier on $10K Day Trader Challenge) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Super Funded active promotions & deal ledger
 

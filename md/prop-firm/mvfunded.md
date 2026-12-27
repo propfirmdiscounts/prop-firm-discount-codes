@@ -42,30 +42,31 @@ Compare every MVFunded challenge side by side — regular and discounted checkou
 
 The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2 Step Challenge | $5K | $49 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge | $25K | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge | $200K | $999 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 1 Step Challenge | $5K | $49 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 1 Step Challenge | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 1 Step Challenge | $25K | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 1 Step Challenge | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 1 Step Challenge | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 1 Step Challenge | $200K | $999 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2 Step Challenge | $5K | USD | $49 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $25K | USD | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $50K | USD | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $100K | USD | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge | $200K | USD | $999 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $5K | USD | $49 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $25K | USD | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $50K | USD | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $100K | USD | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 1 Step Challenge | $200K | USD | $999 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
 ### MVFunded evaluation rules by program
 
 - **2 Step Challenge (e.g. $5K)**
-  - Phase 1 Rules: Profit Target: 10% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Leverage: 1:100
-  - Phase 2 Rules: Profit Target: 5% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) · Profit Split: Up to 90% · First Payout: 15 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% (static) · Max Drawdown: 10% (static) (Static) · Profit Split: Up to 90% · Min Trading Days: 2 days · Time Limit: Unlimited · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees non-refundable; 14-day consumer withdrawal before performance begins) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $200,000 (Up to $200,000 funding) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 7 days · Payout Cycle: On-demand — First payout after 7 or 14 days depending on option selected; request anytime thereafter · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed — News trading allowed; gap trading around market close/open/news releases is prohibited · Expert Advisors (EAs): Prohibited — EAs not allowed; trade management tools allowed · Copy Trading: Prohibited — Copy/third-party trading prohibited · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Prohibited — Opposite positions on same instrument prohibited · Martingale / Grid: Not Published
 - **1 Step Challenge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (static) · Max Drawdown: 6% (static) · Min Trading Days: 2 · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% (static) · Max Drawdown: 6% (static) · Profit Split: Up to 90% · First Payout: 15 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (static) · Max Drawdown: 6% (static) (Static) · Profit Split: Up to 90% · Min Trading Days: 2 days · Time Limit: Unlimited · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Fees non-refundable; 14-day consumer withdrawal before performance begins) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $200,000 (Up to $200,000 funding) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 7 days · Payout Cycle: On-demand — First payout after 7 or 14 days depending on option selected; request anytime thereafter · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed — News trading allowed; gap trading around market close/open/news releases is prohibited · Expert Advisors (EAs): Prohibited — EAs not allowed; trade management tools allowed · Copy Trading: Prohibited — Copy/third-party trading prohibited · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Prohibited — Opposite positions on same instrument prohibited · Martingale / Grid: Not Published
 
 ## MVFunded active promotions & deal ledger
 

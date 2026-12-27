@@ -44,103 +44,113 @@ Compare every Blueberry Funded challenge side by side — regular and discounted
 
 The pricing table covers 62 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Flex 1-Step | $5K | $105 | $63 | 40% off | No code required — discount via link | One-Time Payment |
-| Flex 1-Step | $10K | $155 | $93 | 40% off | No code required — discount via link | One-Time Payment |
-| Flex 1-Step | $25K | $330 | $198 | 40% off | No code required — discount via link | One-Time Payment |
-| Flex 1-Step | $50K | $490 | $294 | 40% off | No code required — discount via link | One-Time Payment |
-| Flex 1-Step | $100K | $835 | $501 | 40% off | No code required — discount via link | One-Time Payment |
-| Prime 2-Step Elite | $2.5K | $39 | $23.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Prime 2-Step Elite | $5K | $69 | $41.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Prime 2-Step Elite | $10K | $112 | $67.20 | 40% off | No code required — discount via link | One-Time Payment |
-| Prime 2-Step Elite | $25K | $206 | $123.60 | 40% off | No code required — discount via link | One-Time Payment |
-| Prime 2-Step Elite | $50K | $434 | $260.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Prime 2-Step Elite | $100K | $893 | $535.80 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $5K | $44 | $26.40 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $10K | $82.50 | $49.50 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $25K | $202 | $121.20 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $50K | $340 | $204 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $100K | $605 | $363 | 40% off | No code required — discount via link | One-Time Payment |
-| 1-Step | $200K | $1,210 | $726 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Elite | $2.5K | $100 | $60 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Elite | $5K | $200 | $120 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Elite | $10K | $400 | $240 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Elite | $25K | $800 | $480 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Elite | $50K | $1,500 | $900 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Elite | $100K | $2,800 | $1,680 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Lite | $1.25K | $42.50 | $25.50 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Lite | $2.5K | $58.50 | $35.10 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Lite | $5K | $85.50 | $51.30 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Lite | $10K | $125 | $75 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Lite | $25K | $314 | $188.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Lite | $50K | $404 | $242.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Instant Lite | $100K | $707 | $424.20 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 1-Step | $2.5K | $39 | $23.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 1-Step | $5K | $71 | $42.60 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 1-Step | $10K | $143 | $85.80 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 1-Step | $25K | $246 | $147.60 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 1-Step | $50K | $520 | $312 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 1-Step | $100K | $800 | $480 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 2-Step | $2.5K | $34 | $20.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 2-Step | $5K | $62 | $37.20 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 2-Step | $10K | $125 | $75 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 2-Step | $25K | $216 | $129.60 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 2-Step | $50K | $455 | $273 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic 2-Step | $100K | $700 | $420 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Starter | $2.5K | $19 | $11.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Starter | $5K | $25 | $15 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Starter | $10K | $39 | $23.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Starter | $20K | $49 | $29.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Starter | $30K | $69 | $41.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Starter | $50K | $129 | $77.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Starter | $100K | $199 | $119.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant | $2.5K | $47 | $28.20 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant | $5K | $95 | $57 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant | $10K | $175 | $105 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant | $25K | $308 | $184.80 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant | $50K | $640 | $384 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant | $100K | $1,000 | $600 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant Core | $2.5K | $29 | $17.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant Core | $5K | $59 | $35.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant Core | $10K | $114 | $68.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant Core | $20K | $164 | $98.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant Core | $30K | $234 | $140.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant Core | $50K | $414 | $248.40 | 40% off | No code required — discount via link | One-Time Payment |
-| Synthetic Instant Core | $100K | $649 | $389.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Flex 1-Step | $5K | USD | $105 | $63 | 40% off | No code required — discount via link | One-Time Payment |
+| Flex 1-Step | $10K | USD | $155 | $93 | 40% off | No code required — discount via link | One-Time Payment |
+| Flex 1-Step | $25K | USD | $330 | $198 | 40% off | No code required — discount via link | One-Time Payment |
+| Flex 1-Step | $50K | USD | $490 | $294 | 40% off | No code required — discount via link | One-Time Payment |
+| Flex 1-Step | $100K | USD | $835 | $501 | 40% off | No code required — discount via link | One-Time Payment |
+| Prime 2-Step Elite | $2.5K | USD | $39 | $23.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Prime 2-Step Elite | $5K | USD | $69 | $41.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Prime 2-Step Elite | $10K | USD | $112 | $67.20 | 40% off | No code required — discount via link | One-Time Payment |
+| Prime 2-Step Elite | $25K | USD | $206 | $123.60 | 40% off | No code required — discount via link | One-Time Payment |
+| Prime 2-Step Elite | $50K | USD | $434 | $260.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Prime 2-Step Elite | $100K | USD | $893 | $535.80 | 40% off | No code required — discount via link | One-Time Payment |
+| 1-Step | $5K | USD | $44 | $26.40 | 40% off | No code required — discount via link | One-Time Payment |
+| 1-Step | $10K | USD | $82.50 | $49.50 | 40% off | No code required — discount via link | One-Time Payment |
+| 1-Step | $25K | USD | $202 | $121.20 | 40% off | No code required — discount via link | One-Time Payment |
+| 1-Step | $50K | USD | $340 | $204 | 40% off | No code required — discount via link | One-Time Payment |
+| 1-Step | $100K | USD | $605 | $363 | 40% off | No code required — discount via link | One-Time Payment |
+| 1-Step | $200K | USD | $1,210 | $726 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Elite | $2.5K | USD | $100 | $60 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Elite | $5K | USD | $200 | $120 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Elite | $10K | USD | $400 | $240 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Elite | $25K | USD | $800 | $480 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Elite | $50K | USD | $1,500 | $900 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Elite | $100K | USD | $2,800 | $1,680 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Lite | $1.25K | USD | $42.50 | $25.50 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Lite | $2.5K | USD | $58.50 | $35.10 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Lite | $5K | USD | $85.50 | $51.30 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Lite | $10K | USD | $125 | $75 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Lite | $25K | USD | $314 | $188.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Lite | $50K | USD | $404 | $242.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Instant Lite | $100K | USD | $707 | $424.20 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 1-Step | $2.5K | USD | $39 | $23.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 1-Step | $5K | USD | $71 | $42.60 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 1-Step | $10K | USD | $143 | $85.80 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 1-Step | $25K | USD | $246 | $147.60 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 1-Step | $50K | USD | $520 | $312 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 1-Step | $100K | USD | $800 | $480 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 2-Step | $2.5K | USD | $34 | $20.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 2-Step | $5K | USD | $62 | $37.20 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 2-Step | $10K | USD | $125 | $75 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 2-Step | $25K | USD | $216 | $129.60 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 2-Step | $50K | USD | $455 | $273 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic 2-Step | $100K | USD | $700 | $420 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Starter | $2.5K | USD | $19 | $11.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Starter | $5K | USD | $25 | $15 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Starter | $10K | USD | $39 | $23.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Starter | $20K | USD | $49 | $29.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Starter | $30K | USD | $69 | $41.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Starter | $50K | USD | $129 | $77.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Starter | $100K | USD | $199 | $119.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant | $2.5K | USD | $47 | $28.20 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant | $5K | USD | $95 | $57 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant | $10K | USD | $175 | $105 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant | $25K | USD | $308 | $184.80 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant | $50K | USD | $640 | $384 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant | $100K | USD | $1,000 | $600 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant Core | $2.5K | USD | $29 | $17.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant Core | $5K | USD | $59 | $35.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant Core | $10K | USD | $114 | $68.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant Core | $20K | USD | $164 | $98.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant Core | $30K | USD | $234 | $140.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant Core | $50K | USD | $414 | $248.40 | 40% off | No code required — discount via link | One-Time Payment |
+| Synthetic Instant Core | $100K | USD | $649 | $389.40 | 40% off | No code required — discount via link | One-Time Payment |
 
 ### Blueberry Funded evaluation rules by program
 
 - **Flex 1-Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 12% (Static) · Min Trading Days: None · Consistency: None · Leverage: 1:30 (Forex)
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 12% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 85% · First Payout: 14 days · Leverage: 1:30 (Forex)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 12% (Static) (Static) · Profit Split: 85% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No (No consistency rule in evaluation or funded stage) · Max Leverage: 1:30 (Forex) · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Allowed
 - **Prime 2-Step Elite (e.g. $2.5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:30 (Forex)
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:30 (Forex)
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 3 per reward cycle · Consistency: None · Profit Split: 80% · First Payout: 14 days · Leverage: 1:30 (Forex)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 6% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No (No consistency rule in evaluation or funded stage) · Max Leverage: 1:30 (Forex) · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Allowed
 - **1-Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% (Static) · Min Trading Days: 3 · Consistency: None · Leverage: 1:30 (Forex)
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 6% (Static) · Min Trading Days: 3 · Consistency: None · Profit Split: 80% · First Payout: 14 days · Leverage: 1:30 (Forex)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 6% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No (No consistency rule in evaluation or funded stage) · Max Leverage: 1:30 (Forex) · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Allowed
 - **Instant Elite (e.g. $2.5K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 10% (Trailing, locks at starting balance) · Min Trading Days: 5 · Consistency: None · Profit Split: 80% · First Payout: 14 days · Leverage: 1:30 (Forex)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 10% (Locks at Starting Balance) · Profit Split: 80% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No (No consistency rule) · Max Leverage: 1:30 (Forex) · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Allowed
 - **Instant Lite (e.g. $1.25K)**
-  - Performance Rules: Daily Drawdown: 2% · Max Drawdown: 4% (Trailing, locks at starting balance) · Min Trading Days: None · Consistency: 15% · Profit Split: 80% · First Payout: 14 days · Leverage: 1:30 (Forex)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 2% · Max Drawdown: 4% (Locks at Starting Balance) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) — 15% consistency rule · Max Leverage: 1:30 (Forex) · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Allowed
 - **Synthetic 1-Step (e.g. $2.5K)**
-  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 5 active days · Consistency: None · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Consistency: 25% · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: 5 active days · Time Limit: Unlimited · Eval Consistency: No (No consistency in evaluation; 25% in funded stage) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Synthetic 2-Step (e.g. $2.5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 3 active days · Consistency: None · Leverage: 1:30
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Min Trading Days: 3 active days · Consistency: None · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 10% (Static) · Consistency: 25% · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 10% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 active days · Time Limit: Unlimited · Eval Consistency: No (No consistency in evaluation; 25% in funded stage) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Synthetic Starter (e.g. $2.5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 3 active days · Consistency: None · Leverage: 1:30
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 3 active days · Consistency: None · Leverage: 1:30
-  - Phase 3: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 3 active days · Consistency: None · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 5 active days per payout cycle · Consistency: 25% · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 active days · Time Limit: Unlimited · Eval Consistency: No (No consistency in evaluation; 25% in funded stage) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Synthetic Instant (e.g. $2.5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 10% (Static) · Min Trading Days: 5 active days · Consistency: 25% · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 10% (Static) · Profit Split: 80% · Min Trading Days: 5 active days · Time Limit: Unlimited · Eval Consistency: Yes — 25% consistency (funded stage) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Synthetic Instant Core (e.g. $2.5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% (Trailing, locks at starting balance) · Min Trading Days: 5 active days per payout cycle · Consistency: 15% · Profit Split: 60% · First Payout: 14 days · Payout Cap: None · Leverage: 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Locks at Starting Balance) · Profit Split: 60% · Min Trading Days: 5 active days per payout cycle · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) — 15% consistency rule · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: Account reset available (Phase 1, Phase 2 and Funded); reset fee not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $2,000,000 · Scaling Plan: +25% balance every 3 months after 10% net profit across three consecutive months; profit split up to 90% · First Payout Wait: 14 days · Payout Cycle: 14 days (7-day & on-demand available) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Copy trading between own accounts allowed; external signal/copy trading not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Excessive scalping is a hard breach if repeated · Hedging: Prohibited · Martingale / Grid: Prohibited
 
 ## Blueberry Funded active promotions & deal ledger
 

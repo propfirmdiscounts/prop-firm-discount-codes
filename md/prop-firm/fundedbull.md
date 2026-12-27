@@ -42,41 +42,41 @@ Compare every FundedBull challenge side by side — regular and discounted check
 
 The pricing table covers 18 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step Challenge | $5K | $59 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 1-Step Challenge | $10K | $109 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 1-Step Challenge | $25K | $199 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 1-Step Challenge | $50K | $349 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 1-Step Challenge | $100K | $639 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 1-Step Challenge | $250K | $1,549 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 2-Step Challenge | $5K | $54 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 2-Step Challenge | $10K | $99 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 2-Step Challenge | $25K | $189 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 2-Step Challenge | $50K | $339 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 2-Step Challenge | $100K | $619 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 2-Step Challenge | $250K | $1,499 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 3-Step Challenge | $5K | $49 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 3-Step Challenge | $10K | $89 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 3-Step Challenge | $25K | $179 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 3-Step Challenge | $50K | $329 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 3-Step Challenge | $100K | $599 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
-| 3-Step Challenge | $250K | $1,399 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Step Challenge | $5K | USD | $59 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 1-Step Challenge | $10K | USD | $109 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 1-Step Challenge | $25K | USD | $199 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 1-Step Challenge | $50K | USD | $349 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 1-Step Challenge | $100K | USD | $639 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 1-Step Challenge | $250K | USD | $1,549 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 2-Step Challenge | $5K | USD | $54 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 2-Step Challenge | $10K | USD | $99 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 2-Step Challenge | $25K | USD | $189 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 2-Step Challenge | $50K | USD | $339 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 2-Step Challenge | $100K | USD | $619 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 2-Step Challenge | $250K | USD | $1,499 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 3-Step Challenge | $5K | USD | $49 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 3-Step Challenge | $10K | USD | $89 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 3-Step Challenge | $25K | USD | $179 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 3-Step Challenge | $50K | USD | $329 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 3-Step Challenge | $100K | USD | $599 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
+| 3-Step Challenge | $250K | USD | $1,399 | - | - | No code required — discount via link | Standard plan, 90% profit split; Lite/DOLLA variants excluded |
 
 ### FundedBull evaluation rules by program
 
 - **1-Step Challenge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 5 · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 5 · Profit Split: 90% · First Payout: After 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $250,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 days; min payout $200 ($5K/$10K), 2% of account size for larger; first payout 14 days + 5 trading days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Permitted; challenge trades restricted ±5 min around major news · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited — Copy/group/signal trading prohibited · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Conditional — Hedging between accounts prohibited · Martingale / Grid: Not Published
 - **2-Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 5 · Leverage: 1:50
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 5 · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 5 · Profit Split: 90% · First Payout: After 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $250,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 days; min payout $200 ($5K/$10K), 2% of account size for larger; first payout 14 days + 5 trading days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Permitted; challenge trades restricted ±5 min around major news · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited — Copy/group/signal trading prohibited · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Conditional — Hedging between accounts prohibited · Martingale / Grid: Not Published
 - **3-Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 6% · Daily Drawdown: 4% · Max Drawdown: 7% · Min Trading Days: 5 · Leverage: 1:50
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 4% · Max Drawdown: 7% · Min Trading Days: 5 · Leverage: 1:50
-  - Phase 3: Profit Target: 6% · Daily Drawdown: 4% · Max Drawdown: 7% · Min Trading Days: 5 · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 7% · Min Trading Days: 5 · Profit Split: 90% · First Payout: After 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 6% · Phase 3: 6% · Daily Drawdown: 4% · Max Drawdown: 7% (Static) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $250,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 days; min payout $200 ($5K/$10K), 2% of account size for larger; first payout 14 days + 5 trading days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Permitted; challenge trades restricted ±5 min around major news · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited — Copy/group/signal trading prohibited · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Conditional — Hedging between accounts prohibited · Martingale / Grid: Not Published
 
 ## FundedBull active promotions & deal ledger
 

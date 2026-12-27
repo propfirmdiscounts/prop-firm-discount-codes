@@ -45,42 +45,49 @@ Compare every The Trading Pit challenge side by side — regular and discounted 
 
 The pricing table covers 18 account options across Forex/CFD, Futures and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Prime | $5K | $32 | $20.80 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $10K | $75 | $48.75 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $25K | $189 | $122.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $50K | $303 | $196.95 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $100K | $474 | $308.10 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $200K | $949 | $616.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Instant | $5K | $112 | $72.80 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $10K | $224 | $145.60 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $20K | $440 | $286 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $50K | $800 | $520 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $100K | $1,440 | $936 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Futures | Prime | $50K | $99 | $64.35 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
-| Futures | Prime | $100K | $189 | $122.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
-| Futures | Prime | $150K | $289 | $187.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
-| Futures | Instant | $50K | $499 | $324.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
-| Futures | Instant | $100K | $699 | $454.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
-| Stocks | Stock Challenge | $25K | $95 | $61.75 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
-| Stocks | Stock Challenge | $50K | $225 | $146.25 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Prime | $5K | USD | $32 | $20.80 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $10K | USD | $75 | $48.75 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $25K | USD | $189 | $122.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $50K | USD | $303 | $196.95 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $100K | USD | $474 | $308.10 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $200K | USD | $949 | $616.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Instant | $5K | USD | $112 | $72.80 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $10K | USD | $224 | $145.60 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $20K | USD | $440 | $286 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $50K | USD | $800 | $520 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $100K | USD | $1,440 | $936 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Futures | Prime | $50K | USD | $99 | $64.35 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Prime | $100K | USD | $189 | $122.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Prime | $150K | USD | $289 | $187.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Instant | $50K | USD | $499 | $324.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
+| Futures | Instant | $100K | USD | $699 | $454.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
+| Stocks | Stock Challenge | $25K | USD | $95 | $61.75 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
+| Stocks | Stock Challenge | $50K | USD | $225 | $146.25 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
 
 ### The Trading Pit evaluation rules by program
 
 - **Forex/CFD — Prime (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (Balance Based) · Max Drawdown: 6% (Static) · Min Trading Days: 3 profitable days
-  - Performance Rules: Daily Drawdown: 3% (Balance Based) · Max Drawdown: 6% (Static) · Min Trading Days: 3 profitable days · Profit Split: 80% · First Payout: Every 14 days · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (Balance Based) · Max Drawdown: 6% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 profitable days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Up to 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: Maximum allocation not published in the official CFD price table · Scaling Plan: 25% scaling plan (official CFD price table) · First Payout Wait: 14 days · Payout Cycle: 14 days — Payouts every 14 days for amounts above $100 · Payout Buffer: $100 · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Instant (e.g. $5K)**
-  - Performance Rules: Max Drawdown: 6% (Trailing) · Consistency Rule: 30% · Profit Split: 80% · First Payout: Every 14 days · Payout Cap: $2,500 (max 50% of profit) · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Instant) · Daily Drawdown: Not Published · Max Drawdown: 6% (Trailing) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: Up to 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: Maximum allocation not published in the official CFD Instant price table · Scaling Plan: Not Published (Scaling plan not published in the official CFD Instant price table) · First Payout Wait: 14 days · Payout Cycle: 14 days — Payouts every 14 days for amounts above $100 · Payout Buffer: $100 · Payout Cap: 50%
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Prime (e.g. $50K)**
-  - Challenge Rules: Profit Target: $3,000 · Daily Drawdown: $1,000 (Daily Pause) · Max Drawdown: $2,000 (Trailing, EOD) · Min Trading Days: 3 days · Consistency Rule: 40%
-  - Performance Rules: Max Drawdown: $2,000 (Trailing, EOD) · Min Trading Days: 5 profitable days · Profit Split: 80% · First Payout: Every 7 days · Payout Cap: $2,000 (max 50% of profit)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $3,000 · Daily Drawdown: $1,000 (Daily Pause) · Max Drawdown: $2,000 (Trailing, EOD) (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: 30 days · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: 5 Mini / 50 Micro · Activation Fee: Free ($0) · Reset Fee: $79 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: Maximum allocation not published in the official Futures price table · Scaling Plan: Buying-power scaling by profit level: $50K to $125K, $100K to $250K, $150K to $375K (e.g. $50K: $50K at $0–$2,999 profit, $75K at $3,000–$5,999, $100K at $6,000–$9,999, $125K at $10,000+) · First Payout Wait: Not Published · Payout Cycle: Not Published (After 5 profitable days with at least $150 profit per day; requests evaluated within 1 working day) · Payout Buffer: Not Published · Payout Cap: 50% of profits, up to $2,000
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Instant (e.g. $50K)**
-  - Performance Rules: Profit Target: $3,000 · Daily Drawdown: $1,200 (Daily Pause, Dynamic) · Max Drawdown: $2,000 (Trailing EOD to Static) · Min Trading Days: 5 trading days · Consistency Rule: 20% · Profit Split: 90% · First Payout: After 5 trading days · Payout Cap: $2,000-$3,000 (by reward #)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Instant) · Daily Drawdown: $1,200 (Daily Pause) · Max Drawdown: $2,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 5 trading days · Time Limit: Not Published · Eval Consistency: Yes (20% max/day) · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $200,000 (Maximum of 2 Instant Futures accounts per trader (up to $200,000)) · Scaling Plan: Buying-power scaling by profit level: $50K to $125K and $100K to $250K (e.g. $50K: $50K at $0–$2,999 profit, $75K at $3,000–$5,999, $100K at $6,000–$9,999, $125K at $10,000+) · First Payout Wait: Not Published · Payout Cycle: Not Published (After 5 profitable days with at least $150 profit per day; requests evaluated within 1 working day) · Payout Buffer: Not Published · Payout Cap: $2,000-$3,000 (by reward #)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Stocks — Stock Challenge (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $500 (Daily Pause) · Max Drawdown: $1,000 (Trailing, EOD) · Min Trading Days: 3 days · Consistency Rule: 40%
-  - Performance Rules: Max Drawdown: $1,000 (Trailing, EOD) · Min Trading Days: 3 profitable days · Profit Split: 70% · First Payout: After 3 profitable days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: $500 (Daily Pause) · Max Drawdown: $1,000 (Trailing, EOD) (End-of-Day (EOD)) · Profit Split: 70% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) — 40% on challenge · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $50,000 (Up to $50,000 in funded capital) · Scaling Plan: Not Published (Scaling plan not published in the official Stocks price table) · First Payout Wait: Not Published · Payout Cycle: 14 days — First payout after 3 profitable trading days with $100+ profit each; then every 14 days for amounts above $200 · Payout Buffer: $200 · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## The Trading Pit active promotions & deal ledger
 

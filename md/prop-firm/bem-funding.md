@@ -42,47 +42,49 @@ Compare every BEM Funding challenge side by side — regular and discounted chec
 
 The pricing table covers 22 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| BEM One | $5K | $47 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One | $10K | $89 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One | $25K | $194 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One | $50K | $285 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One | $100K | $520 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One | $200K | $790 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One Only | $5K | $40 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One Only | $10K | $90 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One Only | $25K | $180 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One Only | $50K | $270 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One Only | $100K | $460 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM One Only | $200K | $750 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic | $5K | $39 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic | $25K | $211 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic | $50K | $321 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic | $100K | $519 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic Swing | $5K | $69 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic Swing | $10K | $155 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic Swing | $25K | $296 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic Swing | $50K | $447 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| BEM Classic Swing | $100K | $890 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| BEM One | $5K | USD | $47 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One | $10K | USD | $89 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One | $25K | USD | $194 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One | $50K | USD | $285 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One | $100K | USD | $520 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One | $200K | USD | $790 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One Only | $5K | USD | $40 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One Only | $10K | USD | $90 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One Only | $25K | USD | $180 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One Only | $50K | USD | $270 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One Only | $100K | USD | $460 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM One Only | $200K | USD | $750 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic | $5K | USD | $39 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic | $25K | USD | $211 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic | $50K | USD | $321 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic | $100K | USD | $519 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic Swing | $5K | USD | $69 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic Swing | $10K | USD | $155 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic Swing | $25K | USD | $296 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic Swing | $50K | USD | $447 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| BEM Classic Swing | $100K | USD | $890 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
 
 ### BEM Funding evaluation rules by program
 
 - **BEM One (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% (higher of equity/balance) · Max Drawdown: 6% trailing (locks at initial balance) · Min Trading Days: None · Leverage: Up to 1:30
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% (higher of equity/balance) · Max Drawdown: 6% trailing (locks at initial balance) · Min Trading Days: None · Consistency: Best Day ≤35% · Profit Split: 80% · First Payout: On demand · Payout Cap: No cap · Leverage: Up to 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% (higher of equity/balance) · Max Drawdown: 6% trailing (locks at initial balance) (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No (No consistency in evaluation; 35% in funded stage.) · Max Leverage: Up to 1:30 · Activation Fee: Free ($0) · Reset Policy: No reset terms published on official bemfunding.com. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund only if Refund Add-On selected; then with first reward.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Daily 3%; max 6% trailing, locks at initial balance.) · Funded Consistency: Yes (35% max/day) — 35% funded consistency; best day max 35% of total profit. · Max Capital Allocation: $200,000 ($200,000 total across all programs (official FAQ).) · Scaling Plan: Not Published (No scaling plan published on official bemfunding.com.) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — On-demand after 35% consistency met. Minimum reward $150. · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional — Restricted by instrument (official compare table). · Expert Advisors (EAs): Conditional — Third-party EA abuse / no-source-code EAs prohibited. · Copy Trading: Prohibited — Copy / mirror trading prohibited. · Weekend Holding: Conditional — Funded: crypto only; other positions closed by Friday. · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping / HFT prohibited. · Hedging: Prohibited — Hedging / opposite positions prohibited. · Martingale / Grid: Not Published
 - **BEM One Only (e.g. $5K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: 3% balance-based · Max Drawdown: 6% balance trailing (locks at initial balance) · Min Trading Days: None · Leverage: Up to 1:50
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% balance-based · Max Drawdown: 6% balance trailing (locks at initial balance) · Min Trading Days: None · Consistency: Best Day ≤30% · Profit Split: 80% · First Payout: On demand · Payout Cap: No cap · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% balance-based · Max Drawdown: 6% balance trailing (locks at initial balance) (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: Yes (30% max/day) — 30% consistency in evaluation and funded stage. · Max Leverage: Up to 1:50 · Activation Fee: Free ($0) · Reset Policy: No reset terms published on official bemfunding.com. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund only if Refund Add-On selected; then with first reward.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Daily 3%; max 6% balance trailing, locks at initial balance.) · Funded Consistency: Yes (30% max/day) — 30% funded consistency; best day max 30% of total profit. · Max Capital Allocation: $200,000 ($200,000 total across all programs (official FAQ).) · Scaling Plan: Not Published (No scaling plan published on official bemfunding.com.) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — On-demand after 30% consistency met. Minimum reward $150. · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed — Allowed in evaluation and funded stage. · Expert Advisors (EAs): Conditional — Third-party EA abuse / no-source-code EAs prohibited. · Copy Trading: Prohibited — Copy / mirror trading prohibited. · Weekend Holding: Allowed — Weekend holding allowed in evaluation and funded stage. · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping / HFT prohibited. · Hedging: Prohibited — Hedging / opposite positions prohibited. · Martingale / Grid: Not Published
 - **BEM Classic (e.g. $5K)**
-  - Phase 1: Profit Target: 9% · Daily Drawdown: 4.5% (higher of equity/balance) · Max Drawdown: 9% static · Min Trading Days: 3 days · Leverage: Up to 1:100
-  - Phase 2: Profit Target: 4.5% · Daily Drawdown: 4.5% (higher of equity/balance) · Max Drawdown: 9% static · Min Trading Days: 3 days · Leverage: Up to 1:100
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4.5% (higher of equity/balance) · Max Drawdown: 9% static · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 14 days after first trade · Payout Cap: No cap · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 9% · Phase 2: 4.5% · Daily Drawdown: 4.5% (higher of equity/balance) · Max Drawdown: 9% static (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: No (No consistency rule (official bemfunding.com).) · Max Leverage: Up to 1:100 · Activation Fee: Free ($0) · Reset Policy: No reset terms published on official bemfunding.com. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund only if Refund Add-On selected; then with first reward.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Daily 4.5%; max 9% static (official bemfunding.com).) · Funded Consistency: No (No funded consistency rule (official bemfunding.com).) · Max Capital Allocation: $200,000 ($200,000 total across all programs (official FAQ).) · Scaling Plan: Not Published (No scaling plan published on official bemfunding.com.) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 days; 7 days with add-on. Minimum reward $150. · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±2m window) — 4-minute news window: no trades within 2 minutes of news. · Expert Advisors (EAs): Conditional — Third-party EA abuse / no-source-code EAs prohibited. · Copy Trading: Prohibited — Copy / mirror trading prohibited. · Weekend Holding: Conditional — Funded: crypto only; other positions closed by Friday. · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping / HFT prohibited. · Hedging: Prohibited — Hedging / opposite positions prohibited. · Martingale / Grid: Not Published
 - **BEM Classic Swing (e.g. $5K)**
-  - Phase 1: Profit Target: 9% · Daily Drawdown: 4.5% balance-based · Max Drawdown: 9% static · Min Trading Days: 3 days · Leverage: Up to 1:30
-  - Phase 2: Profit Target: 4.5% · Daily Drawdown: 4.5% balance-based · Max Drawdown: 9% static · Min Trading Days: 3 days · Leverage: Up to 1:30
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4.5% balance-based · Max Drawdown: 9% static · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 14 days after first trade · Payout Cap: No cap · Leverage: Up to 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 9% · Phase 2: 4.5% · Daily Drawdown: 4.5% balance-based · Max Drawdown: 9% static (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: No (No consistency rule (official bemfunding.com).) · Max Leverage: Up to 1:30 · Activation Fee: Free ($0) · Reset Policy: No reset terms published on official bemfunding.com. · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Refund only if Refund Add-On selected; then with first reward.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Daily 4.5%; max 9% static (official bemfunding.com).) · Funded Consistency: No (No funded consistency rule (official bemfunding.com).) · Max Capital Allocation: $200,000 ($200,000 total across all programs (official FAQ).) · Scaling Plan: Not Published (No scaling plan published on official bemfunding.com.) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 days; 7 days with add-on. Minimum reward $150. · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±2m window) — Min 8-hour holding + 4-min news window (official compare). · Expert Advisors (EAs): Conditional — Third-party EA abuse / no-source-code EAs prohibited. · Copy Trading: Prohibited — Copy / mirror trading prohibited. · Weekend Holding: Allowed — Weekend holding allowed (Swing). · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping / HFT prohibited. · Hedging: Prohibited — Hedging / opposite positions prohibited. · Martingale / Grid: Not Published
 
 ## BEM Funding active promotions & deal ledger
 

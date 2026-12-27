@@ -16,16 +16,16 @@ Compare the best prop firm discount codes and deals available this month, ranked
 | 8 | Strix Options | - | - | 65% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/strix-options/ |
 | 9 | FundedSquad | Christmas | - | 65% | Campaign Code | Ends Dec 31, 2026 | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
 | 10 | Sure Leverage Funding | Christmas | No Code Required | 62% | Campaign Code | Limited time | Forex/CFD, Perps | https://propfirmdiscount.com/prop-firm/sure-leverage-funding/ |
-| 11 | Tiger Funded | Christmas | - | 60% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/tiger-funded/ |
-| 12 | UProfit Trader | Christmas | - | 60% | Campaign Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/uprofit-trader/ |
-| 13 | FTUK | - | - | 60% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/ftuk/ |
-| 14 | OFP Funding | Christmas | - | 60% | Campaign Code | Ends Jan 4, 2027 | Forex/CFD | https://propfirmdiscount.com/prop-firm/ofp-funding/ |
-| 15 | Goat Funded Trader | New Year's Eve | CSV | 55% | Exclusive Code | Limited time | Forex/CFD, Futures, Perps, Predictions | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
-| 16 | WSFunded | Christmas | - | 55% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/wsfunded/ |
-| 17 | E8 Markets | Christmas | PFDC | 53% | Exclusive Code | Ends Dec 31, 2026 | Forex/CFD, Perps, Futures | https://propfirmdiscount.com/prop-firm/e8-markets/ |
-| 18 | ThinkCapital | Christmas | PFD | 50% | Exclusive Code | Ends Dec 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
-| 19 | Pipcy | - | - | 50% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/pipcy/ |
-| 20 | Moneta Funded | Christmas | - | 50% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/moneta-funded/ |
+| 11 | Funded Elite | Christmas | No Code Required | 60% | Campaign Code | Ends Dec 30, 2026 | Forex/CFD, Futures, Perps | https://propfirmdiscount.com/prop-firm/funded-elite/ |
+| 12 | Tiger Funded | Christmas | - | 60% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/tiger-funded/ |
+| 13 | UProfit Trader | Christmas | - | 60% | Campaign Code | Limited time | Futures | https://propfirmdiscount.com/prop-firm/uprofit-trader/ |
+| 14 | FTUK | - | - | 60% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/ftuk/ |
+| 15 | OFP Funding | Christmas | - | 60% | Campaign Code | Ends Jan 4, 2027 | Forex/CFD | https://propfirmdiscount.com/prop-firm/ofp-funding/ |
+| 16 | Goat Funded Trader | New Year's Eve | CSV | 55% | Exclusive Code | Limited time | Forex/CFD, Futures, Perps, Predictions | https://propfirmdiscount.com/prop-firm/goat-funded-trader/ |
+| 17 | WSFunded | Christmas | - | 55% | Campaign Code | Limited time | Forex/CFD, Futures | https://propfirmdiscount.com/prop-firm/wsfunded/ |
+| 18 | E8 Markets | Christmas | PFDC | 53% | Exclusive Code | Ends Dec 31, 2026 | Forex/CFD, Perps, Futures | https://propfirmdiscount.com/prop-firm/e8-markets/ |
+| 19 | ThinkCapital | Christmas | PFD | 50% | Exclusive Code | Ends Dec 30, 2026 | Forex/CFD | https://propfirmdiscount.com/prop-firm/thinkcapital/ |
+| 20 | Pipcy | - | - | 50% | Campaign Code | Limited time | Forex/CFD | https://propfirmdiscount.com/prop-firm/pipcy/ |
 
 Ranked highest discount first, one row per firm that posted a deal this month - a firm without an affiliate code still appears, carrying its own campaign. The Event column is the deal's own event tag (the emoji a tag may start with is dropped), and "-" means the deal belongs to no event. "Exclusive Code" is a standing code the PropFirmDiscount team distributes through our partnerships - it works any time, and the exclusive table above prints "No expiry" for it. "Campaign Code" is a firm's own promotion. The Offer ends cell only ever repeats what the firm said: "Ends Oct 31, 2026" while the offer is running, or "Limited time" when the firm never stated one, which we print instead of guessing a date. A deal with no stated date is treated as running for one month from the day it was posted; once that month is up, or once a stated end date has passed, it is left out of the table. Discounts are the maximum each firm advertises - exact % depends on the account and program.
 

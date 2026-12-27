@@ -20,7 +20,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 20% off deal (Instant Funding Lite)
 
-| Account Size | Regular Fee | Est. Deal Price (-20%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-20%) | Code |
 |---|---|---|---|
 | $1.25K | $67 | **$53.60** | Show Code on Deal Page |
 | $2.5K | $103 | **$82.40** | Show Code on Deal Page |

@@ -42,47 +42,53 @@ Compare every Funding Rock challenge side by side — regular and discounted che
 
 The pricing table covers 22 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Pay After You Pass | $10K | $105 | $73.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $100 after you pass |
-| Pay After You Pass | $25K | $185 | $129.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $180 after you pass |
-| Pay After You Pass | $50K | $305 | $213.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $300 after you pass |
-| Pay After You Pass | $100K | $505 | $353.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $500 after you pass |
-| Pay After You Pass | $200K | $1,004 | $702.80 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $999 after you pass |
-| Instant | $5K | $70 | $49 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant | $10K | $120 | $84 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant | $25K | $200 | $140 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant | $50K | $350 | $245 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant | $100K | $600 | $420 | 30% off | No code required — discount via link | One-Time Payment |
-| Instant | $200K | $1,100 | $770 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $5K | $50 | $35 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $10K | $80 | $56 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $25K | $155 | $108.50 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $50K | $270 | $189 | 30% off | No code required — discount via link | One-Time Payment |
-| 1-Step Challenge | $100K | $450 | $315 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $5K | $40 | $28 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $10K | $60 | $42 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $25K | $120 | $84 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $50K | $210 | $147 | 30% off | No code required — discount via link | One-Time Payment |
-| 2-Step Challenge | $100K | $350 | $245 | 30% off | No code required — discount via link | One-Time Payment |
-| Kokuyō | $200K | $200 | $140 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Pay After You Pass | $10K | USD | $105 | $73.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $100 after you pass |
+| Pay After You Pass | $25K | USD | $185 | $129.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $180 after you pass |
+| Pay After You Pass | $50K | USD | $305 | $213.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $300 after you pass |
+| Pay After You Pass | $100K | USD | $505 | $353.50 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $500 after you pass |
+| Pay After You Pass | $200K | USD | $1,004 | $702.80 | 30% off | No code required — discount via link | Pay After You Pass: $5 entry fee, remaining fee paid after you pass. Total price shown. · $5 entry + $999 after you pass |
+| Instant | $5K | USD | $70 | $49 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $10K | USD | $120 | $84 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $25K | USD | $200 | $140 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $50K | USD | $350 | $245 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $100K | USD | $600 | $420 | 30% off | No code required — discount via link | One-Time Payment |
+| Instant | $200K | USD | $1,100 | $770 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $5K | USD | $50 | $35 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $10K | USD | $80 | $56 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $25K | USD | $155 | $108.50 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $50K | USD | $270 | $189 | 30% off | No code required — discount via link | One-Time Payment |
+| 1-Step Challenge | $100K | USD | $450 | $315 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $5K | USD | $40 | $28 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $10K | USD | $60 | $42 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $25K | USD | $120 | $84 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $50K | USD | $210 | $147 | 30% off | No code required — discount via link | One-Time Payment |
+| 2-Step Challenge | $100K | USD | $350 | $245 | 30% off | No code required — discount via link | One-Time Payment |
+| Kokuyō | $200K | USD | $200 | $140 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee |
 
 ### Funding Rock evaluation rules by program
 
 - **Pay After You Pass (e.g. $10K)**
-  - Challenge Rules: Profit Target: 3% · Daily Drawdown: None · Max Drawdown: 8% (trailing, balance-based) · Min Trading Days: None · Consistency: None
-  - Performance Rules: Daily Drawdown: 4% (equity-based) · Max Drawdown: 8% (trailing, balance-based) · Consistency: 15% · Profit Split: 80% · First Payout: Instant · Leverage: Forex 1:30, Metals 1:8, Indices 1:6, Energy 1:3, Crypto 1:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Trailing) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) · Max Leverage: 1:30 · Activation Fee: $100 (one-time) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $200,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 4% (equity-based) · Max Drawdown: 8% (trailing, equity-based) · Min Trading Days: None · Consistency: 15% · Profit Split: 80% · First Payout: Instant · Leverage: Forex 1:30, Metals 1:8, Indices 1:6, Energy 1:3, Crypto 1:1
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 8% (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) · Max Leverage: Forex 1:30, Metals 1:8, Indices 1:6, Energy 1:3, Crypto 1:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $200,000 · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: 5% first reward, 10% subsequent
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step Challenge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (trailing, locks at initial balance) · Min Trading Days: None · Consistency: None
-  - Performance Rules: Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (trailing, locks at initial balance) · Min Trading Days: None · Consistency: 30% · Profit Split: 80% · First Payout: 14 days · Leverage: Forex 1:30, Metals 1:8, Indices 1:6, Energy 1:3, Crypto 1:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (trailing, locks at initial balance) (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Forex 1:30, Metals 1:8, Indices 1:6, Energy 1:3, Crypto 1:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $100,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2-Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 6% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: None
-  - Performance Rules: Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Consistency: 30% · Profit Split: 80% · First Payout: 14 days · Leverage: Forex 1:100, Metals 1:25, Indices 1:20, Energy 1:10, Crypto 1:2
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 6% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Forex 1:100, Metals 1:25, Indices 1:20, Energy 1:10, Crypto 1:2 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $100,000 · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Kokuyō (e.g. $200K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: 1% · Min Trading Days: None · Consistency: 20% · Profit Split: 80% · First Payout: On demand · Payout Cap: $1,000 per day / $3,000 lifetime · Leverage: 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 1% (Not Published) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: 30 days · Eval Consistency: Yes (20% max/day) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $200,000 · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: Not Published · Payout Cap: $1,000 per day / $3,000 lifetime
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Funding Rock active promotions & deal ledger
 

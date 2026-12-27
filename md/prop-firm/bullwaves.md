@@ -49,31 +49,32 @@ The Bullwaves Prime discount code PFD offers 10% off eligible accounts. Compare 
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1 Step | $5K | $89 | $80.10 | 10% off | PFD | One-Time Payment |
-| 1 Step | $10K | $149 | $134.10 | 10% off | PFD | One-Time Payment |
-| 1 Step | $25K | $329 | $296.10 | 10% off | PFD | One-Time Payment |
-| 1 Step | $50K | $449 | $404.10 | 10% off | PFD | One-Time Payment |
-| 1 Step | $100K | $649 | $584.10 | 10% off | PFD | One-Time Payment |
-| 1 Step | $200K | $1,199 | $1,079.10 | 10% off | PFD | One-Time Payment |
-| 1 Step | $400K | $2,199 | $1,979.10 | 10% off | PFD | One-Time Payment |
-| 2 Step | $5K | $59 | $53.10 | 10% off | PFD | One-Time Payment |
-| 2 Step | $10K | $99 | $89.10 | 10% off | PFD | One-Time Payment |
-| 2 Step | $25K | $199 | $179.10 | 10% off | PFD | One-Time Payment |
-| 2 Step | $50K | $299 | $269.10 | 10% off | PFD | One-Time Payment |
-| 2 Step | $100K | $549 | $494.10 | 10% off | PFD | One-Time Payment |
-| 2 Step | $200K | $999 | $899.10 | 10% off | PFD | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1 Step | $5K | USD | $89 | $80.10 | 10% off | PFD | One-Time Payment |
+| 1 Step | $10K | USD | $149 | $134.10 | 10% off | PFD | One-Time Payment |
+| 1 Step | $25K | USD | $329 | $296.10 | 10% off | PFD | One-Time Payment |
+| 1 Step | $50K | USD | $449 | $404.10 | 10% off | PFD | One-Time Payment |
+| 1 Step | $100K | USD | $649 | $584.10 | 10% off | PFD | One-Time Payment |
+| 1 Step | $200K | USD | $1,199 | $1,079.10 | 10% off | PFD | One-Time Payment |
+| 1 Step | $400K | USD | $2,199 | $1,979.10 | 10% off | PFD | One-Time Payment |
+| 2 Step | $5K | USD | $59 | $53.10 | 10% off | PFD | One-Time Payment |
+| 2 Step | $10K | USD | $99 | $89.10 | 10% off | PFD | One-Time Payment |
+| 2 Step | $25K | USD | $199 | $179.10 | 10% off | PFD | One-Time Payment |
+| 2 Step | $50K | USD | $299 | $269.10 | 10% off | PFD | One-Time Payment |
+| 2 Step | $100K | USD | $549 | $494.10 | 10% off | PFD | One-Time Payment |
+| 2 Step | $200K | USD | $999 | $899.10 | 10% off | PFD | One-Time Payment |
 
 ### Bullwaves Prime evaluation rules by program
 
 - **1 Step (e.g. $5K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 4% (equity-based) · Max Drawdown: 8% · Min Trading Days: 10 · Leverage: 1:50
-  - Performance: Daily Drawdown: 4% (equity-based) · Max Drawdown: 8% · Min Trading Days: 10 (incl. 6 profitable days) · Consistency: 15% (max single-trade share of total profits) · Profit Split: 80% · First Payout: After 15 days from first trade · Payout Cap: None · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (equity-based) · Max Drawdown: 8% · Profit Split: 80% · Min Trading Days: 10 days · Max Leverage: 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $400,000 · Scaling Plan: Profit split 80%, up to 100% with add-on · First Payout Wait: 15 days · Payout Cycle: 15 days — Min 10 trading days incl. 6 profitable days (+0.5%/day); min $50; processed in 2-5 business days · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Conditional — Pre-approved only · Copy Trading: Prohibited · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Conditional — Tick scalping / minimum hold time restrictions apply · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **2 Step (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% (static) · Min Trading Days: 10 · Leverage: 1:50
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% (static) · Min Trading Days: 10 · Leverage: 1:50
-  - Performance: Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% (static) · Min Trading Days: 10 (incl. 6 profitable days) · Consistency: 15% (max single-trade share of total profits) · Profit Split: 80% · First Payout: After 15 days from first trade · Payout Cap: None · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% (static) (Static) · Profit Split: 80% · Min Trading Days: 10 days · Max Leverage: 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $400,000 · Scaling Plan: Profit split 80%, up to 100% with add-on · First Payout Wait: 15 days · Payout Cycle: 15 days — Min 10 trading days incl. 6 profitable days (+0.5%/day); min $50; processed in 2-5 business days · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Conditional — Pre-approved only · Copy Trading: Prohibited · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Conditional — Tick scalping / minimum hold time restrictions apply · Hedging: Prohibited · Martingale / Grid: Prohibited
 
 ## Bullwaves Prime active promotions & deal ledger
 

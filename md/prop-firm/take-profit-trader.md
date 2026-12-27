@@ -45,29 +45,32 @@ Compare every Take Profit Trader challenge side by side — regular and discount
 
 The pricing table covers 9 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Intraday | $25K | $240 | $144 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
-| Intraday | $50K | $280 | $168 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
-| Intraday | $150K | $490 | $294 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
-| Classic | $25K | $280 | $168 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
-| Classic | $50K | $300 | $180 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
-| Classic | $150K | $595 | $357 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
-| EOD | $25K | $290 | $174 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
-| EOD | $50K | $339 | $203.40 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
-| EOD | $150K | $629 | $377.40 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Intraday | $25K | USD | $240 | $144 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
+| Intraday | $50K | USD | $280 | $168 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
+| Intraday | $150K | USD | $490 | $294 | 40% off | No code required — discount via link | Intraday drawdown path with daily payouts in PRO and PRO+; no scaling plan and no funded consistency rule. · Intraday drawdown in Test, PRO and PRO+ |
+| Classic | $25K | USD | $280 | $168 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
+| Classic | $50K | USD | $300 | $180 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
+| Classic | $150K | USD | $595 | $357 | 40% off | No code required — discount via link | Classic path: EOD drawdown in Test and PRO+, Intraday drawdown in PRO, with daily payouts in PRO and PRO+. · Mixed drawdown: EOD in Test/PRO+, Intraday in PRO |
+| EOD | $25K | USD | $290 | $174 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
+| EOD | $50K | USD | $339 | $203.40 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
+| EOD | $150K | USD | $629 | $377.40 | 40% off | No code required — discount via link | End-of-day drawdown path with a fixed daily loss limit in Test and daily payouts in PRO and PRO+. · EOD drawdown in Test, PRO and PRO+ |
 
 ### Take Profit Trader evaluation rules by program
 
 - **Intraday (e.g. $25K)**
-  - Challenge: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) · Min Trading Days: 3 · Consistency: 50%
-  - Performance: Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) · Consistency: None · Profit Split: 80% (PRO) / 90% (PRO+) · First Payout: Day 1 · Payout Cap: No Cap
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) (Intraday Trailing) · Profit Split: 80% (PRO) / 90% (PRO+) · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes — Consistency rule in Test; none in PRO/PRO+ · Max Leverage: Not Published · Max Contracts: 3 Mini / 30 Micro · Activation Fee: $130 (one-time) · Reset Fee: $59 — Test reset price per size; PRO resets up to 3 · Monthly Fee: $110/mo · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $750,000 (5 PRO/PRO+ accounts; up to $750K at $150K size) · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Day one in PRO/PRO+; daily profit limit in PRO $10,000 · Payout Buffer: PRO: Yes; PRO+: None · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional — News rule in PRO/PRO+; none in Test · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trading allowed · Weekend Holding: Prohibited — 5PM rule · Overnight Holding: Prohibited — 5PM rule · Scalping: Not Published · Hedging: Prohibited — Counter positions rule · Martingale / Grid: Not Published
 - **Classic (e.g. $25K)**
-  - Challenge: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD Trailing) · Min Trading Days: 3 · Consistency: 50%
-  - Performance: Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) · Consistency: None · Profit Split: 80% (PRO) / 90% (PRO+) · First Payout: Day 1 · Payout Cap: No Cap
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 80% (PRO) / 90% (PRO+) · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes — Consistency rule in Test; none in PRO/PRO+ · Max Leverage: Not Published · Max Contracts: 3 Mini / 30 Micro · Activation Fee: $130 (one-time) · Reset Fee: $79 — Test reset price per size; PRO resets up to 3 · Monthly Fee: $150/mo · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Test/PRO+: EOD drawdown; PRO: Intraday drawdown) · Funded Consistency: No · Max Capital Allocation: $750,000 (5 PRO/PRO+ accounts; up to $750K at $150K size) · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Day one in PRO/PRO+; daily profit limit in PRO $10,000 · Payout Buffer: PRO: Yes; PRO+: None · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional — News rule in PRO/PRO+; none in Test · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trading allowed · Weekend Holding: Prohibited — 5PM rule · Overnight Holding: Prohibited — 5PM rule · Scalping: Not Published · Hedging: Prohibited — Counter positions rule · Martingale / Grid: Not Published
 - **EOD (e.g. $25K)**
-  - Challenge: Profit Target: $1,500 · Daily Drawdown: $500 (Soft Breach) · Max Drawdown: $1,000 (EOD Trailing) · Min Trading Days: 3 · Consistency: 50%
-  - Performance: Daily Drawdown: $500 (Soft Breach) · Max Drawdown: $1,000 (EOD Trailing) · Consistency: None · Profit Split: 80% (PRO) / 90% (PRO+) · First Payout: Day 1 · Payout Cap: No Cap
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: $500 · Max Drawdown: $1,000 (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 80% (PRO) / 90% (PRO+) · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes — Consistency rule in Test; none in PRO/PRO+ · Max Leverage: Not Published · Max Contracts: 3 Mini / 30 Micro · Activation Fee: $130 (one-time) · Reset Fee: $89 — Test reset price per size; PRO resets up to 3 · Monthly Fee: $160/mo · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD drawdown in Test, PRO and PRO+) · Funded Consistency: No · Max Capital Allocation: $750,000 (5 PRO/PRO+ accounts; up to $750K at $150K size) · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Day one in PRO/PRO+; daily profit limit in PRO $5,000 · Payout Buffer: PRO: Yes; PRO+: None · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional — News rule in PRO/PRO+; none in Test · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trading allowed · Weekend Holding: Prohibited — 5PM rule · Overnight Holding: Prohibited — 5PM rule · Scalping: Not Published · Hedging: Prohibited — Counter positions rule · Martingale / Grid: Not Published
 
 ## Take Profit Trader active promotions & deal ledger
 

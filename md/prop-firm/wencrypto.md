@@ -42,36 +42,38 @@ Compare every WenCrypto challenge side by side — regular and discounted checko
 
 The pricing table covers 15 account options across the Crypto market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Single Pass | $5K | $55 | - | - | No code required — discount via link | One-Time Payment |
-| Single Pass | $10K | $99 | - | - | No code required — discount via link | One-Time Payment |
-| Single Pass | $20K | $195 | - | - | No code required — discount via link | One-Time Payment |
-| Single Pass | $50K | $479 | - | - | No code required — discount via link | One-Time Payment |
-| Single Pass | $100K | $949 | - | - | No code required — discount via link | One-Time Payment |
-| Double Pass | $5K | $44 | - | - | No code required — discount via link | One-Time Payment |
-| Double Pass | $10K | $79 | - | - | No code required — discount via link | One-Time Payment |
-| Double Pass | $20K | $156 | - | - | No code required — discount via link | One-Time Payment |
-| Double Pass | $50K | $383 | - | - | No code required — discount via link | One-Time Payment |
-| Double Pass | $100K | $759 | - | - | No code required — discount via link | One-Time Payment |
-| Buy Now Pay Later | $5K | $74 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $5 now + $69 after passing |
-| Buy Now Pay Later | $10K | $124 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $7 now + $117 after passing |
-| Buy Now Pay Later | $20K | $199 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $10 now + $189 after passing |
-| Buy Now Pay Later | $50K | $374 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $15 now + $359 after passing |
-| Buy Now Pay Later | $100K | $609 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $20 now + $589 after passing |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Single Pass | $5K | USD | $55 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $20K | USD | $195 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $50K | USD | $479 | - | - | No code required — discount via link | One-Time Payment |
+| Single Pass | $100K | USD | $949 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $5K | USD | $44 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $10K | USD | $79 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $20K | USD | $156 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $50K | USD | $383 | - | - | No code required — discount via link | One-Time Payment |
+| Double Pass | $100K | USD | $759 | - | - | No code required — discount via link | One-Time Payment |
+| Buy Now Pay Later | $5K | USD | $74 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $5 now + $69 after passing |
+| Buy Now Pay Later | $10K | USD | $124 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $7 now + $117 after passing |
+| Buy Now Pay Later | $20K | USD | $199 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $10 now + $189 after passing |
+| Buy Now Pay Later | $50K | USD | $374 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $15 now + $359 after passing |
+| Buy Now Pay Later | $100K | USD | $609 | - | - | No code required — discount via link | Pay now + pay later after passing (total if passed) · Pay $20 now + $589 after passing |
 
 ### WenCrypto evaluation rules by program
 
 - **Single Pass (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% (Equity/Balance) · Max Drawdown: 5% (Static) · Min Trading Days: 3 winning days (>1%) · Leverage: 5:1 BTC/ETH, 2:1 altcoins
-  - Performance Rules: Daily Drawdown: 3% (Equity/Balance) · Max Drawdown: 5% (Static) · Profit Split: 80% · First Payout: 10 business days · Payout Cap: 6% first, 8% second, unlimited after
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% (Equity/Balance) · Max Drawdown: 5% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 winning days (>1%) · Time Limit: Unlimited (trade every 28 days) · Max Leverage: 5:1 BTC/ETH, 2:1 altcoins · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refundable per official pricing page; trigger not published) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: 10 days · Payout Cycle: Every 10 business days — Min. withdrawal $50; 3 profitable days required · Payout Buffer: Not Published · Payout Cap: 6% first, 8% second, unlimited after
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Double Pass (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% (Equity/Balance) · Max Drawdown: 8% (Static) · Min Trading Days: 3 winning days (>1%) · Leverage: 5:1 BTC/ETH, 2:1 altcoins
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 5% (Equity/Balance) · Max Drawdown: 8% (Static) · Min Trading Days: 3 winning days (>1%)
-  - Performance Rules: Daily Drawdown: 5% (Equity/Balance) · Max Drawdown: 8% (Static) · Profit Split: 80% · First Payout: 10 business days · Payout Cap: 6% first, 8% second, unlimited after
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 6% · Daily Drawdown: 5% (Equity/Balance) · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 winning days (>1%) · Time Limit: Unlimited (trade every 28 days) · Max Leverage: 5:1 BTC/ETH, 2:1 altcoins · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refundable per official pricing page; trigger not published) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: 10 days · Payout Cycle: Every 10 business days — Min. withdrawal $50; 3 profitable days required · Payout Buffer: Not Published · Payout Cap: 6% first, 8% second, unlimited after
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Buy Now Pay Later (e.g. $5K)**
-  - Challenge Rules: Profit Target: 4% · Daily Drawdown: None · Max Drawdown: 8% (Static) · Min Trading Days: None · Consistency: None · Leverage: 5:1 BTC/ETH, 2:1 altcoins
-  - Performance Rules: Daily Drawdown: 3% (Equity/Balance) · Max Drawdown: 5% (Trailing) · Consistency: 20% · Profit Split: 80% · First Payout: 10 business days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 4% · Daily Drawdown: None · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited (trade every 28 days) · Eval Consistency: No · Max Leverage: 5:1 BTC/ETH, 2:1 altcoins · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Daily: 3% (Equity/Balance EOD) · Max: 5% trailing EOD · End-of-Day (EOD) · Funded Consistency: Yes (20% max/day) · Scaling Plan: Not Published · First Payout Wait: 10 days · Payout Cycle: Every 10 business days — Min. withdrawal $50 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## WenCrypto active promotions & deal ledger
 

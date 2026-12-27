@@ -55,41 +55,49 @@ The Top One Futures discount code PFD offers 50% off eligible accounts. Compare 
 
 The pricing table covers 18 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Elite Daily | $25K | $178 | $89 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
-| Elite Daily | $50K | $218 | $109 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
-| Elite Daily | $100K | $398 | $199 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
-| Elite Daily | $150K | $549 | $274.50 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
-| Elite Access | $25K | $139 | $69.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
-| Elite Access | $50K | $189 | $94.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
-| Elite Access | $100K | $259 | $129.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
-| Elite Access | $150K | $359 | $179.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
-| INSTANT Sim Funded | $25K | $419 | $209.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
-| INSTANT Sim Funded | $50K | $679 | $339.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
-| INSTANT Sim Funded | $100K | $821 | $410.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
-| INSTANT Sim Funded | $150K | $939 | $469.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
-| IGNITE Instant Funding | $25K | $218 | $109 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
-| IGNITE Instant Funding | $50K | $398 | $199 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
-| IGNITE Instant Funding | $100K | $563 | $281.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
-| IGNITE Instant Funding | $150K | $799 | $399.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
-| X-Zero | $25K | $623 | $311.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. Max 3 accounts of the same size. Payout caps grow on the 2nd and 3rd+ payouts. Optional add-ons: 100% profit split, double contracts. |
-| X-Zero | $50K | $997 | $498.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. Max 3 accounts of the same size. Payout caps grow on the 2nd and 3rd+ payouts. Optional add-ons: 100% profit split, double contracts. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Elite Daily | $25K | USD | $178 | $89 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Daily | $50K | USD | $218 | $109 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Daily | $100K | USD | $398 | $199 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Daily | $150K | USD | $549 | $274.50 | 50% off | PFD | Average Payout for Elite Daily account: $948. |
+| Elite Access | $25K | USD | $139 | $69.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| Elite Access | $50K | USD | $189 | $94.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| Elite Access | $100K | USD | $259 | $129.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| Elite Access | $150K | USD | $359 | $179.50 | 50% off | PFD | Average Payout for Elite Access account: $1,515. Prices shown for the EOD drawdown option. |
+| INSTANT Sim Funded | $25K | USD | $419 | $209.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| INSTANT Sim Funded | $50K | USD | $679 | $339.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| INSTANT Sim Funded | $100K | USD | $821 | $410.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| INSTANT Sim Funded | $150K | USD | $939 | $469.50 | 50% off | PFD | Average Payout for Instant Funding account: $2,714. |
+| IGNITE Instant Funding | $25K | USD | $218 | $109 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| IGNITE Instant Funding | $50K | USD | $398 | $199 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| IGNITE Instant Funding | $100K | USD | $563 | $281.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| IGNITE Instant Funding | $150K | USD | $799 | $399.50 | 50% off | PFD | Average Payout for Ignite account: $1,206. |
+| X-Zero | $25K | USD | $623 | $311.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. Max 3 accounts of the same size. Payout caps grow on the 2nd and 3rd+ payouts. Optional add-ons: 100% profit split, double contracts. |
+| X-Zero | $50K | USD | $997 | $498.50 | 50% off | PFD | Instant funded (Launchpad X-ZERO). Limited quantity. Max 3 accounts of the same size. Payout caps grow on the 2nd and 3rd+ payouts. Optional add-ons: 100% profit split, double contracts. |
 
 ### Top One Futures evaluation rules by program
 
 - **Elite Daily (e.g. $50K)**
-  - Challenge Rules: Profit Target: $3,000 · Max Drawdown: $2,000 (EOD trailing) · Daily Drawdown: $1,000 · Consistency Rule: 40%
-  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 (EOD trailing) · Min Trading Days: 1 · Consistency Rule: None · Profit Split: 90% · First Payout: Daily · Payout Cap: $1,000
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $3,000 · Daily Drawdown: $1,000 · Max Drawdown: $2,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Contracts: 3 Mini / 30 Micro · Activation Fee: Free ($0) · Reset Fee: $115 · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Intraday Trailing · Funded max drawdown: $1,000 (25K), $2,000 (50K), $2,500 (100K), $3,500 (150K). Funded daily loss limit: $500 / $1,000 / $1,250 / $1,750. · Funded Consistency: No · Max Capital Allocation: $750,000 (Up to 5 accounts (3 on 25K); copy trade up to 5 accounts) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: Not Published · Payout Cap: $1,000
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trade up to 5 accounts (3 on 25K) · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Elite Access (e.g. $50K)**
-  - Challenge Rules: Profit Target: $3,000 · Max Drawdown: $2,000 (EOD trailing) · Daily Drawdown: None · Min Trading Days: 1 · Consistency Rule: None
-  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 (EOD trailing) · Min Trading Days: 5 · Consistency Rule: 40% · Profit Split: 90% · First Payout: After 5 profitable days · Payout Cap: $1,500
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $3,000 · Daily Drawdown: None · Max Drawdown: $2,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: Unlimited · Eval Consistency: No · Max Contracts: 3 Mini / 30 Micro · Activation Fee: $189 (one-time) · Reset Fee: $35 · Monthly Fee: None (One-time fee) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: End-of-Day (EOD) · Funded max drawdown: $1,000 (25K), $2,000 (50K), $3,000 (100K), $3,500 (150K). Funded daily loss limit: $500 / $1,000 / $1,250 / $1,750. EOD / Intraday option. · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $3,000,000 (Up to 20 accounts; copy trade up to 20 accounts) · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Every 5 days · Payout Buffer: Not Published · Payout Cap: $1,500
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trade up to 20 accounts · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **INSTANT Sim Funded (e.g. $50K)**
-  - Performance Rules: Daily Drawdown: $1,250 · Max Drawdown: $2,000 (EOD trailing) · Min Trading Days: 5 · Consistency Rule: 20% · Profit Split: 90% · First Payout: After 5 trading days · Payout Cap: $2,000
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $1,250 · Max Drawdown: $2,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Contracts: 3 Mini / 30 Micro · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $450,000 (Up to 5 accounts (3 on 100K/150K); copy trade up to 5 accounts) · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: $2,000
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trade up to 5 accounts (3 on 100K/150K) · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **IGNITE Instant Funding (e.g. $50K)**
-  - Performance Rules: Daily Drawdown: $1,000 · Max Drawdown: $2,000 (EOD trailing) · Min Trading Days: None · Consistency Rule: 15% · Profit Split: 90% · First Payout: On reaching 5% profit target · Payout Cap: $1,000
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $1,000 · Max Drawdown: $2,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) · Max Contracts: 3 Mini / 30 Micro · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: $1,500,000 (Up to 10 accounts; copy trade up to 10 accounts) · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: $1,000
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trade up to 10 accounts · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **X-Zero (e.g. $25K)**
-  - Performance Rules: Profit Target: None (instant funded) · Daily Drawdown: $750 (daily loss limit) · Max Drawdown: $1,250 (EOD trailing, locks at $25,100) · Min Trading Days: 7 winning days (min $125 profit/day) · Consistency Rule: None · Profit Split: 90% · First Payout: After 7 winning days + $1,000 buffer (min payout $250) · Payout Cap: $750 1st / $1,000 2nd / $1,250 3rd+ · Leverage: 1 Mini / 10 Micros (max contracts)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $750 · Max Drawdown: $1,250 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 7 winning days (min $125/day on 25K, $250/day on 50K) · Time Limit: Unlimited · Eval Consistency: No · Max Contracts: 1 Mini / 10 Micro · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD drawdown locks once $100 in profit; Intraday option available) · Funded Consistency: No · Max Capital Allocation: $150,000 (Up to 3 accounts of the same size; copy trade up to 3 accounts) · Scaling Plan: Not Published · First Payout Wait: 7 days · Payout Cycle: After 7 winning days — Winning day: $125+ (25K) / $250+ (50K); caps grow on 2nd and 3rd+ payouts · Payout Buffer: $100 · Payout Cap: $750 1st / $1,000 2nd / $1,250 3rd+
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Allowed — Copy trade up to 3 accounts · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Top One Futures active promotions & deal ledger
 

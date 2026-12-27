@@ -45,56 +45,65 @@ Compare every Trading Funds challenge side by side — regular and discounted ch
 
 The pricing table covers 30 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Flex | $5K | $65 | $39 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $56 activation fee after passing |
-| Forex/CFD | Flex | $10K | $107 | $64.20 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $98 activation fee after passing |
-| Forex/CFD | Flex | $25K | $213 | $127.80 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $204 activation fee after passing |
-| Forex/CFD | Flex | $50K | $383 | $229.80 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $374 activation fee after passing |
-| Forex/CFD | Flex | $100K | $681 | $408.60 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $672 activation fee after passing |
-| Forex/CFD | Flex | $200K | $1,209 | $725.40 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $1200 activation fee after passing |
-| Forex/CFD | Instant | $5K | $109 | $65.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
-| Forex/CFD | Instant | $10K | $179 | $107.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
-| Forex/CFD | Instant | $25K | $349 | $209.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
-| Forex/CFD | Instant | $50K | $649 | $389.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
-| Forex/CFD | Instant | $100K | $1,199 | $719.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
-| Forex/CFD | Instant | $200K | $2,220 | $1,332 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
-| Forex/CFD | Instant Pro | $5K | $198 | $118.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
-| Forex/CFD | Instant Pro | $10K | $298 | $178.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
-| Forex/CFD | Instant Pro | $25K | $598 | $358.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
-| Forex/CFD | Instant Pro | $50K | $898 | $538.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
-| Forex/CFD | Instant Pro | $100K | $1,498 | $898.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
-| Forex/CFD | Instant Pro | $200K | $2,698 | $1,618.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
-| Futures | Green Light | $25K | $249 | $149.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
-| Futures | Green Light | $50K | $379 | $227.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
-| Futures | Green Light | $100K | $599 | $359.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
-| Futures | Green Light | $150K | $799 | $479.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
-| Futures | Flex Futures | $25K | $208 | $124.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $149 activation fee after passing |
-| Futures | Flex Futures | $50K | $258 | $154.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $199 activation fee after passing |
-| Futures | Flex Futures | $100K | $358 | $214.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $299 activation fee after passing |
-| Futures | Flex Futures | $150K | $458 | $274.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $399 activation fee after passing |
-| Futures | Instant Sim | $25K | $409 | $245.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
-| Futures | Instant Sim | $50K | $595 | $357 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
-| Futures | Instant Sim | $100K | $770 | $462 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
-| Futures | Instant Sim | $150K | $979 | $587.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Flex | $5K | USD | $65 | $39 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $56 activation fee after passing |
+| Forex/CFD | Flex | $10K | USD | $107 | $64.20 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $98 activation fee after passing |
+| Forex/CFD | Flex | $25K | USD | $213 | $127.80 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $204 activation fee after passing |
+| Forex/CFD | Flex | $50K | USD | $383 | $229.80 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $374 activation fee after passing |
+| Forex/CFD | Flex | $100K | USD | $681 | $408.60 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $672 activation fee after passing |
+| Forex/CFD | Flex | $200K | USD | $1,209 | $725.40 | 40% off | No code required — discount via link | Pay After You Pass — $9 start fee + activation fee after passing (default MT5 variant). Level 1: 60% profit split, scaling to 90%. · $9 start + $1200 activation fee after passing |
+| Forex/CFD | Instant | $5K | USD | $109 | $65.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
+| Forex/CFD | Instant | $10K | USD | $179 | $107.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
+| Forex/CFD | Instant | $25K | USD | $349 | $209.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
+| Forex/CFD | Instant | $50K | USD | $649 | $389.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
+| Forex/CFD | Instant | $100K | USD | $1,199 | $719.40 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
+| Forex/CFD | Instant | $200K | USD | $2,220 | $1,332 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). Level 1: 65% profit split, scaling to 90%. |
+| Forex/CFD | Instant Pro | $5K | USD | $198 | $118.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
+| Forex/CFD | Instant Pro | $10K | USD | $298 | $178.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
+| Forex/CFD | Instant Pro | $25K | USD | $598 | $358.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
+| Forex/CFD | Instant Pro | $50K | USD | $898 | $538.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
+| Forex/CFD | Instant Pro | $100K | USD | $1,498 | $898.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
+| Forex/CFD | Instant Pro | $200K | USD | $2,698 | $1,618.80 | 40% off | No code required — discount via link | One-Time Payment (default MT5 variant). 80% profit split, scaling to 90%. |
+| Futures | Green Light | $25K | USD | $249 | $149.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Futures | Green Light | $50K | USD | $379 | $227.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Futures | Green Light | $100K | USD | $599 | $359.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Futures | Green Light | $150K | USD | $799 | $479.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Futures | Flex Futures | $25K | USD | $208 | $124.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $149 activation fee after passing |
+| Futures | Flex Futures | $50K | USD | $258 | $154.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $199 activation fee after passing |
+| Futures | Flex Futures | $100K | USD | $358 | $214.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $299 activation fee after passing |
+| Futures | Flex Futures | $150K | USD | $458 | $274.80 | 40% off | No code required — discount via link | Pay After You Pass — $59 start fee + activation fee after passing (default Wealthcharts variant). 90% profit split. · $59 start + $399 activation fee after passing |
+| Futures | Instant Sim | $25K | USD | $409 | $245.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Futures | Instant Sim | $50K | USD | $595 | $357 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Futures | Instant Sim | $100K | USD | $770 | $462 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
+| Futures | Instant Sim | $150K | USD | $979 | $587.40 | 40% off | No code required — discount via link | No Activation Fee. One-Time Payment (default Wealthcharts variant). 90% profit split. |
 
 ### Trading Funds evaluation rules by program
 
 - **Forex/CFD — Flex (e.g. $5K)**
-  - Challenge Rules: Profit Target: 4% · Daily Drawdown: 5% · Max Drawdown: 6% (Trailing) · Min Trading Days: 1 day · Leverage: 50:1
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (Trailing) · Consistency: 20% · Profit Split: 60% · First Payout: On demand · Leverage: 30:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 4% · Daily Drawdown: 5% · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 60% · Min Trading Days: 1 day · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 50:1 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Scaling Plan: Profit split scales from 60% (Level 1) to 90% · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Instant (e.g. $5K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 5% · Max Drawdown: 6% (Trailing) · Consistency: 20% · Profit Split: 65% · First Payout: On demand · Leverage: 30:1
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Profit Split: 65% – 90% · Min Trading Days: 7 days · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) · Max Leverage: 30:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Scaling Plan: Profit split scales from 65% (Level 1) to 90% · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: 3% · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Instant Pro (e.g. $5K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 5% (Trailing) · Min Trading Days: None · Profit Split: 80% · First Payout: On demand
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Profit Split: 80% – 90% · Min Trading Days: 7 days · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Profit split scales from 80% to 90% · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: 3% · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Green Light (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $750 (soft limit) · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: None · Consistency: 40%
-  - Performance Rules: Daily Drawdown: $750 (soft limit) · Max Drawdown: $1,000 (EOD trailing) · Consistency: None · Profit Split: 90% · First Payout: After 5 winning days · Payout Cap: $1,500 per payout
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: $750 (soft limit) · Max Drawdown: $1,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: $1,500 per payout
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Flex Futures (e.g. $25K)**
-  - Challenge Rules: Profit Target: 5% · Max Drawdown: 6% (EOD trailing) · Consistency: 40%
-  - Performance Rules: Daily Drawdown: 3% (soft limit) · Max Drawdown: 6% (EOD trailing) · Profit Split: 90% · First Payout: After 5 profitable days · Payout Cap: $2,000 per payout
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 5% · Daily Drawdown: Not Published · Max Drawdown: 6% (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) · Max Contracts: 2 Mini / 20 Micro · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: $2,000 per payout
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Instant Sim (e.g. $25K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: $750 (soft limit) · Max Drawdown: $1,000 (EOD trailing) · Consistency: 40% · Profit Split: 90% · First Payout: After 5 profitable days · Payout Cap: $1,500 per payout
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: 6% payout target · Daily Drawdown: $750 · Max Drawdown: $1,000 EOD (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 5 winning days · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: $1,500 per payout
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Trading Funds active promotions & deal ledger
 

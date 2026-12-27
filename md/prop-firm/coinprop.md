@@ -49,22 +49,22 @@ The CoinProp discount code PFD offers 15% off eligible accounts. Compare regular
 
 The pricing table covers 14 account options across the Perps market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Signature | $5K | $49 | $41.65 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Signature | $10K | $98 | $83.30 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Signature | $25K | $245 | $208.25 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Signature | $50K | $490 | $416.50 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Signature | $100K | $980 | $833 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Booster | $5K | $22 | $18.70 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Booster | $10K | $44 | $37.40 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Booster | $25K | $110 | $93.50 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Booster | $50K | $220 | $187 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Booster | $100K | $440 | $374 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
-| Instant | $2.5K | $70 | $59.50 | 15% off | PFD | Instant Funded · One-Time Payment |
-| Instant | $5K | $140 | $119 | 15% off | PFD | Instant Funded · One-Time Payment |
-| Instant | $10K | $280 | $238 | 15% off | PFD | Instant Funded · One-Time Payment |
-| Instant | $25K | $700 | $595 | 15% off | PFD | Instant Funded · One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Signature | $5K | USD | $49 | $41.65 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $10K | USD | $98 | $83.30 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $25K | USD | $245 | $208.25 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $50K | USD | $490 | $416.50 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Signature | $100K | USD | $980 | $833 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $5K | USD | $22 | $18.70 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $10K | USD | $44 | $37.40 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $25K | USD | $110 | $93.50 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $50K | USD | $220 | $187 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Booster | $100K | USD | $440 | $374 | 15% off | PFD | 1-Step Evaluation · One-Time Payment |
+| Instant | $2.5K | USD | $70 | $59.50 | 15% off | PFD | Instant Funded · One-Time Payment |
+| Instant | $5K | USD | $140 | $119 | 15% off | PFD | Instant Funded · One-Time Payment |
+| Instant | $10K | USD | $280 | $238 | 15% off | PFD | Instant Funded · One-Time Payment |
+| Instant | $25K | USD | $700 | $595 | 15% off | PFD | Instant Funded · One-Time Payment |
 
 ### CoinProp evaluation rules by program
 

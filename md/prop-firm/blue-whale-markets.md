@@ -42,23 +42,26 @@ Compare every Blue Whale Markets challenge side by side — regular and discount
 
 The pricing table covers 3 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Standard Account | $0K | $0 | - | - | No code required — discount via link | Official bluewhalemarkets.com: $0 initial investment, spreads from 1.0 pips, $0 commission, leverage up to 1:500, MetaTrader 5. Direct broker account — no prop evaluation or funded rules published on the official site (Design Preview). · $0 initial investment; spreads from 1.0 pips; $0 commission |
-| Prime Account | $1K | $1,000 | - | - | No code required — discount via link | Official bluewhalemarkets.com: $1,000 initial investment, spreads from 0.5 pips, $0 commission, leverage up to 1:500, MetaTrader 5. Direct broker account — no prop evaluation or funded rules published on the official site (Design Preview). · $1,000 initial investment; spreads from 0.5 pips; $0 commission |
-| ECN Account | $10K | $10,000 | - | - | No code required — discount via link | Official bluewhalemarkets.com: $10,000 initial investment, spreads from 0.0 pips, $6 commission, leverage up to 1:500, MetaTrader 5. Direct broker account — no prop evaluation or funded rules published on the official site (Design Preview). · $10,000 initial investment; spreads from 0.0 pips; $6 commission |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Standard Account | $0K | USD | $0 | - | - | No code required — discount via link | Official bluewhalemarkets.com: $0 initial investment, spreads from 1.0 pips, $0 commission, leverage up to 1:500, MetaTrader 5. Direct broker account — no prop evaluation or funded rules published on the official site (Design Preview). · $0 initial investment; spreads from 1.0 pips; $0 commission |
+| Prime Account | $1K | USD | $1,000 | - | - | No code required — discount via link | Official bluewhalemarkets.com: $1,000 initial investment, spreads from 0.5 pips, $0 commission, leverage up to 1:500, MetaTrader 5. Direct broker account — no prop evaluation or funded rules published on the official site (Design Preview). · $1,000 initial investment; spreads from 0.5 pips; $0 commission |
+| ECN Account | $10K | USD | $10,000 | - | - | No code required — discount via link | Official bluewhalemarkets.com: $10,000 initial investment, spreads from 0.0 pips, $6 commission, leverage up to 1:500, MetaTrader 5. Direct broker account — no prop evaluation or funded rules published on the official site (Design Preview). · $10,000 initial investment; spreads from 0.0 pips; $6 commission |
 
 ### Blue Whale Markets evaluation rules by program
 
 - **Standard Account (e.g. $0K)**
-  - Challenge Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: None (Not Published) · Profit Split: Not Published · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
-  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published · Expert Advisors (EAs): Allowed
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: None (Not Published) · Profit Split: Not Published · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Prime Account (e.g. $1K)**
-  - Challenge Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: None (Not Published) · Profit Split: Not Published · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
-  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published · Expert Advisors (EAs): Allowed
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: None (Not Published) · Profit Split: Not Published · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **ECN Account (e.g. $10K)**
-  - Challenge Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: None (Not Published) · Profit Split: Not Published · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
-  - Funded & Trading Rules: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published · Expert Advisors (EAs): Allowed
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: None (Not Published) · Profit Split: Not Published · Min Trading Days: 0 (None) · Time Limit: Unlimited · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Blue Whale Markets active promotions & deal ledger
 

@@ -42,39 +42,39 @@ Compare every Orion Funded challenge side by side — regular and discounted che
 
 The pricing table covers 31 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Nova | $10K | $116 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
-| Forex/CFD | Nova | $25K | $216 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
-| Forex/CFD | Nova | $50K | $356 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
-| Forex/CFD | Nova | $100K | $676 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
-| Forex/CFD | Nova | $200K | $1,106 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
-| Forex/CFD | Standard | $10K | $99 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Standard | $25K | $209 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Standard | $50K | $329 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Standard | $100K | $629 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Standard | $200K | $1,149 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Swing | $10K | $99 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Swing | $25K | $209 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Swing | $50K | $329 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Swing | $100K | $629 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Swing | $200K | $1,149 | - | - | No code required — discount via link | 2-Step Evaluation |
-| Forex/CFD | Zero | $10K | $369 | - | - | No code required — discount via link | Instant Funded |
-| Forex/CFD | Zero | $25K | $729 | - | - | No code required — discount via link | Instant Funded |
-| Forex/CFD | Zero | $50K | $1,299 | - | - | No code required — discount via link | Instant Funded |
-| Forex/CFD | Zero | $100K | $2,299 | - | - | No code required — discount via link | Instant Funded |
-| Futures | Flex | $25K | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | Flex | $50K | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | Flex | $100K | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | One Rule | $25K | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | One Rule | $50K | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | One Rule | $100K | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | Instant | $25K | $399 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Futures | Instant | $50K | $699 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Futures | Instant | $100K | $1,299 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
-| Futures | Daily | $25K | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | Daily | $50K | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
-| Futures | Daily | $100K | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Nova | $10K | USD | $116 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $25K | USD | $216 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $50K | USD | $356 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $100K | USD | $676 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Nova | $200K | USD | $1,106 | - | - | No code required — discount via link | 1-Step Evaluation · Pay After Pass (total fee) |
+| Forex/CFD | Standard | $10K | USD | $99 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $25K | USD | $209 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $50K | USD | $329 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $100K | USD | $629 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Standard | $200K | USD | $1,149 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $10K | USD | $99 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $25K | USD | $209 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $50K | USD | $329 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $100K | USD | $629 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Swing | $200K | USD | $1,149 | - | - | No code required — discount via link | 2-Step Evaluation |
+| Forex/CFD | Zero | $10K | USD | $369 | - | - | No code required — discount via link | Instant Funded |
+| Forex/CFD | Zero | $25K | USD | $729 | - | - | No code required — discount via link | Instant Funded |
+| Forex/CFD | Zero | $50K | USD | $1,299 | - | - | No code required — discount via link | Instant Funded |
+| Forex/CFD | Zero | $100K | USD | $2,299 | - | - | No code required — discount via link | Instant Funded |
+| Futures | Flex | $25K | USD | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Flex | $50K | USD | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Flex | $100K | USD | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | One Rule | $25K | USD | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | One Rule | $50K | USD | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | One Rule | $100K | USD | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Instant | $25K | USD | $399 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Futures | Instant | $50K | USD | $699 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Futures | Instant | $100K | USD | $1,299 | - | - | No code required — discount via link | Instant Funded · One-Time Payment |
+| Futures | Daily | $25K | USD | $129 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Daily | $50K | USD | $179 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
+| Futures | Daily | $100K | USD | $299 | - | - | No code required — discount via link | Evaluation · One-Time Payment |
 
 ### Orion Funded evaluation rules by program
 

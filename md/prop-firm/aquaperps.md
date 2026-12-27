@@ -42,28 +42,28 @@ Compare every AquaPerps challenge side by side — regular and discounted checko
 
 The pricing table covers 20 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Standard | $5K | $41 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Standard | $10K | $79 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Standard | $25K | $191 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Standard | $50K | $374 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Standard | $100K | $733 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Turbo | $5K | $25 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Turbo | $10K | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Turbo | $25K | $115 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Turbo | $50K | $219 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Turbo | $100K | $419 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
-| Instant | $2.5K | $75 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant | $5K | $150 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant | $10K | $300 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant | $25K | $750 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant | $50K | $1,500 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant One-Rule | $2.5K | $81.30 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant One-Rule | $5K | $162.60 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant One-Rule | $10K | $325.20 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant One-Rule | $25K | $813 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
-| Instant One-Rule | $50K | $1,626 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Standard | $5K | USD | $41 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Standard | $10K | USD | $79 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Standard | $25K | USD | $191 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Standard | $50K | USD | $374 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Standard | $100K | USD | $733 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Turbo | $5K | USD | $25 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Turbo | $10K | USD | $49 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Turbo | $25K | USD | $115 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Turbo | $50K | USD | $219 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Turbo | $100K | USD | $419 | - | - | No code required — discount via link | 1-Step Evaluation · One-Time Payment |
+| Instant | $2.5K | USD | $75 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant | $5K | USD | $150 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant | $10K | USD | $300 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant | $25K | USD | $750 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant | $50K | USD | $1,500 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant One-Rule | $2.5K | USD | $81.30 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant One-Rule | $5K | USD | $162.60 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant One-Rule | $10K | USD | $325.20 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant One-Rule | $25K | USD | $813 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
+| Instant One-Rule | $50K | USD | $1,626 | - | - | No code required — discount via link | Instant Funded · Slider $2.5K–$50K · One-Time Payment |
 
 ### AquaPerps evaluation rules by program
 

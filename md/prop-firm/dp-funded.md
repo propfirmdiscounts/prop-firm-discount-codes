@@ -42,32 +42,33 @@ Compare every DP Funded challenge side by side — regular and discounted checko
 
 The pricing table covers 14 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Stage Evaluation | $5K | $58 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Stage Evaluation | $10K | $108 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Stage Evaluation | $25K | $228 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Stage Evaluation | $50K | $418 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Stage Evaluation | $100K | $758 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Stage Evaluation | $250K | $2,088 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Stage Evaluation | $400K | $3,688 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $5K | $38 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $10K | $68 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $25K | $168 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $50K | $288 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $100K | $488 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $250K | $1,288 | - | - | No code required — discount via link | One-Time Payment |
-| 2-Stage Evaluation | $400K | $3,688 | - | - | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Stage Evaluation | $5K | USD | $58 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Stage Evaluation | $10K | USD | $108 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Stage Evaluation | $25K | USD | $228 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Stage Evaluation | $50K | USD | $418 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Stage Evaluation | $100K | USD | $758 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Stage Evaluation | $250K | USD | $2,088 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Stage Evaluation | $400K | USD | $3,688 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $5K | USD | $38 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $10K | USD | $68 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $25K | USD | $168 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $50K | USD | $288 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $100K | USD | $488 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $250K | USD | $1,288 | - | - | No code required — discount via link | One-Time Payment |
+| 2-Stage Evaluation | $400K | USD | $3,688 | - | - | No code required — discount via link | One-Time Payment |
 
 ### DP Funded evaluation rules by program
 
 - **1-Stage Evaluation (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (dynamic) · Min Trading Days: 4 days · Consistency: 3% single-day profit cap · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (dynamic) · Min Trading Days: None · Consistency: 3% single-day profit cap · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (dynamic) (Relative) · Profit Split: 80% · Min Trading Days: 4 days · Time Limit: 90 days · Eval Consistency: Yes (3% max/day) — Maximum daily profit 3% in evaluation; unlimited in funded stage · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (Maximum daily profit: Unlimited in funded stage (3% cap applies in evaluation only)) · Max Capital Allocation: $400,000 (Maximum $400,000 in live accounts per client) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 days after first payout; minimum payout $50 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing within 3 minutes before or after major news releases · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited — Copy trading other accounts is prohibited · Weekend Holding: Prohibited — All positions force-closed 2 hours before Friday market close · Overnight Holding: Allowed — No holding-time restriction except Friday close rule · Scalping: Conditional — Scalping may be restricted depending on platform and account type · Hedging: Prohibited — Simultaneous long and short positions in the same product/account are prohibited · Martingale / Grid: Not Published
 - **2-Stage Evaluation (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 7% (static) · Min Trading Days: 4 days · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:50
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 7% (static) · Min Trading Days: 4 days · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 7% (static) · Min Trading Days: None · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 7% (static) (Static) · Profit Split: 80% · Min Trading Days: 4 days / phase · Time Limit: 90 days / phase · Eval Consistency: No (Maximum daily profit: Unlimited) · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (Maximum daily profit: Unlimited in funded stage) · Max Capital Allocation: $400,000 (Maximum $400,000 in live accounts per client) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 days after first payout; minimum payout $50 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing within 3 minutes before or after major news releases · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited — Copy trading other accounts is prohibited · Weekend Holding: Prohibited — All positions force-closed 2 hours before Friday market close · Overnight Holding: Allowed — No holding-time restriction except Friday close rule · Scalping: Conditional — Scalping may be restricted depending on platform and account type · Hedging: Prohibited — Simultaneous long and short positions in the same product/account are prohibited · Martingale / Grid: Not Published
 
 ## DP Funded active promotions & deal ledger
 

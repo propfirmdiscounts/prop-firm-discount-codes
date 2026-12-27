@@ -49,52 +49,57 @@ The Klein Funding discount code PFD offers 15% off eligible accounts. Compare re
 
 The pricing table covers 26 account options across the Crypto market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Cleo One Step | $5K | $66 | $56.10 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo One Step | $10K | $120 | $102 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo One Step | $25K | $264 | $224.40 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo One Step | $50K | $504 | $428.40 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo One Step | $100K | $972 | $826.20 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $5K | $36 | $30.60 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $10K | $66 | $56.10 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $25K | $156 | $132.60 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $50K | $288 | $244.80 | 15% off | PFD | Cleo Standard — default variant |
-| Cleo Flex | $100K | $528 | $448.80 | 15% off | PFD | Cleo Standard — default variant |
-| Bybit Instant Pro | $1.25K | $63.60 | $54.06 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $2.5K | $114 | $96.90 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $5K | $172.80 | $146.88 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $10K | $322.80 | $274.38 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $25K | $790.80 | $672.18 | 15% off | PFD | Standard — default variant |
-| Bybit Instant Pro | $50K | $1,510.80 | $1,284.18 | 15% off | PFD | Standard — default variant |
-| Bybit One Step | $5K | $66 | $56.10 | 15% off | PFD | Standard — default variant |
-| Bybit One Step | $10K | $126 | $107.10 | 15% off | PFD | Standard — default variant |
-| Bybit One Step | $25K | $300 | $255 | 15% off | PFD | Standard — default variant |
-| Bybit One Step | $50K | $588 | $499.80 | 15% off | PFD | Standard — default variant |
-| Bybit One Step | $100K | $1,140 | $969 | 15% off | PFD | Standard — default variant |
-| Bybit Two Step | $5K | $54 | $45.90 | 15% off | PFD | Standard — default variant |
-| Bybit Two Step | $10K | $102 | $86.70 | 15% off | PFD | Standard — default variant |
-| Bybit Two Step | $25K | $240 | $204 | 15% off | PFD | Standard — default variant |
-| Bybit Two Step | $50K | $474 | $402.90 | 15% off | PFD | Standard — default variant |
-| Bybit Two Step | $100K | $912 | $775.20 | 15% off | PFD | Standard — default variant |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Cleo One Step | $5K | USD | $66 | $56.10 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo One Step | $10K | USD | $120 | $102 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo One Step | $25K | USD | $264 | $224.40 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo One Step | $50K | USD | $504 | $428.40 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo One Step | $100K | USD | $972 | $826.20 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $5K | USD | $36 | $30.60 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $10K | USD | $66 | $56.10 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $25K | USD | $156 | $132.60 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $50K | USD | $288 | $244.80 | 15% off | PFD | Cleo Standard — default variant |
+| Cleo Flex | $100K | USD | $528 | $448.80 | 15% off | PFD | Cleo Standard — default variant |
+| Bybit Instant Pro | $1.25K | USD | $63.60 | $54.06 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $2.5K | USD | $114 | $96.90 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $5K | USD | $172.80 | $146.88 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $10K | USD | $322.80 | $274.38 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $25K | USD | $790.80 | $672.18 | 15% off | PFD | Standard — default variant |
+| Bybit Instant Pro | $50K | USD | $1,510.80 | $1,284.18 | 15% off | PFD | Standard — default variant |
+| Bybit One Step | $5K | USD | $66 | $56.10 | 15% off | PFD | Standard — default variant |
+| Bybit One Step | $10K | USD | $126 | $107.10 | 15% off | PFD | Standard — default variant |
+| Bybit One Step | $25K | USD | $300 | $255 | 15% off | PFD | Standard — default variant |
+| Bybit One Step | $50K | USD | $588 | $499.80 | 15% off | PFD | Standard — default variant |
+| Bybit One Step | $100K | USD | $1,140 | $969 | 15% off | PFD | Standard — default variant |
+| Bybit Two Step | $5K | USD | $54 | $45.90 | 15% off | PFD | Standard — default variant |
+| Bybit Two Step | $10K | USD | $102 | $86.70 | 15% off | PFD | Standard — default variant |
+| Bybit Two Step | $25K | USD | $240 | $204 | 15% off | PFD | Standard — default variant |
+| Bybit Two Step | $50K | USD | $474 | $402.90 | 15% off | PFD | Standard — default variant |
+| Bybit Two Step | $100K | USD | $912 | $775.20 | 15% off | PFD | Standard — default variant |
 
 ### Klein Funding evaluation rules by program
 
 - **Cleo One Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency: None (no stability rule) · Profit Split: 70% · First Payout: On-demand · Leverage: BTC/ETH 1:5 \| Other Crypto 1:2
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency: None (no stability rule) · Profit Split: 70% · First Payout: On-demand · Leverage: BTC/ETH 1:5 \| Other Crypto 1:2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) (Static) · Profit Split: 70% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: BTC/ETH 1:5 \| Other Crypto 1:2 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — No stability rule; no 50-second rule · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Cleo Flex (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (Fixed Trailing) · Min Trading Days: None · Consistency: None (no stability rule) · Profit Split: 70% · First Payout: On-demand · Leverage: BTC/ETH 1:5 \| Other Crypto 1:2
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 3% (Fixed Trailing) · Min Trading Days: None · Consistency: None (no stability rule) · Profit Split: 70% · First Payout: On-demand · Leverage: BTC/ETH 1:5 \| Other Crypto 1:2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (Fixed Trailing) (Trailing) · Profit Split: 70% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: BTC/ETH 1:5 \| Other Crypto 1:2 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — No stability rule; no 50-second rule · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Bybit Instant Pro (e.g. $1.25K)**
-  - Performance Rules: Profit Target: None (instant funding) · Daily Drawdown: 3% · Max Drawdown: 6% (Smart Drawdown) · Min Trading Days: 3 (with at least 0.5% profit) · Consistency: None (no stability rule) · Profit Split: 70% · First Payout: On-demand · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Smart) (Relative) · Profit Split: 70% · Min Trading Days: 3 (with at least 0.5% profit) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Up to 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: Scaling available — terms Not Published · First Payout Wait: 3 days · Payout Cycle: After 3 days and 4% profit — 3 days ≥ 0.5% before a payout; 50-second rule applies · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Bybit One Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3-4 · Consistency: 30% Stability Score · Profit Split: 70% · First Payout: On-demand · Leverage: Up to 1:100
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3-4 · Consistency: 30% Stability Score · Profit Split: 70% · First Payout: On-demand · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) (Static) · Profit Split: 70% · Min Trading Days: None (about 3–4 in practice) · Time Limit: Not Published · Eval Consistency: Yes (30% max/day) · Max Leverage: Up to 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: Not Published · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Stability respected; 50-second rule applies · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Bybit Two Step (e.g. $5K)**
-  - Phase 1 Rules: Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3-4 · Consistency: 45% Stability Score · Profit Split: 70% · First Payout: On-demand · Leverage: Up to 1:100
-  - Phase 2 Rules: Profit Target: 3% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3-4 · Consistency: 45% Stability Score · Profit Split: 70% · First Payout: On-demand · Leverage: Up to 1:100
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 3-4 · Consistency: 45% Stability Score · Profit Split: 70% · First Payout: On-demand · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 3% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) (Static) · Profit Split: 70% · Min Trading Days: None (about 3–4 in practice) · Time Limit: Not Published · Eval Consistency: Yes (45% max/day) · Max Leverage: Up to 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (45% max/day) · Max Capital Allocation: Not Published · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Stability respected; 50-second rule applies · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Klein Funding active promotions & deal ledger
 

@@ -45,57 +45,61 @@ Compare every Bitfunded challenge side by side — regular and discounted checko
 
 The pricing table covers 30 account options across the Crypto market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2 Steps | $5K | $79 | $27.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 2 Steps | $10K | $99 | $34.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 2 Steps | $15K | $149 | $52.15 | 65% off | No code required — discount via link | One-Time Payment |
-| 2 Steps | $25K | $249 | $87.15 | 65% off | No code required — discount via link | One-Time Payment |
-| 2 Steps | $50K | $399 | $139.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 2 Steps | $100K | $799 | $279.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 1 Step | $5K | $99 | $34.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 1 Step | $10K | $149 | $52.15 | 65% off | No code required — discount via link | One-Time Payment |
-| 1 Step | $15K | $199 | $69.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 1 Step | $25K | $299 | $104.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 1 Step | $50K | $499 | $174.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 1 Step | $100K | $999 | $349.65 | 65% off | No code required — discount via link | One-Time Payment |
-| 1 Step | $150K | $1,399 | $489.65 | 65% off | No code required — discount via link | One-Time Payment |
-| Flex | $5K | $59 | $20.65 | 65% off | No code required — discount via link | One-Time Payment |
-| Flex | $10K | $69 | $24.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Flex | $15K | $109 | $38.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Flex | $25K | $179 | $62.65 | 65% off | No code required — discount via link | One-Time Payment |
-| Flex | $50K | $299 | $104.65 | 65% off | No code required — discount via link | One-Time Payment |
-| Flex | $100K | $599 | $209.65 | 65% off | No code required — discount via link | One-Time Payment |
-| Flex | $150K | $849 | $297.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Express | $5K | $39 | $13.65 | 65% off | No code required — discount via link | One-Time Payment |
-| Express | $10K | $49 | $17.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Express | $15K | $74 | $25.90 | 65% off | No code required — discount via link | One-Time Payment |
-| Express | $25K | $124 | $43.40 | 65% off | No code required — discount via link | One-Time Payment |
-| Express | $50K | $249 | $87.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Express | $100K | $499 | $174.65 | 65% off | No code required — discount via link | One-Time Payment |
-| Express | $150K | $649 | $227.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Instant | $2.5K | $129 | $45.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Instant | $5K | $249 | $87.15 | 65% off | No code required — discount via link | One-Time Payment |
-| Instant | $10K | $449 | $157.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2 Steps | $5K | USD | $79 | $27.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 2 Steps | $10K | USD | $99 | $34.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 2 Steps | $15K | USD | $149 | $52.15 | 65% off | No code required — discount via link | One-Time Payment |
+| 2 Steps | $25K | USD | $249 | $87.15 | 65% off | No code required — discount via link | One-Time Payment |
+| 2 Steps | $50K | USD | $399 | $139.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 2 Steps | $100K | USD | $799 | $279.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 1 Step | $5K | USD | $99 | $34.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 1 Step | $10K | USD | $149 | $52.15 | 65% off | No code required — discount via link | One-Time Payment |
+| 1 Step | $15K | USD | $199 | $69.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 1 Step | $25K | USD | $299 | $104.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 1 Step | $50K | USD | $499 | $174.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 1 Step | $100K | USD | $999 | $349.65 | 65% off | No code required — discount via link | One-Time Payment |
+| 1 Step | $150K | USD | $1,399 | $489.65 | 65% off | No code required — discount via link | One-Time Payment |
+| Flex | $5K | USD | $59 | $20.65 | 65% off | No code required — discount via link | One-Time Payment |
+| Flex | $10K | USD | $69 | $24.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Flex | $15K | USD | $109 | $38.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Flex | $25K | USD | $179 | $62.65 | 65% off | No code required — discount via link | One-Time Payment |
+| Flex | $50K | USD | $299 | $104.65 | 65% off | No code required — discount via link | One-Time Payment |
+| Flex | $100K | USD | $599 | $209.65 | 65% off | No code required — discount via link | One-Time Payment |
+| Flex | $150K | USD | $849 | $297.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Express | $5K | USD | $39 | $13.65 | 65% off | No code required — discount via link | One-Time Payment |
+| Express | $10K | USD | $49 | $17.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Express | $15K | USD | $74 | $25.90 | 65% off | No code required — discount via link | One-Time Payment |
+| Express | $25K | USD | $124 | $43.40 | 65% off | No code required — discount via link | One-Time Payment |
+| Express | $50K | USD | $249 | $87.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Express | $100K | USD | $499 | $174.65 | 65% off | No code required — discount via link | One-Time Payment |
+| Express | $150K | USD | $649 | $227.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Instant | $2.5K | USD | $129 | $45.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Instant | $5K | USD | $249 | $87.15 | 65% off | No code required — discount via link | One-Time Payment |
+| Instant | $10K | USD | $449 | $157.15 | 65% off | No code required — discount via link | One-Time Payment |
 
 ### Bitfunded evaluation rules by program
 
 - **2 Steps (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (resets daily) · Max Drawdown: 10% static · Min Trading Days: None · Leverage: 1:5
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (resets daily) · Max Drawdown: 8% static · Min Trading Days: None · Leverage: 1:5
-  - Performance Rules: Profit Target: Unlimited · Daily Drawdown: 5% (resets daily) · Max Drawdown: 8% static · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 30 days after first trade · Leverage: 1:5
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% (resets daily) · Max Drawdown: 10% Phase 1 / 8% Phase 2 & Trader (static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:5 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 2 days · Payout Cycle: Profit Sharing Day (selectable 2-60 days) — Up to 2 payouts per 30 days; after 10 payouts, monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **1 Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 6% static · Min Trading Days: None · Leverage: 1:5
-  - Performance Rules: Profit Target: Unlimited · Daily Drawdown: 4% (resets daily) · Max Drawdown: 6% static · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 30 days after first trade · Leverage: 1:5
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 6% static (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:5 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 2 days · Payout Cycle: Profit Sharing Day (selectable 2-60 days) — Up to 2 payouts per 30 days; after 10 payouts, monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Flex (e.g. $5K)**
-  - Phase 1: Profit Target: 4% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 4% static · Min Trading Days: None · Leverage: 1:5
-  - Phase 2: Profit Target: 8% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 4% static · Min Trading Days: None · Leverage: 1:5
-  - Performance Rules: Profit Target: Unlimited · Daily Drawdown: 4% (resets daily) · Max Drawdown: 4% static · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 30 days after first trade · Leverage: 1:5
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 4% · Phase 2: 8% · Daily Drawdown: 4% (resets daily) · Max Drawdown: 4% static (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:5 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 2 days · Payout Cycle: Profit Sharing Day (selectable 2-60 days) — Up to 2 payouts per 30 days; after 10 payouts, monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Express (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% (resets daily) · Max Drawdown: 3% static · Min Trading Days: None · Leverage: 1:5
-  - Performance Rules: Profit Target: Unlimited · Daily Drawdown: 3% (resets daily) · Max Drawdown: 3% static · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 30 days after first trade · Leverage: 1:5
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% (resets daily) · Max Drawdown: 3% static (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:5 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 2 days · Payout Cycle: Profit Sharing Day (selectable 2-60 days) — Up to 2 payouts per 30 days; after 10 payouts, monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Instant (e.g. $2.5K)**
-  - Performance Rules: Profit Target: Unlimited · Daily Drawdown: 3% (resets daily) · Max Drawdown: 6% static · Min Trading Days: None · Consistency: None · Profit Split: 60% · First Payout: Anytime · Leverage: 1:5
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Profit Split: 60% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:5 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly — First payout anytime; 5% profit target applies from the second payout · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 
 ## Bitfunded active promotions & deal ledger
 

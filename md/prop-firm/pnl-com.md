@@ -42,30 +42,30 @@ Compare every PnL.com challenge side by side — regular and discounted checkout
 
 The pricing table covers 22 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Freedom 1-Step | $5K | $78 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment |
-| Freedom 1-Step | $10K | $138 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
-| Freedom 1-Step | $25K | $328 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
-| Freedom 1-Step | $50K | $568 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
-| Freedom 1-Step | $100K | $758 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
-| Edge 1-Step | $5K | $57 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,500/month |
-| Edge 1-Step | $10K | $97 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
-| Edge 1-Step | $25K | $237 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
-| Edge 1-Step | $50K | $377 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
-| Edge 1-Step | $100K | $547 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
-| Sprint 1-Step | $5K | $39 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,500/month |
-| Sprint 1-Step | $10K | $69 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
-| Sprint 1-Step | $25K | $189 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
-| Sprint 1-Step | $50K | $289 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
-| Sprint 1-Step | $100K | $349 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
-| Instant | $1.25K | $100 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $500/month |
-| Instant | $2.5K | $200 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,000/month |
-| Instant | $5K | $450 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,500/month |
-| Instant | $10K | $608 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
-| Instant | $25K | $1,088 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
-| Instant | $50K | $1,740 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
-| Instant | $100K | $3,335 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Freedom 1-Step | $5K | USD | $78 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment |
+| Freedom 1-Step | $10K | USD | $138 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
+| Freedom 1-Step | $25K | USD | $328 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
+| Freedom 1-Step | $50K | USD | $568 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
+| Freedom 1-Step | $100K | USD | $758 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
+| Edge 1-Step | $5K | USD | $57 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,500/month |
+| Edge 1-Step | $10K | USD | $97 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
+| Edge 1-Step | $25K | USD | $237 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
+| Edge 1-Step | $50K | USD | $377 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
+| Edge 1-Step | $100K | USD | $547 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
+| Sprint 1-Step | $5K | USD | $39 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,500/month |
+| Sprint 1-Step | $10K | USD | $69 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
+| Sprint 1-Step | $25K | USD | $189 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
+| Sprint 1-Step | $50K | USD | $289 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
+| Sprint 1-Step | $100K | USD | $349 | - | - | No code required — discount via link | 1-Step evaluation · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
+| Instant | $1.25K | USD | $100 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $500/month |
+| Instant | $2.5K | USD | $200 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,000/month |
+| Instant | $5K | USD | $450 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $1,500/month |
+| Instant | $10K | USD | $608 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $2,500/month |
+| Instant | $25K | USD | $1,088 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $3,750/month |
+| Instant | $50K | USD | $1,740 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $5,000/month |
+| Instant | $100K | USD | $3,335 | - | - | No code required — discount via link | Instant funded · One-Time Payment · Default variant · One-Time Payment · Payout cap $10,000/month |
 
 ### PnL.com evaluation rules by program
 

@@ -45,25 +45,27 @@ Compare every Blueberry Futures challenge side by side — regular and discounte
 
 The pricing table covers 8 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Ascent | $25K | $139 | $55.60 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
-| Ascent | $50K | $245 | $98 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
-| Ascent | $100K | $368 | $147.20 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
-| Ascent | $150K | $607 | $242.80 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
-| Accelerated | $25K | $110.40 | $44.16 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
-| Accelerated | $50K | $184 | $73.60 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
-| Accelerated | $100K | $276 | $110.40 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
-| Accelerated | $150K | $454 | $181.60 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Ascent | $25K | USD | $139 | $55.60 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Ascent | $50K | USD | $245 | $98 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Ascent | $100K | USD | $368 | $147.20 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Ascent | $150K | USD | $607 | $242.80 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Accelerated | $25K | USD | $110.40 | $44.16 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Accelerated | $50K | USD | $184 | $73.60 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Accelerated | $100K | USD | $276 | $110.40 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
+| Accelerated | $150K | USD | $454 | $181.60 | 60% off | No code required — discount via link | No Activation Fee · Monthly payment |
 
 ### Blueberry Futures evaluation rules by program
 
 - **Ascent (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Max Drawdown: $1,000 (EOD) · Daily Drawdown: None · Min Trading Days: 2
-  - Performance Rules: Max Drawdown: $1,000 (EOD) · Daily Drawdown: None · Consistency: 20% · Profit Split: 90% · First Payout: After 5 profitable days ($200+ each) · Payout Cap: $1,500 per cycle
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (EOD) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 2 days · Time Limit: 30 days · Eval Consistency: No (Only on Funded (35%)) · Max Contracts: 1 Mini / 10 Micro · Activation Fee: Free ($0) · Reset Fee: $47.04 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (35% max/day) — No single day over 35% of total profit; 5 profitable days ($200+ each) · Max Capital Allocation: $450,000 (Up to $450K max allocation for qualified traders) · Scaling Plan: Not Published · Payout Cycle: On-demand after 5 profitable days — After 5 profitable days ($200+ each); min payout $250-$1,000 by size · Payout Buffer: $1,100 · Payout Cap: $1,500 per cycle
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Accelerated (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Max Drawdown: $1,000 (Trailing) · Daily Drawdown: None · Min Trading Days: 1
-  - Performance Rules: Max Drawdown: $1,000 (Trailing) · Daily Drawdown: None · Consistency: 35% · Profit Split: 90% · First Payout: After 5 profitable days ($200+ each) · Payout Cap: $1,500 per cycle
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (Trailing) (Trailing) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: 30 days · Eval Consistency: No (Only on Funded (20%)) · Max Contracts: 1 Mini / 10 Micro · Activation Fee: Free ($0) · Reset Fee: $41.40 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) — No single day over 20% of total profit; 5 profitable days ($200+ each) · Max Capital Allocation: $450,000 (Up to $450K max allocation for qualified traders) · Scaling Plan: Not Published · Payout Cycle: On-demand after 5 profitable days — After 5 profitable days ($200+ each); min payout $250-$1,000 by size · Payout Buffer: $1,100 · Payout Cap: $1,500 per cycle
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Blueberry Futures active promotions & deal ledger
 

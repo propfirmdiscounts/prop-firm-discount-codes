@@ -56,74 +56,86 @@ The Instant Funding discount code PFD offers 20% off eligible accounts. Compare 
 
 The pricing table covers 43 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant Funding Lite | $1.25K | $67 | $53.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Lite | $2.5K | $103 | $82.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Lite | $5K | $191 | $152.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Lite | $10K | $367 | $293.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Lite | $20K | $719 | $575.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Lite | $40K | $1,479 | $1,183.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Lite | $80K | $2,959 | $2,367.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Lite | $5K | $82 | $65.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Lite | $10K | $115 | $92 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Lite | $25K | $248 | $198.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Lite | $50K | $398 | $318.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Lite | $100K | $798 | $638.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Lite | $5K | $57 | $45.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Lite | $10K | $100 | $80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Lite | $25K | $185 | $148 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Lite | $50K | $284 | $227.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Lite | $100K | $500 | $400 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Evolve | $10K | $49 | $39.20 | 20% off | PFD | USD |
-| Evolve | $25K | $69 | $55.20 | 20% off | PFD | USD |
-| Evolve | $50K | $99 | $79.20 | 20% off | PFD | USD |
-| Instant Funding Pro | $0.625K | $44 | $35.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $1.25K | $84 | $67.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $2.5K | $129 | $103.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $5K | $239 | $191.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $10K | $459 | $367.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $20K | $899 | $719.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $40K | $1,849 | $1,479.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $80K | $3,699 | $2,959.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Instant Funding Pro | $120K | $5,499 | $4,399.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Pro | $5K | $91 | $72.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Pro | $10K | $153 | $122.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Pro | $25K | $307 | $245.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Pro | $50K | $614 | $491.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| IF Micro Pro | $100K | $1,076 | $860.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Pro | $10K | $159 | $127.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Pro | $25K | $256 | $204.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Pro | $50K | $530 | $424 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| One-Phase Pro | $100K | $933 | $746.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
-| Activation (Pass Now Pay Later) | $5K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $85 on pass |
-| Activation (Pass Now Pay Later) | $10K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $148 on pass |
-| Activation (Pass Now Pay Later) | $25K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $250 on pass |
-| Activation (Pass Now Pay Later) | $50K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $413 on pass |
-| Activation (Pass Now Pay Later) | $100K | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $699 on pass |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant Funding Lite | $1.25K | USD | $67 | $53.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $2.5K | USD | $103 | $82.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $5K | USD | $191 | $152.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $10K | USD | $367 | $293.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $20K | USD | $719 | $575.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $40K | USD | $1,479 | $1,183.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Lite | $80K | USD | $2,959 | $2,367.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $5K | USD | $82 | $65.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $10K | USD | $115 | $92 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $25K | USD | $248 | $198.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $50K | USD | $398 | $318.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Lite | $100K | USD | $798 | $638.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $5K | USD | $57 | $45.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $10K | USD | $100 | $80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $25K | USD | $185 | $148 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $50K | USD | $284 | $227.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Lite | $100K | USD | $500 | $400 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Evolve | $10K | USD | $49 | $39.20 | 20% off | PFD | USD |
+| Evolve | $25K | USD | $69 | $55.20 | 20% off | PFD | USD |
+| Evolve | $50K | USD | $99 | $79.20 | 20% off | PFD | USD |
+| Instant Funding Pro | $0.625K | USD | $44 | $35.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $1.25K | USD | $84 | $67.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $2.5K | USD | $129 | $103.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $5K | USD | $239 | $191.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $10K | USD | $459 | $367.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $20K | USD | $899 | $719.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $40K | USD | $1,849 | $1,479.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $80K | USD | $3,699 | $2,959.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Instant Funding Pro | $120K | USD | $5,499 | $4,399.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $5K | USD | $91 | $72.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $10K | USD | $153 | $122.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $25K | USD | $307 | $245.60 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $50K | USD | $614 | $491.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| IF Micro Pro | $100K | USD | $1,076 | $860.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $10K | USD | $159 | $127.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $25K | USD | $256 | $204.80 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $50K | USD | $530 | $424 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| One-Phase Pro | $100K | USD | $933 | $746.40 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · No add-ons |
+| Activation (Pass Now Pay Later) | $5K | USD | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $85 on pass |
+| Activation (Pass Now Pay Later) | $10K | USD | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $148 on pass |
+| Activation (Pass Now Pay Later) | $25K | USD | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $250 on pass |
+| Activation (Pass Now Pay Later) | $50K | USD | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $413 on pass |
+| Activation (Pass Now Pay Later) | $100K | USD | $4 | $3.20 | 20% off | PFD | USD · MetaTrader 5 · Commission-free · $4 now + $699 on pass |
 
 ### Instant Funding evaluation rules by program
 
 - **Instant Funding Lite (e.g. $1.25K)**
-  - Performance Rules: Profit Target: None (no evaluation) · Daily Drawdown: 4% · Max Drawdown: 10% (Smart Drawdown) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: Day 14 · Leverage: FX 1:100 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 10% (Not Published) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: FX 1:100 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,280,000 (Scaling up to $1.28M) · Scaling Plan: Account size doubles each time 10% profit is reached, up to $1.28M · First Payout Wait: 14 days · Payout Cycle: Weekly — First payout on Day 14; subsequent payouts weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited — Not available without add-on · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited — Not available without add-on · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **IF Micro Lite (e.g. $5K)**
-  - Performance Rules: Profit Target: None (no evaluation) · Daily Drawdown: 3% · Max Drawdown: 6% (Smart Drawdown) · Min Trading Days: None · Consistency: 15% Best Day · Profit Split: 80% · First Payout: Every 14 days · Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2 \| Metals 1:5
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Smart Drawdown) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Max Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not published in official price table · Scaling Plan: Account size grows +25% every 90 days if 10% profit achieved, up to double the starting size · First Payout Wait: Not Published · Payout Cycle: 14 days — Payouts every 14 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **One-Phase Lite (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On-demand · Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2 \| Metals 1:5
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On-demand · Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2 \| Metals 1:5
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 4% · Max Drawdown: 6% (Not Published) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not published in official price table · Scaling Plan: 25% boost every 10% profit over 90 days · First Payout Wait: 0 days (On-demand) · Payout Cycle: 7 days — Subsequent payouts every 7 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Evolve (e.g. $10K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% (EOD Trailing) · Min Trading Days: 5 profitable days (at least 0.25% each) · Consistency: 40% Best Day · Profit Split: 80% · First Payout: On-demand · Payout Cap: $2,000 per request · Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
-  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: 4% (EOD Trailing) · Min Trading Days: 5 profitable days (at least 0.25% each) · Consistency: 40% Best Day · Profit Split: 80% · First Payout: On-demand · Payout Cap: $2,000 per request · Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 5 profitable days (at least 0.25% each) · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) — 40% best day rule · Max Leverage: FX 1:30 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) — 40% best day rule · Max Capital Allocation: Not published in official price table · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Available once requirements are met · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant Funding Pro (e.g. $0.625K)**
-  - Performance Rules: Profit Target: None (no evaluation) · Daily Drawdown: None · Max Drawdown: 10% (Smart Drawdown) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: Day 14 · Leverage: FX 1:100 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 10% (Not Published) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: FX 1:100 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,280,000 (Scaling up to $1.28M) · Scaling Plan: Account size doubles each time 10% profit is reached, up to $1.28M · First Payout Wait: 14 days · Payout Cycle: Weekly — First payout on Day 14; subsequent payouts weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited — Not available without add-on · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited — Not available without add-on · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **IF Micro Pro (e.g. $5K)**
-  - Performance Rules: Profit Target: None (no evaluation) · Daily Drawdown: 4% · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency: 15% Best Day · Profit Split: 80% · First Payout: On-demand · Leverage: FX 1:100 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 6% (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Max Leverage: FX 1:100 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not published in official price table · Scaling Plan: Account size grows +25% every 90 days if 10% profit achieved, up to double the starting size · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **One-Phase Pro (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 8% (Static) · Min Trading Days: 3 · Consistency: 40% Best Day · Profit Split: 80% · First Payout: On-demand · Leverage: FX 1:100 \| Metals 1:20 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 8% (Static) · Min Trading Days: 3 · Consistency: 40% Best Day · Profit Split: 80% · First Payout: On-demand · Leverage: FX 1:100 \| Metals 1:20 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% (can be increased to 90% by achieving 10% profit in 3 months) · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) — 40% best day rule · Max Leverage: FX 1:100 \| Commodities 1:20 \| Indices 1:20 \| Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) — 40% best day rule · Max Capital Allocation: Not published in official price table · Scaling Plan: Account size grows +25% every 90 days if 10% profit achieved, up to double the starting size · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Major news trading allowed with add-on · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — Available for phase one; weekend holding allowed with add-on · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Activation (Pass Now Pay Later) (e.g. $5K)**
-  - Challenge Rules: Profit Target: 2% · Daily Drawdown: None · Max Drawdown: 6% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: Every 7 days · Payout Cap: None
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Equity Trailing) · Min Trading Days: None · Consistency: 20% Best Day · Profit Split: 80% · First Payout: Every 7 days · Payout Cap: None
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 2% · Daily Drawdown: Not Published · Max Drawdown: 6% (Static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 · Activation Fee: $85 (one-time) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Funded: daily drawdown 3% of balance; max drawdown 6% trailing on equity · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: Not published in official price table · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: 7 days — Payouts every 7 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Instant Funding active promotions & deal ledger
 

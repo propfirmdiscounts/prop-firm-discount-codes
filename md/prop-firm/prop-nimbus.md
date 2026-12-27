@@ -44,20 +44,20 @@ Compare every Prop Nimbus challenge side by side — regular and discounted chec
 
 The pricing table covers 5 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Two Phase Challenge | $5K | $50 | $10 | 80% off | No code required — discount via link | One-Time Payment |
-| Two Phase Challenge | $10K | $69 | $13.80 | 80% off | No code required — discount via link | One-Time Payment |
-| Two Phase Challenge | $25K | $148 | $29.60 | 80% off | No code required — discount via link | One-Time Payment |
-| Two Phase Challenge | $50K | $230 | $46 | 80% off | No code required — discount via link | One-Time Payment |
-| Two Phase Challenge | $100K | $397 | $79.40 | 80% off | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Two Phase Challenge | $5K | USD | $50 | $10 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $10K | USD | $69 | $13.80 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $25K | USD | $148 | $29.60 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $50K | USD | $230 | $46 | 80% off | No code required — discount via link | One-Time Payment |
+| Two Phase Challenge | $100K | USD | $397 | $79.40 | 80% off | No code required — discount via link | One-Time Payment |
 
 ### Prop Nimbus evaluation rules by program
 
 - **Two Phase Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 8% ($400) · Daily Drawdown: 5% ($250) · Max Drawdown: 10% ($500) · Min Trading Days: 3 · Consistency: 45% · Leverage: Up to 1:50
-  - Phase 2: Profit Target: 5% ($250) · Daily Drawdown: 5% ($250) · Max Drawdown: 10% ($500) · Min Trading Days: 3 · Consistency: 45% · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: 5% ($250) · Max Drawdown: 10% ($500) · Min Trading Days: 3 · Profit Split: 90% · First Payout: Bi-weekly · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (45% max/day) — No single day >45% of total profit · Max Leverage: Up to 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (45% max/day) — No single day >45% of total profit · Max Capital Allocation: $200,000 ($200K max capital allocation) · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Phase 1 allowed; no trading 5m before/after high-impact news in Phase 2/funded · Expert Advisors (EAs): Prohibited — EAs/bots not supported per FAQ · Copy Trading: Prohibited · Weekend Holding: Conditional — Allowed; positions held >24h are a violation · Overnight Holding: Conditional — Allowed; positions held >24h are a violation · Scalping: Not Published · Hedging: Allowed · Martingale / Grid: Conditional — Martingale allowed; grid not allowed
 
 ## Prop Nimbus active promotions & deal ledger
 

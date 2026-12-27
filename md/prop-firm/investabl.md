@@ -42,29 +42,29 @@ Compare every Investabl challenge side by side — regular and discounted checko
 
 The pricing table covers 21 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant Lite | $1K | $39 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
-| Instant Lite | $3K | $69 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
-| Instant Lite | $5K | $109 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
-| Instant Lite | $8K | $189 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
-| Instant Flow | $1K | $39 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
-| Instant Flow | $3K | $109 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
-| Instant Flow | $5K | $229 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
-| Instant Flow | $8K | $319 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
-| 1-Step Ultra | $3K | $39 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
-| 1-Step Ultra | $5K | $79 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
-| 1-Step Ultra | $10K | $139 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
-| 1-Step Ultra | $25K | $259 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
-| 1-Step Ultra | $50K | $559 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
-| 1-Step Pro | $3K | $39 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
-| 1-Step Pro | $5K | $79 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
-| 1-Step Pro | $10K | $129 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
-| 1-Step Pro | $25K | $249 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
-| 1-Step Pro | $50K | $549 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
-| 2-Step | $5K | $49 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
-| 2-Step | $10K | $99 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
-| 2-Step | $25K | $219 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant Lite | $1K | USD | $39 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Lite | $3K | USD | $69 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Lite | $5K | USD | $109 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Lite | $8K | USD | $189 | - | - | No code required — discount via link | Standard Instant Lite · MetaTrader 5 available · Standard Instant Lite · MetaTrader 5 available |
+| Instant Flow | $1K | USD | $39 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| Instant Flow | $3K | USD | $109 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| Instant Flow | $5K | USD | $229 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| Instant Flow | $8K | USD | $319 | - | - | No code required — discount via link | Standard Instant Flow · MetaTrader 5 available · Standard Instant Flow · MetaTrader 5 available |
+| 1-Step Ultra | $3K | USD | $39 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $5K | USD | $79 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $10K | USD | $139 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $25K | USD | $259 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Ultra | $50K | USD | $559 | - | - | No code required — discount via link | Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available · Standard 1-Step Ultra with 3% daily loss limit · 2% daily loss variant configurable · MetaTrader 5 available |
+| 1-Step Pro | $3K | USD | $39 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $5K | USD | $79 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $10K | USD | $129 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $25K | USD | $249 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 1-Step Pro | $50K | USD | $549 | - | - | No code required — discount via link | Standard 1-Step Pro · MetaTrader 5 available · Standard 1-Step Pro · MetaTrader 5 available |
+| 2-Step | $5K | USD | $49 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
+| 2-Step | $10K | USD | $99 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
+| 2-Step | $25K | USD | $219 | - | - | No code required — discount via link | Standard 2-Step · MetaTrader 5 available · Standard 2-Step · MetaTrader 5 available |
 
 ### Investabl evaluation rules by program
 

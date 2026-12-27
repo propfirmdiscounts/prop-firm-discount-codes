@@ -1,13 +1,19 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 347 listings from 95 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 353 listings from 97 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
-As of 2026-12-26, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 65% OFF at Bitfunded, and 60% OFF with code XMAS at Funding Your Trades.
+As of 2026-12-27, the biggest offers this month: 80% OFF with code FROSTY at PipFarm, 60% OFF with code XMAS60 at Funded Elite, and 55% OFF with code NY55 at Moneta Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% OFF | 2026-12-28 15:00 | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
+| 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
+| 2026-12-27 | Alpha Capital Group | Alpha Capital Group 30% Off + Buy 1 Get 1 Free Direct | 30% OFF | 2027-01-01 18:59 | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-30-off-direct-buy-1-get-1/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas $1 Flash Challenge Entry Deal | Only $1 | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 40% Off Free Retry | 40% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 60% Off Instant Account | 60% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/ |
 | 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | 2026-12-29 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
 | 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% OFF | 2026-12-28 07:00 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
 | 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
@@ -32,12 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | Mubite | Mubite Nitro 50% Off Christmas Flash Sale $9.99 Start | 50% OFF | 2026-12-26 (ended) | No Code Required | https://propfirmdiscount.com/deals/mubite/mubite-nitro-christmas-flash-sale-50-off-999-start/ |
 | 2026-12-23 | PipFarm | PipFarm Rank Free Upgrades and 30-Day Pause | Free Rank Upgrades | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/ |
 | 2026-12-23 | PipFarm | PipFarm $20K Instant Account for $25 Christmas | $20K Instant for $25 | Limited time | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/ |
-| 2026-12-23 | Sure Leverage Funding | Sure Leverage Funding 62% Off Instant Zero Day 10 | 62% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/sure-leverage-funding/sure-leverage-funding-day-10-62-off-instant-zero/ |
-| 2026-12-23 | Goat Funded Trader | Goat Funded Trader Wrapped All 4 Accounts $49 | All 4 Accounts $49 | Limited time | No Code Required | https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-wrapped-all-4-accounts-49/ |
-| 2026-12-23 | Lark Funding | Lark Funding Competition Entry $7 and $5K Pool | $7 Competition Entry | Limited time | No Code Required | https://propfirmdiscount.com/deals/lark-funding/lark-funding-competition-entry-7-5k-pool/ |
-| 2026-12-23 | Funded Hero | FundedHero Giveaway 25K Instant Account | 25K Instant Account | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/ |
-| 2026-12-23 | Funded Hero Futures | Funded Hero Futures $50K Account Giveaway | $50K Account Giveaway | Limited time | No Code Required | https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/ |
-| 2026-12-23 | FundingTraders | FundingTraders Day 13 Giveaway for 6 Winners | 6 Winners | Limited time | No Code Required | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-day-13-giveaway-6-winners/ |
 
 ## About this archive
 

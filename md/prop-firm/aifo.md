@@ -42,39 +42,44 @@ Compare every AIFO challenge side by side — regular and discounted checkout fe
 
 The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant | $10K | $129 | $77.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
-| Instant | $25K | $289 | $173.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
-| Instant | $50K | $419 | $251.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
-| Instant | $100K | $699 | $419.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
-| 2-Step | $10K | $79 | $47.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
-| 2-Step | $25K | $169 | $101.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
-| 2-Step | $50K | $259 | $155.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
-| 2-Step | $100K | $449 | $269.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
-| 2-Step | $200K | $849 | $509.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
-| 1-Step | $10K | $89 | $53.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
-| 1-Step | $25K | $189 | $113.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
-| 1-Step | $50K | $299 | $179.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
-| 1-Step | $100K | $489 | $293.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
-| 1-Step | $200K | $899 | $539.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
-| Sprint | $10K | $149 | $89.40 | 40% off | No code required — discount via link | Rapid Trading Account |
-| Sprint | $25K | $329 | $197.40 | 40% off | No code required — discount via link | Rapid Trading Account |
-| Sprint | $50K | $599 | $359.40 | 40% off | No code required — discount via link | Rapid Trading Account |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant | $10K | USD | $129 | $77.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| Instant | $25K | USD | $289 | $173.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| Instant | $50K | USD | $419 | $251.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| Instant | $100K | USD | $699 | $419.40 | 40% off | No code required — discount via link | No Traditional Evaluation |
+| 2-Step | $10K | USD | $79 | $47.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $25K | USD | $169 | $101.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $50K | USD | $259 | $155.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $100K | USD | $449 | $269.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 2-Step | $200K | USD | $849 | $509.40 | 40% off | No code required — discount via link | Two-Stage Evaluation |
+| 1-Step | $10K | USD | $89 | $53.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $25K | USD | $189 | $113.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $50K | USD | $299 | $179.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $100K | USD | $489 | $293.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| 1-Step | $200K | USD | $899 | $539.40 | 40% off | No code required — discount via link | One-Stage Evaluation |
+| Sprint | $10K | USD | $149 | $89.40 | 40% off | No code required — discount via link | Rapid Trading Account |
+| Sprint | $25K | USD | $329 | $197.40 | 40% off | No code required — discount via link | Rapid Trading Account |
+| Sprint | $50K | USD | $599 | $359.40 | 40% off | No code required — discount via link | Rapid Trading Account |
 
 ### AIFO evaluation rules by program
 
 - **Instant (e.g. $10K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% trailing · Min Trading Days: 3 days · Consistency: Highest day <20% · Profit Split: 70% · First Payout: On demand · Leverage: Up to 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Profit Split: 70% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (20% max/day) — Highest profit day <20%; max floating loss 2% · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) — Highest profit day <20% of total profit · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2-Step (e.g. $10K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 3 days · Consistency: None · Leverage: Up to 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 3 days · Consistency: None · Leverage: Up to 1:100
-  - Performance Rules: Profit Target: None · Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 3 days · Consistency: None · Profit Split: 80% · First Payout: Every 14 days · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% static (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: No (None) · Max Leverage: Up to 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (None) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% static · Min Trading Days: 2 days · Consistency: None · Leverage: Up to 1:30
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% static · Min Trading Days: 2 days · Consistency: None · Profit Split: 80% · First Payout: Every 14 days · Leverage: Up to 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% static (Static) · Profit Split: 80% · Min Trading Days: 2 days · Time Limit: Not Published · Eval Consistency: No (None) · Max Leverage: Up to 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (None) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Sprint (e.g. $10K)**
-  - Challenge Rules: Profit Target: 3% in 24h · Daily Drawdown: None · Max Drawdown: 2% static · Min Trading Days: None · Consistency: Largest single trade <20% · Profit Split: 90% · First Payout: Within 30 days · Payout Cap: $300 · Leverage: Up to 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 3% · Daily Drawdown: 1% max floating loss · Max Drawdown: 2% static (Static) · Profit Split: 90% / 95% · Min Trading Days: Not Published · Time Limit: 24 hours from first trade; first trade within 48 hours of purchase · Eval Consistency: Yes (20% max/day) — Largest single-trade profit <20%; one open position at a time · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) — Largest single-trade profit <20% of total profit · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: One request within 30 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## AIFO active promotions & deal ledger
 

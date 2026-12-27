@@ -53,7 +53,7 @@ As of 2026-12-27, the biggest Christmas prop firm offers are 80% OFF with code N
 | 7 | Finotive Funding | - | 65% | Ends Jan 1, 2027 | https://propfirmdiscount.com/go/finotivefunding | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | 8 | FundedSquad | - | 65% | Ends Dec 31, 2026 | https://propfirmdiscount.com/go/fundedsquad | https://propfirmdiscount.com/prop-firm/fundedsquad/ |
 | 9 | Sure Leverage Funding | No Code Required | 62% | Limited time | https://propfirmdiscount.com/go/sureleverage | https://propfirmdiscount.com/prop-firm/sure-leverage-funding/ |
-| 10 | Tiger Funded | - | 60% | Limited time | https://propfirmdiscount.com/go/tigerfunded | https://propfirmdiscount.com/prop-firm/tiger-funded/ |
+| 10 | Funded Elite | No Code Required | 60% | Ends Dec 30, 2026 | https://propfirmdiscount.com/go/fundedelite | https://propfirmdiscount.com/prop-firm/funded-elite/ |
 
 One row per firm: the firm's best-percentage deal filed under Christmas in December 2026, highest first. Only live deals are listed; ended promotions are left out. Every Christmas deal: https://propfirmdiscount.com/tag/christmas/
 
@@ -63,6 +63,12 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-27 | Northbook | Northbook Prime Christmas 20% Off, 8% Drawdown | 20% Off | No Code Required | https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/ |
+| 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% Off | No Code Required | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
+| 2026-12-27 | Alpha Capital Group | Alpha Capital Group 30% Off + Buy 1 Get 1 Free Direct | 30% Off | No Code Required | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-30-off-direct-buy-1-get-1/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas $1 Flash Challenge Entry Deal | Only $1 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 40% Off Free Retry | 40% Off | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/ |
+| 2026-12-27 | Funded Elite | Funded Elite Christmas 60% Off Instant Account | 60% Off | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/ |
 | 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
 | 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% Off | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
 | 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% Off | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
@@ -87,9 +93,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-24 | WSFunded | WSFunded PRIME 100K Challenge for $110 at Christmas | Only $75 | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-prime-100k-challenge-110-instant-payout/ |
 | 2026-12-24 | Equity Edge | Equity Edge Christmas 50% Off Accounts and Free Instant | 50% Off | - | https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-50-off-free-instant/ |
 | 2026-12-24 | Phidias Propfirm | Phidias Propfirm Christmas Up to 80% Off 25K for $69 (code PFD) | 80% Off | PFD | https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/ |
-| 2026-12-24 | FundingTraders | FundingTraders Grand Finale 75% Off Every Size (code PFD) | 75% Off | PFD | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/ |
-| 2026-12-24 | Bitfunded | Bitfunded Christmas Drop: 65% Off, BOGO, Free Instant | 65% Off | No Code Required | https://propfirmdiscount.com/deals/bitfunded/bitfunded-christmas-drop-65-off-bogo-free-instant/ |
-| 2026-12-24 | Finotive Funding | Finotive Funding Christmas 65% Off Every Account | 65% Off | - | https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/ |
-| 2026-12-24 | FTUK | FTUK Christmas Giveaway: $175K Instant Funding | $175K Instant Funding | No Code Required | https://propfirmdiscount.com/deals/ftuk/ftuk-christmas-giveaway-175k-instant-funding/ |
-| 2026-12-24 | BloomFunded | BloomFunded Christmas Flash Sale 25% Off Challenges | 25% Off | - | https://propfirmdiscount.com/deals/bloomfunded/bloomfunded-christmas-flash-sale-25-off-1-step-2-step/ |
-| 2026-12-24 | Bungee | Bungee Turbo $100K for $385, Turbo Lite $266 | Only $266 | No Code Required | https://propfirmdiscount.com/deals/bungee/bungee-turbo-100k-385-turbo-lite-266-deal/ |

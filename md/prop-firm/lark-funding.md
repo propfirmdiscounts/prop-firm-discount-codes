@@ -45,47 +45,51 @@ Compare every Lark Funding challenge side by side — regular and discounted che
 
 The pricing table covers 20 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant | $5K | $200 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $10K | $400 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $25K | $1,125 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $50K | $2,750 | - | - | No code required — discount via link | One-Time Payment |
-| Instant | $100K | $4,500 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step | $10K | $200 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step | $25K | $300 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step | $50K | $500 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step | $100K | $800 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step | $200K | $1,500 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Max | $10K | $99 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Max | $25K | $249 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Max | $50K | $389 | - | - | No code required — discount via link | One-Time Payment |
-| 1-Step Max | $100K | $599 | - | - | No code required — discount via link | One-Time Payment |
-| 3-Step | $10K | $105 | - | - | No code required — discount via link | One-Time Payment |
-| 3-Step | $25K | $175 | - | - | No code required — discount via link | One-Time Payment |
-| 3-Step | $50K | $280 | - | - | No code required — discount via link | One-Time Payment |
-| 3-Step | $100K | $370 | - | - | No code required — discount via link | One-Time Payment |
-| 3-Step | $200K | $750 | - | - | No code required — discount via link | One-Time Payment |
-| Beta | $100K | $329 | - | - | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant | $5K | USD | $200 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $10K | USD | $400 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $25K | USD | $1,125 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $50K | USD | $2,750 | - | - | No code required — discount via link | One-Time Payment |
+| Instant | $100K | USD | $4,500 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step | $10K | USD | $200 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step | $25K | USD | $300 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step | $50K | USD | $500 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step | $100K | USD | $800 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step | $200K | USD | $1,500 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step Max | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step Max | $25K | USD | $249 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step Max | $50K | USD | $389 | - | - | No code required — discount via link | One-Time Payment |
+| 1-Step Max | $100K | USD | $599 | - | - | No code required — discount via link | One-Time Payment |
+| 3-Step | $10K | USD | $105 | - | - | No code required — discount via link | One-Time Payment |
+| 3-Step | $25K | USD | $175 | - | - | No code required — discount via link | One-Time Payment |
+| 3-Step | $50K | USD | $280 | - | - | No code required — discount via link | One-Time Payment |
+| 3-Step | $100K | USD | $370 | - | - | No code required — discount via link | One-Time Payment |
+| 3-Step | $200K | USD | $750 | - | - | No code required — discount via link | One-Time Payment |
+| Beta | $100K | USD | $329 | - | - | No code required — discount via link | One-Time Payment |
 
 ### Lark Funding evaluation rules by program
 
 - **Instant (e.g. $5K)**
-  - Performance: Daily Drawdown: 5% · Max Drawdown: 8% (Trailing) · Min Trading Days: 0 · Consistency: None · Profit Split: 90% · First Payout: On Demand · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 5% · Max Drawdown: 8% (Trailing) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly — First payout on-demand; subsequent payouts monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step (e.g. $10K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 7% (Static) · Min Trading Days: 0 · Consistency: None · Leverage: 1:30
-  - Performance: Daily Drawdown: 5% · Max Drawdown: 7% (Static) · Min Trading Days: 0 · Consistency: None · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 7% (Static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: 3 free restarts · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step Max (e.g. $10K)**
-  - Challenge: Profit Target: 12% · Daily Drawdown: 5% · Max Drawdown: 12% (Static) · Min Trading Days: 0 · Consistency: None · Leverage: 1:30
-  - Performance: Daily Drawdown: 5% · Max Drawdown: 12% (Static) · Min Trading Days: 0 · Consistency: None · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: 5% · Max Drawdown: 12% (Static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: 3 free restarts · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **3-Step (e.g. $10K)**
-  - Phase 1: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (Static) · Min Trading Days: 0 · Consistency: None · Leverage: 1:50
-  - Phase 2: Profit Target: 4% · Daily Drawdown: None · Max Drawdown: 5% (Static) · Min Trading Days: 0 · Consistency: None · Leverage: 1:50
-  - Phase 3: Profit Target: 3% · Daily Drawdown: None · Max Drawdown: 5% (Static) · Min Trading Days: 0 · Consistency: None · Leverage: 1:50
-  - Performance: Daily Drawdown: None · Max Drawdown: 5% (Static) · Min Trading Days: 0 · Consistency: None · Profit Split: 80% · First Payout: After 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 4% · Phase 3: 3% · Daily Drawdown: None · Max Drawdown: 5% (Static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:50 · Activation Fee: Free ($0) · Reset Policy: Restarts at 75% off · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Beta (e.g. $100K)**
-  - Challenge: Profit Target: 9% · Daily Drawdown: None · Max Drawdown: 4% (Static) · Consistency: None
-  - Performance: Daily Drawdown: None · Max Drawdown: 4% (Static) · Consistency: None · First Payout: After 7 days · Payout Cap: Unlimited
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: None · Max Drawdown: 4% (Static) (Static) · Profit Split: Not Published · Min Trading Days: 0 (None) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 7 days · Payout Cycle: Weekly · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Lark Funding active promotions & deal ledger
 

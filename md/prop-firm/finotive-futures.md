@@ -49,35 +49,42 @@ The Finotive Futures discount code PFDC1 offers 25% off eligible accounts. Compa
 
 The pricing table covers 15 account options across the Futures market. Prices shown include the discount applied using code PFDC1. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| One Step Evaluation | $25K | $129 | $96.75 | 25% off | PFDC1 | One Step evaluation variant. |
-| One Step Evaluation | $50K | $179 | $134.25 | 25% off | PFDC1 | One Step evaluation variant. |
-| One Step Evaluation | $100K | $299 | $224.25 | 25% off | PFDC1 | One Step evaluation variant. |
-| One Step Evaluation | $150K | $399 | $299.25 | 25% off | PFDC1 | One Step evaluation variant. |
-| One Step Funded | $25K | $129 | $96.75 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
-| One Step Funded | $50K | $179 | $134.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
-| One Step Funded | $100K | $299 | $224.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
-| One Step Funded | $150K | $399 | $299.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
-| Instant | $25K | $349 | $261.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
-| Instant | $50K | $549 | $411.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
-| Instant | $100K | $899 | $674.25 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
-| Instant | $150K | $1,249 | $936.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
-| Flex Challenge | $50K | $240 | $180 | 25% off | PFDC1 | Flex evaluation and funded variant. |
-| Flex Challenge | $100K | $473 | $354.75 | 25% off | PFDC1 | Flex evaluation and funded variant. |
-| Flex Challenge | $150K | $833 | $624.75 | 25% off | PFDC1 | Flex evaluation and funded variant. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| One Step Evaluation | $25K | USD | $129 | $96.75 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Evaluation | $50K | USD | $179 | $134.25 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Evaluation | $100K | USD | $299 | $224.25 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Evaluation | $150K | USD | $399 | $299.25 | 25% off | PFDC1 | One Step evaluation variant. |
+| One Step Funded | $25K | USD | $129 | $96.75 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| One Step Funded | $50K | USD | $179 | $134.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| One Step Funded | $100K | USD | $299 | $224.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| One Step Funded | $150K | USD | $399 | $299.25 | 25% off | PFDC1 | One Step funded stage after passing evaluation. |
+| Instant | $25K | USD | $349 | $261.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Instant | $50K | USD | $549 | $411.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Instant | $100K | USD | $899 | $674.25 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Instant | $150K | USD | $1,249 | $936.75 | 25% off | PFDC1 | Instant funded variant, no evaluation. |
+| Flex Challenge | $50K | USD | $240 | $180 | 25% off | PFDC1 | Flex evaluation and funded variant. |
+| Flex Challenge | $100K | USD | $473 | $354.75 | 25% off | PFDC1 | Flex evaluation and funded variant. |
+| Flex Challenge | $150K | USD | $833 | $624.75 | 25% off | PFDC1 | Flex evaluation and funded variant. |
 
 ### Finotive Futures evaluation rules by program
 
 - **One Step Evaluation (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,200 · Daily Drawdown: $500 · Max Drawdown: $1,000 (EOD Trailing) · Min Trading Days: 0 · Consistency: None
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: 15-day inactivity rule · Eval Consistency: Yes (40% max/day) — 40% consistency rule · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $38.70 — Reset breached evaluation within 14 days of breach · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing drawdown) · Funded Consistency: Yes (40% max/day) — 40% consistency rule · Max Capital Allocation: Not published in official price table · Scaling Plan: Scaling available; terms not published in official price table · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 3 profitable days (0.25% min profit/day), 40% consistency, profit buffer, and 1% minimum profit goal above buffer · Payout Buffer: $1,000 · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **One Step Funded (e.g. $25K)**
-  - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,250 (EOD Trailing) · Min Trading Days: 5 profitable days · Consistency: 40% · Profit Split: 90% · First Payout: On demand ($1,450 milestone)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 1% minimum profit goal above buffer · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 profitable days (0.25% min profit/day) · Time Limit: 15-day inactivity rule · Eval Consistency: Yes (40% max/day) — 40% consistency rule · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $38.70 — Reset breached evaluation within 14 days of breach · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing drawdown) · Funded Consistency: Yes (40% max/day) — 40% consistency rule · Max Capital Allocation: Not published in official price table · Scaling Plan: Scaling available; terms not published in official price table · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 3 profitable days (0.25% min profit/day), 40% consistency, profit buffer, and 1% minimum profit goal above buffer · Payout Buffer: $1,000 · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant (e.g. $25K)**
-  - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,250 (Intraday Trailing) · Min Trading Days: 5 profitable days · Consistency: 20% · Profit Split: 90% · First Payout: On demand ($1,450 milestone)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $500 · Max Drawdown: $1,250 (Intraday Trailing) · Profit Split: 90% · Min Trading Days: 5 profitable days (0.25% min profit/day) · Time Limit: 15-day inactivity rule · Eval Consistency: Yes (20% max/day) — 20% consistency rule · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Intraday trailing drawdown) · Funded Consistency: Yes (20% max/day) — 20% consistency rule · Max Capital Allocation: Not published in official price table · Scaling Plan: Scaling available; terms not published in official price table · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 5 profitable days (0.25% min profit/day), 20% consistency, and payout milestone · Payout Buffer: $1,450 payout milestone · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Flex Challenge (e.g. $50K)**
-  - Challenge Rules: Profit Target: $2,500 · Daily Drawdown: None · Max Drawdown: $1,500 (EOD Trailing) · Min Trading Days: 0 · Consistency: 40% · Leverage: 3 Mini \| 30 Micro
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $1,500 (EOD Trailing) · Min Trading Days: 5 profitable days · Consistency: None · Profit Split: 90% · First Payout: On demand after 5 profitable days + 1% new profit · Payout Cap: $1,200 (50% of cycle profit) · Leverage: 3 Mini \| 30 Micro
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $2,500 · Daily Drawdown: None · Max Drawdown: $1,500 (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: 15-day inactivity rule · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: 3 Mini / 30 Micro · Activation Fee: Free ($0) · Reset Fee: $72 — Reset breached evaluation within 14 days of breach · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing; locks at $50,100 / $100,100 / $150,100) · Funded Consistency: No · Max Capital Allocation: Not published in official price table · Scaling Plan: No (No scaling plan) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 5 profitable days ($200/$250/$300 per day) and 1% minimum profit goal ($500/$1,000/$1,500) · Payout Buffer: None ($0) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Finotive Futures active promotions & deal ledger
 

@@ -42,35 +42,37 @@ Compare every Vega Funded challenge side by side — regular and discounted chec
 
 The pricing table covers 14 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Two Step | $10K | $99 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $25K | $179 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $50K | $319 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $100K | $509 | - | - | No code required — discount via link | One-Time Payment |
-| Two Step | $200K | $929 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Fast | $50K | $369 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Fast | $100K | $724 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Fast | $200K | $1,298 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Fast | $500K | $3,699 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Elite | $100K | $749 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Elite | $200K | $1,429 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Elite | $500K | $3,699 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Elite | $1M | $7,029 | - | - | No code required — discount via link | One-Time Payment |
-| One Step Elite | $2M | $13,320 | - | - | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Two Step | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $25K | USD | $179 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $50K | USD | $319 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $100K | USD | $509 | - | - | No code required — discount via link | One-Time Payment |
+| Two Step | $200K | USD | $929 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $50K | USD | $369 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $100K | USD | $724 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $200K | USD | $1,298 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Fast | $500K | USD | $3,699 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $100K | USD | $749 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $200K | USD | $1,429 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $500K | USD | $3,699 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $1M | USD | $7,029 | - | - | No code required — discount via link | One-Time Payment |
+| One Step Elite | $2M | USD | $13,320 | - | - | No code required — discount via link | One-Time Payment |
 
 ### Vega Funded evaluation rules by program
 
 - **Two Step (e.g. $10K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% Trailing · Min Trading Days: 3
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% Trailing · Min Trading Days: 3
-  - Performance: Daily Drawdown: 5% · Max Drawdown: 10% Trailing · Min Trading Days: 7 · Consistency: ≤50% · Profit Split: 80% · First Payout: 7 trading days · Leverage: 1:20
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% Trailing (Trailing) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No (Consistency applies funded (50% max/day)) · Max Leverage: 1:20 · Activation Fee: Free ($0) · Reset Fee: Not Available (Failed challenge: purchase a new challenge to retry) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Challenge fee refunded with first payout) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: Up to 3 accounts at once (challenge or funded); no $ max allocation published · Scaling Plan: No (No account scaling; funded account matches challenge size) · First Payout Wait: 14 days · Payout Cycle: 14 calendar days — No payout cap published for Two-Step · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No manual open/close within ±5 min of high-impact news (soft breach) · Expert Advisors (EAs): Conditional — Prior approval required · Copy Trading: Conditional — Only between own accounts · Weekend Holding: Conditional — Crypto only; close non-crypto by Friday market close · Overnight Holding: Allowed — Weekdays; close non-crypto before weekend · Scalping: Conditional — Minimum 2-minute hold; tick scalping under 2 min prohibited · Hedging: Prohibited — Including between accounts · Martingale / Grid: Prohibited — Martingale and grid trading are hard breaches
 - **One Step Fast (e.g. $50K)**
-  - Challenge: Profit Target: 12% · Daily Drawdown: None · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30%
-  - Performance: Daily Drawdown: None · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30% · Profit Split: 80% · First Payout: 7 trading days · Payout Cap: 5% · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: None · Max Drawdown: 6% Trailing (Trailing) · Profit Split: 80% · Min Trading Days: 7 days · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Fee: Not Available (Failed challenge: purchase a new challenge to retry) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: Up to 3 accounts at once (challenge or funded); no $ max allocation published · Scaling Plan: No (No account scaling; funded account matches challenge size) · First Payout Wait: 7 days · Payout Cycle: 7 trading days — Payout cap 5% per withdrawal; profit above cap remains in account · Payout Buffer: Not Published · Payout Cap: 5%
+  - Trading Rules: News Trading: Conditional (±5m window) — No manual open/close within ±5 min of high-impact news (soft breach) · Expert Advisors (EAs): Conditional — Prior approval required · Copy Trading: Conditional — Only between own accounts · Weekend Holding: Conditional — Crypto only; close non-crypto by Friday market close · Overnight Holding: Allowed — Weekdays; close non-crypto before weekend · Scalping: Conditional — Minimum 2-minute hold; tick scalping under 2 min prohibited · Hedging: Prohibited — Including between accounts · Martingale / Grid: Prohibited — Martingale and grid trading are hard breaches
 - **One Step Elite (e.g. $100K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 3% Trailing · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30%
-  - Performance: Daily Drawdown: 3% Trailing · Max Drawdown: 6% Trailing · Min Trading Days: 7 · Consistency: ≤30% · Profit Split: 50% · First Payout: 14 trading days · Payout Cap: 2% · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% Trailing · Max Drawdown: 6% Trailing (Trailing) · Profit Split: 50% · Min Trading Days: 7 days · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Fee: Not Available (Failed challenge: purchase a new challenge to retry) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: Up to 3 accounts at once (challenge or funded); no $ max allocation published · Scaling Plan: No (No account scaling; funded account matches challenge size) · First Payout Wait: 14 days · Payout Cycle: 14 trading days — Payout cap 2% per withdrawal; profit above cap remains in account · Payout Buffer: Not Published · Payout Cap: 2%
+  - Trading Rules: News Trading: Conditional (±5m window) — No manual open/close within ±5 min of high-impact news (soft breach) · Expert Advisors (EAs): Conditional — Prior approval required · Copy Trading: Conditional — Only between own accounts · Weekend Holding: Conditional — Crypto only; close non-crypto by Friday market close · Overnight Holding: Allowed — Weekdays; close non-crypto before weekend · Scalping: Conditional — Minimum 2-minute hold; tick scalping under 2 min prohibited · Hedging: Prohibited — Including between accounts · Martingale / Grid: Prohibited — Martingale and grid trading are hard breaches
 
 ## Vega Funded active promotions & deal ledger
 

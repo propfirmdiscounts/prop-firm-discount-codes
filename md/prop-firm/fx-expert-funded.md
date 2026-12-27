@@ -42,57 +42,63 @@ Compare every Fx Expert Funded challenge side by side — regular and discounted
 
 The pricing table covers 32 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Alpha Instant Account | $5K | $300 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Alpha Instant Account | $10K | $400 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Alpha Instant Account | $25K | $800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Alpha Instant Account | $50K | $1,500 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Alpha Instant Account | $100K | $3,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $5K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $8K | $160 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $15K | $300 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $25K | $460 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $50K | $700 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $100K | $1,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $200K | $1,800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| 2 Step Challenge Account Standard | $500K | $4,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Prime Account (Daily Payout) | $5K | $180 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
-| Prime Account (Daily Payout) | $10K | $250 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
-| Prime Account (Daily Payout) | $25K | $450 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
-| Prime Account (Daily Payout) | $50K | $800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
-| Prime Account (Daily Payout) | $100K | $1,100 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
-| Prime Account (Daily Payout) | $150K | $2,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
-| Prime Account (Daily Payout) | $200K | $2,500 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
-| Low Risk Account (Instant Funded) | $5K | $200 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Low Risk Account (Instant Funded) | $10K | $400 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Low Risk Account (Instant Funded) | $15K | $600 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Low Risk Account (Instant Funded) | $25K | $800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Low Risk Account (Instant Funded) | $50K | $1,200 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Low Risk Account (Instant Funded) | $100K | $2,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| FEF PRO (Daily Payout Account) | $1.5K | $80 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| FEF PRO (Daily Payout Account) | $3K | $150 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| FEF PRO (Daily Payout Account) | $6K | $250 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| FEF PRO (Daily Payout Account) | $9K | $400 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| FEF PRO (Daily Payout Account) | $15K | $600 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| FEF PRO (Daily Payout Account) | $25K | $1,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Alpha Instant Account | $5K | USD | $300 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Alpha Instant Account | $10K | USD | $400 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Alpha Instant Account | $25K | USD | $800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Alpha Instant Account | $50K | USD | $1,500 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Alpha Instant Account | $100K | USD | $3,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $5K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $8K | USD | $160 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $15K | USD | $300 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $25K | USD | $460 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $50K | USD | $700 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $100K | USD | $1,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $200K | USD | $1,800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| 2 Step Challenge Account Standard | $500K | USD | $4,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Prime Account (Daily Payout) | $5K | USD | $180 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
+| Prime Account (Daily Payout) | $10K | USD | $250 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
+| Prime Account (Daily Payout) | $25K | USD | $450 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
+| Prime Account (Daily Payout) | $50K | USD | $800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
+| Prime Account (Daily Payout) | $100K | USD | $1,100 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
+| Prime Account (Daily Payout) | $150K | USD | $2,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
+| Prime Account (Daily Payout) | $200K | USD | $2,500 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Refundable fee. |
+| Low Risk Account (Instant Funded) | $5K | USD | $200 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Low Risk Account (Instant Funded) | $10K | USD | $400 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Low Risk Account (Instant Funded) | $15K | USD | $600 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Low Risk Account (Instant Funded) | $25K | USD | $800 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Low Risk Account (Instant Funded) | $50K | USD | $1,200 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Low Risk Account (Instant Funded) | $100K | USD | $2,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| FEF PRO (Daily Payout Account) | $1.5K | USD | $80 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| FEF PRO (Daily Payout Account) | $3K | USD | $150 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| FEF PRO (Daily Payout Account) | $6K | USD | $250 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| FEF PRO (Daily Payout Account) | $9K | USD | $400 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| FEF PRO (Daily Payout Account) | $15K | USD | $600 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| FEF PRO (Daily Payout Account) | $25K | USD | $1,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
 ### Fx Expert Funded evaluation rules by program
 
 - **Alpha Instant Account (e.g. $5K)**
-  - Performance Rules: Profit Target: 6% · Daily Drawdown: 5% (balance-based) · Max Drawdown: 10% (balance-based) · Min Trading Days: None · Consistency: 20% · Profit Split: 50% to 75% · First Payout: Weekly · Leverage: 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: 6% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: 50% to 75% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Partial Refund (Official policy: refund within 7 days if unused; sale items cannot be refunded.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale-up plan up to $1M · First Payout Wait: 7 days · Payout Cycle: Weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Step Challenge Account Standard (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 3 · Leverage: 1:100 / 1:30
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 3 · Leverage: 1:100 / 1:30
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% · Profit Split: 70% · First Payout: Bi-weekly · Leverage: 1:100 / 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Not Published) · Profit Split: 70% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 / 1:30 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Partial Refund (Official policy: refund within 7 days if unused; sale items cannot be refunded.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale-up plan up to $1M · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Prime Account (Daily Payout) (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% · Leverage: 1:50
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% · Profit Split: 70% · First Payout: Daily · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Not Published) · Profit Split: 70% · Min Trading Days: Not Published · Time Limit: Unlimited · Max Leverage: 1:50 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Official: Refundable Fee; daily payout min $50; TradeLocker.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale-up plan up to $1M · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Low Risk Account (Instant Funded) (e.g. $5K)**
-  - Performance Rules: Profit Target: No target · Daily Drawdown: 3% (trailing, same-day) · Max Drawdown: 6% · Profit Split: 70% · First Payout: Bi-weekly · Leverage: 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Profit Split: 70% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Partial Refund (Official policy: refund within 7 days if unused; sale items cannot be refunded.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale-up plan up to $1M · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **FEF PRO (Daily Payout Account) (e.g. $1.5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 4% · First Payout: Daily · Payout Cap: 1% to 3% per day
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 4% – 10% (by size) (Not Published) · Profit Split: Not Published · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Partial Refund (Official policy: refund within 7 days if unused; sale items cannot be refunded.) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale-up plan up to $1M · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Fx Expert Funded active promotions & deal ledger
 

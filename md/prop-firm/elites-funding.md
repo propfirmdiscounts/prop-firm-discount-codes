@@ -42,33 +42,36 @@ Compare every Elites Funding challenge side by side — regular and discounted c
 
 The pricing table covers 13 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Standard 2-Step | $10K | $95 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Standard 2-Step | $25K | $209 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Standard 2-Step | $50K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Standard 2-Step | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Standard 2-Step | $200K | $949 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Express 1-Step | $10K | $105 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Express 1-Step | $25K | $239 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Express 1-Step | $50K | $349 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Express 1-Step | $100K | $569 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Express 1-Step | $200K | $1,090 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant Skip Eval | $10K | $157 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant Skip Eval | $25K | $359 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant Skip Eval | $50K | $525 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Standard 2-Step | $10K | USD | $95 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $25K | USD | $209 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $50K | USD | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $100K | USD | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Standard 2-Step | $200K | USD | $949 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $10K | USD | $105 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $25K | USD | $239 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $50K | USD | $349 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $100K | USD | $569 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Express 1-Step | $200K | USD | $1,090 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant Skip Eval | $10K | USD | $157 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant Skip Eval | $25K | USD | $359 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant Skip Eval | $50K | USD | $525 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
 ### Elites Funding evaluation rules by program
 
 - **Standard 2-Step (e.g. $10K)**
-  - Phase 1: Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 5 days · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 5 days · Leverage: 1:100
-  - Performance: Daily Drawdown: 5% · Max Drawdown: 10% · Min Trading Days: 10 days · Consistency: 30% · Profit Split: 80% (up to 95%) · First Payout: On-demand after 10 trading days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 9% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: 80% (up to 95%) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No (30% consistency applies on funded account only) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Reset Fee: Not Available (Free retake if in profit and no rules breached; no reset after breach) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $500,000 ($200K initial max, up to $500K after scaling) · Scaling Plan: Scale up to $500,000 · First Payout Wait: 10 days · Payout Cycle: On-demand — On-demand after at least 10 trading days on funded account; min payout = challenge fee; USDT · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping prohibited · Hedging: Not Published · Martingale / Grid: Prohibited
 - **Express 1-Step (e.g. $10K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 5 days · Leverage: 1:100
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: 10 days · Consistency: 30% · Profit Split: 80% (up to 95%) · First Payout: On-demand after 10 trading days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Profit Split: 80% (up to 95%) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No (30% consistency applies on funded account only) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Reset Fee: Not Available (Free retake if in profit and no rules breached; no reset after breach) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $500,000 ($200K initial max, up to $500K after scaling) · Scaling Plan: Scale up to $500,000 · First Payout Wait: 10 days · Payout Cycle: On-demand — On-demand after at least 10 trading days on funded account; min payout = challenge fee; USDT · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping prohibited · Hedging: Not Published · Martingale / Grid: Prohibited
 - **Instant Skip Eval (e.g. $10K)**
-  - Performance: Daily Drawdown: 3% (trailing) · Max Drawdown: 5% (trailing) · Min Trading Days: 10 days · Consistency: 30% · Profit Split: 80% (up to 95%) · First Payout: On-demand after 10 trading days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Profit Split: 80% (up to 95%) · Min Trading Days: 10 days · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) — 30% consistency on funded account · Max Leverage: 1:50 · Activation Fee: Free ($0) · Reset Fee: Not Available (No free retake or reset after breach) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) — 30% consistency on funded account · Max Capital Allocation: $500,000 ($50K initial max, up to $500K after scaling) · Scaling Plan: Scale up to $500,000 · First Payout Wait: 10 days · Payout Cycle: On-demand — On-demand after at least 10 trading days on funded account; min payout = challenge fee; USDT · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping prohibited · Hedging: Not Published · Martingale / Grid: Prohibited
 
 ## Elites Funding active promotions & deal ledger
 

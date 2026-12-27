@@ -60,37 +60,40 @@ The Breakout Prop discount code 3GVKFT offers 5% off eligible accounts. Compare 
 
 The pricing table covers 17 account options across the Crypto market. Prices shown include the discount applied using code 3GVKFT. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| 1-Step Classic | $5K | $45 | $42.75 | 5% off | 3GVKFT |
-| 1-Step Classic | $10K | $85 | $80.75 | 5% off | 3GVKFT |
-| 1-Step Classic | $25K | $215 | $204.25 | 5% off | 3GVKFT |
-| 1-Step Classic | $50K | $400 | $380 | 5% off | 3GVKFT |
-| 1-Step Classic | $100K | $800 | $760 | 5% off | 3GVKFT |
-| 1-Step Pro | $5K | $33 | $31.35 | 5% off | 3GVKFT |
-| 1-Step Pro | $10K | $65 | $61.75 | 5% off | 3GVKFT |
-| 1-Step Pro | $25K | $150 | $142.50 | 5% off | 3GVKFT |
-| 1-Step Pro | $50K | $280 | $266 | 5% off | 3GVKFT |
-| 1-Step Pro | $100K | $545 | $517.75 | 5% off | 3GVKFT |
-| 1-Step Pro | $200K | $1,090 | $1,035.50 | 5% off | 3GVKFT |
-| 1-Step Turbo | $5K | $20 | $19 | 5% off | 3GVKFT |
-| 1-Step Turbo | $10K | $40 | $38 | 5% off | 3GVKFT |
-| 1-Step Turbo | $25K | $95 | $90.25 | 5% off | 3GVKFT |
-| 1-Step Turbo | $50K | $180 | $171 | 5% off | 3GVKFT |
-| 1-Step Turbo | $100K | $330 | $313.50 | 5% off | 3GVKFT |
-| 1-Step Turbo | $200K | $660 | $627 | 5% off | 3GVKFT |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| 1-Step Classic | $5K | USD | $45 | $42.75 | 5% off | 3GVKFT |
+| 1-Step Classic | $10K | USD | $85 | $80.75 | 5% off | 3GVKFT |
+| 1-Step Classic | $25K | USD | $215 | $204.25 | 5% off | 3GVKFT |
+| 1-Step Classic | $50K | USD | $400 | $380 | 5% off | 3GVKFT |
+| 1-Step Classic | $100K | USD | $800 | $760 | 5% off | 3GVKFT |
+| 1-Step Pro | $5K | USD | $33 | $31.35 | 5% off | 3GVKFT |
+| 1-Step Pro | $10K | USD | $65 | $61.75 | 5% off | 3GVKFT |
+| 1-Step Pro | $25K | USD | $150 | $142.50 | 5% off | 3GVKFT |
+| 1-Step Pro | $50K | USD | $280 | $266 | 5% off | 3GVKFT |
+| 1-Step Pro | $100K | USD | $545 | $517.75 | 5% off | 3GVKFT |
+| 1-Step Pro | $200K | USD | $1,090 | $1,035.50 | 5% off | 3GVKFT |
+| 1-Step Turbo | $5K | USD | $20 | $19 | 5% off | 3GVKFT |
+| 1-Step Turbo | $10K | USD | $40 | $38 | 5% off | 3GVKFT |
+| 1-Step Turbo | $25K | USD | $95 | $90.25 | 5% off | 3GVKFT |
+| 1-Step Turbo | $50K | USD | $180 | $171 | 5% off | 3GVKFT |
+| 1-Step Turbo | $100K | USD | $330 | $313.50 | 5% off | 3GVKFT |
+| 1-Step Turbo | $200K | USD | $660 | $627 | 5% off | 3GVKFT |
 
 ### Breakout Prop evaluation rules by program
 
 - **1-Step Classic (e.g. $5K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (static) · Leverage: 2x-10x by symbol (BTC 10x)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 6% (static) · Profit Split: 80% · First Payout: Any time (min. $50) · Leverage: 2x-10x by symbol (BTC 10x)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: 2x-10x by symbol (BTC 10x) · Max Contracts: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step Pro (e.g. $5K)**
-  - Challenge: Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 5% (static) · Leverage: 2x-10x by symbol (BTC 10x)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 5% (static) · Profit Split: 80% · First Payout: Any time (min. $50) · Leverage: 2x-10x by symbol (BTC 10x)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 5% (static) (Static) · Profit Split: 80% · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: 2x-10x by symbol (BTC 10x) · Max Contracts: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step Turbo (e.g. $5K)**
-  - Challenge: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (static) · Leverage: 2x-10x by symbol (BTC 10x)
-  - Performance: Daily Drawdown: 3% · Max Drawdown: 3% (static) · Profit Split: 80% · First Payout: Any time (min. $50) · Leverage: 2x-10x by symbol (BTC 10x)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (static) (Static) · Profit Split: 80% · Min Trading Days: Not Published · Time Limit: Not Published · Max Leverage: 2x-10x by symbol (BTC 10x) · Max Contracts: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Breakout Prop active promotions & deal ledger
 

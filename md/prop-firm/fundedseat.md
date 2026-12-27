@@ -52,25 +52,25 @@ Compare every FundedSeat challenge side by side — regular and discounted check
 
 The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1 Step - Daily | $25K | $140 | $70 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
-| 1 Step - Daily | $50K | $190 | $95 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
-| 1 Step - Daily | $100K | $320 | $160 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
-| 1 Step - Daily | $150K | $445 | $222.50 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
-| 1 Step - Sprint | $25K | $135 | $67.50 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
-| 1 Step - Sprint | $50K | $200 | $100 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
-| 1 Step - Sprint | $100K | $300 | $150 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
-| 1 Step - Sprint | $150K | $475 | $237.50 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
-| 1 Step - Daily Ultra | $25K | $230 | $115 | 50% off | No code required — discount via link | Consistency 26% |
-| 1 Step - Daily Ultra | $50K | $460 | $230 | 50% off | No code required — discount via link | Consistency 26% |
-| 1 Step - Daily Ultra | $100K | $690 | $345 | 50% off | No code required — discount via link | Consistency 26% |
-| Instant Funding - Direct | $25K | $400 | $200 | 50% off | No code required — discount via link | One-Time Payment |
-| Instant Funding - Direct | $50K | $600 | $300 | 50% off | No code required — discount via link | One-Time Payment |
-| Instant Funding - Direct | $100K | $900 | $450 | 50% off | No code required — discount via link | One-Time Payment |
-| Instant Funding - Bolt | $25K | $400 | $200 | 50% off | No code required — discount via link | One-Time Payment |
-| Instant Funding - Bolt | $50K | $660 | $300 | 50% off | No code required — discount via link | One-Time Payment |
-| Instant Funding - Bolt | $100K | $800 | $450 | 50% off | No code required — discount via link | One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1 Step - Daily | $25K | USD | $140 | $70 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
+| 1 Step - Daily | $50K | USD | $190 | $95 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
+| 1 Step - Daily | $100K | USD | $320 | $160 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
+| 1 Step - Daily | $150K | USD | $445 | $222.50 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment |
+| 1 Step - Sprint | $25K | USD | $135 | $67.50 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
+| 1 Step - Sprint | $50K | USD | $200 | $100 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
+| 1 Step - Sprint | $100K | USD | $300 | $150 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
+| 1 Step - Sprint | $150K | USD | $475 | $237.50 | 50% off | No code required — discount via link | No Activation Fee \| One-Time Payment \| One Day To Pass |
+| 1 Step - Daily Ultra | $25K | USD | $230 | $115 | 50% off | No code required — discount via link | Consistency 26% |
+| 1 Step - Daily Ultra | $50K | USD | $460 | $230 | 50% off | No code required — discount via link | Consistency 26% |
+| 1 Step - Daily Ultra | $100K | USD | $690 | $345 | 50% off | No code required — discount via link | Consistency 26% |
+| Instant Funding - Direct | $25K | USD | $400 | $200 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding - Direct | $50K | USD | $600 | $300 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding - Direct | $100K | USD | $900 | $450 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding - Bolt | $25K | USD | $400 | $200 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding - Bolt | $50K | USD | $660 | $300 | 50% off | No code required — discount via link | One-Time Payment |
+| Instant Funding - Bolt | $100K | USD | $800 | $450 | 50% off | No code required — discount via link | One-Time Payment |
 
 ### FundedSeat evaluation rules by program
 

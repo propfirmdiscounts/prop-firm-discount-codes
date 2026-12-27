@@ -52,52 +52,57 @@ Compare every BrightFunded challenge side by side — regular and discounted che
 
 The pricing table covers 26 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Daily | $5K | $49 | $31.85 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $10K | $97 | $63.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $25K | $197 | $128.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $50K | $297 | $193.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $100K | $497 | $323.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 1-Step Daily | $200K | $997 | $648.05 | 35% off | No code required — discount via link | Daily payouts; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $5K | $47 | $30.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $10K | $87 | $56.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $25K | $187 | $121.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $50K | $277 | $180.05 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $100K | $477 | $310.05 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | 2-Step Bright | $200K | $947 | $615.55 | 35% off | No code required — discount via link | 14-day payout cycle; price in EUR (€) |
-| Forex/CFD | Instant | $5K | $45 | $29.25 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $10K | $85 | $55.25 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $25K | $177 | $115.05 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $50K | $267 | $173.55 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $100K | $457 | $297.05 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $200K | $897 | $583.05 | 35% off | No code required — discount via link | Price in EUR (€); 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Futures | BrightPlus | $25K | $120 | $78 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $50K | $165 | $107.25 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $100K | $280 | $182 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $150K | $380 | $247 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $25K | $130 | $84.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $50K | $190 | $123.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $100K | $340 | $221 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $150K | $460 | $299 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Market | Account | Account Size | Currency | Regular Price | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | 1-Step Daily | $5K | EUR | €49 | €31.85 | 35% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $10K | EUR | €97 | €63.05 | 35% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $25K | EUR | €197 | €128.05 | 35% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $50K | EUR | €297 | €193.05 | 35% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $100K | EUR | €497 | €399.50 | €97.50 off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $200K | EUR | €997 | €648.05 | 35% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 2-Step Bright | $5K | EUR | €47 | €30.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $10K | EUR | €87 | €56.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $25K | EUR | €187 | €121.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $50K | EUR | €277 | €180.05 | 35% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $100K | EUR | €477 | €310.05 | 35% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $200K | EUR | €947 | €615.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | Instant | $5K | EUR | €45 | €29.25 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $10K | EUR | €85 | €55.25 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $25K | EUR | €177 | €115.05 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $50K | EUR | €267 | €173.55 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $100K | EUR | €457 | €297.05 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $200K | EUR | €897 | €583.05 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Futures | BrightPlus | $25K | USD | $120 | $78 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $50K | USD | $165 | $107.25 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $100K | USD | $280 | $182 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $150K | USD | $380 | $247 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $25K | USD | $130 | $84.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $50K | USD | $190 | $123.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $100K | USD | $340 | $221 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $150K | USD | $460 | $299 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
 
 ### BrightFunded evaluation rules by program
 
 - **Forex/CFD — 1-Step Daily (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: Daily · Payout Cap: None · Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: Daily · Payout Cap: None · Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto · Max Contracts: N/A (CFD) · Activation Fee: Free (€0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: 100% Refundable (100% refund available as a challenge add-on (not included by default)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published in official price table · Scaling Plan: Not Published (Not Published in official price table) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 2-Step Bright (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 3 profitable days (0.5%+ each) · Consistency: None · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 3 profitable days (0.5%+ each) · Consistency: None · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 14 days · Payout Cap: None · Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: 3 profitable days (0.5%+ each) · Time Limit: Not Published · Eval Consistency: No · Max Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto · Max Contracts: N/A (CFD) · Activation Fee: Free (€0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: 100% Refundable (100% refund available as a challenge add-on (not included by default)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published in official price table · Scaling Plan: Not Published (Not Published in official price table) · First Payout Wait: 14 days · Payout Cycle: 14 days · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Instant (e.g. $5K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% trailing on highest closed balance only (floating profit does not move it; locks at starting balance) · Min Trading Days: None · Consistency: 15% best day of lifetime net profit; no reset after payout · Profit Split: 90% · First Payout: On demand · Payout Cap: None · Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto · Profitable Days (Payout): 5 days ≥0.5% once, cumulative lifetime; no reset after payout
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Instant) · Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: N/A (Instant) · Eval Consistency: Yes (15% max/day) — 15% lifetime consistency (best day) · Max Leverage: 1:100 Forex / 1:40 Gold & Commodities / 1:20 Indices / 1:5 Crypto · Max Contracts: N/A (CFD) · Activation Fee: Free (€0) · Reset Policy: No reset after payout · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: 100% Refundable (100% refund available as a challenge add-on (not included by default)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) — 15% lifetime consistency (best day) · Max Capital Allocation: Not Published in official price table · Scaling Plan: Not Published (Not Published in official price table) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Not Published (After 5 profitable days ≥0.5% once (lifetime)) · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — BrightPlus (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) · Min Trading Days: None · Consistency: 50% (best day) · Profit Split: 80% · First Payout: Daily · Payout Cap: $1,000 / day · Leverage: 2 Minis / 20 Micros
-  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: 24 hours after first funded trade · Payout Cap: $1,000 / day · Leverage: 2 Minis / 20 Micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) (Intraday Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: Yes (50% max/day) — 50% consistency (Evaluation only); no consistency when funded · Max Leverage: Not Published · Max Contracts: 2 Minis / 20 Micros · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published in official price table · Scaling Plan: Not Published (Not Published in official price table) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily · Payout Buffer: Not Published · Payout Cap: $1,000 / day
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — BrightCore (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day Trailing) · Min Trading Days: None · Consistency: 40% (best day) · Profit Split: 80% · First Payout: After 5 winning days · Payout Cap: $1,000 / cycle · Leverage: 2 Minis / 20 Micros
-  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day Trailing) · Min Trading Days: 5 winning days ($100+ net/day) · Consistency: None · Profit Split: 80% · First Payout: After 5 winning days · Payout Cap: $1,000 / cycle · Leverage: 2 Minis / 20 Micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day) (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) — 40% consistency (Evaluation only); no consistency when funded · Max Leverage: Not Published · Max Contracts: 2 Minis / 20 Micros · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published in official price table · Scaling Plan: Not Published (Not Published in official price table) · First Payout Wait: Not Published · Payout Cycle: 5 days · Payout Buffer: Not Published · Payout Cap: $1,000 / day
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## BrightFunded active promotions & deal ledger
 

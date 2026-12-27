@@ -45,55 +45,61 @@ Compare every FX2 Funding challenge side by side — regular and discounted chec
 
 The pricing table covers 26 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | 2-Step Challenge | $5K | $50 | $40 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 2-Step Challenge | $10K | $95 | $76 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 2-Step Challenge | $25K | $235 | $188 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 2-Step Challenge | $50K | $465 | $372 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 2-Step Challenge | $100K | $925 | $740 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Challenge | $5K | $60 | $48 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Challenge | $10K | $95 | $76 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Challenge | $25K | $190 | $152 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Challenge | $50K | $285 | $228 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Challenge | $100K | $565 | $452 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Challenge | $200K | $1,125 | $900 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Pro Challenge | $5K | $70 | $56 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Pro Challenge | $10K | $125 | $100 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Pro Challenge | $25K | $250 | $200 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | 1-Step Pro Challenge | $50K | $375 | $300 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | Instant Funding | $5K | $190 | $152 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | Instant Funding | $10K | $390 | $312 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | Instant Funding | $25K | $1,115 | $892 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | Instant Funding | $50K | $2,490 | $1,992 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Forex/CFD | Instant Funding | $100K | $4,990 | $3,992 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
-| Futures | Starter Plan | $50K | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
-| Futures | Starter Plan | $100K | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
-| Futures | Starter Plan | $150K | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
-| Futures | Expert Plan | $50K | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
-| Futures | Expert Plan | $100K | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
-| Futures | Expert Plan | $150K | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | 2-Step Challenge | $5K | USD | $50 | $40 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $10K | USD | $95 | $76 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $25K | USD | $235 | $188 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $50K | USD | $465 | $372 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 2-Step Challenge | $100K | USD | $925 | $740 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $5K | USD | $60 | $48 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $10K | USD | $95 | $76 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $25K | USD | $190 | $152 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $50K | USD | $285 | $228 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $100K | USD | $565 | $452 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Challenge | $200K | USD | $1,125 | $900 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $5K | USD | $70 | $56 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $10K | USD | $125 | $100 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $25K | USD | $250 | $200 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | 1-Step Pro Challenge | $50K | USD | $375 | $300 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $5K | USD | $190 | $152 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $10K | USD | $390 | $312 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $25K | USD | $1,115 | $892 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $50K | USD | $2,490 | $1,992 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Forex/CFD | Instant Funding | $100K | USD | $4,990 | $3,992 | 20% off | No code required — discount via link | One-time payment. No Activation Fee. Platforms: DXtrade, MatchTrader, cTrader. |
+| Futures | Starter Plan | $50K | USD | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Starter Plan | $100K | USD | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Starter Plan | $150K | USD | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Expert Plan | $50K | USD | $225 | $180 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Expert Plan | $100K | USD | $350 | $280 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
+| Futures | Expert Plan | $150K | USD | $480 | $384 | 20% off | No code required — discount via link | Monthly payment. No Activation Fee. DXFutures / Rithmic platform pricing. |
 
 ### FX2 Funding evaluation rules by program
 
 - **Forex/CFD — 2-Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: None · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 4% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: None · Profit Split: 80% (up to 95%) · First Payout: Every 14 days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 4% (equity-based) · Max Drawdown: 10% (static) (Static) · Profit Split: 80% (up to 95%) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: 1:100 · Max Contracts: Not Applicable · Activation Fee: Free ($0) · Reset Fee: $45 — 10% discount on reset fee · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $5,000,000 (Up to $5M after scaling) · Scaling Plan: Scale up to $5M; profit split up to 95% · First Payout Wait: 14 days · Payout Cycle: 14 days — Min 1% profit; crypto or bank transfer via Rise; processed within 48 hours · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing ±3 min around high-impact news (soft breach) · Expert Advisors (EAs): Conditional — cTrader only; no HFT/arbitrage/latency bots · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 1-Step Challenge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (equity-based) · Max Drawdown: 6% (trailing) · Min Trading Days: None · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 4% (equity-based) · Max Drawdown: 6% (trailing) · Min Trading Days: None · Profit Split: 75% (up to 95%) · First Payout: Every 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: Not Applicable · Daily Drawdown: 4% (equity-based) · Max Drawdown: 6% (trailing) (Trailing) · Profit Split: 75% (up to 95%) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: 1:50 · Max Contracts: Not Applicable · Activation Fee: Free ($0) · Reset Fee: $54 — 10% discount on reset fee · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $5,000,000 (Up to $5M after scaling) · Scaling Plan: Scale up to $5M; profit split up to 95% · First Payout Wait: 14 days · Payout Cycle: 14 days — Min 1% profit; crypto or bank transfer via Rise; processed within 48 hours · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing ±3 min around high-impact news (soft breach) · Expert Advisors (EAs): Conditional — cTrader only; no HFT/arbitrage/latency bots · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 1-Step Pro Challenge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Leverage: 1:50
-  - Performance Rules: Daily Drawdown: 4% (equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None · Profit Split: 75% (up to 95%) · First Payout: Every 14 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: Not Applicable · Daily Drawdown: 4% (equity-based) · Max Drawdown: 6% (static) (Static) · Profit Split: 75% (up to 95%) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: 1:50 · Max Contracts: Not Applicable · Activation Fee: Free ($0) · Reset Fee: $63 — 10% discount on reset fee · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $5,000,000 (Up to $5M after scaling) · Scaling Plan: Scale up to $5M; profit split up to 95% · First Payout Wait: 14 days · Payout Cycle: 14 days — Min 1% profit; crypto or bank transfer via Rise; processed within 48 hours · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing ±3 min around high-impact news (soft breach) · Expert Advisors (EAs): Conditional — cTrader only; no HFT/arbitrage/latency bots · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Instant Funding (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 4% (equity-based) · Max Drawdown: 6% (trailing) · Min Trading Days: None · Profit Split: 75% (up to 95%) · First Payout: Every 30 days · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 5% · Max Drawdown: 8% (Trailing) · Profit Split: 80% (up to 95%) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: 1:50 · Max Contracts: Not Applicable · Activation Fee: Free ($0) · Reset Fee: $171 — 10% discount on reset fee · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $5,000,000 (Up to $5M after scaling) · Scaling Plan: Scale up to $5M; profit split up to 95% · First Payout Wait: 30 days · Payout Cycle: 30 days — Every 30 days; min greater of $100 or 1% profit; crypto or bank transfer via Rise · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) — No opening/closing ±3 min around high-impact news (soft breach) · Expert Advisors (EAs): Conditional — cTrader only; no HFT/arbitrage/latency bots · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Starter Plan (e.g. $50K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: 2% · Max Drawdown: 3% (EOD trailing) · Min Trading Days: 4 days · Consistency: None
-  - Performance Rules: Daily Drawdown: 2% · Max Drawdown: 3% (EOD trailing) · Min Trading Days: 4 days · Consistency: None · Profit Split: 80% · First Payout: Every 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $3,000 (6%) · Daily Drawdown: $1,000 (2%) · Max Drawdown: $1,500 (3% EOD trailing) (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 4 days · Time Limit: Unlimited · Eval Consistency: No (No consistency rule) · Max Leverage: Not Published · Max Contracts: 3 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $150,000 (Largest published account size) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days — Every 14 days after first payout; min $200, max 50% of account profits · Payout Buffer: Not Published · Payout Cap: 50% of account profits per payout
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited — Flat by 4:10 PM ET Friday · Overnight Holding: Prohibited — Flat by 4:10 PM ET daily · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Expert Plan (e.g. $50K)**
-  - Challenge Rules: Profit Target: 8% · Max Drawdown: 3% (EOD trailing) · Min Trading Days: 4 days · Consistency: None
-  - Performance Rules: Max Drawdown: 3% (EOD trailing) · Min Trading Days: 4 days · Consistency: None · Profit Split: 80% · First Payout: Every 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $4,000 (8%) · Daily Drawdown: None · Max Drawdown: $1,500 (3% EOD trailing) (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 4 days · Time Limit: Unlimited · Eval Consistency: No (No consistency rule) · Max Leverage: Not Published · Max Contracts: 3 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $150,000 (Largest published account size) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days — Every 14 days after first payout; min $200, max 50% of account profits · Payout Buffer: Not Published · Payout Cap: 50% of account profits per payout
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited — Flat by 4:10 PM ET Friday · Overnight Holding: Prohibited — Flat by 4:10 PM ET daily · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## FX2 Funding active promotions & deal ledger
 

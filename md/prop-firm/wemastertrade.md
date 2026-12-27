@@ -49,24 +49,28 @@ The WeMasterTrade discount code PFD offers 30% off eligible accounts. Compare re
 
 The pricing table covers 9 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Phase Challenge | $10K | $45 | $31.50 | 30% off | PFD | Forex/CFD 1-Phase challenge. Default variant. · Default variant |
-| 1-Phase Challenge | $25K | $115 | $80.50 | 30% off | PFD | Forex/CFD 1-Phase challenge. Default variant. · Default variant |
-| 1-Phase Challenge | $50K | $225 | $157.50 | 30% off | PFD | Forex/CFD 1-Phase challenge. Default variant. · Default variant |
-| Instant Funding (No Challenge) - 51010 | $5K | $55 | $38.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
-| Instant Funding (No Challenge) - 51010 | $10K | $95 | $66.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
-| Instant Funding (No Challenge) - 51010 | $25K | $245 | $171.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
-| Instant Funding (No Challenge) - 51010 | $50K | $425 | $297.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
-| Instant Funding (No Challenge) - 51010 | $100K | $820 | $574 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
-| Instant Funding (No Challenge) - 51010 | $200K | $1,580 | $1,106 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Phase Challenge | $10K | USD | $45 | $31.50 | 30% off | PFD | Forex/CFD 1-Phase challenge. Default variant. · Default variant |
+| 1-Phase Challenge | $25K | USD | $115 | $80.50 | 30% off | PFD | Forex/CFD 1-Phase challenge. Default variant. · Default variant |
+| 1-Phase Challenge | $50K | USD | $225 | $157.50 | 30% off | PFD | Forex/CFD 1-Phase challenge. Default variant. · Default variant |
+| Instant Funding (No Challenge) - 51010 | $5K | USD | $55 | $38.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
+| Instant Funding (No Challenge) - 51010 | $10K | USD | $95 | $66.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
+| Instant Funding (No Challenge) - 51010 | $25K | USD | $245 | $171.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
+| Instant Funding (No Challenge) - 51010 | $50K | USD | $425 | $297.50 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
+| Instant Funding (No Challenge) - 51010 | $100K | USD | $820 | $574 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
+| Instant Funding (No Challenge) - 51010 | $200K | USD | $1,580 | $1,106 | 30% off | PFD | Forex/CFD instant funding, no challenge. One-Time Payment. 51010 variant. · 51010 |
 
 ### WeMasterTrade evaluation rules by program
 
 - **1-Phase Challenge (e.g. $10K)**
-  - Challenge: Consistency: None · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Profit Split: Up to 90% · First Payout: On-demand after profit target · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Not Published) · Profit Split: Up to 90% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (30% max/day) — 30% profit consistency during Challenge phase only; does not apply to Funded · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale-up after 2 payouts; accounts can increase to $1,000,000 · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Min. withdrawal $50 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant Funding (No Challenge) - 51010 (e.g. $5K)**
-  - Performance: Consistency: 20% · Profit Target: 10% (to withdraw) · Daily Drawdown: 5% · Max Drawdown: 10% · Profit Split: Up to 90% · First Payout: On-demand after profit target · Leverage: 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: Up to 90% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) — 20% profit consistency; 10% profit target to withdraw · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale-up after 2 payouts; accounts can increase to $1,000,000 · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Min. withdrawal $50; 10% profit target to withdraw · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## WeMasterTrade active promotions & deal ledger
 

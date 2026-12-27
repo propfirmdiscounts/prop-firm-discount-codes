@@ -42,25 +42,25 @@ Compare every Legend Capital challenge side by side — regular and discounted c
 
 The pricing table covers 17 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Classic | $5K | $60 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
-| Classic | $10K | $110 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
-| Classic | $25K | $275 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
-| Classic | $50K | $495 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
-| Classic | $100K | $1,000 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
-| Classic | $200K | $2,000 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
-| Flex | $2.5K | $13 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
-| Flex | $5K | $26 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
-| Flex | $10K | $65 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
-| Flex | $25K | $130 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
-| Flex | $50K | $260 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
-| Instant | $0.5K | $10 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
-| Instant | $1K | $25 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
-| Instant | $2.5K | $100 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
-| Instant | $5K | $200 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
-| Instant | $10K | $400 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
-| Instant | $25K | $1,000 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Classic | $5K | USD | $60 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $10K | USD | $110 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $25K | USD | $275 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $50K | USD | $495 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $100K | USD | $1,000 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Classic | $200K | USD | $2,000 | - | - | No code required — discount via link | Default variant: Standard Classic with 3% daily limit · One-Time Payment · Configurable no-daily-limit and Turbo and Pro options · Standard Classic default variant · One-Time Payment |
+| Flex | $2.5K | USD | $13 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $5K | USD | $26 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $10K | USD | $65 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $25K | USD | $130 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Flex | $50K | USD | $260 | - | - | No code required — discount via link | Default variant: Standard Flex · One-Time Payment · Configurable add-ons · Standard Flex default variant · One-Time Payment |
+| Instant | $0.5K | USD | $10 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $1K | USD | $25 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $2.5K | USD | $100 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $5K | USD | $200 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $10K | USD | $400 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
+| Instant | $25K | USD | $1,000 | - | - | No code required — discount via link | Default variant: Standard Instant · One-Time Payment · Configurable add-ons · Standard Instant default variant · One-Time Payment |
 
 ### Legend Capital evaluation rules by program
 

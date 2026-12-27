@@ -42,45 +42,47 @@ Compare every TraderFunder challenge side by side — regular and discounted che
 
 The pricing table covers 20 account options across Forex/CFD and Crypto markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Challenge | $10K | $100 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 1-Step Challenge | $25K | $200 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 1-Step Challenge | $50K | $375 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 1-Step Challenge | $100K | $750 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 1-Step Challenge | $250K | $2,000 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 1-Step Challenge | $400K | $3,600 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 2-Step Challenge | $10K | $100 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 2-Step Challenge | $25K | $200 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 2-Step Challenge | $50K | $300 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 2-Step Challenge | $100K | $600 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 2-Step Challenge | $250K | $1,500 | - | - | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | 2-Step Challenge | $400K | $2,400 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 1-Step Crypto | $10K | $100 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 1-Step Crypto | $25K | $250 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 1-Step Crypto | $50K | $525 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 1-Step Crypto | $100K | $1,050 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 2-Step Crypto | $10K | $100 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 2-Step Crypto | $25K | $210 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 2-Step Crypto | $50K | $430 | - | - | No code required — discount via link | One-Time Payment. |
-| Crypto | 2-Step Crypto | $100K | $900 | - | - | No code required — discount via link | One-Time Payment. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | 1-Step Challenge | $10K | USD | $100 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1-Step Challenge | $25K | USD | $200 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1-Step Challenge | $50K | USD | $375 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1-Step Challenge | $100K | USD | $750 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1-Step Challenge | $250K | USD | $2,000 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 1-Step Challenge | $400K | USD | $3,600 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2-Step Challenge | $10K | USD | $100 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2-Step Challenge | $25K | USD | $200 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2-Step Challenge | $50K | USD | $300 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2-Step Challenge | $100K | USD | $600 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2-Step Challenge | $250K | USD | $1,500 | - | - | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | 2-Step Challenge | $400K | USD | $2,400 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 1-Step Crypto | $10K | USD | $100 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 1-Step Crypto | $25K | USD | $250 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 1-Step Crypto | $50K | USD | $525 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 1-Step Crypto | $100K | USD | $1,050 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 2-Step Crypto | $10K | USD | $100 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 2-Step Crypto | $25K | USD | $210 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 2-Step Crypto | $50K | USD | $430 | - | - | No code required — discount via link | One-Time Payment. |
+| Crypto | 2-Step Crypto | $100K | USD | $900 | - | - | No code required — discount via link | One-Time Payment. |
 
 ### TraderFunder evaluation rules by program
 
 - **Forex/CFD — 1-Step Challenge (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% · Min Trading Days: None · Leverage: Forex 1:30, Metals/Indices 1:10, Oil 1:5
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% · Profit Split: 80% · First Payout: Anytime (then every 30 days standard) · Leverage: Forex 1:30, Metals/Indices 1:10, Oil 1:5
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: Forex 1:30, Metals/Indices 1:10, Oil 1:5 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $400,000 · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 2-Step Challenge (e.g. $10K)**
-  - Phase 1: Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown: 8% · Min Trading Days: None · Leverage: Forex 1:30, Metals/Indices 1:10, Oil 1:5
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 5% · Max Drawdown: 8% · Min Trading Days: None · Leverage: Forex 1:30, Metals/Indices 1:10, Oil 1:5
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 8% · Profit Split: 80% · First Payout: Anytime (then every 30 days standard) · Leverage: Forex 1:30, Metals/Indices 1:10, Oil 1:5
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 8% (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: Forex 1:30, Metals/Indices 1:10, Oil 1:5 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $400,000 · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — 1-Step Crypto (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% · Min Trading Days: None · Leverage: Crypto 1:2
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% · Profit Split: 80% · First Payout: Anytime (then every 30 days standard) · Leverage: Crypto 1:2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: Crypto 1:2 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $100,000 · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Crypto — 2-Step Crypto (e.g. $10K)**
-  - Phase 1: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 8% · Min Trading Days: None · Leverage: Crypto 1:2
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 8% · Min Trading Days: None · Leverage: Crypto 1:2
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 8% · Profit Split: 80% · First Payout: Anytime (then every 30 days standard) · Leverage: Crypto 1:2
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 9% · Phase 2: 6% · Daily Drawdown: 3% · Max Drawdown: 8% (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: Crypto 1:2 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: $100,000 · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±3m window) · Expert Advisors (EAs): Not Published · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## TraderFunder active promotions & deal ledger
 

@@ -42,14 +42,14 @@ Compare every Cashed challenge side by side — regular and discounted checkout 
 
 The pricing table covers 6 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Starter | $5K | $20 | - | - | No code required — discount via link | Evaluation · Default variant: standard Starter example · No Activation Fee · Build Your Own configurable account also available · Default variant: standard Starter example |
-| Prime | $5K | $80 | - | - | No code required — discount via link | Evaluation · Default variant: standard Prime example · No Activation Fee · Default variant: standard Prime example |
-| Instant Lite | $0.875K | $25 | - | - | No code required — discount via link | Instant funding · Default variant: $25 deposit example · Configurable deposit and simulated capital · Default variant: $25 deposit example |
-| Instant Pro | $3,731.25 | $199 | - | - | No code required — discount via link | Instant funding · Default variant: $199 deposit example · Configurable deposit and simulated capital · Default variant: $199 deposit example |
-| 1 Day Challenge | $1K | $9 | - | - | No code required — discount via link | 1-day evaluation · Default variant: standard 1 Day Challenge example · No Activation Fee · Default variant: standard 1 Day Challenge example |
-| Futures evaluation | $2.5K | $10 | - | - | No code required — discount via link | Futures-perps evaluation · Default variant: $10 deposit example · Configurable deposit and simulated capital · Default variant: $10 deposit example |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Starter | $5K | USD | $20 | - | - | No code required — discount via link | Evaluation · Default variant: standard Starter example · No Activation Fee · Build Your Own configurable account also available · Default variant: standard Starter example |
+| Prime | $5K | USD | $80 | - | - | No code required — discount via link | Evaluation · Default variant: standard Prime example · No Activation Fee · Default variant: standard Prime example |
+| Instant Lite | $0.875K | USD | $25 | - | - | No code required — discount via link | Instant funding · Default variant: $25 deposit example · Configurable deposit and simulated capital · Default variant: $25 deposit example |
+| Instant Pro | $3,731.25 | USD | $199 | - | - | No code required — discount via link | Instant funding · Default variant: $199 deposit example · Configurable deposit and simulated capital · Default variant: $199 deposit example |
+| 1 Day Challenge | $1K | USD | $9 | - | - | No code required — discount via link | 1-day evaluation · Default variant: standard 1 Day Challenge example · No Activation Fee · Default variant: standard 1 Day Challenge example |
+| Futures evaluation | $2.5K | USD | $10 | - | - | No code required — discount via link | Futures-perps evaluation · Default variant: $10 deposit example · Configurable deposit and simulated capital · Default variant: $10 deposit example |
 
 ### Cashed evaluation rules by program
 

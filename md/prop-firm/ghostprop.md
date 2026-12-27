@@ -42,11 +42,11 @@ Compare every GhostProp challenge side by side — regular and discounted checko
 
 The pricing table covers 3 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Shade | $50K | $138 | - | - | No code required — discount via link | Shade · Futures Evaluation · One-Time Payment · Custom build available |
-| Phantom | $50K | $238 | - | - | No code required — discount via link | Phantom · Futures Evaluation · One-Time Payment · No Activation Fee · Custom build available |
-| Specter | $50K | $298 | - | - | No code required — discount via link | Specter · Futures Evaluation · One-Time Payment · No Activation Fee · Custom build available |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Shade | $50K | USD | $138 | - | - | No code required — discount via link | Shade · Futures Evaluation · One-Time Payment · Custom build available |
+| Phantom | $50K | USD | $238 | - | - | No code required — discount via link | Phantom · Futures Evaluation · One-Time Payment · No Activation Fee · Custom build available |
+| Specter | $50K | USD | $298 | - | - | No code required — discount via link | Specter · Futures Evaluation · One-Time Payment · No Activation Fee · Custom build available |
 
 ### GhostProp evaluation rules by program
 

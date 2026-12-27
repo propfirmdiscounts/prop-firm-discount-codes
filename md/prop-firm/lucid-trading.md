@@ -44,35 +44,43 @@ Compare every Lucid Trading challenge side by side — regular and discounted ch
 
 The pricing table covers 16 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| LucidPro | $25K | $117.43 | $76.33 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
-| LucidPro | $50K | $181.43 | $117.93 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
-| LucidPro | $100K | $280.16 | $182.10 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
-| LucidPro | $150K | $375.96 | $244.37 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
-| LucidFlex | $25K | $77.43 | $50.33 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidFlex | $50K | $128.43 | $83.48 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidFlex | $100K | $221.46 | $143.95 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidFlex | $150K | $332.69 | $216.25 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidDaily | $25K | $90.29 | $58.69 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidDaily | $50K | $129.14 | $83.94 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidDaily | $100K | $208.86 | $135.76 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidDaily | $150K | $297.44 | $193.34 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
-| LucidDirect | $25K | $329 | $213.85 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). · DLL none; On Demand Payouts off |
-| LucidDirect | $50K | $515 | $334.75 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
-| LucidDirect | $100K | $700 | $455 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
-| LucidDirect | $150K | $836 | $543.40 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| LucidPro | $25K | USD | $117.43 | $76.33 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $50K | USD | $181.43 | $117.93 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $100K | USD | $280.16 | $182.10 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidPro | $150K | USD | $375.96 | $244.37 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on. |
+| LucidFlex | $25K | USD | $77.43 | $50.33 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidFlex | $50K | USD | $128.43 | $83.48 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidFlex | $100K | USD | $221.46 | $143.95 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidFlex | $150K | USD | $332.69 | $216.25 | 35% off | No code required — discount via link | Evaluation. Default variant: DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $25K | USD | $90.29 | $58.69 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $50K | USD | $129.14 | $83.94 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $100K | USD | $208.86 | $135.76 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDaily | $150K | USD | $297.44 | $193.34 | 35% off | No code required — discount via link | Evaluation. Default variant: Eval Drawdown EOD, Funded Drawdown Intraday, DLL on, On Demand Payouts on, Consistency 40%. |
+| LucidDirect | $25K | USD | $329 | $213.85 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). · DLL none; On Demand Payouts off |
+| LucidDirect | $50K | USD | $515 | $334.75 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
+| LucidDirect | $100K | USD | $700 | $455 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
+| LucidDirect | $150K | USD | $836 | $543.40 | 35% off | No code required — discount via link | Instant Funding. Default variant: DLL on, On Demand Payouts on (25K: DLL none, On Demand Payouts off). |
 
 ### Lucid Trading evaluation rules by program
 
 - **LucidPro (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 1 day · Consistency: 40% (funded; none in evaluation) · Profit Split: 90% · First Payout: On demand after meeting payout criteria · Payout Cap: $1,000 first, then $1,500 · Leverage: Max 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $82 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: Not Published · Scaling Plan: No (No scaling plan; LucidScale DLL (above initial trail): 60% of peak EOD balance) · First Payout Wait: 3 days · Payout Cycle: On-demand — After 3 days to payout; payout profit target $250 (25K) · Payout Buffer: Not Published · Payout Cap: $1,000 first, then $1,500
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **LucidFlex (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 3 days · Consistency: 40% (evaluation; none in funded) · Profit Split: 90% · First Payout: After 5 profitable days · Payout Cap: 50% of profit, up to $1,000 · Leverage: Max 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $54 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (No consistency in funded) · Max Capital Allocation: Not Published · Scaling Plan: Scaling Plan: Yes · First Payout Wait: 5 days · Payout Cycle: On-demand — After 5 days to payout; min 5 days of profit ($100 on 25K) · Payout Buffer: Not Published · Payout Cap: 50%
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **LucidDaily (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing in evaluation; intraday in funded) · Min Trading Days: 3 days · Consistency: 40% (evaluation; none in funded) · Profit Split: 90% · First Payout: On demand after meeting payout criteria · Payout Cap: None · Leverage: Max 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: $600 (soft breach) · Max Drawdown: $1,000 (EOD trailing in evaluation; intraday in funded) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $63 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Intraday Trailing · Funded Drawdown Type: Intraday · Funded Consistency: No (No consistency in funded) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily payouts · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **LucidDirect (e.g. $25K)**
-  - Performance Rules: Profit Target: $1,500 (first payout goal) · Daily Drawdown: None (below initial trail) · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 5 days · Consistency: 20% · Profit Split: 90% · First Payout: After 5 days; any day after meeting payout criteria · Payout Cap: $1,000 (payouts 1-5) · Leverage: Max 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 0 (None) · Time Limit: Not Published · Eval Consistency: Yes (20% max/day) · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $750,000 (Max 5 accounts (5 × $150K)) · Scaling Plan: LucidScale DLL (above initial trail): 60% of peak EOD balance (50K–150K); none on 25K · First Payout Wait: 5 days · Payout Cycle: On-demand — After 5 days to payout; On Demand Payouts off on 25K · Payout Buffer: Not Published · Payout Cap: $1,000 (payouts 1-5)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Lucid Trading active promotions & deal ledger
 

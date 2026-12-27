@@ -20,7 +20,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 25% off deal (Instant Zero)
 
-| Account Size | Regular Fee | Est. Deal Price (-25%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-25%) | Code |
 |---|---|---|---|
 | $5K | $79 | **$59.25** | Show Code on Deal Page |
 | $10K | $119 | **$89.25** | Show Code on Deal Page |

@@ -48,34 +48,37 @@ The SabioTrade discount code PFD offers 30% off eligible accounts. Compare regul
 
 The pricing table covers 14 account options across the Forex/CFD market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Single Accounts | $1K | $10 | $7 | 30% off | PFD | Sabio Go |
-| Single Accounts | $20K | $139 | $97.30 | 30% off | PFD | Essential |
-| Single Accounts | $50K | $339 | $237.30 | 30% off | PFD | Plus |
-| Single Accounts | $75K | $709 | $496.30 | 30% off | PFD | VIP PRO (2 x $75K) |
-| Single Accounts | $100K | $549 | $384.30 | 30% off | PFD | Advanced |
-| Single Accounts | $200K | $1,079 | $755.30 | 30% off | PFD | Ultimate |
-| Single Accounts | $650K | $3,449 | $2,414.30 | 30% off | PFD | Prime |
-| Single Accounts | $1000K | $6,889 | $4,822.30 | 30% off | PFD | Supreme |
-| Day Trading | $35K | $219 | $153.30 | 30% off | PFD | Blaze |
-| Day Trading | $50K | $559 | $391.30 | 30% off | PFD | Daybreak |
-| Day Trading | $100K | $1,689 | $1,182.30 | 30% off | PFD | Surge |
-| Day Trading | $300K | $3,329 | $2,330.30 | 30% off | PFD | Apex |
-| PRO | $20K (pro 3) | $299 | $209.30 | 30% off | PFD | PRO 3 |
-| PRO | $20K (pro 12) | $959 | $671.30 | 30% off | PFD | PRO 12 |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Single Accounts | $1K | USD | $10 | $7 | 30% off | PFD | Sabio Go |
+| Single Accounts | $20K | USD | $139 | $97.30 | 30% off | PFD | Essential |
+| Single Accounts | $50K | USD | $339 | $237.30 | 30% off | PFD | Plus |
+| Single Accounts | $75K | USD | $709 | $496.30 | 30% off | PFD | VIP PRO (2 x $75K) |
+| Single Accounts | $100K | USD | $549 | $384.30 | 30% off | PFD | Advanced |
+| Single Accounts | $200K | USD | $1,079 | $755.30 | 30% off | PFD | Ultimate |
+| Single Accounts | $650K | USD | $3,449 | $2,414.30 | 30% off | PFD | Prime |
+| Single Accounts | $1000K | USD | $6,889 | $4,822.30 | 30% off | PFD | Supreme |
+| Day Trading | $35K | USD | $219 | $153.30 | 30% off | PFD | Blaze |
+| Day Trading | $50K | USD | $559 | $391.30 | 30% off | PFD | Daybreak |
+| Day Trading | $100K | USD | $1,689 | $1,182.30 | 30% off | PFD | Surge |
+| Day Trading | $300K | USD | $3,329 | $2,330.30 | 30% off | PFD | Apex |
+| PRO | $20K (pro 3) | USD | $299 | $209.30 | 30% off | PFD | PRO 3 |
+| PRO | $20K (pro 12) | USD | $959 | $671.30 | 30% off | PFD | PRO 12 |
 
 ### SabioTrade evaluation rules by program
 
 - **Single Accounts (e.g. $50K)**
-  - Challenge: Profit Target: $5,000 · Daily Drawdown: $2,500 · Max Drawdown: $3,000 (Trailing) · Min Trading Days: None · Consistency: 55% of profit target
-  - Performance: Daily Drawdown: $2,500 · Max Drawdown: $3,000 (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On request · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: $3,000 (Trailing) (Trailing) · Profit Split: 80% – 90% · Min Trading Days: None (0 days) · Time Limit: No time limit · Eval Consistency: Yes (55% max/day) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 (Largest Single plan: $1,000,000) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Weekly — Min. 1% profit; processed within 24 hours; bank transfer, SEPA, card or crypto · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Consistently trading before news/binary events is prohibited · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Prohibited · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Day Trading (e.g. $35K)**
-  - Challenge: Profit Target: $4,200 · Daily Drawdown: $1,400 · Max Drawdown: $1,750 (Trailing) · Min Trading Days: None · Consistency: 55% of profit target
-  - Performance: Daily Drawdown: $1,400 · Max Drawdown: $1,750 (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 90% · First Payout: On request · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: 4% · Max Drawdown: $1,750 (Trailing) (Trailing) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: No time limit · Eval Consistency: Yes (55% max/day) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $300,000 (Largest Day Trading plan: $300,000) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Weekly — Min. 1% profit; processed within 24 hours; bank transfer, SEPA, card or crypto · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Consistently trading before news/binary events is prohibited · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Prohibited · Hedging: Prohibited · Martingale / Grid: Not Published
 - **PRO (e.g. $20K (pro 3))**
-  - Challenge: Profit Target: $2,000 · Daily Drawdown: $1,000 · Max Drawdown: $1,200 (Trailing) · Min Trading Days: None · Consistency: 55% of profit target
-  - Performance: Daily Drawdown: $1,000 · Max Drawdown: $1,200 (Trailing) · Min Trading Days: None · Consistency: None · Profit Split: 80% · First Payout: On request · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $2,000 · Daily Drawdown: $1,000 (5%) · Max Drawdown: $1,200 (6%, Trailing) (Trailing) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: 3 / 12 months · Eval Consistency: Yes (55% max/day) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $20,000 (Largest PRO plan: $20,000) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Weekly — Min. 1% profit; processed within 24 hours; bank transfer, SEPA, card or crypto · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — Consistently trading before news/binary events is prohibited · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Prohibited · Hedging: Prohibited · Martingale / Grid: Not Published
 
 ## SabioTrade active promotions & deal ledger
 

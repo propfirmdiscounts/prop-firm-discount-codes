@@ -55,56 +55,59 @@ Compare every FTUK challenge side by side — regular and discounted checkout fe
 
 The pricing table covers 30 account options across Forex/CFD and Futures markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Flex | $5K | $65 | $26 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $56 activation after passing |
-| Forex/CFD | Flex | $10K | $107 | $42.80 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $98 activation after passing |
-| Forex/CFD | Flex | $25K | $213 | $85.20 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $204 activation after passing |
-| Forex/CFD | Flex | $50K | $383 | $153.20 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $374 activation after passing |
-| Forex/CFD | Flex | $100K | $681 | $272.40 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $672 activation after passing |
-| Forex/CFD | Flex | $200K | $1,209 | $483.60 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $1200 activation after passing |
-| Forex/CFD | Instant | $5K | $109 | $43.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Forex/CFD | Instant | $10K | $179 | $71.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Forex/CFD | Instant | $25K | $349 | $139.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Forex/CFD | Instant | $50K | $649 | $259.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Forex/CFD | Instant | $100K | $1,199 | $479.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Forex/CFD | Instant | $200K | $2,220 | $888 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Forex/CFD | Instant Pro | $5K | $198 | $79.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
-| Forex/CFD | Instant Pro | $10K | $298 | $119.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
-| Forex/CFD | Instant Pro | $25K | $598 | $239.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
-| Forex/CFD | Instant Pro | $50K | $898 | $359.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
-| Forex/CFD | Instant Pro | $100K | $1,498 | $599.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
-| Forex/CFD | Instant Pro | $200K | $2,698 | $1,079.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
-| Futures | Green Light | $25K | $249 | $99.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
-| Futures | Green Light | $50K | $379 | $151.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
-| Futures | Green Light | $100K | $599 | $239.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
-| Futures | Green Light | $150K | $799 | $319.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
-| Futures | Flex | $25K | $208 | $83.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $149 activation after passing |
-| Futures | Flex | $50K | $258 | $103.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $199 activation after passing |
-| Futures | Flex | $100K | $358 | $143.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $299 activation after passing |
-| Futures | Flex | $150K | $458 | $183.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $399 activation after passing |
-| Futures | Instant | $25K | $409 | $163.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Futures | Instant | $50K | $595 | $238 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Futures | Instant | $100K | $770 | $308 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
-| Futures | Instant | $150K | $979 | $391.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Flex | $5K | USD | $65 | $26 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $56 activation after passing |
+| Forex/CFD | Flex | $10K | USD | $107 | $42.80 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $98 activation after passing |
+| Forex/CFD | Flex | $25K | USD | $213 | $85.20 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $204 activation after passing |
+| Forex/CFD | Flex | $50K | USD | $383 | $153.20 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $374 activation after passing |
+| Forex/CFD | Flex | $100K | USD | $681 | $272.40 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $672 activation after passing |
+| Forex/CFD | Flex | $200K | USD | $1,209 | $483.60 | 60% off | No code required — discount via link | Pay after you pass: $9 to start + activation fee after passing (split shown per size). · $9 start + $1200 activation after passing |
+| Forex/CFD | Instant | $5K | USD | $109 | $43.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Forex/CFD | Instant | $10K | USD | $179 | $71.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Forex/CFD | Instant | $25K | USD | $349 | $139.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Forex/CFD | Instant | $50K | USD | $649 | $259.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Forex/CFD | Instant | $100K | USD | $1,199 | $479.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Forex/CFD | Instant | $200K | USD | $2,220 | $888 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Forex/CFD | Instant Pro | $5K | USD | $198 | $79.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
+| Forex/CFD | Instant Pro | $10K | USD | $298 | $119.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
+| Forex/CFD | Instant Pro | $25K | USD | $598 | $239.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
+| Forex/CFD | Instant Pro | $50K | USD | $898 | $359.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
+| Forex/CFD | Instant Pro | $100K | USD | $1,498 | $599.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
+| Forex/CFD | Instant Pro | $200K | USD | $2,698 | $1,079.20 | 60% off | No code required — discount via link | No Activation Fee - Instant Pro - One-Time Payment |
+| Futures | Green Light | $25K | USD | $249 | $99.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
+| Futures | Green Light | $50K | USD | $379 | $151.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
+| Futures | Green Light | $100K | USD | $599 | $239.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
+| Futures | Green Light | $150K | USD | $799 | $319.60 | 60% off | No code required — discount via link | No Activation Fee - Green Light - One-Time Payment |
+| Futures | Flex | $25K | USD | $208 | $83.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $149 activation after passing |
+| Futures | Flex | $50K | USD | $258 | $103.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $199 activation after passing |
+| Futures | Flex | $100K | USD | $358 | $143.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $299 activation after passing |
+| Futures | Flex | $150K | USD | $458 | $183.20 | 60% off | No code required — discount via link | Pay after you pass: $59 to start + activation fee after passing (split shown per size). · $59 start + $399 activation after passing |
+| Futures | Instant | $25K | USD | $409 | $163.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Futures | Instant | $50K | USD | $595 | $238 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Futures | Instant | $100K | USD | $770 | $308 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
+| Futures | Instant | $150K | USD | $979 | $391.60 | 60% off | No code required — discount via link | No Activation Fee - Instant - One-Time Payment |
 
 ### FTUK evaluation rules by program
 
 - **Forex/CFD — Flex (e.g. $5K)**
-  - Challenge: Profit Target: 4% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 6% (trailing) · Min Trading Days: 1 day · Leverage: 1:50
-  - Performance: Profit Target: None · Daily Drawdown: 5% (equity-based) · Max Drawdown: 6% (trailing) · Min Trading Days: None · Consistency: 20% (best day; up to 40% with scaling) · Profit Split: 60% (up to 90% with scaling) · First Payout: On demand · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 4% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 6% (trailing) (Trailing) · Profit Split: 60% (up to 90% with scaling) · Min Trading Days: 1 day · Max Leverage: 1:50
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · First Payout Wait: 0 days (On-demand)
 - **Forex/CFD — Instant (e.g. $5K)**
-  - Performance: Profit Target: None · Daily Drawdown: 5% (equity-based) · Max Drawdown: 6% (trailing) · Min Trading Days: None · Consistency: 20% (best day; up to 40% with scaling) · Profit Split: 65% (up to 90% with scaling) · First Payout: On demand · Leverage: 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: Trailing · Profit Split: 65% (up to 90% with scaling) · Min Trading Days: None (0 days) · Max Leverage: 1:30
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · First Payout Wait: 0 days (On-demand)
 - **Forex/CFD — Instant Pro (e.g. $5K)**
-  - Performance: Profit Target: None · Daily Drawdown: 3% (equity-based) · Max Drawdown: 5% (trailing) · Min Trading Days: 7 profitable days (0.5%+ each) · Consistency: None · Profit Split: 65% (up to 90%) · First Payout: After 7 profitable days · Leverage: 1:30
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: Trailing · Profit Split: 65% (up to 90%) · Min Trading Days: 7 profitable days (0.5%+ each) · Max Leverage: 1:30
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No
 - **Futures — Green Light (e.g. $25K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: 3% (soft) · Max Drawdown: 4% (trailing, end-of-day) · Consistency: 40% (best day)
-  - Performance: Profit Target: None · Daily Drawdown: 3% (soft) · Max Drawdown: 4% (trailing, end-of-day) · Min Trading Days: 5 winning days ($125+ each) · Consistency: None · Profit Split: 90% · First Payout: After 5 winning days ($125+ each) · Payout Cap: $1,500 per payout
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% (soft) · Max Drawdown: 4% (trailing, end-of-day) (Trailing) · Profit Split: 90% · Min Trading Days: 5 winning days ($125+ each) · Eval Consistency: Yes (40% max/day)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Payout Cap: $1,500 per payout
 - **Futures — Flex (e.g. $25K)**
-  - Challenge: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 4% (trailing, end-of-day) · Min Trading Days: 1 profitable day
-  - Performance: Profit Target: None · Daily Drawdown: 2% (soft) · Max Drawdown: 4% (trailing, end-of-day) · Min Trading Days: 5 profitable days ($200+ each) · Consistency: 40% (best day) · Profit Split: 90% · First Payout: After 5 profitable days ($200+ each) · Payout Cap: $1,000 per payout
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 4% (trailing, end-of-day) (Trailing) · Profit Split: 90% · Min Trading Days: 1 profitable day
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Payout Cap: $1,000 per payout
 - **Futures — Instant (e.g. $25K)**
-  - Performance: Profit Target: 6% (payout target) · Daily Drawdown: 3% (soft) · Max Drawdown: 4% (trailing, end-of-day) · Min Trading Days: 5 winning days ($100+ each) · Consistency: 20% (best day) · Profit Split: 90% · First Payout: After 5 winning days ($100+ each) · Payout Cap: $1,000 per payout
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: Trailing · Profit Split: 90% · Min Trading Days: 5 winning days ($100+ each)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Payout Cap: $1,000 per payout
 
 ## FTUK active promotions & deal ledger
 

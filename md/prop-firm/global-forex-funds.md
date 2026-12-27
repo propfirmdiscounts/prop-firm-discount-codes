@@ -42,41 +42,46 @@ Compare every Global Forex Funds challenge side by side — regular and discount
 
 The pricing table covers 19 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Standard | $10K | $79 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Standard | $25K | $159 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Standard | $50K | $279 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Standard | $100K | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Standard | $200K | $879 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| GFF+ | $10K | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| GFF+ | $25K | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| GFF+ | $50K | $399 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| GFF+ | $100K | $649 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| GFF+ | $200K | $1,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| GFF+ | $400K | $2,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Instant | $5K | $89 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Instant | $10K | $149 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Instant | $25K | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Instant | $50K | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| Instant | $100K | $749 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| HFT+ | $25K | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| HFT+ | $100K | $899 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
-| HFT+ | $200K | $1,799 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Standard | $10K | USD | $79 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $25K | USD | $159 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $50K | USD | $279 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $100K | USD | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Standard | $200K | USD | $879 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $10K | USD | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $25K | USD | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $50K | USD | $399 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $100K | USD | $649 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $200K | USD | $1,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| GFF+ | $400K | USD | $2,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $5K | USD | $89 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $10K | USD | $149 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $25K | USD | $299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $50K | USD | $449 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| Instant | $100K | USD | $749 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| HFT+ | $25K | USD | $249 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| HFT+ | $100K | USD | $899 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
+| HFT+ | $200K | USD | $1,799 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee |
 
 ### Global Forex Funds evaluation rules by program
 
 - **Standard (e.g. $10K)**
-  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 7% (trailing, high-water mark) · Min Trading Days: 5 days · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 7% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: 25% · Profit Split: 80% · First Payout: After 14 trading days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 7% (trailing, high-water mark) (Trailing) · Profit Split: 80% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $2,000,000 ($200K initial max, up to $2M after scaling) · Scaling Plan: Scaling plan takes funded traders up to $2M · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **GFF+ (e.g. $10K)**
-  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 3% · Max Drawdown: 6% (trailing, high-water mark) · Min Trading Days: 5 days · Consistency: 25% · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: 25% · Profit Split: 90% · First Payout: After 14 trading days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: Free ($0) — One free retry included · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $2,000,000 ($400K initial max, up to $2M after scaling) · Scaling Plan: Scaling plan takes funded traders up to $2M · First Payout Wait: 7 days · Payout Cycle: Weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: 20% · Profit Split: 90% · First Payout: After 14 trading days · Leverage: 1:50 forex, 1:10 indices & metals, 1:2 crypto
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 6% (Trailing) · Profit Split: 90% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: 1:50 forex, 1:10 indices & metals, 1:2 crypto · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $2,000,000 ($100K initial max, up to $2M after scaling) · Scaling Plan: Scaling plan takes funded traders up to $2M · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **HFT+ (e.g. $25K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 12% (trailing, high-water mark) · Min Trading Days: None · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 12% (trailing, high-water mark) · Min Trading Days: 14 days · Consistency: None · Profit Split: 90% · First Payout: After 14 trading days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 12% (trailing, high-water mark) (Trailing) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $2,000,000 ($200K initial max, up to $2M after scaling) · Scaling Plan: Scaling plan takes funded traders up to $2M · First Payout Wait: 14 days · Payout Cycle: Bi-weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±2m window) — Pause trading 2 minutes before and after high-impact news · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Global Forex Funds active promotions & deal ledger
 

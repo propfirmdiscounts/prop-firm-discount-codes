@@ -42,29 +42,30 @@ Compare every Falcon Funded challenge side by side — regular and discounted ch
 
 The pricing table covers 11 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2 Step | $5K | $70 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
-| 2 Step | $10K | $94 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
-| 2 Step | $25K | $244 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
-| 2 Step | $50K | $294 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
-| 2 Step | $100K | $494 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
-| 2 Step | $200K | $894 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
-| 1 Step | $10K | $99 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $99 after passing |
-| 1 Step | $25K | $246 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $246 after passing |
-| 1 Step | $50K | $309 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $309 after passing |
-| 1 Step | $100K | $519 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $519 after passing |
-| 1 Step | $200K | $939 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $939 after passing |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2 Step | $5K | USD | $70 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
+| 2 Step | $10K | USD | $94 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
+| 2 Step | $25K | USD | $244 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
+| 2 Step | $50K | USD | $294 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
+| 2 Step | $100K | USD | $494 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
+| 2 Step | $200K | USD | $894 | - | - | No code required — discount via link | Regular variant (official default), X9Trader platform; No Activation Fee |
+| 1 Step | $10K | USD | $99 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $99 after passing |
+| 1 Step | $25K | USD | $246 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $246 after passing |
+| 1 Step | $50K | USD | $309 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $309 after passing |
+| 1 Step | $100K | USD | $519 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $519 after passing |
+| 1 Step | $200K | USD | $939 | - | - | No code required — discount via link | Knockout variant (official default), X9Trader platform; Phase 1 free, refundable fee payable for live account after passing (total if passed shown) · $0 upfront + $939 after passing |
 
 ### Falcon Funded evaluation rules by program
 
 - **2 Step (e.g. $5K)**
-  - Phase 1: Profit Target: 7.5% · Daily Drawdown: 4% (balance-based) · Max Drawdown: 11% (static) · Min Trading Days: 4 · Consistency: None · Leverage: 1:100
-  - Phase 2: Profit Target: 6% · Daily Drawdown: 4% (balance-based) · Max Drawdown: 11% (static) · Min Trading Days: 4 · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 4% (balance-based) · Max Drawdown: 10% (static) · Min Trading Days: 4 · Consistency: 45% best day · Profit Split: 85% · First Payout: 14 trading days · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 7.5% · Phase 2: 6% · Daily Drawdown: 4% (balance-based) · Max Drawdown: 11% (static) (Static) · Profit Split: 85% · Min Trading Days: 4 days · Time Limit: Unlimited · Eval Consistency: No (No consistency in evaluation; 45% on live funded) · Max Leverage: 1:100 · Activation Fee: Free ($0) · Reset Policy: Not Published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout (Refund with 3rd reward) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (45% max/day) — 45% consistency on live funded account · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Min payout 1% of balance; Rise, bank transfer, crypto; fee refund with 3rd reward · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional — No by default; add-on only (Regular) · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — No by default; add-on only · Overnight Holding: Not Published · Scalping: Conditional — Min trade hold 5 minutes; tick scalping limited · Hedging: Conditional — Hedging across multiple accounts prohibited · Martingale / Grid: Prohibited — Grid trading prohibited
 - **1 Step (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (balance-based) · Max Drawdown: 6% (static) · Min Trading Days: 5 · Consistency: None · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 3% (balance-based) · Max Drawdown: 6% (static) · Min Trading Days: 3 · Consistency: 45% best day · Profit Split: 85% · First Payout: 14 trading days · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (balance-based) · Max Drawdown: 6% (static) (Static) · Profit Split: 85% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: No (No consistency in evaluation; 45% on live funded) · Max Leverage: 1:30 · Activation Fee: Free ($0) · Reset Policy: Not Published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout (Refund with 3rd reward) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (45% max/day) — 45% consistency on live funded account · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Min payout 1% of balance; Rise, bank transfer, crypto; fee refund with 3rd reward · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited — No (Knockout); news add-on only for Regular · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Conditional — No by default; add-on only · Overnight Holding: Not Published · Scalping: Conditional — Min trade hold 5 minutes; tick scalping limited · Hedging: Conditional — Hedging across multiple accounts prohibited · Martingale / Grid: Prohibited — Grid trading prohibited
 
 ## Falcon Funded active promotions & deal ledger
 

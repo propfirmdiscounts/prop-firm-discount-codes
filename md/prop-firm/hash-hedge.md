@@ -42,24 +42,24 @@ Compare every Hash Hedge challenge side by side — regular and discounted check
 
 The pricing table covers 16 account options across Perps and Stocks markets. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Perps | 1-Stage | $5K | $99 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
-| Perps | 1-Stage | $10K | $159 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
-| Perps | 1-Stage | $25K | $349 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
-| Perps | 1-Stage | $50K | $599 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
-| Perps | 1-Stage | $100K | $999 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
-| Perps | 2-Stage | $5K | $79 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Perps | 2-Stage | $10K | $99 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Perps | 2-Stage | $25K | $249 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Perps | 2-Stage | $50K | $499 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Perps | 2-Stage | $100K | $799 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Perps | 2-Stage | $200K | $1,393 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Stocks | 2-Stage | $5K | $79 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Stocks | 2-Stage | $10K | $99 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Stocks | 2-Stage | $25K | $249 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Stocks | 2-Stage | $50K | $499 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
-| Stocks | 2-Stage | $100K | $799 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Perps | 1-Stage | $5K | USD | $99 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
+| Perps | 1-Stage | $10K | USD | $159 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
+| Perps | 1-Stage | $25K | USD | $349 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
+| Perps | 1-Stage | $50K | USD | $599 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
+| Perps | 1-Stage | $100K | USD | $999 | - | - | No code required — discount via link | 1-Stage Evaluation · One-Time Payment |
+| Perps | 2-Stage | $5K | USD | $79 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Perps | 2-Stage | $10K | USD | $99 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Perps | 2-Stage | $25K | USD | $249 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Perps | 2-Stage | $50K | USD | $499 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Perps | 2-Stage | $100K | USD | $799 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Perps | 2-Stage | $200K | USD | $1,393 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Stocks | 2-Stage | $5K | USD | $79 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Stocks | 2-Stage | $10K | USD | $99 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Stocks | 2-Stage | $25K | USD | $249 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Stocks | 2-Stage | $50K | USD | $499 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
+| Stocks | 2-Stage | $100K | USD | $799 | - | - | No code required — discount via link | 2-Stage Evaluation · One-Time Payment |
 
 ### Hash Hedge evaluation rules by program
 

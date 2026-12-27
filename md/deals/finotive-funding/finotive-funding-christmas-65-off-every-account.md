@@ -20,7 +20,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 65% off deal (Instant Funding - Standard)
 
-| Account Size | Regular Fee | Est. Deal Price (-65%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-65%) | Code |
 |---|---|---|---|
 | $10K | $500 | **$175** | Show Code on Deal Page |
 | $25K | $1,100 | **$385** | Show Code on Deal Page |

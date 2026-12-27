@@ -42,42 +42,50 @@ Compare every XLTRADE challenge side by side — regular and discounted checkout
 
 The pricing table covers 19 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| LITE | $25K | $150 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| LITE | $50K | $320 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| LITE | $100K | $790 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| LITE | $200K | $1,350 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| PRO | $500K | $1,665 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| PRO | $1M | $3,168 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| INSTANT | $10K | $490 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| INSTANT | $20K | $750 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| INSTANT | $50K | $1,490 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| INSTANT | $100K | $2,795 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
-| INSTANT PRIME | $20K | $1,000 | - | - | No code required — discount via link | No Activation Fee · No set-up fee; own deposit topped up x20 |
-| INSTANT PRIME | $50K | $2,500 | - | - | No code required — discount via link | No Activation Fee · No set-up fee; own deposit topped up x20 |
-| INSTANT PRIME | $100K | $5,000 | - | - | No code required — discount via link | No Activation Fee · No set-up fee; own deposit topped up x20 |
-| XL ALPHA | $50K | $10,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
-| XL ALPHA | $100K | $20,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
-| XL ALPHA | $250K | $50,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
-| XL ALPHA | $500K | $100,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
-| XL ALPHA | $750K | $150,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
-| XL ALPHA | $1M | $200,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| LITE | $25K | USD | $150 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| LITE | $50K | USD | $320 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| LITE | $100K | USD | $790 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| LITE | $200K | USD | $1,350 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| PRO | $500K | USD | $1,665 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| PRO | $1M | USD | $3,168 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| INSTANT | $10K | USD | $490 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| INSTANT | $20K | USD | $750 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| INSTANT | $50K | USD | $1,490 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| INSTANT | $100K | USD | $2,795 | - | - | No code required — discount via link | One-Time Payment · No Activation Fee |
+| INSTANT PRIME | $20K | USD | $1,000 | - | - | No code required — discount via link | No Activation Fee · No set-up fee; own deposit topped up x20 |
+| INSTANT PRIME | $50K | USD | $2,500 | - | - | No code required — discount via link | No Activation Fee · No set-up fee; own deposit topped up x20 |
+| INSTANT PRIME | $100K | USD | $5,000 | - | - | No code required — discount via link | No Activation Fee · No set-up fee; own deposit topped up x20 |
+| XL ALPHA | $50K | USD | $10,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
+| XL ALPHA | $100K | USD | $20,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
+| XL ALPHA | $250K | USD | $50,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
+| XL ALPHA | $500K | USD | $100,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
+| XL ALPHA | $750K | USD | $150,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
+| XL ALPHA | $1M | USD | $200,000 | - | - | No code required — discount via link | 20% security deposit; one-time administration fee of 1.5% of account size deducted from deposit |
 
 ### XLTRADE evaluation rules by program
 
 - **LITE (e.g. $25K)**
-  - Challenge Rules: Profit Target: 10% · Max Drawdown: 15% · Min Trading Days: None · Consistency: 25% · Leverage: 1:500
-  - Performance Rules: Max Drawdown: 15% · Consistency: 25% · Profit Split: 90% · First Payout: Weekly
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% weekly · Max Drawdown: 15% (Static) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: 30 days · Eval Consistency: Yes (25% max/day) · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Setup fee non-refundable (exception if positive after first funded month)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $200,000 ($25K-$200K initial; 25% top-up every 3 months) · Scaling Plan: 25% top-up every 3 months · First Payout Wait: 7 days · Payout Cycle: Weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **PRO (e.g. $500K)**
-  - Challenge Rules: Profit Target: 10% · Max Drawdown: 15% · Min Trading Days: None · Consistency: 25% · Leverage: 1:500
-  - Performance Rules: Max Drawdown: 15% · Consistency: 25% · Profit Split: 90% · First Payout: Weekly
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% weekly · Max Drawdown: 15% (Static) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: 30 days · Eval Consistency: Yes (25% max/day) · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Setup fee non-refundable (exception if positive after first funded month)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $3,000,000 ($500K-$1M initial, up to $3M after scaling) · Scaling Plan: Scale $500K to $1.5M / $1M to $3M; 25% top-up every 3 months · First Payout Wait: 7 days · Payout Cycle: Weekly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **INSTANT (e.g. $10K)**
-  - Performance Rules: Profit Target: None · Max Drawdown: 15% · Consistency: 25% · Profit Split: 100% · First Payout: Monthly · Leverage: 1:500
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 5% weekly · Max Drawdown: 15% (Static) · Profit Split: 100% · Min Trading Days: 0 (None) · Time Limit: 30 days · Eval Consistency: Yes (25% max/day) · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (Setup fee non-refundable (exception if positive after first funded month)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $100,000 ($10K-$100K initial; 25% top-up every 3 months) · Scaling Plan: 25% top-up every 3 months · First Payout Wait: 30 days · Payout Cycle: 30 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **INSTANT PRIME (e.g. $20K)**
-  - Performance Rules: Profit Target: None · Max Drawdown: 15% · Consistency: 50% · Profit Split: 100% · First Payout: Monthly · Leverage: 1:500
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 5% weekly · Max Drawdown: 15% (Static) · Profit Split: 100% · Min Trading Days: 0 (None) · Time Limit: 30 days · Eval Consistency: Yes (25% max/day) · Max Leverage: 1:500 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $100,000 ($20K-$100K initial (x20 own deposit); 25% top-up every 3 months) · Scaling Plan: 25% top-up every 3 months · First Payout Wait: 30 days · Payout Cycle: 30 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **XL ALPHA (e.g. $50K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: 20% (Static) · Min Trading Days: None · Consistency: None · First Payout: Anytime · Leverage: 1:500
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 20% (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: 180 days initial term · Eval Consistency: No · Max Leverage: 1:500 · Activation Fee: $750 (one-time) · Reset Policy: Not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $5,000,000 ($50K-$5M; unlimited accounts subject to review) · Scaling Plan: Additional security deposits increase account size accordingly · First Payout Wait: 15 days · Payout Cycle: 15 days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## XLTRADE active promotions & deal ledger
 

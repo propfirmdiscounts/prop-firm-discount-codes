@@ -54,63 +54,68 @@ Compare every FundingPips challenge side by side — regular and discounted chec
 
 The pricing table covers 29 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Zero | $5K | $60 | $46.80 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
-| Zero | $10K | $88 | $68.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
-| Zero | $25K | $188 | $146.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
-| Zero | $50K | $244 | $190.32 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
-| Zero | $100K | $444 | $346.32 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
-| Zero | $200K | $888 | $692.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
-| 1 Step Flex | $5K | $74 | $57.72 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
-| 1 Step Flex | $10K | $111 | $86.58 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
-| 1 Step Flex | $25K | $255 | $198.90 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
-| 1 Step Flex | $50K | $353 | $275.34 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
-| 1 Step Flex | $100K | $666 | $519.48 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
-| 1 Step Labs001 | $100K | $99 | $77.22 | 22% off | No code required — discount via link | Daily reward cycle at 85% split. |
-| 2 Step Standard | $5K | $39 | $30.42 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
-| 2 Step Standard | $10K | $72 | $56.16 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
-| 2 Step Standard | $25K | $195 | $152.10 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
-| 2 Step Standard | $50K | $349 | $272.22 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
-| 2 Step Standard | $100K | $652 | $508.56 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
-| 2 Step Pro | $5K | $29 | $22.62 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
-| 2 Step Pro | $10K | $55 | $42.90 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
-| 2 Step Pro | $25K | $145 | $113.10 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
-| 2 Step Pro | $50K | $249 | $194.22 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
-| 2 Step Pro | $100K | $466 | $363.48 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
-| 2 Step Pro | $200K | $919 | $716.82 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
-| 2 Step Flex | $5K | $35 | $27.30 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
-| 2 Step Flex | $10K | $64 | $49.92 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
-| 2 Step Flex | $25K | $175 | $136.50 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
-| 2 Step Flex | $50K | $299 | $233.22 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
-| 2 Step Flex | $100K | $555 | $432.90 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
-| 1 Step Infinity | $25K | $99 | $77.22 | 22% off | No code required — discount via link | Labs EXP 003 Batch 2. Limited experiment; not shown in the official price table. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Zero | $5K | USD | $60 | $46.80 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $10K | USD | $88 | $68.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $25K | USD | $188 | $146.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $50K | USD | $244 | $190.32 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $100K | USD | $444 | $346.32 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| Zero | $200K | USD | $888 | $692.64 | 22% off | No code required — discount via link | Payout conditions: 15% consistency (best day), 3 profitable days ≥0.5% net per reward cycle; biweekly reward at 95% split. |
+| 1 Step Flex | $5K | USD | $74 | $57.72 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $10K | USD | $111 | $86.58 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $25K | USD | $255 | $198.90 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $50K | USD | $353 | $275.34 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Flex | $100K | USD | $666 | $519.48 | 22% off | No code required — discount via link | 3% Daily Loss variant. Biweekly reward at 80% split; on-demand reward at 100% split. |
+| 1 Step Labs001 | $100K | USD | $99 | $77.22 | 22% off | No code required — discount via link | Daily reward cycle at 85% split. |
+| 2 Step Standard | $5K | USD | $39 | $30.42 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $10K | USD | $72 | $56.16 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $25K | USD | $195 | $152.10 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $50K | USD | $349 | $272.22 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Standard | $100K | USD | $652 | $508.56 | 22% off | No code required — discount via link | 5% Daily Loss (all phases), Bi-weekly 80% variant; on-demand reward at 100% split. |
+| 2 Step Pro | $5K | USD | $29 | $22.62 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $10K | USD | $55 | $42.90 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $25K | USD | $145 | $113.10 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $50K | USD | $249 | $194.22 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $100K | USD | $466 | $363.48 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Pro | $200K | USD | $919 | $716.82 | 22% off | No code required — discount via link | Weekly reward at 80% split; on-demand reward at 100% split. |
+| 2 Step Flex | $5K | USD | $35 | $27.30 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $10K | USD | $64 | $49.92 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $25K | USD | $175 | $136.50 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $50K | USD | $299 | $233.22 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 2 Step Flex | $100K | USD | $555 | $432.90 | 22% off | No code required — discount via link | Bi-weekly 80% variant; 95% split variant with profitable days and on-demand reward at 100% split also shown. |
+| 1 Step Infinity | $25K | USD | $99 | $77.22 | 22% off | No code required — discount via link | Labs EXP 003 Batch 2. Limited experiment; not shown in the official price table. |
 
 ### FundingPips evaluation rules by program
 
 - **Zero (e.g. $5K)**
-  - Performance Rules: Consistency: 15% (best day ≤15% of total profit) · Daily Drawdown: 3% · Max Drawdown: 5% (trailing, equity) · Min Trading Days: 3 profitable days (≥0.5% net each) per reward cycle · Profit Split: 95% · First Payout: On demand at 1% profit (after conditions) · Leverage: FX 1:50, Metals 1:10, Energies 1:10, Indices 1:10, Crypto 1:2
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (Trailing) · Profit Split: 95% · Min Trading Days: 7 days · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) — Best day; 3 profitable days ≥0.5% net per reward cycle · Max Leverage: Not Published · Reset Policy: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 7 days · Payout Cycle: Bi-weekly — 95% split · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1 Step Flex (e.g. $5K)**
-  - Challenge Rules: Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 12% (static) · Min Trading Days: 0 days · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Performance Rules: Consistency: None (35% for 100% on-demand) · Daily Drawdown: 3% · Max Drawdown: 12% (static) · Min Trading Days: 0 days (7 profitable days ≥0.5% for 100% on-demand) · Profit Split: 80% bi-weekly; 100% on demand · First Payout: 14 days (bi-weekly); on demand (100%) · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: 3% · Max Drawdown: 12% (static) (Static) · Profit Split: 80% bi-weekly; 100% on demand · Min Trading Days: 0 days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Reset Policy: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Bi-weekly / On-demand — 80% biweekly; 100% on-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1 Step Labs001 (e.g. $100K)**
-  - Challenge Rules: Consistency: None · Profit Target: 5% · Daily Drawdown: 1% · Max Drawdown: 3% (trailing, end-of-day) · Min Trading Days: 0 days · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Performance Rules: Consistency: None · Payout Cap: $1,000 per request · Daily Drawdown: 1% · Max Drawdown: 3% (trailing, end-of-day) · Min Trading Days: 0 days · Profit Split: 85% · First Payout: Daily (after 3% profit unlock) · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 5% · Daily Drawdown: 1% · Max Drawdown: 3% (trailing, end-of-day) (Trailing) · Profit Split: 85% · Min Trading Days: 0 days · Time Limit: Unlimited · Max Leverage: Not Published · Reset Policy: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Daily — 85% split · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Step Standard (e.g. $5K)**
-  - Phase 1: Consistency: None · Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Phase 2: Consistency: None · Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Performance Rules: Consistency: None (35% for 100% on-demand) · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 0 days (7 profitable days ≥0.5% for 100% on-demand) · Profit Split: 80% · First Payout: 14 days (bi-weekly) · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Max Leverage: Not Published · Reset Policy: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Bi-weekly / On-demand — 80% bi-weekly; 100% on-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Step Pro (e.g. $5K)**
-  - Phase 1: Consistency: None · Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (static) · Min Trading Days: 0 days · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Phase 2: Consistency: None · Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (static) · Min Trading Days: 0 days · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Performance Rules: Consistency: None (35% for 100% on-demand) · Daily Drawdown: 3% · Max Drawdown: 6% (static) · Min Trading Days: 0 days (7 profitable days ≥0.5% for 100% on-demand) · Profit Split: 80% · First Payout: 7 days (weekly) · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 6% · Daily Drawdown: 3% · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: 0 days · Time Limit: Unlimited · Max Leverage: Not Published · Reset Policy: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Weekly / On-demand — 80% weekly; 100% on-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Step Flex (e.g. $5K)**
-  - Phase 1: Consistency: None · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 12% (static) · Min Trading Days: 1 day · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Phase 2: Consistency: None · Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 12% (static) · Min Trading Days: 1 day · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
-  - Performance Rules: Consistency: None (15% for 95% bi-weekly; 35% for 100% on-demand) · Daily Drawdown: 4% · Max Drawdown: 12% (static) · Min Trading Days: 0 days (3 profitable days ≥0.5% for 95%; 7 for 100% on-demand) · Profit Split: 80% · First Payout: 14 days (bi-weekly) · Leverage: FX 1:100, Metals 1:30, Energies 1:10, Indices 1:20, Crypto 1:2
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 8% · Daily Drawdown: 4% · Max Drawdown: 12% (static) (Static) · Profit Split: 80% · Min Trading Days: 1 day · Time Limit: Unlimited · Max Leverage: Not Published · Reset Policy: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Bi-weekly / On-demand — 80% bi-weekly; 95% variant; 100% on-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1 Step Infinity (e.g. $25K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: 1% (static) · Max Drawdown: 3% (static) · Min Trading Days: None (no minimum profitable days)
-  - Performance Rules: Daily Drawdown: 1% (static) · Max Drawdown: 3% (static) · Profit Split: 80% · First Payout: Daily (unlimited daily payouts)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 1% (static) · Max Drawdown: 3% (static) (Static) · Profit Split: 80% · Min Trading Days: None (no minimum profitable days) · Time Limit: Not Published · Max Leverage: Not Published · Reset Policy: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published (Not Published) · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## FundingPips active promotions & deal ledger
 

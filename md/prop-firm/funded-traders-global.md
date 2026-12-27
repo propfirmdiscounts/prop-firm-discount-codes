@@ -42,44 +42,44 @@ Compare every Funded Traders Global challenge side by side — regular and disco
 
 The pricing table covers 21 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step Challenge | $5K | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 1-Step Challenge | $10K | $100 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 1-Step Challenge | $25K | $250 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 1-Step Challenge | $50K | $449 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 1-Step Challenge | $100K | $749 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 1-Step Challenge | $250K | $1,875 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 1-Step Challenge | $500K | $3,749 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 2-Step Challenge | $5K | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 2-Step Challenge | $10K | $110 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 2-Step Challenge | $25K | $250 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 2-Step Challenge | $50K | $345 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 2-Step Challenge | $100K | $525 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 2-Step Challenge | $250K | $1,225 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 2-Step Challenge | $500K | $2,400 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 3-Step Challenge | $5K | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 3-Step Challenge | $10K | $85 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 3-Step Challenge | $25K | $175 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 3-Step Challenge | $50K | $245 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 3-Step Challenge | $100K | $375 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 3-Step Challenge | $250K | $875 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
-| 3-Step Challenge | $500K | $1,750 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Step Challenge | $5K | USD | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $10K | USD | $100 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $25K | USD | $250 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $50K | USD | $449 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $100K | USD | $749 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $250K | USD | $1,875 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 1-Step Challenge | $500K | USD | $3,749 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $5K | USD | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $10K | USD | $110 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $25K | USD | $250 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $50K | USD | $345 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $100K | USD | $525 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $250K | USD | $1,225 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 2-Step Challenge | $500K | USD | $2,400 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $5K | USD | $60 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $10K | USD | $85 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $25K | USD | $175 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $50K | USD | $245 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $100K | USD | $375 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $250K | USD | $875 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
+| 3-Step Challenge | $500K | USD | $1,750 | - | - | No code required — discount via link | Standard 75% gains share; 90% upgrade excluded |
 
 ### Funded Traders Global evaluation rules by program
 
 - **1-Step Challenge (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (trailing) · Min Trading Days: None · Leverage: 1:20
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 6% (trailing) · Min Trading Days: None · Profit Split: 75% · First Payout: On demand · Leverage: 1:20
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 6% (Trailing) · Profit Split: 75% · Min Trading Days: None (0 days) · Time Limit: None · Eval Consistency: No · Max Leverage: 1:20
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Unlimited funded accounts; up to $500,000 in starting capital) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **2-Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 8% (non-trailing) · Min Trading Days: None · Leverage: 1:30
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (non-trailing) · Min Trading Days: None · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (non-trailing) · Min Trading Days: None · Profit Split: 75% · First Payout: On demand · Leverage: 1:30
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Profit Split: 75% · Min Trading Days: None (0 days) · Time Limit: None · Eval Consistency: No · Max Leverage: 1:30
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Unlimited funded accounts; up to $500,000 in starting capital) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **3-Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Leverage: 1:20
-  - Phase 2: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Leverage: 1:20
-  - Phase 3: Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Leverage: 1:20
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 5% (non-trailing) · Min Trading Days: None · Profit Split: 75% · First Payout: On demand · Leverage: 1:20
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 5% · Phase 3: 5% · Daily Drawdown: None · Max Drawdown: 5% (Static) · Profit Split: 75% · Min Trading Days: None (0 days) · Time Limit: None · Eval Consistency: No · Max Leverage: 1:20
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Unlimited funded accounts; up to $500,000 in starting capital) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Funded Traders Global active promotions & deal ledger
 

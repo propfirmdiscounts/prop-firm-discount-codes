@@ -49,31 +49,34 @@ The Trade The Pool discount code WWS4GW offers 10% off eligible accounts. Compar
 
 The pricing table covers 11 account options across the Stocks market. Prices shown include the discount applied using code WWS4GW. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Day Trade - Beginner (FLEX) | $5K | $59 | $53.10 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
-| Day Trade - Beginner (FLEX) | $25K | $120 | $108 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
-| Day Trade - Beginner (FLEX) | $50K | $285 | $256.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
-| Day Trade - Beginner (FLEX) | $100K | $545 | $490.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
-| Day Trade - Beginner (FLEX) | $200K | $1,475 | $1,327.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
-| Day Trade - Advanced (MAX) | $50K | $156 | $140.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. MAX variant. · MAX |
-| Day Trade - Advanced (MAX) | $100K | $266 | $239.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. MAX variant. · MAX |
-| Swing (FLEX) | $2K | $87 | $78.30 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
-| Swing (FLEX) | $10K | $420 | $378 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
-| Swing (FLEX) | $20K | $670 | $603 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
-| Swing (FLEX) | $40K | $1,240 | $1,116 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Day Trade - Beginner (FLEX) | $5K | USD | $59 | $53.10 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
+| Day Trade - Beginner (FLEX) | $25K | USD | $120 | $108 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
+| Day Trade - Beginner (FLEX) | $50K | USD | $285 | $256.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
+| Day Trade - Beginner (FLEX) | $100K | USD | $545 | $490.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
+| Day Trade - Beginner (FLEX) | $200K | USD | $1,475 | $1,327.50 | 10% off | WWS4GW | Stocks day-trading evaluation, Beginner level. FLEX variant. · FLEX |
+| Day Trade - Advanced (MAX) | $50K | USD | $156 | $140.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. MAX variant. · MAX |
+| Day Trade - Advanced (MAX) | $100K | USD | $266 | $239.40 | 10% off | WWS4GW | Stocks day-trading evaluation, Advanced level. MAX variant. · MAX |
+| Swing (FLEX) | $2K | USD | $87 | $78.30 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
+| Swing (FLEX) | $10K | USD | $420 | $378 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
+| Swing (FLEX) | $20K | USD | $670 | $603 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
+| Swing (FLEX) | $40K | USD | $1,240 | $1,116 | 10% off | WWS4GW | Stocks swing-trading evaluation. FLEX variant. · FLEX |
 
 ### Trade The Pool evaluation rules by program
 
 - **Day Trade - Beginner (FLEX) (e.g. $5K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: 2% (daily pause) · Max Drawdown: 4% · Min Trading Days: None (10 positions minimum)
-  - Performance: Consistency: 50% · Profit Split: 70% · First Payout: After 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 2% (daily pause) · Max Drawdown: 4% (Not Published) · Profit Split: 70% · Min Trading Days: None (10 positions minimum) · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) — Min. trade duration 30s; min. trade range 10 cents. · Max Leverage: Not Published · Max Contracts: Not Published · Market Data Fee: Free ($0)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days — 3 profitable days with min. 0.5% profit; 50% consistency. · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Conditional — Min. trade duration 30s; min. trade range 10 cents. · Hedging: Not Published · Martingale / Grid: Not Published
 - **Day Trade - Advanced (MAX) (e.g. $50K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: $1,250 (daily pause) · Max Drawdown: $2,000
-  - Performance: Consistency: 40% · Profit Split: 80% · First Payout: After 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: $1,250 (daily pause) · Max Drawdown: 4% (Not Published) · Profit Split: 80% · Min Trading Days: Not Published · Time Limit: Unlimited · Eval Consistency: No (Min. trade duration 30s; min. trade range 10 cents.) · Max Leverage: Not Published · Max Contracts: Not Published · Market Data Fee: Free ($0)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days — 40% consistency. · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Prohibited · Overnight Holding: Prohibited · Scalping: Conditional — Min. trade duration 30s; min. trade range 10 cents. · Hedging: Not Published · Martingale / Grid: Not Published
 - **Swing (FLEX) (e.g. $2K)**
-  - Challenge: Profit Target: 15% · Daily Drawdown: 3% (daily pause) · Max Drawdown: 7% · Min Trading Days: None (5 positions minimum)
-  - Performance: Consistency: 50% · Profit Split: 70% · First Payout: After 14 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 15% · Daily Drawdown: 3% (daily pause) · Max Drawdown: 7% (Not Published) · Profit Split: 70% · Min Trading Days: None (5 positions minimum) · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) — Min. trade duration 30s; min. trade range 10 cents. · Max Leverage: Not Published · Max Contracts: Not Published · Market Data Fee: Free ($0)
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: 14 days — 3 profitable days with min. 0.5% profit; 50% consistency. · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Min. trade duration 30s; min. trade range 10 cents. · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Trade The Pool active promotions & deal ledger
 

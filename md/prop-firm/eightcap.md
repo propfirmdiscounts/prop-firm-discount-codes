@@ -42,30 +42,31 @@ Compare every Eightcap challenge side by side — regular and discounted checkou
 
 The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| One Phase | $5K | $69 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| One Phase | $10K | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| One Phase | $25K | $259 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| One Phase | $50K | $429 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| One Phase | $100K | $659 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| One Phase | $200K | $1,299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Two Phase | $5K | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Two Phase | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Two Phase | $25K | $219 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Two Phase | $50K | $389 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Two Phase | $100K | $599 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Two Phase | $200K | $1,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| One Phase | $5K | USD | $69 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| One Phase | $10K | USD | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| One Phase | $25K | USD | $259 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| One Phase | $50K | USD | $429 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| One Phase | $100K | USD | $659 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| One Phase | $200K | USD | $1,299 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Two Phase | $5K | USD | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Two Phase | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Two Phase | $25K | USD | $219 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Two Phase | $50K | USD | $389 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Two Phase | $100K | USD | $599 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Two Phase | $200K | USD | $1,199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
 ### Eightcap evaluation rules by program
 
 - **One Phase (e.g. $100K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: 5 days · Consistency: 30% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 5% of initial balance · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (static) · Min Trading Days: None · Consistency: 30% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 5% of initial balance · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 8% (static) (Static) · Profit Split: 80% (up to 90%) · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Yes (30% max/day) — 30% profit distribution rule · Max Leverage: 1:100 · Activation Fee: Free ($0) · Reset Policy: Reset via Insurance add-on (assessment/qualification) or Insurance-Payout add-on (payout stage); add-on price not published · Monthly Fee: None (One-time fee) · Fee Refund Policy: Non-refundable (No refunds for challenge access fees (official FAQ)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $600,000 ($600k max capital) · Scaling Plan: Scale simulated capital up to $600k max capital (official Eightcap Challenges) · First Payout Wait: 14 days · Payout Cycle: 14 days — Add-ons: Earlier Payout 7 days or 3-Day Payout instead of 14 days · Payout Buffer: Not Published · Payout Cap: 5% of initial balance
+  - Trading Rules: News Trading: Conditional (±10m window) — No opening/closing/modifying trades 10 min before/after high-impact news · Expert Advisors (EAs): Conditional — EAs/indicators allowed; martingale, hedging, grid, tick, copy, arbitrage, gap trading prohibited · Copy Trading: Prohibited — Copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick trading prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 - **Two Phase (e.g. $5K)**
-  - Phase 1: Profit Target: 9% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Consistency: 50% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 10% of initial balance · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Consistency: 50% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 10% of initial balance · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% (static) · Min Trading Days: None · Consistency: 50% profit distribution · Profit Split: 80% (up to 90%) · First Payout: After 14 days · Payout Cap: 10% of initial balance · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 9% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (static) (Static) · Profit Split: 80% (up to 90%) · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) — 50% profit distribution rule · Max Leverage: 1:100 · Activation Fee: Free ($0) · Reset Policy: Reset via Insurance add-on (assessment/qualification stage); add-on price not published · Monthly Fee: None (One-time fee) · Fee Refund Policy: Non-refundable (No refunds for challenge access fees (official FAQ)) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $600,000 ($600k max capital) · Scaling Plan: Scale simulated capital up to $600k max capital (official Eightcap Challenges) · First Payout Wait: 14 days · Payout Cycle: 14 days — Add-ons: Earlier Payout 7 days or 3-Day Payout instead of 14 days · Payout Buffer: Not Published · Payout Cap: 5% of initial balance
+  - Trading Rules: News Trading: Conditional (±10m window) — No opening/closing/modifying trades 10 min before/after high-impact news · Expert Advisors (EAs): Conditional — EAs/indicators allowed; martingale, hedging, grid, tick, copy, arbitrage, gap trading prohibited · Copy Trading: Prohibited — Copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick trading prohibited · Hedging: Prohibited · Martingale / Grid: Prohibited
 
 ## Eightcap active promotions & deal ledger
 

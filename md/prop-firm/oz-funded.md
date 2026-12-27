@@ -42,24 +42,27 @@ Compare every Oz Funded challenge side by side — regular and discounted checko
 
 The pricing table covers 8 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Standard | $25K | $79 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $129 |
-| Standard | $50K | $149 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $139 |
-| Standard | $100K | $199 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $159 |
-| Standard | $150K | $239 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $189 |
-| Instant Funded | $25K | $209 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
-| Instant Funded | $50K | $349 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
-| Instant Funded | $100K | $669 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
-| Instant Funded | $150K | $899 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Standard | $25K | USD | $79 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $129 |
+| Standard | $50K | USD | $149 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $139 |
+| Standard | $100K | USD | $199 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $159 |
+| Standard | $150K | USD | $239 | - | - | No code required — discount via link | 1-Step Challenge. Activation fee after passing. · Activation fee: $189 |
+| Instant Funded | $25K | USD | $209 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
+| Instant Funded | $50K | USD | $349 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
+| Instant Funded | $100K | USD | $669 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
+| Instant Funded | $150K | USD | $899 | - | - | No code required — discount via link | Instant Funded account. Activation fee applies before funded credentials are issued (amount shown at activation; not published on official site). |
 
 ### Oz Funded evaluation rules by program
 
 - **Standard (e.g. $25K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: 4% intraday trailing · Min Trading Days: None
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 4% intraday trailing · Min Trading Days: 5 profitable days ($150/day) · Consistency: 50% · Profit Split: 90% · First Payout: 5 profitable days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: $1,000 (Intraday Trailing) · Profit Split: 85% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: Not Published · Activation Fee: $129 (one-time) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) — No single day >50% of total profit · Max Capital Allocation: $2,000,000 (Up to $2M after scaling) · Scaling Plan: +25% at 6% profit target (then +25% per 6% level); max $2M · First Payout Wait: 7 days · Payout Cycle: Weekly — After 5 qualifying days (min $100 profit/day); 85% split · Payout Buffer: $26,100 balance · Payout Cap: $2,500-$7,000 (max 6 payouts)
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 - **Instant Funded (e.g. $25K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5%
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (Intraday Trailing) · Profit Split: 85% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Max Leverage: Not Published
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) — No single day >25% of total profit · Max Capital Allocation: $2,000,000 (Up to $2M after scaling) · Scaling Plan: +25% at 4% profit target (Almost Instant); max $2M · First Payout Wait: 7 days · Payout Cycle: Weekly — After 5 qualifying days (min $100 profit/day); 85% split · Payout Buffer: Safety net balance $26,100 / $52,100 / $103,100 / $154,100 (25K/50K/100K/150K) · Payout Cap: Max 6 payouts; per-payout caps $2,500-$20,000 by size & payout #
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Prohibited · Copy Trading: Prohibited · Weekend Holding: Prohibited · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Prohibited · Martingale / Grid: Not Published
 
 ## Oz Funded active promotions & deal ledger
 

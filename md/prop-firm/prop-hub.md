@@ -42,12 +42,12 @@ Compare every Prop Hub challenge side by side — regular and discounted checkou
 
 The pricing table covers 4 account options across the Predictions market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Challenge | $1K | $30 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
-| Challenge | $10K | $125 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
-| Challenge | $25K | $300 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
-| Challenge | $50K | $500 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Challenge | $1K | USD | $30 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
+| Challenge | $10K | USD | $125 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
+| Challenge | $25K | USD | $300 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
+| Challenge | $50K | USD | $500 | - | - | No code required — discount via link | Polymarket prediction challenge · Default variant: standard Challenge (only variant published) · One-time fee · Pay-after-you-pass option available · Default variant: standard Challenge |
 
 ### Prop Hub evaluation rules by program
 

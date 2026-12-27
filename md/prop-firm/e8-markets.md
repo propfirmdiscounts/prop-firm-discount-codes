@@ -56,92 +56,101 @@ The E8 Markets discount code PFDC offers up to 53% off eligible accounts. Compar
 
 The pricing table covers 54 account options across Forex/CFD, Perps and Futures markets. Prices shown include the discount applied using code PFDC. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | E8 One | $5K | $48 | $33.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 One | $10K | $88 | $61.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 One | $25K | $188 | $131.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 One | $50K | $288 | $201.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 One | $100K | $488 | $341.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 One | $200K | $798 | $558.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 One | $400K | $1,598 | $1,118.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 One | $500K | $1,998 | $1,398.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $5K | $28 | $19.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $10K | $59 | $41.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $25K | $138 | $96.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $50K | $218 | $152.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $100K | $468 | $327.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $200K | $949 | $664.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $400K | $1,999 | $1,399.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Pro | $500K | $2,469 | $1,728.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Classic | $2K | $29 | $24.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Classic | $5K | $59 | $50.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Classic | $10K | $119 | $101.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Classic | $25K | $229 | $194.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Forex/CFD | E8 Classic | $50K | $449 | $381.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $5K | $48 | $24 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $10K | $88 | $44 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $25K | $188 | $94 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $50K | $288 | $144 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $100K | $488 | $244 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $200K | $798 | $399 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $400K | $1,598 | $799 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 One | $500K | $1,998 | $999 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $5K | $28 | $14 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $10K | $59 | $29.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $25K | $138 | $69 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $50K | $218 | $109 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $100K | $468 | $234 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $200K | $949 | $474.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $400K | $1,999 | $999.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Pro | $500K | $2,469 | $1,234.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Classic | $2K | $29 | $24.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Classic | $5K | $59 | $50.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Classic | $10K | $119 | $101.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Classic | $25K | $229 | $194.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Perps | E8 Classic | $50K | $449 | $381.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
-| Futures | E8 Signature | $25K | $120 | $90 | 25% off | PFDC | 80% payout option |
-| Futures | E8 Signature | $50K | $170 | $127.50 | 25% off | PFDC | 80% payout option |
-| Futures | E8 Signature | $100K | $280 | $210 | 25% off | PFDC | 80% payout option |
-| Futures | E8 Signature | $150K | $450 | $337.50 | 25% off | PFDC | 80% payout option |
-| Futures | E8 Zero MAX | $25K | $228 | $148.20 | 35% off | PFDC | 80% payout option |
-| Futures | E8 Zero MAX | $50K | $328 | $213.20 | 35% off | PFDC | 80% payout option |
-| Futures | E8 Zero MAX | $100K | $588 | $382.20 | 35% off | PFDC | 80% payout option |
-| Futures | E8 Zero MAX | $200K | $1,088 | $707.20 | 35% off | PFDC | 80% payout option |
-| Futures | E8 Zero Starter | $25K | $128 | $83.20 | 35% off | PFDC | 80% payout option |
-| Futures | E8 Zero Starter | $50K | $218 | $141.70 | 35% off | PFDC | 80% payout option |
-| Futures | E8 Zero Starter | $100K | $338 | $219.70 | 35% off | PFDC | 80% payout option |
-| Futures | E8 Zero Starter | $150K | $438 | $284.70 | 35% off | PFDC | 80% payout option |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | E8 One | $5K | USD | $48 | $33.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $10K | USD | $88 | $61.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $25K | USD | $188 | $131.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $50K | USD | $288 | $201.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $100K | USD | $488 | $341.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $200K | USD | $798 | $558.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $400K | USD | $1,598 | $1,118.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 One | $500K | USD | $1,998 | $1,398.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $5K | USD | $28 | $19.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $10K | USD | $59 | $41.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $25K | USD | $138 | $96.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $50K | USD | $218 | $152.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $100K | USD | $468 | $327.60 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $200K | USD | $949 | $664.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $400K | USD | $1,999 | $1,399.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Pro | $500K | USD | $2,469 | $1,728.30 | 30% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $2K | USD | $29 | $24.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $5K | USD | $59 | $50.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $10K | USD | $119 | $101.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $25K | USD | $229 | $194.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Forex/CFD | E8 Classic | $50K | USD | $449 | $381.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $5K | USD | $48 | $24 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $10K | USD | $88 | $44 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $25K | USD | $188 | $94 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $50K | USD | $288 | $144 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $100K | USD | $488 | $244 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $200K | USD | $798 | $399 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $400K | USD | $1,598 | $799 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 One | $500K | USD | $1,998 | $999 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $5K | USD | $28 | $14 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $10K | USD | $59 | $29.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $25K | USD | $138 | $69 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $50K | USD | $218 | $109 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $100K | USD | $468 | $234 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $200K | USD | $949 | $474.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $400K | USD | $1,999 | $999.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Pro | $500K | USD | $2,469 | $1,234.50 | 50% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $2K | USD | $29 | $24.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $5K | USD | $59 | $50.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $10K | USD | $119 | $101.15 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $25K | USD | $229 | $194.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Perps | E8 Classic | $50K | USD | $449 | $381.65 | 15% off | PFDC | Official default preset · Final price may vary with custom settings at checkout |
+| Futures | E8 Signature | $25K | USD | $120 | $90 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Signature | $50K | USD | $170 | $127.50 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Signature | $100K | USD | $280 | $210 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Signature | $150K | USD | $450 | $337.50 | 25% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $25K | USD | $228 | $148.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $50K | USD | $328 | $213.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $100K | USD | $588 | $382.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero MAX | $200K | USD | $1,088 | $707.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $25K | USD | $128 | $83.20 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $50K | USD | $218 | $141.70 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $100K | USD | $338 | $219.70 | 35% off | PFDC | 80% payout option |
+| Futures | E8 Zero Starter | $150K | USD | $438 | $284.70 | 35% off | PFDC | 80% payout option |
 
 ### E8 Markets evaluation rules by program
 
 - **Forex/CFD — E8 One (e.g. $100K)**
-  - Challenge Rules: Profit Target: $9000 · Max Drawdown: $6000 · Daily Drawdown: $4000 · Drawdown Type: Dynamic
-  - Performance Rules: Max Drawdown: $6000 · Daily Drawdown: $4000 · Drawdown Type: Dynamic · Consistency Rule: 40% · Profit Split: 80% · First Payout: After 3 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 4% (Trailing) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) — 40% best-day for payout-on-demand eligibility · Max Capital Allocation: $500,000 (Per market (Classic Markets / Perpetuals separate)) · Scaling Plan: Not Published · First Payout Wait: 3 days · Payout Cycle: On-demand — After 3 profitable days (+0.5%/day); 40% best-day rule; min payout $100 · Payout Buffer: Buffer required (amount Not Published) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Funded: no trades +/-5min high-impact news; profits excluded · Expert Advisors (EAs): Conditional — Own strategy only; shared EA prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Forex/CFD — E8 Pro (e.g. $100K)**
-  - Challenge Rules: Profit Target: $6000 · Max Drawdown: $6000 · Daily Drawdown: $2,500 · Drawdown Type: Static · Daily Profit Cap: $2000
-  - Performance Rules: Max Drawdown: $6000 · Daily Drawdown: $2,500 · Drawdown Type: Static · Daily Profit Cap: $2000 · Profit Split: 80% · First Payout: Daily
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 2.5% · Max Drawdown: 8% (Static) · Profit Split: 90% · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Per market (Classic Markets / Perpetuals separate)) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily payouts; minimum 1% (min payout $100) · Payout Buffer: None ($0) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed — Allowed unrestricted, incl. funded · Expert Advisors (EAs): Conditional — Own strategy only; shared EA prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Forex/CFD — E8 Classic (e.g. $2K)**
-  - Challenge Rules: Drawdown Type: Static · Profit Target: $160 · Daily Drawdown: $40 · Max Drawdown: $80 · Min Trading Days: None · Profit Split: 80% · First Payout: Daily
-  - Performance Rules: Max Drawdown: $80 · Daily Drawdown: $40 · Profit Split: 80% · First Payout: Daily
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $160 · Daily Drawdown: $40 · Max Drawdown: $80 (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 (Classic max allocation per market) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily payouts; minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Funded: profits within +/-5min high-impact news excluded · Expert Advisors (EAs): Conditional — Own strategy only; shared EA prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Perps — E8 One (e.g. $100K)**
-  - Challenge Rules: Profit Target: $9000 · Max Drawdown: $6000 · Daily Drawdown: $4000 · Drawdown Type: Dynamic
-  - Performance Rules: Max Drawdown: $6000 · Daily Drawdown: $4000 · Drawdown Type: Dynamic · Consistency Rule: 40% · Profit Split: 80% · First Payout: After 3 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% · Max Drawdown: 4% (Trailing) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) — 40% best-day for payout-on-demand eligibility · Max Capital Allocation: $500,000 (Per market (Classic Markets / Perpetuals separate)) · Scaling Plan: Not Published · First Payout Wait: 3 days · Payout Cycle: On-demand — After 3 profitable days (+0.5%/day); 40% best-day rule; min payout $100 · Payout Buffer: Buffer required (amount Not Published) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Funded: no trades +/-5min high-impact news; profits excluded · Expert Advisors (EAs): Conditional — Own strategy only; shared EA prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Perps — E8 Pro (e.g. $100K)**
-  - Challenge Rules: Profit Target: $6000 · Max Drawdown: $6000 · Daily Drawdown: $2,500 · Drawdown Type: Static · Daily Profit Cap: $2000
-  - Performance Rules: Max Drawdown: $6000 · Daily Drawdown: $2,500 · Drawdown Type: Static · Daily Profit Cap: $2000 · Profit Split: 80% · First Payout: Daily
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 2.5% · Max Drawdown: 8% (Static) · Profit Split: 90% · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 (Per market (Classic Markets / Perpetuals separate)) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily payouts; minimum 1% (min payout $100) · Payout Buffer: None ($0) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed — Allowed unrestricted, incl. funded · Expert Advisors (EAs): Conditional — Own strategy only; shared EA prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Perps — E8 Classic (e.g. $2K)**
-  - Challenge Rules: Drawdown Type: Static · Profit Target: $160 · Daily Drawdown: $40 · Max Drawdown: $80 · Min Trading Days: None · Profit Split: 80% · First Payout: Daily
-  - Performance Rules: Max Drawdown: $80 · Daily Drawdown: $40 · Profit Split: 80% · First Payout: Daily
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $160 · Daily Drawdown: $40 · Max Drawdown: $80 (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 (Classic max allocation per market) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily payouts; minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±5m window) — Funded: profits within +/-5min high-impact news excluded · Expert Advisors (EAs): Conditional — Own strategy only; shared EA prohibited · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Futures — E8 Signature (e.g. $100K)**
-  - Challenge Rules: Profit Target: $6,000 · Max Drawdown: $3000 · Drawdown Type: End of Day
-  - Performance Rules: Max Drawdown: $3000 · Daily Pause (soft): $2,000 · Drawdown Type: End of Day · Consistency Rule: 35% · Profit Split: 80% · Payout Cap: $2500 · First Payout: After 3 days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $6,000 · Daily Drawdown: None · Max Drawdown: $3,000 (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: No · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing locks at start +$100; Daily Pause 2% in Performance) · Funded Consistency: Yes (35% max/day) — 35% best-day rule for payout eligibility · Max Capital Allocation: $450,000 (Max 3 Performance accounts (Futures combined)) · Scaling Plan: Not Published · First Payout Wait: 3 days · Payout Cycle: On-demand — 5 profitable days between payouts; cap rises 3rd payout (max 4 payouts); min $100 · Payout Buffer: $3,000 · Payout Cap: $2,000
+  - Trading Rules: News Trading: Allowed — Allowed, no restriction window · Expert Advisors (EAs): Not Published · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Flat by Fri 3:55pm CT · Overnight Holding: Prohibited — Flat by 3:55pm CT daily · Scalping: Conditional — Tick scalping restricted: 50%+ profits from trades held >=10s · Hedging: Conditional — Cross-account/user hedging prohibited · Martingale / Grid: Not Published
 - **Futures — E8 Zero MAX (e.g. $100K)**
-  - Challenge Rules: Profit Target: $6500 · Max Drawdown: $3000 · Drawdown Type: End of Day · Consistency Rule: 40%
-  - Performance Rules: Max Drawdown: $3000 · Drawdown Type: End of Day · First Payout: Daily · Profit Split: 80%
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $6,500 · Daily Drawdown: None · Max Drawdown: $3,000 (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) — 40% best-day rule in challenge · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing; locks at starting balance +$100 after threshold) · Funded Consistency: No (No consistency in funded; 40% best-day in challenge only) · Max Capital Allocation: $750,000 (Max 3 Performance accounts (Futures combined)) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily payouts; min $100; max 4 payouts/account · Payout Buffer: Leave buffer above starting balance · Payout Cap: $5,000
+  - Trading Rules: News Trading: Allowed — Allowed, no restriction window · Expert Advisors (EAs): Not Published · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Flat by Fri 3:55pm CT · Overnight Holding: Prohibited — Flat by 3:55pm CT daily · Scalping: Conditional — Tick scalping restricted: 50%+ profits from trades held >=10s · Hedging: Conditional — Cross-account/user hedging prohibited · Martingale / Grid: Not Published
 - **Futures — E8 Zero Starter (e.g. $100K)**
-  - Challenge Rules: Profit Target: $6500 · Max Drawdown: $3000 · Drawdown Type: End of Day · Consistency Rule: 40%
-  - Performance Rules: Max Drawdown: $3000 · Drawdown Type: End of Day · Profit Split: 80% · First Payout: Daily
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $6,500 · Daily Drawdown: None · Max Drawdown: $3,000 (End-of-Day (EOD)) · Profit Split: 80% · Min Trading Days: 0 (None) · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Activation Fee: Free ($0) · Reset Policy: 10% off repurchase of same size/settings within 7 days after failure · Fee Refund Policy: Non-refundable (No fee refund with payout; cancellation refund only before first trade / within 14 days if no trades) · No Activation Fee: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing; locks at starting balance +$100 after threshold) · Funded Consistency: No (No consistency in funded; 40% best-day in challenge only) · Max Capital Allocation: $450,000 (Max 3 Performance accounts (Futures combined)) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Daily payouts; min $100; max 4 payouts/account · Payout Buffer: Leave buffer above starting balance · Payout Cap: $1,500
+  - Trading Rules: News Trading: Allowed — Allowed, no restriction window · Expert Advisors (EAs): Not Published · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Flat by Fri 3:55pm CT · Overnight Holding: Prohibited — Flat by 3:55pm CT daily · Scalping: Conditional — Tick scalping restricted: 50%+ profits from trades held >=10s · Hedging: Conditional — Cross-account/user hedging prohibited · Martingale / Grid: Not Published
 
 ## E8 Markets active promotions & deal ledger
 

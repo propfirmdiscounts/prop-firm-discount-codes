@@ -42,44 +42,47 @@ Compare every Sway Funded challenge side by side — regular and discounted chec
 
 The pricing table covers 24 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Rapid | $1K | $13 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $2.5K | $35 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $5K | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $25K | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $50K | $319 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $100K | $555 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $150K | $749 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Rapid | $200K | $949 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $1K | $10 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $2.5K | $22 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $5K | $36 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $10K | $66 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $25K | $156 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $50K | $289 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $100K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $150K | $679 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Regular | $200K | $849 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant | $1K | $40 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant | $2.5K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant | $5K | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant | $10K | $399 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant | $25K | $996 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
-| Instant | $50K | $1,990 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Rapid | $1K | USD | $13 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $2.5K | USD | $35 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $5K | USD | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $10K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $25K | USD | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $50K | USD | $319 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $100K | USD | $555 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $150K | USD | $749 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Rapid | $200K | USD | $949 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $1K | USD | $10 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $2.5K | USD | $22 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $5K | USD | $36 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $10K | USD | $66 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $25K | USD | $156 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $50K | USD | $289 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $100K | USD | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $150K | USD | $679 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Regular | $200K | USD | $849 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant | $1K | USD | $40 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant | $2.5K | USD | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant | $5K | USD | $199 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant | $10K | USD | $399 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant | $25K | USD | $996 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
+| Instant | $50K | USD | $1,990 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. |
 
 ### Sway Funded evaluation rules by program
 
 - **Rapid (e.g. $1K)**
-  - Challenge Rules: Profit Target: 15% · Daily Drawdown: 5% · Max Drawdown: 10% trailing · Consistency: None · Min Trading Days: 4 · Leverage: 1:50 (Forex)
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% trailing · Consistency: None · Min Trading Days: 4 · Profit Split: 80% · First Payout: After 4 trading days · Leverage: 1:50 (Forex)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 15% · Daily Drawdown: 5% · Max Drawdown: 10% trailing (Trailing) · Profit Split: 80% · Min Trading Days: 4 days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: 1:50 (Forex) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Regular (e.g. $1K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 5% · Max Drawdown: 10% trailing · Consistency: None · Min Trading Days: 4 · Leverage: 1:50 (Forex)
-  - Phase 2: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% trailing · Consistency: None · Min Trading Days: 4 · Leverage: 1:50 (Forex)
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% trailing · Consistency: None · Min Trading Days: 4 · Profit Split: 80% · First Payout: After 4 trading days · Leverage: 1:50 (Forex)
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 8% · Daily Drawdown: 5% · Max Drawdown: 10% trailing (Trailing) · Profit Split: 80% · Min Trading Days: 4 days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: 1:50 (Forex) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant (e.g. $1K)**
-  - Performance Rules: Profit Target: 8% / 12% / 16% (stepped) · Daily Drawdown: 3% · Max Drawdown: 8% · Consistency: 20% · Min Trading Days: 8 · Profit Split: 55% / 65% / 75% (stepped) · First Payout: After 8 trading days · Payout Cap: Capped at step target · Leverage: 1:30 (Forex)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: 8% · Daily Drawdown: Not Published · Max Drawdown: Not Published (Not Published) · Profit Split: 55% / 65% / 75% (stepped) · Min Trading Days: 8 days · Time Limit: Not Published · Max Leverage: 1:30 (Forex) · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Scaling Plan: Not Published · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Capped at step target
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Sway Funded active promotions & deal ledger
 

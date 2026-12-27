@@ -42,35 +42,35 @@ Compare every FunderBlu challenge side by side — regular and discounted checko
 
 The pricing table covers 27 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant | $5K | $109.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| Instant | $10K | $199.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| Instant | $15K | $239.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| Instant | $25K | $309.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| Instant | $50K | $629.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| Instant | $100K | $999.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 1 Step | $5K | $83.31 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 1 Step | $10K | $116.65 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 1 Step | $25K | $216.65 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 1 Step | $50K | $333.31 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 1 Step | $100K | $499.99 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 2 Step | $5K | $44.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 2 Step | $10K | $83.31 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 2 Step | $25K | $166.65 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 2 Step | $50K | $299.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 2 Step | $100K | $449.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| 2 Step | $200K | $999.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
-| Instant Live | $2.5K | $129 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
-| Instant Live | $5K | $249 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
-| Instant Live | $10K | $499 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
-| Instant Live | $15K | $749 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
-| Instant Live | $25K | $1,099 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
-| Instant Live | $50K | $2,299 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
-| Blustrike | $10K | $112.85 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
-| Blustrike | $25K | $241.42 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
-| Blustrike | $50K | $412.85 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
-| Blustrike | $100K | $641.42 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant | $5K | USD | $109.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| Instant | $10K | USD | $199.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| Instant | $15K | USD | $239.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| Instant | $25K | USD | $309.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| Instant | $50K | USD | $629.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| Instant | $100K | USD | $999.99 | - | - | No code required — discount via link | Instant · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 1 Step | $5K | USD | $83.31 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 1 Step | $10K | USD | $116.65 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 1 Step | $25K | USD | $216.65 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 1 Step | $50K | USD | $333.31 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 1 Step | $100K | USD | $499.99 | - | - | No code required — discount via link | 1 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 2 Step | $5K | USD | $44.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 2 Step | $10K | USD | $83.31 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 2 Step | $25K | USD | $166.65 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 2 Step | $50K | USD | $299.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 2 Step | $100K | USD | $449.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| 2 Step | $200K | USD | $999.99 | - | - | No code required — discount via link | 2 Step · Flex variant (default) · One-Time Payment · GenZ and Turbo variants also available |
+| Instant Live | $2.5K | USD | $129 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
+| Instant Live | $5K | USD | $249 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
+| Instant Live | $10K | USD | $499 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
+| Instant Live | $15K | USD | $749 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
+| Instant Live | $25K | USD | $1,099 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
+| Instant Live | $50K | USD | $2,299 | - | - | No code required — discount via link | Instant Live · One-Time Payment · 80% profit split |
+| Blustrike | $10K | USD | $112.85 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
+| Blustrike | $25K | USD | $241.42 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
+| Blustrike | $50K | USD | $412.85 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
+| Blustrike | $100K | USD | $641.42 | - | - | No code required — discount via link | Blustrike · One-Time Payment · 90% profit split |
 
 ### FunderBlu evaluation rules by program
 

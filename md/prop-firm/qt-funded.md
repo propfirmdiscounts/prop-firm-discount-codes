@@ -63,53 +63,58 @@ The QT Funded discount code PFDDEAL offers 50% off eligible accounts. Compare re
 
 The pricing table covers 27 account options across Forex/CFD and Perps markets. Prices shown include the discount applied using code PFDDEAL. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | QT ONE | $5K | $140 | $70 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
-| Forex/CFD | QT ONE | $10K | $225 | $112.50 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
-| Forex/CFD | QT ONE | $25K | $400 | $200 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
-| Forex/CFD | QT ONE | $50K | $750 | $375 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
-| Forex/CFD | QT ONE | $100K | $1,200 | $600 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
-| Forex/CFD | QT TWO | $5K | $65 | $32.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
-| Forex/CFD | QT TWO | $10K | $85 | $42.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
-| Forex/CFD | QT TWO | $25K | $170 | $85 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
-| Forex/CFD | QT TWO | $50K | $325 | $162.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
-| Forex/CFD | QT TWO | $100K | $675 | $337.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
-| Forex/CFD | QT TWO | $200K | $1,200 | $600 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
-| Forex/CFD | QT INSTANT | $5K | $85 | $42.50 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
-| Forex/CFD | QT INSTANT | $10K | $150 | $75 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
-| Forex/CFD | QT INSTANT | $25K | $275 | $137.50 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
-| Forex/CFD | QT INSTANT | $50K | $450 | $225 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
-| Forex/CFD | QT INSTANT | $100K | $850 | $425 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
-| Forex/CFD | QT POWER | $5K | $42 | $21 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
-| Forex/CFD | QT POWER | $10K | $80 | $40 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
-| Forex/CFD | QT POWER | $25K | $150 | $75 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
-| Forex/CFD | QT POWER | $50K | $280 | $140 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
-| Forex/CFD | QT POWER | $100K | $550 | $275 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
-| Perps | QT One Perps | $5K | $40 | $20 | 50% off | PFDDEAL | QT One Perps |
-| Perps | QT One Perps | $10K | $70 | $35 | 50% off | PFDDEAL | QT One Perps |
-| Perps | QT One Perps | $25K | $140 | $70 | 50% off | PFDDEAL | QT One Perps |
-| Perps | QT One Perps | $50K | $270 | $135 | 50% off | PFDDEAL | QT One Perps |
-| Perps | QT One Perps | $100K | $520 | $260 | 50% off | PFDDEAL | QT One Perps |
-| Perps | QT One Perps | $150K | $770 | $385 | 50% off | PFDDEAL | QT One Perps |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | QT ONE | $5K | USD | $140 | $70 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
+| Forex/CFD | QT ONE | $10K | USD | $225 | $112.50 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
+| Forex/CFD | QT ONE | $25K | USD | $400 | $200 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
+| Forex/CFD | QT ONE | $50K | USD | $750 | $375 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
+| Forex/CFD | QT ONE | $100K | USD | $1,200 | $600 | 50% off | PFDDEAL | QT ONE - One-Time Payment |
+| Forex/CFD | QT TWO | $5K | USD | $65 | $32.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
+| Forex/CFD | QT TWO | $10K | USD | $85 | $42.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
+| Forex/CFD | QT TWO | $25K | USD | $170 | $85 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
+| Forex/CFD | QT TWO | $50K | USD | $325 | $162.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
+| Forex/CFD | QT TWO | $100K | USD | $675 | $337.50 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
+| Forex/CFD | QT TWO | $200K | USD | $1,200 | $600 | 50% off | PFDDEAL | QT TWO - One-Time Payment |
+| Forex/CFD | QT INSTANT | $5K | USD | $85 | $42.50 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
+| Forex/CFD | QT INSTANT | $10K | USD | $150 | $75 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
+| Forex/CFD | QT INSTANT | $25K | USD | $275 | $137.50 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
+| Forex/CFD | QT INSTANT | $50K | USD | $450 | $225 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
+| Forex/CFD | QT INSTANT | $100K | USD | $850 | $425 | 50% off | PFDDEAL | QT INSTANT - One-Time Payment |
+| Forex/CFD | QT POWER | $5K | USD | $42 | $21 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
+| Forex/CFD | QT POWER | $10K | USD | $80 | $40 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
+| Forex/CFD | QT POWER | $25K | USD | $150 | $75 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
+| Forex/CFD | QT POWER | $50K | USD | $280 | $140 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
+| Forex/CFD | QT POWER | $100K | USD | $550 | $275 | 50% off | PFDDEAL | QT POWER - One-Time Payment |
+| Perps | QT One Perps | $5K | USD | $40 | $20 | 50% off | PFDDEAL | QT One Perps |
+| Perps | QT One Perps | $10K | USD | $70 | $35 | 50% off | PFDDEAL | QT One Perps |
+| Perps | QT One Perps | $25K | USD | $140 | $70 | 50% off | PFDDEAL | QT One Perps |
+| Perps | QT One Perps | $50K | USD | $270 | $135 | 50% off | PFDDEAL | QT One Perps |
+| Perps | QT One Perps | $100K | USD | $520 | $260 | 50% off | PFDDEAL | QT One Perps |
+| Perps | QT One Perps | $150K | USD | $770 | $385 | 50% off | PFDDEAL | QT One Perps |
 
 ### QT Funded evaluation rules by program
 
 - **Forex/CFD — QT ONE (e.g. $5K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Trailing) · Min Trading Days: None · Consistency: None
-  - Performance: Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Trailing) · Min Trading Days: 4 days · Consistency: None · Profit Split: 70% · First Payout: 4 trading days
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 70% · Min Trading Days: None (0 days) · Time Limit: Unlimited (14-day inactivity limit) · Eval Consistency: No · Max Leverage: 1:50 FX / 1:20 indices & metals / 1:2 crypto · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (All payments final and non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $300,000 ($300K maximum QT Funded allocation per trader) · Scaling Plan: Not Published (Not published on the official site) · First Payout Wait: 4 days · Payout Cycle: Every 4 trading days — 4 trading days with minimum profit of 3% of initial balance · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±2m window) — Programme table: not restricted; general rule prohibits opening/closing within 2 min of high-impact news (holding allowed) · Expert Advisors (EAs): Allowed — Own EAs allowed; no HFT/latency arbitrage; funded EA use needs prior approval · Copy Trading: Conditional — Between own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 120 seconds) prohibited · Hedging: Conditional — Within same account allowed; hedging across accounts prohibited · Martingale / Grid: Not Published
 - **Forex/CFD — QT TWO (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% (Fixed) · Max Drawdown: 8% (Static) · Min Trading Days: 4 days · Consistency: None
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% (Fixed) · Max Drawdown: 8% (Static) · Min Trading Days: 4 days · Consistency: None
-  - Performance: Daily Drawdown: 4% (Fixed) · Max Drawdown: 8% (Static) · Min Trading Days: 4 days · Consistency: None · Profit Split: 80% · First Payout: 14 days · Payout Cap: 5% per cycle
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 4% (Static) · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: 4 (each phase) · Time Limit: Unlimited (14-day inactivity limit) · Eval Consistency: No · Max Leverage: 1:50 FX / 1:20 indices & metals / 1:2 crypto · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (All payments final and non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $300,000 ($300K maximum QT Funded allocation per trader) · Scaling Plan: Not Published (Not published on the official site) · First Payout Wait: 14 days · Payout Cycle: 14 calendar days — 4 trading days at +0.5% or more per day; no minimum payout · Payout Buffer: None ($0) · Payout Cap: 5% of initial balance per payout
+  - Trading Rules: News Trading: Conditional (±2m window) — Restricted: no opening/closing within 2 min of high-impact news (holding allowed) · Expert Advisors (EAs): Allowed — Own EAs allowed; no HFT/latency arbitrage; funded EA use needs prior approval · Copy Trading: Conditional — Between own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 120 seconds) prohibited · Hedging: Conditional — Within same account allowed; hedging across accounts prohibited · Martingale / Grid: Not Published
 - **Forex/CFD — QT INSTANT (e.g. $5K)**
-  - Performance: Daily Drawdown: 3% (Fixed) · Max Drawdown: 6% (Trailing) · Min Trading Days: 4 days · Consistency: 30% · Profit Split: 100% · First Payout: 14 days
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% (Fixed) · Max Drawdown: 6% (Trailing) (Trailing) · Profit Split: 100% · Min Trading Days: 4 days · Time Limit: Unlimited (14-day inactivity limit) · Eval Consistency: Yes (30% max/day) — 30% consistency score · Max Leverage: 1:50 FX / 1:20 indices & metals / 1:2 crypto · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (All payments final and non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Max Capital Allocation: $100,000 ($100K maximum QT Instant allocation per trader) · Scaling Plan: Not Published (Not published on the official site) · First Payout Wait: 14 days · Payout Cycle: 14 calendar days — 4 trading days at +1% or more; minimum payout 5% above the buffer · Payout Buffer: +3% buffer (drawdown locks on withdrawal) · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±2m window) — Restricted: no opening/closing within 2 min of high-impact news (holding allowed) · Expert Advisors (EAs): Allowed — Own EAs allowed; no HFT/latency arbitrage; funded EA use needs prior approval · Copy Trading: Conditional — Between own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 120 seconds) prohibited · Hedging: Conditional — Within same account allowed; hedging across accounts prohibited · Martingale / Grid: Not Published
 - **Forex/CFD — QT POWER (e.g. $5K)**
-  - Challenge: Profit Target: 6% · Daily Drawdown: 4% · Max Drawdown: 8%
-  - Performance: Daily Drawdown: 4% · Max Drawdown: 8% · Profit Split: 80% · First Payout: 14 days
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 6% · Phase 2: 6% · Daily Drawdown: 4% (Static) · Max Drawdown: 8% (Static) (Static) · Profit Split: 80% · Min Trading Days: 4 (each phase) · Time Limit: Unlimited (14-day inactivity limit) · Eval Consistency: Yes (35% max/day) — 35% consistency score (evaluation and funded) · Max Leverage: 1:50 FX / 1:20 indices & metals / 1:2 crypto · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (All payments final and non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (35% max/day) — 35% consistency score · Max Capital Allocation: $300,000 ($300K maximum QT Funded allocation per trader) · Scaling Plan: Not Published (Not published on the official site) · First Payout Wait: 14 days · Payout Cycle: 14 calendar days — 35% consistency score; no minimum payout · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±2m window) — Programme table: not restricted; general rule prohibits opening/closing within 2 min of high-impact news (holding allowed) · Expert Advisors (EAs): Allowed — Own EAs allowed; no HFT/latency arbitrage; funded EA use needs prior approval · Copy Trading: Conditional — Between own accounts only; third-party copy trading prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Tick scalping (trades under 120 seconds) prohibited · Hedging: Conditional — Within same account allowed; hedging across accounts prohibited · Martingale / Grid: Not Published
 - **Perps — QT One Perps (e.g. $5K)**
-  - Challenge Rules: Profit Target: 8% · Daily Drawdown: None · Max Drawdown: 3% (Trailing) · Min Trading Days: 3 days · Consistency: None · Leverage: Up to 12x (varies by market)
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 3% (Trailing) · Min Trading Days: 3 days · Consistency: 40% · Profit Split: 80% · First Payout: After 3 trading days (same-day processing) · Payout Cap: 5% · Leverage: Up to 12x (varies by market)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: None · Max Drawdown: 3% (Trailing, EOD update) (Trailing) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) — 40% consistency rule (best day vs total profit) · Max Leverage: Up to 12x (varies by market) · Activation Fee: Free ($0) · Reset Policy: Reset not published on official site · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (All payments final and non-refundable) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) — Best day at most 40% of total profit · Max Capital Allocation: $300,000 ($300K maximum QT Perps allocation per trader) · Scaling Plan: Not Published (Not published on the official site) · First Payout Wait: 3 days · Payout Cycle: On-demand (same-day processing) — 3 trading days, profit of 1% or more, best day at most 40% of total profit · Payout Buffer: None ($0) · Payout Cap: 5% of initial balance per payout
+  - Trading Rules: News Trading: Allowed — 24/7 trading including weekends · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## QT Funded active promotions & deal ledger
 

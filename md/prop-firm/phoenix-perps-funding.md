@@ -48,35 +48,38 @@ The Phoenix Perpetuals discount code PFD offers 30% off eligible accounts. Compa
 
 The pricing table covers 15 account options across the Perps market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Sharp | $5K | $21 | $14.70 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Sharp | $10K | $41 | $28.70 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Sharp | $25K | $107 | $74.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Sharp | $50K | $213 | $149.10 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Sharp | $100K | $427 | $298.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Steady | $5K | $47 | $32.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Steady | $10K | $93 | $65.10 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Steady | $25K | $236 | $165.20 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Steady | $50K | $470 | $329 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Steady | $100K | $927 | $648.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
-| Forge | $5K | $69 | $48.30 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
-| Forge | $10K | $137 | $95.90 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
-| Forge | $25K | $343 | $240.10 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
-| Forge | $50K | $686 | $480.20 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
-| Forge | $100K | $1,371 | $959.70 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Sharp | $5K | USD | $21 | $14.70 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Sharp | $10K | USD | $41 | $28.70 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Sharp | $25K | USD | $107 | $74.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Sharp | $50K | USD | $213 | $149.10 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Sharp | $100K | USD | $427 | $298.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Steady | $5K | USD | $47 | $32.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Steady | $10K | USD | $93 | $65.10 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Steady | $25K | USD | $236 | $165.20 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Steady | $50K | USD | $470 | $329 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Steady | $100K | USD | $927 | $648.90 | 30% off | PFD | One-Time Payment. No Activation Fee. |
+| Forge | $5K | USD | $69 | $48.30 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
+| Forge | $10K | USD | $137 | $95.90 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
+| Forge | $25K | USD | $343 | $240.10 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
+| Forge | $50K | USD | $686 | $480.20 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
+| Forge | $100K | USD | $1,371 | $959.70 | 30% off | PFD | 8% max loss / 12% profit goal — default variant. One-Time Payment. No Activation Fee. |
 
 ### Phoenix Perpetuals evaluation rules by program
 
 - **Sharp (e.g. $5K)**
-  - Challenge Rules: Profit Target: $450 (9%) · Daily Drawdown: $150 (3%) · Max Drawdown: $150 (3%, Static) · Min Trading Days: None · Consistency: None · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: $150 (3%) · Max Drawdown: $150 (3%, Static) · Consistency: None · Payout Cap: $150 (first 3 payouts) · Profit Split: 90% · First Payout: On demand
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 3% (Static) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 1:50 · Activation Fee: Free ($0) · Reset Policy: Reset available; price not published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 5 profitable days ($20-$400/day by size, resets after each payout); min payout $50 · Payout Buffer: $150 · Payout Cap: $150 (first 3 payouts)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed — API / bot trading via Odin, Quantower · Copy Trading: Allowed — Thor trade copier · Weekend Holding: Allowed — Allowed, FX closes · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Steady (e.g. $5K)**
-  - Challenge Rules: Profit Target: $500 (10%) · Daily Drawdown: $150 (3%) · Max Drawdown: $300 (6%, Static) · Min Trading Days: None · Consistency: None · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: $150 (3%) · Consistency: None · Max Drawdown: $300 (6%, Static) · Payout Cap: $200 (first 3 payouts) · Profit Split: 90% · First Payout: On demand
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 1:50 · Activation Fee: Free ($0) · Reset Policy: Reset available; price not published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 5 profitable days ($20-$400/day by size, resets after each payout); min payout $50 · Payout Buffer: $300 · Payout Cap: $200 (first 3 payouts)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed — API / bot trading via Odin, Quantower · Copy Trading: Allowed — Thor trade copier · Weekend Holding: Allowed — Allowed, FX closes · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forge (e.g. $5K)**
-  - Challenge Rules: Profit Target: $600 (12%) · Daily Drawdown: None · Max Drawdown: $400 (8%, EOD Trailing) · Min Trading Days: 2 · Consistency: 51% · Leverage: Up to 1:50
-  - Performance Rules: Daily Drawdown: None · Consistency: 30% · Max Drawdown: $400 (8%, EOD Trailing) · Payout Cap: $80 · Profit Split: 90% · First Payout: On demand
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 12% · Daily Drawdown: None · Max Drawdown: 8% (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 2 days · Time Limit: Unlimited · Eval Consistency: Yes (51% max/day) — No day above 51% of profit at goal; funded 30% · Max Leverage: Up to 1:50 · Activation Fee: Free ($0) · Reset Policy: Reset available; price not published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — After 4+ profitable days, no day above 30% (resets after each payout); min payout $50; lifetime cap $4,000-$80,000 by size, then account closes · Payout Buffer: 4.8% ($240-$4,800 by size) · Payout Cap: $80-$1,600 by size (1.6%)
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Allowed — API / bot trading via Odin, Quantower · Copy Trading: Allowed — Thor trade copier · Weekend Holding: Allowed — Allowed, FX closes · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Phoenix Perpetuals active promotions & deal ledger
 

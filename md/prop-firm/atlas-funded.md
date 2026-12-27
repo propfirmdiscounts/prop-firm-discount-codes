@@ -57,85 +57,95 @@ The Atlas Funded discount code PFD offers 50% off eligible accounts. Compare reg
 
 The pricing table covers 48 account options across Forex/CFD and Futures markets. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | Instant | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Instant | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Instant | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Instant | $50K | $381 | $190.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Instant | $100K | $635 | $317.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Instant | $200K | $969 | $484.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Instant | $300K | $1,379 | $689.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Instant | $400K | $1,826 | $913 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | Access | $5K | $57 | $28.50 | 50% off | PFD | - |
-| Forex/CFD | Access | $10K | $93 | $46.50 | 50% off | PFD | - |
-| Forex/CFD | Access | $25K | $181 | $90.50 | 50% off | PFD | - |
-| Forex/CFD | Access | $50K | $268 | $134 | 50% off | PFD | - |
-| Forex/CFD | Access | $100K | $497 | $248.50 | 50% off | PFD | - |
-| Forex/CFD | Access | $200K | $950 | $475 | 50% off | PFD | - |
-| Forex/CFD | Access | $300K | $1,452 | $726 | 50% off | PFD | - |
-| Forex/CFD | Access | $400K | $1,744 | $872 | 50% off | PFD | - |
-| Forex/CFD | 1-Step | $5K | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 1-Step | $10K | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 1-Step | $25K | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 1-Step | $50K | $284 | $142 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 1-Step | $100K | $478 | $239 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 1-Step | $200K | $867 | $433.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 2-Step | $5K | $43 | $21.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 2-Step | $10K | $79 | $39.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 2-Step | $25K | $160 | $80 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 2-Step | $50K | $240 | $120 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 2-Step | $100K | $443 | $221.50 | 50% off | PFD | Prices shown for the Standard model type. |
-| Forex/CFD | 2-Step | $200K | $816 | $408 | 50% off | PFD | Prices shown for the Standard model type. |
-| Futures | Atlas Standard | $25K | $105 | $52.50 | 50% off | PFD | Prices shown with a daily loss limit. |
-| Futures | Atlas Standard | $50K | $169 | $84.50 | 50% off | PFD | Prices shown with a daily loss limit. |
-| Futures | Atlas Standard | $100K | $269 | $134.50 | 50% off | PFD | Prices shown with a daily loss limit. |
-| Futures | Atlas Standard | $150K | $359 | $179.50 | 50% off | PFD | Prices shown with a daily loss limit. |
-| Futures | Atlas Apex | $25K | $89 | $44.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
-| Futures | Atlas Apex | $50K | $155 | $77.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
-| Futures | Atlas Apex | $100K | $239 | $119.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
-| Futures | Atlas Apex | $150K | $339 | $169.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
-| Futures | Atlas Daily | $25K | $85 | $42.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
-| Futures | Atlas Daily | $50K | $129 | $64.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
-| Futures | Atlas Daily | $100K | $199 | $99.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
-| Futures | Atlas Daily | $150K | $279 | $139.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
-| Futures | Atlas Direct | $25K | $349 | $174.50 | 50% off | PFD | - |
-| Futures | Atlas Direct | $50K | $499 | $249.50 | 50% off | PFD | - |
-| Futures | Atlas Direct | $100K | $649 | $324.50 | 50% off | PFD | - |
-| Futures | Atlas Direct | $150K | $799 | $399.50 | 50% off | PFD | - |
-| Futures | Atlas Access Futures | $25K | $174 | $87 | 50% off | PFD | - |
-| Futures | Atlas Access Futures | $50K | $254 | $127 | 50% off | PFD | - |
-| Futures | Atlas Access Futures | $100K | $374 | $187 | 50% off | PFD | - |
-| Futures | Atlas Access Futures | $150K | $484 | $242 | 50% off | PFD | - |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | Instant | $5K | USD | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $10K | USD | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $25K | USD | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $50K | USD | $381 | $190.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $100K | USD | $635 | $317.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $200K | USD | $969 | $484.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $300K | USD | $1,379 | $689.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Instant | $400K | USD | $1,826 | $913 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | Access | $5K | USD | $57 | $28.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $10K | USD | $93 | $46.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $25K | USD | $181 | $90.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $50K | USD | $268 | $134 | 50% off | PFD | - |
+| Forex/CFD | Access | $100K | USD | $497 | $248.50 | 50% off | PFD | - |
+| Forex/CFD | Access | $200K | USD | $950 | $475 | 50% off | PFD | - |
+| Forex/CFD | Access | $300K | USD | $1,452 | $726 | 50% off | PFD | - |
+| Forex/CFD | Access | $400K | USD | $1,744 | $872 | 50% off | PFD | - |
+| Forex/CFD | 1-Step | $5K | USD | $61 | $30.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $10K | USD | $97 | $48.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $25K | USD | $186 | $93 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $50K | USD | $284 | $142 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $100K | USD | $478 | $239 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 1-Step | $200K | USD | $867 | $433.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $5K | USD | $43 | $21.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $10K | USD | $79 | $39.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $25K | USD | $160 | $80 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $50K | USD | $240 | $120 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $100K | USD | $443 | $221.50 | 50% off | PFD | Prices shown for the Standard model type. |
+| Forex/CFD | 2-Step | $200K | USD | $816 | $408 | 50% off | PFD | Prices shown for the Standard model type. |
+| Futures | Atlas Standard | $25K | USD | $105 | $52.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Standard | $50K | USD | $169 | $84.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Standard | $100K | USD | $269 | $134.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Standard | $150K | USD | $359 | $179.50 | 50% off | PFD | Prices shown with a daily loss limit. |
+| Futures | Atlas Apex | $25K | USD | $89 | $44.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Apex | $50K | USD | $155 | $77.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Apex | $100K | USD | $239 | $119.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Apex | $150K | USD | $339 | $169.50 | 50% off | PFD | Prices shown for the 40% consistency rule with a daily loss limit. |
+| Futures | Atlas Daily | $25K | USD | $85 | $42.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Daily | $50K | USD | $129 | $64.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Daily | $100K | USD | $199 | $99.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Daily | $150K | USD | $279 | $139.50 | 50% off | PFD | Prices shown for the 40% consistency rule. |
+| Futures | Atlas Direct | $25K | USD | $349 | $174.50 | 50% off | PFD | - |
+| Futures | Atlas Direct | $50K | USD | $499 | $249.50 | 50% off | PFD | - |
+| Futures | Atlas Direct | $100K | USD | $649 | $324.50 | 50% off | PFD | - |
+| Futures | Atlas Direct | $150K | USD | $799 | $399.50 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $25K | USD | $174 | $87 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $50K | USD | $254 | $127 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $100K | USD | $374 | $187 | 50% off | PFD | - |
+| Futures | Atlas Access Futures | $150K | USD | $484 | $242 | 50% off | PFD | - |
 
 ### Atlas Funded evaluation rules by program
 
 - **Forex/CFD — Instant (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 5% trailing · Min Trading Days: 5 · Consistency Rule: 20% · Profit Split: 90% · First Payout: 14 days · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 5% (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: None · Eval Consistency: No · Max Leverage: Up to 1:100 · Activation Fee: Free ($0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable (Refunded with 5th payout) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: Not published · Scaling Plan: Not Published (Not published) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly (14 days) — 5 profitable days; $100 min profit before split · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after red-folder news on funded · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — No tick scalping; >50% profit from <2 min trades may be removed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — Access (e.g. $5K)**
-  - Challenge Rules: Profit Target: 3% · Daily Drawdown: 5% · Max Drawdown: 10% trailing · Min Trading Days: None · Consistency Rule: None · Leverage: Up to 1:100
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 5 · Consistency Rule: 20% · Profit Split: 90% · First Payout: 28 days · Leverage: Up to 1:100 (1:50 on MT5 funded)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 3% · Daily Drawdown: 5% · Max Drawdown: 10% (Trailing) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 1:100 · Activation Fee: Free ($0) · Reset Policy: Evaluation only; reset price not published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 4th Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not published · Scaling Plan: Not Published (Not published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — On-demand; $100 min profit before split · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after red-folder news on funded · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — No tick scalping; >50% profit from <2 min trades may be removed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 1-Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 7% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: Up to 1:100
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 7% static · Min Trading Days: 5 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 7% static (Static) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 1:100 · Activation Fee: Free ($0) · Reset Policy: Evaluation only; reset price not published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not published · Scaling Plan: Not Published (Not published) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly (14 days) — 5 profitable days; $100 min profit before split · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after red-folder news on funded · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — No tick scalping; >50% profit from <2 min trades may be removed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Forex/CFD — 2-Step (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: Up to 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 3 · Consistency Rule: None · Leverage: Up to 1:100
-  - Performance Rules: Daily Drawdown: 5% · Max Drawdown: 10% static · Min Trading Days: 5 · Consistency Rule: None · Profit Split: 90% · First Payout: 14 days · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% static (Static) · Profit Split: 90% · Min Trading Days: 3 per phase · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 1:100 · Activation Fee: Free ($0) · Reset Policy: Evaluation only; reset price not published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 3rd Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not published · Scaling Plan: Not Published (Not published) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly (14 days) — 5 profitable days; $100 min profit before split · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±5m window) — No trades 5 min before/after red-folder news on funded · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — No tick scalping; >50% profit from <2 min trades may be removed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Atlas Standard (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 2 · Consistency Rule: 50%
-  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: 40% · Profit Split: 90% · First Payout: Any time · Payout Cap: $1,000
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 2 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Policy: 90% of price paid · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $400,000 (Up to 5 funded futures accounts; $400K max simulated capital) · Scaling Plan: No (No scaling plan published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Above buffer; $500 min payout at $50K · Payout Buffer: $26,100 · Payout Cap: $1,000
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Positions close 4:45 PM ET · Overnight Holding: Prohibited — Positions close 4:45 PM ET · Scalping: Conditional — No tick scalping · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Atlas Apex (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 3 · Consistency Rule: 40%
-  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 5 winning days · Consistency Rule: None · Profit Split: 90% · First Payout: Any time · Payout Cap: 50% of profit, up to $1,000
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Contracts: 2–10 Mini / 20–100 Micro · Activation Fee: Free ($0) · Reset Policy: 90% of price paid · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $400,000 (Up to 5 funded futures accounts; $400K max simulated capital) · Scaling Plan: No (No scaling plan published) · First Payout Wait: 5 days · Payout Cycle: After 5 winning days — Max 50% of profit; $500 min payout at $50K · Payout Buffer: $26,100 · Payout Cap: $1,000
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Positions close 4:45 PM ET · Overnight Holding: Prohibited — Positions close 4:45 PM ET · Scalping: Conditional — No tick scalping · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Atlas Daily (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 3 · Consistency Rule: 40%
-  - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: None · Profit Split: 90% · First Payout: Once a day · Payout Cap: $600
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: $600 · Max Drawdown: $1,000 trailing (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) · Max Contracts: 2–10 Mini / 20–100 Micro · Activation Fee: Free ($0) · Reset Policy: 90% of price paid · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Funded max loss is intraday trailing; funded daily loss $1,000 at $50K) · Funded Consistency: No · Max Capital Allocation: $400,000 (Up to 5 funded futures accounts; $400K max simulated capital) · Scaling Plan: No (No scaling plan published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Every trading day above buffer; $500 min, $1,100/day cap at $50K · Payout Buffer: $26,100 · Payout Cap: $1,000
+  - Trading Rules: News Trading: Conditional (±1m window) — No funded trades 1 min before/after high-impact news · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Positions close 4:45 PM ET · Overnight Holding: Prohibited — Positions close 4:45 PM ET · Scalping: Conditional — No tick scalping · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Atlas Direct (e.g. $25K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: 20% · Profit Split: 90% · First Payout: Any time · Payout Cap: $1,000
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $600 – $2,700 · Max Drawdown: $1,000 – $4,500 trailing (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: None · Eval Consistency: No · Max Contracts: 2–10 Mini / 20–100 Micro · Activation Fee: Free ($0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $400,000 (Up to 5 funded futures accounts; $400K max simulated capital) · Scaling Plan: No (No scaling plan published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: At each profit goal — $500 min payout at $50K · Payout Buffer: $26,100 · Payout Cap: $1,000
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Positions close 4:45 PM ET · Overnight Holding: Prohibited — Positions close 4:45 PM ET · Scalping: Conditional — No tick scalping · Hedging: Not Published · Martingale / Grid: Not Published
 - **Futures — Atlas Access Futures (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,250 · Daily Drawdown: None · Max Drawdown: $1,000 trailing · Min Trading Days: None · Consistency Rule: None
-  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 trailing · Min Trading Days: 5 winning days · Consistency Rule: 25% · Profit Split: 90% · First Payout: Any time · Payout Cap: $750
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: None · Max Drawdown: $1,000 trailing (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Policy: 90% of price paid · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Funded daily loss limit removable; $600 at $25K, $1,200 at $50K, $1,800 at $100K, $2,700 at $150K) · Funded Consistency: Yes (25% max/day) · Max Capital Allocation: $400,000 (Up to 5 funded futures accounts; $400K max simulated capital) · Scaling Plan: No (No scaling plan published) · First Payout Wait: 5 days · Payout Cycle: After 5 winning days — Above buffer; $500 min payout at $50K · Payout Buffer: $26,100 · Payout Cap: $750
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Some EAs permitted; ask support first · Copy Trading: Conditional — Own accounts only · Weekend Holding: Prohibited — Positions close 4:45 PM ET · Overnight Holding: Prohibited — Positions close 4:45 PM ET · Scalping: Conditional — No tick scalping · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Atlas Funded active promotions & deal ledger
 

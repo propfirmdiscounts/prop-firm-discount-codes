@@ -42,25 +42,25 @@ Compare every Velaris Markets challenge side by side — regular and discounted 
 
 The pricing table covers 17 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant | $0.5K | $22 | - | - | No code required — discount via link | Instant funded · Default variant |
-| Instant | $1K | $44 | - | - | No code required — discount via link | Instant funded · Default variant |
-| Instant | $2.5K | $110 | - | - | No code required — discount via link | Instant funded · Default variant |
-| Instant | $5K | $220 | - | - | No code required — discount via link | Instant funded · Default variant |
-| Instant | $10K | $440 | - | - | No code required — discount via link | Instant funded · Default variant |
-| Instant | $25K | $1,100 | - | - | No code required — discount via link | Instant funded · Default variant |
-| Instant | $50K | $2,200 | - | - | No code required — discount via link | Instant funded · Default variant |
-| 2-Step | $2.5K | $29 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
-| 2-Step | $5K | $49 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
-| 2-Step | $10K | $79 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
-| 2-Step | $25K | $189 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
-| 2-Step | $50K | $299 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
-| 2-Step | $100K | $549 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
-| 1-Step | $2.5K | $49 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
-| 1-Step | $5K | $79 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
-| 1-Step | $10K | $129 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
-| 1-Step | $25K | $249 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant | $0.5K | USD | $22 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $1K | USD | $44 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $2.5K | USD | $110 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $5K | USD | $220 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $10K | USD | $440 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $25K | USD | $1,100 | - | - | No code required — discount via link | Instant funded · Default variant |
+| Instant | $50K | USD | $2,200 | - | - | No code required — discount via link | Instant funded · Default variant |
+| 2-Step | $2.5K | USD | $29 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $5K | USD | $49 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $10K | USD | $79 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $25K | USD | $189 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $50K | USD | $299 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 2-Step | $100K | USD | $549 | - | - | No code required — discount via link | 2-Step evaluation · Default variant |
+| 1-Step | $2.5K | USD | $49 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
+| 1-Step | $5K | USD | $79 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
+| 1-Step | $10K | USD | $129 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
+| 1-Step | $25K | USD | $249 | - | - | No code required — discount via link | 1-Step evaluation · Default variant |
 
 ### Velaris Markets evaluation rules by program
 

@@ -19,7 +19,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 27% off deal (Forex/CFD — Instant Standard)
 
-| Account Size | Regular Fee | Est. Deal Price (-27%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-27%) | Code |
 |---|---|---|---|
 | $10K | $50 | **$36.50** | No Code Required |
 | $25K | $100 | **$73** | No Code Required |

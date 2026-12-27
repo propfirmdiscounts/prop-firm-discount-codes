@@ -49,21 +49,21 @@ Compare every Fundora challenge side by side — regular and discounted checkout
 
 The pricing table covers 6 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2-Step Evaluation | $16.666K | $177 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Entry plan |
-| 2-Step Evaluation | $33.333K | $244 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Lite plan |
-| 2-Step Evaluation | $66.666K | $444 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Growth plan |
-| 2-Step Evaluation | $133.333K | $666 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Standard plan |
-| 2-Step Evaluation | $266.666K | $1,666 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Professional plan |
-| 2-Step Evaluation | $400K | $2,999 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Master plan |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2-Step Evaluation | $16.666K | USD | $177 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Entry plan |
+| 2-Step Evaluation | $33.333K | USD | $244 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Lite plan |
+| 2-Step Evaluation | $66.666K | USD | $444 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Growth plan |
+| 2-Step Evaluation | $133.333K | USD | $666 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Standard plan |
+| 2-Step Evaluation | $266.666K | USD | $1,666 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Professional plan |
+| 2-Step Evaluation | $400K | USD | $2,999 | - | - | No code required — discount via link | MT5 (official default), USD pricing. · Master plan |
 
 ### Fundora evaluation rules by program
 
 - **2-Step Evaluation (e.g. $16.666K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Consistency: None
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 3 days · Consistency: None
-  - Performance Rules: Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) · Consistency: 33.33% · Profit Split: 80% · First Payout: 28 days · Payout Cap: 10% (1st), 15% (2nd) · Leverage: Forex 1:50, Commodities 1:10, Indices 1:5, Crypto 1:2
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Forex 1:50, Commodities 1:10, Indices 1:5, Crypto 1:2
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (33.33% max/day) · First Payout Wait: 28 days · Payout Cycle: 14 days · Payout Cap: 10% (1st), 15% (2nd)
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own EA/cBot only, in principle · Copy Trading: Conditional — Own trades only; third-party copy prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — No settlement within 20 seconds of entry · Hedging: Conditional — Hedge trading using multiple accounts prohibited · Martingale / Grid: Allowed
 
 ## Fundora active promotions & deal ledger
 

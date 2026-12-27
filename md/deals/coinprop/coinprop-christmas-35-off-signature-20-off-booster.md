@@ -19,7 +19,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 35% off deal (Signature)
 
-| Account Size | Regular Fee | Est. Deal Price (-35%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-35%) | Code |
 |---|---|---|---|
 | $5K | $49 | **$31.85** | No Code Required |
 | $10K | $98 | **$63.70** | No Code Required |

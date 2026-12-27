@@ -56,85 +56,85 @@ The FXIFY discount code FXIFY2WRIVW offers 10% off eligible accounts. Compare re
 
 The pricing table covers 49 account options across Forex/CFD and Crypto markets. Prices shown include the discount applied using code FXIFY2WRIVW. Discounts may vary by account type and size.
 
-| Market | Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|---|
-| Forex/CFD | One Phase | $5K | $59 | $53.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | One Phase | $10K | $89 | $80.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | One Phase | $15K | $119 | $107.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | One Phase | $25K | $199 | $179.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | One Phase | $50K | $379 | $341.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | One Phase | $100K | $549 | $494.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | One Phase | $200K | $1,049 | $944.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | One Phase | $400K | $2,950 | $2,655 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Two Phase | $5K | $59 | $53.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
-| Forex/CFD | Two Phase | $10K | $89 | $80.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
-| Forex/CFD | Two Phase | $15K | $119 | $107.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
-| Forex/CFD | Two Phase | $25K | $199 | $179.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
-| Forex/CFD | Two Phase | $50K | $379 | $341.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
-| Forex/CFD | Two Phase | $100K | $549 | $494.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $5K | $39 | $35.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $10K | $59 | $53.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $15K | $79 | $71.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $25K | $149 | $134.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $50K | $249 | $224.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $100K | $399 | $359.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $200K | $799 | $719.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Three Phase | $400K | $1,599 | $1,439.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
-| Forex/CFD | Instant Funding | $1K | $69 | $62.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Instant Funding | $2.5K | $119 | $107.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Instant Funding | $5K | $229 | $206.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Instant Funding | $10K | $449 | $404.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Instant Funding | $25K | $899 | $809.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Instant Funding | $50K | $1,749 | $1,574.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Instant Funding | $75K | $2,499 | $2,249.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Instant Funding | $100K | $4,249 | $3,824.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
-| Forex/CFD | Lightning Challenge | $10K | $59 | $53.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
-| Forex/CFD | Lightning Challenge | $25K | $149 | $134.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
-| Forex/CFD | Lightning Challenge | $50K | $249 | $224.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
-| Forex/CFD | Lightning Challenge | $100K | $399 | $359.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
-| Forex/CFD | Pass Now, Pay Later | $10K | $84 | $75.60 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $79 activation if passed ($0 more if fail) |
-| Forex/CFD | Pass Now, Pay Later | $25K | $189 | $170.10 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $184 activation if passed ($0 more if fail) |
-| Forex/CFD | Pass Now, Pay Later | $50K | $350 | $315 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $345 activation if passed ($0 more if fail) |
-| Forex/CFD | Pass Now, Pay Later | $100K | $574 | $516.60 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $569 activation if passed ($0 more if fail) |
-| Forex/CFD | Pass Now, Pay Later | $200K | $1,034 | $930.60 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $1,029 activation if passed ($0 more if fail) |
-| Crypto | Crypto Instant Funding | $5K | $125 | $112.50 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
-| Crypto | Crypto Instant Funding | $10K | $250 | $225 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
-| Crypto | Crypto Instant Funding | $25K | $525 | $472.50 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
-| Crypto | Crypto Instant Funding | $50K | $999 | $899.10 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
-| Crypto | Crypto Instant Funding | $100K | $1,999 | $1,799.10 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
-| Crypto | Crypto Standard (1 Step) | $5K | $59 | $53.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
-| Crypto | Crypto Standard (1 Step) | $10K | $99 | $89.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
-| Crypto | Crypto Standard (1 Step) | $25K | $249 | $224.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
-| Crypto | Crypto Standard (1 Step) | $50K | $499 | $449.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
-| Crypto | Crypto Standard (1 Step) | $100K | $999 | $899.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
+| Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Forex/CFD | One Phase | $5K | USD | $59 | $53.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | One Phase | $10K | USD | $89 | $80.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | One Phase | $15K | USD | $119 | $107.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | One Phase | $25K | USD | $199 | $179.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | One Phase | $50K | USD | $379 | $341.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | One Phase | $100K | USD | $549 | $494.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | One Phase | $200K | USD | $1,049 | $944.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | One Phase | $400K | USD | $2,950 | $2,655 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Two Phase | $5K | USD | $59 | $53.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
+| Forex/CFD | Two Phase | $10K | USD | $89 | $80.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
+| Forex/CFD | Two Phase | $15K | USD | $119 | $107.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
+| Forex/CFD | Two Phase | $25K | USD | $199 | $179.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
+| Forex/CFD | Two Phase | $50K | USD | $379 | $341.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
+| Forex/CFD | Two Phase | $100K | USD | $549 | $494.10 | 10% off | FXIFY2WRIVW | Classic (Static Drawdown) — default variant. One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $5K | USD | $39 | $35.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $10K | USD | $59 | $53.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $15K | USD | $79 | $71.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $25K | USD | $149 | $134.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $50K | USD | $249 | $224.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $100K | USD | $399 | $359.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $200K | USD | $799 | $719.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Three Phase | $400K | USD | $1,599 | $1,439.10 | 10% off | FXIFY2WRIVW | One-Time Payment. No Activation Fee. |
+| Forex/CFD | Instant Funding | $1K | USD | $69 | $62.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Instant Funding | $2.5K | USD | $119 | $107.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Instant Funding | $5K | USD | $229 | $206.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Instant Funding | $10K | USD | $449 | $404.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Instant Funding | $25K | USD | $899 | $809.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Instant Funding | $50K | USD | $1,749 | $1,574.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Instant Funding | $75K | USD | $2,499 | $2,249.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Instant Funding | $100K | USD | $4,249 | $3,824.10 | 10% off | FXIFY2WRIVW | Standard — default variant |
+| Forex/CFD | Lightning Challenge | $10K | USD | $59 | $53.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
+| Forex/CFD | Lightning Challenge | $25K | USD | $149 | $134.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
+| Forex/CFD | Lightning Challenge | $50K | USD | $249 | $224.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
+| Forex/CFD | Lightning Challenge | $100K | USD | $399 | $359.10 | 10% off | FXIFY2WRIVW | Lightning Challenge variant. |
+| Forex/CFD | Pass Now, Pay Later | $10K | USD | $84 | $75.60 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $79 activation if passed ($0 more if fail) |
+| Forex/CFD | Pass Now, Pay Later | $25K | USD | $189 | $170.10 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $184 activation if passed ($0 more if fail) |
+| Forex/CFD | Pass Now, Pay Later | $50K | USD | $350 | $315 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $345 activation if passed ($0 more if fail) |
+| Forex/CFD | Pass Now, Pay Later | $100K | USD | $574 | $516.60 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $569 activation if passed ($0 more if fail) |
+| Forex/CFD | Pass Now, Pay Later | $200K | USD | $1,034 | $930.60 | 10% off | FXIFY2WRIVW | 1-Step Challenge. $5 entry fee. One-time activation fee only if you pass; $0 more if you fail. Original Price shown is the total if passed (entry + activation). · $5 entry + $1,029 activation if passed ($0 more if fail) |
+| Crypto | Crypto Instant Funding | $5K | USD | $125 | $112.50 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
+| Crypto | Crypto Instant Funding | $10K | USD | $250 | $225 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
+| Crypto | Crypto Instant Funding | $25K | USD | $525 | $472.50 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
+| Crypto | Crypto Instant Funding | $50K | USD | $999 | $899.10 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
+| Crypto | Crypto Instant Funding | $100K | USD | $1,999 | $1,799.10 | 10% off | FXIFY2WRIVW | Crypto Instant Funding variant. |
+| Crypto | Crypto Standard (1 Step) | $5K | USD | $59 | $53.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
+| Crypto | Crypto Standard (1 Step) | $10K | USD | $99 | $89.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
+| Crypto | Crypto Standard (1 Step) | $25K | USD | $249 | $224.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
+| Crypto | Crypto Standard (1 Step) | $50K | USD | $499 | $449.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
+| Crypto | Crypto Standard (1 Step) | $100K | USD | $999 | $899.10 | 10% off | FXIFY2WRIVW | Crypto Standard (1 Step) variant. |
 
 ### FXIFY evaluation rules by program
 
 - **Forex/CFD — One Phase (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 5 · Leverage: 30:1
-  - Performance Rules: Min Trading Days: 5 · Profit Split: 75% (up to 90%) · First Payout: On demand · Leverage: 30:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% trailing (Trailing) · Profit Split: 75% (up to 90%) · Min Trading Days: 5 days · Max Leverage: 30:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: First Payout Wait: 0 days (On-demand)
 - **Forex/CFD — Two Phase (e.g. $5K)**
-  - Phase 1 Rules: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 10% static · Min Trading Days: 4 · Consistency: None · Leverage: Up to 30:1
-  - Phase 2 Rules: Profit Target: 10% · Daily Drawdown: 4% · Max Drawdown: 10% static · Min Trading Days: 4 · Consistency: None · Leverage: Up to 30:1
-  - Performance Rules: Min Trading Days: 4 · Consistency: 25% · Profit Split: Up to 100% · First Payout: 14 days · Leverage: Up to 30:1
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 10% · Daily Drawdown: 4% · Max Drawdown: 10% static (Static) · Profit Split: Up to 100% · Min Trading Days: 4 days · Eval Consistency: No · Max Leverage: Up to 30:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · First Payout Wait: 14 days
 - **Forex/CFD — Three Phase (e.g. $5K)**
-  - Phase 1 Rules: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 5% static · Min Trading Days: 5 · Leverage: 30:1
-  - Phase 2 Rules: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 5% static · Min Trading Days: 5 · Leverage: 30:1
-  - Phase 3 Rules: Profit Target: 5% · Daily Drawdown: 5% · Max Drawdown: 5% static · Min Trading Days: 5 · Leverage: 30:1
-  - Performance Rules: Profit Split: 75% (up to 90%) · Min Trading Days: 5 · First Payout: On demand · Leverage: 30:1
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 5% static (Static) · Profit Split: 75% (up to 90%) · Min Trading Days: 5 days · Max Leverage: 30:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: First Payout Wait: 0 days (On-demand)
 - **Forex/CFD — Instant Funding (e.g. $1K)**
-  - Performance Rules: Daily Drawdown: 8% · Max Drawdown: 8% trailing · Min Trading Days: None · Consistency: None · Profit Split: Up to 90% · First Payout: 14 days · Leverage: Up to 50:1
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: Trailing · Profit Split: Up to 90% · Min Trading Days: None (0 days) · Max Leverage: Up to 50:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · First Payout Wait: 14 days
 - **Forex/CFD — Lightning Challenge (e.g. $10K)**
-  - Challenge Rules: Profit Target: 5% · Daily Drawdown: 3% · Max Drawdown: 4% trailing · Min Trading Days: 3 · Consistency: 30% · Leverage: Up to 30:1
-  - Performance Rules: Min Trading Days: 3 · Consistency: 30% · Profit Split: Up to 90% · Leverage: Up to 30:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 5% · Daily Drawdown: 3% · Max Drawdown: 4% trailing (Trailing) · Profit Split: Up to 90% · Min Trading Days: 3 days · Eval Consistency: Yes (30% max/day) · Max Leverage: Up to 30:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day)
 - **Forex/CFD — Pass Now, Pay Later (e.g. $10K)**
-  - Challenge Rules: Profit Target: $500 (5%) · Max Drawdown: $800 (8%) · Daily Drawdown: $400 (4%) · Drawdown Type: Trailing (locks at starting balance after +8% profit) · Consistency Rule: None · Max Risk Per Symbol: None · News Trading: Not allowed (±2 minutes around high-impact news) · Leverage: 30:1 · Weekend Holding: Not allowed · Expert Advisors (EAs): Allowed · Platform: MT5 or TradingView
-  - Performance Rules: Max Drawdown: $800 (8%) · Daily Drawdown: $400 (4%) · Drawdown Type: Trailing (locks at starting balance after +8% profit) · Consistency Rule: None · Profit Split: 90/10 · First Payout: On demand after 7 profitable days (0.5% profit each); minimum payout 50 USD · Max Risk Per Symbol: 1% (soft breach: profit removed and trade closed) · Leverage: 30:1 · News Trading: Not allowed (±2 minutes around high-impact news) · Weekend Holding: Not allowed · Expert Advisors (EAs): Allowed · Platform: MT5 or TradingView
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Trailing) · Profit Split: 90/10 · Eval Consistency: No · Max Leverage: 30:1 · Activation Fee: $79 (one-time) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · First Payout Wait: 0 days (On-demand)
+  - Trading Rules: News Trading: Prohibited (±2m window) — t allowed (±2 minutes around high-impact news · Expert Advisors (EAs): Allowed · Weekend Holding: Prohibited — t allowed
 - **Crypto — Crypto Instant Funding (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 7 · Consistency: 25% · Profit Split: 80% bi-weekly or 100% monthly · First Payout: Bi-weekly · Leverage: 5:1
+  - Evaluation & Fees: Program Type: Instant Funding · Max Drawdown: Trailing · Profit Split: 80% bi-weekly or 100% monthly · Min Trading Days: 7 days · Max Leverage: 5:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · First Payout Wait: 14 days
 - **Crypto — Crypto Standard (1 Step) (e.g. $5K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 6% trailing · Min Trading Days: 4 · Consistency: None · Leverage: 5:1
-  - Performance Rules: Min Trading Days: 7 · Consistency: 25% · Profit Split: 80% bi-weekly or 100% monthly · First Payout: Bi-weekly · Leverage: 5:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% · Max Drawdown: 6% trailing (Trailing) · Profit Split: 80% bi-weekly or 100% monthly · Min Trading Days: 4 days · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 5:1 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · First Payout Wait: 14 days
 
 ## FXIFY active promotions & deal ledger
 

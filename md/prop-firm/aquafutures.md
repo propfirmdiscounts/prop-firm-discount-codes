@@ -49,38 +49,43 @@ Compare every AquaFutures challenge side by side — regular and discounted chec
 
 The pricing table covers 16 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Flex | $25K | $85 | $34 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Flex | $50K | $127 | $50.80 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Flex | $100K | $215 | $86 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Flex | $150K | $327 | $130.80 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
-| Instant | $25K | $284 | $113.60 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
-| Instant | $50K | $455 | $182 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
-| Instant | $100K | $712 | $284.80 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
-| Instant | $150K | $1,041 | $416.40 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
-| Bolt | $25K | $98 | $39.20 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
-| Bolt | $50K | $155 | $62 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
-| Bolt | $100K | $270 | $108 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
-| Bolt | $150K | $384 | $153.60 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
-| Daily | $25K | $88 | $35.20 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
-| Daily | $50K | $124 | $49.60 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
-| Daily | $100K | $202 | $80.80 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
-| Daily | $150K | $288 | $115.20 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Flex | $25K | USD | $85 | $34 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Flex | $50K | USD | $127 | $50.80 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Flex | $100K | USD | $215 | $86 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Flex | $150K | USD | $327 | $130.80 | 60% off | No code required — discount via link | Default variant: With DLL On, 40% consistency, EOD trailing drawdown. |
+| Instant | $25K | USD | $284 | $113.60 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Instant | $50K | USD | $455 | $182 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Instant | $100K | USD | $712 | $284.80 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Instant | $150K | USD | $1,041 | $416.40 | 60% off | No code required — discount via link | EOD trailing drawdown, no consistency rule. |
+| Bolt | $25K | USD | $98 | $39.20 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Bolt | $50K | USD | $155 | $62 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Bolt | $100K | USD | $270 | $108 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Bolt | $150K | USD | $384 | $153.60 | 60% off | No code required — discount via link | EOD trailing drawdown, no eval consistency rule. |
+| Daily | $25K | USD | $88 | $35.20 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
+| Daily | $50K | USD | $124 | $49.60 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
+| Daily | $100K | USD | $202 | $80.80 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
+| Daily | $150K | USD | $288 | $115.20 | 60% off | No code required — discount via link | Default variant: EOD trailing drawdown, 40% consistency. |
 
 ### AquaFutures evaluation rules by program
 
 - **Flex (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 (6%) · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: None · Consistency: 40% · Leverage: 2 minis / 20 micros
-  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 5 winning days · Consistency: None · Profit Split: 90% · First Payout: After 5 winning days · Payout Cap: $1,000 per reward · Leverage: 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) · Max Contracts: 2 contracts · Activation Fee: Free ($0) · Reset Policy: Account resets listed; reset price not published in official price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not published in official price table · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Not Published (Reward eligibility: 5 winning days) · Payout Buffer: Not Published · Payout Cap: $1,000 per reward
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant (e.g. $25K)**
-  - Performance Rules: Daily Drawdown: $500 · Max Drawdown: $1,000 (Intraday trailing) · Min Trading Days: 7 winning days · Consistency: None · Profit Split: 90% · First Payout: After 7 winning days · Payout Cap: $750 first / $1,000 later rewards · Leverage: 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $500 · Max Drawdown: $1,000 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 7 winning days (reward eligibility) · Time Limit: Not Published · Eval Consistency: No · Max Contracts: 2 contracts · Activation Fee: Free ($0) · Reset Policy: Account resets listed; reset price not published in official price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: Not published in official price table · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Not Published (Reward eligibility: 7 winning days) · Payout Buffer: Not Published · Payout Cap: $1,000 per reward
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Bolt (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 (6%) · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: None · Consistency: None · Leverage: 2 minis / 20 micros
-  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: 3 winning days · Consistency: 35% · Profit Split: 90% · First Payout: After 3 winning days · Payout Cap: $1,000 first / $1,000 later rewards · Leverage: 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: No · Max Contracts: 2 contracts · Activation Fee: Free ($0) · Reset Policy: Account resets listed; reset price not published in official price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Daily: Per size: $600 / $1,250 / $2,500 / $3,750 · Max: Per size: $1,000 / $2,000 / $3,500 / $5,000 · Intraday Trailing · Funded Consistency: Yes (35% max/day) · Max Capital Allocation: Not published in official price table · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Not Published (Reward eligibility not published in official price table) · Payout Buffer: Not Published · Payout Cap: $1,000 per reward
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Daily (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 (6%) · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) · Min Trading Days: None · Consistency: 40% · Leverage: 2 minis / 20 micros
-  - Performance Rules: Daily Drawdown: $600 · Max Drawdown: $1,000 (Intraday trailing) · Min Trading Days: None · Consistency: None · Profit Split: 90% · First Payout: Daily · Payout Cap: $600 per day · Leverage: 2 minis / 20 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: $600 · Max Drawdown: $1,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: Not Published · Eval Consistency: Yes (40% max/day) · Max Contracts: 2 contracts · Activation Fee: Free ($0) · Reset Policy: Account resets listed; reset price not published in official price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Daily: Per size: $600 / $1,200 / $1,800 / $2,700 · Max: Per size: $1,000 / $2,000 / $3,000 / $4,500 · Intraday Trailing · Funded Consistency: No · Max Capital Allocation: Not published in official price table · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Daily — Reward eligibility: Daily · Payout Buffer: Not Published · Payout Cap: $600 per day
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## AquaFutures active promotions & deal ledger
 

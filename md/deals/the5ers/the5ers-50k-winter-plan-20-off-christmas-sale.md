@@ -20,7 +20,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 ## Estimated checkout fees with this 20% off deal (Forex/CFD — Winter Plan 2 Steps)
 
-| Account Size | Regular Fee | Est. Deal Price (-20%) | Code |
+| Account Size | Regular ($) | Est. Deal Price (-20%) | Code |
 |---|---|---|---|
 | $50K | $89 | **$71.20** | Show Code on Deal Page |
 | $100K | $139 | **$111.20** | Show Code on Deal Page |

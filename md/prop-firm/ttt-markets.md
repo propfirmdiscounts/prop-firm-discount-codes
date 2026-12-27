@@ -42,53 +42,56 @@ Compare every TTT Markets challenge side by side — regular and discounted chec
 
 The pricing table covers 29 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1-Step | $5K | $149 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 1-Step | $10K | $299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 1-Step | $25K | $399 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 1-Step | $50K | $499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 1-Step | $100K | $749 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 1-Step | $200K | $1,249 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 1-Step | $350K | $2,499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 1-Step | $500K | $3,499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $5K | $49 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $10K | $99 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $25K | $199 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $50K | $299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $100K | $499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $200K | $999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $350K | $2,299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| 2-Step | $500K | $3,299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Instant | $1K | $49 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Instant | $2K | $99 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Instant | $5K | $199 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Instant | $10K | $399 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Instant | $25K | $999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Instant | $50K | $1,999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Instant | $100K | $3,999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
-| Subscription | $5K | $29 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
-| Subscription | $10K | $59 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
-| Subscription | $25K | $99 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
-| Subscription | $50K | $199 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
-| Subscription | $100K | $299 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
-| Subscription | $200K | $399 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1-Step | $5K | USD | $149 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 1-Step | $10K | USD | $299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 1-Step | $25K | USD | $399 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 1-Step | $50K | USD | $499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 1-Step | $100K | USD | $749 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 1-Step | $200K | USD | $1,249 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 1-Step | $350K | USD | $2,499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 1-Step | $500K | USD | $3,499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $5K | USD | $49 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $10K | USD | $99 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $25K | USD | $199 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $50K | USD | $299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $100K | USD | $499 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $200K | USD | $999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $350K | USD | $2,299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| 2-Step | $500K | USD | $3,299 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Instant | $1K | USD | $49 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Instant | $2K | USD | $99 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Instant | $5K | USD | $199 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Instant | $10K | USD | $399 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Instant | $25K | USD | $999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Instant | $50K | USD | $1,999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Instant | $100K | USD | $3,999 | - | - | No code required — discount via link | Standard type (official default). One-Time Payment. |
+| Subscription | $5K | USD | $29 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
+| Subscription | $10K | USD | $59 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
+| Subscription | $25K | USD | $99 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
+| Subscription | $50K | USD | $199 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
+| Subscription | $100K | USD | $299 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
+| Subscription | $200K | USD | $399 | - | - | No code required — discount via link | Standard type (official default). Monthly subscription; price per month. |
 
 ### TTT Markets evaluation rules by program
 
 - **1-Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (Trailing) · Max Drawdown: 8% (Trailing) · Consistency: Lot-size consistency (average lot size; best/worst day within 50%) · Leverage: 1:100
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4% (Trailing) · Max Drawdown: 8% (Trailing) · Min Trading Days: 14 trading days · Profit Split: Up to 80% · First Payout: 21 calendar days (14 trading days; then every 14 days) · Consistency: Lot-size consistency (average lot size; best/worst day within 50%) · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (Trailing) · Max Drawdown: 8% (Trailing) (Trailing) · Profit Split: Up to 80% · Min Trading Days: 14 trading days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) — Lot-size consistency; minimum 14 trading days · Max Leverage: 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Policy: Not Published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (No fee refund published) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $4,000,000 · Scaling Plan: Scaling available; scale up to $4,000,000 · First Payout Wait: 21 days · Payout Cycle: Weekly — Processed Wednesdays; request by Monday 23:59 GMT+2; minimum 14 trading days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Conditional — Weekend Holding add-on required · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Allowed · Martingale / Grid: Not Published
 - **2-Step (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% · Leverage: 1:100
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 8% · Min Trading Days: 5 trading days · Profit Split: 80% (up to 90% with scaling) · First Payout: 14 calendar days (5 trading days; then every 14 days) · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: Up to 80% · Min Trading Days: Not Published · Time Limit: Unlimited · Max Leverage: 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Policy: Not Published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Refunded with first payout) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $4,000,000 · Scaling Plan: Scaling available; scale up to $4,000,000 · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Every 14 calendar days after first payout · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Allowed · Martingale / Grid: Not Published
 - **Instant (e.g. $1K)**
-  - Performance Rules: Profit Target: 6% for first withdrawal (3% for future withdrawals) · Daily Drawdown: None · Max Drawdown: 6% (Static) · Profit Split: 70% · First Payout: Weekly (after reaching withdrawal target) · Leverage: 1:50
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Profit Split: Up to 70% · Min Trading Days: Not Published · Time Limit: Unlimited · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Policy: Not Published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (No fee refund published) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $4,000,000 · Scaling Plan: Scaling available; scale up to $4,000,000 · First Payout Wait: 0 days (On-demand) · Payout Cycle: Weekly — On-demand after 10% profit target; processed Wednesdays, request by Monday 23:59 GMT+2 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Allowed · Martingale / Grid: Not Published
 - **Subscription (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% · Leverage: 1:100
-  - Performance Rules: Profit Target: None · Daily Drawdown: 4% · Max Drawdown: 8% · Min Trading Days: 10 trading days · Profit Split: Up to 90% · First Payout: 30 days (10 trading days; then every 30 days) · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% · Max Drawdown: 10% (Static) · Profit Split: Up to 80% · Min Trading Days: Not Published · Time Limit: Unlimited · Max Leverage: 1:100 · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Policy: Reset available; price not published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (No fee refund published) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $1,000,000 · Scaling Plan: Scaling available; maximum allocation $1,000,000 · First Payout Wait: 30 days · Payout Cycle: Monthly — Every 30 days; first payout after 10 minimum trading days · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Not Published · Weekend Holding: Allowed · Overnight Holding: Not Published · Scalping: Allowed · Hedging: Allowed · Martingale / Grid: Not Published
 
 ## TTT Markets active promotions & deal ledger
 

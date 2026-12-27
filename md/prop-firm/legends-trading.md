@@ -42,23 +42,25 @@ Compare every Legends Trading challenge side by side — regular and discounted 
 
 The pricing table covers 6 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Apprentice | $50K | $158 | - | - | No code required — discount via link | 1-Step evaluation with no consistency requirement; pass in 1 day. |
-| Apprentice | $100K | $236 | - | - | No code required — discount via link | 1-Step evaluation with no consistency requirement; pass in 1 day. |
-| Apprentice | $150K | $287 | - | - | No code required — discount via link | 1-Step evaluation with no consistency requirement; pass in 1 day. |
-| Elite | $50K | $120 | - | - | No code required — discount via link | 1-Step evaluation with optional daily loss limit and 40% or 50% consistency. |
-| Elite | $100K | $200 | - | - | No code required — discount via link | 1-Step evaluation with optional daily loss limit and 40% or 50% consistency. |
-| Elite | $150K | $270 | - | - | No code required — discount via link | 1-Step evaluation with optional daily loss limit and 40% or 50% consistency. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Apprentice | $50K | USD | $158 | - | - | No code required — discount via link | 1-Step evaluation with no consistency requirement; pass in 1 day. |
+| Apprentice | $100K | USD | $236 | - | - | No code required — discount via link | 1-Step evaluation with no consistency requirement; pass in 1 day. |
+| Apprentice | $150K | USD | $287 | - | - | No code required — discount via link | 1-Step evaluation with no consistency requirement; pass in 1 day. |
+| Elite | $50K | USD | $120 | - | - | No code required — discount via link | 1-Step evaluation with optional daily loss limit and 40% or 50% consistency. |
+| Elite | $100K | USD | $200 | - | - | No code required — discount via link | 1-Step evaluation with optional daily loss limit and 40% or 50% consistency. |
+| Elite | $150K | USD | $270 | - | - | No code required — discount via link | 1-Step evaluation with optional daily loss limit and 40% or 50% consistency. |
 
 ### Legends Trading evaluation rules by program
 
 - **Apprentice (e.g. $50K)**
-  - Challenge: Profit Target: $3,000 · Max Drawdown: $2,000 (EOD Trailing) · Min Trading Days: 1 · Consistency: None · Leverage: 2 contracts / 20 micros
-  - Performance: Max Drawdown: $2,000 (EOD Trailing) · Profit Split: 90% · First Payout: Twice per month · Leverage: 2 contracts / 20 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $3,000 · Daily Drawdown: Not Published · Max Drawdown: $2,000 (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: Not Published · Eval Consistency: No (No consistency requirement) · Max Leverage: Not Published · Max Contracts: 2 Minis / 20 Micros · Activation Fee: $99 (one-time) · Monthly Fee: $59/mo (Evaluation) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (No consistency requirement) · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Elite (e.g. $50K)**
-  - Challenge: Profit Target: $3,000 · Daily Drawdown: $1,200 (optional) · Max Drawdown: $2,000 (EOD Trailing) · Min Trading Days: 1 · Consistency: 40% or 50% · Leverage: 4 contracts / 40 micros
-  - Performance: Daily Drawdown: $1,200 (optional) · Max Drawdown: $2,000 (EOD Trailing) · Consistency: 40% or 50% · Profit Split: 90% · First Payout: Twice per month · Leverage: 4 contracts / 40 micros
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $3,000 · Daily Drawdown: $1,200 (optional) · Max Drawdown: $2,000 (EOD Trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 1 day · Time Limit: Not Published · Eval Consistency: Conditional (40%) — 40% or 50% consistency variant · Max Leverage: Not Published · Max Contracts: 4 Minis / 40 Micros · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Conditional (40%) — 40% or 50% consistency variant · Max Capital Allocation: Not Published · Scaling Plan: Not Published (Not Published) · First Payout Wait: Not Published · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Legends Trading active promotions & deal ledger
 

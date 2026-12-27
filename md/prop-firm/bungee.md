@@ -44,16 +44,16 @@ Compare every Bungee challenge side by side — regular and discounted checkout 
 
 The pricing table covers 8 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Turbo Lite Challenge | $10K | $30 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
-| Turbo Lite Challenge | $25K | $70 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
-| Turbo Lite Challenge | $50K | $140 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
-| Turbo Lite Challenge | $100K | $280 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
-| Turbo Challenge | $10K | $40 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
-| Turbo Challenge | $25K | $105 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
-| Turbo Challenge | $50K | $205 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
-| Turbo Challenge | $100K | $405 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Turbo Lite Challenge | $10K | USD | $30 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
+| Turbo Lite Challenge | $25K | USD | $70 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
+| Turbo Lite Challenge | $50K | USD | $140 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
+| Turbo Lite Challenge | $100K | USD | $280 | - | - | No code required — discount via link | 1-step Turbo Lite Challenge · 6% profit target · 2% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo Lite · 6% target · 2% static max DD · No daily loss limit |
+| Turbo Challenge | $10K | USD | $40 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
+| Turbo Challenge | $25K | USD | $105 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
+| Turbo Challenge | $50K | USD | $205 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
+| Turbo Challenge | $100K | USD | $405 | - | - | No code required — discount via link | 1-step Turbo Challenge · 9% profit target · 3% static max drawdown · No daily loss limit · No time limit / min trading days · 80% profit split · Turbo · 9% target · 3% static max DD · No daily loss limit |
 
 ### Bungee evaluation rules by program
 

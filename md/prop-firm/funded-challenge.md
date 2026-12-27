@@ -42,20 +42,20 @@ Compare every Funded Challenge challenge side by side — regular and discounted
 
 The pricing table covers 5 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2-Step Challenge | $10K | $89 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Starter |
-| 2-Step Challenge | $25K | $199 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Advanced |
-| 2-Step Challenge | $50K | $299 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Professional |
-| 2-Step Challenge | $100K | $499 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Elite |
-| 2-Step Challenge | $200K | $989 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Premier |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2-Step Challenge | $10K | USD | $89 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Starter |
+| 2-Step Challenge | $25K | USD | $199 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Advanced |
+| 2-Step Challenge | $50K | USD | $299 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Professional |
+| 2-Step Challenge | $100K | USD | $499 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Elite |
+| 2-Step Challenge | $200K | USD | $989 | - | - | No code required — discount via link | No Activation Fee - 2-Step Challenge - One-Time Payment · Premier |
 
 ### Funded Challenge evaluation rules by program
 
 - **2-Step Challenge (e.g. $10K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 5 days · Consistency: 50% (trade size) · Leverage: 1:100
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 5 days · Consistency: 50% (trade size) · Leverage: 1:100
-  - Performance: Profit Target: None · Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) · Min Trading Days: 5 days · Consistency: 50% (trade size) · Profit Split: 90% · First Payout: After 5 trading days · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 10% (static) (Static) · Profit Split: 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) — No single day may account for more than 50% of total profit target · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $350,000 (Up to 3 accounts, $350,000 total maximum allocation) · Scaling Plan: Not Published · First Payout Wait: 5 days · Payout Cycle: Bi-weekly — Twice a month after first payout; minimum subsequent withdrawal $100; Bank Transfer, PayPal, Crypto · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own EA allowed; third-party copy EA not allowed · Copy Trading: Conditional — Copy from own external account only; third-party signals not allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Conditional — Minimum 2-minute hold; ultra-short scalping prohibited · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Funded Challenge active promotions & deal ledger
 

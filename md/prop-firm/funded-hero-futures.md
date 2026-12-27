@@ -49,60 +49,65 @@ The Funded Hero Futures discount code PFD offers 70% off eligible accounts. Comp
 
 The pricing table covers 30 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Hero ZERO 1 Step | $25K | $209 | $62.70 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 1 Step | $50K | $314 | $94.20 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 1 Step | $75K | $398 | $119.40 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 1 Step | $100K | $524 | $157.20 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 1 Step | $150K | $681 | $204.30 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 2 Step | $50K | $198 | $59.40 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 2 Step | $75K | $230 | $69 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 2 Step | $100K | $282 | $84.60 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 2 Step | $150K | $387 | $116.10 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
-| Hero ZERO 2 Step | $200K | $450 | $135 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
-| Hero ONE 1 Step | $25K | $93 | $27.90 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
-| Hero ONE 1 Step | $50K | $146 | $43.80 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
-| Hero ONE 1 Step | $75K | $261 | $78.30 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
-| Hero ONE 1 Step | $100K | $314 | $94.20 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
-| Hero ONE 1 Step | $150K | $450 | $135 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
-| Hero ONE 2 Step | $50K | $93 | $27.90 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ONE 2 Step | $75K | $135 | $40.50 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ONE 2 Step | $100K | $177 | $53.10 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ONE 2 Step | $150K | $282 | $84.60 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero ONE 2 Step | $200K | $345 | $103.50 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
-| Hero Live | $10K | $368 | $110.40 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
-| Hero Live | $25K | $630 | $189 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
-| Hero Live | $50K | $891 | $267.30 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
-| Hero Live | $75K | $1,048 | $314.40 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
-| Hero Live | $100K | $1,365 | $409.50 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
-| Hero Live | $150K | $1,679 | $503.70 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
-| Hero X | $25K | $221 | $66.30 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
-| Hero X | $50K | $388 | $116.40 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
-| Hero X | $100K | $743 | $222.90 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
-| Hero X | $150K | $1,110 | $333 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Hero ZERO 1 Step | $25K | USD | $209 | $62.70 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $50K | USD | $314 | $94.20 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $75K | USD | $398 | $119.40 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $100K | USD | $524 | $157.20 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 1 Step | $150K | USD | $681 | $204.30 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $50K | USD | $198 | $59.40 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $75K | USD | $230 | $69 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $100K | USD | $282 | $84.60 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $150K | USD | $387 | $116.10 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ZERO 2 Step | $200K | USD | $450 | $135 | 70% off | PFD | No consistency rule in evaluation or when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $25K | USD | $93 | $27.90 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $50K | USD | $146 | $43.80 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $75K | USD | $261 | $78.30 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $100K | USD | $314 | $94.20 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 1 Step | $150K | USD | $450 | $135 | 70% off | PFD | 50% consistency in evaluation and when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $50K | USD | $93 | $27.90 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $75K | USD | $135 | $40.50 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $100K | USD | $177 | $53.10 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $150K | USD | $282 | $84.60 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero ONE 2 Step | $200K | USD | $345 | $103.50 | 70% off | PFD | No consistency rule in evaluation; 50% consistency when funded, with end-of-day trailing drawdown. |
+| Hero Live | $10K | USD | $368 | $110.40 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $25K | USD | $630 | $189 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $50K | USD | $891 | $267.30 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $75K | USD | $1,048 | $314.40 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $100K | USD | $1,365 | $409.50 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero Live | $150K | USD | $1,679 | $503.70 | 70% off | PFD | Instant funding with 20% consistency and end-of-day trailing drawdown. |
+| Hero X | $25K | USD | $221 | $66.30 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
+| Hero X | $50K | USD | $388 | $116.40 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
+| Hero X | $100K | USD | $743 | $222.90 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
+| Hero X | $150K | USD | $1,110 | $333 | 70% off | PFD | No daily drawdown and no consistency rule in evaluation or when funded. |
 
 ### Funded Hero Futures evaluation rules by program
 
 - **Hero ZERO 1 Step (e.g. $25K)**
-  - Phase 1: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,250 EOD Trailing · Min Trading Days: None · Consistency Rule: None · Leverage: 2 minis / 20 micros max contracts
-  - Performance Rules: Daily Drawdown: $900 · Max Drawdown: $1,250 EOD Trailing · Consistency Rule: 50% · Profit Split: 80/20 (1st), 85/15 (2nd), 90/10 (3rd+) · First Payout: $1,500 payout goal, 4 winning days ($75+) · Payout Cap: $800 · Leverage: 2 minis / 20 micros max contracts
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,250 EOD Trailing (End-of-Day (EOD)) · Profit Split: 80/20 (1st), 85/15 (2nd), 90/10 (3rd+) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: Free ($0) · Reset Fee: $99 · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Funded daily drawdown applies per size; max drawdown is end-of-day trailing.) · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $450,000 ($450K max capital per trader) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: 3 days — After 4 winning days (0.3% each) · Payout Buffer: $1,500 · Payout Cap: $800
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Hero ZERO 2 Step (e.g. $50K)**
-  - Phase 1: Profit Target: $2,800 · Daily Drawdown: None · Max Drawdown: $2,300 EOD Trailing · Min Trading Days: None · Consistency Rule: None · Leverage: 9 minis / 90 micros max contracts
-  - Phase 2: Profit Target: $2,100 · Daily Drawdown: $1,275 · Max Drawdown: $1,725 EOD Trailing · Min Trading Days: None · Consistency Rule: None · Leverage: 9 minis / 90 micros max contracts
-  - Performance Rules: Daily Drawdown: $1,700 · Max Drawdown: $2,300 EOD Trailing · Consistency Rule: None · Profit Split: 85/15 (1st), 90/10 (2nd), 95/5 (3rd+) · First Payout: $1,500 payout goal, 3 winning days ($150+) · Payout Cap: $2,500 · Leverage: 9 minis / 90 micros max contracts
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: $2,800 · Phase 2: $2,100 · Daily Drawdown: None · Max Drawdown: $2,300 EOD Trailing (End-of-Day (EOD)) · Profit Split: 85/15 (1st), 90/10 (2nd), 95/5 (3rd+) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 9 Mini / 90 Micro · Activation Fee: Free ($0) · Reset Fee: $79 · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Max drawdown is end-of-day trailing.) · Funded Consistency: No · Max Capital Allocation: $450,000 ($450K max capital per trader) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: 3 days — Winning-days requirement per official price table · Payout Cap: $2,500
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Hero ONE 1 Step (e.g. $25K)**
-  - Phase 1: Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,250 EOD Trailing · Min Trading Days: None · Consistency Rule: 50% · Leverage: 2 minis / 20 micros max contracts
-  - Performance Rules: Daily Drawdown: $900 · Max Drawdown: $1,250 EOD Trailing · Consistency Rule: 50% · Profit Split: 80/20 (1st), 85/15 (2nd), 90/10 (3rd+) · First Payout: $1,500 payout goal, 4 winning days ($75+) · Payout Cap: $800 · Leverage: 2 minis / 20 micros max contracts
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: None · Max Drawdown: $1,250 EOD Trailing (End-of-Day (EOD)) · Profit Split: 80/20 (1st), 85/15 (2nd), 90/10 (3rd+) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Not Published · Max Contracts: 2 Mini / 20 Micro · Activation Fee: $149 (one-time) · Reset Fee: $99 · Monthly Fee: None (One-time fee) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Funded daily drawdown applies per size; max drawdown is end-of-day trailing.) · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $450,000 ($450K max capital per trader) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: 3 days — After 4 winning days (0.3% each) · Payout Buffer: $1,500 · Payout Cap: $800
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Hero ONE 2 Step (e.g. $50K)**
-  - Phase 1: Profit Target: $2,800 · Daily Drawdown: None · Max Drawdown: $2,300 EOD Trailing · Min Trading Days: None · Consistency Rule: None · Leverage: 9 minis / 90 micros max contracts
-  - Phase 2: Profit Target: $2,100 · Daily Drawdown: $1,275 · Max Drawdown: $1,725 EOD Trailing · Min Trading Days: None · Consistency Rule: None · Leverage: 9 minis / 90 micros max contracts
-  - Performance Rules: Daily Drawdown: $1,700 · Max Drawdown: $2,300 EOD Trailing · Consistency Rule: 50% · Profit Split: 85/15 (1st), 90/10 (2nd), 95/5 (3rd+) · First Payout: $1,500 payout goal, 3 winning days ($150+) · Payout Cap: $2,500 · Leverage: 9 minis / 90 micros max contracts
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: $2,800 · Phase 2: $2,100 · Daily Drawdown: None · Max Drawdown: $2,300 EOD Trailing (End-of-Day (EOD)) · Profit Split: 85/15 (1st), 90/10 (2nd), 95/5 (3rd+) · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: 9 Mini / 90 Micro · Activation Fee: $99 (one-time) · Reset Fee: $79 · Monthly Fee: None (One-time fee) · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Funded daily drawdown applies per size; max drawdown is end-of-day trailing.) · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $450,000 ($450K max capital per trader) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: 3 days — After 4 winning days (0.3% each) · Payout Buffer: Not Published · Payout Cap: $2,500
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Hero Live (e.g. $10K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $500 EOD Trailing · Consistency Rule: 20% · Profit Split: 90/10 · First Payout: $1,000 payout goal, 5 winning days ($30+); 2nd+ goal $850 · Payout Cap: $500 · Leverage: 1 mini / 10 micros max contracts
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (No Evaluation) · Daily Drawdown: None · Max Drawdown: $500 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 5 winning days · Time Limit: Unlimited · Eval Consistency: Yes (20% max/day) · Max Leverage: Not Published · Max Contracts: 1 Mini / 10 Micro · Activation Fee: Free ($0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Max drawdown is end-of-day trailing.) · Funded Consistency: Yes (20% max/day) · Max Capital Allocation: $450,000 ($450K max capital per trader) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: 3 days — After 5 winning days (0.3% each) · Payout Buffer: $1,000 · Payout Cap: $500
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Hero X (e.g. $25K)**
-  - Phase 1: Profit Target: $1,250 · Daily Drawdown: None · Max Drawdown: $1,000 EOD Trailing · Min Trading Days: None · Consistency Rule: 50% · Leverage: 2 minis / 20 micros max contracts
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $1,000 EOD Trailing · Consistency Rule: None · Profit Split: 90/10 · First Payout: No payout goal, 5 winning days ($100+) · Payout Cap: 60% of profit, up to $1,000 · Leverage: 2 minis / 20 micros max contracts
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,250 · Daily Drawdown: None · Max Drawdown: $1,000 EOD Trailing (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Not Published · Max Contracts: Per size (official price table) · Activation Fee: Free ($0) · Reset Fee: $47 · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Max drawdown is end-of-day trailing.) · Funded Consistency: No · Max Capital Allocation: $450,000 ($450K max capital per trader) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: 3 days — After 5 winning days (0.3% each) · Payout Buffer: None ($0) · Payout Cap: 60%
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Funded Hero Futures active promotions & deal ledger
 

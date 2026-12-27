@@ -42,37 +42,38 @@ Compare every PropW challenge side by side — regular and discounted checkout f
 
 The pricing table covers 15 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| HourTrader | $10K | $5 | - | - | No code required — discount via link | Official default variant: 1-hour duration, 5 USDT assessment level, 2x reward multiplier. One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 2-Step Challenge | $5K | $69 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 2-Step Challenge | $10K | $99 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 2-Step Challenge | $50K | $399 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 2-Step Challenge | $100K | $799 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 2-Step Challenge | $200K | $1,599 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 1-Step Challenge | $1K | $25 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 1-Step Challenge | $5K | $79 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 1-Step Challenge | $10K | $149 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 1-Step Challenge | $50K | $499 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| 1-Step Challenge | $100K | $999 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| Instant Funding | $0.5K | $35 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| Instant Funding | $2K | $109 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| Instant Funding | $5K | $239 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · No Activation Fee |
-| Instant Funding | $10K | $10,000 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Price in USDT. · TRADING WARS: Original 10,000 USDT, Now 1 USDT. No Activation Fee |
+| Account | Account Size | Currency | Regular (USDT) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| HourTrader | $10K | USDT | 5 USDT | - | - | No code required — discount via link | Prices in USDT. Official default variant: 1-hour duration, 5 USDT assessment level, 2x reward multiplier. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 2-Step Challenge | $5K | USDT | 69 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 2-Step Challenge | $10K | USDT | 99 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 2-Step Challenge | $50K | USDT | 399 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 2-Step Challenge | $100K | USDT | 799 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 2-Step Challenge | $200K | USDT | 1,599 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 1-Step Challenge | $1K | USDT | 25 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 1-Step Challenge | $5K | USDT | 79 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 1-Step Challenge | $10K | USDT | 149 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 1-Step Challenge | $50K | USDT | 499 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| 1-Step Challenge | $100K | USDT | 999 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Instant Funding | $0.5K | USDT | 35 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Instant Funding | $2K | USDT | 109 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Instant Funding | $5K | USDT | 239 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
+| Instant Funding | $10K | USDT | 449 USDT | - | - | No code required — discount via link | Prices in USDT. One-Time Payment. No Activation Fee. · No Activation Fee |
 
 ### PropW evaluation rules by program
 
 - **HourTrader (e.g. $10K)**
-  - Challenge Rules: Profit Target: $135 · Daily Drawdown: None · Max Drawdown: $75 (fixed) · Min Trading Days: None (1-hour duration) · Profit Split: 2x assessment fee ($10 reward) · First Payout: Within 24 hours of approval (max 48 hours) · Payout Cap: $10 · Leverage: Up to 5x
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $135 · Daily Drawdown: None · Max Drawdown: $75 (fixed) · Profit Split: 2x assessment fee ($10 reward) · Min Trading Days: None (1-hour duration) · Max Leverage: Up to 5x
+  - Funded & Scaling: Payout Cap: $10
 - **2-Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 5% · Daily Drawdown: 5% (resets 00:00 UTC+8) · Max Drawdown: 10% (static) · Min Trading Days: 3 profitable days (min. daily profit 0.7%) · Leverage: 5:1
-  - Phase 2: Profit Target: 10% · Daily Drawdown: 5% (resets 00:00 UTC+8) · Max Drawdown: 10% (static) · Min Trading Days: 3 profitable days (min. daily profit 0.7%) · Leverage: 5:1
-  - Performance Rules: Max Drawdown: 10% (static) · Daily Drawdown: 5% (resets 00:00 UTC+8) · Consistency: 45% · Profit Split: 80% · First Payout: 14 calendar days · Payout Cap: $500 per request (10% of initial account; no total cap) · Leverage: 5:1
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 5% · Phase 2: 10% · Daily Drawdown: 5% (resets 00:00 UTC+8) · Max Drawdown: 10% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 profitable days (min. daily profit 0.7%) · Time Limit: Unlimited · Max Leverage: 5:1
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (45% max/day) · First Payout Wait: 14 days · Payout Cap: 10%
 - **1-Step Challenge (e.g. $1K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 4% (resets 00:00 UTC+8) · Max Drawdown: 6% (static) · Min Trading Days: 3 profitable days (min. daily profit 1%) · Leverage: 5:1
-  - Performance Rules: Max Drawdown: 6% (static) · Daily Drawdown: 4% (resets 00:00 UTC+8) · Consistency: 40% · Profit Split: 80% · First Payout: 14 calendar days · Payout Cap: $100 per request (10% of initial account; no total cap) · Leverage: 5:1
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 4% (resets 00:00 UTC+8) · Max Drawdown: 6% (static) (Static) · Profit Split: 80% · Min Trading Days: 3 profitable days (min. daily profit 1%) · Time Limit: Unlimited · Max Leverage: 5:1
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · First Payout Wait: 14 days · Payout Cap: 10%
 - **Instant Funding (e.g. $0.5K)**
-  - Performance Rules: Max Drawdown: 8% (static) · Daily Drawdown: None · Consistency: 25% · Profit Split: 70% · First Payout: 14 calendar days · Payout Cap: $50 per request (10% of initial account; no total cap) · Leverage: 5:1
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: Unlimited · Max Drawdown: 8% (Static) · Profit Split: 70% · Max Leverage: 5:1
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) · First Payout Wait: 14 days · Payout Cap: 10%
 
 ## PropW active promotions & deal ledger
 

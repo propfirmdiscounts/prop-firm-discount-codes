@@ -40,62 +40,70 @@ Perpetuals traders can compare Mubite's full ladder on this profile, from One-St
 
 Compare every Mubite challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/mubite.
 
-The pricing table covers 32 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 33 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| One-Step Pro | $5K | $89 | $44.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Pro | $10K | $129 | $64.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Pro | $25K | $289 | $144.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Pro | $50K | $519 | $259.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Pro | $100K | $819 | $409.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Pro | $200K | $1,199 | $599.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Lite | $5K | $49 | $24.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Lite | $10K | $79 | $39.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Lite | $25K | $159 | $79.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Lite | $50K | $289 | $144.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Lite | $100K | $459 | $229.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| One-Step Lite | $200K | $669 | $334.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Two-Step Pro | $5K | $65 | $32.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Two-Step Pro | $10K | $110 | $55 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Two-Step Pro | $25K | $249 | $124.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Two-Step Pro | $50K | $419 | $209.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Two-Step Pro | $100K | $729 | $364.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Two-Step Pro | $200K | $1,099 | $549.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Nitro | $10K | $100.90 | $50.45 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.90 now, remainder only after passing. · $19.90 now + $81.00 after passing |
-| Nitro | $25K | $230.90 | $115.45 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.90 now, remainder only after passing. · $19.90 now + $211.00 after passing |
-| Nitro | $50K | $409.90 | $204.95 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.90 now, remainder only after passing. · $19.90 now + $390.00 after passing |
-| Nitro | $100K | $660.90 | $330.45 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.90 now, remainder only after passing. · $19.90 now + $641.00 after passing |
-| Instant Pro | $5K | $225 | $112.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Pro | $10K | $440 | $220 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Pro | $25K | $1,099 | $549.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Pro | $50K | $2,199 | $1,099.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Pro | $100K | $4,399 | $2,199.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Lite | $5K | $149 | $74.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Lite | $10K | $259 | $129.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Lite | $25K | $799 | $399.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Lite | $50K | $1,299 | $649.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
-| Instant Lite | $100K | $2,999 | $1,499.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| One-Step Pro | $5K | USD | $89 | $44.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Pro | $10K | USD | $129 | $64.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Pro | $25K | USD | $289 | $144.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Pro | $50K | USD | $519 | $259.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Pro | $100K | USD | $819 | $409.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Pro | $200K | USD | $1,199 | $599.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Lite | $5K | USD | $49 | $24.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Lite | $10K | USD | $79 | $39.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Lite | $25K | USD | $159 | $79.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Lite | $50K | USD | $289 | $144.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Lite | $100K | USD | $459 | $229.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| One-Step Lite | $200K | USD | $669 | $334.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Two-Step Pro | $5K | USD | $65 | $32.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Two-Step Pro | $10K | USD | $110 | $55 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Two-Step Pro | $25K | USD | $249 | $124.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Two-Step Pro | $50K | USD | $419 | $209.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Two-Step Pro | $100K | USD | $729 | $364.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Two-Step Pro | $200K | USD | $1,099 | $549.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Nitro | $10K | USD | $108.98 | $54.49 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.98 now, remainder only after passing. · $19.98 now + $89.00 after passing |
+| Nitro | $25K | USD | $238.98 | $119.49 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.98 now, remainder only after passing. · $19.98 now + $219.00 after passing |
+| Nitro | $50K | USD | $418.98 | $209.49 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.98 now, remainder only after passing. · $19.98 now + $399.00 after passing |
+| Nitro | $100K | USD | $668.98 | $334.49 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.98 now, remainder only after passing. · $19.98 now + $649.00 after passing |
+| Nitro | $200K | USD | $1,018.98 | $509.49 | 50% off | No code required — discount via link | Default options (no add-ons). Pay after you pass: $19.98 now, remainder only after passing. · $19.98 now + $999.00 after passing |
+| Instant Pro | $5K | USD | $225 | $112.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Pro | $10K | USD | $440 | $220 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Pro | $25K | USD | $1,099 | $549.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Pro | $50K | USD | $2,199 | $1,099.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Pro | $100K | USD | $4,399 | $2,199.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Lite | $5K | USD | $149 | $74.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Lite | $10K | USD | $259 | $129.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Lite | $25K | USD | $799 | $399.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Lite | $50K | USD | $1,299 | $649.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
+| Instant Lite | $100K | USD | $2,999 | $1,499.50 | 50% off | No code required — discount via link | Default options (no add-ons). One-Time Payment. No Activation Fee. |
 
 ### Mubite evaluation rules by program
 
 - **One-Step Pro (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (static) · Min Trading Days: None (3 profitable days) · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (static) · Consistency: <30% Funded Score · Profit Split: 80% · First Payout: On demand · Payout Cap: 2.5% → 5% (payouts 1–6), then none · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 6% (static) (Static) · Profit Split: 80% – 90% · Min Trading Days: None (3 profitable days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (30% max/day) — Funded Score must be below 30% (largest winning day vs total profit) · Max Capital Allocation: $400,000 ($400K starting total across funded accounts; up to $1M after scaling) · Scaling Plan: Each successful scaling step doubles the account, up to $1,000,000 in total capital · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand first payout, then every 14 days — 3 profitable days (+0.5%/day); minimum payout $50 · Payout Buffer: 3% · Payout Cap: 2.5% → 5% (payouts 1–6), then none
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own-built bots on Bybit only; no external bots on Cleo · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **One-Step Lite (e.g. $5K)**
-  - Challenge Rules: Profit Target: 8% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 4% (static) · Min Trading Days: None (5 profitable days) · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% (equity-based) · Max Drawdown: 4% (static) · Consistency: <20% Funded Score · Profit Split: 80% · First Payout: On demand · Payout Cap: 2.5% → 5% (payouts 1–6), then none · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 8% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 4% (static) (Static) · Profit Split: 80% – 90% · Min Trading Days: None (5 profitable days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) — Funded Score must be below 20% (largest winning day vs total profit) · Max Capital Allocation: $400,000 ($400K starting total across funded accounts; up to $1M after scaling) · Scaling Plan: Each successful scaling step doubles the account, up to $1,000,000 in total capital · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand first payout, then every 14 days — 5 profitable days (+0.5%/day); minimum payout $50 · Payout Buffer: 3% · Payout Cap: 2.5% → 5% (payouts 1–6), then none
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own-built bots on Bybit only; no external bots on Cleo · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Two-Step Pro (e.g. $5K)**
-  - Phase 1 Rules: Profit Target: 10% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% (static) · Min Trading Days: None (3 profitable days) · Consistency: None · Leverage: 1:100
-  - Phase 2 Rules: Profit Target: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% (static) · Min Trading Days: None (2 profitable days) · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% (static) · Consistency: <40% Funded Score · Profit Split: 80% · First Payout: On demand · Payout Cap: 2.5% → 5% (payouts 1–6), then none · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 5% (equity-based) · Max Drawdown: 8% – 10% (static) (Static) · Profit Split: 80% – 90% · Min Trading Days: None (3 profitable days Phase 1, 2 Phase 2) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: 100% Refundable with 1st Payout (Challenge fee refunded with first payout) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) — Funded Score must be below 40% (largest winning day vs total profit) · Max Capital Allocation: $400,000 ($400K starting total across funded accounts; up to $1M after scaling) · Scaling Plan: Each successful scaling step doubles the account, up to $1,000,000 in total capital · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand first payout, then every 14 days — No profitable-days requirement; minimum payout $50 · Payout Buffer: 3% · Payout Cap: 2.5% → 5% (payouts 1–6), then none
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own-built bots on Bybit only; no external bots on Cleo · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Nitro (e.g. $10K)**
-  - Challenge Rules: Profit Target: 5% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 5% (static) · Min Trading Days: None (3 profitable days) · Consistency: None · Leverage: 1:100
-  - Performance Rules: Daily Drawdown: 3% (equity-based) · Max Drawdown: 5% (static) · Consistency: <20% Funded Score · Profit Split: 80% · First Payout: On demand · Payout Cap: 2.5% → 5% (payouts 1–6), then none · Leverage: 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 2% · Daily Drawdown: 3% (equity-based) · Max Drawdown: 5% (static) (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) — Funded Score must be below 20% (largest winning day vs total profit) · Max Capital Allocation: $400,000 ($400K starting total across funded accounts; up to $1M after scaling) · Scaling Plan: Each successful scaling step doubles the account, up to $1,000,000 in total capital · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand first payout, then every 14 days — Minimum payout $50 · Payout Buffer: 3% · Payout Cap: 2.5% → 5% (payouts 1–6), then none
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own-built bots on Bybit only; no external bots on Cleo · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant Pro (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 10% (static), then 5% · Min Trading Days: 3 profitable days · Consistency: <30% Funded Score · Profit Split: 70% · First Payout: On demand · Payout Cap: 2.5% → 5% (payouts 1–6), then none · Leverage: 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: None · Max Drawdown: 10% initial, then floor 5% below milestone equity (Smart Drawdown) (Relative) · Profit Split: 70% – 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (25% max/day) — Funded Score must be below 25% (largest winning day vs total profit) · Max Capital Allocation: $400,000 ($400K starting total across funded accounts; up to $1M after scaling) · Scaling Plan: Each successful scaling step doubles the account, up to $1,000,000 in total capital · First Payout Wait: 14 days · Payout Cycle: Every 14 days — First payout after +5% profit and 14 days; minimum payout $50 · Payout Buffer: Smart Drawdown floor 5% below milestone equity · Payout Cap: 2.5% → 5% (payouts 1–6), then none
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own-built bots on Bybit only; no external bots on Cleo · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Instant Lite (e.g. $5K)**
-  - Performance Rules: Daily Drawdown: 3% (equity-based) · Max Drawdown: 8% (static), then 5% · Min Trading Days: 5 profitable days · Consistency: <20% Funded Score · Profit Split: 70% · First Payout: On demand · Payout Cap: 2.5% → 5% (payouts 1–6), then none · Leverage: 1:100
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 3% · Max Drawdown: 8% initial, then floor 5% below milestone equity (Smart Drawdown) (Relative) · Profit Split: 70% – 80% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: 1:100 · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (15% max/day) — Funded Score must be below 15% (largest winning day vs total profit) · Max Capital Allocation: $400,000 ($400K starting total across funded accounts; up to $1M after scaling) · Scaling Plan: Each successful scaling step doubles the account, up to $1,000,000 in total capital · First Payout Wait: 14 days · Payout Cycle: Every 14 days — 7 profitable days (+0.5%/day) per payout cycle; minimum payout $50 · Payout Buffer: Smart Drawdown floor 5% below milestone equity · Payout Cap: 2.5% → 5% (payouts 1–6), then none
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Conditional — Own-built bots on Bybit only; no external bots on Cleo · Copy Trading: Prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Mubite active promotions & deal ledger
 

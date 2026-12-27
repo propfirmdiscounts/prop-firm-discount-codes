@@ -43,49 +43,56 @@ Plutus Trade Base, also known as PTB Funding, is profiled here with company info
 
 Compare every Plutus Trade Base challenge side by side — regular and discounted checkout fees across all account sizes. Redeem at checkout via https://propfirmdiscount.com/go/plutustradebase.
 
-The pricing table covers 21 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
+The pricing table covers 23 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 1 Step Freedom | $10K | $98 | $49 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 1 Step Freedom | $20K | $198 | $99 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 1 Step Freedom | $50K | $398 | $199 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 1 Step Freedom | $100K | $598 | $299 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 1 Step Lightning | $20K | $157 | $78.50 | 50% off | No code required — discount via link | Prices in EUR (€). Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
-| 1 Step Lightning | $50K | $207 | $103.50 | 50% off | No code required — discount via link | Prices in EUR (€). Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
-| 1 Step Lightning | $100K | $247 | $123.50 | 50% off | No code required — discount via link | Prices in EUR (€). Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
-| 1 Step Lightning | $200K | $397 | $198.50 | 50% off | No code required — discount via link | Prices in EUR (€). Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
-| 1 Step Lightning | $500K | $647 | $323.50 | 50% off | No code required — discount via link | Prices in EUR (€). Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
-| Adventure | $500K | $199 | $99.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 2 Step Challenge | $5K | $98 | $49 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 2 Step Challenge | $10K | $238 | $119 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 2 Step Challenge | $20K | $400 | $200 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 2 Step Challenge | $50K | $749 | $374.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 2 Step Challenge | $100K | $749 | $374.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| 2 Step Challenge | $200K | $1,202 | $601 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| Instant | $5K | $328 | $164 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| Instant | $20K | $1,198 | $599 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| Instant | $50K | $1,650 | $825 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| Instant | $100K | $628 | $314 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
-| Instant | $200K | $1,650 | $825 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. Prices in EUR (€). |
+| Account | Account Size | Currency | Regular (€) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 1 Step Freedom | $10K | EUR | €98 | €49 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 1 Step Freedom | $20K | EUR | €198 | €99 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 1 Step Freedom | $50K | EUR | €398 | €199 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 1 Step Freedom | $100K | EUR | €598 | €299 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 1 Step Lightning | $20K | EUR | €157 | €78.50 | 50% off | No code required — discount via link | Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
+| 1 Step Lightning | $50K | EUR | €207 | €103.50 | 50% off | No code required — discount via link | Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
+| 1 Step Lightning | $100K | EUR | €247 | €123.50 | 50% off | No code required — discount via link | Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
+| 1 Step Lightning | $200K | EUR | €397 | €198.50 | 50% off | No code required — discount via link | Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
+| 1 Step Lightning | $500K | EUR | €647 | €323.50 | 50% off | No code required — discount via link | Lightning Pro variant (official default). Activation after pass: total = starter + activation — $20K: €28 + €129; $50K: €48 + €159; $100K: €58 + €189; $200K: €98 + €299; $500K: €148 + €499. |
+| Adventure | $500K | EUR | €199 | €99.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 2 Step Challenge | $5K | EUR | €98 | €49 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 2 Step Challenge | $10K | EUR | €238 | €119 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 2 Step Challenge | $20K | EUR | €400 | €200 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 2 Step Challenge | $50K | EUR | €749 | €374.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 2 Step Challenge | $100K | EUR | €749 | €374.50 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| 2 Step Challenge | $200K | EUR | €1,202 | €601 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| Instant | $1K | EUR | €10 | €5 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| Instant | $2.5K | EUR | €30 | €15 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| Instant | $5K | EUR | €58 | €29 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| Instant | $20K | EUR | €1,198 | €599 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| Instant | $50,000K | EUR | €1,650 | €825 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| Instant | $100K | EUR | €628 | €314 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
+| Instant | $200K | EUR | €1,650 | €825 | 50% off | No code required — discount via link | No Activation Fee. One-Time Payment. |
 
 ### Plutus Trade Base evaluation rules by program
 
 - **1 Step Freedom (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 10% · Consistency: 50% (Best Day) · Leverage: Up to 1:100
-  - Performance Rules: Max Drawdown: 4% (Trailing) · Min Trading Days: 0 · Consistency: 50% (Best Day) · Profit Split: Up to 95% · First Payout: Day 1 · Payout Cap: Skill Score based · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% · Max Drawdown: 10% (Trailing) · Profit Split: Up to 95% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) · Max Leverage: Up to 1:100 · Activation Fee: Free (€0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (50% max/day) · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale up to $1M allocation (official site) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: Skill Score based
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **1 Step Lightning (e.g. $20K)**
-  - Challenge Rules: Profit Target: 3% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) · Min Trading Days: 0 · Consistency: 40% (Best Day) · Leverage: Up to 1:100
-  - Performance Rules: Daily Drawdown: 2% · Max Drawdown: 4% (Static) · Min Trading Days: 0 · Consistency: 40% (Best Day) · Profit Split: 70% · First Payout: 7 days · Payout Cap: Skill Score based · Leverage: Up to 1:100
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 3% · Daily Drawdown: 3% · Max Drawdown: 6% (Static) (Static) · Profit Split: 70% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: Yes (40% max/day) — Best day max 40% of total profit · Max Leverage: Up to 1:100 · Activation Fee: €129 (one-time) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: Non-refundable · No Activation Fee: No · One-Time Payment: No
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (40% max/day) · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale up to $1M allocation (official site) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: Skill Score based
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **Adventure (e.g. $500K)**
-  - Challenge Rules: Profit Target: 4% · Daily Drawdown: None · Max Drawdown: 5% (Trailing) · Min Trading Days: 30
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $10,000 (Static) · Min Trading Days: 5 funded days · Profit Split: Up to 95% · First Payout: 5 days · Payout Cap: No cap
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 4% · Daily Drawdown: None · Max Drawdown: 5% (Trailing) (Trailing) · Profit Split: Up to 95% · Min Trading Days: 30 days · Time Limit: Not Published · Eval Consistency: No · Max Leverage: Not Published · Activation Fee: Free (€0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $500,000 · Scaling Plan: Not Published (Not Published) · First Payout Wait: 5 days · Payout Cycle: On-demand — After 5 funded trading days; withdraw any amount anytime · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 - **2 Step Challenge (e.g. $5K)**
-  - Phase 1: Profit Target: 8% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 0 · Consistency: None · Leverage: 1:30
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 0 · Consistency: None · Leverage: 1:30
-  - Performance Rules: Daily Drawdown: 4% · Max Drawdown: 8% (Static) · Min Trading Days: 0 · Consistency: None · Profit Split: 80-95% · First Payout: 14 days · Payout Cap: No cap · Leverage: 1:30
-- **Instant (e.g. $5K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: None · Max Drawdown: 10% (Trailing) · Min Trading Days: 7 · Profit Split: Up to 95% · First Payout: On demand · Leverage: Up to 1:50
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 8% · Phase 2: 5% · Daily Drawdown: 4% · Max Drawdown: 8% (Static) (Static) · Profit Split: 80-95% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No (No consistency rule) · Max Leverage: 1:30 · Activation Fee: Free (€0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale up to $1M allocation (official site) · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand · Payout Buffer: None ($0) · Payout Cap: Skill Score based
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Allowed · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
+- **Instant (e.g. $1K)**
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: 5% · Daily Drawdown: None · Max Drawdown: 10% (Trailing; locks at 5% profit) (Trailing) · Profit Split: Up to 95% · Min Trading Days: 7 days · Time Limit: Unlimited · Eval Consistency: Yes (15% max/day) — Consistency rule 15% · Max Leverage: Up to 1:50 · Activation Fee: Free (€0) · Reset Fee: Not Available · Monthly Fee: None (One-time fee) · Market Data Fee: Free (€0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Trailing drawdown locks at 5% profit) · Funded Consistency: Yes (15% max/day) — Consistency rule 15% · Max Capital Allocation: $1,000,000 · Scaling Plan: Scale up to $1M allocation (official site) · First Payout Wait: 7 days · Payout Cycle: Every 7 days — Minimum payout $1 · Payout Buffer: None ($0) · Payout Cap: Skill Score based
+  - Trading Rules: News Trading: Conditional — News trading via add-on · Expert Advisors (EAs): Prohibited · Copy Trading: Allowed · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Allowed · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Plutus Trade Base active promotions & deal ledger
 

@@ -45,25 +45,27 @@ Compare every TradeDay challenge side by side — regular and discounted checkou
 
 The pricing table covers 8 account options across the Futures market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Quick Pay | $25K | $99 | $39.60 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Quick Pay | $50K | $124 | $49.60 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Quick Pay | $100K | $248 | $99.20 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Quick Pay | $150K | $398 | $159.20 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $25K | $173 | $69.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $50K | $248 | $99.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $100K | $498 | $199.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
-| Fast Pass | $150K | $725 | $290 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Quick Pay | $25K | USD | $99 | $39.60 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Quick Pay | $50K | USD | $124 | $49.60 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Quick Pay | $100K | USD | $248 | $99.20 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Quick Pay | $150K | USD | $398 | $159.20 | 60% off | No code required — discount via link | Intraday drawdown, Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $25K | USD | $173 | $69.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $50K | USD | $248 | $99.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $100K | USD | $498 | $199.20 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
+| Fast Pass | $150K | USD | $725 | $290 | 60% off | No code required — discount via link | End of Day drawdown (Intraday unavailable for Fast Pass), Tradovate/NinjaTrader platform (official default variant). |
 
 ### TradeDay evaluation rules by program
 
 - **Quick Pay (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Max Drawdown: $1,000 (Intraday trailing) · Min Trading Days: 5 · Consistency: 30% · Leverage: 2 contracts (20 micros)
-  - Performance Rules: Max Drawdown: $1,000 (Intraday trailing) · Consistency: None · Profit Split: 50% below $4,000 net profit, 80% above $4,000, 90% Funded Live · First Payout: Day 1 ($250 min request, no buffer) · Payout Cap: No cap stated · Leverage: 2 contracts (20 micros)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: Not Published · Max Drawdown: $1,000 (Intraday trailing) (Intraday Trailing) · Profit Split: 50% below $4,000 net profit, 80% above $4,000, 90% Funded Live · Min Trading Days: 5 days · Time Limit: Not Published · Eval Consistency: Yes (30% max/day) — 30% consistency in evaluation · Max Leverage: Not Published · Max Contracts: 2 contracts (20 micros) · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Trailing Max Drawdown $1,000/$2,000/$3,000/$4,500 by size, calculated Intraday; Milestones: None) · Funded Consistency: No (Consistency: None in Funded Sim) · Max Capital Allocation: Not published in official price table · Scaling Plan: No (No position scaling: full position limit from day one — 2/5/10/15 contracts (20/50/50/50 micros) by size) · First Payout Wait: 1 day · Payout Cycle: Daily — Min payout request $250; no payout buffer · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Fast Pass (e.g. $25K)**
-  - Challenge Rules: Profit Target: $1,500 · Max Drawdown: $1,000 (End of Day trailing) · Min Trading Days: 3 · Consistency: 45% · Leverage: 2 contracts (20 micros)
-  - Performance Rules: Max Drawdown: $1,000 (End of Day trailing) · Consistency: 45% · Profit Split: 80% Funded Sim, 90% Funded Live · First Payout: After 5 days (5 profitable days x $100, $250 min request) · Payout Cap: $750 per cycle · Leverage: 1 contract (10 micros), scales +1 per $2,000 profit at EOD, max 2 minis
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: $1,500 · Daily Drawdown: Not Published · Max Drawdown: $1,000 (End of Day trailing) (End-of-Day (EOD)) · Profit Split: 80/20 · Min Trading Days: 3 days · Time Limit: Not Published · Eval Consistency: Yes (45% max/day) · Max Leverage: Not Published · Max Contracts: 2 contracts (20 micros) · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Trailing Max Drawdown $1,000/$2,000/$3,000/$4,500 by size, calculated End of Day) · Funded Consistency: Yes (45% max/day) — 45% consistency in Funded Sim · Max Capital Allocation: Not published in official price table · Scaling Plan: Funded position scaling: starts 1/2/4/6 contracts by size (25K/50K/100K/150K), +1 contract per $2,000 profit (EOD) up to 2/5/10/15 contracts; micros 10x minis · First Payout Wait: 5 days · Payout Cycle: Not Published (Min payout request $250; 5 profitable days with at least $150 profit each (Milestones)) · Payout Buffer: Not Published · Payout Cap: $750 per cycle
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## TradeDay active promotions & deal ledger
 

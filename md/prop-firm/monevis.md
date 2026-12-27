@@ -46,37 +46,39 @@ Compare every Monevis challenge side by side — regular and discounted checkout
 
 The pricing table covers 16 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code |
-|---|---|---|---|---|---|
-| Professional Instant | $3K | $29 | - | - | No code required — discount via link |
-| Professional Instant | $6K | $59 | - | - | No code required — discount via link |
-| Professional Instant | $10K | $99 | - | - | No code required — discount via link |
-| Professional Instant | $15K | $149 | - | - | No code required — discount via link |
-| Professional Instant | $25K | $249 | - | - | No code required — discount via link |
-| Professional Instant | $50K | $499 | - | - | No code required — discount via link |
-| Beginner One Step | $5K | $59 | - | - | No code required — discount via link |
-| Beginner One Step | $10K | $109 | - | - | No code required — discount via link |
-| Beginner One Step | $25K | $199 | - | - | No code required — discount via link |
-| Beginner One Step | $50K | $355 | - | - | No code required — discount via link |
-| Beginner One Step | $100K | $565 | - | - | No code required — discount via link |
-| Advanced Three Step | $5K | $35 | - | - | No code required — discount via link |
-| Advanced Three Step | $10K | $55 | - | - | No code required — discount via link |
-| Advanced Three Step | $25K | $145 | - | - | No code required — discount via link |
-| Advanced Three Step | $50K | $245 | - | - | No code required — discount via link |
-| Advanced Three Step | $100K | $385 | - | - | No code required — discount via link |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code |
+|---|---|---|---|---|---|---|
+| Professional Instant | $3K | USD | $29 | - | - | No code required — discount via link |
+| Professional Instant | $6K | USD | $59 | - | - | No code required — discount via link |
+| Professional Instant | $10K | USD | $99 | - | - | No code required — discount via link |
+| Professional Instant | $15K | USD | $149 | - | - | No code required — discount via link |
+| Professional Instant | $25K | USD | $249 | - | - | No code required — discount via link |
+| Professional Instant | $50K | USD | $499 | - | - | No code required — discount via link |
+| Beginner One Step | $5K | USD | $59 | - | - | No code required — discount via link |
+| Beginner One Step | $10K | USD | $109 | - | - | No code required — discount via link |
+| Beginner One Step | $25K | USD | $199 | - | - | No code required — discount via link |
+| Beginner One Step | $50K | USD | $355 | - | - | No code required — discount via link |
+| Beginner One Step | $100K | USD | $565 | - | - | No code required — discount via link |
+| Advanced Three Step | $5K | USD | $35 | - | - | No code required — discount via link |
+| Advanced Three Step | $10K | USD | $55 | - | - | No code required — discount via link |
+| Advanced Three Step | $25K | USD | $145 | - | - | No code required — discount via link |
+| Advanced Three Step | $50K | USD | $245 | - | - | No code required — discount via link |
+| Advanced Three Step | $100K | USD | $385 | - | - | No code required — discount via link |
 
 ### Monevis evaluation rules by program
 
 - **Professional Instant (e.g. $3K)**
-  - Performance Rules: Profit Target: 6% · Daily Drawdown: 2% (Static) · Max Drawdown: 8% (Static) · Consistency: None · Profit Split: 50% · First Payout: 7 or 14 days · Leverage: 1:6
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: 6% · Daily Drawdown: 2% · Max Drawdown: 8% (Static) · Profit Split: 50% · Min Trading Days: None (0 days) · Time Limit: 30 days (renewable) · Eval Consistency: No (No consistency rule) · Max Leverage: 1:6 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No (No consistency rule) · Max Capital Allocation: $50,000 · Scaling Plan: No (Maximum allocation $50K) · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Prohibited (±2m window) — Trade through news not allowed · Expert Advisors (EAs): Not Published · Copy Trading: Conditional — Own accounts only; copying other traders prohibited · Weekend Holding: Prohibited · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited — Hedging within same account prohibited · Martingale / Grid: Prohibited — Martingale/grid prohibited
 - **Beginner One Step (e.g. $5K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Min Trading Days: 2 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
-  - Performance Rules: Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (Static) · Max Drawdown: 6% (Static) (Static) · Profit Split: Up to 85% · Min Trading Days: 2 days · Time Limit: 45 days · Eval Consistency: Yes (70% max/day) — No single day may exceed 70% of total profit · Max Leverage: Up to 1:75 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (70% max/day) — No single day may exceed 70% of total profit · Max Capital Allocation: $300,000 · Scaling Plan: Scale up to $300,000 · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±2m window) — Funded: no trades 2 min before/after high-impact news; allowed in challenge · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Own accounts only; copying other traders prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited — Hedging within same account prohibited · Martingale / Grid: Prohibited — Martingale/grid prohibited
 - **Advanced Three Step (e.g. $5K)**
-  - Phase 1: Profit Target: 4% · Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Min Trading Days: 3 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
-  - Phase 2: Profit Target: 4% · Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Min Trading Days: 3 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
-  - Phase 3: Profit Target: 4% · Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Min Trading Days: 3 · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
-  - Performance Rules: Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) · Profit Split: Up to 85% · First Payout: 7 or 14 days · Leverage: Up to 1:75
+  - Evaluation & Fees: Program Type: 3-Step Evaluation · Profit Target: Phase 1: 4% · Phase 2: 4% · Phase 3: 4% · Daily Drawdown: 4% (Static) · Max Drawdown: 4% (Static) (Static) · Profit Split: Up to 85% · Min Trading Days: 3 days · Time Limit: 45 days · Eval Consistency: Yes (70% max/day) — No single day may exceed 70% of total profit · Max Leverage: Up to 1:75 · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (70% max/day) — No single day may exceed 70% of total profit · Max Capital Allocation: $300,000 · Scaling Plan: Scale up to $300,000 · First Payout Wait: 14 days · Payout Cycle: Bi-weekly — Minimum payout $100 · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Conditional (±2m window) — Funded: no trades 2 min before/after high-impact news; allowed in challenge · Expert Advisors (EAs): Allowed · Copy Trading: Conditional — Own accounts only; copying other traders prohibited · Weekend Holding: Allowed · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Prohibited — Hedging within same account prohibited · Martingale / Grid: Prohibited — Martingale/grid prohibited
 
 ## Monevis active promotions & deal ledger
 

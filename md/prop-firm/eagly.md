@@ -42,18 +42,18 @@ Compare every Eagly challenge side by side — regular and discounted checkout f
 
 The pricing table covers 10 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Instant | $0.5K | $15 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
-| Instant | $1K | $38 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
-| Instant | $2.5K | $150 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
-| Instant | $5K | $300 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
-| Instant | $10K | $600 | - | - | No code required — discount via link | Instant Funded · Prices in USDC · USDC |
-| 1-Step | $2K | $29 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
-| 1-Step | $5K | $79 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
-| 1-Step | $10K | $139 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
-| Turbo | $5K | $39 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
-| Turbo | $10K | $69 | - | - | No code required — discount via link | 1-Step Evaluation · Prices in USDC · USDC |
+| Account | Account Size | Currency | Regular (USDC) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Instant | $0.5K | USDC | 15 USDC | - | - | No code required — discount via link | Instant Funded |
+| Instant | $1K | USDC | 38 USDC | - | - | No code required — discount via link | Instant Funded |
+| Instant | $2.5K | USDC | 150 USDC | - | - | No code required — discount via link | Instant Funded |
+| Instant | $5K | USDC | 300 USDC | - | - | No code required — discount via link | Instant Funded |
+| Instant | $10K | USDC | 600 USDC | - | - | No code required — discount via link | Instant Funded |
+| 1-Step | $2K | USDC | 29 USDC | - | - | No code required — discount via link | 1-Step Evaluation |
+| 1-Step | $5K | USDC | 79 USDC | - | - | No code required — discount via link | 1-Step Evaluation |
+| 1-Step | $10K | USDC | 139 USDC | - | - | No code required — discount via link | 1-Step Evaluation |
+| Turbo | $5K | USDC | 39 USDC | - | - | No code required — discount via link | 1-Step Evaluation |
+| Turbo | $10K | USDC | 69 USDC | - | - | No code required — discount via link | 1-Step Evaluation |
 
 ### Eagly evaluation rules by program
 

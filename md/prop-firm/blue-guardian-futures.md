@@ -49,44 +49,53 @@ The Blue Guardian Futures discount code PFD offers 40% off eligible accounts. Co
 
 The pricing table covers 18 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Elite | $25K | $165 | $99 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
-| Elite | $50K | $231.67 | $139 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
-| Elite | $100K | $365 | $219 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
-| Elite | $150K | $498.33 | $299 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
-| Reserve | $25K | $90 | $54 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
-| Reserve | $50K | $148.33 | $89 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
-| Reserve | $100K | $265 | $159 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
-| Reserve | $150K | $373.33 | $224 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
-| Zero | $25K | $140 | $84 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
-| Zero | $50K | $198.33 | $119 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
-| Zero | $100K | $306.67 | $184 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
-| Zero | $150K | $423.33 | $254 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
-| Direct | $25K | $365 | $219 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
-| Direct | $50K | $581.67 | $349 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
-| Direct | $100K | $748.33 | $449 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
-| Direct | $150K | $915 | $549 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
-| Labs Instant Reserve | $50K | $570 | $342 | 40% off | PFD | Instant Reserve is a limited-time $50K instant funded account requiring 7 qualifying days per payout. |
-| Labs The Gauntlet | $50K | $69 | $41.40 | 40% off | PFD | A two-stage $50K challenge: bank $1,500 after the second stage or climb for a $3,000 final payout. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Elite | $25K | USD | $165 | $99 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Elite | $50K | USD | $231.67 | $139 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Elite | $100K | USD | $365 | $219 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Elite | $150K | USD | $498.33 | $299 | 40% off | PFD | Elite pairs a 6% one-step target with EOD trailing drawdown and a 3-day payout cadence. |
+| Reserve | $25K | USD | $90 | $54 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Reserve | $50K | USD | $148.33 | $89 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Reserve | $100K | USD | $265 | $159 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Reserve | $150K | USD | $373.33 | $224 | 40% off | PFD | Reserve lets traders choose a daily loss limit or none, with a 6% target and daily payout requests. |
+| Zero | $25K | USD | $140 | $84 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Zero | $50K | USD | $198.33 | $119 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Zero | $100K | USD | $306.67 | $184 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Zero | $150K | USD | $423.33 | $254 | 40% off | PFD | Zero combines a 6% target with daily payout requests and uncapped funded payouts. |
+| Direct | $25K | USD | $365 | $219 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Direct | $50K | USD | $581.67 | $349 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Direct | $100K | USD | $748.33 | $449 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Direct | $150K | USD | $915 | $549 | 40% off | PFD | Direct gives instant funded futures access with EOD static drawdown and scaling payout consistency. |
+| Labs Instant Reserve | $50K | USD | $570 | $342 | 40% off | PFD | Instant Reserve is a limited-time $50K instant funded account requiring 7 qualifying days per payout. |
+| Labs The Gauntlet | $50K | USD | $69 | $41.40 | 40% off | PFD | A two-stage $50K challenge: bank $1,500 after the second stage or climb for a $3,000 final payout. |
 
 ### Blue Guardian Futures evaluation rules by program
 
 - **Elite (e.g. $100K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: $2,000 (soft) · Max Drawdown: $3,500 (EOD trailing) · Min Trading Days: None · Consistency Rule: None
-  - Performance Rules: Daily Drawdown: $2,000 (soft) · Max Drawdown: $3,500 (EOD trailing) · Min Trading Days: 3 · Consistency Rule: 40% · Profit Split: 90% · First Payout: After 3 days · Payout Cap: $3,000 / $3,500 (2nd+)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: $2,000 (soft) · Max Drawdown: $3,500 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: None · Eval Consistency: No (None in evaluation; 40% in funded) · Max Leverage: Not Published · Max Contracts: 8 Mini / 80 Micro · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing; floor locks at starting balance + $100 after withdrawal) · Funded Consistency: Yes (40% max/day) — 40% max per day in funded · Max Capital Allocation: $450,000 (Max 3 accounts; largest size $150K) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Every 3 days · Payout Buffer: Not Published · Payout Cap: $3,000 / $3,500 (2nd+)
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Reserve (e.g. $100K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: $1,700 · Max Drawdown: $3,000 (EOD trailing) · Consistency Rule: 40%
-  - Performance Rules: Daily Drawdown: $1,700 · Max Drawdown: $3,000 (EOD trailing) · Min Trading Days: 5 · Consistency Rule: None · Profit Split: 90% · First Payout: After 5 winning days · Payout Cap: $2,500
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: $1,700 · Max Drawdown: $3,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: None · Eval Consistency: Yes (40% max/day) — 40% shown; 30%/50% options; none in funded · Max Leverage: Not Published · Max Contracts: 8 Mini / 80 Micro · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing; floor locks at starting balance + $100 after withdrawal) · Funded Consistency: No (None in funded) · Max Capital Allocation: $450,000 (Max 3 accounts at largest size $150K; bundle limits vary by size) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Daily — After 5 profitable days; minimum daily profit varies by size · Payout Buffer: Not required · Payout Cap: 50% up to $2,500
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Zero (e.g. $100K)**
-  - Challenge Rules: Profit Target: 6% · Daily Drawdown: None · Max Drawdown: $3,000 (EOD trailing) · Consistency Rule: 40%
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: $3,000 (EOD trailing) · Min Trading Days: 1 · Consistency Rule: None · Profit Split: 90% · First Payout: Daily · Payout Cap: None
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 6% · Daily Drawdown: None · Max Drawdown: $3,000 (EOD trailing) (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: None · Eval Consistency: Yes (40% max/day) — 40% shown; options in price table; none in funded · Max Leverage: Not Published · Max Contracts: 8 Mini / 80 Micro · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Daily: None · Max: 4% · Intraday Trailing · Intraday trailing in funded; EOD trailing option in evaluation · Funded Consistency: No (None in funded) · Max Capital Allocation: $450,000 (Bundle limits vary by size; largest size $150K) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Daily — Request any trading day · Payout Buffer: Not Published · Payout Cap: None
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Direct (e.g. $100K)**
-  - Performance Rules: Daily Drawdown: $2,500 · Max Drawdown: $3,500 (EOD) · Consistency Rule: 20% / 25% / 30% (1st/2nd/3rd+) · Profit Split: 90% · First Payout: Instant · Payout Cap: $2,500 / $3,000 (4th+)
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: 2.5% · Max Drawdown: 4% (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: Not Published · Time Limit: None · Eval Consistency: Yes (20% max/day) — Funded consistency: 20% 1st, 25% 2nd, 30% 3rd+ · Max Leverage: Not Published · Max Contracts: 8 Mini / 80 Micro · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD static; floor locks at starting balance + $100 after withdrawal) · Funded Consistency: Yes (20% max/day) — 20% 1st payout; 25% 2nd; 30% 3rd+ · Max Capital Allocation: $450,000 (Bundle limits vary by size; largest size $150K) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: Not Published · Payout Cycle: Instant (profit goal based) — Profit goals vary by size and payout number · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Allowed · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Labs Instant Reserve (e.g. $50K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: $1,500 · Max Drawdown: $2,500 (EOD trailing) · Min Trading Days: 7 · Consistency Rule: None · Profit Split: 90% · First Payout: After 7 qualifying days · Payout Cap: $2,500
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None · Daily Drawdown: $1,500 hard breach · Max Drawdown: $2,500 (End-of-Day (EOD)) · Profit Split: 90% · Min Trading Days: 7 qualifying days ($250+ each) per payout · Time Limit: Not Published · Eval Consistency: No (None) · Max Leverage: Not Published · Max Contracts: 4 Mini / 40 Micro · Activation Fee: Free ($0) · Reset Policy: Not published in official price table · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (EOD trailing max loss $2,500) · Funded Consistency: No (None) · Max Capital Allocation: $250,000 (Max 5 accounts; $50K size) · Scaling Plan: Not Published (Not published in official price table) · First Payout Wait: 7 days · Payout Cycle: 7 qualifying days per payout — 7 qualifying days with $250+ profit each; $1,500 buffer required · Payout Buffer: $1,500 · Payout Cap: $2,500 per request
+  - Trading Rules: News Trading: Prohibited · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Labs The Gauntlet (e.g. $50K)**
-  - Performance Rules: Resets: None · Profit Target: +$1,500 per stage · Time Limit: 30 days per phase · Max Drawdown: $500 (static floor) · Max Position: 3 Micros (1 on gold) · Profit Split: None (fixed payout) · First Payout: Bank $1,500 or continue for $3,000 · News Trading: Not Allowed · Payouts per Account: 1
+  - Evaluation & Fees: Profit Target: Phase 1: +$1,500 · Phase 2: +$1,500 · Daily Drawdown: Not Published · Max Drawdown: $500 static floor (Static) · Profit Split: None (fixed payout) · Min Trading Days: Not Published · Time Limit: 60 days per round · Eval Consistency: No (None) · Max Leverage: Not Published · Max Contracts: 3 Micros (~1 on gold) · Activation Fee: Free ($0) · Reset Fee: Not Available (Resets: None; a closed account cannot be reset) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation ($500 static floor; account closes if touched) · Funded Consistency: No (None) · Max Capital Allocation: $150,000 (Max 3 units per trader; $50K size) · Scaling Plan: Not Published (Not published in official price table) · Payout Cycle: Election after Stage 2 (24-hour window) — Bank $1,500 paid in 30 minutes, or Final Gauntlet for $3,000; 1 payout per account · Payout Buffer: Not Published · Payout Cap: $1,500 bank / $3,000 final
+  - Trading Rules: News Trading: Prohibited — Not allowed; orders blocked in restricted news windows · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## Blue Guardian Futures active promotions & deal ledger
 

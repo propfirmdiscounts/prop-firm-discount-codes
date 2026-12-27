@@ -45,34 +45,40 @@ Compare every MyFundedPerps challenge side by side — regular and discounted ch
 
 The pricing table covers 13 account options across the Perps market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Select | $10K | $40 | $30 | 25% off | No code required — discount via link | One-Time Payment |
-| Select | $25K | $100 | $75 | 25% off | No code required — discount via link | One-Time Payment |
-| Select | $50K | $190 | $142.50 | 25% off | No code required — discount via link | One-Time Payment |
-| Select | $100K | $360 | $270 | 25% off | No code required — discount via link | One-Time Payment |
-| Elite | $5K | $58 | $43.50 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
-| Elite | $10K | $115 | $86.25 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
-| Elite | $25K | $290 | $217.50 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
-| Elite | $50K | $580 | $435 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official default 3% Daily Loss Limit option on. |
-| Direct | $2.5K | $100 | $75 | 25% off | No code required — discount via link | One-Time Payment |
-| Direct | $5K | $200 | $150 | 25% off | No code required — discount via link | One-Time Payment |
-| Direct | $10K | $400 | $300 | 25% off | No code required — discount via link | One-Time Payment |
-| Direct | $25K | $1,000 | $750 | 25% off | No code required — discount via link | One-Time Payment |
-| Ascent | $5K | $25 | $18.75 | 25% off | No code required — discount via link | One-Time Payment. Five-level prize ladder on a $5,000 simulated account: cash out or climb after Levels 2-4 for one fixed prize up to $7,250 (90% kept, up to $6,525). · 5 levels · prize up to $7,250 |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Select | $10K | USD | $40 | $30 | 25% off | No code required — discount via link | One-Time Payment |
+| Select | $25K | USD | $100 | $75 | 25% off | No code required — discount via link | One-Time Payment |
+| Select | $50K | USD | $190 | $142.50 | 25% off | No code required — discount via link | One-Time Payment |
+| Select | $100K | USD | $360 | $270 | 25% off | No code required — discount via link | One-Time Payment |
+| Elite | $5K | USD | $58 | $43.50 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official 3% Daily Loss Limit option on (list prices $58 / $115 / $290 / $580); without the option, list prices are $99 / $194 / $482 / $959. |
+| Elite | $10K | USD | $115 | $86.25 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official 3% Daily Loss Limit option on (list prices $58 / $115 / $290 / $580); without the option, list prices are $99 / $194 / $482 / $959. |
+| Elite | $25K | USD | $290 | $217.50 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official 3% Daily Loss Limit option on (list prices $58 / $115 / $290 / $580); without the option, list prices are $99 / $194 / $482 / $959. |
+| Elite | $50K | USD | $580 | $435 | 25% off | No code required — discount via link | One-Time Payment. Priced with the official 3% Daily Loss Limit option on (list prices $58 / $115 / $290 / $580); without the option, list prices are $99 / $194 / $482 / $959. |
+| Direct | $2.5K | USD | $100 | $75 | 25% off | No code required — discount via link | One-Time Payment |
+| Direct | $5K | USD | $200 | $150 | 25% off | No code required — discount via link | One-Time Payment |
+| Direct | $10K | USD | $400 | $300 | 25% off | No code required — discount via link | One-Time Payment |
+| Direct | $25K | USD | $1,000 | $750 | 25% off | No code required — discount via link | One-Time Payment |
+| Ascent | $5K | USD | $25 | $18.75 | 25% off | No code required — discount via link | One-Time Payment. Five-level prize ladder on a $5,000 simulated account: cash out or climb after Levels 2-4 for one fixed prize up to $7,250 (90% kept, up to $6,525). · 5 levels · prize up to $7,250 |
 
 ### MyFundedPerps evaluation rules by program
 
 - **Select (e.g. $10K)**
-  - Challenge Rules: Profit Target: 9% · Daily Drawdown: 3% (static) · Max Drawdown: 3% (static) · Min Trading Days: None · Consistency: None · Leverage: Varies by market
-  - Performance Rules: Daily Drawdown: 3% (static) · Max Drawdown: 3% (static) · Consistency: None · Profit Split: 80% · First Payout: Daily · Payout Cap: None · Leverage: Varies by market
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 9% · Daily Drawdown: 3% (static) · Max Drawdown: 3% (static) (Static) · Profit Split: 80% – 90% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Varies by market · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 ($100K funded per plan type; $300K total across plans) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — One payout request per New York day; account flat, no pending request · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±10m window) — Funded: high-impact news restricted; fills flagged 10 min before to 2 min after · Expert Advisors (EAs): Conditional — Via documented API only; no HFT / latency arbitrage · Copy Trading: Conditional — Built-in copy between own accounts only; copying others prohibited · Weekend Holding: Conditional — 24/7 markets only; 24/5 & 23/5 auto-close before weekend · Overnight Holding: Conditional — 24/7 markets; other markets follow venue hours · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Elite (e.g. $10K)**
-  - Challenge Rules: Profit Target: 10% · Daily Drawdown: 3% (static) · Max Drawdown: 5% (static) · Min Trading Days: None · Consistency: None · Leverage: Up to 40x
-  - Performance Rules: Daily Drawdown: 3% (static) · Max Drawdown: 5% (static) · Consistency: None · Profit Split: 80% · First Payout: On demand · Payout Cap: None · Leverage: Up to 40x
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 3% (static) · Max Drawdown: 5% (static) (Static) · Profit Split: 80% – 95% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Up to 40x · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 ($100K funded per plan type; $300K total across plans) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Request anytime while flat, no pending request; minimum payout $50 · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±10m window) — Funded: high-impact news restricted; fills flagged 10 min before to 2 min after · Expert Advisors (EAs): Conditional — Via documented API only; no HFT / latency arbitrage · Copy Trading: Conditional — Built-in copy between own accounts only; copying others prohibited · Weekend Holding: Conditional — 24/7 markets only; 24/5 & 23/5 auto-close before weekend · Overnight Holding: Conditional — 24/7 markets; other markets follow venue hours · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Direct (e.g. $2.5K)**
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 4% (static) · Consistency: None · Profit Split: 95% · First Payout: On demand · Payout Cap: None · Leverage: Varies by market
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: None (Instant) · Daily Drawdown: None · Max Drawdown: 4% (static) (Static) · Profit Split: 95% · Min Trading Days: None (0 days) · Time Limit: Unlimited · Eval Consistency: No · Max Leverage: Varies by market · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $100,000 ($100K funded per plan type; $300K total across plans) · Scaling Plan: Not Published · First Payout Wait: 0 days (On-demand) · Payout Cycle: On-demand — Request anytime while flat, no pending request; minimum payout $25 · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±10m window) — Funded: high-impact news restricted; fills flagged 10 min before to 2 min after · Expert Advisors (EAs): Conditional — Via documented API only; no HFT / latency arbitrage · Copy Trading: Conditional — Built-in copy between own accounts only; copying others prohibited · Weekend Holding: Conditional — 24/7 markets only; 24/5 & 23/5 auto-close before weekend · Overnight Holding: Conditional — 24/7 markets; other markets follow venue hours · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 - **Ascent (e.g. $5K)**
-  - Challenge Rules: Levels: 5 (each restarts at $5,000) · Profit Target: L1 $250 · L2 $400 · L3 $500 · L4 $750 · L5 $950 · Daily Drawdown: None · Max Drawdown: 5% static ($250; fail at $4,750) · Min Trading Days: None stated · Profit Split: 90% of prize · First Payout: On cash-out or Level 5 win · Time Limit: 30 days per level · Prize by Level: L1 none · L2 $125 · L3 $375 · L4 $1,500 · L5 $7,250 (one fixed prize) · Cash Out or Climb: 24h after L2-L4; no choice = auto cash-out; climbing risks held prize · Consistency Rule: None · Payout Method: Rise cash, store credit or mix; most reviewed within 3 business days · Verification: KYC after Level 1 to unlock Level 2
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: L1 $250 · L2 $400 · L3 $500 · L4 $750 · L5 $950 · Daily Drawdown: None · Max Drawdown: 5% static ($250; fail at $4,750) (Static) · Profit Split: 90% of prize · Min Trading Days: None stated · Time Limit: 30 days per level · Eval Consistency: No · Max Leverage: Up to 5x · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Max Capital Allocation: $5,000 ($5,000 simulated account; prize up to $7,250 (90% kept)) · Scaling Plan: No (Five-level prize ladder; cash out or climb after Levels 2-4) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Per level (cash out or climb) — Fixed prize per level; one payout or climb after Levels 2-4 · Payout Buffer: None ($0) · Payout Cap: $6,525 kept max (90% of $7,250 Level 5 prize)
+  - Trading Rules: News Trading: Conditional (±10m window) — Funded: high-impact news restricted; fills flagged 10 min before to 2 min after · Expert Advisors (EAs): Conditional — Via documented API only; no HFT / latency arbitrage · Copy Trading: Conditional — Built-in copy between own accounts only; copying others prohibited · Weekend Holding: Conditional — 24/7 markets only; 24/5 & 23/5 auto-close before weekend · Overnight Holding: Conditional — 24/7 markets; other markets follow venue hours · Scalping: Not Published · Hedging: Conditional — Cross-account hedging prohibited · Martingale / Grid: Not Published
 
 ## MyFundedPerps active promotions & deal ledger
 

@@ -42,22 +42,25 @@ Compare every PropMarket challenge side by side — regular and discounted check
 
 The pricing table covers 6 account options across the Predictions market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| The Evaluation (1-Step) | $5K | $59 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
-| The Evaluation (1-Step) | $10K | $119 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
-| The Evaluation (1-Step) | $25K | $279 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
-| The Evaluation (1-Step) | $50K | $549 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
-| The Evaluation (1-Step) | $100K | $1,099 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. Prediction Markets. |
-| Flash | $2K | $24 | - | - | No code required — discount via link | Same rules as Standard. First 3 payouts capped at $200, $300 and $400. No add-ons or discount codes. · One-Time Payment. No Activation Fee. Prediction Markets. No add-ons or discount codes. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| The Evaluation (1-Step) | $5K | USD | $59 | - | - | No code required — discount via link | One-time. No activation fee. 40% off first evaluation (new traders) with HOLIDAY. |
+| The Evaluation (1-Step) | $10K | USD | $119 | - | - | No code required — discount via link | One-time. No activation fee. 40% off first evaluation (new traders) with HOLIDAY. |
+| The Evaluation (1-Step) | $25K | USD | $279 | - | - | No code required — discount via link | One-time. No activation fee. 40% off first evaluation (new traders) with HOLIDAY. |
+| The Evaluation (1-Step) | $50K | USD | $549 | - | - | No code required — discount via link | One-time. No activation fee. 40% off first evaluation (new traders) with HOLIDAY. |
+| The Evaluation (1-Step) | $100K | USD | $1,099 | - | - | No code required — discount via link | One-time. No activation fee. 40% off first evaluation (new traders) with HOLIDAY. |
+| Flash | $2K | USD | $24 | - | - | No code required — discount via link | Same rules as Standard. First 3 payouts capped at $200, $300 and $400. No add-ons or discount codes. · Holiday Deal $9.90 (was $24). One-Time Payment. No Activation Fee. Prediction Markets. No add-ons or discount codes. |
 
 ### PropMarket evaluation rules by program
 
 - **The Evaluation (1-Step) (e.g. $5K)**
-  - Challenge Rules: Profit Target: 20% · Daily Drawdown: None · Max Drawdown: 10% trailing · Consistency: None
-  - Performance Rules: Daily Drawdown: None · Max Drawdown: 10% trailing · Consistency: 20% · Profit Split: 80% · First Payout: On demand · Payout Cap: None
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 20% · Daily Drawdown: None · Max Drawdown: 10% trailing (Trailing) · Profit Split: 70% – 90% · Min Trading Days: Not Published · Time Limit: 30 days (60 days with Time Extension add-on) · Eval Consistency: Yes (10% max/day) — 20% with Consistency add-on · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Policy: Not Published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (10% max/day) — 20% with Consistency add-on · Max Capital Allocation: $100,000 ($100K maximum account size) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Get paid daily · Payout Buffer: Not Published · Payout Cap: No cap
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Flash (e.g. $2K)**
-  - Challenge Rules: Profit Target: 20% · Daily Drawdown: None · Max Drawdown: 10% trailing · Consistency: None · Profit Split: 70-90% · First Payout: On demand · Payout Cap: $200 / $300 / $400 (first 3 payouts)
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 20% · Daily Drawdown: None · Max Drawdown: 10% trailing (Trailing) · Profit Split: 70% – 90% · Min Trading Days: Not Published · Time Limit: 30 days · Eval Consistency: Yes (10% max/day) — No add-ons · Max Leverage: Not Published · Max Contracts: Not Published · Activation Fee: Free ($0) · Reset Policy: Not Published · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (10% max/day) — No add-ons · Max Capital Allocation: $2,000 ($2K Flash account) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 0 days (On-demand) · Payout Cycle: Daily — Get paid daily · Payout Buffer: Not Published · Payout Cap: First 3 payouts capped at $200, $300 and $400
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## PropMarket active promotions & deal ledger
 

@@ -1017,21 +1017,21 @@
         "market_type": "Forex/CFD, Futures, Perps",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14041,
-            "title": "Christmas 35% Off Free Retry",
-            "offer_type": "coupon",
-            "discount_value": "35%",
+            "deal_id": 14253,
+            "title": "Christmas $1 Flash Challenge Entry, Activation Later",
+            "offer_type": "deal",
+            "discount_value": "Only $1",
             "scope": [
-                "Free Retry 1-Step And 2-Step Accounts"
+                "Flash Challenge, Christmas Offers"
             ],
-            "date_published": "2026-12-22",
-            "date_exp": "2026-12-23 (ended)",
+            "date_published": "2026-12-27",
+            "date_exp": "2026-12-31",
             "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/"
+            "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/"
         },
         "deal_count": {
-            "total": 45,
-            "this_year": 36,
+            "total": 48,
+            "this_year": 39,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundedelite",

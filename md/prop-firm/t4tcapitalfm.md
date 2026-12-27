@@ -46,30 +46,31 @@ Compare every T4TCapitalFM challenge side by side — regular and discounted che
 
 The pricing table covers 12 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| 2-Step | $10K | $36 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 2-Step | $25K | $85 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 2-Step | $50K | $170 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 2-Step | $100K | $320 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 2-Step | $250K | $866.25 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 2-Step | $1M | $3,465 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 1-Step | $10K | $43.20 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 1-Step | $25K | $102 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 1-Step | $50K | $204 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 1-Step | $100K | $384 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 1-Step | $250K | $1,039.50 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
-| 1-Step | $1M | $4,158 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| 2-Step | $10K | USD | $36 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $25K | USD | $85 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $50K | USD | $170 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $100K | USD | $320 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $250K | USD | $866.25 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 2-Step | $1M | USD | $3,465 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $10K | USD | $43.20 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $25K | USD | $102 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $50K | USD | $204 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $100K | USD | $384 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $250K | USD | $1,039.50 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
+| 1-Step | $1M | USD | $4,158 | - | - | No code required — discount via link | One-Time Payment. No Activation Fee. USD pricing. |
 
 ### T4TCapitalFM evaluation rules by program
 
 - **2-Step (e.g. $10K)**
-  - Phase 1: Profit Target: 10% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Min Trading Days: 5 · Consistency: 50%
-  - Phase 2: Profit Target: 5% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Min Trading Days: 5 · Consistency: 50%
-  - Performance: Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Consistency: 50% · Profit Split: 80% → 90% · First Payout: Weekly · Payout Cap: No Cap
+  - Evaluation & Fees: Program Type: 2-Step Evaluation · Profit Target: Phase 1: 10% · Phase 2: 5% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Locks at Starting Balance) · Profit Split: 80% → 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) — No single day >50% of total profit; pass gate, not a breach · Max Leverage: Not Published · Activation Fee: Free ($0) · Reset Fee: Not Available (Breach ends evaluation; buy a new evaluation at normal price) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (30-day money-back before first trade; non-refundable once trading starts) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Trailing high-water mark; locks at starting balance) · Funded Consistency: Yes (50% max/day) — No single day >50% of total profit; applies at payout, not a breach · Max Capital Allocation: $4,000,000 ($1,000,000 initial max per account; up to $2,000,000 per account / $4,000,000 total after scaling) · Scaling Plan: Grow with profits to $2,000,000 per account; $4,000,000 total across max 2 accounts · First Payout Wait: 7 days · Payout Cycle: Weekly — Min payout $50; bank wire, crypto (BTC/ETH/USDT), PayPal/Wise, card; 80% split rising to 90% · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±2m window) — No opening/closing ±2 min of CPI, employment data or rate decisions · Expert Advisors (EAs): Allowed · Copy Trading: Prohibited — Copy trading between accounts prohibited · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **1-Step (e.g. $10K)**
-  - Challenge: Profit Target: 10% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Min Trading Days: 5 · Consistency: 50%
-  - Performance: Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Static) · Consistency: 50% · Profit Split: 80% → 90% · First Payout: Weekly · Payout Cap: No Cap
+  - Evaluation & Fees: Program Type: 1-Step Evaluation · Profit Target: 10% · Daily Drawdown: 2.5% · Max Drawdown: 7.5% (Locks at Starting Balance) · Profit Split: 80% → 90% · Min Trading Days: 5 days · Time Limit: Unlimited · Eval Consistency: Yes (50% max/day) — No single day >50% of total profit; pass gate, not a breach · Max Leverage: Not Published · Activation Fee: Free ($0) · Reset Fee: Not Available (Breach ends evaluation; buy a new evaluation at normal price) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · Fee Refund Policy: Non-refundable (30-day money-back before first trade; non-refundable once trading starts) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation (Trailing high-water mark; locks at starting balance) · Funded Consistency: Yes (50% max/day) — No single day >50% of total profit; applies at payout, not a breach · Max Capital Allocation: $4,000,000 ($1,000,000 initial max per account; up to $2,000,000 per account / $4,000,000 total after scaling) · Scaling Plan: Grow with profits to $2,000,000 per account; $4,000,000 total across max 2 accounts · First Payout Wait: 7 days · Payout Cycle: Weekly — Min payout $50; bank wire, crypto (BTC/ETH/USDT), PayPal/Wise, card; 80% split rising to 90% · Payout Buffer: None ($0) · Payout Cap: No cap
+  - Trading Rules: News Trading: Conditional (±2m window) — No opening/closing ±2 min of CPI, employment data or rate decisions · Expert Advisors (EAs): Allowed · Copy Trading: Prohibited — Copy trading between accounts prohibited · Weekend Holding: Not Published · Overnight Holding: Allowed · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## T4TCapitalFM active promotions & deal ledger
 

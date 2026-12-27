@@ -48,43 +48,49 @@ Compare every OFP Funding challenge side by side — regular and discounted chec
 
 The pricing table covers 26 account options across the Forex/CFD market. Prices shown include the applicable PFD discount. Discounts may vary by account type and size.
 
-| Account | Account Size | Regular Price | Discounted Price | Discount | Discount Code | Notes |
-|---|---|---|---|---|---|---|
-| Lite | $10K | $35 | $14 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Lite | $25K | $75 | $30 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Lite | $50K | $150 | $60 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Lite | $100K | $200 | $80 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Lite | $200K | $390 | $156 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Lite | $300K | $590 | $236 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Lite | $400K | $790 | $316 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Lite | $500K | $980 | $392 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $5K | $35 | $14 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $10K | $55 | $22 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $25K | $90 | $36 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $50K | $175 | $70 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $100K | $335 | $134 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $200K | $665 | $266 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $300K | $1,000 | $400 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $400K | $1,335 | $534 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Classic | $500K | $1,665 | $666 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $5K | $70 | $28 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $10K | $110 | $44 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $25K | $180 | $72 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $50K | $350 | $140 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $100K | $670 | $268 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $200K | $1,330 | $532 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $300K | $2,000 | $800 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $400K | $2,670 | $1,068 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
-| Plus | $500K | $3,330 | $1,332 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
+|---|---|---|---|---|---|---|---|
+| Lite | $10K | USD | $35 | $14 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Lite | $25K | USD | $75 | $30 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Lite | $50K | USD | $150 | $60 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Lite | $100K | USD | $200 | $80 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Lite | $200K | USD | $390 | $156 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Lite | $300K | USD | $590 | $236 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Lite | $400K | USD | $790 | $316 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Lite | $500K | USD | $980 | $392 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $5K | USD | $35 | $14 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $10K | USD | $55 | $22 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $25K | USD | $90 | $36 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $50K | USD | $175 | $70 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $100K | USD | $335 | $134 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $200K | USD | $665 | $266 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $300K | USD | $1,000 | $400 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $400K | USD | $1,335 | $534 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Classic | $500K | USD | $1,665 | $666 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $5K | USD | $70 | $28 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $10K | USD | $110 | $44 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $25K | USD | $180 | $72 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $50K | USD | $350 | $140 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $100K | USD | $670 | $268 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $200K | USD | $1,330 | $532 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $300K | USD | $2,000 | $800 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $400K | USD | $2,670 | $1,068 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
+| Plus | $500K | USD | $3,330 | $1,332 | 60% off | No code required — discount via link | Instant Mode. Default variant priced: 80% profit split, 3% max daily drawdown. |
 
 ### OFP Funding evaluation rules by program
 
 - **Lite (e.g. $10K)**
-  - Performance Rules: Profit Target: 5% · Daily Drawdown: 3% (previous day's closing equity) · Max Drawdown: 5% (Static, initial balance) · Min Trading Days: 5 · Consistency: None · Profit Split: 80% · First Payout: Monthly (one request within 30-day validity; 5% minimum withdrawal) · Leverage: 1:100 FX (dynamic) · 1:10 Metals/Indices/Energies · 1:2 Crypto
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: Not Published · Daily Drawdown: Not Published · Max Drawdown: Not Published (Static) · Profit Split: 80% · Min Trading Days: 5 days · Time Limit: Not Published · Max Leverage: 1:100 FX (dynamic) · 1:10 Metals/Indices/Energies · 1:2 Crypto · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published (Not Published) · First Payout Wait: 30 days · Payout Cycle: Monthly · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Classic (e.g. $5K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% (previous day's closing equity) · Max Drawdown: 6% (Static, initial balance) · Min Trading Days: None · Consistency: 20% · Profit Split: 80% · First Payout: 14 days after first trade, then bi-weekly (5% minimum withdrawal) · Leverage: 1:100 FX (dynamic) · 1:10 Metals/Indices/Energies · 1:2 Crypto
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: Not Published · Daily Drawdown: Not Published · Max Drawdown: Not Published (Static) · Profit Split: 80% · Min Trading Days: None (0 days) · Time Limit: Not Published · Max Leverage: 1:100 FX (dynamic) · 1:10 Metals/Indices/Energies · 1:2 Crypto · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: Yes (20% max/day) · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 - **Plus (e.g. $5K)**
-  - Performance Rules: Profit Target: None · Daily Drawdown: 3% (previous day's closing equity) · Max Drawdown: 5% (Static, initial balance) · Min Trading Days: 5 · Consistency: None · Profit Split: 80% · First Payout: 14 days after first trade, then bi-weekly (5% minimum withdrawal) · Leverage: 1:100 FX (dynamic) · 1:10 Metals/Indices/Energies · 1:2 Crypto
+  - Evaluation & Fees: Program Type: Instant Funding · Profit Target: Not Published · Daily Drawdown: Not Published · Max Drawdown: Not Published (Static) · Profit Split: 80% · Min Trading Days: 5 days · Time Limit: Not Published · Max Leverage: 1:100 FX (dynamic) · 1:10 Metals/Indices/Energies · 1:2 Crypto · Max Contracts: Not Published · Activation Fee: Free ($0) · Monthly Fee: None (One-time fee) · Market Data Fee: Free ($0) · No Activation Fee: Yes · One-Time Payment: Yes
+  - Funded & Scaling: Funded Drawdown: Same as Evaluation · Funded Consistency: No · Scaling Plan: Not Published (Not Published) · First Payout Wait: 14 days · Payout Cycle: Not Published · Payout Buffer: Not Published · Payout Cap: Not Published
+  - Trading Rules: News Trading: Not Published · Expert Advisors (EAs): Not Published · Copy Trading: Not Published · Weekend Holding: Not Published · Overnight Holding: Not Published · Scalping: Not Published · Hedging: Not Published · Martingale / Grid: Not Published
 
 ## OFP Funding active promotions & deal ledger
 
