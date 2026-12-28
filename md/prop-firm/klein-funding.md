@@ -11,7 +11,7 @@ Crypto traders can use this page as their Klein Funding reference: company infor
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/kleinfunding
 - Deal last verified: 2026-11-16
-- Trustpilot score: 4.8/5 (456 reviews)
+- Trustpilot score: 4.8/5 (458 reviews)
 - Official web: kleinfunding.com
 - Email: support@kleinfunding.com
 - Address: 71-75 Shelton Street Covent Garden London, London, WC2H 9JQ, United Kingdom

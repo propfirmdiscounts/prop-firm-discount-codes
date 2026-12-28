@@ -8,7 +8,7 @@ Futures traders comparing OneUp Trader routes can check company information, con
 - Status: Inactive Prop Firm (6+ months without new promos)
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/oneuptrader
 - Deal last verified: 2025-11-28
-- Trustpilot score: 4.7/5 (2868 reviews)
+- Trustpilot score: 4.7/5 (2870 reviews)
 - Official web: oneuptrader.com
 - Email: support@oneuptrader.com
 - Address: North Orange Street 1007, Wilmington, 19801, United States

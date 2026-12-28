@@ -11,7 +11,7 @@ Dominion Funding is presented here with company information, contact details and
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/dominionfunding
 - Deal last verified: 2026-12-22
-- Trustpilot score: 2.8/5 (297 reviews)
+- Trustpilot score: 2.8/5 (296 reviews)
 - Official web: dominionfunding.trade
 - Email: info@dominionfunding.trade
 - Address: IFZA Business Park, Dubai, 00000, U.A.E.

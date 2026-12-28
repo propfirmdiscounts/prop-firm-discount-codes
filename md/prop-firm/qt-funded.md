@@ -15,7 +15,7 @@ QT Funded covers Forex, CFD and perpetuals, and this profile pairs company infor
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/qtfunded
 - Deal last verified: 2026-12-17
-- Trustpilot score: 3.4/5 (13460 reviews)
+- Trustpilot score: 3.4/5 (13467 reviews)
 - Official web: qtfunded.com
 - Email: support@qtfunded.com
 - Address: London, United Kingdom

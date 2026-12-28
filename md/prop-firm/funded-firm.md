@@ -8,7 +8,10 @@ Funded Firm offers four ways into a Forex/CFD account, all set out here with com
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedfirm
 - Deal last verified: 2026-12-23
+- Trustpilot score: 1.4/5 (297 reviews)
 - Official web: fundedfirm.com
+- Email: support@fundedfirm.com
+- Address: Birmingham, Birmingham, 1a, United Kingdom
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funded-firm/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funded-firm/ (markdown: https://propfirmdiscount.com/deals/funded-firm/md)

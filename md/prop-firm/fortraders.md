@@ -11,7 +11,7 @@ Choosing between evaluation and instant access is easier with this For Traders p
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fortraders
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.2/5 (1925 reviews)
+- Trustpilot score: 4.2/5 (1922 reviews)
 - Official web: fortraders.com
 - Email: support@fortraders.com
 - Address: Goldcrest Executive Building, Dubai, 000, U.A.E.

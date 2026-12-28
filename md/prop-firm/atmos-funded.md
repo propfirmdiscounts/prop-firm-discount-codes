@@ -81,5 +81,4 @@ The pricing table covers 16 account options across the Forex/CFD market. Prices 
 
 ## Atmos Funded active promotions & deal ledger
 
-- Latest live campaign: [Atmos Funded Nova Fees 50% Off Until 27 December](https://propfirmdiscount.com/deals/atmos-funded/atmos-funded-nova-activation-reset-50-off/) — 50% Off (ends: 2026-12-27)
 - Full Atmos Funded campaign history (30 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atmos-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atmos-funded/md)

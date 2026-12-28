@@ -11,7 +11,7 @@ Finotive Funding's full Forex/CFD range is profiled here with company informatio
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/finotivefunding
 - Deal last verified: 2026-12-24
-- Trustpilot score: 3.3/5 (1126 reviews)
+- Trustpilot score: 3.3/5 (1131 reviews)
 - Official web: finotivefunding.com
 - Email: support@finotivefunding.com
 - Address: Innovation One Building, Level 2, DIFC, Dubai, UAE, Dubai, U.A.E.

@@ -7,7 +7,7 @@ Dubai-based SFX Funded is profiled here with company information, contact detail
 - Prop firm: SFX Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/sfxfunded
-- Deal last verified: 2026-12-07
+- Deal last verified: 2026-12-28
 - Trustpilot score: 2.2/5 (128 reviews)
 - Official web: sfxfunded.com
 - Email: support@sfxfunded.com
@@ -119,4 +119,5 @@ The pricing table covers 38 account options across the Forex/CFD market. Prices 
 
 ## SFX Funded active promotions & deal ledger
 
-- Full SFX Funded campaign history (32 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/sfx-funded/ (markdown mirror: https://propfirmdiscount.com/deals/sfx-funded/md)
+- Latest live campaign: [SFX Funded 50% Off All Accounts for New Year’s Eve](https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-50-off-all-accounts-new-year/) — 50% Off (ends: Limited time)
+- Full SFX Funded campaign history (33 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/sfx-funded/ (markdown mirror: https://propfirmdiscount.com/deals/sfx-funded/md)

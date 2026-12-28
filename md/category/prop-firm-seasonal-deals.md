@@ -2,12 +2,16 @@
 
 Holiday and seasonal prop firm discounts (Black Friday, Christmas, New Year, Halloween…). Verified codes and short-window offers, updated in real time.
 
-As of 2026-12-27, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 80% OFF with code FROSTY at PipFarm, and 60% OFF with code XMAS60 at Funded Elite.
+As of 2026-12-28, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 55% OFF with code NY55 at Moneta Funded, and 50% OFF with code ROCKET27 at SFX Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | SFX Funded | SFX Funded 50% Off All Accounts for New Year’s Eve | 50% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-50-off-all-accounts-new-year/ |
+| 2026-12-28 | The Trading Pit | The Trading Pit Up to 30% Off Last Sale of the Year | 30% OFF | 2026-12-28 | No Code Required | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-30-off-instant-cfd-stocks/ |
+| 2026-12-28 | FXIFY | FXIFY 27% Off All Programs and Free Add-Ons | 27% OFF | 2027-01-10 | No Code Required | https://propfirmdiscount.com/deals/fxify/fxify-27-off-all-programs-free-add-ons/ |
+| 2026-12-28 | BrightFunded | BrightFunded New Year 2027 30% Off All Challenges | 30% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bright-funded/brightfunded-new-year-2027-30-off-all-challenges/ |
 | 2026-12-27 | Top One Trader | Top One Trader Up to 80% Off Instant Funding | 80% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/ |
 | 2026-12-27 | The Concept Trading | The Concept Trading Final Countdown 45% Off Programs | 45% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/ |
 | 2026-12-27 | AquaFunded | AquaFunded New Year Sale 35% Off Every Account Type | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/ |
@@ -17,7 +21,7 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-27 | Funded Elite | Funded Elite Christmas 40% Off Free Retry | 40% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/ |
 | 2026-12-27 | Funded Elite | Funded Elite Christmas 60% Off Instant Account | 60% OFF | 2026-12-30 18:59 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/ |
 | 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | 2026-12-29 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
-| 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% OFF | 2026-12-28 07:00 | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
+| 2026-12-26 | PipFarm | PipFarm 80% Off Pay With Profits 1-Step Christmas | 80% OFF | 2026-12-28 07:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/ |
 | 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% OFF | 2027-01-01 | No Code Required | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
 | 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | Limited time | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |
 | 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% OFF | 2026-12-31 18:59 | No Code Required | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
@@ -34,10 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-25 | Velotrade | Velotrade Christmas Sale: 40% Off Every Evaluation | 40% OFF | Limited time | - | https://propfirmdiscount.com/deals/velotrade/velotrade-christmas-40-off-every-evaluation/ |
 | 2026-12-25 | Ylos Trading | Ylos Trading Funded Reset From $99 Christmas Deal | From $99 | 2026-12-25 07:00 (ended) | No Code Required | https://propfirmdiscount.com/deals/ylos-trading/ylos-trading-funded-reset-from-99-christmas/ |
 | 2026-12-25 | First Fund Club | First Fund Club 40% Off Christmas Challenge Discount Code | 40% OFF | 2026-12-31 | - | https://propfirmdiscount.com/deals/first-fund-club/first-fund-club-40-off-christmas-challenges/ |
-| 2026-12-25 | Funding Rock | Funding Rock 30% Off Prime Challenge Christmas Deal | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/funding-rock/funding-rock-30-off-prime-christmas-challenge/ |
-| 2026-12-25 | Northbook | Northbook Christmas 20% Off Classic Accounts to $100K | 20% OFF | 2026-12-25 09:00 (ended) | - | https://propfirmdiscount.com/deals/northbook/northbook-christmas-20-off-classic-100k/ |
-| 2026-12-25 | Moneta Funded | Moneta Funded Christmas Sale: 50% Off Challenges | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-christmas-sale-50-off-challenges/ |
-| 2026-12-25 | UProfit Trader | UProfit Trader Christmas 60% Off First Month DAY 2.0 | 60% OFF | Limited time | - | https://propfirmdiscount.com/deals/uprofit-trader/uprofit-trader-christmas-60-off-first-month-day-2/ |
 
 ## About this archive
 

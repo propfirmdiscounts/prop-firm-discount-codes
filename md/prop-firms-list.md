@@ -15,22 +15,22 @@ The complete PropFirmDiscount directory: 290 prop firm brands, 123 of them carry
 ### Featured Prop Firms
 
 - [E8 Markets](https://propfirmdiscount.com/prop-firm/e8-markets/) — 3.9 (Based on 3,311 Trustpilot reviews)
-- [Finotive Funding](https://propfirmdiscount.com/prop-firm/finotive-funding/) — 3.3 (Based on 1,126 Trustpilot reviews)
-- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 60,700 Trustpilot reviews)
-- [FundedNext](https://propfirmdiscount.com/prop-firm/fundednext/) — 4.5 (Based on 87,306 Trustpilot reviews)
+- [Finotive Funding](https://propfirmdiscount.com/prop-firm/finotive-funding/) — 3.3 (Based on 1,131 Trustpilot reviews)
+- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 60,948 Trustpilot reviews)
+- [FundedNext](https://propfirmdiscount.com/prop-firm/fundednext/) — 4.5 (Based on 87,556 Trustpilot reviews)
 
 ### Highest Trustpilot Scores
 
-- [My Funded Futures](https://propfirmdiscount.com/prop-firm/my-funded-futures/) — 4.9 (Based on 23,849 Trustpilot reviews)
-- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 60,700 Trustpilot reviews)
-- [Top One Futures](https://propfirmdiscount.com/prop-firm/top-one-futures/) — 4.8 (Based on 6,007 Trustpilot reviews)
-- [Klein Funding](https://propfirmdiscount.com/prop-firm/klein-funding/) — 4.8 (Based on 456 Trustpilot reviews)
-- [The5ers](https://propfirmdiscount.com/prop-firm/the5ers/) — 4.7 (Based on 48,472 Trustpilot reviews)
-- [OneUp Trader](https://propfirmdiscount.com/prop-firm/oneup-trader/) — 4.7 (Based on 2,868 Trustpilot reviews)
+- [My Funded Futures](https://propfirmdiscount.com/prop-firm/my-funded-futures/) — 4.9 (Based on 23,866 Trustpilot reviews)
+- [FTMO](https://propfirmdiscount.com/prop-firm/ftmo/) — 4.8 (Based on 60,948 Trustpilot reviews)
+- [Top One Futures](https://propfirmdiscount.com/prop-firm/top-one-futures/) — 4.8 (Based on 6,026 Trustpilot reviews)
+- [Klein Funding](https://propfirmdiscount.com/prop-firm/klein-funding/) — 4.8 (Based on 458 Trustpilot reviews)
+- [The5ers](https://propfirmdiscount.com/prop-firm/the5ers/) — 4.7 (Based on 48,725 Trustpilot reviews)
+- [OneUp Trader](https://propfirmdiscount.com/prop-firm/oneup-trader/) — 4.7 (Based on 2,870 Trustpilot reviews)
+- [Ylos Trading](https://propfirmdiscount.com/prop-firm/ylos-trading/) — 4.7 (Based on 1,095 Trustpilot reviews)
 - [Ment Funding](https://propfirmdiscount.com/prop-firm/ment-funding/) — 4.7 (Based on 244 Trustpilot reviews)
-- [Tradeify](https://propfirmdiscount.com/prop-firm/tradeify/) — 4.6 (Based on 8,542 Trustpilot reviews)
-- [Hola Prime](https://propfirmdiscount.com/prop-firm/hola-prime/) — 4.6 (Based on 4,705 Trustpilot reviews)
-- [Bulenox](https://propfirmdiscount.com/prop-firm/bulenox/) — 4.6 (Based on 1,876 Trustpilot reviews)
+- [Tradeify](https://propfirmdiscount.com/prop-firm/tradeify/) — 4.6 (Based on 8,563 Trustpilot reviews)
+- [Hola Prime](https://propfirmdiscount.com/prop-firm/hola-prime/) — 4.6 (Based on 4,722 Trustpilot reviews)
 
 ### [Check All Prop Firm Reviews](/prop-firm-reviews/)
 
@@ -54,7 +54,7 @@ The checkmark marks a **verified partner** - a firm that works directly with Pro
 | E8 Markets | PFDC | Up to 53% | standing | 2026-12-22 · [deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) | Christmas | 19 / 23 | https://propfirmdiscount.com/go/e8funding | https://propfirmdiscount.com/prop-firm/e8-markets/ |
 | Earn2Trade | PFD | 50% | standing | 2026-12-02 · [deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/) | - | 14 / 21 | https://propfirmdiscount.com/go/earn2trade | https://propfirmdiscount.com/prop-firm/earn2trade/ |
 | Equity Edge | PFD | 20% | standing | 2026-12-24 · [deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/) | Christmas | 22 / 51 | https://propfirmdiscount.com/go/equityedge | https://propfirmdiscount.com/prop-firm/equity-edge/ |
-| FXIFY | FXIFY2WRIVW | 10% | standing | 2026-12-21 · [deal](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) | Christmas | 30 / 46 | https://propfirmdiscount.com/go/fxify | https://propfirmdiscount.com/prop-firm/fxify/ |
+| FXIFY | FXIFY2WRIVW | 10% | standing | 2026-12-28 · [deal](https://propfirmdiscount.com/deals/fxify/fxify-27-off-all-programs-free-add-ons/) | New Year's Eve | 31 / 47 | https://propfirmdiscount.com/go/fxify | https://propfirmdiscount.com/prop-firm/fxify/ |
 | Finotive Funding | PFDC | 65% | standing | 2026-12-24 · [deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/) | Christmas | 39 / 65 | https://propfirmdiscount.com/go/finotivefunding | https://propfirmdiscount.com/prop-firm/finotive-funding/ |
 | Finotive Futures | PFDC1 | 25% | standing | 2026-12-16 · [deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/) | Christmas | 9 / 9 | https://propfirmdiscount.com/go/finotivefutures | https://propfirmdiscount.com/prop-firm/finotive-futures/ |
 | For Traders | NR14VUWO42 | 15% | standing | 2026-12-21 · [deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/) | Christmas | 49 / 63 | https://propfirmdiscount.com/go/fortraders | https://propfirmdiscount.com/prop-firm/fortraders/ |

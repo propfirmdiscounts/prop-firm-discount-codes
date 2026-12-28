@@ -11,7 +11,7 @@ Perpetuals traders can use this Phoenix Perpetuals profile to compare its three 
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/phoenixperpsfunding
 - Deal last verified: 2026-12-05
-- Trustpilot score: 3.9/5 (3 reviews)
+- Trustpilot score: 4.2/5 (7 reviews)
 - Official web: phoenixperpsfunding.com
 - Address: United States
 - Market type: Perps

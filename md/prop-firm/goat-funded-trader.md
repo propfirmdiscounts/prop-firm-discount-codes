@@ -11,7 +11,7 @@ Four markets meet in this Goat Funded Trader profile: company information, conta
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/goatfunded
 - Deal last verified: 2026-12-23
-- Trustpilot score: 2.0/5 (4427 reviews)
+- Trustpilot score: 2.0/5 (4425 reviews)
 - Official web: goatfundedtrader.com
 - Email: support@goatfundedtrader.com
 - Address: Hong Kong

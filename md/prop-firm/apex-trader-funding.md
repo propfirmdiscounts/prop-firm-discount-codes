@@ -8,7 +8,7 @@ Futures traders can use this Apex Trader Funding profile to compare its one-step
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/apextrader
 - Deal last verified: 2026-12-27
-- Trustpilot score: 4.2/5 (22379 reviews)
+- Trustpilot score: 4.2/5 (22408 reviews)
 - Official web: apextraderfunding.com
 - Address: United States
 - Market type: Futures

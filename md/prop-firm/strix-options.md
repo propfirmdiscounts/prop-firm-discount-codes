@@ -8,7 +8,10 @@ Options traders get a focused reference in this Strix Options profile: company i
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/strix-options
 - Deal last verified: 2026-12-23
+- Trustpilot score: 4.3/5 (143 reviews)
 - Official web: strixoptionsfunding.com
+- Email: support@strixoptionsfunding.com
+- Address: United States
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/strix-options/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/strix-options/ (markdown: https://propfirmdiscount.com/deals/strix-options/md)

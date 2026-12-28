@@ -8,7 +8,7 @@ TenTrade's TenEdge and TenExpress families are organised on this profile by acco
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tentrade
 - Deal last verified: 2026-12-19
-- Trustpilot score: 2.2/5 (1508 reviews)
+- Trustpilot score: 2.2/5 (1543 reviews)
 - Official web: tentrade.com
 - Email: support@tentrade.com
 - Address: CT House, Office 5B, Providence, Seychelles

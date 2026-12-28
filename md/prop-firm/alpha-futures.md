@@ -12,7 +12,7 @@ This Alpha Futures profile gathers company information, contact details and trad
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/alphafutures
 - Deal last verified: 2026-12-24
-- Trustpilot score: 4.3/5 (6411 reviews)
+- Trustpilot score: 4.3/5 (6419 reviews)
 - Official web: alpha-futures.com
 - Address: United States
 - Market type: Futures

@@ -11,7 +11,7 @@ Blue Guardian runs Forex/CFD and futures accounts under one brand, and this prof
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/blueguardian
 - Deal last verified: 2026-12-25
-- Trustpilot score: 2.7/5 (2183 reviews)
+- Trustpilot score: 2.6/5 (2186 reviews)
 - Official web: blueguardian.com
 - Email: support@blueguardianfutures.com
 - Address: U.A.E.

@@ -11,7 +11,7 @@ Futures traders can compare Top One Futures account routes here, starting with c
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/toponefutures
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.8/5 (6007 reviews)
+- Trustpilot score: 4.8/5 (6026 reviews)
 - Official web: toponefutures.com
 - Address: United States
 - Market type: Futures

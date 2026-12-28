@@ -8,7 +8,7 @@ Futures traders researching My Funded Futures can start with the company profile
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/myfundedfutures
 - Deal last verified: 2026-12-03
-- Trustpilot score: 4.9/5 (23849 reviews)
+- Trustpilot score: 4.9/5 (23866 reviews)
 - Official web: myfundedfutures.com
 - Email: support@myfundedfutures.com
 - Address: United States

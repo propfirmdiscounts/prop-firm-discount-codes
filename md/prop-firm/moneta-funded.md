@@ -8,7 +8,10 @@ Moneta Funded leans heavily on instant access, and this profile prices Instant F
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/monetafunded
 - Deal last verified: 2026-12-27
+- Trustpilot score: 4.5/5 (307 reviews)
 - Official web: monetafunded.com
+- Email: support@monetafunded.com
+- Address: U.A.E.
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/moneta-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/moneta-funded/ (markdown: https://propfirmdiscount.com/deals/moneta-funded/md)

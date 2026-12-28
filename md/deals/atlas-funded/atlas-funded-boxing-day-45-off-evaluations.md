@@ -1,13 +1,13 @@
 # Atlas Funded Boxing Day 45% Off Evaluations
 
-Atlas Funded is offering 45% off.
+Atlas Funded was offering 45% off.
 
 > Atlas Funded Boxing Day gives 45% Off evaluations to 27 Dec 2026, verified 25 Dec 2026, excluding Atlas Access, with 125% fee back at the third reward.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-25
-- Deal ends: 2026-12-27
+- Deal ends: 2026-12-27 (ended)
 - Prop firm: Atlas Funded
 - Firm page: https://propfirmdiscount.com/prop-firm/atlas-funded/
 - Deals hub: https://propfirmdiscount.com/deals/atlas-funded/
@@ -17,18 +17,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Claim discount url: https://propfirmdiscount.com/go/atlasfunded
 - Deal url: https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/
 
-## Estimated checkout fees with this 45% off deal (Futures — Atlas Access Futures)
-
-| Account Size | Regular ($) | Est. Deal Price (-45%) | Code |
-|---|---|---|---|
-| $25K | $174 | **$95.70** | No Code Required |
-| $50K | $254 | **$139.70** | No Code Required |
-| $100K | $374 | **$205.70** | No Code Required |
-| $150K | $484 | **$266.20** | No Code Required |
-
-*Sample regular vs. discounted fees for Atlas Funded; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/atlasfunded.*
-
-Apply standing code **PFD** at checkout for 50% off any Atlas Funded challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/atlasfunded.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFD** (50% off eligible Atlas Funded challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/atlasfunded.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

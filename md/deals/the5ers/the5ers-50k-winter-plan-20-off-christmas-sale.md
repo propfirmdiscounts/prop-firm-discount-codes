@@ -1,33 +1,23 @@
 # The5ers $50K Winter Plan 20% Off Christmas Sale
 
-The5ers is offering 20% off.
+The5ers was offering 20% off.
 
 > The5ers Christmas Sale, verified 20 Dec 2026: 20% Off the $50K Winter Plan plus a Reward Bundle, entry down from $89 to $71.20 for a limited time.
 
 Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-verify-prop-firm-discount-codes/))
 
 - Deal last verified: 2026-12-20
-- Deal ends: Limited time
+- Deal ends: Ended
 - Prop firm: The5ers
 - Firm page: https://propfirmdiscount.com/prop-firm/the5ers/
 - Deals hub: https://propfirmdiscount.com/deals/the5ers/
 - Summary: The5ers Christmas Sale gives 20% Off the $50K Winter Plan plus a Reward Bundle, verified 20 Dec 2026, entry $71.20 beside exclusive code NKY03MTJGM (5% Off).
 - Discount: 20% Off
-- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: $50K Winter Plan, Christmas Sale, Reward Bundle
 - Claim discount url: https://propfirmdiscount.com/go/the5ers
 - Deal url: https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/
 
-## Estimated checkout fees with this 20% off deal (Forex/CFD — Winter Plan 2 Steps)
-
-| Account Size | Regular ($) | Est. Deal Price (-20%) | Code |
-|---|---|---|---|
-| $50K | $89 | **$71.20** | Show Code on Deal Page |
-| $100K | $139 | **$111.20** | Show Code on Deal Page |
-
-*Sample regular vs. discounted fees for The5ers; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/the5ers.*
-
-Apply standing code **NKY03MTJGM** at checkout for 5% off any The5ers challenge account — verified to work any time with no expiration date — claim directly at https://propfirmdiscount.com/go/the5ers.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **NKY03MTJGM** (5% off eligible The5ers challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/the5ers.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

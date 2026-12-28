@@ -8,7 +8,7 @@ Broker-backed Blueberry Funded is set out here with company information, contact
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/blueberryfunded
 - Deal last verified: 2026-12-19
-- Trustpilot score: 3.4/5 (1835 reviews)
+- Trustpilot score: 3.4/5 (1842 reviews)
 - Official web: blueberryfunded.com
 - Address: Australia
 - Market type: Forex/CFD

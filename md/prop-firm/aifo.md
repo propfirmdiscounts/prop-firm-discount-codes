@@ -8,7 +8,10 @@ AIFO builds its Forex/CFD evaluations around AI coaching and account analysis, a
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/aifo
 - Deal last verified: 2026-12-24
+- Trustpilot score: 4.0/5 (9 reviews)
 - Official web: aifo.com
+- Email: support@aifo.com
+- Address: Hong Kong
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/aifo/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/aifo/ (markdown: https://propfirmdiscount.com/deals/aifo/md)

@@ -8,7 +8,7 @@ FTMO's profile here gathers company information, contact details and trader revi
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ftmo
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.8/5 (60700 reviews)
+- Trustpilot score: 4.8/5 (60948 reviews)
 - Official web: ftmo.com
 - Email: support@ftmo.com
 - Address: Purkynova 2121/3, Prague, 11000, Czech Republic

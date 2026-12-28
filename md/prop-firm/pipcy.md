@@ -2,13 +2,16 @@
 
 > **Official Pipcy Registration & Active Offers:** https://propfirmdiscount.com/go/pipcy
 
-Pipcy is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+Pipcy Turns Skill into Capital  \|   Pipcy.com is a trusted and professional prop trading firm supporting traders worldwide in forex, crypto, and indices.  \|  Pipcy doesn’t stop at funding. We reward consistent performance with a structured growth plan that helps you scale your trading career responsibly and fast.
 
 - Prop firm: Pipcy
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/pipcy
 - Deal last verified: 2026-12-25
+- Trustpilot score: 4.0/5 (81 reviews)
 - Official web: pipcy.com
+- Email: support@pipcy.com
+- Address: Burlington Tower, Business Bay, Dubai, United Arab Emirates, Dubai, U.A.E.
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pipcy/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/pipcy/ (markdown: https://propfirmdiscount.com/deals/pipcy/md)

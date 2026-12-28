@@ -5,7 +5,7 @@ Perpetuals traders get a focused HyroTrader reference here: company information,
 - Prop firm: HyroTrader
 - Status: Closed / Suspended
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.1/5 (289 reviews)
+- Trustpilot score: 4.1/5 (290 reviews)
 - Official web: hyrotrader.com
 - Email: support@hyrotrader.com
 - Address: Plynární, Praha 7-Holešovice, 170 00, Czech Republic

@@ -8,7 +8,7 @@ Plutus Trade Base, also known as PTB Funding, is profiled here with company info
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/plutustradebase
 - Deal last verified: 2026-12-26
-- Trustpilot score: 3.4/5 (1200 reviews)
+- Trustpilot score: 3.4/5 (1203 reviews)
 - Official web: plutustradebase.com
 - Email: support@plutustradebase.com
 - Address: Cyprus

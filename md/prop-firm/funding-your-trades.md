@@ -11,7 +11,7 @@ The Prime range defines Funding Your Trades, and this profile introduces the fir
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingyourtrades
 - Deal last verified: 2026-12-25
-- Trustpilot score: 3.2/5 (150 reviews)
+- Trustpilot score: 3.2/5 (151 reviews)
 - Official web: fundingyourtrades.com
 - Email: support@fundingyourtrades.com
 - Address: U.A.E.

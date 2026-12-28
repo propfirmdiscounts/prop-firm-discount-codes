@@ -8,7 +8,7 @@ Futures traders get a clean Lucid Trading reference on this page: company inform
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/lucidtrading
 - Deal last verified: 2026-11-06
-- Trustpilot score: 4.5/5 (9410 reviews)
+- Trustpilot score: 4.5/5 (9411 reviews)
 - Official web: lucidtrading.com
 - Address: United States
 - Market type: Futures

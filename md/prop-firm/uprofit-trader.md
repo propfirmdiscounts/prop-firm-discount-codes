@@ -8,7 +8,9 @@ Futures traders weighing a subscription model can use this UProfit Trader profil
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/uprofit-trader
 - Deal last verified: 2026-12-25
+- Trustpilot score: 3.3/5 (6559 reviews)
 - Official web: uprofit.com
+- Address: United States
 - Market type: Futures
 - Firm overview page: https://propfirmdiscount.com/prop-firm/uprofit-trader/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/uprofit-trader/ (markdown: https://propfirmdiscount.com/deals/uprofit-trader/md)

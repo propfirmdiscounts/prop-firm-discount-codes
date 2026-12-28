@@ -8,7 +8,7 @@ FundedProFX's profile here combines company information, contact details and tra
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedprofx
 - Deal last verified: 2026-08-10
-- Trustpilot score: 3.1/5 (110 reviews)
+- Trustpilot score: 3.0/5 (111 reviews)
 - Official web: fundedprofx.com
 - Address: 63 Market Street, #22-00 Singapore 048942, Singapore, Singapore, 048942, Singapore
 - Market type: Forex/CFD

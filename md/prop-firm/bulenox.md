@@ -11,7 +11,7 @@ Routes to a Bulenox Master Account are explained through this profile, which pai
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bulenox
 - Deal last verified: 2026-10-07
-- Trustpilot score: 4.6/5 (1876 reviews)
+- Trustpilot score: 4.6/5 (1877 reviews)
 - Official web: bulenox.com
 - Email: support@bulenox.com
 - Address: 1201 N Orange St, Suite 7149, Wilmington, 19801, United States

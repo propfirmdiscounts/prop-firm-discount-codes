@@ -8,6 +8,7 @@ Sure Perps is a perpetuals prop firm built for traders who want simple rules and
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/sure-perps
 - Deal last verified: 2026-12-20
+- Trustpilot score: 3.6/5 (1 reviews)
 - Official web: sureperps.com
 - Email: support@sureperps.com
 - Address: United Kingdom
@@ -75,5 +76,4 @@ The pricing table covers 12 account options across the Perps market. Prices show
 
 ## Sure Perps active promotions & deal ledger
 
-- Latest live campaign: [Sure Perps 10% Off All Accounts, $1K for $1](https://propfirmdiscount.com/deals/sure-perps/sure-perps-10-off-all-accounts-1k-for-1/) — 10% Off (ends: Limited time)
 - Full Sure Perps campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/sure-perps/ (markdown mirror: https://propfirmdiscount.com/deals/sure-perps/md)

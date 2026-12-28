@@ -7,8 +7,8 @@ BrightFunded covers Forex/CFD and futures from one profile: company information,
 - Prop firm: BrightFunded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/brightfunded
-- Deal last verified: 2026-12-22
-- Trustpilot score: 2.9/5 (595 reviews)
+- Deal last verified: 2026-12-28
+- Trustpilot score: 2.9/5 (594 reviews)
 - Official web: brightfunded.com
 - Email: support@brightfunded.com
 - Address: IFZA Business Park, DDP, Dubai, 00000, U.A.E.
@@ -54,32 +54,32 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 | Market | Account | Account Size | Currency | Regular Price | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Daily | $5K | EUR | €49 | €31.85 | 35% off | No code required — discount via link | Daily payouts; |
-| Forex/CFD | 1-Step Daily | $10K | EUR | €97 | €63.05 | 35% off | No code required — discount via link | Daily payouts; |
-| Forex/CFD | 1-Step Daily | $25K | EUR | €197 | €128.05 | 35% off | No code required — discount via link | Daily payouts; |
-| Forex/CFD | 1-Step Daily | $50K | EUR | €297 | €193.05 | 35% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $5K | EUR | €49 | €34.30 | 30% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $10K | EUR | €97 | €67.90 | 30% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $25K | EUR | €197 | €137.90 | 30% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 1-Step Daily | $50K | EUR | €297 | €207.90 | 30% off | No code required — discount via link | Daily payouts; |
 | Forex/CFD | 1-Step Daily | $100K | EUR | €497 | €399.50 | €97.50 off | No code required — discount via link | Daily payouts; |
-| Forex/CFD | 1-Step Daily | $200K | EUR | €997 | €648.05 | 35% off | No code required — discount via link | Daily payouts; |
-| Forex/CFD | 2-Step Bright | $5K | EUR | €47 | €30.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
-| Forex/CFD | 2-Step Bright | $10K | EUR | €87 | €56.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
-| Forex/CFD | 2-Step Bright | $25K | EUR | €187 | €121.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
-| Forex/CFD | 2-Step Bright | $50K | EUR | €277 | €180.05 | 35% off | No code required — discount via link | 14-day payout cycle; |
-| Forex/CFD | 2-Step Bright | $100K | EUR | €477 | €310.05 | 35% off | No code required — discount via link | 14-day payout cycle; |
-| Forex/CFD | 2-Step Bright | $200K | EUR | €947 | €615.55 | 35% off | No code required — discount via link | 14-day payout cycle; |
-| Forex/CFD | Instant | $5K | EUR | €45 | €29.25 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $10K | EUR | €85 | €55.25 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $25K | EUR | €177 | €115.05 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $50K | EUR | €267 | €173.55 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $100K | EUR | €457 | €297.05 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Forex/CFD | Instant | $200K | EUR | €897 | €583.05 | 35% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
-| Futures | BrightPlus | $25K | USD | $120 | $78 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $50K | USD | $165 | $107.25 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $100K | USD | $280 | $182 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightPlus | $150K | USD | $380 | $247 | 35% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $25K | USD | $130 | $84.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $50K | USD | $190 | $123.50 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $100K | USD | $340 | $221 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
-| Futures | BrightCore | $150K | USD | $460 | $299 | 35% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Forex/CFD | 1-Step Daily | $200K | EUR | €997 | €697.90 | 30% off | No code required — discount via link | Daily payouts; |
+| Forex/CFD | 2-Step Bright | $5K | EUR | €47 | €32.90 | 30% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $10K | EUR | €87 | €60.90 | 30% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $25K | EUR | €187 | €130.90 | 30% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $50K | EUR | €277 | €193.90 | 30% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $100K | EUR | €477 | €333.90 | 30% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | 2-Step Bright | $200K | EUR | €947 | €662.90 | 30% off | No code required — discount via link | 14-day payout cycle; |
+| Forex/CFD | Instant | $5K | EUR | €45 | €31.50 | 30% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $10K | EUR | €85 | €59.50 | 30% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $25K | EUR | €177 | €123.90 | 30% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $50K | EUR | €267 | €186.90 | 30% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $100K | EUR | €457 | €319.90 | 30% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Forex/CFD | Instant | $200K | EUR | €897 | €627.90 | 30% off | No code required — discount via link | 5% trailing max loss on highest closed balance only; 15% lifetime consistency, no reset after payout; 5 profitable days ≥0.5% once (lifetime) |
+| Futures | BrightPlus | $25K | USD | $120 | $84 | 30% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $50K | USD | $165 | $115.50 | 30% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $100K | USD | $280 | $196 | 30% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightPlus | $150K | USD | $380 | $266 | 30% off | No code required — discount via link | Daily payouts; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $25K | USD | $130 | $91 | 30% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $50K | USD | $190 | $133 | 30% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $100K | USD | $340 | $238 | 30% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
+| Futures | BrightCore | $150K | USD | $460 | $322 | 30% off | No code required — discount via link | 5-day payout cycle; payout cap $1,000–$4,000/day by size |
 
 ### BrightFunded evaluation rules by program
 
@@ -106,5 +106,5 @@ The pricing table covers 26 account options across Forex/CFD and Futures markets
 
 ## BrightFunded active promotions & deal ledger
 
-- Latest live campaign: [BrightFunded Christmas 35% Off CFD Challenges](https://propfirmdiscount.com/deals/bright-funded/brightfunded-christmas-35-off-cfd-challenges/) — 35% Off (ends: 2026-12-27)
-- Full BrightFunded campaign history (39 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bright-funded/ (markdown mirror: https://propfirmdiscount.com/deals/bright-funded/md)
+- Latest live campaign: [BrightFunded New Year 2027 30% Off All Challenges](https://propfirmdiscount.com/deals/bright-funded/brightfunded-new-year-2027-30-off-all-challenges/) — 30% Off (ends: Limited time)
+- Full BrightFunded campaign history (40 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bright-funded/ (markdown mirror: https://propfirmdiscount.com/deals/bright-funded/md)

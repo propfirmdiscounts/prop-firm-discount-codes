@@ -8,7 +8,7 @@ Tradeify spans futures, perpetuals and Forex and CFD markets, and this profile o
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tradeify
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.6/5 (8542 reviews)
+- Trustpilot score: 4.6/5 (8563 reviews)
 - Official web: tradeify.co
 - Email: hey@tradeify.co
 - Address: United States

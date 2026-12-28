@@ -11,7 +11,7 @@ NYS Markets spans Forex and CFD, futures, perpetuals and stocks, and this profil
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/nys-markets
 - Deal last verified: 2026-12-12
-- Trustpilot score: 3.7/5 (3675 reviews)
+- Trustpilot score: 3.6/5 (3758 reviews)
 - Official web: nysmarkets.com
 - Email: help@nysmarkets.com
 - Address: St. Lucia

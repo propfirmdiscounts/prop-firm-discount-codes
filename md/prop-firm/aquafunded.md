@@ -11,7 +11,7 @@ AquaFunded's Forex/CFD range is laid out here through company information, conta
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/aquafunded
 - Deal last verified: 2026-12-27
-- Trustpilot score: 1.8/5 (1215 reviews)
+- Trustpilot score: 1.8/5 (1221 reviews)
 - Official web: aquafunded.com
 - Email: Support@aquafunded.com
 - Address: Dubai silicon Oasis, DDP, Building A2, Dubai , Dubai , U.A.E.

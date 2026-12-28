@@ -8,7 +8,7 @@ Chicago-based Topstep is centred on the Trading Combine, and this profile presen
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/topstep
 - Deal last verified: 2026-12-22
-- Trustpilot score: 3.5/5 (15521 reviews)
+- Trustpilot score: 3.5/5 (15526 reviews)
 - Official web: topstep.com
 - Address: Chicago, United States
 - Market type: Futures

@@ -8,7 +8,7 @@ PropShopTrader covers futures, stocks, Forex/CFD and prediction markets, and thi
 - Status: Inactive Prop Firm (6+ months without new promos)
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/propshoptrader
 - Deal last verified: 2026-04-28
-- Trustpilot score: 3.5/5 (548 reviews)
+- Trustpilot score: 3.5/5 (547 reviews)
 - Official web: propshoptrader.com
 - Email: support@propshoptrader.com
 - Address: Estonia

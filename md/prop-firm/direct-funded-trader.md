@@ -11,7 +11,7 @@ Direct Funded Trader's Forex/CFD range is organised here through company informa
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/directfundedtrader
 - Deal last verified: 2026-12-26
-- Trustpilot score: 2.6/5 (234 reviews)
+- Trustpilot score: 2.7/5 (232 reviews)
 - Official web: directfundedtrader.com
 - Email: support@directfundedtrader.com
 - Address: Dubai , Dubai, 000, U.A.E.

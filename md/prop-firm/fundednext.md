@@ -11,7 +11,7 @@ Model choice is the organising idea of this FundedNext profile: company informat
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundednext
 - Deal last verified: 2026-12-25
-- Trustpilot score: 4.5/5 (87306 reviews)
+- Trustpilot score: 4.5/5 (87556 reviews)
 - Official web: fundednext.com
 - Email: support@fundednext.com
 - Address: Office no. 7, AI Robotics HUB, C1 Building, AFZ,, Ajman, U.A.E.

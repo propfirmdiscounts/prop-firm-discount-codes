@@ -2,13 +2,14 @@
 
 > **Official First Fund Club Registration & Active Offers:** https://propfirmdiscount.com/go/first-fund-club
 
-First Fund Club is a proprietary trading firm offering Forex/CFD, Stocks, Crypto, Predictions funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+First Fund Club is a multi-market proprietary trading firm. Our mission is to find traders who can execute a trading plan and manage risks.
 
 - Prop firm: First Fund Club
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/first-fund-club
 - Deal last verified: 2026-12-25
 - Official web: 1fundclub.com
+- Address: United States
 - Market type: Forex/CFD, Stocks, Crypto, Predictions
 - Firm overview page: https://propfirmdiscount.com/prop-firm/first-fund-club/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/first-fund-club/ (markdown: https://propfirmdiscount.com/deals/first-fund-club/md)

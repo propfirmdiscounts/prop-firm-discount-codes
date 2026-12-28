@@ -8,7 +8,7 @@ Chicago-based TradeDay evaluates futures day traders with coaching and research 
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tradeday
 - Deal last verified: 2026-11-12
-- Trustpilot score: 4.5/5 (1476 reviews)
+- Trustpilot score: 4.5/5 (1477 reviews)
 - Official web: tradeday.com
 - Email: support@tradeday.com
 - Address: 412 S.Wells,, Chicago, 60607, United States

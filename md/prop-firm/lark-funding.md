@@ -8,7 +8,7 @@ Route structure leads this Lark Funding profile, where company information, cont
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/larkfunding
 - Deal last verified: 2026-12-23
-- Trustpilot score: 4.3/5 (522 reviews)
+- Trustpilot score: 4.3/5 (520 reviews)
 - Official web: larkfunding.com
 - Email: support@larkfunding.com
 - Address: Canada

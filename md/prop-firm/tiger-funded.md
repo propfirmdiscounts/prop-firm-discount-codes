@@ -8,7 +8,9 @@ Tiger Funded keeps its range focused on an Elite family, and this profile sets t
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tigerfunded
 - Deal last verified: 2026-12-25
+- Trustpilot score: 1.4/5 (569 reviews)
 - Official web: tigerfunded.com
+- Address: United States
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/tiger-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/tiger-funded/ (markdown: https://propfirmdiscount.com/deals/tiger-funded/md)

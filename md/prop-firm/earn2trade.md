@@ -11,7 +11,7 @@ Earn2Trade's futures programmes are compared here through company information, c
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/earn2trade
 - Deal last verified: 2026-12-02
-- Trustpilot score: 4.5/5 (5180 reviews)
+- Trustpilot score: 4.5/5 (5179 reviews)
 - Official web: earn2trade.com
 - Email: support@earn2trade.com
 - Address: North Gould Street 30, Sheridan, 82801, United States

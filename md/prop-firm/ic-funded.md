@@ -8,7 +8,7 @@ IC Funded's profile here sets company information, contact details and trader re
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/icfunded
 - Deal last verified: 2026-11-04
-- Trustpilot score: 3.3/5 (226 reviews)
+- Trustpilot score: 3.4/5 (224 reviews)
 - Official web: icfunded.com
 - Email: support@icfunded.com
 - Address: Unit 1, La Place Creole, Rodney Bay Village, Gros-Islet, St. Lucia

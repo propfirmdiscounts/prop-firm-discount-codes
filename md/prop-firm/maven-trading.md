@@ -8,7 +8,7 @@ Maven Trading gives Forex and CFD traders an unusually wide ladder of entry rout
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/maventrading
 - Deal last verified: 2026-12-22
-- Trustpilot score: 3.7/5 (5253 reviews)
+- Trustpilot score: 3.7/5 (5255 reviews)
 - Official web: maventrading.com
 - Email: support@maventrading.com
 - Address: St. Lucia

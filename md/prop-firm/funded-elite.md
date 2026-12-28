@@ -11,7 +11,7 @@ Funded Elite runs a broad multi-market range, and this profile keeps it readable
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedelite
 - Deal last verified: 2026-12-27
-- Trustpilot score: 4.0/5 (752 reviews)
+- Trustpilot score: 4.0/5 (754 reviews)
 - Official web: fundedelite.com
 - Email: support@fundedelite.com
 - Address: Italy

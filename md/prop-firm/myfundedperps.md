@@ -8,7 +8,7 @@ MyFundedPerps structures its perpetuals range into Select, Elite and Direct tier
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/myfundedperps
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.6/5 (414 reviews)
+- Trustpilot score: 4.6/5 (411 reviews)
 - Official web: myfundedperpetuals.com
 - Email: support@myfundedperpetuals.com
 - Address: 108 Lakeland Avenue, Dover, 19901, United States

@@ -8,7 +8,7 @@ Take Profit Trader funds futures traders through its Test evaluation, and this p
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/takeprofittrader
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.4/5 (11648 reviews)
+- Trustpilot score: 4.4/5 (11654 reviews)
 - Official web: takeprofittrader.com
 - Email: support@takeprofittrader.com
 - Address: 1317 Edgewater Drive #3797, Orlando, 32804, United States

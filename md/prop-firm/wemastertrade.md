@@ -11,7 +11,7 @@ WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here wit
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/wemastertrade
 - Deal last verified: 2026-12-25
-- Trustpilot score: 3.8/5 (2361 reviews)
+- Trustpilot score: 3.7/5 (2365 reviews)
 - Official web: wemastertrade.com
 - Email: support.wmt@wecopytrade.com
 - Address: 1100-1200 West 73rd Avenue, Vancouver, BC, V6P 6G5, Canada

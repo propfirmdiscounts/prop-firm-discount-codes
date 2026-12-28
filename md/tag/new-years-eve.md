@@ -2,12 +2,16 @@
 
 Celebrate New Year’s Eve with exclusive prop firm discounts, reduced evaluation fees, and limited-time trading deals. Unlock special year-end savings from top firms before the new trading season begins.
 
-As of 2026-12-27, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 60% OFF with code GALLOP60 at PipFarm, and 55% OFF with code NY55 at Moneta Funded.
+As of 2026-12-28, the biggest offers this month: 80% OFF with code XMAS at Top One Trader, 55% OFF with code NY55 at Moneta Funded, and 50% OFF with code ROCKET27 at SFX Funded.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | SFX Funded | SFX Funded 50% Off All Accounts for New Year’s Eve | 50% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-50-off-all-accounts-new-year/ |
+| 2026-12-28 | The Trading Pit | The Trading Pit Up to 30% Off Last Sale of the Year | 30% OFF | 2026-12-28 | No Code Required | https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-30-off-instant-cfd-stocks/ |
+| 2026-12-28 | FXIFY | FXIFY 27% Off All Programs and Free Add-Ons | 27% OFF | 2027-01-10 | No Code Required | https://propfirmdiscount.com/deals/fxify/fxify-27-off-all-programs-free-add-ons/ |
+| 2026-12-28 | BrightFunded | BrightFunded New Year 2027 30% Off All Challenges | 30% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/bright-funded/brightfunded-new-year-2027-30-off-all-challenges/ |
 | 2026-12-27 | Top One Trader | Top One Trader Up to 80% Off Instant Funding | 80% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/top-one-trader/top-one-trader-year-end-up-to-80-off-instant/ |
 | 2026-12-27 | The Concept Trading | The Concept Trading Final Countdown 45% Off Programs | 45% OFF | 2026-12-31 | No Code Required | https://propfirmdiscount.com/deals/the-concept-trading/the-concept-trading-final-countdown-45-off-programs/ |
 | 2026-12-27 | AquaFunded | AquaFunded New Year Sale 35% Off Every Account Type | 35% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/ |
@@ -34,7 +38,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-01-07 | SFX Funded | SFX Funded New Year Deal: Up to 70% Off Entry Fees + BOGO | 70% OFF | Ended | - | https://propfirmdiscount.com/deals/sfx-funded/sfx-funded-new-year-deal-70-off-bogo/ |
 | 2026-01-06 | Apex Trader Funding | Apex Trader Funding New Year Special: 90% Off 1st Month + PA Fee Deals | 90% OFF | Ended | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-new-year-special-90-off/ |
 | 2026-01-06 | Blue Guardian Futures | Blue Guardian Futures New Year Offer: 60% OFF All Evaluation Accounts (code PFD) | 60% OFF | Ended | PFD | https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-new-year-60-off/ |
-| 2026-01-06 | QT Funded | QT Funded New Year Offer: Free Matching Instant Account on All Models | Free Account | Ended | - | https://propfirmdiscount.com/deals/qt-funded/qt-funded-new-year-instant-bogo/ |
-| 2026-01-05 | HyroTrader | HyroTrader New Year 2026 Offer: 20% Off Evaluation Costs | 20% OFF | Ended | - | https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-new-year-2026-20-percent-off/ |
-| 2026-01-05 | Earn2Trade | Earn2Trade 2026 New Year Deal: 50% Off Select Evaluations (code PFD) | 50% OFF | Ended | PFD | https://propfirmdiscount.com/deals/earn2trade/earn2trade-new-year-2026-promotion/ |
-| 2026-01-05 | AudaCity Capital | AudaCity Capital Funded: 14% OFF All Programs (New Year Update) | 14% OFF | Ended | - | https://propfirmdiscount.com/deals/audacity-capital-funded/audacity-capital-funded-new-year-promotion/ |

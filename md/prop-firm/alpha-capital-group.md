@@ -8,7 +8,7 @@ London-based Alpha Capital Group is set out here with company information, conta
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/alphacapitalgroup
 - Deal last verified: 2026-12-27
-- Trustpilot score: 4.4/5 (22482 reviews)
+- Trustpilot score: 4.4/5 (22490 reviews)
 - Official web: alphacapitalgroup.uk
 - Email: support@alphacapitalgroup.uk
 - Address: 10 Lower Thames Street, London, EC3R 6AF, United Kingdom

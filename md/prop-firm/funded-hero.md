@@ -11,7 +11,7 @@ Hero and Villain account families anchor this Funded Hero profile, which pairs c
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedhero
 - Deal last verified: 2026-12-23
-- Trustpilot score: 3.8/5 (466 reviews)
+- Trustpilot score: 3.8/5 (464 reviews)
 - Official web: fundedhero.com
 - Address: United States
 - Market type: Forex/CFD

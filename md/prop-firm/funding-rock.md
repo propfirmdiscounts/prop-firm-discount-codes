@@ -8,7 +8,10 @@ Funding Rock's payment structures set it apart, and this profile explains them a
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingrock
 - Deal last verified: 2026-12-25
+- Trustpilot score: 3.8/5 (248 reviews)
 - Official web: fundingrock.com
+- Email: support@fundingrock.com
+- Address: Agias Elenis, Nicosia, 2460, Cyprus
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/funding-rock/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/funding-rock/ (markdown: https://propfirmdiscount.com/deals/funding-rock/md)

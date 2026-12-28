@@ -8,7 +8,10 @@ Forex/CFD and crypto traders comparing ThaurusGuru routes can start with the com
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/thaurusguru
 - Deal last verified: 2026-12-25
+- Trustpilot score: 3.8/5 (24 reviews)
 - Official web: thaurusguru.com
+- Email: support@thaurusguru.com
+- Address: Bratislava, Slovakia
 - Market type: Forex/CFD, Crypto
 - Firm overview page: https://propfirmdiscount.com/prop-firm/thaurusguru/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/thaurusguru/ (markdown: https://propfirmdiscount.com/deals/thaurusguru/md)

@@ -15,7 +15,7 @@ Funded Trading Plus is profiled here through its account structures: company inf
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedtradingplus
 - Deal last verified: 2026-12-17
-- Trustpilot score: 3.8/5 (2683 reviews)
+- Trustpilot score: 3.8/5 (2684 reviews)
 - Official web: fundedtradingplus.com
 - Email: info@fundedtradingplus.com
 - Address: FTP London, 7 Bell Yard, London, WC2A 2JR, United Kingdom

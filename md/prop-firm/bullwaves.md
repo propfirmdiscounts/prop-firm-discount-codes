@@ -11,7 +11,7 @@ Choosing between a one-phase and two-phase evaluation is the central question at
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bullwaves
 - Deal last verified: 2026-12-27
-- Trustpilot score: 3.5/5 (646 reviews)
+- Trustpilot score: 3.5/5 (645 reviews)
 - Official web: bullwaves.com
 - Email: support@bullwaves.com
 - Address: CT House, Mahe, Providence, Seychelles

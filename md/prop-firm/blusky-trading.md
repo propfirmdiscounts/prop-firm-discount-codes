@@ -8,7 +8,7 @@ BluSky Trading's futures range is profiled here through company information, con
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bluskypro
 - Deal last verified: 2026-12-22
-- Trustpilot score: 4.6/5 (1038 reviews)
+- Trustpilot score: 4.6/5 (1037 reviews)
 - Official web: blusky.pro
 - Email: support@blusky.pro
 - Address: 7901 4TH ST N STE 300, St. Petersburg, 33702, United States

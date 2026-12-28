@@ -8,7 +8,7 @@ RZR Funded, formerly Hantec Trader, gives Forex/CFD traders two arenas — class
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/hantectrader
 - Deal last verified: 2026-10-14
-- Trustpilot score: 4.4/5 (956 reviews)
+- Trustpilot score: 4.4/5 (957 reviews)
 - Official web: hmarkets.com
 - Address: Mauritius
 - Market type: Forex/CFD, Predictions

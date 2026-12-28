@@ -11,7 +11,7 @@ Futures traders can work through the Funded Hero Futures range on this page, sta
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedherofutures
 - Deal last verified: 2026-12-23
-- Trustpilot score: 3.9/5 (53 reviews)
+- Trustpilot score: 3.9/5 (54 reviews)
 - Official web: fundedherofutures.com
 - Email: trade@fundedhero.com
 - Address: United States

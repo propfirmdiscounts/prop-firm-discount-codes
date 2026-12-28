@@ -8,7 +8,7 @@ Instant funding is the whole model at OFP Funding, and this page sets out the co
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ofpfunding
 - Deal last verified: 2026-12-21
-- Trustpilot score: 2.2/5 (4483 reviews)
+- Trustpilot score: 2.2/5 (4488 reviews)
 - Official web: ofpfunding.com
 - Email: support@ofpfunding.com
 - Address: United Kingdom

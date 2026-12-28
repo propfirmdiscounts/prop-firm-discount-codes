@@ -8,7 +8,7 @@ CME futures traders can work through this Elite Trader Funding profile in order:
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/elitetraderfunding
 - Deal last verified: 2026-12-19
-- Trustpilot score: 3.6/5 (1192 reviews)
+- Trustpilot score: 3.6/5 (1193 reviews)
 - Official web: elitetraderfunding.app
 - Email: support@elitetraderfunding.com
 - Address: 2810 N Church St, PMB 53832, Wilmington, 19802, United States

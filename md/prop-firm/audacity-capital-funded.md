@@ -8,7 +8,7 @@ AudaCity Capital's profile brings together company information, contact details 
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/audacitycapital
 - Deal last verified: 2026-12-22
-- Trustpilot score: 3.3/5 (304 reviews)
+- Trustpilot score: 3.3/5 (300 reviews)
 - Official web: audacity.capital
 - Email: support@audacity.capital
 - Address: Dubai Silicon Oasis,, Dubai, Dubai Silicon Oasis,, U.A.E.

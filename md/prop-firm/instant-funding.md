@@ -11,7 +11,7 @@ Instant accounts are only part of the story at Instant Funding, so this profile 
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/instantfunding
 - Deal last verified: 2026-12-21
-- Trustpilot score: 2.8/5 (4380 reviews)
+- Trustpilot score: 2.8/5 (4381 reviews)
 - Official web: instantfunding.com
 - Email: support@instantfunding.com
 - Address: United Kingdom

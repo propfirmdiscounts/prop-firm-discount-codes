@@ -8,7 +8,7 @@ Wall Street Funded trades as WSFunded across Forex/CFD and futures, with company
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/wsfunded
 - Deal last verified: 2026-12-24
-- Trustpilot score: 4.2/5 (5460 reviews)
+- Trustpilot score: 4.2/5 (5476 reviews)
 - Official web: wsfunded.com
 - Email: support@wsfunded.com
 - Address: Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates, Dubai, AD500, U.A.E.

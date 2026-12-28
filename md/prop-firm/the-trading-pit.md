@@ -7,8 +7,8 @@ Liechtenstein-headquartered The Trading Pit spans Forex, CFD, futures and stocks
 - Prop firm: The Trading Pit
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/thetradingpit
-- Deal last verified: 2026-12-05
-- Trustpilot score: 3.5/5 (1102 reviews)
+- Deal last verified: 2026-12-28
+- Trustpilot score: 3.5/5 (1100 reviews)
 - Official web: thetradingpit.com
 - Email: support@thetradingpit.com
 - Address: Heiligkreuz 6, Vaduz, 9490 , Liechtenstein
@@ -47,24 +47,24 @@ The pricing table covers 18 account options across Forex/CFD, Futures and Stocks
 
 | Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|---|
-| Forex/CFD | Prime | $5K | USD | $32 | $20.80 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $10K | USD | $75 | $48.75 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $25K | USD | $189 | $122.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $50K | USD | $303 | $196.95 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $100K | USD | $474 | $308.10 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Prime | $200K | USD | $949 | $616.85 | 35% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
-| Forex/CFD | Instant | $5K | USD | $112 | $72.80 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $10K | USD | $224 | $145.60 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $20K | USD | $440 | $286 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $50K | USD | $800 | $520 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Forex/CFD | Instant | $100K | USD | $1,440 | $936 | 35% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
-| Futures | Prime | $50K | USD | $99 | $64.35 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
-| Futures | Prime | $100K | USD | $189 | $122.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
-| Futures | Prime | $150K | USD | $289 | $187.85 | 35% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
-| Futures | Instant | $50K | USD | $499 | $324.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
-| Futures | Instant | $100K | USD | $699 | $454.35 | 35% off | No code required — discount via link | Instant Funding • No evaluation phase |
-| Stocks | Stock Challenge | $25K | USD | $95 | $61.75 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
-| Stocks | Stock Challenge | $50K | USD | $225 | $146.25 | 35% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
+| Forex/CFD | Prime | $5K | USD | $32 | $22.40 | 30% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $10K | USD | $75 | $52.50 | 30% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $25K | USD | $189 | $132.30 | 30% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $50K | USD | $303 | $212.10 | 30% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $100K | USD | $474 | $331.80 | 30% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Prime | $200K | USD | $949 | $664.30 | 30% off | No code required — discount via link | 1-Phase (official default, Recommended Setup) |
+| Forex/CFD | Instant | $5K | USD | $112 | $78.40 | 30% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $10K | USD | $224 | $156.80 | 30% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $20K | USD | $440 | $308 | 30% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $50K | USD | $800 | $560 | 30% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Forex/CFD | Instant | $100K | USD | $1,440 | $1,008 | 30% off | No code required — discount via link | Instant Funding • Official default options (Recommended Setup) |
+| Futures | Prime | $50K | USD | $99 | $69.30 | 30% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Prime | $100K | USD | $189 | $132.30 | 30% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Prime | $150K | USD | $289 | $202.30 | 30% off | No code required — discount via link | 1-Step Evaluation • 30-day duration |
+| Futures | Instant | $50K | USD | $499 | $349.30 | 30% off | No code required — discount via link | Instant Funding • No evaluation phase |
+| Futures | Instant | $100K | USD | $699 | $489.30 | 30% off | No code required — discount via link | Instant Funding • No evaluation phase |
+| Stocks | Stock Challenge | $25K | USD | $95 | $66.50 | 30% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
+| Stocks | Stock Challenge | $50K | USD | $225 | $157.50 | 30% off | No code required — discount via link | 1-Step Evaluation • Unlimited duration |
 
 ### The Trading Pit evaluation rules by program
 
@@ -91,4 +91,5 @@ The pricing table covers 18 account options across Forex/CFD, Futures and Stocks
 
 ## The Trading Pit active promotions & deal ledger
 
-- Full The Trading Pit campaign history (39 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-trading-pit/ (markdown mirror: https://propfirmdiscount.com/deals/the-trading-pit/md)
+- Latest live campaign: [The Trading Pit Up to 30% Off Last Sale of the Year](https://propfirmdiscount.com/deals/the-trading-pit/the-trading-pit-30-off-instant-cfd-stocks/) — 30% Off (ends: 2026-12-28)
+- Full The Trading Pit campaign history (40 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/the-trading-pit/ (markdown mirror: https://propfirmdiscount.com/deals/the-trading-pit/md)

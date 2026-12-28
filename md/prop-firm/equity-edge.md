@@ -11,7 +11,7 @@ Equity Edge runs several evaluation families side by side, and this profile keep
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/equityedge
 - Deal last verified: 2026-12-24
-- Trustpilot score: 4.2/5 (3039 reviews)
+- Trustpilot score: 4.2/5 (3066 reviews)
 - Official web: equityedge.io
 - Email: support@equityedge.io
 - Address: Ground Floor, The Sotheby Building, Rodney Village, Rodney Bay, Gros-Islet, LC01 401, St. Lucia

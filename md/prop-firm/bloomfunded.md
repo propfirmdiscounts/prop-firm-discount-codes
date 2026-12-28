@@ -2,13 +2,15 @@
 
 > **Official BloomFunded Registration & Active Offers:** https://propfirmdiscount.com/go/bloomfunded
 
-BloomFunded is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+BloomFunded is a proprietary trading firm offering Forex/CFD funded evaluation programs (based in U.A.E.). Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: BloomFunded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bloomfunded
 - Deal last verified: 2026-12-24
+- Trustpilot score: 3.4/5 (45 reviews)
 - Official web: bloomfunded.com
+- Address: U.A.E.
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/bloomfunded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/bloomfunded/ (markdown: https://propfirmdiscount.com/deals/bloomfunded/md)
@@ -64,5 +66,4 @@ The pricing table covers 8 account options across the Forex/CFD market. Prices s
 
 ## BloomFunded active promotions & deal ledger
 
-- Latest live campaign: [BloomFunded Christmas Flash Sale 25% Off Challenges](https://propfirmdiscount.com/deals/bloomfunded/bloomfunded-christmas-flash-sale-25-off-1-step-2-step/) — 25% Off (ends: 2026-12-27)
 - Full BloomFunded campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/bloomfunded/ (markdown mirror: https://propfirmdiscount.com/deals/bloomfunded/md)

@@ -11,7 +11,7 @@ Trading-style fit is the thread through this FundingTraders profile: company inf
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingtraders
 - Deal last verified: 2026-12-24
-- Trustpilot score: 3.0/5 (3300 reviews)
+- Trustpilot score: 2.9/5 (3298 reviews)
 - Official web: fundingtraders.com
 - Email: help@fundingtraders.com
 - Address: Dubai, U.A.E.

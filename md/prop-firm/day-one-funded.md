@@ -2,13 +2,15 @@
 
 > **Official Day One Funded Registration & Active Offers:** https://propfirmdiscount.com/go/day-one-funded
 
-Day One Funded is a proprietary trading firm offering Forex/CFD, Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+Day One Funded is a proprietary trading firm built for traders who want a clear path to funded trading capital without complicated or constantly changing rules. We provide funding opportunities for futures, FX, and CFD traders, with account options designed for different experience levels, trading styles, and risk preferences. Traders can access account sizes ranging from $5,000 to $200,000, with the ability to scale to as much as $1,000,000 in combined funded capital. Our programs include multiple paths to funding, including traditional assessments and instant funding options. Depending on the program, traders can keep up to 90% of their gains. We support a range of established trading platforms across futures and CFD markets, giving traders flexibility in how they participate. What we believe separates Day One Funded is transparency. Our trading objectives, drawdown limits, risk parameters, payout conditions, and other important program rules are published upfront so traders can understand the requirements before purchasing an account. We believe successful proprietary trading should reward discipline, consistency, and responsible risk management. Our goal is to give capable traders access to meaningful capital and a straightforward opportunity to grow.
 
 - Prop firm: Day One Funded
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/day-one-funded
 - Deal last verified: 2026-12-22
 - Official web: dayonefunded.com
+- Email: support@dayonefunded.com
+- Address: United States
 - Market type: Forex/CFD, Futures
 - Firm overview page: https://propfirmdiscount.com/prop-firm/day-one-funded/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/day-one-funded/ (markdown: https://propfirmdiscount.com/deals/day-one-funded/md)

@@ -8,7 +8,7 @@ Upcomers covers Forex/CFD, futures and perpetuals from one profile page holding 
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/upcomers
 - Deal last verified: 2026-12-22
-- Trustpilot score: 2.6/5 (620 reviews)
+- Trustpilot score: 2.6/5 (622 reviews)
 - Official web: upcomers.com
 - Email: support@upcomers.com
 - Address: U.A.E.

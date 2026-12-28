@@ -8,7 +8,7 @@ Step evaluations and instant funding sit side by side in this FundedSquad profil
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedsquad
 - Deal last verified: 2026-12-24
-- Trustpilot score: 1.8/5 (471 reviews)
+- Trustpilot score: 1.8/5 (472 reviews)
 - Official web: fundedsquad.com
 - Email: support@fundedsquad.com
 - Address: DDO IFZA Business Park-Dubai Silicon Oasis, Dubai , PO BOX- 342001, U.A.E.

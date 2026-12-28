@@ -15,7 +15,7 @@ Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profi
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/breakoutprop
 - Deal last verified: 2026-12-19
-- Trustpilot score: 4.6/5 (1428 reviews)
+- Trustpilot score: 4.6/5 (1438 reviews)
 - Official web: breakoutprop.com
 - Address: United States
 - Market type: Crypto

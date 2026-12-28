@@ -2,13 +2,16 @@
 
 > **Official Ylos Trading Registration & Active Offers:** https://propfirmdiscount.com/go/ylos-trading
 
-Ylos Trading is a proprietary trading firm offering Futures funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
+Ylos Trading is a premier proprietary trading firm, empowering traders to operate in the U.S. market with up to $300,000 in simulated capital. Our mission is to transform traders into consistent professionals through cutting-edge technology, exceptional support, and transparent rules. Traders can keep up to 90% of profits, maximizing earning potential. The BlackArrow platform, powered by Nelogica, is stable and intuitive, easing the transition to U.S. markets. Our dedicated team provides personalized guidance from setup to success, while clear, fair rules foster discipline and growth. Traders enjoy consistent, secure payouts, fully compliant with AML/KYC regulations, ensuring trust. Exclusive offers, like significant account discounts, make joining accessible to all. Join Ylos Trading to unlock your trading potential with confidence in a professional environment!
 
 - Prop firm: Ylos Trading
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ylos-trading
 - Deal last verified: 2026-12-25
+- Trustpilot score: 4.7/5 (1095 reviews)
 - Official web: ylostrading.com
+- Email: support@ylostrading.com
+- Address: United States
 - Market type: Futures
 - Firm overview page: https://propfirmdiscount.com/prop-firm/ylos-trading/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/ylos-trading/ (markdown: https://propfirmdiscount.com/deals/ylos-trading/md)

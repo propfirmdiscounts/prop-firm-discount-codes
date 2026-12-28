@@ -8,7 +8,7 @@ Route-by-route comparison suits FundingPips, so this profile sets company inform
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingpips
 - Deal last verified: 2026-12-21
-- Trustpilot score: 4.5/5 (79377 reviews)
+- Trustpilot score: 4.5/5 (79516 reviews)
 - Official web: fundingpips.com
 - Email: support@fundingpips.com
 - Address: Premises NO. 19948-001, IFZA Business Park, DDP, Dubai, , U.A.E.

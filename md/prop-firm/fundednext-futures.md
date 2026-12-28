@@ -11,7 +11,7 @@ This page gives futures traders their own FundedNext Futures reference: company 
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundednextfutures
 - Deal last verified: 2026-10-22
-- Trustpilot score: 4.5/5 (87306 reviews)
+- Trustpilot score: 4.5/5 (87556 reviews)
 - Official web: fundednext.com/futures
 - Email: support@fundednext.com
 - Address: Office no. 7, AI Robotics HUB, C1 Building, AFZ,, Ajman, U.A.E.

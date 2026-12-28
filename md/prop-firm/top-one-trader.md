@@ -8,7 +8,7 @@ Top One Trader offers a broad Forex and CFD range, set out here with company inf
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/toponetrader
 - Deal last verified: 2026-12-27
-- Trustpilot score: 4.3/5 (3512 reviews)
+- Trustpilot score: 4.3/5 (3511 reviews)
 - Official web: toponetrader.com
 - Email: Admin@toponetrader.com
 - Address: 30 North Gould Street Ste R, Sheridan, 82801, United States

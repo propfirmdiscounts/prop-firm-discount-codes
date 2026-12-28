@@ -11,7 +11,7 @@ Forex Funds Flow brings four distinct Forex/CFD routes into one profile, with co
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/forexfundsflow
 - Deal last verified: 2026-06-12
-- Trustpilot score: 3.5/5 (255 reviews)
+- Trustpilot score: 3.4/5 (257 reviews)
 - Official web: forexfundsflow.com
 - Email: support@forexfundsflow.com
 - Address: Ground Floor, The Sotheby Building, Rodney Bay, Gros-Islet, Saint Lucia, St. Lucia

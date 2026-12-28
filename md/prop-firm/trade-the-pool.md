@@ -11,7 +11,7 @@ Stock traders get a dedicated profile here for Trade The Pool, from the team beh
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/tradethepool
 - Deal last verified: 2026-12-14
-- Trustpilot score: 4.4/5 (1105 reviews)
+- Trustpilot score: 4.5/5 (1104 reviews)
 - Official web: tradethepool.com
 - Email: help@tradethepool.com
 - Address: Ha'tidhar 2, Raanana, 456100, Israel

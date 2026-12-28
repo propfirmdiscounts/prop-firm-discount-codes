@@ -8,7 +8,7 @@ Fintokei's one-phase and two-phase routes are set out here with company informat
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fintokei
 - Deal last verified: 2026-11-12
-- Trustpilot score: 4.4/5 (1535 reviews)
+- Trustpilot score: 4.4/5 (1539 reviews)
 - Official web: fintokei.com
 - Email: support@fintokei.com
 - Address: Masarykova 409/26, Brno, 60200, Czech Republic

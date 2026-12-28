@@ -8,7 +8,7 @@ This Funded Trader Markets profile covers Forex/CFD and perpetuals together: com
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundedtradermarkets
 - Deal last verified: 2026-12-25
-- Trustpilot score: 2.5/5 (508 reviews)
+- Trustpilot score: 2.4/5 (510 reviews)
 - Official web: fundedtradermarkets.com
 - Email: support@fundedtradermarkets.com
 - Address: Dubai, U.A.E.

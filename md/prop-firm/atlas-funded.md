@@ -11,7 +11,7 @@ Spanning Forex/CFD and futures, Atlas Funded is profiled here with company infor
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/atlasfunded
 - Deal last verified: 2026-12-25
-- Trustpilot score: 3.8/5 (2576 reviews)
+- Trustpilot score: 3.8/5 (2592 reviews)
 - Official web: atlasfunded.com
 - Email: support@atlasfunded.com
 - Address: Building A1, Dubai Business Park, Dubai, United Arab Emirates, U.A.E.
@@ -150,5 +150,4 @@ The pricing table covers 48 account options across Forex/CFD and Futures markets
 ## Atlas Funded active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/atlasfunded
-- Latest live campaign: [Atlas Funded Boxing Day 45% Off Evaluations](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/) — 45% Off (ends: 2026-12-27)
 - Full Atlas Funded campaign history (51 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/atlas-funded/ (markdown mirror: https://propfirmdiscount.com/deals/atlas-funded/md)

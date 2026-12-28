@@ -8,7 +8,10 @@ Perpetuals traders can compare Mubite's full ladder on this profile, from One-St
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/mubite
 - Deal last verified: 2026-12-24
+- Trustpilot score: 3.8/5 (60 reviews)
 - Official web: mubite.com
+- Email: support@mubite.com
+- Address: Skolska 660/3, Prague, 110 00, Czech Republic
 - Market type: Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/mubite/
 - Deals & promo codes hub: https://propfirmdiscount.com/deals/mubite/ (markdown: https://propfirmdiscount.com/deals/mubite/md)

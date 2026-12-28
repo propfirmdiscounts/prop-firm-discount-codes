@@ -8,7 +8,7 @@ Built for crypto traders, Bitfunded is profiled here with company information, c
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/bitfunded
 - Deal last verified: 2026-12-24
-- Trustpilot score: 4.2/5 (221 reviews)
+- Trustpilot score: 4.3/5 (222 reviews)
 - Official web: bitfunded.com
 - Email: support@bitfunded.com
 - Address: Spain

@@ -114,5 +114,4 @@ The pricing table covers 30 account options across Forex/CFD and Perps markets. 
 
 ## PipFarm active promotions & deal ledger
 
-- Latest live campaign: [PipFarm 80% Off Pay With Profits 1-Step Christmas](https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/) — 80% Off (ends: 2026-12-28 07:00)
 - Full PipFarm campaign history (83 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pipfarm/ (markdown mirror: https://propfirmdiscount.com/deals/pipfarm/md)

@@ -8,7 +8,7 @@ Slovakia-based RebelsFunding builds its Forex and CFD range around phased progra
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/rebelsfunding
 - Deal last verified: 2026-12-22
-- Trustpilot score: 4.3/5 (3046 reviews)
+- Trustpilot score: 4.3/5 (3050 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
 - Address: Landererova 8, Bratislava, 811 09, Slovakia
