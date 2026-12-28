@@ -5,9 +5,9 @@
 Instant-funded accounts define Hydra Funding across Forex/CFD, crypto and futures, and this profile prices the Instant Lite, Instant Prime and Instant Pro tiers by market, account type and size. Company information, contact details and trader reviews sit with per-plan buffer, drawdown, consistency, profit split and payout rules, giving traders the full picture of how each funded account operates. Any deal history sits on the separate Hydra Funding deals page.
 
 - Prop firm: Hydra Funding
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/hydrafunding
-- Deal last verified: none yet
+- Deal last verified: 2026-12-28
 - Official web: hydrafunding.io
 - Market type: Forex/CFD, Crypto, Futures
 - Firm overview page: https://propfirmdiscount.com/prop-firm/hydra-funding/
@@ -44,47 +44,47 @@ The pricing table covers 41 account options across Forex/CFD, Crypto and Futures
 
 | Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|---|
-| Forex/CFD | Instant Lite | $5K | USD | $29 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Lite | $10K | USD | $59 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Lite | $25K | USD | $99 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Lite | $50K | USD | $199 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Lite | $100K | USD | $399 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Lite | $200K | USD | $799 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Lite | $400K | USD | $1,599 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Prime | $10K | USD | $99 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Prime | $25K | USD | $249 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Prime | $50K | USD | $499 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Prime | $100K | USD | $999 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Pro | $10K | USD | $190 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Pro | $25K | USD | $475 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Pro | $50K | USD | $950 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Forex/CFD | Instant Pro | $100K | USD | $1,900 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Lite | $5K | USD | $29 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Lite | $10K | USD | $59 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Lite | $25K | USD | $99 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Lite | $50K | USD | $199 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Lite | $100K | USD | $399 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Lite | $200K | USD | $799 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Lite | $400K | USD | $1,599 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Prime | $10K | USD | $99 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Prime | $25K | USD | $249 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Prime | $50K | USD | $499 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Prime | $100K | USD | $999 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Pro | $10K | USD | $190 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Pro | $25K | USD | $475 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Pro | $50K | USD | $950 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Crypto | Instant Pro | $100K | USD | $1,900 | - | - | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
-| Futures | Instant Lite | $50K | USD | $199 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Lite | $100K | USD | $399 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Lite | $200K | USD | $799 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Lite | $400K | USD | $1,599 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Prime | $25K | USD | $249 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Prime | $50K | USD | $499 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Prime | $100K | USD | $999 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Pro | $10K | USD | $190 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Pro | $25K | USD | $475 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Pro | $50K | USD | $950 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
-| Futures | Instant Pro | $100K | USD | $1,900 | - | - | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Forex/CFD | Instant Lite | $5K | USD | $29 | $21.75 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Lite | $10K | USD | $59 | $44.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Lite | $25K | USD | $99 | $74.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Lite | $50K | USD | $199 | $149.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Lite | $100K | USD | $399 | $299.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Lite | $200K | USD | $799 | $599.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Lite | $400K | USD | $1,599 | $1,199.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Prime | $10K | USD | $99 | $74.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Prime | $25K | USD | $249 | $186.75 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Prime | $50K | USD | $499 | $374.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Prime | $100K | USD | $999 | $749.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Pro | $10K | USD | $190 | $142.50 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Pro | $25K | USD | $475 | $356.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Pro | $50K | USD | $950 | $712.50 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Forex/CFD | Instant Pro | $100K | USD | $1,900 | $1,425 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Lite | $5K | USD | $29 | $21.75 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Lite | $10K | USD | $59 | $44.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Lite | $25K | USD | $99 | $74.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Lite | $50K | USD | $199 | $149.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Lite | $100K | USD | $399 | $299.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Lite | $200K | USD | $799 | $599.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Lite | $400K | USD | $1,599 | $1,199.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Prime | $10K | USD | $99 | $74.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Prime | $25K | USD | $249 | $186.75 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Prime | $50K | USD | $499 | $374.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Prime | $100K | USD | $999 | $749.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Pro | $10K | USD | $190 | $142.50 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Pro | $25K | USD | $475 | $356.25 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Pro | $50K | USD | $950 | $712.50 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Crypto | Instant Pro | $100K | USD | $1,900 | $1,425 | 25% off | No code required — discount via link | One-time payment. Platforms: DXtrade, PropX, Cleo. Weekend holding via add-on only. |
+| Futures | Instant Lite | $50K | USD | $199 | $149.25 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Lite | $100K | USD | $399 | $299.25 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Lite | $200K | USD | $799 | $599.25 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Lite | $400K | USD | $1,599 | $1,199.25 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Prime | $25K | USD | $249 | $186.75 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Prime | $50K | USD | $499 | $374.25 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Prime | $100K | USD | $999 | $749.25 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Pro | $10K | USD | $190 | $142.50 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Pro | $25K | USD | $475 | $356.25 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Pro | $50K | USD | $950 | $712.50 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
+| Futures | Instant Pro | $100K | USD | $1,900 | $1,425 | 25% off | No code required — discount via link | Platforms: Tradovate, NinjaTrader. First 30 days included; $29/month platform fee from day 31. Intraday only; no weekend holding. |
 
 ### Hydra Funding evaluation rules by program
 
@@ -127,4 +127,5 @@ The pricing table covers 41 account options across Forex/CFD, Crypto and Futures
 
 ## Hydra Funding active promotions & deal ledger
 
-- Full Hydra Funding campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/hydra-funding/ (markdown mirror: https://propfirmdiscount.com/deals/hydra-funding/md)
+- Latest live campaign: [Hydra Funding New Year 25% Off Instant Accounts](https://propfirmdiscount.com/deals/hydra-funding/hydra-funding-new-year-25-off-instant-accounts/) — 25% Off (ends: 2027-01-01 23:59)
+- Full Hydra Funding campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/hydra-funding/ (markdown mirror: https://propfirmdiscount.com/deals/hydra-funding/md)

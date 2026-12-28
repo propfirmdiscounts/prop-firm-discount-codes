@@ -7,7 +7,7 @@ FTMO's profile here gathers company information, contact details and trader revi
 - Prop firm: FTMO
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/ftmo
-- Deal last verified: 2026-12-21
+- Deal last verified: 2026-12-28
 - Trustpilot score: 4.8/5 (60948 reviews)
 - Official web: ftmo.com
 - Email: support@ftmo.com
@@ -102,5 +102,5 @@ The pricing table covers 21 account options across Forex/CFD and Futures markets
 
 ## FTMO active promotions & deal ledger
 
-- Latest live campaign: [FTMO Referral 20% Off Friend and Referrer](https://propfirmdiscount.com/deals/ftmo/ftmo-referral-20-off-friend-referrer/) — 20% Off (ends: Limited time)
-- Full FTMO campaign history (8 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ftmo/ (markdown mirror: https://propfirmdiscount.com/deals/ftmo/md)
+- Latest live campaign: [FTMO Futures Flash Sale Up to 20% Off Pro](https://propfirmdiscount.com/deals/ftmo/ftmo-futures-new-year-flash-sale-up-to-20-off-pro/) — 20% Off (ends: Limited time)
+- Full FTMO campaign history (9 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/ftmo/ (markdown mirror: https://propfirmdiscount.com/deals/ftmo/md)

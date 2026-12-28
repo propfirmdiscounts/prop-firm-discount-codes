@@ -7,7 +7,7 @@ FunderPro's tiered range is laid out on this page with company information, cont
 - Prop firm: FunderPro
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/funderpro
-- Deal last verified: 2026-12-26
+- Deal last verified: 2026-12-28
 - Trustpilot score: 2.6/5 (1590 reviews)
 - Official web: funderpro.com
 - Email: info@funderpro.com
@@ -116,5 +116,5 @@ The pricing table covers 35 account options across Forex/CFD and Futures markets
 
 ## FunderPro active promotions & deal ledger
 
-- Latest live campaign: [FunderPro 20% Off $200K Classic Challenge Christmas](https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/) — 20% Off (ends: 2026-12-31 18:59)
-- Full FunderPro campaign history (21 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funderpro/ (markdown mirror: https://propfirmdiscount.com/deals/funderpro/md)
+- Latest live campaign: [FunderPro Bulk Order 10% Off Extra Challenges](https://propfirmdiscount.com/deals/funderpro/funderpro-bulk-order-10-off-extra-challenges/) — 10% Off (ends: Limited time)
+- Full FunderPro campaign history (22 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/funderpro/ (markdown mirror: https://propfirmdiscount.com/deals/funderpro/md)

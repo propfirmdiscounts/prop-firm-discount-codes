@@ -1,6 +1,6 @@
-# Blue Guardian Day 12: 50% Off, 5th Account Free
+# Blue Guardian Day 12: 50% Off, 5th Account Free (code PFD)
 
-Blue Guardian was offering 50% off.
+Blue Guardian was offering 50% off — discount code **PFD**.
 
 > Blue Guardian Day 12 grand finale gives 50% Off with discount code PFD, verified 25 Dec 2026, plus the 5th Elite or Reserve account free.
 
@@ -13,6 +13,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deals hub: https://propfirmdiscount.com/deals/blue-guardian/
 - Summary: Blue Guardian Day 12, verified 25 Dec 2026, pairs discount code PFD with 50% Off, a free 5th account and a final Christmas giveaway.
 - Discount: 50% Off
+- Discount code: PFD
 - Applied to: Elite 50K 5 for $463.34, Reserve 50K 5 for $413.34, plus Day 12 giveaway
 - Claim discount url: https://propfirmdiscount.com/go/blueguardian
 - Deal url: https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/

@@ -5,9 +5,9 @@
 Upscale Trade spans Forex/CFD and perpetuals with Classic, All markets and Crypto families, each offered with one evaluation phase, two evaluation phases or instant capital. This profile sets out company information, contact details and trader reviews beside regular fees by market, account type and size, with profit target, drawdown, consistency, profit split and payout rules for every route, so structures can be compared before entry. Check the separate Upscale Trade deals page for whether anything is currently tracked.
 
 - Prop firm: Upscale Trade
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/upscale-trade
-- Deal last verified: none yet
+- Deal last verified: 2026-12-28
 - Official web: upscale.trade
 - Market type: Forex/CFD, Perps
 - Firm overview page: https://propfirmdiscount.com/prop-firm/upscale-trade/
@@ -44,57 +44,57 @@ The pricing table covers 51 account options across Forex/CFD and Perps markets. 
 
 | Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|---|
-| Forex/CFD | Classic – 2 evaluation phases | $5K | USD | $59 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 2 evaluation phases | $10K | USD | $99 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 2 evaluation phases | $25K | USD | $219 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 2 evaluation phases | $50K | USD | $349 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 2 evaluation phases | $100K | USD | $699 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 2 evaluation phases | $200K | USD | $1,299 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 1 evaluation phase | $5K | USD | $69 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 1 evaluation phase | $10K | USD | $109 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 1 evaluation phase | $25K | USD | $249 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 1 evaluation phase | $50K | USD | $399 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 1 evaluation phase | $100K | USD | $799 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – 1 evaluation phase | $200K | USD | $1,399 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – Instant capital | $5K | USD | $199 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – Instant capital | $10K | USD | $399 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – Instant capital | $25K | USD | $799 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – Instant capital | $50K | USD | $1,349 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | Classic – Instant capital | $100K | USD | $2,699 | - | - | No code required — discount via link | Classic market: Forex & Metals. |
-| Forex/CFD | All markets – 2 evaluation phases | $5K | USD | $81 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 2 evaluation phases | $10K | USD | $144 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 2 evaluation phases | $25K | USD | $315 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 2 evaluation phases | $50K | USD | $540 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 2 evaluation phases | $100K | USD | $899 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 2 evaluation phases | $200K | USD | $1,499 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 1 evaluation phase | $5K | USD | $99 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 1 evaluation phase | $10K | USD | $189 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 1 evaluation phase | $25K | USD | $399 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 1 evaluation phase | $50K | USD | $649 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 1 evaluation phase | $100K | USD | $999 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – 1 evaluation phase | $200K | USD | $1,599 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – Instant capital | $5K | USD | $269 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – Instant capital | $10K | USD | $549 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – Instant capital | $25K | USD | $1,099 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – Instant capital | $50K | USD | $1,799 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Forex/CFD | All markets – Instant capital | $100K | USD | $3,599 | - | - | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
-| Perps | Crypto – 2 evaluation phases | $5K | USD | $69 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 2 evaluation phases | $10K | USD | $119 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 2 evaluation phases | $25K | USD | $249 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 2 evaluation phases | $50K | USD | $399 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 2 evaluation phases | $100K | USD | $799 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 2 evaluation phases | $200K | USD | $1,399 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 1 evaluation phase | $5K | USD | $79 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 1 evaluation phase | $10K | USD | $129 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 1 evaluation phase | $25K | USD | $259 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 1 evaluation phase | $50K | USD | $459 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 1 evaluation phase | $100K | USD | $899 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – 1 evaluation phase | $200K | USD | $1,499 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – Instant capital | $5K | USD | $229 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – Instant capital | $10K | USD | $449 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – Instant capital | $25K | USD | $899 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – Instant capital | $50K | USD | $1,499 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
-| Perps | Crypto – Instant capital | $100K | USD | $2,999 | - | - | No code required — discount via link | Crypto market: perpetual contracts. |
+| Forex/CFD | Classic – 2 evaluation phases | $5K | USD | $59 | $43.07 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 2 evaluation phases | $10K | USD | $99 | $72.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 2 evaluation phases | $25K | USD | $219 | $159.87 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 2 evaluation phases | $50K | USD | $349 | $254.77 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 2 evaluation phases | $100K | USD | $699 | $510.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 2 evaluation phases | $200K | USD | $1,299 | $948.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 1 evaluation phase | $5K | USD | $69 | $50.37 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 1 evaluation phase | $10K | USD | $109 | $79.57 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 1 evaluation phase | $25K | USD | $249 | $181.77 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 1 evaluation phase | $50K | USD | $399 | $291.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 1 evaluation phase | $100K | USD | $799 | $583.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – 1 evaluation phase | $200K | USD | $1,399 | $1,021.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – Instant capital | $5K | USD | $199 | $145.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – Instant capital | $10K | USD | $399 | $291.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – Instant capital | $25K | USD | $799 | $583.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – Instant capital | $50K | USD | $1,349 | $984.77 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | Classic – Instant capital | $100K | USD | $2,699 | $1,970.27 | 27% off | No code required — discount via link | Classic market: Forex & Metals. |
+| Forex/CFD | All markets – 2 evaluation phases | $5K | USD | $81 | $59.13 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 2 evaluation phases | $10K | USD | $144 | $105.12 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 2 evaluation phases | $25K | USD | $315 | $229.95 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 2 evaluation phases | $50K | USD | $540 | $394.20 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 2 evaluation phases | $100K | USD | $899 | $656.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 2 evaluation phases | $200K | USD | $1,499 | $1,094.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 1 evaluation phase | $5K | USD | $99 | $72.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 1 evaluation phase | $10K | USD | $189 | $137.97 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 1 evaluation phase | $25K | USD | $399 | $291.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 1 evaluation phase | $50K | USD | $649 | $473.77 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 1 evaluation phase | $100K | USD | $999 | $729.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – 1 evaluation phase | $200K | USD | $1,599 | $1,167.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – Instant capital | $5K | USD | $269 | $196.37 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – Instant capital | $10K | USD | $549 | $400.77 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – Instant capital | $25K | USD | $1,099 | $802.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – Instant capital | $50K | USD | $1,799 | $1,313.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Forex/CFD | All markets – Instant capital | $100K | USD | $3,599 | $2,627.27 | 27% off | No code required — discount via link | All markets: Crypto perpetuals + Classic (Forex & Metals); listed under Forex/CFD. |
+| Perps | Crypto – 2 evaluation phases | $5K | USD | $69 | $50.37 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 2 evaluation phases | $10K | USD | $119 | $86.87 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 2 evaluation phases | $25K | USD | $249 | $181.77 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 2 evaluation phases | $50K | USD | $399 | $291.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 2 evaluation phases | $100K | USD | $799 | $583.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 2 evaluation phases | $200K | USD | $1,399 | $1,021.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 1 evaluation phase | $5K | USD | $79 | $57.67 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 1 evaluation phase | $10K | USD | $129 | $94.17 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 1 evaluation phase | $25K | USD | $259 | $189.07 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 1 evaluation phase | $50K | USD | $459 | $335.07 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 1 evaluation phase | $100K | USD | $899 | $656.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – 1 evaluation phase | $200K | USD | $1,499 | $1,094.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – Instant capital | $5K | USD | $229 | $167.17 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – Instant capital | $10K | USD | $449 | $327.77 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – Instant capital | $25K | USD | $899 | $656.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – Instant capital | $50K | USD | $1,499 | $1,094.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
+| Perps | Crypto – Instant capital | $100K | USD | $2,999 | $2,189.27 | 27% off | No code required — discount via link | Crypto market: perpetual contracts. |
 
 ### Upscale Trade evaluation rules by program
 
@@ -137,4 +137,5 @@ The pricing table covers 51 account options across Forex/CFD and Perps markets. 
 
 ## Upscale Trade active promotions & deal ledger
 
-- Full Upscale Trade campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/upscale-trade/ (markdown mirror: https://propfirmdiscount.com/deals/upscale-trade/md)
+- Latest live campaign: [Upscale Trade 27% Off All Accounts to 30 Dec](https://propfirmdiscount.com/deals/upscale-trade/upscale-trade-27-off-all-accounts-no-code/) — 27% Off (ends: 2026-12-30)
+- Full Upscale Trade campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/upscale-trade/ (markdown mirror: https://propfirmdiscount.com/deals/upscale-trade/md)

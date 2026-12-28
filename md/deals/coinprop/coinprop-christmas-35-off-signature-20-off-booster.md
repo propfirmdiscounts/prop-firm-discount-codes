@@ -13,6 +13,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deals hub: https://propfirmdiscount.com/deals/coinprop/
 - Summary: Verified 25 Dec 2026, CoinProp Christmas pricing gives 35% Off Signature evaluations and 20% Off Booster evaluations, with no end date or account size stated for either route.
 - Discount: 35% Off
+- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Signature and Booster evaluations
 - Claim discount url: https://propfirmdiscount.com/go/coinprop
 - Deal url: https://propfirmdiscount.com/deals/coinprop/coinprop-christmas-35-off-signature-20-off-booster/
@@ -21,11 +22,11 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 | Account Size | Regular ($) | Est. Deal Price (-35%) | Code |
 |---|---|---|---|
-| $5K | $49 | **$31.85** | No Code Required |
-| $10K | $98 | **$63.70** | No Code Required |
-| $25K | $245 | **$159.25** | No Code Required |
-| $50K | $490 | **$318.50** | No Code Required |
-| $100K | $980 | **$637** | No Code Required |
+| $5K | $49 | **$31.85** | Show Code on Deal Page |
+| $10K | $98 | **$63.70** | Show Code on Deal Page |
+| $25K | $245 | **$159.25** | Show Code on Deal Page |
+| $50K | $490 | **$318.50** | Show Code on Deal Page |
+| $100K | $980 | **$637** | Show Code on Deal Page |
 
 *Sample regular vs. discounted fees for CoinProp; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/coinprop.*
 

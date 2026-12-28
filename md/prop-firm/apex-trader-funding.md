@@ -7,7 +7,7 @@ Futures traders can use this Apex Trader Funding profile to compare its one-step
 - Prop firm: Apex Trader Funding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/apextrader
-- Deal last verified: 2026-12-27
+- Deal last verified: 2026-12-28
 - Trustpilot score: 4.2/5 (22408 reviews)
 - Official web: apextraderfunding.com
 - Address: United States
@@ -83,5 +83,5 @@ The pricing table covers 15 account options across the Futures market. Prices sh
 
 ## Apex Trader Funding active promotions & deal ledger
 
-- Latest live campaign: [Apex Trader Funding 50% Off Evaluations Now](https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-50-off-evaluations-activation-separate/) — 50% Off (ends: Limited time)
-- Full Apex Trader Funding campaign history (35 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/apex-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/apex-trader-funding/md)
+- Latest live campaign: [Apex Trader Funding Flash: Evaluations $20.27](https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-new-year-flash-evaluations-2027/) — Only $20.27 (ends: 2026-12-30 12:00)
+- Full Apex Trader Funding campaign history (36 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/apex-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/apex-trader-funding/md)

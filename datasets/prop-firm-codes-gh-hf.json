@@ -261,21 +261,21 @@
         "market_type": "Forex/CFD",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14188,
-            "title": "Grand Finale, 75% Off Every Size",
-            "offer_type": "coupon",
-            "discount_value": "75%",
+            "deal_id": 14276,
+            "title": "Drop 4.0 $250K 1-Step From $197",
+            "offer_type": "deal",
+            "discount_value": "Only $197",
             "scope": [
-                "Every Account Size, 100% Profit Split, 200% Refund Bonus And Zero Fees As Free Add-Ons"
+                "$250K 1-Step Standard And Max, 100 Seats, 24 Hours"
             ],
-            "date_published": "2026-12-24",
-            "date_exp": "Limited time",
-            "event": "Christmas",
-            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/"
+            "date_published": "2026-12-28",
+            "date_exp": "2026-12-29 08:00",
+            "event": "Flash Sale",
+            "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-drop-4-250k-1-step-from-197/"
         },
         "deal_count": {
-            "total": 109,
-            "this_year": 85,
+            "total": 110,
+            "this_year": 86,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/fundingtraders",
@@ -903,27 +903,27 @@
         "prop_firm": "Earn2Trade",
         "slug": "earn2trade",
         "code": "PFD",
-        "discount": "50%",
+        "discount": "60%",
         "discount_up_to": 0,
         "is_global": 1,
         "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13998,
-            "title": "Access Entry 40% Off Limited Time",
+            "deal_id": 14278,
+            "title": "End-of-Year Sale, Up to 60% Off",
             "offer_type": "coupon",
-            "discount_value": "40%",
+            "discount_value": "60%",
             "scope": [
-                "Access All Account Sizes $25K, $50K, $100K And $150K"
+                "Trader Career Path, Gauntlet Mini And Access Tiers, Gauntlet Mini 50K Excluded, Livesim Fee Waived On Eligible Plans"
             ],
-            "date_published": "2026-12-02",
-            "date_exp": "Ended",
-            "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/"
+            "date_published": "2026-12-28",
+            "date_exp": "2027-01-01",
+            "event": "New Year's Eve",
+            "post_url": "https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/"
         },
         "deal_count": {
-            "total": 21,
-            "this_year": 14,
+            "total": 22,
+            "this_year": 15,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/earn2trade",
@@ -1485,21 +1485,21 @@
         "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14244,
-            "title": "Blueprint $25K Account From $29",
+            "deal_id": 14268,
+            "title": "TFeed Sierra, 30% Off Challenges",
             "offer_type": "coupon",
-            "discount_value": "Only $29",
+            "discount_value": "30%",
             "scope": [
-                "$25,000 Blueprint Account From Phoenix Labs"
+                "Every Classic, Daily And Spark Challenge, Tfeed In Sierra Chart"
             ],
-            "date_published": "2026-12-25",
-            "date_exp": "Limited time",
+            "date_published": "2026-12-28",
+            "date_exp": "2027-01-08",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/"
+            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-tfeed-sierra-30-off-challenges/"
         },
         "deal_count": {
-            "total": 27,
-            "this_year": 26,
+            "total": 28,
+            "this_year": 27,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/phoenixtraderfunding",
@@ -1593,21 +1593,21 @@
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14241,
-            "title": "Boxing Day Evaluations at 45% Off",
+            "deal_id": 14281,
+            "title": "First Purchase, 50% Off Entry",
             "offer_type": "coupon",
-            "discount_value": "45%",
+            "discount_value": "50%",
             "scope": [
-                "Evaluations, Boxing Day, Excluding Atlas Access"
+                "First Purchase"
             ],
-            "date_published": "2026-12-25",
-            "date_exp": "2026-12-27 (ended)",
+            "date_published": "2026-12-28",
+            "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/"
+            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-first-purchase/"
         },
         "deal_count": {
-            "total": 51,
-            "this_year": 26,
+            "total": 53,
+            "this_year": 28,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
@@ -1623,27 +1623,27 @@
         "prop_firm": "Doji Perps",
         "slug": "doji-funding",
         "code": "PFD",
-        "discount": "50%",
+        "discount": "60%",
         "discount_up_to": 0,
         "is_global": 1,
         "market_type": "Perps",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 13542,
-            "title": "Up to 70% Off 1-Step Challenges, Cyber Monday",
+            "deal_id": 14274,
+            "title": "60% Off Every Challenge, Your Rules",
             "offer_type": "coupon",
-            "discount_value": "70%",
+            "discount_value": "60%",
             "scope": [
-                "1-Step Challenges, $5K To $200K, Default Rules (Free $5K 1-Step With Challenges From $30K)"
+                "Every Challenge, 1-Step And 2-Step, Configurable Rules Included"
             ],
-            "date_published": "2026-11-30",
-            "date_exp": "2026-11-30 23:59 (ended)",
-            "event": "Cyber Monday",
-            "post_url": "https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/"
+            "date_published": "2026-12-28",
+            "date_exp": "Limited time",
+            "event": null,
+            "post_url": "https://propfirmdiscount.com/deals/doji-funding/doji-perps-60-off-every-challenge-your-rules/"
         },
         "deal_count": {
-            "total": 6,
-            "this_year": 6,
+            "total": 7,
+            "this_year": 7,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/dojifunding",

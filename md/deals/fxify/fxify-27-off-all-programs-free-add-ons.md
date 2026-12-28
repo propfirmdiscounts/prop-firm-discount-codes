@@ -13,6 +13,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deals hub: https://propfirmdiscount.com/deals/fxify/
 - Summary: FXIFY cuts eligible program fees by 27% Off with 4 add-ons at $0, checked on 28 Dec 2026, while the exclusive discount code FXIFY2WRIVW (10% Off) remains a standing option.
 - Discount: 27% Off
+- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: All programs, 90% Performance Split, Biweekly Payouts, 50:1 Leverage, Performance Protect; excludes Instant Funding Lite and 1-Step PayLater
 - Claim discount url: https://propfirmdiscount.com/go/fxify
 - Deal url: https://propfirmdiscount.com/deals/fxify/fxify-27-off-all-programs-free-add-ons/
@@ -21,10 +22,10 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 | Account Size | Regular ($) | Est. Deal Price (-27%) | Code |
 |---|---|---|---|
-| $10K | $449 | **$327.77** | No Code Required |
-| $25K | $899 | **$656.27** | No Code Required |
-| $50K | $1,749 | **$1,276.77** | No Code Required |
-| $100K | $4,249 | **$3,101.77** | No Code Required |
+| $10K | $449 | **$327.77** | Show Code on Deal Page |
+| $25K | $899 | **$656.27** | Show Code on Deal Page |
+| $50K | $1,749 | **$1,276.77** | Show Code on Deal Page |
+| $100K | $4,249 | **$3,101.77** | Show Code on Deal Page |
 
 *Sample regular vs. discounted fees for FXIFY; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/fxify.*
 

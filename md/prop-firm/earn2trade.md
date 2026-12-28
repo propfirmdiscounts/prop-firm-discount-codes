@@ -1,16 +1,16 @@
 # Earn2Trade Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified Earn2Trade Discount Code (checked 2026-12-02):** Enter standing code **PFD** at checkout for **50% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/earn2trade.
+> **Verified Earn2Trade Discount Code (checked 2026-12-28):** Enter standing code **PFD** at checkout for **60% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/earn2trade.
 
 Earn2Trade's futures programmes are compared here through company information, contact details, trader reviews and official regular monthly subscription fees by account type and size. Trader Career Path, The Gauntlet Mini and Access differ in pacing, drawdown structure and progression to a funded account, so consistency, contract limits, profit split and payout terms deserve as much attention as the subscription itself. Current deals and discount codes are listed on the separate Earn2Trade deals page.
 
 - Prop firm: Earn2Trade
 - Status: Active Prop Firm
 - Standing discount code: PFD
-- Discount: 50% off (headline discount of the code; individual challenge plans below may list specific percentages)
+- Discount: 60% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/earn2trade
-- Deal last verified: 2026-12-02
+- Deal last verified: 2026-12-28
 - Trustpilot score: 4.5/5 (5179 reviews)
 - Official web: earn2trade.com
 - Email: support@earn2trade.com
@@ -52,23 +52,23 @@ Earn2Trade's futures programmes are compared here through company information, c
 
 ## Earn2Trade challenge pricing & trading rules
 
-The Earn2Trade discount code PFD offers 50% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/earn2trade.
+The Earn2Trade discount code PFD offers 60% off eligible accounts. Compare regular and discounted fees below. Redeem at checkout via https://propfirmdiscount.com/go/earn2trade.
 
 The pricing table covers 11 account options across the Futures market. Prices shown include the discount applied using code PFD. Discounts may vary by account type and size.
 
 | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Trader Career Path® | $25K | USD | $150 | $75 | 50% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $200K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
-| Trader Career Path® | $50K | USD | $190 | $95 | 50% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $400K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
-| Trader Career Path® | $100K | USD | $350 | $175 | 50% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $400K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
-| The Gauntlet Mini™ | $50K | USD | $170 | $85 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
-| The Gauntlet Mini™ | $100K | USD | $315 | $157.50 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
-| The Gauntlet Mini™ | $150K | USD | $375 | $187.50 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
-| The Gauntlet Mini™ | $200K | USD | $550 | $275 | 50% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
-| Access | $25K | USD | $109 | $54.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
-| Access | $50K | USD | $165 | $82.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
-| Access | $100K | USD | $265 | $132.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
-| Access | $150K | USD | $369 | $184.50 | 50% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
+| Trader Career Path® | $25K | USD | $150 | $60 | 60% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $200K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| Trader Career Path® | $50K | USD | $190 | $76 | 60% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $400K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| Trader Career Path® | $100K | USD | $350 | $140 | 60% off | PFD | 60 calendar days to pass. Growth Plan scales the funded account step by step up to $400K. · Scales to $400K. Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $50K | USD | $170 | $68 | 60% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $100K | USD | $315 | $126 | 60% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $150K | USD | $375 | $150 | 60% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| The Gauntlet Mini™ | $200K | USD | $550 | $220 | 60% off | PFD | 60 calendar days to pass. Funded account is the same size as the evaluation, with no consistency rule after funding. · Activation $139 LiveSim only ($0 Live); Live data $140/mo/exchange. |
+| Access | $25K | USD | $109 | $43.60 | 60% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
+| Access | $50K | USD | $165 | $66 | 60% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
+| Access | $100K | USD | $265 | $106 | 60% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
+| Access | $150K | USD | $369 | $147.60 | 60% off | PFD | 60 calendar days to pass. No daily loss limit, 40% consistency rule in evaluation, and 90% profit split in the funded account. · Live data (Rithmic) $140/mo per exchange; non-pro LiveSim covered. |
 
 ### Earn2Trade evaluation rules by program
 
@@ -87,5 +87,6 @@ The pricing table covers 11 account options across the Futures market. Prices sh
 
 ## Earn2Trade active promotions & deal ledger
 
-- Evergreen standing code: **PFD** (50% off) — claim at https://propfirmdiscount.com/go/earn2trade
-- Full Earn2Trade campaign history (21 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/earn2trade/ (markdown mirror: https://propfirmdiscount.com/deals/earn2trade/md)
+- Evergreen standing code: **PFD** (60% off) — claim at https://propfirmdiscount.com/go/earn2trade
+- Latest live campaign: [Earn2Trade End-of-Year Sale Up to 60% Off (code PFD)](https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/) — 60% Off (ends: 2027-01-01)
+- Full Earn2Trade campaign history (22 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/earn2trade/ (markdown mirror: https://propfirmdiscount.com/deals/earn2trade/md)

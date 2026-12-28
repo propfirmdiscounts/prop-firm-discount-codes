@@ -1,6 +1,6 @@
 # FundingTraders Profile, Challenge Rules, Fees & Trader Reviews
 
-> **Verified FundingTraders Discount Code (checked 2026-12-24):** Enter standing code **PFD** at checkout for **75% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundingtraders.
+> **Verified FundingTraders Discount Code (checked 2026-12-28):** Enter standing code **PFD** at checkout for **75% off** on eligible challenge accounts (year-round standing code, no expiration date) — claim directly at https://propfirmdiscount.com/go/fundingtraders.
 
 Trading-style fit is the thread through this FundingTraders profile: company information, contact details and trader reviews, then regular fees by account type and size. Forex/CFD routes include 1-Step and 1-Step Rush evaluations, 2-Step Day, Pro10 and Swing accounts, and Instant funding, each with profit target, drawdown, consistency, profit split and payout rules to weigh before entering. Current deals and discount codes are listed on the separate FundingTraders deals page.
 
@@ -10,7 +10,7 @@ Trading-style fit is the thread through this FundingTraders profile: company inf
 - Discount: 75% off (headline discount of the code; individual challenge plans below may list specific percentages)
 - Code validity: standing code — no start date and no end date. Works year-round.
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/fundingtraders
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-28
 - Trustpilot score: 2.9/5 (3298 reviews)
 - Official web: fundingtraders.com
 - Email: help@fundingtraders.com
@@ -141,5 +141,5 @@ The pricing table covers 46 account options across the Forex/CFD market. Prices 
 ## FundingTraders active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (75% off) — claim at https://propfirmdiscount.com/go/fundingtraders
-- Latest live campaign: [FundingTraders Grand Finale 75% Off Every Size (code PFD)](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/) — 75% Off (ends: Limited time)
-- Full FundingTraders campaign history (109 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundingtraders/ (markdown mirror: https://propfirmdiscount.com/deals/fundingtraders/md)
+- Latest live campaign: [FundingTraders Drop 4.0 $250K 1-Step From $197](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-drop-4-250k-1-step-from-197/) — Only $197 (ends: 2026-12-29 08:00)
+- Full FundingTraders campaign history (110 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/fundingtraders/ (markdown mirror: https://propfirmdiscount.com/deals/fundingtraders/md)

@@ -7,7 +7,7 @@ Slovakia-based RebelsFunding builds its Forex and CFD range around phased progra
 - Prop firm: RebelsFunding
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/rebelsfunding
-- Deal last verified: 2026-12-22
+- Deal last verified: 2026-12-28
 - Trustpilot score: 4.3/5 (3050 reviews)
 - Official web: rebelsfunding.com
 - Email: info@rebelsfunding.com
@@ -54,25 +54,25 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| Copper (4-phase) | $40K | USD | $135 | $55.35 | 59% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
-| Copper (4-phase) | $80K | USD | $259 | $106.19 | 59% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
-| Copper (4-phase) | $160K | USD | $516 | $211.56 | 59% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
-| Copper (4-phase) | $320K | USD | $989 | $405.49 | 59% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
-| Bronze (3-phase) | $20K | USD | $109 | $44.69 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Bronze (3-phase) | $40K | USD | $192 | $78.72 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Bronze (3-phase) | $80K | USD | $373 | $152.93 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Bronze (3-phase) | $160K | USD | $714 | $292.74 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Silver (2-phase) | $10K | USD | $80 | $32.80 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Silver (2-phase) | $20K | USD | $142 | $58.22 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Silver (2-phase) | $40K | USD | $252 | $103.32 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Silver (2-phase) | $80K | USD | $459 | $188.19 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Gold (1-phase) | $10K | USD | $114 | $46.74 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Gold (1-phase) | $20K | USD | $184 | $75.44 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Gold (1-phase) | $40K | USD | $319 | $130.79 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Gold (1-phase) | $80K | USD | $609 | $249.69 | 59% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
-| Diamond (Semi-instant) | $5K | USD | $192 | $78.72 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
-| Diamond (Semi-instant) | $10K | USD | $360 | $147.60 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
-| Diamond (Semi-instant) | $20K | USD | $690 | $282.90 | 59% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
+| Copper (4-phase) | $40K | USD | $135 | $94.50 | 30% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
+| Copper (4-phase) | $80K | USD | $259 | $181.30 | 30% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
+| Copper (4-phase) | $160K | USD | $516 | $361.20 | 30% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
+| Copper (4-phase) | $320K | USD | $989 | $692.30 | 30% off | No code required — discount via link | 4-phase evaluation (5% target per phase). One-Time Payment. No Activation Fee. 200% fee refund in first payout. · No Activation Fee |
+| Bronze (3-phase) | $20K | USD | $109 | $76.30 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Bronze (3-phase) | $40K | USD | $192 | $134.40 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Bronze (3-phase) | $80K | USD | $373 | $261.10 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Bronze (3-phase) | $160K | USD | $714 | $499.80 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Silver (2-phase) | $10K | USD | $80 | $56 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Silver (2-phase) | $20K | USD | $142 | $99.40 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Silver (2-phase) | $40K | USD | $252 | $176.40 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Silver (2-phase) | $80K | USD | $459 | $321.30 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Gold (1-phase) | $10K | USD | $114 | $79.80 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Gold (1-phase) | $20K | USD | $184 | $128.80 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Gold (1-phase) | $40K | USD | $319 | $223.30 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Gold (1-phase) | $80K | USD | $609 | $426.30 | 30% off | No code required — discount via link | One-Time Payment. No Activation Fee. · No Activation Fee |
+| Diamond (Semi-instant) | $5K | USD | $192 | $134.40 | 30% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
+| Diamond (Semi-instant) | $10K | USD | $360 | $252 | 30% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
+| Diamond (Semi-instant) | $20K | USD | $690 | $483 | 30% off | No code required — discount via link | Semi-instant Level 0 + 8 RCF levels · One-Time Payment · No Activation Fee · No 14-day wait for RCF rewards · No Activation Fee |
 
 ### RebelsFunding evaluation rules by program
 
@@ -99,4 +99,5 @@ The pricing table covers 19 account options across the Forex/CFD market. Prices 
 
 ## RebelsFunding active promotions & deal ledger
 
-- Full RebelsFunding campaign history (49 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/rebelsfunding/ (markdown mirror: https://propfirmdiscount.com/deals/rebelsfunding/md)
+- Latest live campaign: [RebelsFunding Year-End 30% Off All Programs](https://propfirmdiscount.com/deals/rebelsfunding/rebelsfunding-year-end-30-off-all-programs/) — 30% Off (ends: 2026-12-31)
+- Full RebelsFunding campaign history (50 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/rebelsfunding/ (markdown mirror: https://propfirmdiscount.com/deals/rebelsfunding/md)

@@ -13,6 +13,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deals hub: https://propfirmdiscount.com/deals/aquafunded/
 - Summary: AquaFunded takes 35% Off every account for New Year, verified on 27 Dec 2026, while the exclusive code PFD (35% Off) stays separate and trading rules remain unchanged for traders.
 - Discount: 35% Off
+- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Every account, every size, Instant Pro, One-Step, Two-Step, CFD refund term
 - Claim discount url: https://propfirmdiscount.com/go/aquafunded
 - Deal url: https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/
@@ -21,11 +22,11 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 | Account Size | Regular ($) | Est. Deal Price (-35%) | Code |
 |---|---|---|---|
-| $10K | $39 | **$25.35** | No Code Required |
-| $25K | $71 | **$46.15** | No Code Required |
-| $50K | $143 | **$92.95** | No Code Required |
-| $100K | $279 | **$181.35** | No Code Required |
-| $200K | $559 | **$363.35** | No Code Required |
+| $10K | $39 | **$25.35** | Show Code on Deal Page |
+| $25K | $71 | **$46.15** | Show Code on Deal Page |
+| $50K | $143 | **$92.95** | Show Code on Deal Page |
+| $100K | $279 | **$181.35** | Show Code on Deal Page |
+| $200K | $559 | **$363.35** | Show Code on Deal Page |
 
 *Sample regular vs. discounted fees for AquaFunded; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/aquafunded.*
 

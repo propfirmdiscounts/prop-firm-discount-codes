@@ -5,9 +5,9 @@
 PineX Capital is a proprietary trading firm offering Forex/CFD funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: PineX Capital
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/pinex-capital
-- Deal last verified: none yet
+- Deal last verified: 2026-12-28
 - Official web: pinexcapital.com
 - Market type: Forex/CFD
 - Firm overview page: https://propfirmdiscount.com/prop-firm/pinex-capital/
@@ -44,34 +44,34 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 
 | Account | Account Size | Currency | Regular (€) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|
-| 1-Step Challenge | $5K | EUR | €79 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 1-Step Challenge | $10K | EUR | €119 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 1-Step Challenge | $25K | EUR | €229 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 1-Step Challenge | $50K | EUR | €349 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 1-Step Challenge | $100K | EUR | €599 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 1-Step Challenge | $200K | EUR | €1,099 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 2-Step Challenge | $10K | EUR | €98 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 2-Step Challenge | $25K | EUR | €198 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 2-Step Challenge | $50K | EUR | €298 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 2-Step Challenge | $100K | EUR | €548 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| 2-Step Challenge | $200K | EUR | €978 | - | - | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
-| Instant Funding | $5K | EUR | €96 | - | - | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
-| Instant Funding | $10K | EUR | €139 | - | - | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
-| Instant Funding | $25K | EUR | €274 | - | - | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
-| Instant Funding | $50K | EUR | €412 | - | - | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
-| Instant Funding | $100K | EUR | €694 | - | - | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
-| Instant Funding | $200K | EUR | €1,445 | - | - | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
-| Instant Daily Pay | $1K | EUR | €25 | - | - | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
-| Instant Daily Pay | $3K | EUR | €69 | - | - | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
-| Instant Daily Pay | $5K | EUR | €109 | - | - | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
-| Instant Daily Pay | $10K | EUR | €199 | - | - | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
-| Instant Daily Pay | $20K | EUR | €379 | - | - | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
-| Instant Daily Pay | $50K | EUR | €799 | - | - | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
-| Pay Later Challenge | $10K | EUR | €5 | - | - | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 102 after passing |
-| Pay Later Challenge | $25K | EUR | €5 | - | - | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 207 after passing |
-| Pay Later Challenge | $50K | EUR | €5 | - | - | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 320 after passing |
-| Pay Later Challenge | $100K | EUR | €5 | - | - | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 518 after passing |
-| Pay Later Challenge | $200K | EUR | €5 | - | - | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 941 after passing |
+| 1-Step Challenge | $5K | EUR | €79 | €35.55 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 1-Step Challenge | $10K | EUR | €119 | €53.55 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 1-Step Challenge | $25K | EUR | €229 | €103.05 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 1-Step Challenge | $50K | EUR | €349 | €157.05 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 1-Step Challenge | $100K | EUR | €599 | €269.55 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 1-Step Challenge | $200K | EUR | €1,099 | €494.55 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 2-Step Challenge | $10K | EUR | €98 | €44.10 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 2-Step Challenge | $25K | EUR | €198 | €89.10 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 2-Step Challenge | $50K | EUR | €298 | €134.10 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 2-Step Challenge | $100K | EUR | €548 | €246.60 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| 2-Step Challenge | $200K | EUR | €978 | €440.10 | 55% off | No code required — discount via link | Default variant: MetaTrader 5 · Configurable platform, TradeLocker also offered · MetaTrader 5 default variant |
+| Instant Funding | $5K | EUR | €96 | €43.20 | 55% off | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
+| Instant Funding | $10K | EUR | €139 | €62.55 | 55% off | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
+| Instant Funding | $25K | EUR | €274 | €123.30 | 55% off | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
+| Instant Funding | $50K | EUR | €412 | €185.40 | 55% off | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
+| Instant Funding | $100K | EUR | €694 | €312.30 | 55% off | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
+| Instant Funding | $200K | EUR | €1,445 | €650.25 | 55% off | No code required — discount via link | Default variant: PineX type · Configurable account type, Elite also offered · PineX type default variant |
+| Instant Daily Pay | $1K | EUR | €25 | €11.25 | 55% off | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
+| Instant Daily Pay | $3K | EUR | €69 | €31.05 | 55% off | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
+| Instant Daily Pay | $5K | EUR | €109 | €49.05 | 55% off | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
+| Instant Daily Pay | $10K | EUR | €199 | €89.55 | 55% off | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
+| Instant Daily Pay | $20K | EUR | €379 | €170.55 | 55% off | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
+| Instant Daily Pay | $50K | EUR | €799 | €359.55 | 55% off | No code required — discount via link | Default variant: Instant Daily Pay · Instant Daily Pay default variant |
+| Pay Later Challenge | $10K | EUR | €5 | €2.25 | 55% off | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 102 after passing |
+| Pay Later Challenge | $25K | EUR | €5 | €2.25 | 55% off | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 207 after passing |
+| Pay Later Challenge | $50K | EUR | €5 | €2.25 | 55% off | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 320 after passing |
+| Pay Later Challenge | $100K | EUR | €5 | €2.25 | 55% off | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 518 after passing |
+| Pay Later Challenge | $200K | EUR | €5 | €2.25 | 55% off | No code required — discount via link | Default variant: Pay Later Challenge · EUR 5 entry price as shown on official site · Activation price after passing shown per size · EUR entry · Activation EUR 941 after passing |
 
 ### PineX Capital evaluation rules by program
 
@@ -88,4 +88,5 @@ The pricing table covers 28 account options across the Forex/CFD market. Prices 
 
 ## PineX Capital active promotions & deal ledger
 
-- Full PineX Capital campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pinex-capital/ (markdown mirror: https://propfirmdiscount.com/deals/pinex-capital/md)
+- Latest live campaign: [PineX Capital New Year 2027 55% Off Challenge](https://propfirmdiscount.com/deals/pinex-capital/pinex-capital-new-year-2027-55-off-challenge/) — 55% Off (ends: Limited time)
+- Full PineX Capital campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/pinex-capital/ (markdown mirror: https://propfirmdiscount.com/deals/pinex-capital/md)

@@ -13,6 +13,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deals hub: https://propfirmdiscount.com/deals/tx3-funding/
 - Summary: Verified 26 Dec 2026, TX3 Funding Hello 2027 gives 27% Off every account to 1 January 2027, with discount code PFD1 (25% Off) separate.
 - Discount: 27% Off
+- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: Every account
 - Claim discount url: https://propfirmdiscount.com/go/tx3funding
 - Deal url: https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/
@@ -21,11 +22,11 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 | Account Size | Regular ($) | Est. Deal Price (-27%) | Code |
 |---|---|---|---|
-| $10K | $50 | **$36.50** | No Code Required |
-| $25K | $100 | **$73** | No Code Required |
-| $50K | $150 | **$109.50** | No Code Required |
-| $100K | $250 | **$182.50** | No Code Required |
-| $200K | $450 | **$328.50** | No Code Required |
+| $10K | $50 | **$36.50** | Show Code on Deal Page |
+| $25K | $100 | **$73** | Show Code on Deal Page |
+| $50K | $150 | **$109.50** | Show Code on Deal Page |
+| $100K | $250 | **$182.50** | Show Code on Deal Page |
+| $200K | $450 | **$328.50** | Show Code on Deal Page |
 
 *Sample regular vs. discounted fees for TX3 Funding; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/tx3funding.*
 

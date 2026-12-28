@@ -25,7 +25,7 @@
 | 19 | FundedNext | 4.5 | 87556 | PFDC | Up to 20% | https://propfirmdiscount.com/go/fundednext | https://propfirmdiscount.com/prop-firm/fundednext/ |
 | 20 | FundingPips | 4.5 | 79516 | - | - | https://propfirmdiscount.com/go/fundingpips | https://propfirmdiscount.com/prop-firm/funding-pips/ |
 | 21 | Lucid Trading | 4.5 | 9411 | - | - | https://propfirmdiscount.com/go/lucidtrading | https://propfirmdiscount.com/prop-firm/lucid-trading/ |
-| 22 | Earn2Trade | 4.5 | 5179 | PFD | 50% | https://propfirmdiscount.com/go/earn2trade | https://propfirmdiscount.com/prop-firm/earn2trade/ |
+| 22 | Earn2Trade | 4.5 | 5179 | PFD | 60% | https://propfirmdiscount.com/go/earn2trade | https://propfirmdiscount.com/prop-firm/earn2trade/ |
 | 23 | TradeDay | 4.5 | 1477 | - | - | https://propfirmdiscount.com/go/tradeday | https://propfirmdiscount.com/prop-firm/tradeday/ |
 | 24 | Alpha Funded | 4.5 | 1274 | - | - | https://propfirmdiscount.com/go/alphatrader | https://propfirmdiscount.com/prop-firm/alpha-trader/ |
 | 25 | Trade The Pool | 4.5 | 1104 | WWS4GW | 10% | https://propfirmdiscount.com/go/tradethepool | https://propfirmdiscount.com/prop-firm/trade-the-pool/ |

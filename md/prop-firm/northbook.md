@@ -83,5 +83,4 @@ The pricing table covers 17 account options across the Perps market. Prices show
 
 ## Northbook active promotions & deal ledger
 
-- Latest live campaign: [Northbook Prime Christmas 20% Off, 8% Drawdown](https://propfirmdiscount.com/deals/northbook/northbook-prime-christmas-20-off-8-drawdown/) — 20% Off (ends: 2026-12-28 15:00)
 - Full Northbook campaign history (2 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/northbook/ (markdown mirror: https://propfirmdiscount.com/deals/northbook/md)

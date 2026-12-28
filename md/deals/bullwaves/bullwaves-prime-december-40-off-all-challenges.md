@@ -13,6 +13,7 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Deals hub: https://propfirmdiscount.com/deals/bullwaves/
 - Summary: Verified 27 Dec 2026, Bullwaves Prime gives 40% Off all challenges in December, while its exclusive discount code PFD (10% Off) stays available for eligible entry fees.
 - Discount: 40% Off
+- Discount code: Visit the Deal URL and click the "Show Code" button to reveal the coupon code.
 - Applied to: All challenges, $100 cash bonus upon first approved payout
 - Claim discount url: https://propfirmdiscount.com/go/bullwaves
 - Deal url: https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-december-40-off-all-challenges/
@@ -21,11 +22,11 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 
 | Account Size | Regular ($) | Est. Deal Price (-40%) | Code |
 |---|---|---|---|
-| $10K | $149 | **$89.40** | No Code Required |
-| $25K | $329 | **$197.40** | No Code Required |
-| $50K | $449 | **$269.40** | No Code Required |
-| $100K | $649 | **$389.40** | No Code Required |
-| $200K | $1,199 | **$719.40** | No Code Required |
+| $10K | $149 | **$89.40** | Show Code on Deal Page |
+| $25K | $329 | **$197.40** | Show Code on Deal Page |
+| $50K | $449 | **$269.40** | Show Code on Deal Page |
+| $100K | $649 | **$389.40** | Show Code on Deal Page |
+| $200K | $1,199 | **$719.40** | Show Code on Deal Page |
 
 *Sample regular vs. discounted fees for Bullwaves Prime; Redeem and verify final plan eligibility at https://propfirmdiscount.com/go/bullwaves.*
 
