@@ -82,5 +82,5 @@ The pricing table covers 8 account options across the Futures market. Prices sho
 ## Phoenix Trader Funding active promotions & deal ledger
 
 - Evergreen standing code: **PFD** (30% off) — claim at https://propfirmdiscount.com/go/phoenixtraderfunding
-- Latest live campaign: [Phoenix Trader Funding TFeed Sierra 30% Off Challenges (code PFD)](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-tfeed-sierra-30-off-challenges/) — 30% Off (ends: 2027-01-08)
-- Full Phoenix Trader Funding campaign history (28 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/phoenix-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/phoenix-trader-funding/md)
+- Latest live campaign: [Phoenix Trader Funding Bedrock $25K 30% Off at $129 (code PFD)](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-bedrock-25k-30-off-129/) — 30% Off (ends: Limited time)
+- Full Phoenix Trader Funding campaign history (29 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/phoenix-trader-funding/ (markdown mirror: https://propfirmdiscount.com/deals/phoenix-trader-funding/md)

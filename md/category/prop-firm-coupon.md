@@ -2,12 +2,17 @@
 
 > Every deal from the last 2 months (since 2026-11-01), newest first, as one table with how each code redeems. Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 
-Every prop firm promo code on PropFirmDiscount in one place: 3,718 listed deals covering challenges, evaluations, resets and funded-account add-ons from 151 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
+Every prop firm promo code on PropFirmDiscount in one place: 3,724 listed deals covering challenges, evaluations, resets and funded-account add-ons from 152 prop firms. Codes live under Coupons and Deals, holiday campaigns under Seasonal Deals; this page shows all of it, newest first.
 
 How to read the code column: a code value is the firm's discount code and works any time; "-" means the deal carries its own limited-time code, which you copy from the deal page the row links to (ended offers also print "-"; the Ends column says when a row is history); "No Code Required" means the offer applies with nothing entered.
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | AIFO | AIFO New Year 2027: $2,700 Instant Account for $27 | Only $27 | 2027-01-11 01:00 | No Code Required | https://propfirmdiscount.com/deals/aifo/aifo-new-year-2027-2700-instant-account-27/ |
+| 2026-12-28 | Phoenix Trader Funding | Phoenix Trader Funding Bedrock $25K 30% Off at $129 (code PFD) | 30% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-bedrock-25k-30-off-129/ |
+| 2026-12-28 | Dolvero | Dolvero New Year 2027 Game: 60% Off 1 Evaluation | 60% OFF | 2027-01-02 15:00 | No Code Required | https://propfirmdiscount.com/deals/dolvero/dolvero-new-year-2027-game-60-off-evaluation/ |
+| 2026-12-28 | PropShopTrader | PropShopTrader Up to 45% Off Holiday Evaluations | 45% OFF | 2027-01-02 | - | https://propfirmdiscount.com/deals/propshoptrader/propshoptrader-holiday-up-to-45-off-evaluations/ |
+| 2026-12-28 | Atlas Funded | Atlas Funded New Era: Free Pack and $10 Credit | Free Pack + $10 | Limited time | No Code Required | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-era-sign-up-bonus-free-pack-10-credit/ |
 | 2026-12-28 | Atlas Funded | Atlas Funded 50% Off First Purchase Entry | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-first-purchase/ |
 | 2026-12-28 | Atlas Funded | Atlas Funded New Year 45% Off Evaluations | 45% OFF | Limited time | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/ |
 | 2026-12-28 | FTMO | FTMO Futures Flash Sale Up to 20% Off Pro | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/ftmo/ftmo-futures-new-year-flash-sale-up-to-20-off-pro/ |

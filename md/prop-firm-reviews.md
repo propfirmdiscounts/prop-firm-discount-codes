@@ -22,7 +22,7 @@
 | 16 | MyFundedPerps | 4.6 | 411 | - | - | https://propfirmdiscount.com/go/myfundedperps | https://propfirmdiscount.com/prop-firm/myfundedperps/ |
 | 17 | Ifunds | 4.6 | 206 | - | - | https://propfirmdiscount.com/go/ifunds | https://propfirmdiscount.com/prop-firm/ifunds/ |
 | 18 | FundedNext Futures | 4.5 | 87556 | PFDC | Up to 50% | https://propfirmdiscount.com/go/fundednextfutures | https://propfirmdiscount.com/prop-firm/fundednext-futures/ |
-| 19 | FundedNext | 4.5 | 87556 | PFDC | Up to 20% | https://propfirmdiscount.com/go/fundednext | https://propfirmdiscount.com/prop-firm/fundednext/ |
+| 19 | FundedNext | 4.5 | 87556 | PFDC | Up to 7% | https://propfirmdiscount.com/go/fundednext | https://propfirmdiscount.com/prop-firm/fundednext/ |
 | 20 | FundingPips | 4.5 | 79516 | - | - | https://propfirmdiscount.com/go/fundingpips | https://propfirmdiscount.com/prop-firm/funding-pips/ |
 | 21 | Lucid Trading | 4.5 | 9411 | - | - | https://propfirmdiscount.com/go/lucidtrading | https://propfirmdiscount.com/prop-firm/lucid-trading/ |
 | 22 | Earn2Trade | 4.5 | 5179 | PFD | 60% | https://propfirmdiscount.com/go/earn2trade | https://propfirmdiscount.com/prop-firm/earn2trade/ |

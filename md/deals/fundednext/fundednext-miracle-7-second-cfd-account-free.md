@@ -11,13 +11,13 @@ Checked by the PFD editorial team ([how](https://propfirmdiscount.com/how-we-ver
 - Prop firm: FundedNext
 - Firm page: https://propfirmdiscount.com/prop-firm/fundednext/
 - Deals hub: https://propfirmdiscount.com/deals/fundednext/
-- Summary: Verified 25 Dec 2026, FundedNext Miracle 7 adds a free CFD account at the stated milestone to one eligible purchase, with discount code PFDC (up to 20% Off) separate.
+- Summary: Verified 25 Dec 2026, FundedNext Miracle 7 adds a free CFD account at the stated milestone to one eligible purchase, with discount code PFDC (up to 7% Off) separate.
 - Discount: Buy One Get One Free
 - Applied to: CFD accounts, Stellar 2-Step, 1-Step, Lite and Instant, all users globally including US
 - Claim discount url: https://propfirmdiscount.com/go/fundednext
 - Deal url: https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-7-second-cfd-account-free/
 
-> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFDC** (up to 20% off eligible FundedNext challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundednext.
+> **Active year-round discount code:** Although this limited-time promotion has ended, standing code **PFDC** (up to 7% off eligible FundedNext challenge accounts) works any time with no expiration date — claim directly at https://propfirmdiscount.com/go/fundednext.
 
 Full dataset of verified standing exclusive codes: https://propfirmdiscount.com/api/prop-firm-codes/
 

@@ -7,7 +7,7 @@ AIFO builds its Forex/CFD evaluations around AI coaching and account analysis, a
 - Prop firm: AIFO
 - Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/aifo
-- Deal last verified: 2026-12-24
+- Deal last verified: 2026-12-28
 - Trustpilot score: 4.0/5 (9 reviews)
 - Official web: aifo.com
 - Email: support@aifo.com
@@ -86,4 +86,5 @@ The pricing table covers 17 account options across the Forex/CFD market. Prices 
 
 ## AIFO active promotions & deal ledger
 
-- Full AIFO campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/aifo/ (markdown mirror: https://propfirmdiscount.com/deals/aifo/md)
+- Latest live campaign: [AIFO New Year 2027: $2,700 Instant Account for $27](https://propfirmdiscount.com/deals/aifo/aifo-new-year-2027-2700-instant-account-27/) — Only $27 (ends: 2027-01-11 01:00)
+- Full AIFO campaign history (2 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/aifo/ (markdown mirror: https://propfirmdiscount.com/deals/aifo/md)

@@ -435,7 +435,7 @@
         "prop_firm": "FundedNext",
         "slug": "fundednext",
         "code": "PFDC",
-        "discount": "20%",
+        "discount": "7%",
         "discount_up_to": 1,
         "is_global": 0,
         "market_type": "Forex/CFD, Futures",
@@ -1485,21 +1485,21 @@
         "market_type": "Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14268,
-            "title": "TFeed Sierra, 30% Off Challenges",
+            "deal_id": 14286,
+            "title": "Bedrock $25K Static Drawdown 30% Off",
             "offer_type": "coupon",
             "discount_value": "30%",
             "scope": [
-                "Every Classic, Daily And Spark Challenge, Tfeed In Sierra Chart"
+                "Phoenix Labs, Bedrock, $25K, Static Drawdown"
             ],
             "date_published": "2026-12-28",
-            "date_exp": "2027-01-08",
+            "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-tfeed-sierra-30-off-challenges/"
+            "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-bedrock-25k-30-off-129/"
         },
         "deal_count": {
-            "total": 28,
-            "this_year": 27,
+            "total": 29,
+            "this_year": 28,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/phoenixtraderfunding",
@@ -1593,21 +1593,21 @@
         "market_type": "Forex/CFD, Futures",
         "validity": "standing",
         "last_deal": {
-            "deal_id": 14281,
-            "title": "First Purchase, 50% Off Entry",
-            "offer_type": "coupon",
-            "discount_value": "50%",
+            "deal_id": 14282,
+            "title": "New Era Free Pack, $10 Credit",
+            "offer_type": "deal",
+            "discount_value": "Free Pack + $10",
             "scope": [
-                "First Purchase"
+                "Sign-Up Bonus, Spend Over $10, Atlas Balance, Atlas Packs"
             ],
             "date_published": "2026-12-28",
             "date_exp": "Limited time",
             "event": null,
-            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-first-purchase/"
+            "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-era-sign-up-bonus-free-pack-10-credit/"
         },
         "deal_count": {
-            "total": 53,
-            "this_year": 28,
+            "total": 54,
+            "this_year": 29,
             "year": 2026
         },
         "activation_link": "https://propfirmdiscount.com/go/atlasfunded",

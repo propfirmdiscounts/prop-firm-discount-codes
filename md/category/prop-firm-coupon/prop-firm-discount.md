@@ -1,6 +1,6 @@
 # Prop Firm Coupons & Promo Code Prop Firm Deals (2026)
 
-Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,380 offers from 144 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
+Verified prop firm discount codes for challenges, evaluations, resets and add-ons: 3,382 offers from 144 funded-trading firms. Every code is checked against the firm's checkout before listing, and the newest deals sit at the top of the archive.
 
 As of 2026-12-28, the biggest offers this month: 60% OFF with code PFD at Earn2Trade, 60% OFF with code PFD at Doji Perps, and 55% OFF with code NY55 at PineX Capital.
 
@@ -8,6 +8,8 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | Phoenix Trader Funding | Phoenix Trader Funding Bedrock $25K 30% Off at $129 (code PFD) | 30% OFF | Limited time | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-bedrock-25k-30-off-129/ |
+| 2026-12-28 | PropShopTrader | PropShopTrader Up to 45% Off Holiday Evaluations | 45% OFF | 2027-01-02 | - | https://propfirmdiscount.com/deals/propshoptrader/propshoptrader-holiday-up-to-45-off-evaluations/ |
 | 2026-12-28 | Atlas Funded | Atlas Funded 50% Off First Purchase Entry | 50% OFF | Limited time | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-first-purchase/ |
 | 2026-12-28 | Atlas Funded | Atlas Funded New Year 45% Off Evaluations | 45% OFF | Limited time | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/ |
 | 2026-12-28 | FTMO | FTMO Futures Flash Sale Up to 20% Off Pro | 20% OFF | Limited time | - | https://propfirmdiscount.com/deals/ftmo/ftmo-futures-new-year-flash-sale-up-to-20-off-pro/ |
@@ -36,8 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-26 | FunderPro | FunderPro 20% Off $200K Classic Challenge Christmas | 20% OFF | 2026-12-31 18:59 | - | https://propfirmdiscount.com/deals/funderpro/funderpro-christmas-20-off-200k-classic-challenge/ |
 | 2026-12-25 | Phoenix Trader Funding | Phoenix Trader Funding Blueprint $25K From $29 (code PFD) | Only $29 | Limited time | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-blueprint-25k-from-29/ |
 | 2026-12-25 | Alpha Funded | Alpha Funded Christmas 71% Off Next Challenge | 71% OFF | 2026-12-26 (ended) | - | https://propfirmdiscount.com/deals/alpha-trader/alpha-funded-christmas-71-off-next-challenge/ |
-| 2026-12-25 | Atlas Funded | Atlas Funded Boxing Day 45% Off Evaluations | 45% OFF | 2026-12-27 (ended) | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-boxing-day-45-off-evaluations/ |
-| 2026-12-25 | ThaurusGuru | ThaurusGuru Christmas Up to 30% Off Two Step $50K | 30% OFF | Limited time | - | https://propfirmdiscount.com/deals/thaurusguru/thaurusguru-christmas-up-to-30-off-two-step-50k/ |
 
 ## About this archive
 

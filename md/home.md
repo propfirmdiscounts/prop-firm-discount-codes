@@ -35,8 +35,8 @@ As of 2026-12-28, the biggest verified prop firm discount code are 80% OFF with 
 | 6 | AquaFunded | PFD | 35% | No expiry | Forex/CFD, Perps | https://propfirmdiscount.com/go/aquafunded | https://propfirmdiscount.com/prop-firm/aquafunded/ |
 | 7 | TX3 Funding | PFD1 | 25% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/go/tx3funding | https://propfirmdiscount.com/prop-firm/tx3-funding/ |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/go/fundedtradingplus | https://propfirmdiscount.com/prop-firm/funded-trading-plus/ |
-| 9 | FundedNext | PFDC | 20% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/go/fundednext | https://propfirmdiscount.com/prop-firm/fundednext/ |
-| 10 | Instant Funding | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/go/instantfunding | https://propfirmdiscount.com/prop-firm/instant-funding/ |
+| 9 | Instant Funding | PFD | 20% | No expiry | Forex/CFD | https://propfirmdiscount.com/go/instantfunding | https://propfirmdiscount.com/prop-firm/instant-funding/ |
+| 10 | FundedNext | PFDC | 7% | No expiry | Forex/CFD, Futures | https://propfirmdiscount.com/go/fundednext | https://propfirmdiscount.com/prop-firm/fundednext/ |
 
 ## Top New Year's Eve Discount Code — December 2026
 
@@ -63,6 +63,11 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Discount code | Link |
 |---|---|---|---|---|---|
+| 2026-12-28 | AIFO | AIFO New Year 2027: $2,700 Instant Account for $27 | Only $27 | No Code Required | https://propfirmdiscount.com/deals/aifo/aifo-new-year-2027-2700-instant-account-27/ |
+| 2026-12-28 | Phoenix Trader Funding | Phoenix Trader Funding Bedrock $25K 30% Off at $129 (code PFD) | 30% Off | PFD | https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-bedrock-25k-30-off-129/ |
+| 2026-12-28 | Dolvero | Dolvero New Year 2027 Game: 60% Off 1 Evaluation | 60% Off | No Code Required | https://propfirmdiscount.com/deals/dolvero/dolvero-new-year-2027-game-60-off-evaluation/ |
+| 2026-12-28 | PropShopTrader | PropShopTrader Up to 45% Off Holiday Evaluations | 45% Off | - | https://propfirmdiscount.com/deals/propshoptrader/propshoptrader-holiday-up-to-45-off-evaluations/ |
+| 2026-12-28 | Atlas Funded | Atlas Funded New Era: Free Pack and $10 Credit | Free Pack + $10 | No Code Required | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-era-sign-up-bonus-free-pack-10-credit/ |
 | 2026-12-28 | Atlas Funded | Atlas Funded 50% Off First Purchase Entry | 50% Off | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-first-purchase/ |
 | 2026-12-28 | Atlas Funded | Atlas Funded New Year 45% Off Evaluations | 45% Off | - | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/ |
 | 2026-12-28 | FTMO | FTMO Futures Flash Sale Up to 20% Off Pro | 20% Off | - | https://propfirmdiscount.com/deals/ftmo/ftmo-futures-new-year-flash-sale-up-to-20-off-pro/ |
@@ -88,8 +93,3 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-27 | Moneta Funded | Moneta Funded 55% Off Phoenix Challenge New Year | 55% Off | - | https://propfirmdiscount.com/deals/moneta-funded/moneta-funded-55-off-phoenix-challenge-new-year/ |
 | 2026-12-27 | Alpha Capital Group | Alpha Capital Group 30% Off + Buy 1 Get 1 Free Direct | 30% Off | - | https://propfirmdiscount.com/deals/alpha-capital-group/alpha-capital-group-30-off-direct-buy-1-get-1/ |
 | 2026-12-27 | Funded Elite | Funded Elite Christmas $1 Flash Challenge Entry Deal | Only $1 | No Code Required | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/ |
-| 2026-12-27 | Funded Elite | Funded Elite Christmas 40% Off Free Retry | 40% Off | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/ |
-| 2026-12-27 | Funded Elite | Funded Elite Christmas 60% Off Instant Account | 60% Off | - | https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/ |
-| 2026-12-26 | Plutus Trade Base | Plutus Trade Base Buy 1 Get 1 Free Challenge Deal | Buy 1 Get 1 | No Code Required | https://propfirmdiscount.com/deals/plutus-trade-base/plutus-trade-base-buy-1-get-1-challenge/ |
-| 2026-12-26 | TX3 Funding | TX3 Funding Hello 2027 27% Off Every Account | 27% Off | - | https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/ |
-| 2026-12-26 | Direct Funded Trader | Direct Funded Trader $100K Account for $99 Christmas | Only $99 | No Code Required | https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/ |

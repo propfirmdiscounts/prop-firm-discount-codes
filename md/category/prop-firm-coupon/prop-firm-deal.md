@@ -1,6 +1,6 @@
 # Prop Firm Deal & Limited-Time Offers Prop Firm Deals (2026)
 
-Limited-time prop firm deals that are not a straight code: 339 listings from 91 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
+Limited-time prop firm deals that are not a straight code: 342 listings from 93 firms — discounted challenge bundles, reset packs, subsidized evaluation fees and event promos. Each one states exactly which product the saving applies to, so you know the deal before opening a checkout.
 
 As of 2026-12-28, the biggest offers this month: 92% OFF at Upcomers, 80% OFF at IQ Capital, and 80% OFF at Hola Prime.
 
@@ -8,6 +8,9 @@ How to read the code column: a code value is the firm's discount code and works 
 
 | Published | Firm | Deal | Discount | Ends | Code | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | AIFO | AIFO New Year 2027: $2,700 Instant Account for $27 | Only $27 | 2027-01-11 01:00 | No Code Required | https://propfirmdiscount.com/deals/aifo/aifo-new-year-2027-2700-instant-account-27/ |
+| 2026-12-28 | Dolvero | Dolvero New Year 2027 Game: 60% Off 1 Evaluation | 60% OFF | 2027-01-02 15:00 | No Code Required | https://propfirmdiscount.com/deals/dolvero/dolvero-new-year-2027-game-60-off-evaluation/ |
+| 2026-12-28 | Atlas Funded | Atlas Funded New Era: Free Pack and $10 Credit | Free Pack + $10 | Limited time | No Code Required | https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-era-sign-up-bonus-free-pack-10-credit/ |
 | 2026-12-28 | Apex Trader Funding | Apex Trader Funding Flash: Evaluations $20.27 | Only $20.27 | 2026-12-30 12:00 | No Code Required | https://propfirmdiscount.com/deals/apex-trader-funding/apex-trader-funding-new-year-flash-evaluations-2027/ |
 | 2026-12-28 | FundingTraders | FundingTraders Drop 4.0 $250K 1-Step From $197 | Only $197 | 2026-12-29 08:00 | No Code Required | https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-drop-4-250k-1-step-from-197/ |
 | 2026-12-28 | Upscale Trade | Upscale Trade 27% Off All Accounts to 30 Dec | 27% OFF | 2026-12-30 | No Code Required | https://propfirmdiscount.com/deals/upscale-trade/upscale-trade-27-off-all-accounts-no-code/ |
@@ -35,9 +38,6 @@ How to read the code column: a code value is the firm's discount code and works 
 | 2026-12-23 | IQ Capital | IQ Capital Advent Dec 23 Buy 3 Get 4th Free 80% Off | 80% OFF | 2026-12-23 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/ |
 | 2026-12-23 | AquaFunded | AquaFunded Perps Launch 40% Off Founding Entry | 40% OFF | 2026-12-25 (ended) | No Code Required | https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/ |
 | 2026-12-22 | Upcomers | Upcomers Christmas 92% Off $50K to $2M Accounts | 92% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-92-off-50k-200k-2m/ |
-| 2026-12-22 | Upcomers | Upcomers Christmas CFD Up to 10% Cheaper on Trust | 10% OFF | Limited time | No Code Required | https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-cfd-up-to-10-cheaper-trust/ |
-| 2026-12-22 | WSFunded | WSFunded Giveaway 10 x $10K Accounts | 10 x $10K Giveaway | Limited time | No Code Required | https://propfirmdiscount.com/deals/wsfunded/wsfunded-giveaway-10-x-10k-accounts/ |
-| 2026-12-22 | IQ Capital | IQ Capital Christmas 80% Off Instant Advent Deal | 80% OFF | 2026-12-22 (ended) | No Code Required | https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/ |
 
 ## About this archive
 

@@ -5,9 +5,9 @@
 Dolvero is a proprietary trading firm offering Forex/CFD, Crypto, Perps, Predictions funded evaluation programs. Compare official company details, challenge trading rules, regular vs. discounted evaluation fees, and trader reviews below.
 
 - Prop firm: Dolvero
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/dolvero
-- Deal last verified: none yet
+- Deal last verified: 2026-12-28
 - Official web: dolvero.com
 - Market type: Forex/CFD, Crypto, Perps, Predictions
 - Firm overview page: https://propfirmdiscount.com/prop-firm/dolvero/
@@ -44,65 +44,65 @@ The pricing table covers 59 account options across Forex/CFD, Crypto, Perps and 
 
 | Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|---|
-| Forex/CFD | 1-Step Standard | $5K | USD | $69 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | 1-Step Standard | $10K | USD | $129 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | 1-Step Standard | $25K | USD | $259 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | 1-Step Standard | $50K | USD | $399 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | 1-Step Standard | $100K | USD | $689 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | 1-Step Standard | $200K | USD | $1,249 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | 2-Step | $3K | USD | $19 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
-| Forex/CFD | 2-Step | $5K | USD | $49 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
-| Forex/CFD | 2-Step | $10K | USD | $99 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
-| Forex/CFD | 2-Step | $25K | USD | $199 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
-| Forex/CFD | 2-Step | $50K | USD | $299 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
-| Forex/CFD | 2-Step | $100K | USD | $549 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
-| Forex/CFD | 2-Step | $200K | USD | $999 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
-| Forex/CFD | Instant Standard | $3K | USD | $29 | - | - | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Standard | $6K | USD | $59 | - | - | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Standard | $15K | USD | $149 | - | - | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Standard | $25K | USD | $249 | - | - | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Standard | $50K | USD | $449 | - | - | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Standard | $100K | USD | $749 | - | - | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Ramp | $3K | USD | $19 | - | - | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Ramp | $5K | USD | $29 | - | - | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Ramp | $10K | USD | $49 | - | - | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Ramp | $25K | USD | $99 | - | - | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Ramp | $50K | USD | $179 | - | - | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Forex/CFD | Instant Ramp | $100K | USD | $299 | - | - | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
-| Crypto | 1-Step | $10K | USD | $129 | - | - | No code required — discount via link | 80% split |
-| Crypto | 1-Step | $25K | USD | $259 | - | - | No code required — discount via link | 80% split |
-| Crypto | 1-Step | $50K | USD | $399 | - | - | No code required — discount via link | 80% split |
-| Crypto | 1-Step | $100K | USD | $689 | - | - | No code required — discount via link | 80% split |
-| Crypto | 1-Step | $200K | USD | $1,249 | - | - | No code required — discount via link | 80% split |
-| Crypto | 2-Step | $10K | USD | $99 | - | - | No code required — discount via link | 80% split |
-| Crypto | 2-Step | $25K | USD | $199 | - | - | No code required — discount via link | 80% split |
-| Crypto | 2-Step | $50K | USD | $299 | - | - | No code required — discount via link | 80% split |
-| Crypto | 2-Step | $100K | USD | $549 | - | - | No code required — discount via link | 80% split |
-| Crypto | 2-Step | $200K | USD | $999 | - | - | No code required — discount via link | 80% split |
-| Perps | 1-Step Standard | $5K | USD | $49 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Standard | $10K | USD | $89 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Standard | $25K | USD | $199 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Standard | $50K | USD | $349 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Standard | $100K | USD | $599 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Standard | $200K | USD | $1,099 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Turbo | $5K | USD | $25 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Turbo | $10K | USD | $45 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Turbo | $25K | USD | $109 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Turbo | $50K | USD | $199 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Turbo | $100K | USD | $399 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 1-Step Turbo | $200K | USD | $799 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 2-Step | $5K | USD | $39 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 2-Step | $10K | USD | $79 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 2-Step | $25K | USD | $179 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 2-Step | $50K | USD | $299 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 2-Step | $100K | USD | $499 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Perps | 2-Step | $200K | USD | $899 | - | - | No code required — discount via link | 80% split default · 90% split add-on +20% price |
-| Predictions | 1-Step | $2K | USD | $49 | - | - | No code required — discount via link | 80% split |
-| Predictions | 1-Step | $5K | USD | $99 | - | - | No code required — discount via link | 80% split |
-| Predictions | 1-Step | $10K | USD | $149 | - | - | No code required — discount via link | 80% split |
-| Predictions | 1-Step | $25K | USD | $249 | - | - | No code required — discount via link | 80% split |
-| Predictions | 1-Step | $50K | USD | $349 | - | - | No code required — discount via link | 80% split |
-| Predictions | 1-Step | $100K | USD | $499 | - | - | No code required — discount via link | 80% split |
+| Forex/CFD | 1-Step Standard | $5K | USD | $69 | $27.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | 1-Step Standard | $10K | USD | $129 | $51.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | 1-Step Standard | $25K | USD | $259 | $103.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | 1-Step Standard | $50K | USD | $399 | $159.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | 1-Step Standard | $100K | USD | $689 | $275.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | 1-Step Standard | $200K | USD | $1,249 | $499.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | 2-Step | $3K | USD | $19 | $7.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
+| Forex/CFD | 2-Step | $5K | USD | $49 | $19.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
+| Forex/CFD | 2-Step | $10K | USD | $99 | $39.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
+| Forex/CFD | 2-Step | $25K | USD | $199 | $79.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
+| Forex/CFD | 2-Step | $50K | USD | $299 | $119.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
+| Forex/CFD | 2-Step | $100K | USD | $549 | $219.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
+| Forex/CFD | 2-Step | $200K | USD | $999 | $399.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price · Daily loss 5% default |
+| Forex/CFD | Instant Standard | $3K | USD | $29 | $11.60 | 60% off | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Standard | $6K | USD | $59 | $23.60 | 60% off | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Standard | $15K | USD | $149 | $59.60 | 60% off | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Standard | $25K | USD | $249 | $99.60 | 60% off | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Standard | $50K | USD | $449 | $179.60 | 60% off | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Standard | $100K | USD | $749 | $299.60 | 60% off | No code required — discount via link | Split 70% rising to 80% then 90% over 3 payouts · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Ramp | $3K | USD | $19 | $7.60 | 60% off | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Ramp | $5K | USD | $29 | $11.60 | 60% off | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Ramp | $10K | USD | $49 | $19.60 | 60% off | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Ramp | $25K | USD | $99 | $39.60 | 60% off | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Ramp | $50K | USD | $179 | $71.60 | 60% off | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Forex/CFD | Instant Ramp | $100K | USD | $299 | $119.60 | 60% off | No code required — discount via link | 70% split · Payout cap 1% rising to 7.5% · News restricted default · News add-on +15% price · Weekend holding No default · Weekend add-on +15% price |
+| Crypto | 1-Step | $10K | USD | $129 | $51.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 1-Step | $25K | USD | $259 | $103.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 1-Step | $50K | USD | $399 | $159.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 1-Step | $100K | USD | $689 | $275.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 1-Step | $200K | USD | $1,249 | $499.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 2-Step | $10K | USD | $99 | $39.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 2-Step | $25K | USD | $199 | $79.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 2-Step | $50K | USD | $299 | $119.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 2-Step | $100K | USD | $549 | $219.60 | 60% off | No code required — discount via link | 80% split |
+| Crypto | 2-Step | $200K | USD | $999 | $399.60 | 60% off | No code required — discount via link | 80% split |
+| Perps | 1-Step Standard | $5K | USD | $49 | $19.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Standard | $10K | USD | $89 | $35.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Standard | $25K | USD | $199 | $79.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Standard | $50K | USD | $349 | $139.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Standard | $100K | USD | $599 | $239.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Standard | $200K | USD | $1,099 | $439.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Turbo | $5K | USD | $25 | $10 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Turbo | $10K | USD | $45 | $18 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Turbo | $25K | USD | $109 | $43.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Turbo | $50K | USD | $199 | $79.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Turbo | $100K | USD | $399 | $159.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 1-Step Turbo | $200K | USD | $799 | $319.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 2-Step | $5K | USD | $39 | $15.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 2-Step | $10K | USD | $79 | $31.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 2-Step | $25K | USD | $179 | $71.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 2-Step | $50K | USD | $299 | $119.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 2-Step | $100K | USD | $499 | $199.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Perps | 2-Step | $200K | USD | $899 | $359.60 | 60% off | No code required — discount via link | 80% split default · 90% split add-on +20% price |
+| Predictions | 1-Step | $2K | USD | $49 | $19.60 | 60% off | No code required — discount via link | 80% split |
+| Predictions | 1-Step | $5K | USD | $99 | $39.60 | 60% off | No code required — discount via link | 80% split |
+| Predictions | 1-Step | $10K | USD | $149 | $59.60 | 60% off | No code required — discount via link | 80% split |
+| Predictions | 1-Step | $25K | USD | $249 | $99.60 | 60% off | No code required — discount via link | 80% split |
+| Predictions | 1-Step | $50K | USD | $349 | $139.60 | 60% off | No code required — discount via link | 80% split |
+| Predictions | 1-Step | $100K | USD | $499 | $199.60 | 60% off | No code required — discount via link | 80% split |
 
 ### Dolvero evaluation rules by program
 
@@ -149,4 +149,5 @@ The pricing table covers 59 account options across Forex/CFD, Crypto, Perps and 
 
 ## Dolvero active promotions & deal ledger
 
-- Full Dolvero campaign history (0 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/dolvero/ (markdown mirror: https://propfirmdiscount.com/deals/dolvero/md)
+- Latest live campaign: [Dolvero New Year 2027 Game: 60% Off 1 Evaluation](https://propfirmdiscount.com/deals/dolvero/dolvero-new-year-2027-game-60-off-evaluation/) — 60% Off (ends: 2027-01-02 15:00)
+- Full Dolvero campaign history (1 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/dolvero/ (markdown mirror: https://propfirmdiscount.com/deals/dolvero/md)

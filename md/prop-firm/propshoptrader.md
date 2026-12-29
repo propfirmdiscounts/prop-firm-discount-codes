@@ -5,9 +5,9 @@
 PropShopTrader covers futures, stocks, Forex/CFD and prediction markets, and this profile organises regular fees by market, account type and size across that range. Futures Pro, Flex and Direct routes sit beside an equities assessment, CFD one-step, two-step and instant accounts, and a prediction-markets evaluation, each with per-plan target, drawdown and payout rules plus company information and trader reviews. Any deal history sits on the separate PropShopTrader deals page.
 
 - Prop firm: PropShopTrader
-- Status: Inactive Prop Firm (6+ months without new promos)
+- Status: Active Prop Firm
 - Claim discount / official checkout url: https://propfirmdiscount.com/go/propshoptrader
-- Deal last verified: 2026-04-28
+- Deal last verified: 2026-12-28
 - Trustpilot score: 3.5/5 (547 reviews)
 - Official web: propshoptrader.com
 - Email: support@propshoptrader.com
@@ -47,45 +47,45 @@ The pricing table covers 39 account options across Futures, Stocks, Forex/CFD an
 
 | Market | Account | Account Size | Currency | Regular ($) | Discounted Price | Discount | Discount Code | Notes |
 |---|---|---|---|---|---|---|---|---|
-| Futures | Pro | $25K | USD | $109 | $54.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Pro | $50K | USD | $169 | $84.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Pro | $100K | USD | $269 | $134.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Pro | $150K | USD | $365 | $182.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $25K | USD | $89 | $44.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $50K | USD | $139 | $69.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $100K | USD | $259 | $129.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Flex | $150K | USD | $375 | $187.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $25K | USD | $335 | $167.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $50K | USD | $515 | $257.50 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $100K | USD | $700 | $350 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Futures | Direct | $150K | USD | $836 | $418 | 50% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
-| Stocks | Equities One-step Assessment | $25K | USD | $215 | $107.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Stocks | Equities One-step Assessment | $50K | USD | $429 | $214.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Stocks | Equities One-step Assessment | $100K | USD | $859 | $429.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Stocks | Equities One-step Assessment | $150K | USD | $1,429 | $714.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $5K | USD | $74 | $37 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $10K | USD | $128 | $64 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $25K | USD | $289 | $144.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $50K | USD | $559 | $279.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD One Step | $100K | USD | $1,096 | $548 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $5K | USD | $40 | $20 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $10K | USD | $75 | $37.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $25K | USD | $180 | $90 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $50K | USD | $325 | $162.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Two Step | $100K | USD | $645 | $322.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $5K | USD | $290 | $145 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $10K | USD | $575 | $287.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $25K | USD | $1,610 | $805 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $50K | USD | $3,575 | $1,787.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding | $100K | USD | $7,145 | $3,572.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $5K | USD | $175 | $87.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $10K | USD | $345 | $172.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $25K | USD | $965 | $482.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $50K | USD | $2,145 | $1,072.50 | 50% off | No code required — discount via link | One-Time Payment. |
-| Forex/CFD | CFD Instant Funding Lite | $100K | USD | $4,290 | $2,145 | 50% off | No code required — discount via link | One-Time Payment. |
-| Predictions | Prediction Markets One Step | $5K | USD | $95 | $47.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
-| Predictions | Prediction Markets One Step | $10K | USD | $189 | $94.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
-| Predictions | Prediction Markets One Step | $25K | USD | $499 | $249.50 | 50% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
+| Futures | Pro | $25K | USD | $109 | $59.95 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Pro | $50K | USD | $169 | $92.95 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Pro | $100K | USD | $269 | $147.95 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Pro | $150K | USD | $365 | $200.75 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $25K | USD | $89 | $48.95 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $50K | USD | $139 | $76.45 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $100K | USD | $259 | $142.45 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Flex | $150K | USD | $375 | $206.25 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $25K | USD | $335 | $184.25 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $50K | USD | $515 | $283.25 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $100K | USD | $700 | $385 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Futures | Direct | $150K | USD | $836 | $459.80 | 45% off | No code required — discount via link | One-Time Payment. Tickblaze platform (official default variant). |
+| Stocks | Equities One-step Assessment | $25K | USD | $215 | $118.25 | 45% off | No code required — discount via link | One-Time Payment. |
+| Stocks | Equities One-step Assessment | $50K | USD | $429 | $235.95 | 45% off | No code required — discount via link | One-Time Payment. |
+| Stocks | Equities One-step Assessment | $100K | USD | $859 | $472.45 | 45% off | No code required — discount via link | One-Time Payment. |
+| Stocks | Equities One-step Assessment | $150K | USD | $1,429 | $785.95 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $5K | USD | $74 | $40.70 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $10K | USD | $128 | $70.40 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $25K | USD | $289 | $158.95 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $50K | USD | $559 | $307.45 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD One Step | $100K | USD | $1,096 | $602.80 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $5K | USD | $40 | $22 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $10K | USD | $75 | $41.25 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $25K | USD | $180 | $99 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $50K | USD | $325 | $178.75 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Two Step | $100K | USD | $645 | $354.75 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $5K | USD | $290 | $159.50 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $10K | USD | $575 | $316.25 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $25K | USD | $1,610 | $885.50 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $50K | USD | $3,575 | $1,966.25 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding | $100K | USD | $7,145 | $3,929.75 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $5K | USD | $175 | $96.25 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $10K | USD | $345 | $189.75 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $25K | USD | $965 | $530.75 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $50K | USD | $2,145 | $1,179.75 | 45% off | No code required — discount via link | One-Time Payment. |
+| Forex/CFD | CFD Instant Funding Lite | $100K | USD | $4,290 | $2,359.50 | 45% off | No code required — discount via link | One-Time Payment. |
+| Predictions | Prediction Markets One Step | $5K | USD | $95 | $52.25 | 45% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
+| Predictions | Prediction Markets One Step | $10K | USD | $189 | $103.95 | 45% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
+| Predictions | Prediction Markets One Step | $25K | USD | $499 | $274.45 | 45% off | No code required — discount via link | One-Time Payment. Prediction Markets. |
 
 ### PropShopTrader evaluation rules by program
 
@@ -119,4 +119,5 @@ The pricing table covers 39 account options across Futures, Stocks, Forex/CFD an
 
 ## PropShopTrader active promotions & deal ledger
 
-- Full PropShopTrader campaign history (22 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/propshoptrader/ (markdown mirror: https://propfirmdiscount.com/deals/propshoptrader/md)
+- Latest live campaign: [PropShopTrader Up to 45% Off Holiday Evaluations](https://propfirmdiscount.com/deals/propshoptrader/propshoptrader-holiday-up-to-45-off-evaluations/) — 45% Off (ends: 2027-01-02)
+- Full PropShopTrader campaign history (23 tracked promotions) & discount calculator: https://propfirmdiscount.com/deals/propshoptrader/ (markdown mirror: https://propfirmdiscount.com/deals/propshoptrader/md)
